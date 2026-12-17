@@ -1,0 +1,9 @@
+**Pattern II. Stop in decreasing prime order**
+
+In the two-hit mean, after deleting primes of $2rs$ the remaining joint Euler factor is $1-p^{-1-v}-p^{-1-w}$. Divide by the two inverse zetas as in elmom. The correction has absolute coefficient mass $O(1)$ away from $2rs$, even with a small fixed positive Rankin exponent. At deleted primes the mass with exponent $1/\log L$ is $L^{O(1)}$ by 001. So translations from the correction above half the spare affine width are log-negligible. Below it apply the elmom integral in the short coordinate and bound the other trivially. Factors $C^{\omega(rs)}$ from finite differences are harmless against $1/(rs)$ after summation. CRT errors cost $x^{\beta+2\alpha+o(1)}$.
+
+Expand f on the actual labelled hits in decreasing prime order by identity plus the add-one difference. In band $z^{2^{-i-1}}<p\le z^{2^{-i}}$, stop a branch when the product h of **selected** primes first exceeds $x^{\beta_i}$, where
+$$\beta_i=\beta-\epsilon(3/4)^i,\qquad \beta_0>b.$$
+Completed branches have constant coefficients bounded by $2^{\omega(h)}$ as above. A stopped branch applies its selected differences to f on the remaining smaller hits and has the same absolute bound. Always $h\le x^{\beta+1/u}$. For $i\ge1$, crossing the raised threshold requires at least $(\epsilon/3)u(3/2)^i$ selections in band i alone.
+
+Given an absolute mixed-moment bound $\ll C^{\omega(h)}/h$ per forced assignment (power errors summed separately), Rankin at $\log u/\log z$ saves $\exp(-\beta_0 u\log u)$. Insert a further factor 2 per selected prime of the last band to save $2^{-(\epsilon/3)u(3/2)^i}$ for $i\ge1$. The Euler product costs $\exp(O(i+u+1))$ by Mertens on the i+1 bands, summing $u^{2^{-j}}$ and absorbing side choices. This sums to the claimed error. The tiny increases in the stopping level prevent losses from arbitrarily many small bands.

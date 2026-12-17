@@ -1,0 +1,6 @@
+**If overlapping subset counts are allowed, the budget becomes logarithmic**
+
+One distinction about the k-bin price. Suppose we know the list and the total shore counts, and may ask q subset counts on one shore. Subsets can overlap but must be fixed before labels. When $T=\omega/A\to\infty$ the minimum q retaining a fixed fraction in $(0,1)$ is
+$$\log_2 T+O(\log\log T).$$
+
+Indeed the membership vectors define at most $2^q$ cells. Giving every cell count only helps, so I–IV give $q\ge\log_2 T-O(1)$. Conversely round the deficits to a uniform grid of mesh $\epsilon/T$ through $4\log T$, clipping the tail. Ask for counts on the subsets where the rounded index has each given binary bit. This recovers its signed sum exactly from the unlabelled list. By III the one-hit mean square distortion is $\le \epsilon^2/T^2+O((1+\log T)/T^4)$. With independent fair labels the phase error therefore has second moment $O(\epsilon^2)+o(1)$. The signed cosine payoff loses $O(\epsilon)+o(1)$ of the full norm. Fix a sufficiently small epsilon for the target fraction. This costs $\log_2 T+\log_2\log T+O(1)$ subsets. If both shore counts are returned per subset even the list can be omitted on this upper side.

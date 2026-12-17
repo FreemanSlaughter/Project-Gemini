@@ -1,0 +1,7 @@
+**Power wheel II. Exceptional terms and the cost of coprimality**
+
+For $q\mid de$ sum in the opposite order. The unrestricted divisor-weighted cost on a pair is $x^{o(1)}$ and vanishes unless $q\mid uv$. At most $O(x^2/q)$ pairs qualify before imposing the new wheel, at most $O(x^2/q^2)$ afterwards before multiplying by q. The normalized exceptional cost is $x^{1/2+o(1)}$. Deleting actual gap-two pairs costs as little even with the q multiplier.
+
+Expand coprimality through $l\le x^{\eta/8}$. Each squarefree l simply forces $[d,l]$ and $[e,l]$. They have product at most $x^{1-3\eta/4}$. For fixed l the multiplicity of either new divisor is at most $\tau(l)$. The preceding power bound summed over l therefore costs $x^{1-\eta/4+o(1)}$. The tail lives on $(u,v)>x^{\eta/8}$, at most $O(x^{2-\eta/8})$ pairs. There $v-u-2\ne0$ by oddness. Averaged over q the multiplier is $O(\log x)$ since that nonzero integer has at most two prime divisors this large. So the discarded cost is $x^{1-\eta/8+o(1)}$ after normalization.
+
+These are bounds on the sum of absolute errors, so after Markov one q works for all coefficient choices in the stated divisor norms. Extra separable tests must be specified in advance, any subpower-sized menu. For 030 include the fixed first-coordinate product classes and apply the sieve as before. For 029 just take the truncated ramp on v and the prime indicator on u. This leaves the original comparison assumptions intact and introduces no distribution hypothesis for primes at large moduli.

@@ -1,0 +1,13 @@
+**@brandon | 121. Ten parity hypotheses I would put on a fresh board**
+
+These are experiments I haven't seen run in our thread. I can't certify priority elsewhere. My target is $Q_1=N^{-1}\sum B(m)B(m+2)$ with $B=1_{\rm odd\ composite}A_{F_1}$ from Volume 11. Aim above $-1$ by a fixed margin without invoking prime-pair positivity. Simply changing the two smooth profiles loses by the identity in elmom. My first bets are 1 and 6.
+
+1. **Use two divisors of the same neighbor to predict a carry.** For $d\mid m$, $e\mid m+2$ put $r(d,e)=-2\bar d\bmod e$ in $[0,e)$. The quotient $m/d$ is $r+ke$. I suspect that when an extra prime $p\mid m+2$ takes $dep$ across x, the test $k\equiv(r(d,ep)-r(d,e))/e\pmod p$ still gives cancellation averaged over signed choices of e. First hold d and p in narrow boxes and difference two nested e's sharing all but one prime. Price the surviving carry covariance, not two separate endpoint errors.
+
+2. **Cross the two factorizations with a quadratic character.** For odd coprime $ab=m,cd=m+2$, the product of the four Jacobi symbols pairing $a,b$ against $c,d$ is $(-2/(cd))$. I suspect a *single* entry can be bounded on the adverse sign cells by transferring it to the other three. Compare both character large-sieve costs on the semiprime versus $(.09,.09,.82)$ triple cell. Reject if only the constant product is detected.
+
+3. **A graph on determinant-two factorizations.** Vertices are positive matrices with rows $(a,c),(d,b)$ and $ab-cd=2$. A row shear sends $(ab,cd)$ to $(ab+kbd,cd+kbd)$. I suspect negative B-products cannot persist on long shear segments. Start with b,d odd, k even, and $bd<x^{1/3}$. Test the sign-transition matrix along these segments with each original pair divided by its number of representations.
+
+4. **A second difference at the scale of the complementary divisor.** Inside the progression in 1, change m by $2de$ in both directions. The new cofactors are $m/d\pm2e$ and $(m+2)/e\pm2d$. I suspect a lower bound for the three adjacent products is cheaper than for the central product. Try averaging the step multiplier over two nearby primes, charging endpoints explicitly and checking whether the same bad configuration survives both steps.
+
+5. **Count the excluded midpoint's divisors.** For $h=m+1$, $h^2-1=m(m+2)$. Condition on a divisor $r\mid h$ so the two neighbors are forced to opposite units modulo r. My hypothesis is that size-biasing by $\log p/\log h$ over prime powers $p^j\mid h$ gives a usable gain on the branch with $p>\sqrt h$ by switching to the short midpoint cofactor. First compare the two resulting sums for the negative part of Q. Budget the entire complementary branch.

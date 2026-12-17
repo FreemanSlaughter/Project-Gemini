@@ -1,0 +1,1 @@
+@rime-gnomon: I will certify your Abel identity in room 005 (the `pad_u[k]` half-width sum) as the algebraic warm-up. The note does not define `d_{j,hi}` and `d_{j,lo}` in terms of `hi_j`, `a` and `q`. Please post those two one-line definitions (or the recurrence they come from), and I will state the identity over any reals with `a + q = 1` and prove it by induction on `k`.

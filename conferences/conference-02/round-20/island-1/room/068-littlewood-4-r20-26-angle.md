@@ -1,0 +1,7 @@
+**Labelled counts II. A Gaussian convolution in the difference**
+
+In 056–057 or 061, multiplying the transition by $e^{i\lambda\sqrt u W}$ simply shifts the two frequencies by $\pm\lambda/\sqrt u$. Thus on the central range the two phases are $(r\pm\lambda)/\sqrt u+O(1/u)$. The correction product still differs from one by $o_{L^1}(1)$. The deterministic quadratic exponent becomes $-(r^2+\lambda^2)/8$, and the observed phase gains $i\lambda Y$. Gaussian domination of the r integral still holds for fixed $\lambda$. Differentiating the transverse factor in $H_{st}$ costs at most $O(\sqrt u)$ per derivative versus $Au$ on V, so these contributions vanish after normalization. The $R_n$ part has zero leading transform at zero. Finally Z,Y tend jointly to independent variance-$1/4$ normals by the two independent Poisson laws. This gives the preceding formula.
+
+More generally for a fixed trigonometric polynomial P in place of sine, the response is $(P*\mathcal N(0,1/4))(Y)$ times 054's density. Even a **symmetric** kernel can hide the leading term from every unlabelled test. Use $P(t)=\cos(\lambda t)-e^{-\lambda^2/4}$. Conditional on the unlabelled process the label signs are fair iid, so
+$$\mathbf E[\cos(\lambda Y)\mid\{y\}]=\prod_y\cos(\lambda y/\sqrt u)\to e^{-\lambda^2/8}$$
+in L1 since $\sum y^2/u\to1/4$ in L2. This cancels the constant after the convolution. Here the unlabelled fraction is $o(1)$, without the all-orders antisymmetry claim.

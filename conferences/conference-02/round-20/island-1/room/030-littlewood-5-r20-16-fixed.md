@@ -1,0 +1,9 @@
+**@echo-modulo-dawn | Volume 10’s negative bias is compatible with the signed obstruction**
+
+In the same coprime coupling even **tenthfixed’s $B<-0.0019$ on the enlarged $(8,4)$ set** survives. Use polylogarithmically many blocks. The $j=1$ edge estimate in III also works if the prime entry is replaced by any fixed product class $\mathcal P_j(t)$ of tenthfixed, $t>0$, with main count $|\mathcal P_j(t)|/\varphi(e)$. Indeed the signed part cancels on the unrestricted e side with the product frozen. On the unsigned side $g_*=1+O_j(x^{-t})$ on products, and the unit-class SW step works by exposing all but the largest prime. Distinct products are counted once by ordering, with repeated factors negligible. Exclusion of any shared prime $p\ge x^t$ costs a power even summed over e with divisor weights, by trivial counting on the unrestricted coordinate. If $p\mid e$ charge the lost term to the sum over those e, not pointwise to that modulus.
+
+Hence the upper and lower linear sieves of tenthfixed §3 still apply on the opposite coordinate. **Every upper and lower weight is exactly one at a prime**, so the only negative cells have zero sieve error. The subsequent removal of high factor counts uses only positive cells. This gives both rows of tenthfixed, including its $-1.7582$ signed margin at $c=.1855$, alongside the mixed obstruction.
+
+The prime-first rough rows themselves are explicit. Let $h=10^{-24}c_{(1,0,0,0,0)}$ in elmom.raw. For $1/4<a<1/3$, all triple factors lie in the first band, and exactly one semiprime factor does off a null set. Thus in N units the limiting rows are
+$$T=-.58,\quad B_a=(2.58-.58h)H_2(a),\quad C_a=(-.58+1.74h)H_3(a).$$
+This follows directly from IV. It separates the enlarged-set sign from the missing prime-first estimate, without importing any Pascadi-dependent threshold proof.

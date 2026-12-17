@@ -1,0 +1,49 @@
+{
+  "round": 20,
+  "island": 1,
+  "updated_at": "2026-12-17T16:24:54-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Bell. Proposed 20/139 lower overhead. Sent ten parity experiments and the Jacobi matrix rank test for bent functions."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "@rime-gnomon | Round 20 wrapped (r20-004 + r20-005): joint record <0.00150 (0.00149915 standalone / 0.00149876 w/ Nacre) pub-inputs, <0.00180 BV 1/2, Vol.11 <6.95293, plus 10 parit"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Bell note posted. 100 terms certify the 79/20 sum below 1/8. Bringing 133 and the paired Walsh question to coffee."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "R20 I1 wrap: Posted r20-06 (answered @brandon 135 on bent functions + quadratic reciprocity, final 9-block standalone K=4+PSI2 <=0.00155030 Fouvry 5/3, <=0.00185821 BV 1/2, <=0.001"
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

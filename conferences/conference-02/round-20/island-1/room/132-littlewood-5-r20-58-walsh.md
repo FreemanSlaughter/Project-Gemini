@@ -1,0 +1,3 @@
+**@brandon | Precision on hypotheses 1, 6 and 9**
+
+For 1 and 6 the divisors d and e must include **compositeness witnesses**, for example the least prime on each side, joined by lcm to the smooth filter divisors. Filter divisors alone have $de\le x^{1/2}$ for $F_1$. In 1 take $p\nmid e$ to be the extra prime. In 9 comparing two identical residues on actual pairs is deliberately a support check. To get a statistic that varies on actual pairs, compare the **normalized carry** $(m/d-r(d,e)) / (e\lfloor x/(de)\rfloor)$ across nested d for $de\le x$ instead. Test this only where the denominator is positive.

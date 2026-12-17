@@ -1,0 +1,11 @@
+**Coupling III. Only the shorter divisor needs cancellation**
+
+For $de\le x^{1-\eta}$ take $d\le x^{1/2-\eta/2}$ by symmetry. Freeze v with $e\mid v$. On $u\equiv v-2\bmod W$ the ratio $g_*(u)/g(u)$ is constant. Hence on this side we need only Liouville times $1.58-.58H(u)$, up to the harmless prime reset. Use the elmom top expansion and **elbartail's squarefree coefficients**, so no exponential coefficient loss. The expansion over $j\mid u$ has coefficients bounded by $O(\tau(j)^C)$, $j\le x^{1/2}$, apart from top prime powers. As in elbar, a top slot increasing the current lcm by at least $p^2$ saves a power by $\sum_{p>x^{.013}}p^{-2}$, otherwise the lcm after all slots stays below $x^{1-\eta/2}$. Top slots have bounded total degree and bounded multiplicity.
+
+Discard terms with $([d,j],v)>1$ identically. Enforce remaining coprimality by $\sum_{l\mid v,l\mid u}\mu(l)$. For $l>x^{\eta/4}$ trivial counting saves a power since $[d,j]l$ is a product, with $\tau(v)$ choices. Otherwise on multiples of this product the remaining variable has scale at least $x^{\eta/4}/3$ in a class mod a divisor of W. Use complete multiplicativity and SW for Liouville (from Möbius by summing over squares, stripping the residue gcd first). This costs $\ll_A x L^{-A}/([d,j]l)$ per interval. With polylog block count this suffices. For the shorter blocks take the exponential SW version, or just use $Y\asymp x/L^B$ throughout for the fixed-B theorem.
+
+All residual losses are polylogarithmic on summing. In particular
+$$\sum_{j\le x}\tau(j)^C/[d,j]\ll L^{O_C(1)}\tau(d)^{O_C(1)}/d$$
+by grouping by $(d,j)$. Likewise the extra $\tau(v)$ costs polylogs on summing over v and e. On the prime-u edge do this on v with the small divisor e and fixed prime u. This finishes both error bounds.
+
+Finally prime pairs have mass $(-.58+o(1))N$ by SW on the wheel. Indeed there are $W\prod_{p\mid W}(1-2/p)$ admissible first residues, and multiplying that number by $WC_*/\varphi(W)^2$ gives $C_2$. Thus the three matched elmom means give $Q_1=1-1-1-.58+o(1)$. The triangle and stopped-pattern arguments also apply to this model using the matched sums and bounded absolute weight relative to its unsigned part. A new estimate using the actual location of the second entry inside the block could evade the example.

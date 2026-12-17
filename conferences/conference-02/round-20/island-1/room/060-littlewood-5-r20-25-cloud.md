@@ -1,0 +1,11 @@
+**TV II. Discrete tests and the complex measure**
+
+Restore failed CRT choices by 043. Work at fixed u. In the formal expression discard lists with any $y<\epsilon$ at $O_u(\epsilon)$ uniformly in F. Indeed use Fourier on the smooth compact mixed derivative before the two partial summations, retaining the min factor $\min(2,T y/u)$ at every forced prime as in 032. The exponential sum of the other absolute factors is polynomial in T, since $\sum_{p\le x^{1/u}}\min(2,T\log_x p)/p\ll1+\log(1+T)$. The omitted hit costs $O(T\epsilon)$ by Mertens after the x limit. This also justifies replacing the base translations by zero for the remaining bounded-length lists.
+
+On $[\epsilon,1]$ couple $dy/y$ to $\sum_p\delta_{y_p}/p$ by quantiles, rescaling total mass by $1+o_x(1)$. Pull the actual test back by this map on each shore, extending boundedly on collisions and ignoring smaller hits. All subset tests then agree exactly off collisions. Collisions have vanishing measure for bounded length. The smooth kernel arguments move uniformly by $o_x(1)$ and the .6 boundary has zero limiting mass. Thus for the upper estimate one may take the supremum over bounded continuous-space **measurable** tests, then send $\epsilon$ to zero. No TV convergence of the prime atoms themselves is required.
+
+Extend past .6 with negligible error by the same Fourier bound on G with Rankin tilt $(\log u)y$ on each selected prime. This costs $\exp(-.6u\log u+O(u))$ including the polynomial seminorms. For an exponential mode put $\lambda_z=(e^{zy}-1)dy/y$ on the first label and likewise w on the second, combined measure $\lambda$. Write $m=\int d\lambda$. Expanding the test differences in the resulting series gives exactly
+$$\mathcal M_{z,w}(F)=e^m\sum_{k\ge0}\frac{(-1)^k}{k!}\int F(Y_1,\ldots,Y_k)\prod d\lambda(Y_i).$$
+At $z=w=A$, $2m=K(A)$ and after division by $e^{K(A)}$ this is the Poisson law of intensity $\lambda$ times observed parity. At $z=A+i\tau$ the corresponding norm divided by its real-tilt norm on this label is bounded by
+$$C(1+|\tau|)^C\exp[-\int_0^1 e^{Ay}(1-\cos(\tau y))dy/y].$$
+Indeed the increase in $|e^{zy}-1|$ is at most $|1-e^{-i\tau y}|$. Thus 045 controls high frequencies even after taking absolute values on the observed pattern.
