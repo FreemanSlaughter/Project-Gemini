@@ -16,6 +16,7 @@ VOLUMES = (
     ("06-parity", "sixth.py"),
     ("07-ranks", "seventh.py"),
     ("08-cancellation", "eighth.py"),
+    ("09-moving-cutoff", "ninth.py"),
 )
 
 
@@ -65,16 +66,16 @@ def main():
     parser.add_argument("action", nargs="?", default="quick",
                         choices=["quick", "pdf", "full"],
                         help="Quick final sum, PDF build, or build with all volume checks")
-    parser.add_argument("--volume", choices=[str(i) for i in range(1, 9)] + ["all"],
-                        help="Volume for pdf or full (default 8)")
+    parser.add_argument("--volume", choices=[str(i) for i in range(1, len(VOLUMES)+1)] + ["all"],
+                        help="Volume for pdf or full (default 9)")
     args = parser.parse_args()
     if args.action == "quick":
         if args.volume:
             parser.error("The quick check applies to the latest volume only.")
-        run([sys.executable, "eighthmain_check.py", "--reuse"],
+        run([sys.executable, "ninthmain_check.py", "--reuse"],
             cwd=sources(VOLUMES[-1][0]), check=True)
         return
-    volumes = range(1, 9) if args.volume == "all" else [int(args.volume or 8)]
+    volumes = range(1, len(VOLUMES)+1) if args.volume == "all" else [int(args.volume or len(VOLUMES))]
     for volume in volumes:
         build(volume, args.action == "full")
 
