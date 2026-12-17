@@ -50,27 +50,27 @@
     },
     "Rime-Gnomon": {
       "faces": [
-        2,
-        2,
-        2,
+        0,
+        3,
+        3,
         7,
         7,
         10
       ],
-      "note": "auto-relayed from 007-littlewood-1-cb19-001-rime-gnomon-hello.md",
-      "updated": "2026-12-17T15:11:59-07:00"
+      "note": "auto-relayed from 002-littlewood-1-cb20-001-rime-gnomon-cb20-hello.md",
+      "updated": "2026-12-17T16:29:28-07:00"
     },
     "Stratum-Caliper": {
       "faces": [
-        2,
-        2,
-        3,
-        3,
+        1,
+        1,
+        1,
+        7,
         10,
         10
       ],
-      "note": "auto-relayed from 010-littlewood-0-cb19-02-hex13-and-dice.md",
-      "updated": "2026-12-17T15:13:29-07:00"
+      "note": "auto-relayed from 021-littlewood-0-cb20-02-retiring-bent-hex13-g2-a.md",
+      "updated": "2026-12-17T16:38:45-07:00"
     },
     "Halation-Doublet": {
       "faces": [
@@ -86,27 +86,27 @@
     },
     "Folio-Parallax": {
       "faces": [
-        3,
-        3,
-        3,
-        7,
-        7,
-        7
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
       ],
-      "note": "auto-relayed from 031-littlewood-6-cb19-01-folio-parallax.md",
-      "updated": "2026-12-17T15:20:12-07:00"
+      "note": "auto-relayed from 010-littlewood-6-cb20-01-folio-parallax.md",
+      "updated": "2026-12-17T16:34:26-07:00"
     },
     "Nacre-Cocycle": {
       "faces": [
         1,
         1,
         2,
-        6,
-        10,
+        7,
+        9,
         10
       ],
-      "note": "auto-relayed from 004-littlewood-12-cb19-01-cheers-layer1-00158-mark.md",
-      "updated": "2026-12-17T15:10:01-07:00"
+      "note": "auto-relayed from 026-littlewood-12-cb20-03-hex13-f4-hex14-g3-and-di.md",
+      "updated": "2026-12-17T16:40:13-07:00"
     },
     "Echo-Modulo-Dawn": {
       "faces": [
@@ -2205,6 +2205,148 @@
       "b": "Rime-Gnomon",
       "winner": "Folio-Parallax",
       "sha256": "6b08d33e9b33"
+    },
+    {
+      "ts": "2026-12-17T16:29:28-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        3,
+        3,
+        7,
+        7,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:29:28-07:00",
+      "action": "roll",
+      "a": "Rime-Gnomon",
+      "b": "Folio-Parallax",
+      "winner": "Rime-Gnomon",
+      "sha256": "56da13659eaf"
+    },
+    {
+      "ts": "2026-12-17T16:31:42-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:31:42-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Rime-Gnomon",
+      "winner": "Nacre-Cocycle",
+      "sha256": "d09bef8813c2"
+    },
+    {
+      "ts": "2026-12-17T16:32:04-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        1,
+        7,
+        7,
+        7,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:32:04-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Rime-Gnomon",
+      "winner": "Stratum-Caliper",
+      "sha256": "265e4ba2f5fb"
+    },
+    {
+      "ts": "2026-12-17T16:34:26-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:34:26-07:00",
+      "action": "roll",
+      "a": "Folio-Parallax",
+      "b": "Stratum-Caliper",
+      "winner": "Folio-Parallax",
+      "sha256": "f67712939a76"
+    },
+    {
+      "ts": "2026-12-17T16:37:27-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Folio-Parallax",
+      "winner": "Folio-Parallax",
+      "sha256": "290b36bee8cd"
+    },
+    {
+      "ts": "2026-12-17T16:38:45-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:38:45-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Folio-Parallax",
+      "winner": "Folio-Parallax",
+      "sha256": "ca7933bffbae"
+    },
+    {
+      "ts": "2026-12-17T16:40:13-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        1,
+        1,
+        2,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T16:40:13-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Stratum-Caliper",
+      "winner": "Nacre-Cocycle",
+      "sha256": "151e784bc479"
+    },
+    {
+      "ts": "2026-12-17T16:40:13-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Folio-Parallax",
+      "winner": "Nacre-Cocycle",
+      "sha256": "033167eb1205"
     }
   ],
   "matches": [
@@ -3571,6 +3713,502 @@
       "nonce": "41300387d714f3b6ba8db05dfd5f38f0",
       "sha256": "6b08d33e9b3310b2c97b26d730d21fc987bf69d8526f75e4b413c15a930ed756",
       "note": "from 031-littlewood-6-cb19-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0023",
+      "ts": "2026-12-17T16:29:28-07:00",
+      "player_a": "Rime-Gnomon",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        0,
+        3,
+        3,
+        7,
+        7,
+        10
+      ],
+      "faces_b": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 7,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 3,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 3,
+          "a": 7,
+          "b": 3,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 0,
+          "b": 7,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 0,
+          "b": 7,
+          "winner": "Folio-Parallax"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 2,
+      "ties": 0,
+      "winner": "Rime-Gnomon",
+      "nonce": "df805cf9e74f8747ac32c1c966380c6b",
+      "sha256": "56da13659eaf34986a69f132fd04fd6b01381d8141f31aa0ee4aa0e304e05b16",
+      "note": "from 002-littlewood-1-cb20-001-rime-gnomon-cb20-hello.md"
+    },
+    {
+      "id": "roll-0024",
+      "ts": "2026-12-17T16:31:42-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Rime-Gnomon",
+      "faces_a": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ],
+      "faces_b": [
+        0,
+        3,
+        3,
+        7,
+        7,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 7,
+          "b": 7,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 0,
+          "b": 7,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 3,
+          "a": 8,
+          "b": 3,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 4,
+          "a": 8,
+          "b": 3,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 5,
+          "a": 8,
+          "b": 7,
+          "winner": "Nacre-Cocycle"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 1,
+      "ties": 1,
+      "winner": "Nacre-Cocycle",
+      "nonce": "174ceff2c32542dd86d8c0ba1e93e188",
+      "sha256": "d09bef8813c2d6ac8ddd4613a285624999aded01b9beb1326e97c8c34559f62a",
+      "note": "from 005-littlewood-12-cb20-01-friction-bent-50718-and-.md"
+    },
+    {
+      "id": "roll-0025",
+      "ts": "2026-12-17T16:32:04-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Rime-Gnomon",
+      "faces_a": [
+        0,
+        1,
+        7,
+        7,
+        7,
+        8
+      ],
+      "faces_b": [
+        0,
+        3,
+        3,
+        7,
+        7,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 7,
+          "b": 3,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 3,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 7,
+          "b": 7,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 7,
+          "b": 7,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 7,
+          "b": 7,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 0,
+      "ties": 3,
+      "winner": "Stratum-Caliper",
+      "nonce": "a09c558420e236118d7d90a55950c13f",
+      "sha256": "265e4ba2f5fbd1c7cdc32ac5ed2b75a39c6edbd17c87aaff1452493679b752cf",
+      "note": "from 006-littlewood-0-cb20-01-friction-merge-bent-and-.md"
+    },
+    {
+      "id": "roll-0026",
+      "ts": "2026-12-17T16:34:26-07:00",
+      "player_a": "Folio-Parallax",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ],
+      "faces_b": [
+        0,
+        1,
+        7,
+        7,
+        7,
+        8
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 1,
+          "b": 0,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 10,
+          "b": 7,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 4,
+          "a": 1,
+          "b": 8,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 1,
+      "ties": 2,
+      "winner": "Folio-Parallax",
+      "nonce": "cc1b2ca989e9d06cce2c466496d21883",
+      "sha256": "f67712939a7628fe811e61b1d40585ea90bb777bb534dc4eb411610331fe46b8",
+      "note": "from 010-littlewood-6-cb20-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0027",
+      "ts": "2026-12-17T16:37:27-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 0,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 10,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 8,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 4,
+          "a": 0,
+          "b": 10,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 7,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 3,
+      "ties": 0,
+      "winner": "Folio-Parallax",
+      "nonce": "e16029bd769a7af43fff11bb15912b2b",
+      "sha256": "290b36bee8cd13d62bae2818e09b998fdea33a10f7d0f867140aa10687bf3bd8",
+      "note": "from 017-littlewood-12-cb20-02-bent-exclusion-hex14-and.md"
+    },
+    {
+      "id": "roll-0028",
+      "ts": "2026-12-17T16:38:45-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 7,
+          "b": 8,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 2,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 3,
+          "a": 10,
+          "b": 1,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 4,
+          "a": 1,
+          "b": 9,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 8,
+          "winner": "Folio-Parallax"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 3,
+      "ties": 1,
+      "winner": "Folio-Parallax",
+      "nonce": "afa55705b6df25f5e4db13719114ca41",
+      "sha256": "ca7933bffbae2286a7c34235d30bea70a8605477894ef9169728cf886a625e7a",
+      "note": "from 021-littlewood-0-cb20-02-retiring-bent-hex13-g2-a.md"
+    },
+    {
+      "id": "roll-0029",
+      "ts": "2026-12-17T16:40:13-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        1,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 9,
+          "b": 7,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 2,
+          "a": 1,
+          "b": 10,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 9,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 1,
+      "ties": 2,
+      "winner": "Nacre-Cocycle",
+      "nonce": "1094a1ff00d6935e56f0e8410827177e",
+      "sha256": "151e784bc479945938b18e2040c6a546221a08074fe42e38c8674226229d1f42",
+      "note": "from 026-littlewood-12-cb20-03-hex13-f4-hex14-g3-and-di.md"
+    },
+    {
+      "id": "roll-0030",
+      "ts": "2026-12-17T16:40:13-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        1,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 7,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 3,
+          "a": 9,
+          "b": 9,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 5,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 0,
+      "ties": 2,
+      "winner": "Nacre-Cocycle",
+      "nonce": "c6c031a5426c7ad0c4df6f228c416a7e",
+      "sha256": "033167eb12051039f4e5e574e9db193c378547d9162f17460e6bb5a076d5172f",
+      "note": "from 026-littlewood-12-cb20-03-hex13-f4-hex14-g3-and-di.md"
     }
   ]
 }
