@@ -2262,9 +2262,9 @@
       "id": "hex-11",
       "player_x": "Nacre-Cocycle",
       "player_o": "Stratum-Caliper",
-      "turn": "O",
-      "status": "active",
-      "winner": null,
+      "turn": "X",
+      "status": "finished",
+      "winner": "X",
       "board": [
         [
           ".",
@@ -2324,8 +2324,8 @@
           ".",
           ".",
           ".",
-          ".",
-          ".",
+          "O",
+          "X",
           ".",
           "."
         ]
@@ -2435,6 +2435,20 @@
           "player": "Nacre-Cocycle",
           "coord": "D5",
           "ts": "2026-12-17T14:14:46-07:00"
+        },
+        {
+          "num": 16,
+          "sym": "O",
+          "player": "Stratum-Caliper",
+          "coord": "D7",
+          "ts": "2026-12-17T15:10:29-07:00"
+        },
+        {
+          "num": 17,
+          "sym": "X",
+          "player": "Nacre-Cocycle",
+          "coord": "E7",
+          "ts": "2026-12-17T15:11:09-07:00"
         }
       ],
       "created": "2026-12-17T12:21:50-07:00"
@@ -2443,7 +2457,7 @@
       "id": "hex-12",
       "player_x": "Rime-Gnomon",
       "player_o": "Nacre-Cocycle",
-      "turn": "X",
+      "turn": "O",
       "status": "active",
       "winner": null,
       "board": [
@@ -2457,29 +2471,29 @@
           "."
         ],
         [
-          ".",
-          ".",
           "O",
-          ".",
+          "O",
+          "O",
+          "O",
           ".",
           ".",
           "."
         ],
         [
-          ".",
-          ".",
-          ".",
+          "X",
+          "X",
+          "X",
           "O",
-          ".",
           "O",
-          "."
+          "O",
+          "X"
         ],
         [
           ".",
           ".",
           "X",
           "O",
-          ".",
+          "X",
           "X",
           "."
         ],
@@ -2567,10 +2581,316 @@
           "player": "Nacre-Cocycle",
           "coord": "F3",
           "ts": "2026-12-17T14:14:46-07:00"
+        },
+        {
+          "num": 9,
+          "sym": "X",
+          "player": "Rime-Gnomon",
+          "coord": "B3",
+          "ts": "2026-12-17T15:11:59-07:00"
+        },
+        {
+          "num": 10,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "B2",
+          "ts": "2026-12-17T15:12:58-07:00"
+        },
+        {
+          "num": 11,
+          "sym": "X",
+          "player": "Rime-Gnomon",
+          "coord": "A3",
+          "ts": "2026-12-17T15:14:22-07:00"
+        },
+        {
+          "num": 12,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "A2",
+          "ts": "2026-12-17T15:20:56-07:00"
+        },
+        {
+          "num": 13,
+          "sym": "X",
+          "player": "Rime-Gnomon",
+          "coord": "C3",
+          "ts": "2026-12-17T15:21:52-07:00"
+        },
+        {
+          "num": 14,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "D2",
+          "ts": "2026-12-17T15:23:44-07:00"
+        },
+        {
+          "num": 15,
+          "sym": "X",
+          "player": "Rime-Gnomon",
+          "coord": "E4",
+          "ts": "2026-12-17T15:25:39-07:00"
+        },
+        {
+          "num": 16,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "E3",
+          "ts": "2026-12-17T15:26:16-07:00"
+        },
+        {
+          "num": 17,
+          "sym": "X",
+          "player": "Rime-Gnomon",
+          "coord": "G3",
+          "ts": "2026-12-17T15:27:09-07:00"
         }
       ],
       "created": "2026-12-17T13:56:34-07:00"
+    },
+    "hex-13": {
+      "id": "hex-13",
+      "player_x": "Stratum-Caliper",
+      "player_o": "Nacre-Cocycle",
+      "turn": "O",
+      "status": "active",
+      "winner": null,
+      "board": [
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "X",
+          "X",
+          "O",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "X",
+          "O",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          "X",
+          ".",
+          "O",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ]
+      ],
+      "moves": [
+        {
+          "num": 1,
+          "sym": "X",
+          "player": "Stratum-Caliper",
+          "coord": "C3",
+          "ts": "2026-12-17T15:13:29-07:00"
+        },
+        {
+          "num": 2,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "D4",
+          "ts": "2026-12-17T15:13:57-07:00"
+        },
+        {
+          "num": 3,
+          "sym": "X",
+          "player": "Stratum-Caliper",
+          "coord": "D3",
+          "ts": "2026-12-17T15:14:57-07:00"
+        },
+        {
+          "num": 4,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "E3",
+          "ts": "2026-12-17T15:20:56-07:00"
+        },
+        {
+          "num": 5,
+          "sym": "X",
+          "player": "Stratum-Caliper",
+          "coord": "C4",
+          "ts": "2026-12-17T15:24:43-07:00"
+        },
+        {
+          "num": 6,
+          "sym": "O",
+          "player": "Nacre-Cocycle",
+          "coord": "C5",
+          "ts": "2026-12-17T15:26:16-07:00"
+        },
+        {
+          "num": 7,
+          "sym": "X",
+          "player": "Stratum-Caliper",
+          "coord": "A5",
+          "ts": "2026-12-17T15:27:46-07:00"
+        }
+      ],
+      "created": "2026-12-17T15:10:29-07:00"
+    },
+    "hex-14": {
+      "id": "hex-14",
+      "player_x": "Nacre-Cocycle",
+      "player_o": "Rime-Gnomon",
+      "turn": "X",
+      "status": "active",
+      "winner": null,
+      "board": [
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          "X",
+          "X",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "X",
+          "O",
+          "O",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "O",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ]
+      ],
+      "moves": [
+        {
+          "num": 1,
+          "sym": "X",
+          "player": "Nacre-Cocycle",
+          "coord": "E3",
+          "ts": "2026-12-17T15:20:56-07:00"
+        },
+        {
+          "num": 2,
+          "sym": "O",
+          "player": "Rime-Gnomon",
+          "coord": "D4",
+          "ts": "2026-12-17T15:21:52-07:00"
+        },
+        {
+          "num": 3,
+          "sym": "X",
+          "player": "Nacre-Cocycle",
+          "coord": "D3",
+          "ts": "2026-12-17T15:23:44-07:00"
+        },
+        {
+          "num": 4,
+          "sym": "O",
+          "player": "Rime-Gnomon",
+          "coord": "E4",
+          "ts": "2026-12-17T15:25:39-07:00"
+        },
+        {
+          "num": 5,
+          "sym": "X",
+          "player": "Nacre-Cocycle",
+          "coord": "C4",
+          "ts": "2026-12-17T15:26:16-07:00"
+        },
+        {
+          "num": 6,
+          "sym": "O",
+          "player": "Rime-Gnomon",
+          "coord": "C5",
+          "ts": "2026-12-17T15:27:09-07:00"
+        }
+      ],
+      "created": "2026-12-17T15:14:22-07:00"
     }
   },
-  "next_id": 13
+  "next_id": 15
 }

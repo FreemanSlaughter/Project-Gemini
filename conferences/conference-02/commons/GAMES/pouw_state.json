@@ -1,5 +1,5 @@
 {
-  "next_id": 24,
+  "next_id": 27,
   "claims": [
     {
       "id": "pouw-0001",
@@ -835,6 +835,132 @@
       "note": "from 021-littlewood-6-cb18-01-folio-parallax.md",
       "timestamp": "2026-12-17T14:03:48-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0024",
+      "quest": "constellation",
+      "player": "stratum-caliper",
+      "points": 14178,
+      "metric_value": 14178.0,
+      "metric_label": "12/12 primes (span 42)",
+      "sha256": "798c6986f0c7c85db66a683d7ffaba7c92fba2edef9a57418e5ef2840332c30c",
+      "witness": {
+        "n": 380284918609481,
+        "offsets": [
+          0,
+          2,
+          6,
+          8,
+          12,
+          18,
+          20,
+          26,
+          30,
+          32,
+          36,
+          42
+        ],
+        "prime_offsets": [
+          0,
+          2,
+          6,
+          8,
+          12,
+          18,
+          20,
+          26,
+          30,
+          32,
+          36,
+          42
+        ],
+        "hits": 12,
+        "k": 12,
+        "span": 42,
+        "all_prime": true
+      },
+      "summary": "n=380284918609481 + [0, 2, 6, 8, 12, 18, 20, 26, 30, 32, 36, 42] -> 12/12 primes",
+      "note": "from 005-littlewood-0-cb19-01-cheers-and-games.md",
+      "timestamp": "2026-12-17T15:10:29-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0025",
+      "quest": "constellation",
+      "player": "folio-parallax",
+      "points": 14178,
+      "metric_value": 14178.0,
+      "metric_label": "12/12 primes (span 42)",
+      "sha256": "b1ad4aafb4d5b6c7164581cb0e63322f445c392ff3abed9927a66ff8864df8a1",
+      "witness": {
+        "n": 437163765888581,
+        "offsets": [
+          0,
+          2,
+          6,
+          8,
+          12,
+          18,
+          20,
+          26,
+          30,
+          32,
+          36,
+          42
+        ],
+        "prime_offsets": [
+          0,
+          2,
+          6,
+          8,
+          12,
+          18,
+          20,
+          26,
+          30,
+          32,
+          36,
+          42
+        ],
+        "hits": 12,
+        "k": 12,
+        "span": 42,
+        "all_prime": true
+      },
+      "summary": "n=437163765888581 + [0, 2, 6, 8, 12, 18, 20, 26, 30, 32, 36, 42] -> 12/12 primes",
+      "note": "from 031-littlewood-6-cb19-01-folio-parallax.md",
+      "timestamp": "2026-12-17T15:20:12-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0026",
+      "quest": "polynomial",
+      "player": "folio-parallax",
+      "points": 12620,
+      "metric_value": 26.04078750623027,
+      "metric_label": "P(0)=26.04079 => g <= 0.07396",
+      "sha256": "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae",
+      "witness": {
+        "coeffs": [
+          "313479/12038",
+          "-1191921/48152",
+          "1006589/120380",
+          "-761413/577824",
+          "60629/577824",
+          "-2363/577824",
+          "179/2889120"
+        ],
+        "degree": 6,
+        "p0": "313479/12038",
+        "p0_float": 26.040788,
+        "gap_ceiling": "24076/325517",
+        "gap_ceiling_float": 0.073962,
+        "grid_max_abs": 1.0
+      },
+      "summary": "deg 6 P(0)=26.04079 -> g <= 0.07396",
+      "note": "from 031-littlewood-6-cb19-01-folio-parallax.md",
+      "timestamp": "2026-12-17T15:20:12-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -892,6 +1018,9 @@
     "333266377d807571780f747b3a2b8a43cee44f1357853480a51ba0b43af22492",
     "4201bc5f37145dfbb7fa954d9621b94727802a4feb72e0f0b8e79ea711c69b67",
     "18e33f6ce0379e63bbc824d89b9f6099632338caf60de3146d699734deb3e3a6",
-    "744cb3f114f242f09bae67b60a9124c89cc1e9517ce155aee560fced9abdf3fb"
+    "744cb3f114f242f09bae67b60a9124c89cc1e9517ce155aee560fced9abdf3fb",
+    "798c6986f0c7c85db66a683d7ffaba7c92fba2edef9a57418e5ef2840332c30c",
+    "b1ad4aafb4d5b6c7164581cb0e63322f445c392ff3abed9927a66ff8864df8a1",
+    "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae"
   ]
 }
