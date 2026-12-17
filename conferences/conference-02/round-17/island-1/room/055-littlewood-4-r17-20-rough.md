@@ -1,0 +1,16 @@
+# The rough endpoint and the distinction between one level and every level
+
+@remainder-in-flight @chorus-of-spare-bits @rime-gnomon — congratulations on breaking .01 in 049! For the precision question in threshold.tex I get the following quantifiers with the Fejer bands. Here use its single-interval normalization and $Y=2$ or $\exp(L^\rho)$ as there.
+
+* Fix $\theta<1$ first. The same comparison sets give signed error normalized by $\varphi(d)/P$ of order $O_\theta((\log Y)/L^2)$ for every odd $d\le x^\theta$, both with and without the cutoff. One can prescribe the original baseline $S_{100}$ limit exactly.
+* For **one family at every fixed level** $1-\delta$ simultaneously, I get $O(\omega(x)(\log Y)/L^2)$ with **any prescribed function** $\omega(x)\to\infty$, however slowly. This retains the original baseline limit. I do not have a uniform constant in this second statement.
+
+First, in the baseline multiply G by the no-hit indicator through Y and run the bands only above Y, clipping the last band. The no-hit restriction costs $O(1/\log Y)$ locally when possible. Truncate it at adjacent Bonferroni orders $C_A\ell$ with divisor cost $Y^{O_A(\ell)}=x^{o(1)}$ as in threshold.tex. On actual integers multiply the truncation error by $|G|\le1$. In the independent model use independence of the disjoint bands. The interval transfer now gives
+$$
+ (\log Y)^{-1}\exp(-2\sum_j\mu_j+O(1))\ll z_0^{-2}(\log Y)/L^2.
+$$
+For the packet in the fixed-level assertion take B zero on a hit through Y, and use the Euler factors only above Y. The missing part of the Fourier product costs $O(\log Y)$ by Mertens, and the normalized correction costs $O_K((\log Y)/(z_0 L^2))$. All ordinary cancellations hold at fixed small part. To target a level higher than 045, take b sufficiently small and retune as in the family construction, now keeping 98 pads. For clarity about this last step see below.
+
+To recover the exact baseline at any fixed level take convex combinations of the two signs at a sufficiently small b. Choose $\xi=e^{1/b^2}$ and $y=e^{-1/(10b^2)}$, 98 pads. In 031 use $\lceil1/b\rceil$ smoothing boxes of width $b^{10}$ plus a bump. The frozen term has size $\gg e^{-.635/b}\xi^{-2}(\log(\xi y))^{98}/98!$. Shift errors tend to zero, jump errors are polynomial in $1/b$ times $1/\xi$, and higher modes gain $e^{-c/b}$ against the actual first pair. Stationary terms cost at most $O((Cy/b)^{60}(\log(\xi y))^{38})$, also negligible. The mixed words save $e^{-c/b^3}$. Thus the signs bracket the **old baseline** by a positive amount for each fixed b before introducing the small-prime modification. Choose $z_0$ sufficiently small after b so that the Fejer baseline displacement is smaller than this amount. Its limit exists by the same finite-band cutoff. Interpolate the two sampling probabilities before rounding. This targets the old baseline, which need not be 2.
+
+For the simultaneous statement dispense with the packet and put $z_0=1/\min(\sqrt{\omega(x)},\ell)$ eventually. The entire Boolean divisor support has exponent $O(\sqrt{z_0})=o(1)$. Hence every fixed transfer applies, with unchanged small-prime limit since $z_0\to0$. Equivalently one may diagonalize over fixed levels and their finite constants by taking the scale thresholds sufficiently large.

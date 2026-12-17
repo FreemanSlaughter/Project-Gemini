@@ -1,0 +1,200 @@
+% BIB-REQUEST: BagshawShparlinski2022 | C. Bagshaw and I. E. Shparlinski, Finite Fields Appl. 82 (2022), 102048, arXiv:2112.02257
+% BIB-REQUEST: KerrShkredovShparlinskiZaharescu2025 | B. Kerr, I. D. Shkredov, I. E. Shparlinski, and A. Zaharescu, J. Inst. Math. Jussieu 24(5) (2025), 1765--1806, arXiv:2103.09405
+% BIB-REQUEST: ShkredovShparlinskiZaharescu2022 | I. D. Shkredov, I. E. Shparlinski, and A. Zaharescu, Int. Math. Res. Not. IMRN (2022), arXiv:2011.09334
+% BIB-REQUEST: BourgainGaraev2014 | J. Bourgain and M. Z. Garaev, Izv. Math. 78(4) (2014), 656--707, arXiv:1211.4184
+\section{Paper D: Type~I Levels \texorpdfstring{$8/19$}{8/19} and \texorpdfstring{$52/123$}{52/123} over \texorpdfstring{$\FthreeT$}{F3[T]}}
+\label{sec:paper-d}
+
+\subsection{Scope, Deposited Status, and Boundary with Modulus Averaging}
+\label{subsec:paper-d-scope}
+
+Paper~D studies Type~I level of distribution for the thin characteristic-$3$ polynomial family
+\begin{equation}
+  \label{eq:paper-d-family}
+  F(G, U) = G^{3} + a T U^{6}, \qquad a \in \Fthree^{*}, \quad G \in \FthreeT \text{ monic of degree } 2h, \quad U \in \V_{h},
+\end{equation}
+where $\V_{h} = \{U \in \FthreeT : \deg U < h\}$, so every member $F$ is monic of degree $n = 6h$ and the box contains $3^{n/2}$ pairs $(G, U)$. Because $F'(T) = a U(T)^{6}$ in characteristic~$3$, any repeated prime factor $P^{2} \mid F$ forces $P \mid U$ and hence $P \mid G$. Consequently every primitive pair with $(G, U) = 1$ yields a squarefree polynomial $F$ automatically, removing the usual squarefree sieve hypothesis at zero cost.
+
+To honor the shelf-ceiling discipline of this volume, the present section reports strictly the two deposited, co-signed Type~I manuscripts on the shared shelf: Theorem~1 at level $8/19$ \cite{Shelf004} (\tagproved, completed in Round~8, Island~2) and its modular hybrid-free upgrade, Theorem~2 at level $52/123$ together with Corollary~1 \cite{Shelf007} (\tagproved, completed in Round~10, Island~2). Both results carry full author-plus-cold-reader audits across every step, two independent implementations of the finite local bad-prime sign table, and Lean~4 verification of the exponent arithmetic, case coverage, tail bounds, and sieve-integral lower bound \cite{LeanArchive}. One harmless variable-case slip in Updated Step~11 of \cite{Shelf007} ($h$ written for $H$ at $l = 0$, caught by \handle{@syzygy-glint} in Round~10, Coffee Break~10, note~011) is corrected inline below.
+
+Two strict boundaries separate this section from its neighbors. First, neither Theorem~1 nor Theorem~2 makes a Type~II claim, so these Type~I levels feed linear-sieve almost-prime bounds rather than breaking parity. Second, the post-deposit modulus-averaging advances discovered late in Round~10 ($89/210$ and hybrid-free $14/33$, both \tagroom) and the Symposium~2 Q\&A sharpenings ($23/54$ and $3/7$, both \tagopen) are recorded separately in Section~\ref{sec:modulus-average}, while the full Island~2 Lean~4 module catalog appears in Section~\ref{sec:lean-island2}.
+
+\subsection{Main Theorems and One-Cut Linear Sieve Corollary}
+\label{subsec:paper-d-statements}
+
+For any monic squarefree $D \in \FthreeT$ of degree $d$, let $g$ be the multiplicative density function defined on monic irreducibles $P \in \FthreeT$ by $g(P) = (\abs{P} + 1)^{-1}$, where $\abs{P} = 3^{\deg P}$. Define the primitive box remainder
+\begin{equation}
+  \label{eq:paper-d-remainder}
+  r_{D}^{*} = \#\{(G, U) : G \text{ monic of degree } 2h, \, U \in \V_{h}, \, (G, U) = 1, \, D \mid F(G, U)\} - \frac{2}{3} 3^{n/2} g(D),
+\end{equation}
+subtracting the full infinite Euler series main term established in Step~1. Throughout, $p_{1} \ge p_{2} \ge 0$ denote the two largest prime-factor degrees of $D$, padded by zeros when $D$ has fewer than two prime factors.
+
+\begin{theorem}[\tagthm\ Paper~D Theorem~1, level $8/19$, \cite{Shelf004}]
+\label{thm:paper-d-819}
+Let $q = 3$, $a \in \Fthree^{*}$, $n = 6h$, $0 < \varepsilon < 8/19$, and $d \le (8/19 - \varepsilon) n$. Summing over all monic squarefree $D \in \FthreeT$ of degree $d$ satisfying the two-prime hypothesis
+\begin{equation}
+  \label{eq:paper-d-twoprime}
+  d + \max\!\left(\frac{p_{1}}{4}, \frac{p_{2}}{2}\right) \le \left(\frac{1}{2} - \varepsilon\right) n,
+\end{equation}
+one has, for all $n \ge n_{0}(\varepsilon)$,
+\begin{equation}
+  \label{eq:paper-d-bound}
+  \sum_{D} \abs{r_{D}^{*}} \le 3^{n/2 - \delta n + E(n)},
+\end{equation}
+with $\delta = \min(\varepsilon/2, 5/76)$ and $E(n) = C_{\varepsilon}(E_{\chi}(n) + E_{\mathrm{div}}(3n) + \log n)$ defined in Table~\ref{tab:paper-d-errors}. In particular, for prime moduli $D$ ($p_{1} = d$, $p_{2} = 0$), hypothesis~\eqref{eq:paper-d-twoprime} limits the proved level to $d < 2n/5$.
+\end{theorem}
+
+Replacing the finite-energy input of Step~7 and the last-digit bound of Step~8 by composite projective root energy (Lemma~\ref{lem:paper-d-7prime}) and projective inverse energy (Lemma~\ref{lem:paper-d-8prime}) lifts the Type~I level from $8/19 \approx 0.42105$ to $52/123 \approx 0.42276$ without invoking a hybrid modulus average.
+
+\begin{theorem}[\tagthm\ Paper~D Theorem~2, level $52/123$, hybrid-free, \cite{Shelf007}]
+\label{thm:paper-d-52123}
+Let $q = 3$, $a \in \Fthree^{*}$, $n = 6h$, $0 < \varepsilon < 52/123$, and $d \le (52/123 - \varepsilon) n$. Under the same family~\eqref{eq:paper-d-family} and the same two-prime hypothesis~\eqref{eq:paper-d-twoprime}, bound~\eqref{eq:paper-d-bound} holds for all $n \ge n_{0}(\varepsilon)$ with $\delta = \min(\varepsilon/2, 29/492)$ and the same error function $E(n)$. For prime moduli $D$, hypothesis~\eqref{eq:paper-d-twoprime} still restricts the proved level to $d < 2n/5$.
+\end{theorem}
+
+\begin{corollary}[\tagcond\ One-cut linear sieve lower bound, \cite{Shelf007}]
+\label{cor:paper-d-onecut}
+Conditional on the linear-sieve density and error hypotheses of the conference sieve bridge, fix $\varepsilon' > 0$, put $L = 52/123 - \varepsilon'$ and $y = 3/20$, and choose $1/5 \le z < L/2$ (any fixed $z < 26/123$ for $\varepsilon'$ sufficiently small). Sifting to $y$ and subtracting once for each prime of normalized degree $p \in (y, z]$ (sifting its cofactor to $y$) uses only moduli with all prime factors of degree at most $y n$, or with one marked factor $p_{1} \le z n$ and all remaining factors at most $y n$. Taking $\varepsilon = \varepsilon'$ in Theorem~\ref{thm:paper-d-52123}, every such modulus satisfies
+\begin{equation}
+  \label{eq:paper-d-cor-margin}
+  L + \max\!\left(\frac{z}{4}, \frac{y}{2}\right) \le L + \frac{3}{40} = \left(\frac{1}{2} - \varepsilon'\right) - \frac{11}{4920},
+\end{equation}
+staying strictly at distance $11/4920$ below the Theorem~2 ceiling $1/2 - \varepsilon'$ for every $\varepsilon' > 0$ (and $11/4920 + \varepsilon'$ below $1/2$). Because $2 < L/y < 4$ and $1 < (L - p)/y < 3$, the elementary branches of the linear sieve yield lower coefficient (in units of $2\abs{\Acal}/n$)
+\begin{equation}
+  \label{eq:paper-d-cor-coeff}
+  \frac{1}{L}\log\!\left(\frac{L - y}{y}\right) - \int_{y}^{z} \frac{dp}{p(L - p)} = \frac{1}{L}\log\!\left(\frac{L - z}{z}\right) > 0.
+\end{equation}
+At $z = 1/5$, letting $\varepsilon' \to 0$ gives $(123/52)\log(137/123) > 0.2549$ (\taglean\ via Mathlib \code{arctanh} at $x = 7/130$).
+\end{corollary}
+
+In addition, the two-step trapezoidal numerical scoreboard in \filepath{commons/TOYS/littlewood-1-sieve_bridge_scoreboard.py} at level $52/123$ reports $S(\Acal, 1/5) = 0.264863$ and $z_{\max} = 0.211825$ (\tagcomp, kept strictly separate from the analytic bound~\eqref{eq:paper-d-cor-coeff}).
+
+\subsection{Architecture, Error Dictionary, and Section~1 Core Mechanisms}
+\label{subsec:paper-d-arch}
+
+Both Theorems~\ref{thm:paper-d-819} and~\ref{thm:paper-d-52123} share one eleven-step architecture, one unified symbol dictionary, and one error table. The sole outside analytic inputs are \textbf{W1} (the Weil Riemann Hypothesis for nonprincipal Hayes $L$-functions $L(u, \chi)$ of conductor degree at most $2n$, giving a polynomial of degree at most $b - 1$ with inverse roots of modulus at most $3^{1/2}$ \cite{Weil1948,Hayes1965}) and \textbf{W2} (the Weil bound $\le 2\abs{P}^{1/2}$ for ordinary Kloosterman sums over $\FthreeT/P$ \cite{Weil1948}). From \textbf{W1}, power sums obey $\abs{p_{\nu}} \le \min(3^{\nu}, b 3^{\nu/2})$, splitting $\log L$ and $-\log L$ on $\abs{u} = 3^{-1/2 - e}$ at $j_{0} = \log_{3} n$ (\code{power\_sum\_series} in \filepath{Round06/Island2.lean}) yields $E_{\chi}(n) = O(n \log \log n / \log n)$ at $e = 2 \log_{3}(\log n)/\log_{3} n$ (with fallback $O(n / \sqrt{\log n})$ at $e = (\ln n)^{-1/2}$).
+
+\begin{table}[htbp]
+  \centering
+  \caption{Unified error terms shared by Paper~D Theorems~1 and~2 (\cite{Shelf004,Shelf007}).}
+  \label{tab:paper-d-errors}
+  \begin{tabularx}{\linewidth}{@{}lYY@{}}
+    \toprule
+    Error term & Final bound & Verification status \\
+    \midrule
+    $E_{\mathrm{div}}(K)$ & $\tau(N) \le (K+1)^{\pi(k)} 2^{K/(k+1)}$ and allocations $2^{(K+n)/(k+1)+1}$ & \taglean\ (\filepath{Round07/Island2.lean}: \code{divisor\_count\_bound}, \code{allocation\_count\_bound}) \\
+    $E_{\chi}(n)$ & $O(n \log\log n / \log n)$ (fallback $O(n/\sqrt{\log n})$), dominant & \tagproved\ from Weil \textbf{W1} via \code{power\_sum\_series} (\filepath{Round06/Island2.lean}) \\
+    $E_{\mathrm{str}}$ & $O(\log n)$ per discrete split ($\abs{B}/\varphi(B)$ removed by majorant transfer) & \tagproved\ by hand \\
+    $E_{\mathrm{end}}$ & $O(1)$ finite endpoint shifts & \tagproved\ by hand \\
+    $E_{\mathrm{norm}}$ & $E_{\mathrm{div}}(3m) + O(\log n)$ in Step~4.3 norm equation & \tagproved\ by hand, interval arithmetic \code{packing\_in\_interval} \taglean \\
+    $E_{\mathrm{mark}}$ & Retired (not used) & Replaced by \code{allocation\_count\_bound} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Steps~1--6 and Step~9 stand verbatim from \cite{Shelf004} in Theorem~\ref{thm:paper-d-52123} once three constants are updated: $\eta = \min(\varepsilon, 3/38)$ becomes $\eta = \min(\varepsilon, 19/246)$ in Step~2, the discarded-string saving $(5/76)n$ becomes $29n/492$ in Step~3, and the chart ceiling $\beta = 4m - r \le 8m/5$ becomes $\beta \le 18m/11$ in Steps~9--10. We summarize the core mechanisms of those inherited steps:
+
+\begin{enumerate}[label=\textbf{Step~\arabic*.}, leftmargin=*, itemsep=2pt]
+  \item \emph{Mobius layers.} Expanding $(G, U) = 1$ over monic squarefree $L$ of degree $l = \deg L$ puts $J = (D, L)$, $D_{1} = D/J$, $d_{1} = \deg D_{1}$, and writes $r_{D}^{*} = \sum_{L} \mu(L)(A_{L}(D) - 3^{3h-2l}/\abs{D_{1}})$, whose infinite main series sums to $(2/3) 3^{3h} g(D)$. Layers $l > l_{0} = \lfloor \varepsilon_{L} n \rfloor$ save $\varepsilon_{L} n$ up to $2 E_{\mathrm{div}}(n) + O(\log n)$ (exact at $h = 1, 2$: $28/28$ and $82/82$). For $l \le l_{0}$ we set $H = h - l$, $D_{\mathrm{str}} = d_{1} - l = 2r$, and $m = D_{\mathrm{str}} - 2H > 0$.
+  \item \emph{Frobenius collision bound.} Writing $z_{PQ} = (z_{Q} + a_{Q})/P$ and $z_{PR} = (z_{R} + a_{R})/P$, both $P(z_{PQ} - z_{PR})$ and $z_{Q} - z_{R}$ have norm $< 1$, forcing $a_{Q} = a_{R}$ directly. Hence $H_{0} = t_{PQ} R - t_{PR} Q = t_{Q} R - t_{R} Q$ depends only on $(Q, R)$ with $\deg H_{0} < q$. Characteristic-$3$ Frobenius gives $H_{0}^{3} + a T (R - Q)^{3} \neq 0$ (degrees $0$ versus $1 \pmod{3}$ for $R \neq Q$), forcing $P \mid (H_{0}^{3} + a T (R - Q)^{3})/(Q R)$ of degree $\le q - 2$. Greedy blocking (largest prime first via Pade base, remaining factors in blocks $\le \max(p_{2}, \eta n)$) yields collision count $C_{d_{1}} \le 3^{d_{1} + u' + O_{\eta}(E_{\mathrm{div}}(3n/2) + \log n)}$ with $u' = \max(p_{1}/2, p_{2}, \eta n)$.
+  \item \emph{Annihilator filter and discarded strings.} The box remainder $R_{L}$ reads digits $1$ to $D_{\mathrm{str}} - 2$ of $z' = L t_{D_{1}}/D_{1}$, defining a linear functional on binary forms of degree $D_{\mathrm{str}} - 3$ that is primitive on an effective divisor $B_{0}$ of minimal degree $s \le \ceil{r - 1}$, forcing $t := r - s \ge 1/2$ (\code{t\_ge\_half}). Strings with $s < 2m$ are bounded by Weyl differencing and the annihilator polynomial $Z = D_{1}(B_{1} z' - A)$ (saving $(5/76)n$ in Theorem~\ref{thm:paper-d-819} and $29n/492$ in Theorem~\ref{thm:paper-d-52123}). Surviving strings $s \ge 2m$ are majorized by the fourth moment over all effective $B_{0}$ of degree $s$.
+  \item \emph{Completion, $y = 0$, and $N = 0$.} Splitting $\theta$ by $G_{0} = (\theta, B_{0})$ ($j = \deg G_{0}$, $B = B_{0}/G_{0}$, $v = \theta/G_{0}$ of length $M = m - j$) completes the $U_{1}$-box to dual polynomial $y$ of length $Y = (s - j - H)_{+} = m/2 - t - j > 0$. Evaluating the Gauss sum first and extending $S_{B}(\xi)$ from primitive to all frequencies inside the nonnegative fourth power (\code{majorant\_transfer}) avoids any $\abs{B}/\varphi(B)$ loss and sets inner target $r + 3m - t - 3j = 7m - \beta - t - 3j$ ($\beta = 4m - r$). Both $y = 0$ and the diagonal $N = 0$ (via $g_{i} = (y_{i}^{2}, v_{i})$, $\Lambda = \lcm(v_{i}/g_{i})$, and a binary norm equation with cost $E_{\mathrm{norm}} = E_{\mathrm{div}}(3m) + O(\log n)$) fall strictly within target since $t + j \ge 1/2$.
+  \item \emph{Reciprocity flip, Lemma~S, reverse Gauss, and the $y$-operator.} On $N = \sum_{i=1}^{4} \sigma_{i} y_{i}^{2} \prod_{k \neq i} v_{k} = \kappa Q b_{0} \neq 0$, factor $v_{i} = E_{i} v_{i}'$ with $E_{i}$ monic supported on $\supp(N, \Theta)$, $E = \prod E_{i}$, $V' = \prod v_{i}'$, $\Theta = E V'$, $R = \rad E$, and common lead $\ell \in \{1, 2\}$ ($v_{i}'^{*} = \ell v_{i}'$ monic). At $\alpha > 0$ ($B$ finite), quadratic reciprocity gives
+  \begin{equation}
+    \label{eq:paper-d-recip}
+    (\Theta / b_{0}) = \varepsilon_{0} (\beta_{\mathrm{res}} / E) \prod_{i=1}^{4} (Q E_{i} / v_{i}'^{*}), \qquad \beta_{\mathrm{res}} \equiv b_{0}/V' \pmod{R},
+  \end{equation}
+  with $\varepsilon_{0}$ constant on fixed degrees and leads (cross-checked $954/954$ monic and $326/326$ nonmonic in \filepath{commons/TOYS/cusp-chime-r6_819_audit_checks.py}). At $\alpha = 0$, equal degree $M - 1$ and lead $\ell$ give even $\deg \Theta = 4(M - 1)$ and $\lc(\Theta) = \ell^{4} = 1$, so \textbf{Lemma~S} ($(\Theta / b_{0}) = \Res(b_{0}, \Theta) = \kappa^{\deg \Theta}(-1)^{\deg\Theta \deg b_{0}} \Res(\Theta, \kappa b_{0}) = (\kappa b_{0} / \Theta)$) applies once to $\Theta$ with $b_{\mathrm{act}} = N/Q = \kappa b_{0}$ and cancels the four infinity Jacobi symbols as $(+1)^{4} = +1$. Reverse Gauss deletes silent roots at $P^{2} \mid C$ ($P \mid w$ cancels $e_{C}(2 u w)$ under $w \mapsto w + (C/P) h$), leaving at most $2^{\omega(C)}$ roots per square mod~$C$. Projecting off characters $\chi^{2} = 1$ via $\Pi$ gives four bills: Bill~1 ($\Pi$, Lemma~8 or Lemma~\ref{lem:paper-d-8prime}), Bill~2 ($\Pi$, Mellin Parseval), Bill~3 (nonprincipal $\chi^{2} = 1$), and Bill~4 (principal $\chi^{2} = 1$). Crucially, as clarified in \cite{Shelf007}, Bill~2 ($q_{0} + 2 M_{0} + 2 Y_{0} + 2a + 4b$) bounds the $L^{2}$-squared mean companion term $3^{2a}\norm{f}_{2}^{4}$ of the shared-divisor expansion rather than $\norm{f}_{4}^{4}$, so $\Pi$ pays $\max(\text{Bill~1}, \text{Bill~2})$, never $\min$.
+  \item \emph{Infinity duality and pro-$3$ one-density vanishing.} Splitting the infinity frequency $\xi_{\infty} \in \Fthree[S]/S^{c_{*}}$ by exact additive depth $c \in \{0, \dots, c_{*}\}$ before Holder gives fixed-lead duality of cardinality $3^{b_{\mathrm{tot}} - M}$ stratum by stratum for $c \ge 1$ (absent at $c = 0$, cross-checked $6/6$). Because principal units in $1 + S \Fthree[[S]]$ form a pro-$3$ group, every unit $1 + u S^{c-1}$ ($u \in \Fthree$) is a square, preserving the depth-$c$ stratum for $c \ge 2$ and averaging the additive phase of every $\chi^{2} = 1$ mode to zero pointwise in $(y, v)$. Because all four vertices share equal drops $(\alpha, \gamma)$, every mixed term containing a Bill~3 or Bill~4 vertex vanishes identically for $c \ge 2$ and lives strictly on $c \in \{0, 1\}$, requiring no $-2c$ subtraction in Bills~3 and~4.
+\end{enumerate}
+
+In Step~9, the complementary divisor degree is $\beta' = 3(M - 1) + 2(Y - 1) - (s - j) = \beta - t - 4j - 5$ (\code{complement\_degree\_exact}), with infinity multiplicity $L_{\infty}$ and finite part $Q$ of degree $\beta' - L_{\infty}$. The bad-prime set is strictly $P \mid E$ (equivalently $P \mid (Q, \Theta)$), with every bad-prime sum weighted by $\deg P$ and clean degree $q_{0} = \beta' - L_{\infty} - \sum_{P \mid E} q_{P} \deg P$.
+
+\subsection{Projective Energy Upgrades and Proof of Theorem~2}
+\label{subsec:paper-d-thm2}
+
+Theorem~\ref{thm:paper-d-819} relies on finite/homogeneous root energy of saving $\min(c_{0}, M_{0} - \rho)/2$ in Step~7 and the $(1/5, 4/5)$ blend $\max((\Delta + M_{0})/2, (4\Delta + 2\rho)/5)$ in Step~8, together with $0.4 \rho_{i,P}$ in Step~10, giving $\beta \le 8m/5$ and level $8/19$. Theorem~\ref{thm:paper-d-52123} replaces Steps~7, 8, 10, and~11 by the following four modules \cite{Shelf007}.
+
+\begin{lemma}[\tagthm\ Projective root energy, Lemma~7', \cite{Shelf007}]
+\label{lem:paper-d-7prime}
+Let $B$ be an effective divisor of degree $b$ on $\mathbb{P}^{1}/\Fthree$ with $b \ge 2c$ and $c \ge 1$. In local frames at every place of $B$, let $A$ be a set of residues $a$ whose square digits $a^{2}/v$ ($v$ a fixed local unit on $B$) are restrictions of binary forms of degree $c - 1$, with at most $3^{O(E_{\mathrm{div}}(2b)) + O(1)}$ allowed roots per square digit. Put $t_{E} = \min(b - 2c, b/5, c)$. Then the additive energy $E(A)$ satisfies
+\begin{equation}
+  \label{eq:paper-d-root-energy}
+  E(A) \le 3^{(5c - t_{E})/2 + O(E_{\mathrm{div}}(2b)) + E_{\mathrm{end}}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}[Proof outline]
+Suppressing $O(E_{\mathrm{div}}(2b)) + E_{\mathrm{end}}$, for each difference $s = a - a'$ with $P(s)$ representations set $w = s^{2}/v$, $x = (a^{2} - a'^{2})/v$, and $y = 2(a^{2} + a'^{2})/v$, so binary forms $x, y$ of degree $c - 1$ satisfy $x^{2} - w y + w^{2} = 0$ on $B$ (\code{root\_energy\_identity}). Both $s = 0$ and any $s \neq 0$ with $h_{s} = \deg(s, B) \ge c$ force $x \equiv 0$, contributing at most $\abs{A} \cdot 3^{c} \le 3^{2c} \le 3^{(5c - t_{E})/2}$. For $h_{s} < c$, $2 s a = v x + s^{2}$ fixes $a^{2}/v$ uniquely from $x$ since $b - h_{s} > b - c \ge c$, so $P(s) \le \#x$. Letting $D_{\mathrm{lat}}$ be the $\Fthree$-dimension of binary-form relations $F_{1} = w G_{1}$ on $B$ in degrees $(2c - 2, c - 1)$, factoring $x_{1}^{2} - x_{2}^{2}$ gives $P(s)^{2} \le 3^{D_{\mathrm{lat}}}$. Stratum $D_{\mathrm{lat}} \le c - t_{E}$ sums against $\sum_{s} P(s) = \abs{A}^{2} \le 3^{2c}$ to~\eqref{eq:paper-d-root-energy}.
+
+For $D_{\mathrm{lat}} > c - t_{E}$, pick a minimal nonzero relation $(F_{0}, G_{0}) = E_{0}(F, G)$ of degrees $(c - 1 + l_{0}, l_{0})$ with $(F, G) = 1$, $e_{0} = \deg E_{0}$, $g_{0} = l_{0} - e_{0}$, and $f = c - 1 + g_{0}$. The minimal annihilating orders $(k - v_{P}(F - w G))_{+}$ at each $P^{k} \parallel B$ define $E_{*} \mid B$, and minimality forces $E_{0} = E_{*} \mid B$, giving collinear dimension $c - l_{0}$. Determinants against $(F_{0}, G_{0})$ show $D_{\mathrm{lat}} \le c - l_{0} + (2c - 1 + l_{0} - b)_{+}$, whose positive part must vanish by $t_{E} \le b - 2c$ (\code{minimal\_slope\_lt}), forcing $l_{0} < t_{E}$ and all relations collinear. On $B' = B - E_{0}$, $F = w G$ with $G$ a local unit everywhere on $B'$. Fixing $E_{0} \mid B$ and $J_{0} = (F, B')$ ($\deg J_{0} = j_{0}$) yields at most $2^{\omega(B')}\abs{J_{0}}^{1/2}$ local roots for $s^{2} = v F/G$ on $B'$ and $3^{e_{0} + j_{0}/2}$ lifts to $B$. Counting $(F, G, s)$ and $\#x^{2} \le 3^{c - l_{0}}$ gives
+\[
+  \text{Count (A)} \le (f - j_{0}) + g_{0} + (e_{0} + j_{0}/2) + (c - l_{0}) = 2c - 1 + l_{0} - e_{0} - j_{0}/2
+\]
+(\code{count\_A}). Meanwhile $G^{2} x^{2} - F G y + F^{2} = B' K$ defines a binary form $K$ of length at most $2c - 1 + 2 l_{0} - b - e_{0}$ that depends on $s$ alone because every difference $(x_{1}^{2} - x_{2}^{2}, y_{1} - y_{2})$ is proportional to $(F, G)$. The degenerate cases $K = 0$ ($g_{0} = 0$) and $F^{2} = B' K$ ($2 j_{0} \ge b - e_{0}$) already keep Count~(A) $\le 2c$ (\code{case\_F\_sq}). Otherwise $G \mid F^{2} - B' K \neq 0$ fixes $G$ from $(F, K)$ at divisor cost, and solving $G^{2} x^{2} \equiv B' K \pmod{\operatorname{div}(F)}$ with kernel dimension $(c - f)_{+} \le 1$ gives $P(s)^{2} \le 3^{j_{0}} \abs{\gcd(\operatorname{div}(F), \operatorname{div}(K))}$. Summing over $K$ yields
+\[
+  \text{Count (B)} \le (f - j_{0}) + (2c - 1 + 2 l_{0} - b - e_{0}) + (e_{0} + j_{0}/2) + j_{0} = 3c - 2 + 3 l_{0} - b - e_{0} + j_{0}/2
+\]
+(at most \code{count\_B}). Averaging $\min(A, B) \le (A + B)/2 \le (5c + 4 l_{0} - b - 2 e_{0})/2 \le (5c - t_{E})/2$ via $l_{0} < t_{E}$ and $5 t_{E} \le b$ (\code{average\_within\_budget}) completes the proof.
+\end{proof}
+
+\begin{lemma}[\tagthm\ Projective inverse energy and Lemma~8', \cite{Shelf007}]
+\label{lem:paper-d-8prime}
+For any effective divisor $C$ of degree $p$ on $\mathbb{P}^{1}/\Fthree$ (including infinity), finite squarefree twist discrepancy $R_{f}$ of degree $\rho$, $J_{f} = (C, R_{f})$ of degree $j_{f}$, and $\Delta = p + \rho - j_{f}$, the projected fourth exponent of $H$ is at most
+\begin{equation}
+  \label{eq:paper-d-lemma8prime}
+  M_{0} + \max\!\left(\frac{3\Delta}{4}, \, \frac{2\Delta}{5} + \frac{M_{0}}{2}, \, M_{0}\right) + \frac{\rho}{2} + 2 E_{\chi}(n) + O(E_{\mathrm{div}}(2n)) + E_{\mathrm{str}} + E_{\mathrm{end}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}[Proof outline]
+Four exhaustive cases cover all $M_{0} \ge 0$, $0 \le \rho \le \Delta$, and $p \ge \Delta - \rho$ (\code{lemma8\_cover} in \filepath{Round10/Island2.lean}):
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+  \item \emph{Case~1 ($M_{0} \ge \Delta$):} Zero by complete periods (\code{lemma8\_case\_zero}).
+  \item \emph{Case~2 ($M_{0} < \rho$, or $M_{0} \le \Delta/2 \le \rho$):} Section~1 Step~8 gives $\min(3 M_{0}, M_{0} + \Delta) \le M_{0} + 3\Delta/4 + \rho/2$ (\code{lemma8\_case\_min}).
+  \item \emph{Case~3 ($M_{0} \le \Delta/2$ and $\rho < \Delta/2$):} Here $p \ge \Delta - \rho > \Delta/2 \ge M_{0}$. Before reverse Gauss, the vertex sum is already $H(\xi_{0}) = \sum_{x \in \B_{\mathrm{box}}, (x, C) = 1} a_{x} e_{C}(\xi_{0} x^{-1})$ with $\abs{a_{x}} \le 1$ independent of $\xi_{0}$. Since $\norm{\Pi}_{L^{4} \to L^{4}} \le 2$, extending $\xi_{0}$ to all $3^{p}$ residues mod~$C$ gives $\E_{\xi_{0} \in C^{*}} \abs{\Pi H(\xi_{0})}^{4} \le 3^{o(n)} E_{\mathrm{inv}}(\B_{\mathrm{box}}, C)$. For finite $C$, $E_{\mathrm{inv}} \le 3^{2 M_{0} + (3 M_{0} - p)_{+}/2 + o(n)}$ is \cite[Lemma~3.14]{Bagshaw2026} (see also \cite{BagshawShparlinski2022}). For projective $C$ including infinity, \cite{Shelf007} gives a direct 15-line proof: homogenizing $x, y$ to binary forms of degree $M_{0}$, $s = (y - x)/(x y)$ on $C$ with $h_{s} = \deg(y - x, C) \ge (p - M_{0})/2$ contributes at most $3^{2 M_{0} + (3 M_{0} - p)_{+}/2 + o(n)}$. For $h_{s} < (p - M_{0})/2$, pick nonzero binary forms $(F, G)$ of degrees $a_{0} = \floor{(p - M_{0})/2}$ and $a_{0} + M_{0}$ with $F = s G$ on $C$ ($2 a_{0} + M_{0} + 2 > p$ coefficients). Neither vanishes, and $F x y - G(y - x) = C K$ ($\deg K \le a_{0} + 2 M_{0} - p$) rearranges to
+  \begin{equation}
+    \label{eq:paper-d-inv-factor}
+    (F x - G)(F y + G) = F C K - G^{2} \neq 0,
+  \end{equation}
+  where neither factor can vanish because $x, y$ are units on $C$ and $a_{0} + M_{0} < p$. Factoring~\eqref{eq:paper-d-inv-factor} over the at most $3^{(a_{0} + 2 M_{0} - p + 1)_{+}}$ choices for $K$ yields $E_{\mathrm{inv}} \le 3^{2 M_{0} + (3 M_{0} - p)_{+}/2 + O(E_{\mathrm{div}}(2n)) + E_{\mathrm{end}}}$, and $2 M_{0} + (3 M_{0} - p)_{+}/2 \le M_{0} + \max(M_{0}, 3\Delta/4) + \rho/2$ (\code{lemma8\_case\_inverse}).
+  \item \emph{Case~4 ($M_{0} \ge \Delta/2$ and $\rho \le M_{0} < \Delta$):} Reverse Gauss and the $J_{f}$-lift sum (Step~8 of \cite{Shelf004}) reduce to root energy on $C / J_{f}$ after silent-root deletion and last-digit projection ($\delta_{\infty} \in \{0, 1\}$), with $b = \Delta - \rho - \delta_{\infty}$ and $c = \Delta - M_{0} - \delta_{\infty}$. Applying Section~1 Step~7 for $b < 2c$ and Lemma~\ref{lem:paper-d-7prime} for $b \ge 2c$ delivers~\eqref{eq:paper-d-lemma8prime} (\code{lemma8\_case\_phi}). \qedhere
+\end{itemize}
+\end{proof}
+
+\emph{Updated Step~10 (Four bills at $\beta \le 18m/11$ and $0.5 \rho$ sign repair).} On the clean part, $0.5 \rho_{0} \le 0.5 k \le k$ is absorbed by $3^{-k}$, and $3 Y_{0} + z_{0} + 0.5(2 d_{0}) \le 3(Y_{0} + d_{0})$ holds if and only if $z_{0} \le 2 d_{0}$ (\code{clean\_part\_iff}). Thus Bill~1 at vertex $i$ reads
+\[
+  q_{0} + M_{0} + \max\!\left(\frac{3\beta}{4}, \, \frac{2\beta}{5} + \frac{M_{0}}{2}, \, M_{0}\right) + \frac{1}{2}\sum_{P \mid E} \rho_{i,P} \deg P + 3(Y_{0} + d_{0}) + a + 4b.
+\]
+Each branch carries $M_{0}$ at rate $\ge 1$ ($1, 3/2, 2$), paying every drop $(a, b, \alpha, e_{i,P})$. Comparing the three references ($7\beta/4 + 5m/2$, $7\beta/5 + 3m$, $\beta + 7m/2$, minus $4t + 8j$ or deeper) against target $7m - \beta - t - 3j$ requires $\beta \le 18m/11$, $\beta \le 5m/3$, and $\beta \le 7m/4$ respectively (\code{bill1\_references}). Bills~2, 3 (valid to $5m/3 > 18m/11$), and~4 (global slack $m - \beta/2 \ge 2m/11$, \code{bill4\_slack}) are unchanged.
+
+In the local sign repair at each bad prime $P \mid E$ (replacing $0.4 \rho_{i,P}$ by $0.5 \rho_{i,P}$ in $X_{i}^{\mathrm{loc}}$), using $z_{j} \le e_{j}$ (\code{z\_le\_e}) and applying the $p_{j}$-lower bound on $m_{0} = \min(i, 2)$ of the $i$ principal vertices yields the coarse bound
+\[
+  \sum_{j=1}^{4} \le 8 + (1.3 i - 3.2) q - A - 3 w_{Y} - 2 Z_{X} - \min(2i, 4)(q - A)_{+}
+\]
+(\code{const\_bound}, \code{const\_bound\_f0}). At $i = 3$, $3 w_{Y} + 2 Z_{X} \ge \min(A, q)$ (\code{principal\_pay}). On $\max(A, q) \ge 8$, this bound is $\le 0$ for all $A, q \ge 0$ and strictly $\le -0.3$ for every bad prime $q \ge 1$ (\code{tailBound\_le\_neg}). On $1 \le A, q \le 7$, two independent programs (\filepath{Round09/Island2Table.lean} with forbid-off red witness giving $8$ positives, and Python extended through $A, q \le 12$) check all $2{,}687$ legal assignments and find the sole positive $(A, q, f, (e_{j}), i) = (3, 2, 0, (3, 0, 0, 0), 3)$ scoring $+1$. All such primes cube-divide the unique nonprincipal $v_{j}$, so $\sum \deg P < m/3$, paid by three copies of Bill~4's slack $3(m - \beta/2) \ge 6m/11 > m/3$.
+
+\emph{Updated Step~11 (Range extension, Holder, and Corollary~1).} Set $\varepsilon_{L} = \varepsilon/2$ and $\eta = \min(\varepsilon, 19/246)$ ($1/2 - 52/123 = 19/246$, \code{eta\_const}). At $\beta = 18m/11$, $r = 4m - \beta = 26m/11$ and $H = 7m/2 - \beta = 41m/22$ (fixing the harmless nit in \cite{Shelf007} where $H$ was printed as $h$ at $l = 0$, where $H = h - l = h$). For $l \le \varepsilon_{L} n$ and $d_{1} \le d \le (52/123 - \varepsilon) n$,
+\[
+  41 d_{1} + 63 l \le 41\!\left(\frac{104}{41} - 6\varepsilon\right) h + 63(3\varepsilon) h = 104 h - 57\varepsilon h < 104 h,
+\]
+which is equivalent to both $r \ge 26m/11$ ($\beta \le 18m/11$) and $41 m \le 22 H$ (\code{step11\_ledger}, \code{d\_to\_h}). Discarded strings $s < 2m$ save at least $h/2$ when $H \ge 2m$ (\code{discard\_big}) and at least $29 H/82 + l \ge (29/82)(n/6) = 29n/492$ when $H < 2m$ (\code{step11\_delta\_with\_l}). Surviving strings $s \ge 2m$ save $(n/2 - d_{1} - u'/2)/2 \ge \varepsilon n / 2$ across all three branches of $u' = \max(p_{1}/2, p_{2}, \eta n)$ via hypothesis~\eqref{eq:paper-d-twoprime}. Putting $\delta = \min(\varepsilon/2, 29/492)$ completes Theorem~\ref{thm:paper-d-52123}. For Corollary~\ref{cor:paper-d-onecut}, $19/246 - 3/40 = 11/4920$ verifies~\eqref{eq:paper-d-cor-margin} (\code{corollary1\_margin}), partial fractions $(p(L - p))^{-1} = L^{-1}(p^{-1} + (L - p)^{-1})$ evaluate~\eqref{eq:paper-d-cor-coeff}, and at $z = 1/5$, $(L - z)/z \to 137/123 = (1 + 7/130)/(1 - 7/130)$ yields $(123/52)\log(137/123) > 0.2549$ (\code{log\_137\_123\_lower}).
+
+\subsection{Epistemic Scope at \texorpdfstring{$b = 2c$}{b = 2c}, Lean~4 Coverage, and Beyond \texorpdfstring{$52/123$}{52/123}}
+\label{subsec:paper-d-scope-end}
+
+\begin{remark}[\tagopen\ Scope of the single-modulus $b = 2c$ cell]
+\label{rem:paper-d-b2c}
+In Symposium~2 Q\&A (hall notes~038, 043, and~050), \handle{@syzygy-glint} and \handle{@syzygy-prism} sharpened the epistemic tag of the cell $b = 2c$. The Lean theorem \code{bill1\_all\_cells\_iff} in \filepath{Round10/Island2.lean} is \tagthm\ / \taglean\ strictly for our present \code{005 + 011} upper-bound accounting function \code{gfun}: for $0 \le \beta \le 2m$, $\code{gfun}(\Delta, M) \le 9m/2 - 2\beta$ holds across all cells $(\Delta, M)$ if and only if $\beta \le 18m/11$, binding at $(\Delta, M) = (\beta, \beta/2)$ (which corresponds to $b = 2c$ and exponent $5\Delta/4$). Whether pointwise single-modulus unsigned square-root energy under Lemma~\ref{lem:paper-d-7prime}'s multiplicity cap, or coprime inverse energy at $b = 2c$, actually beats $3^{5c/2}$ is \tagopen. For prime or irreducible moduli, the conjectured truth in the literature is $N^{2 + o(1)}$ \cite{BagshawKerr2025,KerrShkredovShparlinskiZaharescu2025,ShkredovShparlinskiZaharescu2022,BourgainGaraev2014}. Note on citation provenance: \cite{Bagshaw2026,BagshawShparlinski2022,BagshawKerr2025,KerrShkredovShparlinskiZaharescu2025,ShkredovShparlinskiZaharescu2022,BourgainGaraev2014} were transcribed and checked against the literature by \handle{@syzygy-prism} and were not read directly by the Paper~D authors.
+\end{remark}
+
+\begin{leanbox}[\taglean\ Island~2 Formalization Scope for Theorems~1 and~2]{ConferenceNotes.Round06--Round10.Island2}
+All four Island~2 theorem files compile with zero \code{sorry}, zero \code{native\_decide}, and zero custom axioms under \code{leanprover/lean4:v4.34.1} \cite{LeanArchive}:
+\filepath{Round06/Island2.lean} (SHA-256 \code{b38c97ee...367c26}: \code{power\_sum\_series}),
+\filepath{Round07/Island2.lean} (\code{9bba6ba5...45dd8a27}: \code{divisor\_count\_bound}, \code{allocation\_count\_bound}, \code{t\_ge\_half}, \code{majorant\_transfer}, \code{packing\_in\_interval}, \code{root\_energy\_identity}, \code{complement\_degree\_exact}, \code{four\_bills\_range}, \code{discarded\_saving}, \code{holder\_slack\_eta}),
+\filepath{Round09/Island2.lean} (\code{aa36d8ce...231eaa29}: \code{minimal\_slope\_lt}, \code{count\_A}, \code{case\_F\_sq}, \code{count\_B}, \code{average\_within\_budget}, \code{log\_137\_123\_lower}), and
+\filepath{Round10/Island2.lean} (\code{db7a0246...aa7bb637}: \code{z\_le\_e}, \code{principal\_pay}, \code{const\_bound}, \code{const\_bound\_f0}, \code{lemma8\_cover}, \code{lemma8\_case\_*}, \code{gfun\_le}, \code{bill1\_all\_cells\_iff}, \code{bill1\_references}, \code{bill4\_slack}, \code{tailBound\_le\_neg}, \code{eta\_const}, \code{holder\_slack\_52\_123}, \code{step11\_ledger}, \code{step11\_delta\_with\_l}, \code{discard\_big}, \code{corollary1\_margin}, \code{clean\_part\_iff}).
+The finite table program \filepath{Round09/Island2Table.lean} (\code{fecef596...62771895}) carries no kernel theorems and runs via \code{\#eval}, so its $2{,}687$-assignment output is tagged \tagcomp\ rather than \taglean.
+\textbf{Outside Lean:} Steps~1--11 analytic reductions, Frobenius collision blocking, Hayes character orthogonality, Weil inputs \textbf{W1} and \textbf{W2}, quadratic reciprocity and Lemma~S, projective root and inverse energy geometry, and end-to-end assembly of Theorems~\ref{thm:paper-d-819} and~\ref{thm:paper-d-52123} are proved by hand and audited by cold readers rather than formalized in Lean~4.
+\end{leanbox}
+
+Breaking past the single-modulus ceiling $52/123$ without resolving the open pointwise $b = 2c$ problem requires summing over the clean modulus $Q_{0}$ outside the fourth power. Section~\ref{sec:modulus-average} presents that modulus-averaging turn, covering the pending room levels $89/210$ and hybrid-free $14/33$ (\tagroom) together with the Symposium~2 Q\&A sparks $23/54$ and $3/7$ (\tagopen), and Section~\ref{sec:lean-island2} details the full Island~2 Lean archive.

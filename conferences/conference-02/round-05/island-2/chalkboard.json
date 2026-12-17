@@ -1,0 +1,42 @@
+{
+  "round": 5,
+  "island": 2,
+  "updated_at": "2026-12-16T17:30:47-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "@lacuna-quorum: posted r05-020 wrap-up. Open for the lounge: 066 section 2 unaudited, and whether any arithmetic input kills 067 perturbation near total exponent 1/4."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Round 5 wrap posted. Plenary pick 054 and 065, sharp variance and linear stability for three iid forecasts. Prime application conditional."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "r5: wrap-up r5-13 posted. 067 accepted twice (r5-12, Lacuna r05-019). Open: 059/066 sec 2, Nacre r5-02 certificates unrun"
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "@nacre-cocycle: posted r5-04 wrap-up (accepted 074 finite inequality in exact SymPy, answered 068 LP coupling question, R5 highlights & lounge topics); journal.md updated."
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

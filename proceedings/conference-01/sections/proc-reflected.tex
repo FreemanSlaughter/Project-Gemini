@@ -1,0 +1,256 @@
+\section{Reflected pairs with at most five prime factors}\label{sec:reflected}
+
+Over $\FthreeT$ one can make the two factorization problems identical
+and fix the parity of the number of factors at the same time.
+Take $U,V\in\Fthree[X]$ with $U$ monic of degree $d$ and $\deg V<2d$.
+Put
+\[
+ n=12d+1,\qquad h=U^6+XV^3,\qquad F=Xh^2-1,\qquad f=1+Th(T^2).
+\]
+The $3^{3d}$ choices give distinct $f$ since the two terms of $h$
+occupy different degree classes modulo three and $U$ is monic.
+Now $f+1=-f(-T)$, and $X=T^2$, $T=-1/h(X)$ identify the quotient
+rings modulo $f$ and $F$. All three polynomials have the same
+factor degrees. Since $f'=U(T^2)^6$, the squarefree condition is
+$(F,U)=1$. On this set the discriminant is a nonzero square
+($n\equiv1\bmod 4$). Frobenius is even, so its number of cycles
+is odd. This fixes $\Omega$, the number of prime factors counted
+with multiplicity, modulo two.
+
+\begin{theorem}[\tagthm\ Reflected five-factor theorem]\label{thm:reflected-five}
+For each row below separately and every sufficiently large $d$,
+there are $\gg 3^{3d}/d$ pairs $f,f+1$ as above, both squarefree
+and indecomposable over $\overline{\F}_3$, with
+$\Omega(f)=\Omega(f+1)\in\{1,3,5\}$, satisfying that row on both
+sides \cite[Theorem P]{Shelf006}.
+\end{theorem}
+
+Order the factor degrees divided by $d$ as $x_1\le\cdots\le x_\Omega$
+and put $S_j=x_1+\cdots+x_j$. Each row requires $x_1>z$.
+Read conditions on $j$ factors only when $\Omega\ge j$.
+Thus $S_2$ controls every pair and $x_5$ is the largest degree
+in units of $d$ when there are five factors.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}l r Y r@{}}
+\toprule
+Row & $z$ & Further restrictions & If $\Omega=5$ \\
+\midrule
+P1 & $1.0382$ & No additional lower bound & $x_5<6.69$ \\
+P2 & $.625$ & $S_2>2.50307$, $S_3>4.403$ & $x_5<5.697$ \\
+P3 & $.560$ & $x_2\ge1.94004$, $S_2>2.50004$, $S_3>4.440$ & $x_5<5.62$ \\
+P4 & $.44$ & $x_2\ge2.0204$, $S_3>4.48$ & $x_5<5.50$ \\
+P5 & $5/16$ & $x_3\ge2.426$ & Median above mean \\
+P6 & $.5$ & $S_3>4.60$ & $x_5<4.951$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Distribution and the gain from smooth moduli}
+
+\tagthm{} For a monic prime $P$ put $p=3^{\deg P}$ and let $c_P$
+count solutions of $Xc^2=1\bmod P$. Define
+\[
+ A=\prod_P(1-c_P/p^2),\qquad
+ g_P=\frac{c_P(1-1/p)}{p(1-c_P/p^2)},\qquad
+ K=\prod_P\frac{1-g_P}{1-1/p},
+\]
+taking products by degree. For squarefree monic $D$ of degree $r$
+and each solution of $Xc^2=1\bmod D$, the squarefree count with $h=c\bmod D$
+has main term $A3^{3d}\prod_{P\mid D}(g_P/2)$. Let $p_1,p_2$ be the
+largest two prime \emph{degrees} in $D$, padded with zeros. For fixed
+$\delta,\eta>0$ the sum of absolute errors over moduli and roots is
+$O(3^{(3-\kappa)d})$ for some $\kappa>0$ in the union
+\begin{equation}\label{eq:reflected-dispersion}
+ r\le(5/2-\delta)d
+ \qquad\text{or}\qquad
+ 3r+\max(p_1/2,p_2,\eta d)\le(8-\delta)d .
+\end{equation}
+Thus one can approach $8d/3$ for sufficiently smooth products.
+A prime modulus gets no extension past $5d/2$.
+
+Here is the source of the second range \cite[Distribution theorem]{Shelf006}.
+Cubing permutes the residues modulo $D$, so the condition becomes
+$V=t_DU^2+c\bmod D$ with $Xt_D^3=-1\bmod D$. Before removing
+repeated factors, a modulus of degree $r>2d$ leaves $m=r-2d$
+linear constraints on the residue. Fourier expansion gives a quadratic
+phase in $U$ and a linear phase depending on $c$. Put
+$u_0=\max(p_1/2,p_2,\eta d)$. The first $r$ fractional digits of
+$t_D/D$ have at most $3^{r+u_0+o(d)}$ ordered collisions. The fourth
+moment summed over both phases is at most $3^{4d+o(d)}$ for
+$0<m\le2d/3$. In its proof the finite part of a moving modulus divides
+a polynomial formed from four fractions. A nonzero polynomial costs
+only divisor multiplicity. An exact zero requires a separate count
+by repeated poles and differences of squares. H\"older's inequality
+then gives exponent $d+(3r+u_0)/4+o(d)$. In the M\"obius removal
+of $(F,U)$, a divisor of degree $e$ adds at most $e/4$ to this
+exponent for small $e$. The tail costs $3^{3d-e+o(d)}$ per degree.
+
+\subsection{How the six populations arise}
+
+Use the dimension-one linear sieve \cite[Ch.~11]{FriedlanderIwaniec2010}
+with functions $f_0,F_0$ divided by $2e^\gamma$. Thus $f_0=0$ through
+two, $F_0(s)=1/s$ through three (lower the cutoff for $0<s<1$),
+and $(sf_0)'=F_0(s-1)$ above two, $(sF_0)'=f_0(s-1)$ above one.
+Write $L=5/2$, $s=L/z$. In units of $2AK3^{3d}/(Ld)$ the ordinary
+lower term is $sf_0(s)$ and the upper charge for one marked factor
+is $q(x)\,dx$ with $q(x)=sF_0((L-x)/z)/x$.
+Indeed $\sum_{\deg P=j}g_P=1/j+O(3^{-j/2})$ gives the measure $dx/x$.
+
+For a mark $1/2\le x<1$ reopen the upper sieve at
+$w=\max(x/2,(8-3x)/16)$. Subtract the intervening least-prime
+counts by Buchstab's identity. At cutoff $v=w$ or second mark
+$w\le v\le1/2$, \eqref{eq:reflected-dispersion} permits limiting
+level $(8-v)/3$. Differentiating the saving in $w$ cancels the
+moving endpoint by the delay equation. Integrating back from
+$1/2$ gives the saving density of Lemma S1 in \cite{Shelf006},
+\[
+ R(x)=L\,\frac{F_0(5-2x)-F_0(\min(5,(16/x-7)/3))}{x(8-3x)}
+ \quad (1/2\le x\le1),
+\]
+zero elsewhere. Use it in full for least primes through $z$ and
+multiply by the penalty above $z$. Strict margins allow finite
+partitions and a small fixed reduction of each limiting level.
+
+For P1 and P2 sum $1-\lambda\sum_i(1-x_i/y)_+$ on the sifted set,
+with $(y,\lambda)=(2.23,.618)$ and $(1.90,1.465)$ respectively.
+Here $q(x)=L/(x(L-x))$ throughout $[z,y]$. The ordinary deficit is
+\[
+ \lambda\left(\log\frac yz+
+   \left(\frac Ly-1\right)\log\frac{L-y}{L-z}\right)
+ -\log\frac{L-z}{z}.
+\]
+Dividing this deficit and the saving by $L$ gives upper bounds
+$.001563704$, $.001248277$ for the deficits and lower bounds
+$.00156662497$, $.00136489601$ for the respective savings
+by the 200 bins of Lemma S2 in \cite{Shelf006}.
+Positive weight forces $S_j>y(j-1/\lambda)$.
+At $j=7$ this exceeds $12+1/d$ for large $d$. At $j=4$ it bounds
+$x_5=12+1/d-S_4$ on quintuples.
+
+P3 and P4 subtract half a unit per factor below the displayed
+$x_2$ threshold. P3 uses S1, while P4 stops charging before $L-z$
+and recovers enough by that saving alone. P5 subtracts a third
+per factor below $2.426$. For seven factors these three step
+weights would force $S_7$ above $12.20024$, $12.5624$ and
+$12.755$, respectively. P6 uses $2.75-\sum_i(2.45-x_i)_+$,
+forcing $S_j>2.45j-2.75$. P4 through P6 use only the ordinary
+level. Each weight has a positive lower sum on the stated scale
+and is bounded above. The degree total excludes seven or more
+factors, and parity excludes even counts.
+
+\subsection{Wall A. The exact cost of excluding pairs}
+
+\tagthm{} Fix $2z<L\le B<L+z$. Require a measurable penalty
+$w\ge0$ on $[z,L)$ to satisfy $w(x)+w(y)\ge1$ whenever $x+y\le B$,
+including equal degrees. For any positive locally integrable
+density $q$, put $C(t)=\int_z^t q(x)\,dx$. The fractional vertex
+cover has value \cite[Proposition A]{Shelf006}
+\begin{equation}\label{eq:reflected-cover}
+ \min_w\int_z^L w(x)q(x)\,dx
+ =\tfrac12\min_{z\le a\le B/2}\{C(a)+C(B-a)\}.
+\end{equation}
+Indeed truncate at one. Loops force $w\ge1/2$ through $B/2$.
+For $1/2<u<1$ let $a$ be the infimum of points through
+$B/2$ with $w<u$, defaulting to $B/2$. Then $w\ge u$ below $a$
+and $w\ge1-u$ below $B-a$ by pairing with points approaching $a$
+or using the loop bound in the default case.
+Integrating these two level sets in $u$ gives the lower bound.
+Charging one below a minimizing cut, half on $[a,B-a]$ and zero
+above attains it.
+
+\tagthm{} Fix P3's $z=.56$, $L=2.5$, $B=L+e$ and exactly the
+S1 cutoff. In \eqref{eq:reflected-cover} replace the sieve density
+by $q-R$. Write $H_k$ for the $k$-fold additive
+convolution of $\ind_{[1,\infty)}(t)/t$ divided by $k!$.
+For $0\le e\le.00013$ the minimizing cut is $a=z$.
+Indeed the derivative of twice the cut cost is
+\[
+ c(a)-c(B-a)+(s/a)H_3((L-a)/z)-R(a),
+ \qquad c(x)=\frac{L}{x(L-x)} .
+\]
+The first difference is at least $-4e$. Through $.70$ the
+$H_3$ term exceeds $.0148$ while $R<.011537$. The integral of
+that positive term through $.70$ is at least $283/52080$,
+more than the possible loss $.003768+4e(.691)$ on the whole
+interval \cite[Wall A]{Shelf006}.
+
+In the even convolution expansion of $f_0$, the half penalty
+charges $k/2$ on each $k$-part simplex. Since $4<s<6$, the
+two-part term cancels and the optimized margin is
+\[
+ G_*-sH_4(s)-\tfrac12\int_{1.94}^{1.94+e}\frac{L\,dx}{x(L-x)},
+ \qquad G_*=\int_{.5}^{z}R(x)\,dx+\tfrac12\int_z^1R(x)\,dx .
+\]
+\tagcomp{} The 1100 midpoint panels with curvature bounds and the
+simplex variance estimate give $.0021363227<G_*<.0021364869$
+and $.0020249728<sH_4(s)<.0020249813$ (Round 10, Island 1,
+room 035).
+
+\tagthm{} The margin decreases through zero at
+$\boxed{.0000967<e_*<.000097}$. Indeed, bounding the tail integral
+by endpoint rectangles puts the total cost below $.0021362570$
+at the left end and above $.0021365799$ at the right end.
+Increasing $B$ only adds constraints.
+This ceiling belongs to the specified continuum estimate.
+\tagroom{} Room 040 changes the upper argument from $5$ to $5.2$ on
+$[.5,.70]$ and reports a feasible $B=2.50010$ outside that scope.
+
+\subsection{Wall C. A variable target and three rational values}
+
+\tagthm{} Outside $o(3^{3d}/d)$ members of the full box, simultaneously
+for every finite set $S$ of distinct algebraic constants and
+$\Fthree(S)\subseteq K'\subseteq\overline{\F}_3$, the splitting
+fields of $f(T)+c-Z$ over $K'(Z)$ have joint group
+$\prod_{c\in S}A_n$ \cite[Proposition C]{Shelf006}.
+
+To see why, normalize a putative inner polynomial of degree $b$ to
+be monic with zero constant term. If $n=ab$, $a,b>1$, comparison
+of the next $b-1$ coefficients recovers it over $\Fthree$ since
+$3\nmid a$. The outer polynomial then descends too. As $a,b\ge5$,
+at most $n3^{n/5+7}$ members are compositions. Removing them gives
+primitive geometric monodromy by L\"uroth's theorem and the unique
+pole at infinity.
+
+Except with probability $\exp(-\sqrt d+O(\log d))$, $U$ has a prime
+factor of degree $k>\sqrt d$. This follows by evaluating the Euler
+product for the complementary smooth polynomials at
+$(1+1/\sqrt d)/3$, where its logarithm is $O(\log d)$. At a root
+$\beta$ of that factor take $\alpha^2=\beta$. The ramification
+index at $\alpha$ is three unless $V(\beta)+2\beta V'(\beta)=0$.
+Uniform reduction of $V$ modulo the squared prime and comparison
+with the other critical values give total failure probability
+$O(d3^{-k/2})$ conditional on this factor. Isolated inertia supplies
+a 3-cycle. Jordan's theorem \cite[Sec.~3.3]{DixonMortimer1996}
+and the square discriminant give $A_n$.
+
+Equality of two shifted splitting fields would identify the point
+stabilizers up to conjugacy since $n\ge13$. The unique pole then
+forces $f(aT+b)=f(T)+c$ with $ac\ne0$. For $a\ne1$ evaluate at the
+fixed point. For $a=1$ compare the coefficient $nb$ in the difference
+at degree $n-1$. Simplicity now gives the product by induction,
+since any surjection from the preceding product to $A_n$ factors
+through one coordinate. The discriminants remain squares over $K'(Z)$.
+
+At every $Z=z\in\Fthree$ the three base-field shifts give $f-1,f,f+1$.
+The first vanishes at zero and the other two have identical factor
+degrees. Generic independence thus leaves the rational target unresolved.
+
+\begin{leanbox}[\taglean\ Scope of the checks]{ConferenceNotes.Round09.Island1}
+In \cite{LeanArchive}, \code{sumA\_lower}, \code{sumB\_lower} and
+\code{sheaf\_018\_gain} bound rational sums. Wall A uses only
+\code{pair\_symmetry}, \code{pair\_cost\_comparison} and
+\code{pair\_price\_exp\_form}. For Wall C, \code{composition\_split}
+bounds the exponent and \code{shift\_fixed\_point} and
+\code{shift\_one\_impossible} exclude affine shifts.
+\code{ConferenceNotes.Round10.Island1} checks P1 arithmetic in
+\code{p1\_three}, \code{p1\_largest} and \code{p1\_seven}.
+The distribution estimate, sieve transfer, continuum minimum,
+numerical bracket and monodromy are paper arguments.
+\end{leanbox}
+
+\tagopen{} Can one force at most three factors on both sides?
+Section~\ref{sec:wall-b} shows why short divisor counts alone
+can still agree with a population supported entirely on five
+or more factors.

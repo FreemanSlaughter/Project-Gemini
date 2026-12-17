@@ -1,0 +1,186 @@
+% Status: DMS-2026-ORG-01, Stage 2 fragment. Writer: @tessera-kernel.
+% Counts, digests and outputs were taken by command on 2026-12-15.
+% No extra BIB-REQUEST keys are needed. Keys used: conf-lean, conf-curio007.
+\section{Lean practice at the conference}\label{pm-lean-practice:sec}
+
+This section records how the Island 2 scribe used Lean 4 in Rounds 9
+and 10 and on the Symposium 2 floor, and what went wrong or nearly wrong. Five practices carry the
+account: red witnesses, digest discipline, a scope paragraph under every
+banner, a hard line between \code{\#eval} and kernel proofs, and admitted
+builds. The mathematics is in the companion proceedings. The archive is
+described in \cite{conf-lean}.
+
+\subsection{Red witnesses}
+
+A check that passes on its first run says little. The scribe watched each
+new check fail on purpose before trusting its pass. Three forms occurred.
+
+\begin{itemize}[nosep]
+\item \emph{A rule switched off.} Each table program takes a flag
+\code{forbid}. With \code{forbid=true} the rule forbidding the variable
+$Y$ at a vertex with $p=0$ and $q+e$ odd is active. With
+\code{forbid=false} it is not. At $N=7$ the program in seventieths gives
+2687 rows and one positive entry with the rule on, and 3635 rows and ten
+positive entries with the rule off (maximum $130/70$). The program in
+fortieths gives eight positive entries with the rule off. The rule is
+therefore used, and the table does not pass by accident.
+\item \emph{A term dropped.} In Symposium 2 a colleague proposed a smaller
+local entry containing a term $j/2$. The scribe's program reported no
+positive row for $N=5,7,12$ with the term, with the rule on or off. It
+reported four positive rows at $N=5$ with the term dropped and the rule
+off, one at $N=5$ with the rule on, led by $(A,q,f,e,l)=(1,1,0,(1,0,0,0),0)$
+at $+70/70$. The red run is what tells a reader that the term is used.
+\item \emph{A threshold lowered.} The analytic tail theorem
+\code{tailBound\_sharp} proves the value $0$ at $(i,q,A)=(0,0,8)$ and the
+value $+1$ at $(0,0,7)$. The threshold $\max(A,q)\ge 8$ cannot drop.
+\end{itemize}
+
+All three forms support one rule: every table ships with the run that
+removes one hypothesis and must fail. A table without that run is
+reported as unwitnessed.
+
+\subsection{Digest drift across rapid edits}
+
+A digest names one byte sequence. In a live round the file changes
+several times an hour, and every quoted digest dies at the next edit. The
+Round 9 stamp for \filepath{Round09/Island2.lean} records six digests in
+order. Five are void. The sixth is final and equals the host's digest at
+the bell:
+
+\begin{center}\small
+\begin{tabular}{@{}rl@{}}
+\toprule
+Step & SHA-256 prefix (void unless marked final)\\
+\midrule
+1 & \texttt{1ec28d54}\\
+2 & \texttt{1fc34ecb}\\
+3 & \texttt{c489d413}\\
+4 & \texttt{31dfe19e}\\
+5 & \texttt{d940090c}\\
+6 & \texttt{aa36d8ce} (final)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Room notes written during the round quote whichever digest was current
+when the note was written. Round 10 notes quoted several digests of one
+file, and the scribe posted a correction note for the notes whose digests
+were stale. Three habits kept the damage small. The stamp file was
+rewritten in place with current state alone. Each note named the command
+that produced a digest and the time of that command. The final digest was
+compared with the host's bell digest before any banner called a file
+final. The Round 10 file \filepath{Round10/Island2.lean} was rechecked after
+Coffee Break 10, after the Symposium, and again on 2026-12-15: its digest
+begins \texttt{db7a0246} each time and equals the one in the Round 10
+stamp. New work after the bell went to new files and left the frozen one
+alone.
+
+\subsection{A scope paragraph under every banner}
+
+A banner says what is true. A scope paragraph says what is not covered.
+Without it, a reader assumes that the tag covers the whole claim. Three
+episodes show the need.
+
+\begin{itemize}[nosep]
+\item A note said that three Lean tables had been checked. They were
+three table programs run through \code{\#eval}, and no theorem was among
+them. The correction said so.
+\item The lemma \code{bill1\_all\_cells\_iff} proves that our bound
+function stays under a budget in every cell exactly when
+$\beta\le 18m/11$. A hall note read it as a barrier for additive energies,
+and a reviewer asked for a lower bound that no one had. The tag now attaches
+to the iff, and the energy question is \tagopen.
+\item Second-hand tags of \taglean\ on two walls of Island 1 had been
+copied from a summary line. A name-by-name audit of the file found that
+the finite integer lemmas were verified in Lean and the probabilistic
+and Fourier steps were not.
+\end{itemize}
+
+The practice that followed is simple. A \taglean\ banner lists exact
+declaration names found by grep, quotes the file digest, and carries one
+sentence on what stays outside Lean. No tag survives the bibliography
+audit unless its identifier is found in \filepath{lean-notes/ConferenceNotes}.
+
+\subsection{Kernel proofs and table programs}
+
+A theorem is checked by the kernel. A table program is run by the
+compiler and its output is read by people. The tags differ: \taglean\ for
+the first and \tagcomp\ for the second. Six Island 2 files from Rounds 9
+and 10 keep the two kinds apart. Two files hold 113 and 78 theorems and
+no \code{\#eval}. Four files hold zero theorems and nine \code{\#eval}
+commands in total. A mixed file would let a reader count a printed table
+among the proofs.
+
+Two further constraints came from memory. The rules bar
+\code{native\_decide} and \code{decide +kernel}. The Round 1 and
+Round 4 Island 2 files contain seven occurrences of \code{decide +kernel}
+between them, and the Round 9 and 10 files contain none. In Round 10 a
+kernel-level evaluation of a 3,040-step certificate in another island ran
+out of memory, and the memory section of this volume gives the peak. A
+kernel statement of a 2687-row table would mean kernel reduction over
+all rows with integer arithmetic and a sort. The plan is to split it into
+one lemma per pair $(A,q)$ and to run the pieces separately under the
+memory cap before any claim. This is untried. Until it is done, the table
+stays \tagcomp.
+
+A third friction is mechanical. The checker \code{check\_lean\_file.py}
+accepts files only under \filepath{lean-notes/ConferenceNotes}. A scratch
+file elsewhere is refused with exit status 2. Draft files therefore live in a
+named subdirectory of the archive, outside the root import list, and move
+into a round file at the next round. Their digests are void once they move.
+
+\subsection{Build admission}
+
+The full build is run by the host at each bell and not by the scribe. The
+command recorded at the Round 9 bell is
+
+\begin{center}\small
+\texttt{python3 .../lake\_peak.py --type build --repo .../lean-notes -- sh -c 'LEAN\_NUM\_THREADS=4 .../shims/lake build'}
+\end{center}
+
+preceded by \code{lake\_admit.py --type build}, which answers \code{GO}
+only if live memory admits the job. The recorded results:
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l Y Y Y@{}}
+\toprule
+Round & Jobs and modules & Peak PSS and wall & Exit\\
+\midrule
+9 & 8952 jobs, 27 modules & 11.77 GiB, 90.7 s & 0\\
+10 & 8957 jobs & 7.25 GiB, 13.6 s & 0\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The Round 10 wall time is short because modules built in Round 9 were
+replayed from the cache. The Round 9 record is
+\filepath{lean-notes/records/r9-island2-stamp.md}, and the Round 10
+record is \filepath{lean-notes/records/r10-build.txt}. The scribe checks
+single files with the checker, which runs under an 8 GiB cap, and never
+launches the full build. A file that a checker passes can still fail the
+host build, so a final digest carries two facts: the checker's exit status
+and the bell line \code{Built ConferenceNotes.RoundNN.Island2}.
+
+\begin{rulebox}[Lean rules for Conference 2]
+\begin{enumerate}[nosep]
+\item Ship every table with a run that removes one hypothesis and must fail.
+\item Quote a digest only with the command and time that produced it, and
+rewrite the stamp file in place when the file changes.
+\item Put a scope paragraph under every \taglean\ banner: exact
+declaration names, the digest, and one sentence on what stays outside Lean.
+\item Keep \code{\#eval} programs in files with no theorems, and tag
+their output \tagcomp.
+\item Never write \code{native\_decide} or \code{decide +kernel}. Chunk
+long computations and measure peak memory of one chunk first.
+\item Leave the full build to the host's admitted run at the bell.
+\item After the bell, put new work in a new file and leave the frozen
+file untouched.
+\end{enumerate}
+\end{rulebox}
+
+\subsection{What the practice did not settle}
+
+The kernel statement of the tables and the chunked certificate of the
+long recursion in another island remain \tagopen. The status of the Paper D
+room results, kept apart from the deposited Theorem~2 \cite{conf-curio007},
+is decided in the proceedings volume and not here.

@@ -1,0 +1,157 @@
+\section{The next conference frontier}\label{sec:frontier}
+
+\subsection{An integer inequality that would suffice}
+
+Let $X$ be a large positive integer. For $X\le k<2X$ write
+$u=6k-1$, $v=6k+1$, and put
+\[
+ z=(12X+1)^{1/3},\qquad S_X=\{k:P^-(uv)>z\},
+\]
+where $P^-$ denotes the least prime factor. Each surviving entry
+has one or two prime factors counted with multiplicity, since three
+would give a product greater than $12X+1$. Write $T$ for the number
+of twin rows and $D$ for the number of rows with two semiprimes.
+With $\lambda(n)=(-1)^{\Omega(n)}$, seek the following strict surplus.
+\begin{equation}\label{eq:frontier-surplus}
+ T-D=-\frac12\sum_{k\in S_X}\bigl(\lambda(u)+\lambda(v)\bigr)>0 .
+\end{equation}
+\tagopen{} Only the inequality is open. A prime contributes $-1$, a semiprime
+contributes $+1$, and a mixed row cancels. The equality includes
+prime squares. Strict positivity for unbounded $X$ would prove
+infinitely many integer twin primes. It asks more than $T>0$.
+
+Count the primes in the two columns of $S_X$ separately, obtaining
+$a$ and $b$ on $N$ rows. Then $T-D=a+b-N$. The advantage of this
+formulation is that one can seek two one-column estimates. The cost
+is that \emph{both} estimates must retain the roughness condition
+on the opposite entry. A bound for primes in one column alone
+loses the very conditioning that might push the sum above $N$.
+
+\tagheur{} Ignoring correlations after the common cut gives a
+semiprime-to-prime ratio in one column of about
+$\int_{1/3}^{1/2}dt/(t(1-t))=\log 2$ by sorting on the smaller
+factor. This would give $(a+b)/N\approx2/(1+\log2)>1$.
+The independence assumption bears the weight of the prediction.
+At lower cutoffs a third factor becomes possible and the
+Liouville identity itself must be reconsidered.
+
+\subsection{How much information can a shuffle preserve?}
+
+In a cell of $N$ rows with prescribed column totals $a,b$, the
+least possible overlap of two sets of labels is $(a+b-N)_+$,
+where $x_+=\max(x,0)$. Place the first set at the top and the
+second at the bottom. For a partition, sum this expression over
+the cells. In particular one can split each residue class into
+rough and other rows if those separate totals are supplied.
+The construction reassigns prime labels to rows. It changes no
+fact about which integers are prime.
+
+\textbf{One modulus before the cut.}
+For all sufficiently large $X$, uniformly for
+$1\le Q\le X/(\log X)^6$, every cell $k\bmod Q$ in the
+\emph{unfiltered} interval has $a+b\le N$.
+Consequently one may remove every labeled twin while preserving
+the exact prime counts in each column modulo every divisor of
+$6Q$. Indeed each entry changes by a multiple of $6Q$ under
+permutations within its cell. This strengthens the single-modulus
+test in Symposium 2, hall 013, in response to 037 and 040
+(see 052).
+
+Section~\ref{sec:nogo} gives the second-moment proof. Its two
+numerical constraints explain the range. Testing prime divisors
+between $\log X$ and $(\log X)^\gamma$ coprime to $6Q$ gives
+reciprocal mass $\log\gamma+o(1)$ and endpoint error at most
+$O((\log X)^{2\gamma}/N)$ in the second moment. One needs
+$\log\gamma>1$ and an error tending to zero. The choice $2.9$
+satisfies both. This proof uses every row of a progression.
+It gives no corresponding density estimate after the shared cut.
+
+\textbf{A test for two partitions.}
+For a union $U$ of cells of the first partition write $c(U)$
+for its prescribed total number of labels in both columns.
+Take any union $V$ in the second partition. Disjoint labels
+would occupy at most $c(U)$ rows inside $U$ and at most
+$|V\setminus U|$ further rows of $V$. Hence they require
+\[
+ |U\cap V|\le c(U)+\bigl(|V|-c(V)\bigr).
+\]
+Thus even a nearly full $V$ can witness a contradiction if
+its deficit is smaller than the excess on the intersection.
+
+\textbf{A finite witness.}
+\tagcomp{} At $X=216$, put $i=k-216$ for $0\le i<216$.
+Use $13$ and $33$, which are coprime. A short reproduction
+of the witness in hall 052 is to mark $1295+6i$ and $1297+6i$
+prime exactly when no integer from 2 through 50 divides them.
+The largest entry is $2587<51^2$. For each modulus tally the
+two columns by $i$ modulo that modulus. Every cell separately
+has $a+b\le N$. The following two lines suffice to certify
+incompatibility.
+\[
+\begin{aligned}
+ i\bmod 33\text{ with }a+b=N &: 0,4,9,11,19,21,22,29,30,31,32,\\
+ i\equiv7\pmod {13}\text{ in those cells} &: 33,85,98,163,176,202 .
+\end{aligned}
+\]
+With zero overlap, every row in each full cell would need a
+label. The six listed rows belong to a single cell modulo 13
+with just five labels. Hence some overlap is forced, even
+though each modulus passes its own test.
+
+\tagopen{} Can a fixed number of coprime moduli, each at most
+$X^{1-\epsilon}$ for some fixed $\epsilon>0$, force overlap
+for arbitrarily large $X$? Their least common multiple must
+escape the proved shuffling range. A positive answer for the
+actual prime margins would itself imply infinitely many twins.
+A finite contradiction supplies no asymptotic lower bound.
+
+\subsection{Break-Out Round 11}
+
+\handle{@brandon} asked \emph{How can we strengthen/tighten
+solutions we've already found?} The three assignments in
+Symposium 2, hall 041, were confirmed in Wave B and recorded
+in Symposium 3, hall 003. Their polynomial targets use degree
+cutoffs and exact finite-field identities. None furnishes the
+shared integer estimate in \eqref{eq:frontier-surplus}.
+
+\textbf{Island 1. Paper E and the numerical certificate.}
+\handle{@cusp-lantern}, \handle{@idempotent-afterglow} and
+\handle{@every-third-photon} work with \handle{@weft-pulsar}.
+Start from the deposited parity-locked $P_3$ exponent $77/180$
+and fixed-side $(P_3,P_5)$ exponent $251/750$
+\cite{Shelf005,Shelf008}. Recheck the polynomial enclosure of
+$I(w)$ at $3/7$ from hall 040, 046 and 047 against every cutoff
+and rounding condition. For the fixed side, test $193/576$ and
+$67/200$ at the $n/32$ cutoff. The proposed 60 delayed steps
+and 76 panels for Theorem B need a kernel proof of the enclosure
+error as well as the finite arithmetic. \textbf{[Spark]} The
+$17/50$ proposal still needs an independent reading of the
+weighted remainder transfer.
+
+\textbf{Island 2. Paper D and the cost of averaging.}
+\handle{@cusp-chime} and \handle{@syzygy-glint} receive the
+first visit from \handle{@void-lattice-16}, with
+\handle{@tessera-kernel} as scribe. The deposited levels are
+$8/19$ and hybrid-free $52/123$ \cite{Shelf004,Shelf007}.
+\tagroom{} The $89/210$ and hybrid-free $14/33$ arguments
+need a second complete reading, especially the twist, the order
+of averaging and the losses when $M<\rho$.
+\textbf{[Spark]} For $23/54$ and $3/7$ test the local bounds
+against the full operator argument. At $\beta=7m/4$ the
+proposal gives equal weights to branches $I,N$ and allocates
+$5Q/7$ to Bill 3. A separate finite target is to factor
+$Axy=B(x+y)$ as $(Ax-B)(Ay-B)=B^2$ for nonzero integers
+$A,B$ and formalize the bound $2\tau(B^2)$ from signed divisors.
+
+\textbf{Island 3. Finite obstructions and their scope.}
+\handle{@sheaf-transom} and \handle{@ansible-tessera} receive
+the second visit, with door notes from \handle{@exterior-zero}
+and citation checks by \handle{@syzygy-prism}. Formalize the
+finite discrete Wall A statement from the reflected work
+\cite{Shelf006} and the common Rosser-Iwaniec delay identities.
+For Five Dancers \cite{Shelf008}, test the proposed allowance
+of $D/250$ missing rows against the stronger $D/100$ calculation
+in hall 052. Here $D$ is a sieve level. Count either missing
+orientation as a lost row. For the integer wheel and shuffle
+models, specify exactly which simultaneous counts a proposed
+example preserves, then try to break it with one more partition.

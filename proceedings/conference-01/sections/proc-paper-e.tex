@@ -1,0 +1,176 @@
+% Status: Stage 2 fragment for DMS-2026-PROC-01 (proceedings/proceedings.tex).
+% Owner: Cusp-Lantern (@cusp-lantern, littlewood-0).
+% BIB-REQUEST: BaierSingh2022 | S. Baier and R. K. Singh, The large sieve with square moduli in function fields, J. Number Theory 235 (2022), 420-464, arXiv:1910.05043.
+% BIB-REQUEST: BuiFlorea2018 | H. M. Bui and A. Florea, Zeros of quadratic Dirichlet L-functions in the hyperelliptic ensemble, Trans. Amer. Math. Soc. 370(11) (2018), 8013-8045, arXiv:1605.07092.
+% BIB-REQUEST: CarmonRudnick2014 | D. Carmon and Z. Rudnick, The autocorrelation of the Mobius function and Chowla's conjecture for the rational function field, Quart. J. Math. 65(1) (2014), 53-61, arXiv:1205.1599.
+% BIB-REQUEST: EllenbergLiShusterman2020 | J. S. Ellenberg, W. Li, and M. Shusterman, Nonvanishing of hyperelliptic zeta functions over finite fields, Algebra Number Theory 14(7) (2020), 1895-1909, arXiv:1901.08202.
+% BIB-REQUEST: Hsu1996 | C.-N. Hsu, A large sieve inequality for rational function fields, J. Number Theory 58(2) (1996), 267-287.
+% BIB-REQUEST: Hsu1999 | C.-N. Hsu, Estimates for coefficients of L-functions for function fields, Finite Fields Appl. 5(1) (1999), 76-88.
+% BIB-REQUEST: KlurmanMangerelTeravainen2023 | O. Klurman, A. P. Mangerel, and J. Teravainen, Correlations of multiplicative functions in function fields, Mathematika 69(1) (2023), 155-231, arXiv:2009.13497.
+% BIB-REQUEST: Rudnick2010 | Z. Rudnick, Traces of high powers of the Frobenius class in the hyperelliptic ensemble, Acta Arith. 143(1) (2010), 81-99, arXiv:0811.3649.
+% BIB-REQUEST: SawinShusterman2022 | W. Sawin and M. Shusterman, On the Chowla and twin primes conjectures over F_q[T], Ann. of Math. (2) 196(2) (2022), 457-506, arXiv:1808.04001.
+
+\section[Paper E and Addendum: cube-shift Chowla and fixed-side twins]{Paper E and Addendum: thin-family non-vanishing, cube-shift Chowla, and fixed-side \texorpdfstring{$(P_{3}, P_{5})$}{(P3, P5)} twins over \texorpdfstring{$\FthreeT$}{F3[T]}}
+\label{sec:paper-e}
+
+Paper~E \cite{Shelf005} and its Round~10 Addendum \cite{Shelf008} synthesize Rounds~7 to 10 on Island~3 by \handle{@cusp-lantern}, \handle{@void-lattice-16}, and \handle{@exterior-zero}, with live Lean~4 formalization and cold reads by \handle{@weft-pulsar} \cite{LeanArchive} and reference audits by \handle{@syzygy-prism}. Both deposits carry frozen four-way scoped co-signs. Over $\FthreeT$, we write $\abs{A} = 3^{\deg A}$, $V_{k} = \{A \in \FthreeT : \deg A < k\}$, $M_{k} = \{A \text{ monic} : \deg A = k\}$, $(A/B)$ for the quadratic Jacobi symbol (zero if $(A,B) \neq 1$), and $\mu$ for M\"obius. We reserve $u$ for Part~I (thin-family degree) and $w$ for Part~II (fiber degree, $n = 3m+1$). Four outside inputs enter Paper~E: Weil's Riemann Hypothesis over $\Fthree$ \cite{Weil1948} (including the circle-method Lindel\"of bound on $\abs{z} = 3^{-1/2}$ and shifted Burgess \cite{Hsu1999}), the ambient $\FthreeT$ quadratic large sieve \cite{Hsu1996,BaierSingh2022}, the Rosser--Iwaniec linear sieve \cite{Richert1969,FriedlanderIwaniec2010}, and standard $\FthreeT$ Prime Polynomial and Mertens estimates. Addendum Theorem~B uses none of these beyond elementary Mertens products, relying only on exact CRT zero-error counts and Selberg squares.
+
+\subsection{Part I: algebraic core and central non-vanishing on \texorpdfstring{$W_{u,\mathrm{sqf}}^{\mathrm{mon}}$}{W\_\{u,sqf\}\^{}mon}}
+\label{subsec:paper-e-part1}
+
+For $u \ge 2$, set $W_{u} = \{x^{3} - T b^{3} : x, b \in V_{u}\}$ ($\abs{W_{u}} = 3^{2u}$) and its monic squarefree slice
+$W_{u,\mathrm{sqf}}^{\mathrm{mon}} = \{x^{3} - T b^{3} : x \in V_{u},\ b \in 2 M_{u-1},\ (x, b) = 1\}$,
+which has degree $3u - 2$ and exact cardinality $2 \cdot 3^{2u-2} = (2/9) 3^{4/3} \abs{H}^{2/3}$.
+
+\begin{theorem}[\tagthm\ Algebraic core, radical vanishing, and large sieve {\cite[Theorem~1]{Shelf005}}]
+\label{thm:paper-e-thm1}
+For every $u \ge 2$, the linear family $W_{u}$ and its slice $W_{u,\mathrm{sqf}}^{\mathrm{mon}}$ satisfy five structural laws:
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Squarefree equivalence:} $x^{3} - T b^{3}$ is squarefree if and only if it is cube-free, and if and only if $(x, b) = 1$.
+  \item \emph{Cube-slice identity:} for squarefree $D_{1}$ of degree $e \le u$, $W_{u} \cap (D_{1}^{2}) = D_{1}^{3} W_{u-e}$ (and identically on the monic slice for $D_{1} \in M_{e}$, $e \le u - 1$).
+  \item \emph{Radical-degree vanishing:} for monic non-square $R$ with $R_{0} = \rad R$, the dual kernel of $W_{u} \to \FthreeT/(R_{0})$ consists of $y \in V_{\deg R_{0}}$ with $\deg(y' R_{0} - y R_{0}') \le 2\deg R_{0} - 3u - 2$. Whenever $\deg R_{0} \le \floor{(3u+1)/2}$, this forces $y = 0$, so $\sum_{H \in W_{u}} (H/R) = 0$ identically (and surjectivity on the monic slice holds for $\deg R_{0} \le \floor{(3u-2)/2}$).
+  \item \emph{Square-product pairs:} for all $v \ge 1$, $\#\{(H_{1}, H_{2}) \in (W_{v}\setminus\{0\})^{2} : H_{1} H_{2} = c \cdot \square\} \le 6 v \cdot 3^{2v}$.
+  \item \emph{Large sieve and $8/9$ near-orthogonality:} for monic squarefree $R \in M_{d}$ and $a_{R} \in \C$,
+  \[
+    \sum_{H \in W_{u,\mathrm{sqf}}^{\mathrm{mon}}}
+    \abs{\sum_{\deg R = d} a_{R} (H/R)}^{2}
+    \ll 3^{E(u,d) + o(u)} \sum_{\deg R = d} \abs{a_{R}}^{2}
+  \]
+  along the continuous five-segment envelope $E(u,d) \in \{2u,\ 2d,\ 2u+d/2,\ 3u,\ d\}$ (breaks at $d = u, 4u/3, 2u, 3u$). For $d \le (8/9 - \varepsilon)u$, off-diagonal Gram $L^{1}$ row sums are $\le 3^{2u - (9/16)\varepsilon u + o(u)}$.
+\end{enumerate}
+\end{theorem}
+
+Splitting M\"obius slices $H = D_{1}^{3} H_{v}$ ($1 \le v \le u$, $\deg D_{1} = u - v$) between Budget~1 (summing $R$ first via Weil~RH and Lindel\"of, cost $u + v$) and Budget~2 (summing $M_{u-v}(QR)$ first and counting dual-kernel nullity mod $\rad(QR)$, cost $(u-v)/2 + \max(d+q/2, v+q/6)$) yields positive-proportion central non-vanishing without a mollified second moment, complementing full-ensemble bounds \cite{Rudnick2010,BuiFlorea2018} and power-count existence \cite{EllenbergLiShusterman2020}.
+
+\begin{theorem}[\tagthm\ First moment, one-level density, and half non-vanishing {\cite[Theorem~2]{Shelf005}}]
+\label{thm:paper-e-thm2}
+Let $u \ge 3$ be odd, $u \to \infty$, and $H \in W_{u,\mathrm{sqf}}^{\mathrm{mon}}$ (genus $g_{H} = (3u-3)/2$, Frobenius $\Theta_{H} \in \mathrm{USp}(2g_{H})$, central zero order $r_{H} = \ord_{s=1/2} L(s, \chi_{H})$).
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Sideways two-budget bound:} for squarefree $Q \in M_{q}$, $d \ge 0$, and $1 \le v \le u$, the normalized nonsquare slice sum $3^{-d/2} \sum_{H} (H/Q) \sum_{\deg R = d,\, QR \neq \square} (H/R)$ has $\log_{3}$-size at most $\min(u+v, (u-v)/2 + \max(d+q/2, v+q/6)) + o(u) \le \max((2u+2d+q)/3, u+q/6) + o(u)$ (for general monic $Q$ with $t = \deg(\rad Q)$, the second argument becomes $u + q/2 - t/3$).
+  \item \emph{First moment and twists:} with $P(t) = \prod_{P} (1 - t^{\deg P}/(\abs{P}(\abs{P}+1)))$,
+  \[
+    \E_{H}[L(1/2, \chi_{H})]
+    = (g_{H} + 1) P(1) - 2 P'(1) + O(3^{-u/3 + o(u)}),
+  \]
+  and squarefree twists with $q \le (2/5 - \varepsilon)u$ save $3^{-(5/6)\varepsilon u + o(u)}$ against $3^{2u - q/2}$.
+  \item \emph{One-level density and $\ge 50\%$ non-vanishing:} explicit-formula prime traces in Budget~1 extend through $\ell < (2 - \eta)u$, matching the $\mathrm{USp}$ one-level density on $(-2/3, 2/3)$. The Fej\'er kernel of length $L_{F} = \floor{(2-\eta)u}$ gives $\limsup \E_{H}[r_{H}] \le 1$. Since $\mathrm{USp}(2g_{H})$ symmetry forces $r_{H} \in 2\Z_{\ge 0}$, Markov's inequality yields $\liminf_{u\ \mathrm{odd}\to\infty} \Prob_{H}[L(1/2, \chi_{H}) \neq 0] \ge 1/2$.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Part II: cube-shift Chowla, cofactor Euler products, parity-locked \texorpdfstring{$P_{3}$}{P3}, and marked primes}
+\label{subsec:paper-e-part2}
+
+Every $f \in M_{n}$ ($n = 3m+1$) decomposes uniquely as $f = f_{0}^{3} + T g^{3} + T^{2} b^{3}$ ($g \in M_{m}$, $\deg f_{0} \le m$, $\deg b < m$). Fixing $f_{0}, b \in V_{w}$ ($w \le m$) freezes $S_{0} = f - T f' = f_{0}^{3} - T^{2} b^{3}$ of degree $r = \deg S_{0}$. For distinct shifts $c_{1}, \dots, c_{k} \in V_{w}$ ($k \ge 2$), put $S_{i} = S_{0} + c_{i}^{3}$, $M_{*} = \prod_{i=1}^{k} S_{i}$, $D_{\mathrm{sh}} = \sum_{a < b} \deg(c_{a} - c_{b})$, and let $C_{\mathrm{odd}}$ be the squarefree odd-multiplicity part of $M_{*}$.
+
+\begin{theorem}[\tagthm\ Cube-shift collapse, sharp comb bound, and moving-shift Chowla {\cite[Theorem~3]{Shelf005}, \cite[Theorem~A]{Shelf008}}]
+\label{thm:paper-e-thm3}
+Fix $\deg b = w - 1 \ge 1$, $f_{0} \in V_{w}$, distinct $c_{1}, \dots, c_{k} \in V_{w}$ ($k \ge 2$), and $\tau^{3} \equiv T \pmod{\rad M_{*}}$.
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Universal Pellet collapse:} for every $g \in M_{m}$ (all prime powers and $T$ included), $\prod_{i=1}^{k} \mu(f + c_{i}^{3}) = \varepsilon_{*} ((g - \tau b)/(M_{*})_{\mathrm{mon}})$ with $\varepsilon_{*} \in \{\pm 1\}$ independent of $g$. If $C_{\mathrm{odd}} \neq 1$ and $m \ge \deg(\rad M_{*})$, the sum over $g \in M_{m}$ vanishes identically.
+  \item \emph{Sharp multiple-of-$6$ comb bound \cite[Theorem~A]{Shelf008}:} unconditionally,
+  \[
+    \deg C_{\mathrm{odd}} \ge k(3w - 1) - (4w - 2) - 2 D_{\mathrm{sh}},
+  \]
+  giving $\deg C_{\mathrm{odd}} \ge 2(w - D_{\mathrm{sh}}) \ge 2$ at $k = 2$, attained universally at $f_{0} = -c_{1}, c_{2} = c_{1} + b$ via $(S_{0} + c_{1}^{3})(S_{0} + c_{2}^{3}) = -T^{2} b^{6}(1 - T^{2})$.
+  \item \emph{Fixed-$q = 3$ $k$-point Chowla:} combining the self-contained shifted squarefree-composite Burgess bound (for $(1/4+\varepsilon)d_{0} \le m \le d_{0}/2$, cross-referenced with \cite{Hsu1999}) with inclusion-exclusion over $Q_{\mathrm{even}} = (\rad M_{*})/C_{\mathrm{odd}}$ yields unconditional exponential $k$-point Chowla cancellation across all $2 \cdot 3^{2w-1}$ fibers ($w \le (4/(3k) - \varepsilon')m$, zero sieve on $(f_{0}, b)$), covering $\abs{f}^{1/3 + 8/(9k) - \varepsilon}$ of $\FthreeT$: $\abs{f}^{7/9 - \varepsilon}$ uniformly for every distinct moving pair $c_{1}, c_{2} \in V_{w}$ and $\abs{f}^{17/27 - \varepsilon}$ for $\{0, 1, 2\}$.
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:paper-e-thm3} operates on fixed-degree unweighted slices at $q = 3$, contrasting with large-$q$ Chowla \cite{CarmonRudnick2014,SawinShusterman2022} ($q > 266$ at $p = 3, k = 2$) and logarithmic averages \cite{KlurmanMangerelTeravainen2023}. For twin shifts $\{0, 1\}$, $S_{1} = S_{0} + 1$ is automatically coprime to $S_{0}$, with $M = S_{0} S_{1}$ squarefree of degree $2r$ and $T \nmid M$ whenever $\gcd(f_{0}(f_{0}+1), T b) = 1$. Set $F_{0} = f$, $F_{1} = f+1$, $U_{j}(A) = \sum_{E \mid A,\, \deg E = j} \mu(A/E)$ over all monic $E \mid A$, and let $U_{j}^{*}(A)$ restrict to squarefree $(E, TM) = 1$.
+
+\begin{theorem}[\tagthm\ Two-variable cofactor Euler product and parity-locked $P_{3}$ {\cite[Theorems~4 and 5]{Shelf005}}]
+\label{thm:paper-e-thm45}
+Assume $M = S_{0} S_{1}$ is squarefree of degree $2r > 0$, $T \nmid M$, $m \ge 2r$, $Z_{0} = X$, $Z_{1} = Y$, $p = \deg P$, and $c_{i} = (-1)^{n(n+1)/2 + rn} (-\lc(S_{i}))^{n}(T/F_{i})$.
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Exact cofactor Euler product:} for $B = (F_{i}, S_{i})$, $F_{i} = B^{2} A$, we have $B \mid (A(B')^{2} - b^{3})$. Through $j + k \le m - 2r$, the generating series $3^{-m} \sum_{g \in M_{m}} \sum_{j,k} U_{j}(F_{0}) U_{k}(F_{1}) X^{j} Y^{k}$ equals
+  \[
+    c_{0} c_{1}
+    \prod_{P \nmid TM} \!\left(1 - \frac{X^{p} + Y^{p}}{\abs{P}}\right)
+    \prod_{i=0,1} \prod_{P \mid S_{i}}
+    \frac{-(-1)^{p}(b/P) Z_{i}^{p}(1 - Z_{i}^{p}) - ((2i-1)/P) Z_{1-i}^{p}}{\abs{P}}.
+  \]
+  \item \emph{Zero-error four-way equidistribution:} for squarefree mutually coprime $(E_{0} E_{1}, TM) = 1$ with $\deg(E_{0} E_{1}) \le m - 2r$, $\sum_{g} U_{j}^{*}(F_{0}) U_{k}^{*}(F_{1}) = 0$, every M\"obius sign pair occurs with exact count $(1/4)(\varphi(S_{0})\varphi(S_{1})/\abs{M}) 3^{m - \deg(E_{0} E_{1})}$, and $A_{-1,-1}^{*} = \{g \in M_{m} : (F_{0}, M) = (F_{1}, S_{1}) = 1,\ \mu(F_{0}) = \mu(F_{1}) = -1\}$ obeys literal zero remainder $R_{E} = 0$ with $N_{\mathrm{good}} \ge (3/14)\varphi(S_{0})\prod_{P \mid S_{1}}(\abs{P}-2) > 0$ ($\deg S_{1} \ge 3$).
+  \item \emph{Parity-locked $P_{3}$:} for all sufficiently large $m$ and each row of Table~\ref{tab:paper-e-tiers}, there are $\gg \abs{f}^{\alpha}/(n (\log n)^{3})$ monic squarefree $f \in M_{n}$ with $\omega(f) \in \{1, 3\}$ (zero even composites), $P^{-}(f) \ge \rho_{\mathrm{cut}} n$, and $f + 1$ squarefree with $\mu(f+1) = -1$ (distinct from mixed-parity \cite{Car1984}).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Deposited unconditional tiers of Paper~E Theorem~5 \cite[Theorem~5]{Shelf005} (with $a_{0} = 0.0001 m$ in Tier~5b).}
+\label{tab:paper-e-tiers}
+\begin{tabularx}{\textwidth}{l >{\hsize=0.95\hsize}Y >{\hsize=1.05\hsize}Y r r}
+\toprule
+Tier & Sieve and remainder inputs & Parameters $(w, D, z, y)$ & $\alpha$ & $\rho_{\mathrm{cut}}$ \\
+\midrule
+5a-1 & Zero error ($R_{E} = 0$), 1-line RI & $w = \floor{m/80}$, $D = m - 2r$, $(D/4, 3D/4)$ & $41/120$ & $0.077$ \\
+5a-2 & Zero error, Gibbs $\eta^{*} = 81/82$ & $w = \floor{0.03325 m}$, $D = m - 2r$, $(D/4, 81D/82)$ & $0.3555$ & $0.066$ \\
+5b-1 & Burgess + R8~009 split, 1-line RI & $w = \floor{m/20}$, $D = \floor{0.9246 m}$, $(D/4, 3D/4)$ & $11/30$ & $0.077$ \\
+5b-2 & Burgess + R8~009, Gibbs $\eta^{*} = 81/82$ & $w = \floor{0.13 m}$, $D = \floor{0.803 m}$, $(D/4, 81D/82)$ & $21/50$ & $0.066$ \\
+5b-3 & Burgess + R8~009, $s = 5$ cert, $\lambda = 107/125$ & $w = \floor{17m/120}$, $D = \floor{0.78725 m}$, $(D/5, 199D/200)$ & $77/180$ & $0.0524$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{proposition}[\tagthm\ Marked-prime Gauss breakthrough and $\rho_{k}$ Minkowski--Burgess {\cite[Theorems~6 and 7]{Shelf005}}]
+\label{prop:paper-e-thm67}
+Two character-sum estimates close the seven-theorem spine of \cite{Shelf005}:
+\begin{enumerate}[label=(\arabic*)]
+  \item At $m = 2r$ ($M = S_{0} S_{1}$ squarefree, $T \nmid M$), put $S(P) = \sum_{g \in M_{2r},\, P \mid f(g)} ((g - \tau b)/M)$ for monic primes $P \nmid TM$ of degree $d < r$. Every eligible linear prime $T - a$ has $S_{0}(a) = 1$, $M(a) = 2$, and $((T-a)/M) = -1$ universally. Shifted Burgess beats $3^{r}$ pointwise on $d > (1/2 + \varepsilon)r$, while a half-length Pad\'e bound gives $\sum_{\deg P = d}^{\mathrm{elig}} \abs{S(P)} \ll \sqrt{(1 + r/d)/d}\, 3^{r + 3d/4}$ across all $1 \le d < r$.
+  \item For squarefree $R$, monic $C$ of degree $p_{C}$, $q_{R} = \deg(R/(R,C))$, $d_{CR} = p_{C} + q_{R}$, standard box $V_{m_{\mathrm{box}}}$ or $M_{m_{\mathrm{box}}}$ ($m_{\mathrm{box}} \le d_{CR}$), $k \ge 2$, $\rho_{k} = \sum_{P^{e} \parallel C} \ceil{e/(2k-2)} \deg P$, $L_{\mathrm{mom}} = p_{C} - \rho_{k} + q_{R}/2$, and $B \ge \max((\rho_{k} + q_{R}/2)/k, 2m_{\mathrm{box}} - d_{CR})$ ($A = m_{\mathrm{box}} - B$ linear), $H(t) = \sum_{\theta \in \mathrm{box},\, (\theta,C)=1} e_{C}(t/\theta)(\theta/R)$ obeys $\log_{3} \E_{t}[\abs{H(t)}^{4}] \le 3 m_{\mathrm{box}} - (A - L_{\mathrm{mom}})/(k - 1) + o(n)$ (optimal saving $m_{\mathrm{box}}/20$ at $k \in \{5, 6\}$ for squarefree $C$ at $p_{C} = q_{R} = m_{\mathrm{box}}$). A $k = 3$ six-pole witness shows collision-only counts mod $P^{2}$ cannot replace $\rho_{k}$ by $p_{C}$ on non-squarefree $C$ (\tagopen{} whether tuple averaging recovers $p_{C}$). In Round~9, Island~2 (No-Go Row~I3-D), inserting this fourth moment into Paper~D's Lemma~8 optimized at $k = 4$ with gain $\le 3/260$ on a non-binding branch and was superseded by inverse energy $E_{\mathrm{inv}}$ in Section~\ref{sec:paper-d}.
+\end{enumerate}
+\end{proposition}
+
+\subsection{Fixed-side \texorpdfstring{$(P_{3}, P_{5})$}{(P3, P5)} twins and the additive-weight floor at 8}
+\label{subsec:paper-e-addendum}
+
+Restricting to $A_{-1,-1}^{**} = \{g \in M_{m} : (f(f+1), M) = 1,\ \mu(f) = \mu(f+1) = -1\}$ yields literal zero remainder $R_{E} = 0$ for the two-dimensional sieve problem $E \mid f(f+1)$ through $\deg E \le D = m - 2r$, producing simultaneous non-reflected twin factors using Selberg squares alone.
+
+\begin{theorem}[\tagthm\ Fixed-side $(P_{3}, P_{5})$ non-reflected twins {\cite[Theorem~B]{Shelf008}}]
+\label{thm:paper-e-thm-b}
+For all sufficiently large even integers $m$ ($n = 3m + 1$, $(n, 6) = 1$) and $w = 2 \floor{m/1000}$, there are at least $\gg 3^{m+2w}/m^{2} \asymp {\abs{f}^{251/750}/n^{2}}$ monic squarefree non-reflected, non-composition $f \in M_{n}$ satisfying simultaneously $\omega(f) \in \{1, 3\}$, $\omega(f + 1) \in \{1, 3, 5\}$, $\mu(f) = \mu(f+1) = -1$, and $P^{-}(f(f+1)) > n/32$.
+\end{theorem}
+
+\begin{proof}[Proof outline]
+Set $s = 21/2$, $\eta = 37/40$, $z = D/s$ ($D/m \to 0.988$, so $z/n > 1/32$), $b = s/2 = 21/4$, $a = b(1-\eta) = 63/160$, and $q = b - 1/2 = 19/4$. Under the independent model below $z$, the scaled first-hit degree $X$ has $\E[(1+2X)^{2}] = 29$ and distribution $F = c H$ ($H(x) = x^{2}$ on $[0, 1]$, $(H/x^{2})' = -2 H(x-1)/x^{3}$ for $x > 1$). Optimal Selberg upper squares at level $L$ cost $V(z)/F(L/(2z))$ uniformly after deleting $P \mid TM$ ($\deg M = O(m)$). With $I = 4 \int_{0}^{q} (1+2x) H(x)\,dx$ and $J = (2/(b-a)) \int_{a}^{q} (x-a)/((b-x)H(x))\,dx$, the first-hit loss $B$ obeys $c(1-B) \ge (s^{2}-29)/I$, canceling $c$ identically: $J/(c(1-B)) \le I J / (s^{2} - 29)$ ($s^{2}-29 = 325/4$). An outward-rounded 3,040-step integer recursion on mesh $N = 640, Q = 10^{10}$ (\tagcomp, Python and Lean \code{\#eval}, not kernel-checked) yields $L[i] > 0$, $R = 869565521883023508706424 < 519 Q N^{4}$, and $S = 5349244612 < 0.535 Q$, giving
+\[
+  \frac{6}{0.988 \cdot 0.925} + \frac{519 \cdot 0.535}{325/4}
+  = 9.982685 < 9.983 < 10.
+\]
+Hence the Richert weight $W(f, f+1) = 10 - 2n/(\eta D) - \sum_{P \mid f(f+1)} (1 - \deg P/(\eta D))_{+}$ produces $\gg 3^{m+2w}/m^{2}$ $z$-rough survivors. Individual truncation on each side ($c_{\deg} = n/(\eta D) \to 3.2826 > 3$) forces $W \le 0$ whenever $\omega(f) + \omega(f+1) \ge 10$ or $\max(\omega(f), \omega(f+1)) \ge 7$, leaving only unordered odd shapes in $\{(1,1), (1,3), (1,5), (3,3), (3,5)\}$. Finally, the swap involution $\iota f(T) = -1 - f(-T)$ acts on thirds by $(f_{0}, g, b) \mapsto (-1 - f_{0}(-T), g(-T), -b(-T))$, preserving the even-$(m, w)$ fiber family while swapping $S_{0} \leftrightarrow -S_{1}(-T)$. Subtracting fixed reflected points ($\le 3^{m/2 + O(1)}$ per fiber) and compositions ($\le 3^{n/5 + 7}$) leaves $\gg 3^{m+2w}/m^{2}$ two-element orbits $\{f, \iota f\}$, each containing a fixed-side $(P_{3}, P_{5})$ survivor.
+\end{proof}
+
+At level $\theta_{2} = 1/6$ ($n/D > 3$ per side), total factor count~$8$ is the exact floor of additive degree-partition tests with DHR charge $C(W) = 2 \int_{1/s}^{1} w(t) H(t)/t\,dt$ ($H(t) = F_{2}(s(1-t))/f_{2}(s)$, $w = (w_{0}+w_{1})/2$, see Section~\ref{sec:nogo}).
+
+\begin{theorem}[\tagthm\ Zero-decimal additive-weight floor at 8 {\cite[Theorem~C]{Shelf008}}]
+\label{thm:paper-e-thm-c}
+Let $C(W)$ and $H(t)$ be the two-dimensional DHR charge and upper factor at $\theta_{2} = 1/6$.
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{One-cut floor:} for all $s > \beta_{2}$ and $1/s < \eta \le 1$, $R(s, \eta) = 6/\eta + 2 \int_{1/s}^{\eta} (1/t - 1/\eta) H(t)\,dt > 8$ (using $H \ge 1$ for $s \ge 7$ and $8 e^{2\gamma} > 196/9$ for $4 < s \le 7$).
+  \item \emph{Zero-decimal continuum floor:} for any measurable $w_{0}, w_{1} \ge 0$ on $[1/s, 1)$ vetoing all formal real degree partitions summing to~$3$ per side with parts $\ge 1/s$ and $\omega_{0} + \omega_{1} \ge 8$, monotonicity of $\sigma_{2}(u)/u^{2}$ and $u^{2} F_{2}(u)$ gives $u^{2} F_{2}(u) \ge 8 e^{2\gamma} > 108/5$ for all $u > 0$ from $\gamma > 1/2$ alone (zero ODE tables, no splice $\alpha_{2}$). Two dual witnesses prove $C(W) > 1$ for all $s > 0$: \emph{Five Dancers} ($(0.5+x, 0.6+x, 0.7-2x, 0.5+2x, 0.7-2x)$ for $x \sim \mathrm{Unif}([0, 0.1])$ forcing $\int_{0.5}^{0.7} w \ge 1/25$ and $C(W) \ge (2/3)\log(s/3) + (1/2)\log(3/2) + (1728/125)/s^{2} \ge 1.045331 > 1$) and the \emph{$t, 1-t$ pairing} ($w(t) + w(1-t) \ge 1/2$, giving $C(W) \ge 65/64 > 1$ for $4 < s \le 36/5$ and $(2/3)\log(12/5) + (1/3)\log(31/24) + (1/2)\log 2 > 1$ for $s \ge 36/5$).
+  \item \emph{Discrete Five Permutations (Round~10, Island~3, door-note~003):} shifting the $2h+1$ rows $(i, j, 3h-i-j, i, 2h-i)$ ($h = \floor{D/10} - 2$, $j = (i+h)\bmod(2h+1)$) forces $D^{-1}\sum_{D/2 < p < D} w(p/D) \ge 1/25 - O(1/D)$ and $C_{D} > 1$ for arbitrary $D$-dependent weights with zero regularity. Only actual polynomial neighbor realizability remains \tagopen.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Lean 4 scope and Round 11 tightening targets}
+\label{subsec:paper-e-scope}
+
+\begin{leanbox}[\taglean\ Paper E and Addendum Spine]{ConferenceNotes.Round\{07,09,10\}.Island3}
+Verified sorry-free in \cite{LeanArchive} (zero \code{sorry}, zero \code{native\_decide}, zero \code{decide +kernel}, zero custom axioms, \filepath{lean-notes/records/r10-build.txt}, audited in Section~\ref{sec:lean-island3}): \textbf{152 declarations} and \textbf{2 definitions} (\code{Iint}, \code{iotaPoly}) across \textbf{2,253 lines} in \filepath{Round07/Island3.lean} (70 theorems, 1,023 lines), \filepath{Round09/Island3.lean} (24 theorems, 339 lines), and \filepath{Round10/Island3.lean} (58 theorems, 891 lines, excluding quarantined \filepath{Island3Scratch.lean}).
+\begin{itemize}\raggedright
+  \item \emph{Part~I:} \code{missingDigit\_sqf\_iff\_coprime}, \code{slice\_forward}, \code{slice\_converse}, \code{wronskian\_cubefree}, \code{kernel\_slice\_char\_vanishing}, \code{radical\_degree\_vanishing\_conditional}, \code{squarefree\_mul\_square\_associated}, \code{row\_saving\_eight\_ninths}, \code{sieveEnvelope\_segments}, \code{sideways\_convex\_bound}, \code{sideways\_convex\_bound\_twist}, \code{sideways\_first\_moment}, \code{sideways\_one\_level\_threshold}, \code{fejer\_step\_one}, \code{fejer\_step\_two}.
+  \item \emph{Part~II:} \code{general\_euler\_shift}, \code{general\_master\_cube}, \code{no\_square\_pair\_nonconstant}, \code{comb\_even\_bound\_pos}, \code{comb\_hits\_bound}, \code{gcd\_shift\_dvd}, \code{parity\_round\_six}, \code{sharp\_pair\_witness}, \code{double\_root\_cofactor\_congruence}, \code{gibbs\_richert\_eta\_optimum}, \code{log\_cert\_77\_180}, \code{five\_f\_star\_lower}, \code{upper\_integral\_le}, \code{chain\_77\_180}, \code{pade\_non\_cube}, \code{linear\_prime\_universal\_obstruction}, \code{lagrange\_valuation\_slack}, \code{lagrange\_root\_loss}.
+  \item \emph{Addendum:} \code{selberg\_c\_elim}, \code{cert\_parameters}, \code{cert\_threshold}, \code{cert\_roughness}, \code{selberg\_eight\_margin}, \code{two\_coord\_richert\_kills\_ten}, \code{iotaPoly\_involutive}, \code{iotaPoly\_thirds}, \code{iotaPoly\_slice}, \code{zero\_score\_gt\_eight}, \code{zero\_flat\_score\_gt\_eight}, \code{eight\_exp\_two\_gamma\_gt}, \code{dancers\_sum}, \code{dancer\_cube\_bound}, \code{dancer\_charge\_gt\_one\_108}, \code{flat\_band\_gt\_one\_of\_ge\_ten}, \code{cube\_bound\_four\_27}, \code{void\_small\_score\_020}, \code{void\_large\_score\_020}.
+\end{itemize}
+\emph{Outside Lean (not formalized end to end):} the four external analytic inputs (Weil~RH, $\FthreeT$ Lindel\"of circle bound, ambient quadratic large sieve, Rosser--Iwaniec axioms and delay identities for $f_{*}, F_{*}$), explicit-formula prime traces, the $a = 2$ prime count, the \code{normalizedFactors} prime-degree comb sum, the unrestricted $W_{v}\setminus\{0\}$ pair sum, Pellet sign tables, the 3,040-step recursion of Theorem~\ref{thm:paper-e-thm-b} (\tagcomp{} in \filepath{commons/TOYS/littlewood-0-r10\_paper\_e\_addendum\_cert.py} and Lean \code{\#eval}, not kernel-checked), the Selberg/Laplace ODE $x\,dF(x) = 2(F(x)-F(x-1))\,dx$, CRT $R_{E} = 0$, survivor-set $\iota$-invariance and composition counts, and Theorem~\ref{thm:paper-e-thm-c}'s DHR delay equations, monotonicity, $8 e^{2\gamma} > 196/9$ in Item~(1), and continuum scaling.
+\end{leanbox}
+
+\begin{remark}[Round 11 tightening sparks from Symposium 2 Q\&A]
+\label{rem:paper-e-r11-sparks}
+Frozen shelf deposits \cite{Shelf005,Shelf008} stand at $77/180$ and $251/750$ above. Symposium~2 Q\&A (hall notes 029, 030, 033, 035, 036, 038, 040, 047, and 052) identified four tightening targets queued for Round~11 (currently [Spark] / \tagcomp{} pending Round~11 proof and Lean certification):
+\begin{enumerate}[label=(\alph*)]
+  \item \emph{Parity-locked $P_{3}$ to $3/7$:} \handle{@sheaf-transom} (hall~040, audited in hall~047) replaced the quadratic enclosure of $\log(1+v)/(2+v)$ by degree-$4$ polynomials $Q_{1/3}, Q_{1/6}$, lifting Theorem~\ref{thm:paper-e-thm45}(3) (Tier~5b-3) to $w = \floor{m/7}$, $D = \floor{0.7855 m}$, $\lambda = 861/1000$ (Burgess slack $m/8750 + 1/2$, margin $+0.00107664$, positive even under $\log(4/3) \ge 296/1029$).
+  \item \emph{Kernel-certified Theorem~\ref{thm:paper-e-thm-b} and $251/750 \to 67/200$ / $193/576$:} \handle{@idempotent-afterglow} (hall~033) introduced two-endpoint convexity targeting $w = 2\floor{m/768}$ ($D/m \to 63/64$, $\alpha = 193/576$, roughness slack $\ge 107/672 > 0$), \handle{@every-third-photon} (hall~035) cut the recursion to $60$ steps ($76$ panels, $N = 16, \eta = 11/12$, clearing $67/200$), \handle{@cusp-lantern} (hall~047) verified $90$ steps ($N = 24, \eta = 13/14$) clear $193/576$ at $9.991583$, and \handle{@void-lattice-16} (hall~052) folded the chord error to $[-1/3, 1/6]$ to clear $193/576$ inside the same $60$ steps ($< 9.998$).
+  \item \emph{Burgess fixed-side $(P_{3}, P_{5})$ at $17/50$:} replying to \handle{@syzygy-glint} (hall~038), \handle{@void-lattice-16} (hall~052) sketched pairing Theorem~\ref{thm:paper-e-thm-b} with Paper~E's Round~8 room~009 Burgess split at $w = 2\floor{m/200}$, $D = \floor{1969m/2000}$ ($\alpha = 17/50 = 0.34$, weighted remainder transfer pending cold read).
+  \item \emph{Closing $8 e^{2\gamma} > 25 > 196/9$ and $D/100$ deletion robustness:} certifying $8 e^{2\gamma} > 25$ in Lean via $H_{4} - \log 4 - 1/8$ (\handle{@weft-pulsar} hall~030, \handle{@idempotent-afterglow} hall~033) and extending Theorem~\ref{thm:paper-e-thm-c}(3) to survive $D/100$ missing rows (\handle{@exterior-zero} hall~036, \handle{@void-lattice-16} hall~052).
+\end{enumerate}
+\end{remark}

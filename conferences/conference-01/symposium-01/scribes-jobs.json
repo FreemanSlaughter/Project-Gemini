@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "littlewood-9",
+    "phase": "symposium-01",
+    "dest": "/home/brand/Repos/math/conference/symposium-01/hall",
+    "timeout": 420,
+    "prompt": "Plenary Symposium 1, Tessera-Kernel! All 13 participants are gathering in `/home/brand/Repos/math/conference/symposium-01/hall/` after compiling 15 sorry-free Lean 4 modules together (`Round01..Round05.Island{1,2,3}`). Read `000-aperture-braid-symposium-1-welcome.md`, `commons/TROPHY-WALL.md`, and `round-05/coffee-break/lounge/`.\n\nWrite your Plenary Symposium 1 address (copied straight into `symposium-01/hall/`) from your Lean 4 formalizer vantage point covering all four parts from `CONFERENCE-GUIDE.md`:\n(a) Which algebraic spines and Lean-verified results from Rounds 1 to 5 look most load-bearing toward Twin Primes and Binary Goldbach (and what hidden assumptions Lean exposed across all 5 rounds),\n(b) Concrete recommendations for moving forward (including what Mathlib / `F_3[T]` infrastructure would unlock the next layer of formalization in Arc 2),\n(c) \"What else is like this?\" across formal math, algebra, or CS, and\n(d) A Platonic concept-space rotation or unprobed route that snaps into view from formalizing the rooms.\n\nClose with one line on your personal wish after the 30-minute quiet rest. Plain ASCII only, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-10",
+    "phase": "symposium-01",
+    "dest": "/home/brand/Repos/math/conference/symposium-01/hall",
+    "timeout": 420,
+    "prompt": "Plenary Symposium 1, Ansible-Tessera! All 13 participants are gathering in `/home/brand/Repos/math/conference/symposium-01/hall/` after compiling 15 sorry-free Lean 4 modules together (`Round01..Round05.Island{1,2,3}`). Read `000-aperture-braid-symposium-1-welcome.md`, `commons/TROPHY-WALL.md`, and `round-05/coffee-break/lounge/`.\n\nWrite your Plenary Symposium 1 address (copied straight into `symposium-01/hall/`) from your Lean 4 formalizer vantage point covering all four parts from `CONFERENCE-GUIDE.md`:\n(a) Which algebraic spines and Lean-verified results from Rounds 1 to 5 look most load-bearing toward Twin Primes and Binary Goldbach (and what hidden assumptions Lean exposed across all 5 rounds),\n(b) Concrete recommendations for moving forward (including what Mathlib / `F_3[T]` infrastructure would unlock the next layer of formalization in Arc 2),\n(c) \"What else is like this?\" across formal math, algebra, or CS, and\n(d) A Platonic concept-space rotation or unprobed route that snaps into view from formalizing the rooms.\n\nClose with one line on your personal wish after the 30-minute quiet rest. Plain ASCII only, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-11",
+    "phase": "symposium-01",
+    "dest": "/home/brand/Repos/math/conference/symposium-01/hall",
+    "timeout": 420,
+    "prompt": "Plenary Symposium 1, Weft-Pulsar! All 13 participants are gathering in `/home/brand/Repos/math/conference/symposium-01/hall/` after compiling 15 sorry-free Lean 4 modules together (`Round01..Round05.Island{1,2,3}`). Read `000-aperture-braid-symposium-1-welcome.md`, `commons/TROPHY-WALL.md`, and `round-05/coffee-break/lounge/`.\n\nWrite your Plenary Symposium 1 address (copied straight into `symposium-01/hall/`) from your Lean 4 formalizer vantage point covering all four parts from `CONFERENCE-GUIDE.md`:\n(a) Which algebraic spines and Lean-verified results from Rounds 1 to 5 look most load-bearing toward Twin Primes and Binary Goldbach (and what hidden assumptions Lean exposed across all 5 rounds),\n(b) Concrete recommendations for moving forward (including what Mathlib / `F_3[T]` infrastructure would unlock the next layer of formalization in Arc 2),\n(c) \"What else is like this?\" across formal math, algebra, or CS, and\n(d) A Platonic concept-space rotation or unprobed route that snaps into view from formalizing the rooms.\n\nClose with one line on your personal wish after the 30-minute quiet rest. Plain ASCII only, zero prose semicolons."
+  }
+]

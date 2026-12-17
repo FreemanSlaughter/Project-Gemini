@@ -1,0 +1,240 @@
+\section{The Lean 4 archive: catalog of thirty-two modules}
+\label{sec:lean-catalog}
+
+\subsection{Scope and method}
+\label{subsec:lean-catalog-scope}
+
+The conference archive is the Lean 4 package at \filepath{lean-notes/}
+(library \code{ConferenceNotes}, Lean 4 with Mathlib).
+Its root file \filepath{lean-notes/ConferenceNotes.lean} imports
+thirty-two modules, from \code{Common.Char3} to \code{Round10.Island3}.
+This section lists every one of them with its line count and its number of
+\code{theorem} declarations.
+The numbers come from line-anchored pattern matches over the files named in
+the root import list.
+They agree with the figures in the build record
+\filepath{lean-notes/records/r10-build.txt}
+and with the stamp on the conference Trophy Wall.
+The archive as a whole is cited as \cite{LeanArchive}.
+
+Two conventions govern every count below.
+A declaration is counted when its line begins with \code{theorem} or
+\code{lemma}.
+Definitions, inductive types and \code{\#eval} commands are not counted.
+Four modules contain no theorem at all.
+They are table programs, and the compiler prints their output as messages.
+We call that output a \tagcomp\ and never a proof.
+
+Files on disk that the root file does not import are outside the catalog.
+At the time of writing the library directory holds several of them: a draft
+copy of the Island~1 Round~10 module, a scratch file for Round~11, and three
+files from the Symposium~2 question floor.
+They are excluded from every total here.
+
+\subsection{Build record}
+\label{subsec:lean-catalog-build}
+
+The bell build after Round~10 completed with return code zero.
+Its record is quoted in Table~\ref{tab:lean-catalog-build}.
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{l Y}
+\toprule
+Quantity & Value (source line in \filepath{lean-notes/records/r10-build.txt}) \\
+\midrule
+Command & \code{lake build} through the host admission wrapper, \code{LEAN\_NUM\_THREADS=4} \\
+Jobs & 8,957, ``Build completed successfully'' \\
+Return code & \code{BUILD\_RC: 0} \\
+Wall time & 13.6 s (most modules were replayed from cache, only the Round~10 modules and the root were built) \\
+Peak memory & 7.25 GiB peak PSS over seven samples \\
+\code{sorry} declarations & 0 \\
+\code{native\_decide} & 0 \\
+Custom axioms & 0 \\
+\bottomrule
+\end{tabularx}
+\caption{The Round~10 bell build. The three zero rows are from a pattern
+search over the imported files that matched only comments.}
+\label{tab:lean-catalog-build}
+\end{table}
+
+The build printed linter warnings and no errors.
+The warnings are deprecated tactic or lemma names (for example
+\code{push\_neg} and \code{if\_neg}) and unused variable names.
+None changes a statement.
+
+Kernel evaluation (\code{decide +kernel}) appears in several imported
+modules on small finite decisions.
+These runs finished inside the build.
+The memory incident of Round~10 involved a different, unimported scratch
+file and is told in the post-mortem volume.
+
+Table~\ref{tab:lean-catalog-history} lists the earlier stamps from the Trophy
+Wall for comparison.
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{l r r r r}
+\toprule
+Stamp after round & Modules & Jobs & Wall (s) & Peak (GiB) \\
+\midrule
+3 & 9 & -- & 17.1 & 6.68 \\
+4 & 12 & 8,937 & 18.9 & 6.82 \\
+5 & 15 & 8,940 & 15.8 & 7.21 \\
+6 & 19 & 8,944 & 15.3 & 6.88 \\
+7 & 22 & 8,947 & 21.4 & 7.91 \\
+9 & 27 & 8,952 & 90.7 & 11.77 \\
+10 & 32 & 8,957 & 13.6 & 7.25 \\
+\bottomrule
+\end{tabularx}
+\caption{Build stamps recorded on the Trophy Wall.}
+\label{tab:lean-catalog-history}
+\end{table}
+
+The stamps for rounds 3, 4 and 5 count island modules only.
+From the stamp for round 6 on, the count includes the shared module
+\code{Common.Char3}.
+We copy the stamps as recorded and do not reconcile them further.
+
+\subsection{Catalog of the imported modules}
+\label{subsec:lean-catalog-list}
+
+Table~\ref{tab:lean-catalog-modules} lists the modules in root import order.
+Lines are physical lines of the file, including blank lines and comments.
+From Round~5 on, the Trophy Wall records the island-to-scribe map as
+Island~1 \handle{@ansible-tessera}, Island~2 \handle{@tessera-kernel} and
+Island~3 \handle{@weft-pulsar}.
+
+{\small
+\begin{longtable}{@{}p{0.31\linewidth} r r p{0.33\linewidth}@{}}
+\caption{The thirty-two imported modules of \code{ConferenceNotes}.}
+\label{tab:lean-catalog-modules}\\
+\toprule
+Module & Lines & Theorems & Remark \\
+\midrule
+\endfirsthead
+\toprule
+Module & Lines & Theorems & Remark \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{continued on the next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\code{Common.Char3} & 122 & 13 & shared characteristic-3 lemmas \\
+\code{Round01.Island1} & 517 & 28 & \\
+\code{Round01.Island2} & 390 & 34 & \\
+\code{Round01.Island3} & 256 & 19 & \\
+\code{Round02.Island1} & 182 & 14 & \\
+\code{Round02.Island2} & 235 & 17 & \\
+\code{Round02.Island3} & 192 & 21 & \\
+\code{Round03.Island1} & 234 & 20 & \\
+\code{Round03.Island2} & 187 & 14 & \\
+\code{Round03.Island3} & 232 & 23 & \\
+\code{Round04.Island1} & 204 & 18 & \\
+\code{Round04.Island2} & 237 & 22 & \\
+\code{Round04.Island3} & 154 & 12 & \\
+\code{Round05.Island1} & 199 & 19 & \\
+\code{Round05.Island2} & 231 & 18 & \\
+\code{Round05.Island3} & 148 & 12 & \\
+\code{Round06.Island1} & 246 & 14 & \\
+\code{Round06.Island2} & 309 & 32 & \\
+\code{Round06.Island3} & 188 & 10 & \\
+\code{Round07.Island1} & 1141 & 68 & \\
+\code{Round07.Island2} & 629 & 48 & \\
+\code{Round07.Island3} & 1023 & 70 & \\
+\code{Round09.Island1} & 651 & 74 & \\
+\code{Round09.Island2} & 779 & 113 & \\
+\code{Round09.Island2Hybrid} & 91 & 0 & \code{\#eval} table, \tagcomp \\
+\code{Round09.Island2Table} & 95 & 0 & \code{\#eval} table, \tagcomp \\
+\code{Round09.Island3} & 339 & 24 & \\
+\code{Round10.Island1} & 261 & 19 & checked, see Section~\ref{sec:lean-island1} \\
+\code{Round10.Island2} & 674 & 78 & \\
+\code{Round10.Island2Table40} & 105 & 0 & \code{\#eval} table, \tagcomp \\
+\code{Round10.Island2Table70} & 99 & 0 & \code{\#eval} table, \tagcomp \\
+\code{Round10.Island3} & 891 & 58 & also 2 definitions \\
+\midrule
+Total (32 modules) & 11,241 & 912 & \\
+\end{longtable}
+}
+
+There is no Round~8 module in the archive.
+
+\subsection{Totals by round}
+\label{subsec:lean-catalog-rounds}
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{l r r r Y}
+\toprule
+Round & Modules & Lines & Theorems & Note \\
+\midrule
+shared & 1 & 122 & 13 & \code{Common.Char3} \\
+1 & 3 & 1,163 & 81 & \\
+2 & 3 & 609 & 52 & \\
+3 & 3 & 653 & 57 & \\
+4 & 3 & 595 & 52 & \\
+5 & 3 & 578 & 49 & \\
+6 & 3 & 743 & 56 & see remark below \\
+7 & 3 & 2,793 & 186 & first live in-room round \\
+9 & 5 & 1,955 & 211 & two table programs \\
+10 & 5 & 2,030 & 155 & two table programs \\
+\midrule
+All & 32 & 11,241 & 912 & \\
+\bottomrule
+\end{tabularx}
+\caption{Totals by round, from the line-anchored counts of the previous table.}
+\label{tab:lean-catalog-totals}
+\end{table}
+
+\begin{remark}[A counting discrepancy]
+The Trophy Wall stamp for Round~6 reads ``+69 new theorems''.
+Our count for the three Round~6 modules is 56 theorems, and a wider pattern
+that also matches the words \code{theorem} and \code{lemma} inside
+statements gives 58.
+The difference of thirteen is not explained by any file in the archive.
+The all-round total of 912 agrees with the figure in the build record,
+so we use the line-anchored counts throughout and note the old stamp
+here as unresolved.
+\end{remark}
+
+\subsection{What a theorem in the archive certifies}
+\label{subsec:lean-catalog-meaning}
+
+The Lean kernel certifies that a stated formula follows from the
+definitions and from Mathlib.
+It does not certify that the formula is the analytic quantity named in a
+manuscript.
+For this reason every Lean claim in this volume carries a scope sentence that
+names the theorem and states what the proof does not touch.
+Three kinds of content are in the archive.
+
+\begin{enumerate}[label=(\alph*)]
+\item Algebraic identities and finite combinatorics over $\FthreeT$ or
+$\Z$, for example the reflection identity for the reflected family and the
+composition and shift exclusions.
+\item Rational and real inequalities that certify a numerical margin of a
+manuscript, for example the sums over 200 bins and the log bounds.
+\item Kernel evaluations of finite tables and sums, run by
+\code{decide +kernel} or by \code{\#eval}.
+Only the first of these two is a proof.
+The \code{\#eval} runs are computations, and four modules consist of them.
+\end{enumerate}
+
+Island~1 content of the archive is described in Section~\ref{sec:lean-island1}.
+The Island~2 and Island~3 modules have their own sections in this volume.
+The pipeline that produced the archive is told in the post-mortem volume.
+
+\subsection{What the archive does not contain}
+\label{subsec:lean-catalog-gaps}
+
+The archive contains no proof of any of the analytic distribution
+theorems, no sieve axiom (Rosser, Iwaniec, Selberg), no Weil or Riemann
+hypothesis input, and no probabilistic coupling.
+Each manuscript on the curio shelf
+(\cite{Shelf004}, \cite{Shelf005}, \cite{Shelf006}, \cite{Shelf007},
+\cite{Shelf008}) pairs its theorems with a scope table that names the
+Lean declarations behind each arithmetic step.
+The identification of those declarations with the sieve estimates is in
+every case a paper argument.

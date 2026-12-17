@@ -1,0 +1,125 @@
+⚠ [8940/8952] Replayed ConferenceNotes.Round06.Island1
+warning: ConferenceNotes/Round06/Island1.lean:109:53: This simp argument is unused:
+  X_pow_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_comp, mul_comp, pow_comp, X_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:201:38: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add, derivative_X,
+    sub_comp, mul_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:218:34: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero, zero_mul, zero_add,
+    one_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:219:70: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, derivative_X_pow, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero,
+    zero_mul, zero_add, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8945/8952] Replayed ConferenceNotes.Round07.Island1
+warning: ConferenceNotes/Round07/Island1.lean:181:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: ConferenceNotes/Round07/Island1.lean:186:35: `if_false` has been deprecated: Use `ite_false` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:223:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:234:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:255:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:560:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:578:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:638:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:666:8: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: ConferenceNotes/Round07/Island1.lean:741:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:775:15: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+ℹ [8946/8952] Built ConferenceNotes.Round09.Island2Hybrid (528ms)
+info: ConferenceNotes/Round09/Island2Hybrid.lean:89:0: "assignments=2687 max_score_60ths=84 positive=2\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),2) score_60ths=12\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_60ths=84"
+ℹ [8947/8952] Built ConferenceNotes.Round09.Island2Table (515ms)
+info: ConferenceNotes/Round09/Island2Table.lean:90:0: "assignments=2687 max_score_tenths=10 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+info: ConferenceNotes/Round09/Island2Table.lean:93:0: "assignments=3635 max_score_tenths=20 positive=8\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+✔ [8948/8952] Built ConferenceNotes.Round09.Island3 (5.7s)
+✔ [8949/8952] Built ConferenceNotes.Round09.Island2 (14s)
+⚠ [8950/8952] Built ConferenceNotes.Round09.Island1 (83s)
+warning: ConferenceNotes/Round09/Island1.lean:32:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:139:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:223:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round09/Island1.lean:284:41: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8951/8952] Built ConferenceNotes (4.1s)
+Build completed successfully (8952 jobs).

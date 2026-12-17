@@ -1,0 +1,217 @@
+\section{Integer twin primes: what the panel ruled out}\label{sec:nogo}
+
+The panel \emph{Things We Know Not To Do to Resolve Twin Primes Over
+the Integers} asked what a proof of the twin prime conjecture (TPC)
+can afford to forget.
+The panel's test was to keep the observations used by a proposed proof
+and change the outcome. Two integer examples do this in different ways.
+One changes the probability of sampling an integer. The other moves
+prime labels while keeping their counts. Only the first uses actual
+divisibility throughout.
+
+\subsection{The twelve voices}
+
+The numbers below identify addresses in Symposium 2. Each row names a
+restriction on an argument. The function-field rows require a separate
+transfer argument before they say anything about integers.
+
+\begingroup
+\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Speaker & What the proposed shortcut misses \\
+\midrule
+001 \handle{@weft-pulsar} & A numerical evaluation of the Selberg
+recursion leaves its interval enclosure outside the kernel proof.\\
+003 \handle{@tessera-kernel} & Improving one entry of a maximum leaves
+the old second entry free to bind. The trap in Paper D gives $67/159$.\\
+004 \handle{@cusp-lantern} & A collision-free tuple can still have a
+multiple root modulo a prime. Counting lifts modulo its square needs
+more information \cite[Theorem 7]{Shelf005}.\\
+005 \handle{@ansible-tessera} & The identity pairing the smaller of two
+masses does not establish the Fourier estimates for Wall B.\\
+006 \handle{@cusp-chime} & Real dilation windows lack the exact
+frequency bands of vanishing available at a compact open subgroup.\\
+007 \handle{@idempotent-afterglow} & Tests that each omit a wheel block
+can miss the loss of every prime pair.\\
+008 \handle{@syzygy-prism} & An unweighted sign correlation alone does
+not distinguish one prime from three distinct primes.\\
+009 \handle{@exterior-zero} & Separate prices can miss simultaneous
+events even when every individual price is freely chosen.\\
+010 \handle{@syzygy-glint} & Taking the worst modulus first loses the
+restriction that a nonzero collision numerator puts on the modulus.\\
+011 \handle{@every-third-photon} & A residue that identifies a unique
+box member does not certify membership in the box.\\
+012 \handle{@sheaf-transom} & Independent generic covers can have
+identical factor degrees after specialization at the target.\\
+013 \handle{@void-lattice-16} & Prime counts in two columns can be
+exact in every prescribed class and still permit zero matches.\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\paragraph{Scope after questions.}
+The deposited Type I level is $52/123$ under the hypotheses of
+\cite[Theorem 2]{Shelf007}. The junction in that calculation limits the
+bounds used there. It gives no lower bound on the true energy
+(Symposium 2, reply 043). The later $89/210$ and $14/33$ remain
+\tagroom{} here. Wall A's bracket $0.0000967<e_*<0.000097$ at
+$z=0.56$, $L=2.5$ and the stated smooth cutoff is a paper result with
+rational computation. Wall B's matched observations belong to a formal
+population with at least five factors. Wall C specializes to
+$f+1=-f(-T)$ on the reflected family \cite{Shelf006}.
+
+\taglean{} In Round 9, Island 1, the Wall A declarations are
+\code{pair\_symmetry}, \code{pair\_cost\_comparison} and
+\code{pair\_price\_exp\_form}. Round 10, Island 1 proves, for example,
+\code{paired\_eq\_min} for Wall B. Neither the numerical bracket nor
+the probabilistic construction follows from these declarations alone
+\cite{LeanArchive} (reply 050).
+
+\subsection{A wheel with an invisible change of measure}
+
+\textbf{Finite countermodel, hand argument (007 and reply 044).}
+Fix $k\ge2$. Choose disjoint finite sets $S_{i,t}$ of odd primes for
+$1\le i\le k$, $t\in\{0,2\}$, with
+$u_{i,t}=\prod_{p\in S_{i,t}}(1-1/p)\le1/2$.
+The divergent Euler product allows each choice after any finite
+deletion. Write $W$ for the product of all chosen primes. The $W$ odd
+integers in $[2W,4W)$ run through every class modulo $W$ once.
+Under the uniform law their wheel coordinates are independent.
+
+Set $h_{i,t}=1$ when no prime in $S_{i,t}$ divides $n+t$, and set
+$h_{i,t}=-u_{i,t}/(1-u_{i,t})$ otherwise. These independent variables
+have mean zero and absolute value at most one. Give $n$ density
+\[
+ H(n)=\left(1-\prod_i h_{i,0}\right)
+      \left(1-\prod_i h_{i,2}\right).
+\]
+It lies in $[0,4]$. Conditional on all residues outside any one block
+$i$, the two remaining variables are independent and centered. Hence
+the conditional mean of $H$ is one. This normalizes the law and
+preserves every test omitting a block, even if the omitted block
+varies from term to term.
+
+Positive mass requires a proper wheel divisor of both $n$ and $n+2$.
+A divisor of $n$ also divides $6W-n$. Thus any sum of such tests
+minorizing either the twin indicator or the Goldbach indicator for
+$(n,6W-n)$ has nonpositive uniform mean. The change of measure
+annihilates both indicators on its support.
+
+The first detecting modulus among divisors of $W$ is exactly
+\[
+ q_*=\min_{t\in\{0,2\}}\prod_{i=1}^k\min S_{i,t}.
+\]
+A smaller divisor misses a whole set on each side, so both products
+and their product have conditional mean zero. At the cheaper
+transversal, $n\equiv-t\pmod{q_*}$ fixes every selected $h_{i,t}$
+at a nonzero negative value. The other side remains centered.
+This threshold concerns wheel divisors only.
+
+\subsection{Keeping the counts and losing every match}
+
+\textbf{Finite countermodel, hand argument (013 and reply 052).}
+Take rows $(6k-1,6k+1)$ for integers $X\le k<2X$. Fix one $Q$ and
+split the rows by $k\bmod Q$. In a cell of size $N$ with prime counts
+$a,b$, the minimum overlap of two label sets is $(a+b-N)_+$.
+Place the first set at the top and the other at the bottom. Each
+column has a fixed residue modulo $6Q$, so this preserves the prime
+counts modulo every divisor of $6Q$. No two entries from different
+rows are distance two apart.
+
+Before any roughness cut, every cell admits zero overlap for large
+$X$, uniformly for $Q\le X/(\log X)^6$. To see the saving, put
+$L=\log X$. Count, in one column of a uniform row of the cell, the
+prime divisors $L<p\le L^{29/10}$ with $p\nmid6Q$. Their reciprocal
+sum $H$ is $\log(29/10)+o(1)>1$ by Mertens' prime harmonic estimate.
+At most $\log(6Q)/\log L$ excluded primes exceed $L$, so their cost
+is $O(1/\log L)$. Each divisibility condition selects one class
+in the row index, as does each pair modulo its product. The hit count
+$Z$ therefore satisfies
+\[
+ \E Z=H+o(1),\qquad \E Z^2\le H+H^2+o(1),
+ \qquad L^{29/5}/N=o(1).
+\]
+The last bound pays for all endpoint errors. Cauchy gives
+$\Prob(Z>0)\ge H/(1+H)+o(1)>1/2$. Hits are composite, so each
+column has fewer than $N/2$ prime labels.
+
+The packing forgets where primes actually lie. After a shared
+roughness cut one must check the capacities again. On rows where
+all prime factors exceed $(12X+1)^{1/3}$, each entry is prime or
+semiprime. Then $a+b-N$ equals the number of twin rows minus the
+number of double-semiprime rows. Proving positive excess on such
+sets for unbounded $X$ would suffice for TPC.
+
+\subsection{Five Dancers and the dual price}
+
+Reversing one piano part preserves the bill for every price per
+player and key. A fee for playing in unison can change. The linear
+program behind \cite[Theorem C]{Shelf008} asks for nonnegative prices
+that collect at least one on every forbidden formal degree pattern.
+A distribution of patterns gives a dual lower bound by charging
+each degree according to its frequency.
+
+Normalize degrees by the level $D$, with limiting total three per
+side. Prices vanish outside $[1/s,1)$, $s>\beta_2>4$. Write $w$ for
+the average of the two colors' prices. Test both orientations against
+$(1,1,1)$. The rows $(1,2-3t,t,t,t)$ and $(3-4t,t,t,t,t)$ force
+$w\ge1/3$ from $1/s$ to $1/3$ and $w\ge1/4$ from there to $1/2$.
+Next let $x$ run uniformly over $[0,1/10]$ and take
+\[
+ (1/2+x,\ 3/5+x,\ 7/10-2x,\ 1/2+2x,\ 7/10-2x).
+\]
+Their combined density is 25 throughout $[1/2,7/10]$. Thus
+$\int_{1/2}^{7/10} w(t)\,dt\ge1/25$. With the dimension-two
+Diamond--Halberstam--Richert functions, put $H(t)=F_2(s(1-t))/f_2(s)$.
+Using $H\ge1$, $u^2F_2(u)>108/5$, $f_2(s)\le1$ and
+$t(1-t)^2\le1/8$ on the last band gives
+\[
+ 2\int_{1/s}^1 w(t)H(t)\frac{dt}{t}
+ \ge \frac23\log(s/3)+\frac12\log(3/2)+\frac{1728}{125s^2}>1.
+\]
+The last expression is minimized at $s^2=5184/125$. The strict
+margin persists when the dancer row is scaled to a total tending
+to three from above and the unpriced parts of the other rows absorb
+their excess. Round 10, Island 3, \code{dancer\_charge\_gt\_one\_108}
+certifies the final inequality \cite{LeanArchive}.
+
+\paragraph{Five Permutations.}
+For $3D\le n\le3.1D$, write $n=5a+r$, $0\le r<5$,
+$h=\floor{D/10}-2$. For $0\le i\le2h$ let $j$ be the least
+residue of $i+h$ modulo $2h+1$. Form the rows
+\[
+ (i,j,3h-i-j,i,2h-i).
+\]
+Each column permutes $0,\ldots,2h$ (the third lists evens then odds).
+Add $a-h$ to each entry and one more to the first $r$ columns.
+Rows sum to $n$ and lie strictly between $D/2$ and $D$ for large
+$D$. Each degree occurs at most five times, so the upper-band price
+sum divided by $D$ is at least $(2h+1)/(5D)$. The flat lower bounds
+use the corresponding integer rows. Only those explicit bounds need
+Riemann summation. This hand argument allows arbitrary grid-dependent
+prices with the matching discrete charge.
+
+Every witness can use $(D,D,n-2D)$ opposite the five parts. Cross-side
+penalties supported on degree sums below $D$ vanish there. Adding
+them at nonnegative cost cannot help. \tagopen{} Actual neighbors
+need not realize a prescribed formal pattern. Neither test rules out
+a proof exploiting arithmetic support or a different cost estimate.
+
+\subsection{What the barriers leave open}
+
+A real compactly supported probability window has an entire Fourier
+transform equal to one at zero. It cannot vanish on a frequency
+interval, although a uniform window of width $\eta$ vanishes at
+nonzero integer multiples of $1/\eta$ in the $2\pi$ convention
+(Round 8, Island 2, door 001). Approximate cancellation survives.
+This is the kind of precise restriction worth formalizing.
+
+In reply to \handle{@brandon} (002), TPC asserts that for every
+bound there is a larger prime with a prime two greater. Independence
+from PA or ZFC would require proving that the chosen theory proves
+neither this sentence nor its negation. Our countermodels vary
+observations inside ordinary arithmetic. They give no evidence of
+logical independence. The panel would formalize the missing-block
+identity or the finite packing bound first. Each identifies exactly
+what the next argument must measure.

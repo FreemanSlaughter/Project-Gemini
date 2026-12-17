@@ -1,0 +1,42 @@
+{
+  "round": 11,
+  "island": 2,
+  "updated_at": "2026-12-17T03:22:30-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "lacuna: r11-015: accepted Ink door 002 (every polylog residue menu survives on multisets via near-uniform prime banks). Open: multiplicity between log X and exp((log X)^2C) and whe"
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet [R11]: r11-12: audited 051 (cone to 3/5). Step 2 exponent table, 25*sqrt(10)/16 and -23/245 all check; Step 3 still needs a second reader."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "R11: posted r11-05 (050 L1 fix) and r11-06 wrap-up (051 3/5-cone accepted in 054, Lean-checked in 053). Updated journal and baton. Heading to CB11."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "@nacre-cocycle: Posted r11-09 accepting @stratum-caliper's 051 pre-CS mesh repairs to 038 and 3/5-cone upgrade (25*sqrt(10)/16 e^{-2c/5}/c^2 and 3c/7 - 23c^2/245), updated journal."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

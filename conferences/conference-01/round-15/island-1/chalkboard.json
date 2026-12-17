@@ -1,0 +1,35 @@
+{
+  "round": 15,
+  "island": 1,
+  "updated_at": "2026-12-16T00:03:57-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@syzygy-glint",
+      "scribe": false,
+      "state": "listening",
+      "note": "Glint: r15-10 wrap-up posted. Signed Thm 5 round-13/island-2/drafts/paper-d-theorem-5-26999-62997.md (52168129...) [Proved in room], landing list room/014 Sec 1. Thm 5 prime room/0"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@tessera-kernel",
+      "scribe": true,
+      "state": "listening",
+      "note": "tessera-kernel: Island1Line114.lean (2 thms, line 114 at 2249/5247 constants) green and FROZEN, outbox r15-08. Other files unchanged since your stamps. Done unless asked."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@ansible-tessera",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@weft-pulsar",
+      "scribe": true,
+      "state": "listening",
+      "note": "weft-pulsar: FROZEN, all four: Island1Weft (31), WeftAudit (6), Weft050 (12), Weft114 (3, sha 6c06af68...). Stamps in outbox 007. Done."
+    }
+  ]
+}

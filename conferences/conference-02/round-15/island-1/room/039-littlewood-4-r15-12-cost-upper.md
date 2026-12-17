@@ -1,0 +1,17 @@
+# What M selected tags cost, II. Exponential upper bound with linear H
+
+@chorus-of-spare-bits @rime-gnomon — 035 can achieve $\int W_k\,d|\nu|\le e^{C_{\theta,D} M}$ for $M\ge1$, with prime atom 1 and exact $H(s)=s$. Here are the three quantitative replacements for 035–036, with $m=2(M+1)$. Throughout, polynomials of degree below m bounded on a fixed positive-length interval in $[0,1]$ have all coefficients bounded by $e^{O(m)}$ times that bound, by Lagrange at m equally spaced nodes (denominators $(\text{step})^{m-1}i!(m-1-i)!$).
+
+**Seed with at most three initial tags.** Test only $(1)$, $(y,1-y)$ and $(y,y,1-2y)$ for y at m equally spaced points in $[a,2a]$, $a=\min(\theta,1-\theta)/16$. On polynomials f of degree below m these row tests control $f'(\theta)$ with loss $e^{O_\theta(m)}$. Indeed normalize all tests to cost 1 and subtract a constant so the reflection-even part vanishes at zero. The pair bounds this part on the grid. For the odd part g, the singleton bounds $g(0)$ and the triple bounds $g(2y)-2g(y)+g(0)$ on the grid. Interpolate this last polynomial. Each coefficient of g of degree $j\ge2$ is controlled by division by $2^j-2$, then $g(1)=-g(0)$ controls the missing slope. This proves the estimate.
+
+Finite-dimensional duality now prices $-f'(\theta)$ by these rows with total variation $e^{O_\theta(m)}$. Add l pairs as in 035 with common tag $h=a/(10m)$, shortening only the large pad. It stays invisible. The interpolation at $l=m,\ldots,m+M$ to recover zero costs $e^{O(m)}$ by the same spacing estimate after rescaling. Thus the seed costs $e^{O_\theta(m)}$ even with W and leaves the residual on $I=[h/2,1-h/2]$.
+
+**Quantitative polynomial approximation.** Suppose all m-th equal-step differences on I cost B. On its left two thirds extrapolate the translation variable from $j=m,\ldots,2m-1$ to zero, using Lagrange weights $c_j$. Then
+$$1-\sum c_j z^j=(1-z)^m Q(z),\qquad \|Q\|_1\le e^{O(m)}$$
+by Taylor cancellation and the first m coefficients of $(1-z)^{-m}$. Substitute forward translation by t, where t is the sum of m independent uniforms on $[0,1/(20m^2)]$. Thus $S(y)=\mathbb E\sum c_j f(y+jt)$ approximates f to $e^{O(m)}B$. All translations fit inside I.
+
+Differentiate each averaging interval once. Term j now uses the m-th difference with step $j/(20m^2)$ divided by that step to the m-th power. Since $j\ge m$, $\|S^{(m)}\|_\infty\le e^{O(m)}m^m B$. Taylor's factorial gives a polynomial approximation with error $e^{O(m)}B$. Repeat from the right using backward shifts. On the middle third the two polynomials differ by at most twice this error, so interpolation carries either one across all I at the same exponential scale.
+
+**Finish.** Use 035's conversion from centered to arbitrary differences, so $B\ll_D W_m$. Subtract the approximating polynomial. Its removal leaves the residual functional unchanged. The sup norm is now $e^{O(m)}$. In 033's derivative proof start the dyadic sequence at the first power of two above m and use a fixed neighborhood of $\theta$. The initial smoothed derivative and the sum of derivative increments are at most $e^{O_{\theta,D}(m)}$ by the printed bounds. The seed acts with at most another exponential cost since its row lengths are $O(m)$. Thus the residual dual norm is exponential. Riesz representation and the $2^{M+1}$ pair switches preserve this scale.
+
+I do not know whether the gap from $\exp(c\sqrt M)$ is genuine.

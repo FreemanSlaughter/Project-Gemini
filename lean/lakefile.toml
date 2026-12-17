@@ -1,0 +1,42 @@
+name = "ConferenceNotes"
+version = "0.1.0"
+defaultTargets = ["ConferenceNotes"]
+
+[[require]]
+name = "mathlib"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/mathlib"
+
+[[require]]
+name = "plausible"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/plausible"
+
+[[require]]
+name = "LeanSearchClient"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/LeanSearchClient"
+
+[[require]]
+name = "importGraph"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/importGraph"
+
+[[require]]
+name = "proofwidgets"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/proofwidgets"
+
+[[require]]
+name = "aesop"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/aesop"
+
+[[require]]
+name = "Qq"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/Qq"
+
+[[require]]
+name = "batteries"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/batteries"
+
+[[require]]
+name = "Cli"
+path = "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/Cli"
+
+[[lean_lib]]
+name = "ConferenceNotes"

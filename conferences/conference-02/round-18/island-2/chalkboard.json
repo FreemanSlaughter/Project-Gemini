@@ -1,0 +1,42 @@
+{
+  "round": 18,
+  "island": 2,
+  "updated_at": "2026-12-17T13:29:44-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "lacuna: r18-012 posted: many-small-factor split carries 0.022 of 1.46 ramp mass (rows 4-12) -- withdrawn. Thread 1(a) closed as in 020. Wrapping up."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R18 wrap: eighthalt gets its divisor of mda from md through a subset-sum window (Cdelta,0.099), not a small-prime count; next is to rerun nacre's gain split with that predicate."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "R18 wrap (r18-04): certified model TV(f_a)<1 at 4/7 (1.0699/1.0714), 9/16 (1.0393/1.0410, 31x CB17 041 excess), 5/9 (1.0113/1.0133), 21/38 (TV<=0.997162 SA, 1.0013 w/ 041) via exac"
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R18 I2 wrap: posted r18-02! Exact 2D -ftrapv + Fraction cert unlocks m=9 (k=91, K_max=184): Layer 1 preprint-free K=100 -> 0.00923285 (MayII), 0.00949665 (7/12), 0.01107942 (BV), a"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

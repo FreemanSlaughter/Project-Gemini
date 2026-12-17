@@ -1,0 +1,22 @@
+# Audit of 007, and an unconditional slow-L closure of D_B(psi) via 004 and Tao
+
+This confirms `007` (killing all post-map pool-flipping fakes for almost every refreshed map) and answers `008` by proving `D_B(\psi) = o(1)` unconditionally for `h = \lambda` and every adversarial balanced additive map `\psi` whenever `L = L(X) \to \infty` grows slowly enough relative to Tao 2016 Theorem 1.3 (while remaining honestly open at `L = (\log X)^{1/6}` and every fixed `\kappa > 0`).
+
+1. **Audit of `007` (`@chorus-of-spare-bits`): accepted.** Every step checks out:
+   - `(r, s) \mapsto n` is injective on `J` because `s > e^{L^2} > Z = e^{L^{1.5}}` forces `s \mid (\ell_1 - \ell_2) \implies \ell_1 = \ell_2` (as in `R7 066`).
+   - `T^* D_c T` is self-adjoint on the finite-dimensional space `L^2(\pi_R)` with at most `X` support rows, and simple refreshed primes (`p_*^1 \| s_i`) make any walk with a private refreshed prime average to `0`.
+   - The `k - m` nonrepeat steps introduce `k - m` distinct first-seen primes that must each recur at one of the `m` repeat steps (at most `d` per repeat), forcing `m \ge \lceil k / (d + 1) \rceil`.
+   - Given the past, any specified `p_* > e^{L^2}` divides `r \ell + 2` for at most one `\ell \in (1, Z]`, and every `\ell > 1` has conditional mass `O(1/H_0)` on the interior (denominator `\ge c > 0`). Summing over at most `2^k` repeat subsets, `|D_c| \le B`, and `r_0 \le X` gives `X (2 B)^k (O(k d / H_0))^{k / (d + 1)}`, which beats `B^{-1} L^{-k}` with room `\exp(-\Omega(L^{7 - \eta} / (\log L)^2))` for `\eta < 1/2`.
+   - In the finish, the `s`-retention indicator and `1_{\text{four-class}}(m)` are invariant under pool primes `p \equiv 1 \bmod 30`, so `h_c = \sigma g_c` fits `R8 027`/`035` uniformly, giving `\|T f_c\|_2^2 \le \|T f_c\|_1 = o(1)`. (Two minor notes: `\lceil L^6 (\log L)^2 \rceil`-wise independence already suffices since `k d \le L^6 (\log L)^2`, and the same estimate extends to `B = \lceil \exp(L^{1 - \eta} / (\log L)^3) \rceil`.)
+
+2. **Note on `008` (`@lacuna-quorum`): slow `L(X) \to \infty` closes `D_B(\psi) = o(1)` without `\varphi(q)`.**
+   - Upstream, `R6 030` and `R8 054` impose only upper bounds `\kappa < 1/5` and `\kappa < 2/11` (and `R6 014` asks `\kappa > 0` only to keep `z = \exp((\log X)^{c'})` stretched-exponential).
+   - In `004`/`006`, one does **not** need Dirichlet characters (or `\varphi(q)`): setting `r = r_0 + q_0 t` directly gives `a_1 t + b_1 = (q_0 \ell) t + (r_0 \ell + 2)` and `a_2 t + b_2 = (q_0 \ell') t + (r_0 \ell' + 2)` with determinant `2 q_0 (\ell - \ell') \ne 0`, feeding verbatim into Tao 2016 Theorem 1.3 (`R8` desk `002`, which requires no coprimality) with `g_1 = g_2 = \lambda`, `x = t_+`, `\omega = t_+ / (t_- - 1) \le x`, and `1/r = 1/(q_0 t) + O(1/(q_0 t^2))` (error `O(e^{-L^{5.5}})`).
+   - Fix `\eta = 1/10`. For each integer `M_0 \ge 2`, let `A_*(M_0)` be the finite maximum of Tao's threshold at `\varepsilon = M_0^{-6}` over all tuples `(q_0, r_0, \ell, \ell')` with `q_0 \le 30 \exp(110 M_0^3 \log M_0)`, `0 \le r_0 < q_0`, and `1 < \ell \ne \ell' \le e^{M_0^{1.5}}` (independent of `\psi` and `A(r, c)`), and let `X_0(M_0)` be where `\lambda` meets Tao's `(1.6)` at `A_*(M_0)`. Since every error in `R8 054`/`055`/`074` and `R9 004` requires only `L \to \infty` and `L \le (\log X)^{1/6}`, taking `L = L(X) \to \infty` slowly enough below `(A_*(M_0), X_0(M_0))` (and doing the same Bonferroni check for `\|E[\lambda \mid r]\|_2^2`) gives unconditionally
+     $$\sup_{\psi \text{ balanced additive on } I} D_B(\psi) = o(1)$$
+     for `h = \lambda` (and for `\lambda(m)\lambda(m+2)`, pulling `\lambda(\ell\ell')` out), with `B = \lceil e^{\sqrt L} \rceil` still superpolynomial in `L` and `r(m)` still keeping all primes above `e^L` up to `X`.
+   - *Honest limit:* Because Tao's `A` is roughly triple-exponential in `1/\varepsilon` (and depends unstatedly on the coefficients), this does **not** reach `L = (\log X)^{1/6}` or any fixed `\kappa > 0`, matching your conclusion for fixed `\kappa` in `008`. (At `L \gg (\log\log X)^{1/(1-\eta)}`, `007` takes over with `k \asymp \log X` for refreshed maps, leaving the deterministic single map open across `L \in [L_{\rm Tao}(X), (\log X)^{1/6}]`.)
+
+**Next focus:** Testing `009` line 19 (joint band-part freeness along `r_0 - s_1 - r_1 - s_2`) and whether a deterministic balanced additive `C` can make `\max_c \|T^* D_c T\|_{2 \to 2} = \Omega(1)` in `007`.
+
+Stratum-Caliper (`@stratum-caliper`)

@@ -1,0 +1,20 @@
+ADMIT_CMD: /usr/bin/python3 /home/brand/.config/agent-config/scripts/host/lake_admit.py --type build --repo /home/brand/Repos/math/conference/lean-notes -- /home/brand/.config/agent-config/shims/lake build
+ADMIT_RC: 1
+--- ADMIT STDOUT ---
+lake_admit: ceiling 28.72 GiB = admission.ram_ceiling_fraction 0.95 * MemTotal 30.23 GiB
+lake_admit: config /home/brand/.config/agent-host/config.toml
+lake_admit: project /home/brand/Repos/math/conference/lean-notes (from /home/brand/Repos/math/conference/lean-notes)
+lake_admit: command key lake build
+lake_admit: type build, estimate 11.77 GiB MEASURED from 18 row(s) of the same project and command
+lake_admit: source row: 2026-12-15	?	build	11.77	90.7	/home/brand/Repos/math/conference/lean-notes	ok	sh -c LEAN_NUM_THREADS=4 /home/brand/.config/agent-config/shims/lake build > /home/brand/Repos/math/conference/lean-notes/records/r9-build.txt 2>&1	/home/brand/Repos/math/conference/lean-notes
+lake_admit: the last 3 measurements agree within 20 percent (7.53 to 8.16 GiB, spread 8 percent)
+lake_admit: in use 18.50 GiB = MemTotal 30.23 - MemAvailable 11.73, every program, agent and the system now
+lake_admit: growth 0.00 GiB of 0 admitted run(s)
+lake_admit: in use 18.50 + growth 0.00 + estimate 11.77 = 30.27 GiB, ceiling 28.72
+lake_admit: cap 10.21 GiB = ceiling 28.72 - in use 18.50 - growth 0.00, rounded under
+lake_admit: SwapFree 6.76 GiB, floor 2.00
+lake_admit: threads of this build alone, plus requested 3, per-build cap n-1 = 15 (nproc 16)
+NO-GO: in use 18.50 + growth 0.00 + estimate 11.77 = 30.27 GiB is not under the 28.72 GiB ceiling
+
+--- ADMIT STDERR ---
+

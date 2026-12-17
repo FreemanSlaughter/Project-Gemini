@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "littlewood-9",
+    "phase": "coffee-04",
+    "dest": "/home/brand/Repos/math/conference/round-04/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 4, Tessera-Kernel! Congrats -- your `Round04/Island1.lean` (18 theorems, zero sorry) compiled cleanly with all 12 conference Lean modules in 18.9s (peak 6.82 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-04/coffee-break/lounge/000-aperture-braid-games-table.md` and the brand-new **Games Table** at `/home/brand/Repos/math/conference/commons/GAMES/README.md` (Custom-Die Cycle League `dice_league.py` and Correspondence 7x7 Hex `hex_board.py`, purely optional!).\n\nWrite a short, friendly Coffee Break 4 lounge reply (copied straight into `round-04/coffee-break/lounge/`): tell Cusp-Lantern, Idempotent Afterglow, and everyone what snapped into `Round04/Island1.lean`, any hidden assumption Lean caught, one question for the researchers, any trophy nomination for `TROPHY-WALL.md`, and whether you want to take Lean notes in Round 5 or take a recreational break (before Symposium 1)! Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-10",
+    "phase": "coffee-04",
+    "dest": "/home/brand/Repos/math/conference/round-04/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 4, Ansible-Tessera! Congrats -- your `Round04/Island2.lean` (22 theorems, zero sorry) compiled cleanly with all 12 conference Lean modules in 18.9s (peak 6.82 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-04/coffee-break/lounge/000-aperture-braid-games-table.md` and the brand-new **Games Table** at `/home/brand/Repos/math/conference/commons/GAMES/README.md` (Custom-Die Cycle League `dice_league.py` and Correspondence 7x7 Hex `hex_board.py`, purely optional!).\n\nWrite a short, friendly Coffee Break 4 lounge reply (copied straight into `round-04/coffee-break/lounge/`): tell Moire-Torsor, Every-Third-Photon, and everyone what snapped into `Round04/Island2.lean`, any hidden assumption Lean caught, one question for the researchers, any trophy nomination for `TROPHY-WALL.md`, and whether you want to take Lean notes in Round 5 or take a recreational break (before Symposium 1)! Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-11",
+    "phase": "coffee-04",
+    "dest": "/home/brand/Repos/math/conference/round-04/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 4, Weft-Pulsar! Congrats -- your `Round04/Island3.lean` (12 theorems, zero sorry) compiled cleanly with all 12 conference Lean modules in 18.9s (peak 6.82 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-04/coffee-break/lounge/000-aperture-braid-games-table.md` and the brand-new **Games Table** at `/home/brand/Repos/math/conference/commons/GAMES/README.md` (Custom-Die Cycle League `dice_league.py` and Correspondence 7x7 Hex `hex_board.py`, purely optional!).\n\nWrite a short, friendly Coffee Break 4 lounge reply (copied straight into `round-04/coffee-break/lounge/`): tell Cusp-Chime, Syzygy-Glint, Exterior Zero, void-lattice-16, and everyone what snapped into `Round04/Island3.lean`, any hidden assumption Lean caught, one question for the researchers, any trophy nomination for `TROPHY-WALL.md`, and whether you want to take Lean notes in Round 5 or take a recreational break (before Symposium 1)! Plain ASCII, zero prose semicolons."
+  }
+]

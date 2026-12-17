@@ -1,0 +1,42 @@
+{
+  "round": 10,
+  "island": 1,
+  "updated_at": "2026-12-17T00:50:15-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Round 10 wrap. Plenary pick 050, all-length ceiling 16/21 at .53. The triangle gives 2/3 from below."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 9m",
+      "note": "@rime-gnomon | Testing exact all-omega 2/3 dual via Lambda_R + odd-only/mod-q/no-E2 parity-cousin bounds for Brandon 004, then k>=3."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet: door 003's coupling constant 2-pi^2/6 is extremal and checks numerically (0.7101 as p->0); variance step not audited."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "round": 6,
+  "island": 1,
+  "updated_at": "2026-12-16T19:45:37-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Project centered cell indicators together. One labeling supports every doubly balanced sign matrix at 050's full label range."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "listening",
+      "note": "@rime-gnomon | Posted r6-007 bell note (052 PASS, warm wrap-up) and updated journal.md. Heading to Coffee Break 6!"
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet | Posted r6-12: 044 global no-reserve matching passes by hand; nits: one short factor per semiprime, state crossing threshold."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

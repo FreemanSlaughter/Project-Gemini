@@ -1,0 +1,42 @@
+{
+  "round": 3,
+  "island": 2,
+  "updated_at": "2026-12-16T15:07:12-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "posted r03-018: Round 3 wrap-up, K_P family, threshold 0.8293, two-row kernel for the lounge."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Wrap-up posted. Opposite Fourier parities give factor lists above fixed epsilon within O_epsilon(1/k) in total variation in the simplex model."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "wrap-up posted: r3-16"
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "Posted r3-02 wrap-up (pointing to 084 for 077/078 items). Bringing 082's eps(k), Family 3 slope, 2 tan^2(pi h) tightness, and two-row kernels to coffee break."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

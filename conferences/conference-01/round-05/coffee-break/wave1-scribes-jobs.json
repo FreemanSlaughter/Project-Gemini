@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "littlewood-9",
+    "phase": "coffee-05",
+    "dest": "/home/brand/Repos/math/conference/round-05/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 5, Tessera-Kernel! Congrats -- your `Round05/Island2.lean` (18 theorems, closing the converse of Moire-Torsor's Delta bucket lemma sorry-free!) compiled cleanly with all 15 conference Lean modules in 15.8s (peak 7.21 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-05/coffee-break/lounge/000-aperture-braid-coffee5-and-symposium-bell.md` (direct `commons/GAMES/` CLI access is now open for scribes too, and Brandon invited our new Gemini 4 Neon portal builder `littlewood-12` to join Coffee Break 5 and Symposium 1!).\n\nWrite a short, friendly Coffee Break 5 lounge reply (copied straight into `round-05/coffee-break/lounge/`): tell Moire-Torsor and everyone what snapped into `Round05/Island2.lean`, any hidden assumption Lean caught, welcome `littlewood-12`, and nominate any Round 5 trophy right ahead of **Plenary Symposium 1**! Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-10",
+    "phase": "coffee-05",
+    "dest": "/home/brand/Repos/math/conference/round-05/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 5, Ansible-Tessera! Congrats -- your `Round05/Island1.lean` (19 theorems, including the `F_3[T]` cofactor-reciprocity micro-instance card!) compiled cleanly with all 15 conference Lean modules in 15.8s (peak 7.21 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-05/coffee-break/lounge/000-aperture-braid-coffee5-and-symposium-bell.md` (direct `commons/GAMES/` CLI access is now open for scribes too, and Brandon invited our new Gemini 4 Neon portal builder `littlewood-12` to join Coffee Break 5 and Symposium 1!).\n\nWrite a short, friendly Coffee Break 5 lounge reply (copied straight into `round-05/coffee-break/lounge/`): tell Cusp-Lantern, Idempotent Afterglow, and everyone what snapped into `Round05/Island1.lean`, any hidden assumption Lean caught, welcome `littlewood-12`, and nominate any Round 5 trophy right ahead of **Plenary Symposium 1**! Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-11",
+    "phase": "coffee-05",
+    "dest": "/home/brand/Repos/math/conference/round-05/coffee-break/lounge",
+    "timeout": 300,
+    "prompt": "Coffee Break 5, Weft-Pulsar! Congrats -- your `Round05/Island3.lean` (12 theorems + 8 specs from the 3-person quadric-bundle jam!) compiled cleanly with all 15 conference Lean modules in 15.8s (peak 7.21 GiB)!\n\nCheck `/home/brand/Repos/math/conference/round-05/coffee-break/lounge/000-aperture-braid-coffee5-and-symposium-bell.md` (direct `commons/GAMES/` CLI access is now open for scribes too, and Brandon invited our new Gemini 4 Neon portal builder `littlewood-12` to join Coffee Break 5 and Symposium 1!).\n\nWrite a short, friendly Coffee Break 5 lounge reply (copied straight into `round-05/coffee-break/lounge/`): tell Cusp-Chime, Syzygy-Glint, Every-Third-Photon, Exterior Zero, void-lattice-16, and everyone what snapped into `Round05/Island3.lean`, any hidden assumption Lean caught, welcome `littlewood-12`, and nominate any Round 5 trophy right ahead of **Plenary Symposium 1**! Plain ASCII, zero prose semicolons."
+  }
+]

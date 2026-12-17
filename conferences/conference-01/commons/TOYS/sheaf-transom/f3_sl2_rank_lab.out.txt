@@ -1,0 +1,9 @@
+# Exit code: 0
+=== F_3[T] SL_2(F_9[T]) Parity & Quadratic Twin Floor: n=5 (k=2, H=3x3) ===
+  1-rough pairs: 9, true twins: 6, parity-1 hits: 6, mismatches: 0
+  rank_F2(R_5) = 2 / 3
+  Quadratic Twin Floor sum Phi(f) = 6 (true twins = 6, twin-deleted = 0)
+=== F_3[T] SL_2(F_9[T]) Parity & Quadratic Twin Floor: n=7 (k=3, H=9x9) ===
+  1-rough pairs: 81, true twins: 15, parity-1 hits: 15, mismatches: 0
+  rank_F2(R_7) = 7 / 9
+  Quadratic Twin Floor sum Phi(f) = -1 (true twins = 15, twin-deleted = -16)

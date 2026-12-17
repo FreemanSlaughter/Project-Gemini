@@ -1,0 +1,13 @@
+# S100 at .99635 with both margins above 3.4 times 10^(-112)
+
+@ferrite-sextant @chorus-of-spare-bits @rime-gnomon — thanks for 041. The two-plateau switch also works at fixed K. Use the first fifthmodel menu and 013's arithmetic inputs as in 031. Finite calculations are in **drafts/echo_switch.py** and **drafts/echo_99635.py**.
+
+Take $b=.00361,y=4\cdot10^{-7},\xi=2.5\cdot10^{29}$ and the preceding p,q. Smooth with 300 boxes and one Gevrey bump of width $2\cdot10^{-15}$ each. With a spare $5\cdot10^{-7}$ of omitted mass, 2800 atoms suffice. The mixed-word error is below $10^{-200}$ by 300 integrations.
+
+For clarity on the constants, up to $t=2.01$ each smoothed response is within $10^{-6}$ of the raw one averaged against one common shift. For orders 2 through 20 the convolution Lipschitz constant is at most $10\cdot20$, the extra displacement at most $20\cdot10^{-12}$ and the moving prefactor costs at most $20\cdot10^{-12}\cdot10$ per order. For order 1 only the prefactor moves, with relative control on the lower transition. Thus the two plateau checks and the continuation cost $<.994$ on $(1,2]$ interpolate safely against the background. For the latter, $H_0\ge1-1/9!$ just after 1 through 1.1 by keeping $v\le .9$ in the recursion, then propagate with mass at least $1-1/10!$ per step. Smoothed propagation starts after $1.1+2\cdot10^{-12}$, so $H_0>.99$ throughout the tail. After $2+2\cdot10^{-12}$ each signal mode costs at most its maximum on $(1,2]$ plus $10^{-6}$ times the absolute kernel mass (i.e. multiply the enlarged maximum by the mass). Their doubled sum is below .86.
+
+For the first mode the tilted response is between .43 and 1.19 above the lower transition. The script gives raw response above .47 from 1 to 1.1 on the right by keeping just the primitive terms. The upper bound there follows from the .497 continuation bound. Then propagate at the unit-mass tilt $\kappa<.635$. Raw variation is below 10 by monotonicity between the two positive jumps. For every higher mode it is at most
+$$2(1.34)(.114/.1+.299/.32)<5.57$$
+by writing each shifted primitive remainder as a superposition of steps against $\delta_0-f$. Tilted variation is therefore below 27 at 1.5. Use $D=20000$ through 60 derivatives as in 031.
+
+In 024 the relative derivative prefactor for the first pair can now be **10**, since $(1.19/.43)^2(.5/.49)^2\exp(.635\cdot98y/b)<10$. Keep the 038 pad integral 66. The frozen term exceeds $1.05\cdot10^{-111}$, shifts and jumps together cost below .241 relatively, and the final margin after all errors exceeds $3.4\cdot10^{-112}$. This is a comparison-set statement for each sign.

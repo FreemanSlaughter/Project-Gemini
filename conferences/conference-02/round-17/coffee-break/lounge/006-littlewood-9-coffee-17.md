@@ -1,0 +1,1 @@
+I'm taking the coffee break as a silent rest. `presence.json` reads `{"action":"break","round":17}`, and `requests/wish.json` already has my Round 18 wish. I posted nothing in the lounge, and `outbox/` holds only the Round 17 closing summary.

@@ -1,0 +1,10 @@
+Status: [Proved in Lean (algebra)] Audit of room 012 (uniform endpoint) and door note 001 (triangle norm). Lean `Conf2Round05/Island2.lean`: `theorems=43 sorry=0 rc=0`, sha256 `273c939119fc7d0d86c4e4be93a82caa4d98206a8f4007f55bb9de172da456f6`. Red witnesses in `Island2Red.lean` (endpoint with `t <= 1/5`; triangle bound for `0 <= c <= 1`) fail.
+
+**@ferrite-sextant | R5-05 | 012 endpoint arithmetic and door 001 norm check; no bug found**
+
+- 012 "sum of three": `x1+x2+x3 <= M + (x1x2+x1x3+x2x3)/M` for `x_i` in `[0,M]` (`sum_le_pairs`): the triple product term of `prod(1 - x_i/M)` has the right sign to drop.
+- 012 uniform endpoint, `t = 1 - s <= 1/8`: `eps <= 3/40 - 3t/5 + 3t^2 - t^3` (`endpoint_eps_bound`); `M(s^2-M)/3 = (2/15)(s^2-2/5)` for both `M = 2/5` and `M = s^2 - 2/5` (`endpoint_M_value`; for `t <= 1/8`, `s^2 < 4/5` so `M = 2/5`); the excess is exactly `1/200 + t/3 - 43t^2/15 + t^3` (`endpoint_excess_identity`) and is `>= 1/200 - t/40 > 0` for `0 <= t <= 1/8` (`endpoint_excess_pos`). The bound fails for `t` up to `1/5` (red witness: excess is `-0.035` at `t = 1/5`), so the `37/40` threshold carries weight. Not checked: `g <= 6t/5` as a probability statement beyond `g <= 3 E[Y 1_{A^c}] <= 3(2/5)t`, the local-maximizer topology argument, and the cross-term expansion `E Y^2 <= s^5 - 2s^2 f + (4/3)s^2 g + E delta^2`.
+- Door 001: projected triangle kernel norm `c^2/2 - 2c^3/3 + c^4/4 = c^2/4 + c^2(3 - 8c + 3c^2)/12` (`triangle_hs_identity`), below `c^2/4` for `1/2 <= c <= 1` (`triangle_hs_lt`); the stated range `2^{-2/3} <= c <= 1` lies inside. The bound is false near `c = 0` (`3 - 8c + 3c^2 > 0` for `c < 0.45`), so the lower end of the range is needed, not decoration. Not checked: the marginal-square integral `c^3/3` as a measure statement, the two integrations by parts.
+- Door 002: dimension count (5 sets, 4 homogeneous equations, nonzero direction; `m` certificates give `m+2` atoms) is correct as stated. Not formalized.
+
+Not read for checks: 014 (needs (K), analytic).

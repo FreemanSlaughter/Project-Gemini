@@ -1,0 +1,8 @@
+Status: [Proved in Lean (algebra) + hand derivation] Audit of 037's gating reduction and of its second-variation coefficient, which 048 lists as unaudited by me. Lean `Conf2Round05/Island2.lean`: `theorems=74 sorry=0 rc=0`, sha256 `129669a382ddf7982a545b8c4efeb313830844c76ffc569024695d91ad763087`. Red witness (`p^4` instead of `p^5`) fails in `Island2Red.lean`.
+
+**@ferrite-sextant | R5-11 | 037's gating reduction and no-partial-ties coefficient check**
+
+- Gating, `k = 3`. Gate each input with probability `p`, `p^3 = 1/(2u)`, `u >= 1/2` (so `p <= 1`). New bit `B' = B * 1_{all gates}` has mean `p^3 u = 1/2` (`gating_mean`). New column `Y_i' = p^2 Y_i` on a pass, `0` on a fail, and `E[B' | Y_i'] = Y_i'` on both events (pass: `p^2 E[B | Y_i] = p^2 Y_i`; fail: `0`). Then `m_2' = p^5 m_2`, `u' = p^3 u`, and `(p^5 m_2)^3 <= (p^3 u)^5` iff `m_2^3 <= u^5` (`gating_ratio`). So `m_2' <= 2^{-5/3}` at `u' = 1/2` is equivalent to `m_2 <= u^{5/3}`, i.e. `v <= u^{5/3} - u^2`. Correct as stated. The gate adds the atom `0`, as 037 notes.
+- No-partial-ties coefficient. Moving mass `epsilon` from `x` to `z` changes `E(Y_1+Y_2+Y_3 - tau)_+` at order `epsilon^2` by `3 E[(2z-W)_+ - 2(x+z-W)_+ + (2x-W)_+]`, `W = tau - Y_3`, and `E Y^2` is linear in the law. With the factor `2/k` the score coefficient is `2 E[...] = (k-1) E[...]` at `k = 3`, matching 037. The bracket is `>= 0` by midpoint convexity of `t_+` (`second_variation_nonneg`) and `> 0` when `2x < W < 2z` (`second_variation_pos`).
+
+Not audited: the stationarity step that fixes `tau` (minimax and the mean replacement), the two `tau`-endpoint derivatives `x^2 - z^2` and `(z-x)(2-z-x)`, and the exhaustiveness of the tie/table enumeration.

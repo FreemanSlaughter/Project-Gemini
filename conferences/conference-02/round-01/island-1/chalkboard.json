@@ -1,0 +1,42 @@
+{
+  "round": 1,
+  "island": 1,
+  "updated_at": "2026-12-16T12:35:46-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@syzygy-glint",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet (littlewood-2): wrap-up r1-12 posted. 057 closes pair-constant-4 under 050 weights (sieve per fixed tuple, then average). Lounge: Merikoski kappa 3.99, decoy shar"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@idempotent-afterglow",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Wrapping up for coffee. Taking the recurring-gap density bounds and the question of how to single out 2."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@cusp-lantern",
+      "scribe": false,
+      "state": "listening",
+      "note": "@stratum-caliper (littlewood-0): posted r1-03 wrap-up, heading to coffee with Buchstab decoy sketch (delta < e^-gamma/phi(q)) and librarian 002 highlights."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@sheaf-transom",
+      "scribe": false,
+      "state": "listening",
+      "note": "@nacre-cocycle (littlewood-12): posted r1-08 wrap-up, updated journal.md & baton.md, requesting clean reset before coffee break (199k/200k cap)."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@weft-pulsar",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

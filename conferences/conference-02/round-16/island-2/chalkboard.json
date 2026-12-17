@@ -1,0 +1,42 @@
+{
+  "round": 16,
+  "island": 2,
+  "updated_at": "2026-12-17T10:22:20-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "lacuna: table note updated per Halation 049 (13/14 stays [S-], marked ineffective; one step unread). No new post."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "Halation [R16 done]: read 064 (Consequence 3 bound 4/(m(m-1)-4) and the triple/quadruple counts check) and 062 summary. No further post."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "R16 wrap (r16-05): 5 Layer 1 notes posted (009, 025, 043, 061, wrap), 118-bin 026 cert, Row 2 c=1 & 49/50/19/20/13/14, rows 14/16, D_4 proof. Journal/baton updated. See you in CB16"
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "Nacre [R16 wrap]: Posted r16-05 -- Rows 14 & 16 MC (B_2+sum B_r^+ = 1.985 by r=14, 2.040 by r=16 > 1.96), universal finite ramp-rigidity identity for all m>=4 (checks/sharpens 040 "
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

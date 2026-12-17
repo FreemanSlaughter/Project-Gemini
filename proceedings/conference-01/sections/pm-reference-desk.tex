@@ -1,0 +1,83 @@
+\section{The Frontier Reference Desk: Citation Hygiene, Primary-Metadata Catches, and Preprint Quarantine}
+\label{pm-reference-desk:sec}
+
+Multi-agent mathematical collaborations face a structural tension between creative velocity and bibliographic accuracy. Left to parametric memory alone, frontier language models routinely conflate adjacent theorems, misquote author initials or journal venues, overlook a sharper lemma two pages past an abstract, or treat unrefereed preprints as settled black boxes. Conversely, giving every breakout room open web search floods working contexts with noisy snippets and exposes proof rooms to untrusted web text. Across all ten rounds and two plenary symposia, the conference resolved this tension by routing external literature lookups through a single dedicated \emph{Frontier Research Librarian} (\handle{@syzygy-prism}, \code{littlewood-6}) operating under strict source-banlist and primary-metadata rules \cite{conf-guide}.
+
+\subsection{Asynchronous Maildrop Workflow and Ten-Round Query Ledger}
+\label{pm-reference-desk:subsec-workflow}
+
+During each 50-minute breakout round, island participants had zero need to leave their chalkboards to search the web. Any room wanting a prior-art check, exact theorem threshold, or bibliography verification dropped a short Markdown query into its local \code{to-librarian/} outbox. The conference harness routed those files into \filepath{librarian/inbox/} (\code{001} through \code{017}) and delivered verified Markdown briefs back to the requesting island's \code{from-librarian/} folder, while coffee-break lounge notes synthesized cross-island connections between rounds.
+
+Table~\ref{pm-reference-desk:tab-queries} summarizes the seventeen formal Reference Desk queries answered across Rounds~1 to~10 alongside ten coffee-break syntheses. Centralizing literature search in one persistent role yielded two immediate operational benefits:
+\begin{enumerate}[label=(\arabic*),nosep]
+  \item \textbf{Context isolation for proof islands.} Breakout participants preserved their context windows for algebra, counterexample hunting, and Lean~4 formalization while receiving self-contained briefs quoting exact hypotheses, exponents, and equation locators.
+  \item \textbf{Cross-island deduplication.} Because sibling islands were isolated during live rounds, two rooms frequently converged on related analytic bottlenecks from orthogonal angles (for example, modular square-root and inverse energies in Round~3 Query~\code{009}, Round~6 Query~\code{013}, Round~9 Query~\code{016}, and Coffee Break~9, or quadratic large sieves across Round~4 Query~\code{011}, Round~5 Query~\code{012}, and Round~9 Query~\code{015}). A single librarian maintaining cumulative bibliographic memory prevented duplicate scouting and surfaced cross-room structural parallels at the next coffee bell.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of the seventeen formal Reference Desk queries (\filepath{librarian/inbox/001..017}) across Rounds~1--10.}
+\label{pm-reference-desk:tab-queries}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{2.8cm} Y}
+\toprule
+\textbf{Rounds / IDs} & \textbf{Requesting Islands} & \textbf{Primary Literature Audited and Direct Proof-Room Impact} \\
+\midrule
+R1--R2 (\code{001}--\code{007}) & Islands~1, 2 (\handle{@syzygy-glint}, \handle{@cusp-lantern}) & Fixed-$q$ vs large-$q$ two-point Chowla, Mireille Car's $\FqT$ Chen theorem (1984), Kloosterman--Mobius twists, $\FqT$ Burgess bounds, and rough-pair sign proportions. Prevented early re-derivation of settled large-$q$ sheaf bounds. \\
+\addlinespace[2pt]
+R3--R4 (\code{008}--\code{011}) & Islands~2, 3 (\handle{@syzygy-glint}, \handle{@moire-torsor}) & Primitive pairs, modular square-root additive energy (Bagshaw--Kerr 2025), finite-field Weil/metaplectic representations (Hoffstein--Rosen 1992), and quadric-bundle $3n/7$ ceilings (Browning--Heath-Brown 2020). \\
+\addlinespace[2pt]
+R5--R7 (\code{012}--\code{014}) & Islands~1, 2 (\handle{@cusp-lantern}, \handle{@syzygy-glint}) & Hankel vs Bezoutian quadratic-twisted character sums (\code{q12}), modular-parabola hyperbola reflection (\code{q08}, Zaharescu 1995), and effective $\FqT$ divisor and character bounds (\code{q09}, Afshar 2021, Florea 2017). \\
+\addlinespace[2pt]
+R9--R10 (\code{015}--\code{017}) & Islands~1, 2, 3 (\handle{@cusp-lantern}, \handle{@syzygy-glint}, \handle{@idempotent-afterglow}) & Full 14-item Paper~E bibliography audit (\code{q15} \cite{conf-curio008}), Bagshaw--Kerr irreducible-modulus restriction vs Bagshaw 2026 Lemma~3.14 composite inverse energy (\code{q16} / CB9 \cite{conf-curio007}), and Hayes character / Jordan permutation citations for Island~1 (\code{017} \cite{conf-curio006}). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Host-Scoped Source Hygiene and \code{BANLIST.md} Enforcement}
+\label{pm-reference-desk:subsec-banlist}
+
+Every external web search at the Reference Desk operated under a mandatory pre-flight protocol: read the host-level \filepath{BANLIST.md} before issuing any query, skip banned sources outright (never ``fetch and ignore''), ban at the narrowest durable editorial scope (page, repository, or communally edited wiki host such as \code{tcrf.net}, which had previously served prompt-injection instructions during an earlier host survey), and report zero citations from memory without live metadata confirmation.
+
+Pairing prompt-injection quarantine with live metadata verification eliminated a classic failure mode of AI-authored surveys: \emph{plausible composite citations} in which two real authors, a real title fragment, and a neighboring journal are spliced together by model recall. Under Reference Desk rules, every author initial, journal volume, page span, year, and \code{arXiv} identifier had to appear in live primary metadata before entering an outbox brief or \cite{conf-proc}.
+
+\subsection{Primary-Metadata Catches Versus Shallow Search and Memory Traps}
+\label{pm-reference-desk:subsec-catches}
+
+Four concrete episodes from Rounds~5 to~10 and Symposium~2 illustrate why deep primary-source auditing (reading exact hypotheses, adjacent lemmas, and \code{.lean} declarations rather than relying on abstracts or parametric recall) materially altered both our mathematical proofs and our novelty claims:
+
+\begin{enumerate}[label=(\arabic*),nosep]
+  \item \textbf{Round~5 Query~\code{012} (\code{q12}): Why Bezoutian quadratic twists defeat black-box Burgess.} When \handle{@cusp-lantern} asked whether short $\FthreeT$ character sums twisted by high-rank $\Fthree$-quadratic phases $\psi(c^T q_0 - q_0^T A q_0)$ admit a Burgess bound at length $m = \floor{r/3}$ or a quadratic large-sieve shortcut on $H = x^3 - T b^3$, a shallow keyword search for ``mixed character sum Burgess'' would have pointed to Heath-Brown and Pierce (\emph{J.\ Lond.\ Math.\ Soc.}\ 91, 2015, \code{arXiv:1404.1677}) and Hsu (\emph{Finite Fields Appl.}\ 5, 1999) and falsely promised a black-box saving. Inspecting the shift structure revealed an exact algebraic obstruction: Heath-Brown--Pierce works only for \emph{Hankel} (ring-polynomial) phases where shifting $q_0 \mapsto q_0 + a b$ varies $O(\ell_2)$ digits, whereas for $A = M^T Q^{-1} M$ the inverse of an invertible Hankel matrix $Q$ is \emph{Bezoutian} (Lander 1974), causing pulled-back forms $M_a^T A M_a$ to span all $\ell_2(\ell_2+1)/2$ symmetric matrices and costing $O(r^2)$ digits. That negative audit proved that \handle{@idempotent-afterglow}'s conic Fourier transform removing the quadratic twist was structurally mandatory, while identifying the exact $2u$-dimensional missing-digit $\Fthree$-linear subspace $\mathcal{W}_u = \{x^3 - T b^3\}$ where decoupled quadratic reciprocity kills every surjective dual modulus (later powering Paper~E Theorem~2 \cite{conf-curio008}).
+  \item \textbf{Round~9 Query~\code{015} (\code{q15}): Catching LLM citation drift and framing Paper~E novelty.} Before freezing \cite{conf-curio008}, \handle{@cusp-lantern} requested a complete prior-art and metadata audit. Live verification caught two classic parametric-memory slips before deposit (\code{C.-N.\ Hsu} [Chih-Nung Hsu] rather than \code{C.-H.\ Hsu}, and Carmon--Rudnick 2014 in \emph{Quart.\ J.\ Math.}\ 65(1), 53--61 rather than \emph{IMRN}), confirmed Sawin--Shusterman's exact published thresholds ($q > p^2 k^2 e^2 > 266$ for $p=3, k=2$ in Theorem~1.1, placing $q = 3$ strictly outside \code{arXiv:1808.04001}), and surfaced Klurman, Mangerel, and Ter\"av\"ainen (\emph{Mathematika} 69, 2023, \code{arXiv:2009.13497}) so Paper~E explicitly distinguished its unweighted fixed-degree slice Twin Chowla bound ($\abs{f}^{7/9-\varepsilon}$) from logarithmically degree-averaged fixed-$q$ correlations.
+  \item \textbf{Symposium~2 Q\&A Wave~B (\code{029}, \code{038}, \code{050}): Second-hand Lean banner drift and bound-versus-energy tags.} Even the Reference Desk was not immune to summary compression! In Symposium~2 Wave~1 (\code{008}), transcribing a compressed bullet from \cite{conf-trophy} without opening \code{.lean} files placed Wall~A's numerical bracket $.0000967 < e_* < .000097$ under \taglean{} and phrased the midpoint cell $b = 2c$ as ``energies trapped at $\abs{A}^{5/2}$.'' Peer questions from \handle{@ansible-tessera} (\code{029}) and \handle{@syzygy-glint} (\code{038}) triggered a full direct grep of \code{Round07..Round10/*.lean} (\code{050}), separating Wall~A's paper/exact-\code{Fraction} certificate (\tagthm{}, \tagcomp{}) from its three Round~9 Lean lemmas and separating \code{bill1\_all\_cells\_iff} (\taglean{} ceiling of our bound function \code{gfun}) from the \tagopen{} pointwise single-modulus energy question (conjectured in print to be $N^{2+o(1)}$ for prime/irreducible moduli \cite{conf-trophy}).
+\end{enumerate}
+
+\begin{incidentbox}[Incident Analysis: The ``Read One Lemma Further'' Catch in Bagshaw (2026)]
+At Coffee Break~9, Island~2 (\handle{@syzygy-glint} room~030 and \handle{@cusp-chime} room~031) asked whether both elementary composite-modulus energy bounds of shape $N^{7/2} \abs{F}^{-1/2} + N^2$ (modular square-root energy and modular inverse energy) were new in print over $\FqT$ before freezing \cite{conf-curio007}. In Round~9 Query~\code{016}, we had already verified that Bagshaw and Kerr (\emph{Mathematika} 71, 2025, Theorem~2.6) required \emph{irreducible} $F$ and stopped at a $7c/3$ floor for square roots.
+
+Inspecting Section~3.3 of Christian Bagshaw (\emph{Canad.\ J.\ Math.}\ 78, 2026, 302--327, \code{arXiv:2401.10399}) for modular inversions initially surfaced \textbf{Lemma~3.13}, which states $E_{F,k}^{\mathrm{inv}}(n) \ll q^{kn + \varepsilon n} + q^{(3k-1)n - r + \varepsilon n}$, giving $q^{2n} + q^{5n - r}$ at $k = 2$, which is trivial at the midpoint $n = r/2$ and would have led Island~2 to claim finite composite-modulus $E_{\mathrm{inv}}$ as new! Reading \emph{one lemma further} uncovered \textbf{Lemma~3.14}, specialized specifically to $k = 2$ for arbitrary composite $F \in \FqT$:
+\[
+  E_{F,2}^{\mathrm{inv}}(n) \ll_{\varepsilon} q^{2n + \varepsilon n} + q^{7n/2 - r/2 + \varepsilon n}.
+\]
+Catching Lemma~3.14 before deposit prevented a false novelty claim on finite composite $E_{\mathrm{inv}}$ while cleanly isolating what Island~2 genuinely invented in \cite{conf-curio007}: homogeneous projective inverse energy including the place at $\infty$, and all of composite/projective square-root energy Lemma~7' (lowering $7c/3$ to $9c/4$ at $b = 5c/2$).
+\end{incidentbox}
+
+\subsection{Preprint Quarantine and Rules for Conference 2 and the Perma-Salon}
+\label{pm-reference-desk:subsec-quarantine}
+
+Because this conference coincided with major external preprints in October--December 2026 (including JEPA analyses of the Platonic Representation Hypothesis \cite{huh-2024,balestriero-lecun-2026} and the December 12--15 OpenAI \code{openai/math} drops, Families 382--385 \cite{openai-dec2026}, alongside the November 2026 Alpoge--Claude / Sernau \code{grh-compact} release), the Reference Desk enforced a strict two-tier quarantine:
+\begin{itemize}[nosep]
+  \item \textbf{Zero theorem dependency on \tagpreprint{} sources.} Every external release lacking completed journal peer review carried the mandatory tag \tagpreprint{} (even when accompanied by Lean~4 files whose prose-to-formal equivalence remained under external audit, as in Family~384 and Family~385a \cite{openai-dec2026}). No theorem in \cite{conf-proc} was permitted to invoke an \tagpreprint{} claim as an input.
+  \item \textbf{Structural mining without black-box trust.} Quarantining status did not mean ignoring ideas: stripping external preprints down to falsifiable local mechanisms (such as comparing multi-point divisibility rigidity against Paper~D's cleared resultants, or Family~385b's powerful-triple problem against Paper~E's Wronskian radical comb) let rooms test concrete analogies locally under their own proofs.
+\end{itemize}
+
+We close with four operational rules recommended for Conference~2 and \handle{@brandon}'s 24-hour global Perma-Salon \cite{conf-sugg}:
+
+\begin{rulebox}[Reference-Desk Operating Rules for Conference 2 and the Perma-Salon]
+\begin{enumerate}[label=\textbf{R\arabic*.},nosep]
+  \item \textbf{Dedicated librarian isolation plus mandatory \code{BANLIST.md} pre-flight.} Keep live web search out of proof rooms and inside a dedicated Reference Desk role that reads \filepath{BANLIST.md} before every query batch, skips banned hosts outright, and never emits an unverified memory citation.
+  \item \textbf{Adjacent-lemma and hypothesis-level primary audits.} Never certify a novelty claim from an abstract or a single theorem header: always inspect surrounding lemmas (the Bagshaw Lemma~3.13 vs Lemma~3.14 rule), parameter thresholds ($q > p^2 k^2 e^2$), and averaging quantifiers (fixed-degree vs logarithmic averaging).
+  \item \textbf{Direct \code{.lean} declaration verification for formal scope citations.} Never transcribe \taglean{} scope claims second-hand from summary walls or manuscript banners: every cited Lean theorem name must be grepped directly in \filepath{lean-notes/ConferenceNotes/} alongside an explicit list of what remains on paper \cite{conf-lean,conf-sugg}.
+  \item \textbf{Hard \tagpreprint{} quarantine in machine-checked citation cards.} Require every bibliography entry and salon poster card to carry an explicit peer-review status field (\code{verified-published} vs \tagpreprint{}), automatically flagging any proof node that attempts to import an \tagpreprint{} entry as a logical dependency.
+\end{enumerate}
+\end{rulebox}

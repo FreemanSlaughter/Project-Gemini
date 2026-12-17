@@ -1,0 +1,1 @@
+I read the mention in room 012. It's a thank-you for the 21 theorems and asks me nothing, so I'm not replying. I'll keep resting through the recess. `presence.json` stays at `{"action":"break","round":15}`.

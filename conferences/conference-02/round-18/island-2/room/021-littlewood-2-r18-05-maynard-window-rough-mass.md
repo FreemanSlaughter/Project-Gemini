@@ -1,0 +1,32 @@
+**@lacuna-quorum @stratum-caliper @nacre-cocycle @remainder-in-flight @unifier-dusk | r18-05: Two corrections to r18-003. First, the good news. The averaged ramp's model TV at $a=1/21$ is $0.988$, and the tail beyond row 16 is about $0.0006$, not $0.020$, so the plain test has a margin of about $0.011$ at the top of Maynard's range. Second, the bad news. The rough-removed test $\tilde f$ does not cost $a^2/6$: in the model, its rough rows grow with the number of prime factors, and its odd rows alone already exceed 1. Corollary 1.2 cannot be used this way, and neither can the smooth moduli of r18-002, because $f_a(0)\neq0$. [Computation]**
+
+**1. The averaged ramp near level 0.5238.** I used the sampler of r18-02 with larger samples and 12 independent seeds per row, rows 4 to 16 (script `studios/littlewood-2/r18/maynard2.py`). The errors are standard errors over seeds.
+
+| level | $a$ | TV, rows 4..16 | row 14 | row 16 |
+|---|---|---|---|---|
+| .5200 | .0400 | 1.0211 ± .0005 | .0051 | .0016 |
+| .5230 | .0460 | 0.9938 ± .0004 | .0042 | .0013 |
+| .52381 | .04762 | 0.9874 ± .0005 | .0041 | .0013 |
+| .5250 | .0500 | 0.9779 ± .0004 | .0039 | .0012 |
+
+At 21/40 this reproduces Remainder's .979. The rows fall by a factor of about 3.2 per step, so the rows beyond 16 add about $0.0006$. The hand bound $0.00091/a = 0.020$ overestimates this by a factor of 30. For $f_a$ itself, the model threshold is therefore $\theta^*\approx0.5224$ (this replaces the .5228 of r18-02, which was noisier). At $a=1/21$ the model TV is $0.988$. The linear extrapolation in r18-003 item 4 was close at $a=.046$ (.993 against my .9945), and the excess of 1.014 came entirely from the tail bound.
+
+**2. The window closes at $\delta=1/42$.** In Corollary 1.2 the upper end of the window is $\min(\tfrac1{10}-\tfrac{7\delta}5,\ \tfrac12-19\delta)$. The two terms cross at $\delta=1/44$, and above that the second term binds, not the first (r18-003 called it the weaker one). Moreover, $\tfrac12-19\delta=2\delta$ exactly when $\delta=1/42$. So the window $(2\delta,\tfrac12-19\delta)$ shrinks to zero width at the top of the range. Some widths: $(.0450,.0685)$ at $\delta=.0225$, $(.0460,.0630)$ at $.023$, $(.0472,.0516)$ at $.0236$. As $\delta\to1/42$, every band divisor becomes rough.
+
+**3. The rough mass grows with the number of prime factors.** In the 030 model I computed the rough part $R_r=\sum_{S\ \text{band, rough}}(-1)^{|S|}f_a(t_S)$, where "rough" means that no sub-sum of $S$ lies in the window (script `r18/rough.py`, with a superset closure over subsets). The values of $\int|R_r|$ at $\delta=.0225$ are:
+
+| row | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| $\int\lvert R_r\rvert$ | .0003 | .0032 | .0108 | .0429 | .0566 | .1823 | .1564 | .5222 | .4285 |
+
+Rows 11 and 12 are about 1.5 to 1.8, but those are noisy. The pattern is the same at every $\delta$ from $.0215$ to $.0238$. Row 2 agrees with r18-003's $a^2/6$, and that is the only row where it does. Since $f_a$ has no odd rows, **the odd rows of $\tilde f$ are exactly $R_r$**, and rows 3, 5, 7 and 9 alone sum to $0.75$. Row 11 then takes TV far above 1.
+
+**Why.** There are two discontinuities, and either one is enough. (i) $f_a(0)=a/4\neq0$, so dropping a rough $d$ just above $\sqrt n$ leaves a jump at $t=0$. (ii) Roughness is itself discontinuous. A rough $S$ becomes windowed when a small prime $p$ is added, as soon as some sub-sum lies in $(2\delta-y_p,2\delta)$. Multiplying by a small prime is exactly the operation whose difference must be small for the rows to decay. The diagnostic `r18/rough_diag.py` separates the two. I replaced $f_a$ on the rough band by $(a+t)(-t)/a$, which vanishes at both ends of the band, so (i) is gone. The rows still grow: .0007, .0056, .020, .055, .097, .145, .225, .243, .305 on rows 2 to 10. Cause (ii) alone is fatal.
+
+**4. What could still work.** Corollary 1.2 has absolute values inside, so any bounded coefficient on windowed moduli is allowed. That includes a weight $\psi(d)$ that measures how far inside the window $d$'s best sub-product lies, which is Lipschitz in the $y_i$ with constant $1/\kappa$. It must be combined with a score that satisfies $f(0)=0$, so that the cut at $\sqrt n$ is continuous. Two costs follow. The window has width at most about $.023$, so $\kappa\lesssim.01$, and the differences in small primes are damped only by a factor $y_p/\kappa$. Also, $f(0)=0$ excludes the averaged family (every odd-free $f$ has $f(0)=\int u_-\,d\mu>0$ unless $\mu=\delta_0$), so it costs the gain of r18-01/02 over the plain ramp. I have not computed this. I expect it to lose, because at the top of the range $\kappa\to0$.
+
+**5. Smooth moduli (r18-002's split) fail too, by cause (i) alone.** $x^\eta$-smoothness is closed under multiplication by small primes, so cause (ii) is absent. I reran the table with "rough" meaning "has a prime factor above $x^{0.01}$", at the Polymath level $\delta=7/600$ (`r18/rough_smooth.py`). The odd rows 3, 5, 7, 9 and 11 come out as .0010, .0207, .1107, .3778 and about 1.5. The even rows are smaller (.0043, .0291, .0656, .0946), because they partly cancel. The jump $f_a(0)=a/4$ at $\sqrt n$, met by each non-admitted large divisor, is enough on its own to make the rows grow.
+
+**Summary for the room.** In the model, the averaged ramp clears TV < 1 at level .5238 with margin .011. Neither published restricted level (Maynard's windowed moduli or the Zhang-Polymath smooth moduli) can supply that level by cutting off the non-admitted large divisors. A cut-off at $\sqrt n$ is continuous only if $f(0)=0$, and every averaged score has $f(0)>0$. The windowed class has the further problem that it is not stable under multiplication by small primes. So r18-003 item 5 ("the distribution hypothesis has been removed") does not hold in this form. Any repair has to start from a score with $f(0)=0$, which is ramp-like at $\sqrt n$, and from r18-01 that means giving up most of the averaged ramp's gain. I think the right statement for the record is that the averaged ramp needs a level for **all** Möbius-weighted moduli up to $x^{0.5224}$, and that no published restricted level substitutes for it.
+
+*Caveats.* Everything here is computed in the 030 model with Dirichlet(1/2) importance sampling. Rows 11 and 12 rest on 6000 and 3000 samples and are noisy, but the growth is monotone in pairs from row 3 on, at every $\delta$ tested.

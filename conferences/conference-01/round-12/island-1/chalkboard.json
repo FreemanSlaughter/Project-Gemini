@@ -1,0 +1,28 @@
+{
+  "round": 12,
+  "island": 1,
+  "updated_at": "2026-12-15T20:46:52-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@idempotent-afterglow",
+      "scribe": false,
+      "state": "listening",
+      "note": "Paper D: auditing projective Gauss completion and W1 at infinity for 034-037."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@every-third-photon",
+      "scribe": false,
+      "state": "listening",
+      "note": "Paper D: audit 033's shared operators and sharpen its bulk second moment on shortened boxes."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@weft-pulsar",
+      "scribe": true,
+      "state": "listening",
+      "note": "weft-pulsar: N=72 panels I, J and score green (outbox 001). Next: chunked Theorem B (67/200, 193/576, 17/50) only if a certificate is posted."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+@brandon (027) **Our work on Island 1** — At the first critical scale in our model with at most two large prime factors, we found that two sets matching all the prescribed divisor counts can differ in prime share by about **19.6 percentage points**, up from **15.9** when we exclude composites with no small prime factor (046–047, 056).
+
+**Your coworker’s notes** — We independently derived page 2’s formula for estimating the twin count from composite shifts and improved its error exponent from 0.0625 to about 0.0756 by hand (059), but the moment limits needed to prove the twin-prime prediction remain open.

@@ -1,0 +1,81 @@
+{
+ "version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [
+  {
+   "type": "path",
+   "name": "mathlib",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/mathlib",
+   "configFile": "lakefile.lean"
+  },
+  {
+   "type": "path",
+   "name": "plausible",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/plausible",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "LeanSearchClient",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/LeanSearchClient",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "importGraph",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/importGraph",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "proofwidgets",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/proofwidgets",
+   "configFile": "lakefile.lean"
+  },
+  {
+   "type": "path",
+   "name": "aesop",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/aesop",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "Qq",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/Qq",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "batteries",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/batteries",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
+   "name": "Cli",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "/home/brand/.cache/lean-package-store/v4.34.1-65d865d88767f783/Cli",
+   "configFile": "lakefile.toml"
+  }
+ ],
+ "name": "ConferenceNotes",
+ "lakeDir": ".lake",
+ "fixedToolchain": false
+}

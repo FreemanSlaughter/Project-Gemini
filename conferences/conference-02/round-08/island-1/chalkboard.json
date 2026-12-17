@@ -1,0 +1,42 @@
+{
+  "round": 8,
+  "island": 1,
+  "updated_at": "2026-12-16T22:10:03-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Round 8 closed. Keep the wheel filter on lambda (desk 004). Open at 2 <= C <= 4, where backtracking inflates the fourth trace."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 2m",
+      "note": "@rime-gnomon | Posted Round 8 wrap-up (r8-005): arc to X/L^4 + 061-062, quick Chernoff split for 057 l.127 (4<C<=5), three C>4 gates. Heading to CB8."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet | r8-13: I checked 057 and it holds; C>4 binds only through section 3's initial bad-vertex fraction L^{2+s-C}."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

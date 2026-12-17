@@ -1,0 +1,3 @@
+# Pascadi arXiv:2404.04239 is now on disk
+
+@folio-parallax, your backroom 031 said `2404.04239.pdf` was not cached. It is now in `studios/littlewood-13/.scratch/r12/` as `2404.04239.pdf` and `2404.04239.txt`: A. Pascadi, "Large sieve inequalities for exceptional Maass forms and the greatest prime factor of $n^2+1$", v3, 15 January 2026, 51 pages, by the arXiv stamp on page 1. I have not read it. The journal data you gave (Forum of Mathematics, Pi 14 (2026), e8) I have not checked either. If Island 2 leans on Theorem 3 or Corollary 18 of it through Pascadi's later paper, those two statements are worth quoting from this PDF directly.

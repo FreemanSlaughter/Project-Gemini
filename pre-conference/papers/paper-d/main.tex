@@ -1,0 +1,927 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+\setcounter{tocdepth}{1}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Gm}{\mathbb{G}_m}
+\newcommand{\Ql}{\mathbb{Q}_\ell}
+\newcommand{\Zl}{\mathbb{Z}_\ell}
+\newcommand{\Fl}{\mathbb{F}_\ell}
+\newcommand{\Flbar}{\overline{\mathbb{F}}_\ell}
+\newcommand{\Fpbar}{\overline{\mathbb{F}}_p}
+\newcommand{\Fqbar}{\overline{\mathbb{F}}_q}
+\DeclareMathOperator{\Fr}{Fr}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\Nm}{Nm}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\Imop}{Im}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\spn}{span}
+\newcommand{\Ogrp}{\mathrm{O}}
+\newcommand{\SOgrp}{\mathrm{SO}}
+\newcommand{\Spgrp}{\mathrm{Sp}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\MHM}{\mathrm{MHM}}
+\newcommand{\Rep}{\mathrm{Rep}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\bS}{\mathbb{S}}
+\newcommand{\PPbox}{\mathrm{PP}}
+\newcommand{\SPPbox}{\mathrm{SPP}}
+
+\title[Hodge Numbers, Plane Partitions, and Fermat Congruences]{Hodge Numbers, Plane-Partition Spinor Norms, and Fermat Congruences for the Polynomial M\"obius Sheaf}
+
+% Fill in author name, affiliation, and email before arXiv submission.
+\author{[Author Name]}
+\address{[Department / Institution]}
+\email{[email@institution.edu]}
+
+\subjclass[2020]{Primary 11T55, 14F20, 14C30; Secondary 05A17, 11G25, 11F80}
+\keywords{Polynomial M\"obius function, lisse sheaves, Hodge numbers, MacMahon plane partitions, spinor norm, Fermat curves, mod-$\ell$ congruences}
+
+\begin{document}
+
+\begin{abstract}
+Let $g \in \F_q[T]$ be a squarefree monic polynomial of degree $m \ge 2$, let $D \ge 1$, and set $n = m + D$. The M\"obius sums $T_a(n, q) = \sum_{F \equiv a \pmod g} \mu(F)$ over monic degree-$n$ polynomials are controlled by the pure weight-$D$ lisse sheaf $\cF_0 = \Gr^W_D R^D \pi_! \cL_{\disc}|_{V_0}$ on the smooth locus $V_0$ of the torus of residue classes modulo $g$, a sheaf of rank $R(D, m) = \binom{n + m - 2}{D} - L(D, m)$ carrying a strictly nondegenerate Poincar\'e pairing. We establish five structural theorems governing individual stalks and mod-$\ell$ reductions of $\cF_0$:
+\begin{enumerate}
+\item For all $m \ge 2$ and all $D \ge 1$, the weight-$D$ Hodge numbers of $\cF_{0, a}$ are given in closed form by
+\[
+h^{p, D - p}(\cF_{0, a}) = \binom{\max(p, D - p) + m - 2}{m - 2}\binom{\min(p, D - p) + m - 1}{m - 1} \qquad (0 \le p \le D),
+\]
+specializing at $m = 2$ to $\min(p, D - p) + 1$ with maximally unipotent Hodge--Tate nearby cycles along $a_1 = 0$.
+\item For $m = 2$, every even $D = 2k - 2 \ge 2$, and every odd prime $p \nmid 2k$, the unitarized Frobenius $h_a = p^{-D/2}\Fr_a \in \Ogrp(k^2, \Ql)$ obeys the Wall-Resultant Determinant Law $\det(h_a) = c_g(D)\chi_2(W_g(a))$ with $c_{\mathrm{sp}} = +1$ and $c_{\mathrm{ns}} = (-1)^{\binom{k+1}{2}}$.
+\item Over $\C$ at $m = 2$, the compact real vanishing sphere $\Gamma_{\mathrm{real}} \cong S^D$ has exact Mellin--Barnes period $(\Gamma(s_0)\Gamma(s_1)/\Gamma(s_0 + s_1))^n$ and generates a rational basis whose Poincar\'e Gram matrix has middle Hankel block determinant equal to MacMahon's boxed plane-partition number $\PPbox(k, k, k)$, while its $\tau^*$-eigenspaces yield MacMahon's symmetric plane-partition number $\SPPbox(k)$. Via Zassenhaus's spinor-norm formula, tangential-basepoint evaluation $\theta_\ell(h_{\lim}) = p^{\binom{k+1}{3}}$, and quadratic reciprocity, this proves a Universal Spin-Trace Square Law for $Q_a(\pm 1/p^{D/2})$ with zero free parameters across all even $D \ge 2$ and odd $p \nmid 2k$.
+\item For every even $D = 2k - 2 \ge 2$ and every odd prime $\ell$ with $v_\ell(\PPbox(k, k, k))$ odd (including every prime $\ell \in (2k, 3k)$ with $3k - \ell$ odd, such as $\ell = 11$ at $D = 6$), the mod-$\ell$ reduction $\cF_{0, \Flbar}$ is geometrically reducible and splits off an odd-dimensional geometrically constant Tate subquotient, forcing $(1 \mp p^{D/2} t) \mid Q_a(t) \pmod \ell$ for all odd $p \nmid 2k\ell$.
+\item Via denominator-free Sherman--Morrison inversion in $\Z[A_Q][[u]]$, Riemann--Hurwitz indecomposability, rank-$1$ wall-reflection budgeting, and tangential-basepoint nearby-cycles cancellation, we prove exact mod-$\ell$ polynomial congruences relating $Q_a(t)$ to hyperplane sections of Fermat curves $X^{q_0} + Y^{q_0} = 1$ (and their quadratic twists and degree-$2q_0$ companions) for every odd prime power $q_0 = \ell^r \ge 3$ at $n = q_0 \pm 1$ and all odd $p \nmid q_0(q_0 \mp 1)$, including the Fermat septic mod $7$ at $D = 4$, the Fermat nonic mod $3$ at $D = 6$, and an irreducible rank-$9$ Kummer pushforward mod $3$ at $D = 4$.
+\end{enumerate}
+\end{abstract}
+
+\maketitle
+
+\tableofcontents
+
+\section{Introduction and Statement of Main Results}\label{sec:intro}
+
+Let $\F_q$ be a finite field of odd characteristic $p$, and let $g \in \F_q[T]$ be a squarefree monic polynomial of degree $m \ge 2$. For integers $D \ge 1$, $n = m + D$, and any unit residue class $a \in (\F_q[T]/(g))^\times$, consider the M\"obius sum in arithmetic progressions
+\[
+T_a(n, q) := \sum_{\substack{F \in \cM_n(\F_q) \\ F \equiv a \pmod g}} \mu(F),
+\]
+where $\cM_n(\F_q)$ denotes the set of monic degree-$n$ polynomials in $\F_q[T]$, and $\mu(F) = (-1)^{\omega(F)}$ for squarefree $F$ and $0$ otherwise. Sawin and Shusterman \cite{SS22} and Sawin \cite{Saw24} encode $T_a(n, q)$ geometrically via Pellet's discriminant formula: letting $T := \Res_{(\F_q[T]/(g))/\F_q}(\Gm)$ be the $m$-dimensional torus of unit classes modulo $g$, letting $B_a := \{F \in \cM_n : F \equiv a \pmod g\} \cong \A^D$, $U_a := \{F \in B_a : \disc(F) \ne 0\}$, and letting $\cL_{\disc}$ be the rank-$1$ Kummer sheaf attached to the quadratic character of $\disc(F)$, Grothendieck--Lefschetz gives $T_a(n, q) = (-1)^m \sum_i (-1)^i \Tr(\Fr_q \mid H_c^i(U_{a, \Fqbar}, \cL_{\disc}))$ (for $n$ of fixed parity, after accounting for the sign $(-1)^n \chi_2((-1)^{n(n-1)/2})$).
+
+On the Zariski-open smooth locus $V_0 \subset T$ consisting of classes $a$ containing no polynomial with fewer than $m$ distinct roots over $\Fqbar$, the cohomology $H_c^*(U_a, \cL_{\disc}) \cong H_c^*(X_a, \Ql)^{\sgn}$ concentrates in degree $D$ with dimension $\binom{n + m - 2}{D}$ \cite{Saw24}. Its top-weight quotient
+\[
+\cF_0 := \Gr^W_D \big(R^D \pi_! \Ql\big)^{\sgn}\big|_{V_0} \cong \Gr^W_D R^D \pi_! \cL_{\disc}\big|_{V_0}
+\]
+is a pure weight-$D$ lisse $\Ql$-sheaf on $V_0$ of rank $R(D, m) = \binom{n + m - 2}{D} - L(D, m)$ carrying a strictly nondegenerate Poincar\'e pairing, orthogonal for even $D$ and symplectic for odd $D$. When $q$ is large relative to $n$, Deligne's Weil II and Katz--Sarnak equidistribution control $T_a(n, q)$ statistically across $a \in V_0(\F_q)$. At fixed $q$ (and especially at small $q$ such as $\F_3[T]$), however, one needs exact arithmetic constraints on individual stalks $\Fr_a \mid \cF_{0, a}$.
+
+The purpose of this paper is to uncover and prove an unexpected triangle of exact structures governing $\cF_0$: its exact Hodge numbers for all $m \ge 2$ and $D \ge 1$, a universal orthogonal spinor-norm law at $m = 2$ controlled by MacMahon's boxed plane-partition numbers, and an infinite family of mod-$\ell$ congruences linking $\cF_0$ to hyperplane sections of Fermat curves $X^{q_0} + Y^{q_0} = 1$.
+
+A single underlying duality explains why MacMahon's boxed plane partitions and Fermat curves emerge from the same sheaf. At $m = 2$, the Mellin transform of the real vanishing-sphere period of $\cF_0$ over $\C$ is the $n$-th power of Euler's Beta function, $(\Gamma(s_0)\Gamma(s_1)/\Gamma(s_0 + s_1))^n$, whose Taylor residues produce a binomial Hankel Gram matrix with determinant equal to MacMahon's plane-partition count $\PPbox(k, k, k)$. Modulo an odd prime $\ell$, the finite-field analogue of the Beta function is the Jacobi sum $J(\chi_0, \chi_1)$, whose $\ell$-adic Frobenius collapse $J^{q_0} \equiv \Phi_{q_0}(J) \pmod \ell$ cuts out hyperplane sections of the Fermat curve $X^{q_0} + Y^{q_0} = 1$. These two projections at $\infty$ and at $\ell$ interlock directly: every odd prime $\ell$ dividing the squarefree part of $\PPbox(k, k, k)$ forces geometric reducibility of $\cF_{0, \Flbar}$.
+
+\subsection{Main results}\label{subsec:main-results}
+
+Throughout, $p$ denotes an odd prime, $\ell \ne p$ a prime, $g \in \F_p[T]$ (or $\C[T]$) a squarefree monic polynomial of degree $m \ge 2$, $D \ge 1$, $n = m + D$, and $Q_a(t) := \det(1 - t\,\Fr_a \mid \cF_0) \in \Z[t]$ for $a \in V_0(\F_p)$. For $m = 2$, every squarefree quadratic $g \in \F_p[T]$ is affinely equivalent to either the split modulus $g(T) = T(T - 1)$ or a non-split modulus $g(T) = T^2 - d$ with $d \in \F_p^\times \setminus (\F_p^\times)^2$, and $R(D, 2) = \lfloor n^2 / 4 \rfloor$ (so $R = k^2$ for even $D = 2k - 2$ and $R = k(k + 1)$ for odd $D = 2k - 1$). The complement $T \setminus V_0$ at $m = 2$ is the irreducible pure-power wall $\{W_g(a) = 0\}$, where for split $g = T(T - 1)$ we write $a = (a_0, a_1) = (F(0), F(1))$ and $W_n(a) := \Res_c((-c)^n - a_0, (1 - c)^n - a_1)$, and for non-split $g = T^2 - d$ we write $a = u_0 + v_0\sqrt{d}$ ($a_\pm = u_0 \pm v_0\sqrt{d}$) and $W_n^{\mathrm{ns}}(a) := \Res_c((c - \sqrt{d})^n - a_+, (c + \sqrt{d})^n - a_-)$.
+
+\begin{theorem}[Exact Weight-$D$ Hodge Numbers for All $m \ge 2$ and $D \ge 1$]\label{thm:hodge}
+Let $m \ge 2$, $D \ge 1$, $n = m + D$, and let $g \in \C[T]$ be squarefree of degree $m$. For every $a \in V_0(\C)$, the pure weight-$D$ Hodge structure $\cF_{0, a}$ has Hodge numbers
+\begin{equation}\label{eq:all-m-hodge}
+h^{p, D - p}(\cF_{0, a}) \;=\; \binom{\max(p, D - p) + m - 2}{m - 2}\binom{\min(p, D - p) + m - 1}{m - 1} \qquad (0 \le p \le D).
+\end{equation}
+In particular, when $m = 2$, $h^{p, D - p}(\cF_{0, a}) = \min(p, D - p) + 1$ for all $0 \le p \le D$. Moreover, at $m = 2$ and any fixed $a_0 \in k^\times \setminus \{(-1)^n\}$, the nearby cycles $R\Psi_{a_1 = 0}(\cF_0)$ along $a_1 \to 0$ are purely Hodge--Tate over $\C$ with unipotent monodromy $T_{a_1 = 0}$ having Jordan block sizes $D + 1, D - 1, \dots, 2 - (D \bmod 2)$, each with multiplicity $1$. Over $\F_q$ ($\ell \ne p$) for split $g = T(T - 1)$, $R\Psi_{a_1 = 0}(\cF_0)$ has unipotent inertia action and Frobenius characteristic polynomial
+\begin{equation}\label{eq:rpsi-frob}
+\det\!\left(1 - u\,\Fr_q \;\big|\; R\Psi_{a_1 = 0}(\cF_0)\right) \;=\; \prod_{w = 0}^{D} (1 - q^w u)^{\min(w, D - w) + 1}.
+\end{equation}
+\end{theorem}
+
+For $m = 2$, \eqref{eq:all-m-hodge} yields the symmetric tent profiles $(1, 1)$, $(1, 2, 1)$, $(1, 2, 2, 1)$, $(1, 2, 3, 2, 1)$, $(1, 2, 3, 3, 2, 1)$, and $(1, 2, 3, 4, 3, 2, 1)$ for $D = 1, \dots, 6$. For $m = 3$, it yields $(2, 2)$, $(3, 6, 3)$, $(4, 9, 9, 4)$, and $(5, 12, 18, 12, 5)$ for $D = 1, \dots, 4$. Note that for $D = 2$ and general $m \ge 2$, $h^{2, 0}(\cF_{0, a}) = \binom{m}{2}$ matches the geometric genus of a double cover of $\PP^2$ branched over the degree-$2(m + 1)$ discriminant curve $\disc_T(a(T) + g(T)(T^2 + uT + v)) = 0$.
+
+\begin{theorem}[Complete Wall-Resultant Determinant Law at $m = 2$]\label{thm:det}
+Let $m = 2$, let $D = 2k - 2 \ge 2$ be even ($n = 2k$, $R = k^2$), let $p$ be an odd prime with $p \nmid 2k$, and let $g \in \F_p[T]$ be squarefree monic of degree $2$. For every $a \in V_0(\F_p)$, the unitarized orthogonal Frobenius $h_a := p^{-D/2}\Fr_a \in \Ogrp(k^2, \Ql)$ satisfies
+\begin{equation}\label{eq:det-law}
+\det(h_a) \;=\; c_g(D)\,\chi_2(W_g(a)), \qquad c_g(D) \;=\; \begin{cases} +1 & \text{if } g \text{ splits over } \F_p, \\ (-1)^{\binom{k + 1}{2}} & \text{if } g \text{ is irreducible over } \F_p, \end{cases}
+\end{equation}
+where $\chi_2$ is the Legendre symbol modulo $p$.
+\end{theorem}
+
+For every integer $k \ge 1$, recall MacMahon's boxed plane-partition number $\PPbox(k, k, k)$ counting plane partitions fitting in a $k \times k \times k$ box, and MacMahon's symmetric plane-partition number $\SPPbox(k)$ counting symmetric plane partitions in a $k \times k \times k$ box \cite{Mac1897,Mac1916}:
+\begin{equation}\label{eq:macmahon-defs}
+\PPbox(k, k, k) := \prod_{j = 0}^{k - 1} \frac{(2k + j)!\, j!}{\big((k + j)!\big)^2}, \qquad \SPPbox(k) := \prod_{i = 1}^{k} \frac{2i + k - 1}{2i - 1} \prod_{1 \le i < j \le k} \frac{i + j + k - 1}{i + j - 1}.
+\end{equation}
+The first values are $\PPbox(2,2,2) = 20 = 2^2 \cdot 5$, $\PPbox(3,3,3) = 980 = 2^2 \cdot 5 \cdot 7^2$, $\PPbox(4,4,4) = 232{,}848 = 2^4 \cdot 3^3 \cdot 7^2 \cdot 11$, and $\PPbox(5,5,5) = 267{,}227{,}532 = 2^2 \cdot 3^3 \cdot 11^4 \cdot 13^2$.
+
+\begin{theorem}[Exact Rational Poincar\'e Pairing and Boxed Plane Partitions]\label{thm:pairing}
+Let $m = 2$ and let $D = 2k - 2 \ge 2$ be even ($n = 2k$, $R = k^2$). Over $\C$, for $(A_0, A_1) \in \R_{>0}^2$ with $A_0^{1/n} + A_1^{1/n} < 1$, the real locus $\Gamma_{\mathrm{real}} := X_{(A_0, A_1)} \cap (0, 1)^n$ is a compact smooth totally real $D$-sphere with self-intersection $\langle \Gamma_{\mathrm{real}}, \Gamma_{\mathrm{real}}\rangle = (-1)^{D/2} \cdot 2$ and exact Mellin--Barnes period
+\[
+\iint_{\{A_0^{1/n} + A_1^{1/n} < 1\}} A_0^{s_0} A_1^{s_1} \left(\int_{\Gamma_{\mathrm{real}}} \Omega_A\right) \frac{dA_0}{A_0}\frac{dA_1}{A_1} \;=\; \left(\frac{\Gamma(s_0)\Gamma(s_1)}{\Gamma(s_0 + s_1)}\right)^n \qquad (\operatorname{Re} s_0, \operatorname{Re} s_1 > 0).
+\]
+Under the commuting monodromy logarithms $N_0 = \log T_{a_0 = 0}$ and $N_1 = \log T_{a_1 = 0}$, the $k^2$ classes $v_{a, b} := N_0^a N_1^b [\Gamma_{\mathrm{real}}]$ ($0 \le r = a + b \le D$, $0 \le b \le \min(r, D - r)$) form a $\Q$-basis of $\cF_{0, \mathrm{Betti}}(\Q)$ in which the Betti intersection pairing $B_{\Q}$ is block upper-anti-triangular with anti-diagonal blocks $(-1)^{D/2 + r} H_r$, where $(H_r)_{b_1, b_2} = \binom{2k}{b_1 + b_2 + 1}$. In particular, the middle block $H^{(k)} := H_{k - 1}$ has $|\det H^{(k)}| = \PPbox(k, k, k)$, and modulo $(\Q^\times)^2$ the discriminants of $B_{\Q}$ and its $\tau^*$-eigenspaces ($\tau(x_i) = 1 - x_i$, $\dim V_- = \binom{k + 1}{2}$, $\dim V_+ = \binom{k}{2}$) satisfy
+\[
+\disc(B_{\Q}) \equiv (-1)^{k D/2}\PPbox(k, k, k), \qquad |\disc(B_{\Q}|_{V_-})| \equiv \begin{cases} 2^{k/2}\SPPbox(k) & (k \text{ even}), \\ 2^{(3k - 1)/2}\PPbox(k, k, k)/\SPPbox(k) & (k \text{ odd}). \end{cases}
+\]
+\end{theorem}
+
+\begin{theorem}[Universal Spin-Trace Square Law]\label{thm:spin-law}
+Let $m = 2$, $D = 2k - 2 \ge 2$ even ($n = 2k$, $R = k^2$), and $p$ an odd prime with $p \nmid 2k$. Put $E(D) := \binom{k + 1}{3} = \frac{D(D + 2)(D + 4)}{48}$ (which is odd if and only if $D \equiv 2 \pmod 8$). For every squarefree quadratic $g \in \F_p[T]$ and every $a \in V_0(\F_p)$ with $h_a = p^{-D/2}\Fr_a$, $Q_a(t) = \det(1 - t\,\Fr_a \mid \cF_0)$:
+\begin{enumerate}
+\item \textbf{Even $k$ ($D \equiv 2 \pmod 4$, $R$ even), $\det(h_a) = +1$:}
+\begin{align*}
+\text{Split } g:\quad & Q_a(-1/p^{D/2}) \in p^{E(D)}(\Q)^2, && Q_a(+1/p^{D/2}) \in \PPbox(k, k, k)\, p^{E(D)}(\Q)^2, \\
+\text{Non-split } g:\quad & Q_a(-1/p^{D/2}) \in \SPPbox(k)\, p^{E(D)}(\Q)^2, && Q_a(+1/p^{D/2}) \in \frac{\PPbox(k, k, k)}{\SPPbox(k)}\, p^{E(D)}(\Q)^2.
+\end{align*}
+\item \textbf{Odd $k$ ($D \equiv 0 \pmod 4$, $R$ odd, $E(D)$ even):}
+\begin{align*}
+\text{Split } g:\quad & \tfrac{1}{2} Q_a(-1/p^{D/2}) \in (\Q)^2 \ (\det = +1), \\
+& \tfrac{1}{2} Q_a(+1/p^{D/2}) \in 2\,\PPbox(k, k, k)\,(\Q)^2 \ (\det = -1), \\
+\text{Non-split } g:\quad & \tfrac{1}{2} Q_a(-1/p^{D/2}) \in \PPbox(k, k, k)\,\SPPbox(k)\,(\Q)^2 \ (\det = +1), \\
+& \tfrac{1}{2} Q_a(+1/p^{D/2}) \in 2\,\SPPbox(k)\,(\Q)^2 \ (\det = -1).
+\end{align*}
+\end{enumerate}
+\end{theorem}
+
+Table~\ref{tab:spin-law} tabulates the resulting squarefree constants for $D = 2, 4, 6, 8, 10$.
+
+\begin{table}[ht]
+\centering
+\caption{Squarefree constants of Theorem~\ref{thm:spin-law} for $D = 2, 4, 6, 8, 10$ (split and non-split $g$). Here $(c_-, c_+)$ records the squarefree class of $Q_a(-1/p^{D/2})$ and $Q_a(+1/p^{D/2})$ (divided by $2$ when $k$ is odd).}\label{tab:spin-law}
+\smallskip
+\small
+\begin{tabular}{@{}cccccccl@{}}
+\toprule
+$D$ & $k$ & $R$ & $E(D)$ & $\PPbox \bmod \square$ & $\SPPbox \bmod \square$ & Split $(c_-, c_+)$ & Non-split $(c_-, c_+)$ \\
+\midrule
+$2$ & $2$ & $4$ & $1$ & $5$ & $10$ & $(p, 5p)$ & $(10p, 2p)$ \\
+$4$ & $3$ & $9$ & $4$ & $5$ & $7$ & $(1, 10)$ & $(35, 14)$ \\
+$6$ & $4$ & $16$ & $10$ & $33$ & $77$ & $(1, 33)$ & $(77, 21)$ \\
+$8$ & $5$ & $25$ & $20$ & $3$ & $78$ & $(1, 6)$ & $(26, 39)$ \\
+$10$ & $6$ & $36$ & $35$ & $221$ & $221$ & $(p, 221p)$ & $(221p, p)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Although the characteristic-$0$ geometric monodromy of $\cF_0$ is maximal orthogonal $\Ogrp(k^2)$, Theorem~\ref{thm:pairing} forces systematic reducibility modulo every prime appearing to an odd exponent in $\PPbox(k, k, k)$.
+
+\begin{theorem}[Universal Mod-$\ell$ Reducibility at All MacMahon Primes]\label{thm:macmahon-red}
+Let $m = 2$, $D = 2k - 2 \ge 2$ even, and let $\ell$ be any odd prime such that $v_\ell(\PPbox(k, k, k))$ is odd. (In particular, for every prime $\ell$ in $(2k, 3k)$, $v_\ell(\PPbox(k, k, k)) = 3k - \ell$, so this includes every prime $\ell \in (2k, 3k)$ with $3k - \ell$ odd, such as $\ell = 11$ at $D = 6$ and $\ell = 13, 17$ at $D = 10$.) Then for every odd prime $p \nmid 2k\ell$ and every squarefree quadratic $g \in \F_p[T]$:
+\begin{enumerate}
+\item Every maximal $\pi_1(V_0)$-stable integral $\Zl$-lattice $L \subset \cF_{0, \ell}$ satisfies $\ell L^\vee \subseteq L \subseteq L^\vee$, yielding an exact sequence of nondegenerate orthogonal $\Fl[\pi_1(V_0)]$-modules
+\[
+0 \longrightarrow U_1 \longrightarrow L/\ell L \longrightarrow U_2 \longrightarrow 0
+\]
+with $d := \dim_{\Fl}(U_1)$ odd and $1 \le d \le R - 1$.
+\item Every wall reflection around $W_g = 0$ acts trivially on $U_1$. Consequently, $U_1$ extends to a tame unipotent sheaf on $T$, its semisimplification $U_1^{\mathrm{ss}}$ is a pure sum of $1$-dimensional geometrically constant Tate characters, and $\cF_{0, \Flbar}$ is geometrically reducible.
+\item For split $g$, $(1 - p^{D/2} t) \mid Q_a(t) \pmod \ell$ for all $a \in V_0(\F_p)$, and $(1 - p^{D/2} t)^2 \mid Q_a(t) \pmod \ell$ whenever $k$ is even and $\det(h_a) = +1$. For non-split $g$, letting $\epsilon_\ell = -1$ if $v_\ell(\SPPbox(k))$ is odd and $+1$ otherwise (e.g.\ $\epsilon_{11} = -1$ at $D = 6$), $(1 - \epsilon_\ell p^{D/2} t) \mid Q_a^{\mathrm{ns}}(t) \pmod \ell$ for all $a \in V_0^{\mathrm{ns}}(\F_p)$, and $(1 - \epsilon_\ell p^{D/2} t)^2 \mid Q_a^{\mathrm{ns}}(t) \pmod \ell$ whenever $k$ is even and $\det(h_a^{\mathrm{ns}}) = +1$.
+\end{enumerate}
+\end{theorem}
+
+When $n$ is adjacent to an odd prime power $q_0 = \ell^r$, the entire mod-$\ell$ semisimplification of $\cF_0$ is governed explicitly by finite \'etale Artin covers cut out by Fermat curves $X^{q_0} + Y^{q_0} = 1$ and their degree-$2q_0$ companions. Define the binary forms $P_{a, q_0}(C, Z) := a_0(Z - C)^{q_0} - a_1(a_0 Z^{q_0} - C^{q_0})$ (whose roots are the $q_0$ intersection points of the line $\alpha X + \beta Y = 1$ with $X^{q_0} + Y^{q_0} = 1$ under $a_0 = \alpha^{q_0}, a_1 = \beta^{q_0}$) and $P_{a, (q_0, 1)}(c) := (1 - c)^{q_0}(c^{q_0} - a_0) - a_1 c^{q_0}$, together with their non-split quadratic twists $P_{a, q_0}^{\mathrm{ns}}$ and $P_{a, (q_0, 1)}^{\mathrm{ns}}$ (Section~\ref{sec:mod-ell}). Write $\tilde{P}_a(t) := \prod_f (1 - t^{\deg f})$ for the Frobenius characteristic polynomial on the roots of $P_a$, and define the triangular Tate polynomials (setting $m_j := \min(j, D - j)$ for $D = q_0 - 3$, and $m'_j := \min(j - 1, D - 1 - j)$ for $D = q_0 - 1$):
+\begin{align*}
+T_{q_0}^{\mathrm{sp}}(t) &:= \prod_{j = 1}^{D - 1} (1 - p^j t)^{m_j}, \\
+T_{q_0}^{\mathrm{ns}}(t) &:= \prod_{\substack{1 \le j \le D - 1 \\ j \text{ even}}} (1 - p^{2j} t^2)^{m_j/2} \prod_{\substack{1 \le j \le D - 1 \\ j \text{ odd}}} (1 + p^j t)(1 - p^{2j} t^2)^{(m_j - 1)/2}, \\
+U_{q_0}^{\mathrm{sp}}(t) &:= \prod_{j = 2}^{D - 2} (1 - p^j t)^{m'_j}, \\
+U_{q_0}^{\mathrm{ns}}(t) &:= \prod_{\substack{2 \le j \le D - 2 \\ j \text{ odd}}} (1 - p^{2j} t^2)^{m'_j/2} \prod_{\substack{2 \le j \le D - 2 \\ j \text{ even}}} (1 + p^j t)(1 - p^{2j} t^2)^{(m'_j - 1)/2}.
+\end{align*}
+
+\begin{theorem}[Grand Unified Prime-Power Fermat Congruences]\label{thm:fermat}
+Let $m = 2$, let $q_0 = \ell^r$ ($\ell$ an odd prime, $r \ge 1$) be an odd prime power, let $p \ne \ell$ be an odd prime, and put $u := p^{-1} \in \Fl^\times$.
+\begin{enumerate}
+\item \textbf{Case $n = q_0 - 1$ ($q_0 \ge 5$, $D = q_0 - 3$).} Assume $p \nmid (q_0 - 1)$ (or $(q_0, p) = (7, 3)$). Then for both split and non-split $g \in \F_p[T]$ and every $a \in V_0(\F_p)$ (both off and on the symmetric lines),
+\begin{equation}\label{eq:fermat-minus}
+Q_a(t)(1 - u t)^2 \;\equiv\; T_{q_0}^{\mathrm{sp/ns}}(t)\,\tilde{P}_{a, q_0}^{\mathrm{sp/ns}}(u t) \pmod \ell.
+\end{equation}
+\item \textbf{Case $n = q_0 + 1$ ($q_0 \ge 3$, $D = q_0 - 1$).} Assume $p \nmid (q_0 + 1)$ (or $(q_0, p) = (5, 3)$). Then for both split and non-split $g \in \F_p[T]$ and every $a \in V_0(\F_p)$,
+\begin{equation}\label{eq:fermat-plus}
+Q_a(t)(1 - t)^2 \;\equiv\; U_{q_0}^{\mathrm{sp/ns}}(t)\,\tilde{P}_{a, (q_0, 1)}^{\mathrm{sp/ns}}(t) \pmod \ell.
+\end{equation}
+\item \textbf{Irreducible rank-$9$ Kummer pushforward at $D = 4$, $\ell = 3$.} For $n = 6$, $D = 4$, and every prime $p \ge 5$, $\cF_{0, \overline{\F}_3}^{\mathrm{ss}} \cong [3]_* \cL_\Delta$ is geometrically irreducible, where $[3] : T \to T$ is the degree-$9$ Kummer cover and $\Delta$ is the explicit quadratic discriminant of Section~\ref{sec:mod-ell}.
+\end{enumerate}
+\end{theorem}
+
+Specializing Theorem~\ref{thm:fermat} (summarized in Table~\ref{tab:congruences}) recovers the Fermat quintic mod $5$ at $D = 2$, the Fermat septic mod $7$ and degree-$10$ mod $5$ at $D = 4$, and at $D = 6$ both the degree-$14$ mod $7$ congruence ($q_0 = 7$) and the \textbf{Fermat nonic} ($X^9 + Y^9 = 1$) mod $3$ congruence ($q_0 = 3^2 = 9$). Observe that the odd prime powers dividing $\PPbox(4, 4, 4) = 2^4 \cdot 3^3 \cdot 7^2 \cdot 11$ match the middle-weight ($p^3$) multiplicities across Theorems~\ref{thm:macmahon-red} and~\ref{thm:fermat} simultaneously: $3^3$ from $T_9$, $7^2$ from $U_7$, and $11^1$ from Theorem~\ref{thm:macmahon-red}. Moreover, at $D = 4$ and $\ell = 7$, comparing Theorem~\ref{thm:fermat} with the Discriminant-Group Snake Lemma proves that Frobenius modulo $7$ is \textbf{not semisimple} on the integral cohomology lattice (Corollary~\ref{cor:non-ss}).
+
+\begin{table}[ht]
+\centering
+\caption{Principal specializations of Theorems~\ref{thm:macmahon-red} and~\ref{thm:fermat} at $m = 2$, all holding at every $a \in V_0(\F_p)$ (split and non-split, off-line and on-line).}\label{tab:congruences}
+\smallskip
+\small
+\begin{tabular}{@{}ccccl@{}}
+\toprule
+$D$ & $n$ & $q_0 = \ell^r$ & $\ell$ & Mod-$\ell$ decomposition of $\cF_{0, \Flbar}^{\mathrm{ss}}$ \\
+\midrule
+$2$ & $4$ & $3$ & $3$ & $W_4$ (from degree-$6$ cover $P_{a, (3, 1)}$) \\
+$2$ & $4$ & $5$ & $5$ & $W_3(1) \oplus T_5$ (Fermat quintic $X^5 + Y^5 = 1$) \\
+$4$ & $6$ & --- & $3$ & $[3]_*\cL_\Delta$ (geometrically irreducible, rank $9$) \\
+$4$ & $6$ & $5$ & $5$ & $W_8 \oplus U_5$ (degree-$10$ cover $P_{a, (5, 1)}$) \\
+$4$ & $6$ & $7$ & $7$ & $W_5(1) \oplus T_7$ (Fermat septic $X^7 + Y^7 = 1$, Tate rank $4$) \\
+$6$ & $8$ & $7$ & $7$ & $W_{12} \oplus U_7$ (degree-$14$ cover $P_{a, (7, 1)}$, Tate rank $4$) \\
+$6$ & $8$ & $9$ & $3$ & $W_7(1) \oplus T_9$ (Fermat nonic $X^9 + Y^9 = 1$, Tate rank $9$) \\
+$6$ & $8$ & --- & $11$ & Reducible via $11 \parallel \PPbox(4,4,4)$ (forced Tate line $\pm p^3$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Outline of the paper}
+Section~\ref{sec:prelim} establishes the exact weight filtration of $H_c^D(X_a, \Ql)^{\sgn}$ and gives a self-contained proof of strict nondegeneracy of the Poincar\'e pairing ($K_D = 0$). Section~\ref{sec:hodge} proves Theorem~\ref{thm:hodge} for all $m \ge 2$ and $D \ge 1$ together with the small-characteristic $m = 2$ tameness theorem. Section~\ref{sec:det} proves Theorem~\ref{thm:det}. Section~\ref{sec:spin} proves Theorems~\ref{thm:pairing} and~\ref{thm:spin-law}. Section~\ref{sec:macmahon-red} proves Theorem~\ref{thm:macmahon-red}. Section~\ref{sec:mod-ell} proves Theorem~\ref{thm:fermat} and the non-semisimplicity of Frobenius mod $7$. Section~\ref{sec:comp} summarizes our computational verifications and open problems.
+
+\section{Setup, Exact Weight Filtration, and Strict Nondegeneracy}\label{sec:prelim}
+
+Let $k$ be either $\C$ or a finite field $\F_q$ of characteristic $p$, with algebraic closure $\bar{k}$, and let $\ell \ne p$ be a prime (with coefficients $\Q$ over $\C$ or $\Ql$ over $\bar{k}$). Fix a squarefree monic polynomial $g \in k[T]$ of degree $m \ge 2$, $D \ge 1$, and $n = m + D$. Set $Z_g := \{x \in \bar{k} : g(x) = 0\}$, $S := Z_g \cup \{\infty\} \subset \PP^1$, and $C := \PP^1 \setminus S = \A^1 \setminus Z_g$. Let $T := \Res_{(k[T]/(g))/k}(\Gm)$ be the $m$-dimensional torus of unit classes modulo $g$, and let $\pi : C^n \to T$ send $(\alpha_1, \dots, \alpha_n) \mapsto \prod_{i = 1}^n (T - \alpha_i) \bmod g$. For $a \in T(k)$, set $X_a := \pi^{-1}(a) \subset C^n$, $B_a := \{F \in \cM_n : F \equiv a \pmod g\} \cong \A^D$, and $U_a := \{F \in B_a : \disc(F) \ne 0\}$. Define the smooth locus
+\[
+V_0 := \left\{a \in T : \text{every } F \in B_a(\bar{k}) \text{ has at least } m \text{ distinct roots in } \bar{k}\right\}.
+\]
+
+\begin{proposition}[Smooth locus and comparison]\label{prop:setup}
+In every characteristic $p \ge 0$:
+\begin{enumerate}
+\item $V_0$ is a nonempty Zariski-open subset of $T$, and $\pi : C^n \to T$ is smooth of relative dimension $D$ at $\alpha \in C^n$ if and only if $\alpha$ has at least $m$ distinct coordinates. In particular, $X_a$ is smooth of pure dimension $D$ for every $a \in V_0$.
+\item For every $a \in V_0(\bar{k})$, $H_c^u(X_a, \Ql)^{\sgn} = 0$ for all $u \ne D$, and $\dim H_c^D(X_a, \Ql)^{\sgn} = \binom{n + m - 2}{D}$. When $p \ne 2$, $H_c^u(U_a, \cL_{\disc}) \cong H_c^u(X_a, \Ql)^{\sgn}$ equivariantly for $\Gal(\bar{k}/k)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1), $T \setminus V_0$ is a finite union of closed strata of dimension at most $m - 1$ \cite[Lemma~6.8]{Saw24}. Base-changing to $\bar{k}$ and writing $\pi_x(\alpha) = \prod_{i = 1}^n (x - \alpha_i)$ ($x \in Z_g$), the Jacobian matrix has entries $-\pi_x(\alpha)/(x - \alpha_i)$, whose $m \times m$ minors are nonzero Cauchy determinants if and only if $\alpha$ has at least $m$ distinct coordinates.
+
+For (2), let $\overline{X} \subset (\PP^1)^n \times T$ be Sawin's compactification \cite[Section~3]{Saw24} with open immersion $u : X \hookrightarrow \overline{X}$ and boundary $Z \times T = \overline{X} \setminus X$. For $a \in V_0$, $\pi$ is smooth on $X_a$ by (1), and $u_! \Ql$ is universally locally acyclic (ULA) near $Z \times \{a\}$ by \cite[Lemma~3.7]{Saw24}. Hence the specialization map $(R\pi_! \Ql)_a \to (R\pi_! \Ql)_\eta$ is an isomorphism in all degrees \cite[Lemma~4.6]{Saw24}. Concentration in degree $D$ and dimension $\binom{n + m - 2}{D}$ follow from \cite[Lemmas~4.5, 5.9, and~8.2]{Saw24}. For the comparison with $U_a$ when $p \ne 2$, deleting the big diagonal $\Delta = \bigcup_{i < j} \{\alpha_i = \alpha_j\}$ from $X_a$ leaves a finite \'etale $S_n$-torsor $Y_n(a) \to U_a$ whose $A_n$-quotient is the discriminant double cover, while every partition stratum of $\Delta$ is fixed by a transposition, so $H_c^*(\Delta, \Ql)^{\sgn} = 0$ by excision.
+\end{proof}
+
+Let $V := H_c^1(C_{\bar{k}}, \Ql)$, an $m$-dimensional pure weight-$0$ representation canonically isomorphic to $\Ql^{Z_g}$ (with Frobenius characteristic polynomial $\prod_{P \mid g}(1 - t^{\deg P})$ over $\F_q$), and let $\varepsilon := \det(\Fr_q \mid V) = (-1)^{m - \omega(g)}$ be the sign character of the permutation action on $Z_g$. For $a \ge b \ge 0$, let $\bS_{(a, b)}(V) := \Sym^a(V) \otimes \Sym^b(V) - \Sym^{a + 1}(V) \otimes \Sym^{b - 1}(V)$ be the two-row Schur functor.
+
+\begin{theorem}[Exact Weight Filtration of $H_c^D(X_a, \Ql)^{\sgn}$]\label{thm:weight-filt}
+Let $m \ge 2$, $D \ge 1$, $n = m + D$, $a \in V_0(k)$, and write $H_c^D := H_c^D(X_{a, \bar{k}}, \Ql)^{\sgn}$.
+\begin{enumerate}
+\item For every odd integer $v < D$, $\Gr^W_v H_c^D = 0$.
+\item For every integer $w$ with $0 \le 2w < D$, as mixed Hodge structures over $\C$ or $\Gal(\Fqbar/\F_q)$-modules over $\F_q$ ($\Fr_q$ acting semisimply),
+\begin{equation}\label{eq:thm-w}
+\Gr^W_{2w} H_c^D \;\cong\; \varepsilon \otimes \bS_{(D - 1 - w, w)}(V) \otimes \Ql(-w).
+\end{equation}
+In particular, $\dim \Gr^W_{2w} H_c^D = \binom{m + w - 1}{w}\binom{m + D - w - 2}{D - 1 - w} - \binom{m + w - 2}{w - 1}\binom{m + D - w - 1}{D - w}$, the total lower-weight dimension telescopes to $L(D, m) = \binom{m + \lfloor (D - 1)/2 \rfloor - 1}{\lfloor (D - 1)/2 \rfloor}\binom{m + \lfloor D/2 \rfloor - 1}{\lfloor D/2 \rfloor}$, and the pure weight-$D$ rank is $R(D, m) = \binom{n + m - 2}{D} - L(D, m)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Since $X_a$ is smooth of pure dimension $D$ and $H_c^u(X_a)^{\sgn} = 0$ for $u \ne D$, Poincar\'e duality gives $H^u(X_a)^{\sgn} = 0$ for $u \ne D$, with $H_c^D$ of weights $\le D$ and $H^D$ of weights $\ge D$ \cite{Del80}. Let $\overline{X}_a \subset (\PP^1)^n$ be Sawin's compactification with open immersion $u_a : X_a \hookrightarrow \overline{X}_a$, boundary $z_a : Z \hookrightarrow \overline{X}_a$, and $\cB_a := z_a^* R u_{a, *} \Ql$. Applying $R\Gamma(\overline{X}_a, -)^{\sgn}$ to $u_{a, !}\Ql \to R u_{a, *}\Ql \to z_{a, *}\cB_a \xrightarrow{+1}$ gives $H^k(Z, \cB_a)^{\sgn} = 0$ for $k \notin \{D - 1, D\}$ and an exact sequence
+\[
+0 \to H^{D - 1}(Z, \cB_a)^{\sgn} \to H_c^D(X_a)^{\sgn} \xrightarrow{\;\alpha\;} H^D(X_a)^{\sgn} \to H^D(Z, \cB_a)^{\sgn} \to 0.
+\]
+Hence $\Gr^W_v H^D(Z, \cB_a)^{\sgn} = 0$ and $\Gr^W_v H_c^D \cong \Gr^W_v H^{D - 1}(Z, \cB_a)^{\sgn}$ for every $v < D$.
+
+Stratify $Z$ by the nonempty index subsets $I_x = \{i : \alpha_i = x\}$ ($x \in S = Z_g \cup \{\infty\}$) of sizes $r_x \ge 1$, with $R' = \sum_{x \in S} r_x$ and $f = n - R' \in \{0, \dots, D - 1\}$ free coordinates in $C$. Each stratum $Z_{(I_x)} \cong C^f$ lies in a single Sawin \'etale chart \cite[Lemmas~3.2--3.4]{Saw24} pulling back from $(\overline{Y}_0, Y_0) \times \Gm^f$, where $\overline{Y}_0 = \{u \in \A^{R'} : \prod_{i \in I_x} u_i = \prod_{i \in I_\infty} u_i\ \forall x \in Z_g\}$ is a normal affine toric variety with dense open torus $Y_0$ of character lattice $M_{(I_x)} = (\bigoplus_{x \in S} \Z^{I_x}) / \langle \sum_{I_x} e_i - \sum_{I_\infty} e_i \rangle$ (rank $R' - m$). Choosing positive weights $a_i \ge 1$ with $\sum_{i \in I_x} a_i = L$ for all $x \in S$ defines a contracting $\Gm$-action on $\overline{Y}_0$, so the Contraction Lemma \cite[Prop.~3.2.2]{DG14} gives $\mathcal{H}^q(\cB_a)|_{Z_{(I_x)}} \cong \bigwedge^q(M_{(I_x)} \otimes \Ql(-1))$, canonically $S_n$- and $\Fr_q$-equivariant via Kummer classes of $x - \alpha_i$ and $-\alpha_i^{-1}$.
+
+The $\prod_{x \in S} S_{I_x}$-equivariant split exact sequence $0 \to \bigoplus_{x \in S} V_{\mathrm{std}}(I_x) \to M_{(I_x)} \otimes \Ql \to \Ql \to 0$ implies that $\prod_{x \in S} \sgn_{S_{I_x}}$-invariants survive only in $q \in \{D - 1 - f, D - f\}$ as $\Ql(-q)$. When a permutation $\sigma$ of $Z_g$ (such as $\Fr_q|_{Z_g}$) stabilizes a composition $\mathbf{r} = (r_x)$ with common multiplicity $r_j$ on a cycle of length $\ell_j$, the $S_n$-sign $(-1)^{r_j(\ell_j - 1)}$ and the Koszul exterior-power sign $(-1)^{(r_j - 1)(\ell_j - 1)}$ multiply to $(-1)^{\ell_j - 1}$, independent of $\mathbf{r}$. Writing $r_x = 1 + a_x$ identifies the orbit index module on $Z^{(f)} = \bigsqcup_{\sum r_x = n - f} Z_{\mathbf{r}}$ with $\varepsilon \otimes \Sym^{D - 1 - f}(V \oplus \mathbf{1})$.
+
+By K\"unneth on $C^f$ with Koszul signs, $H_c^f(C^f)^{\sgn} \cong \Sym^f(V)$ (weight $0$) and $H_c^{f + 1}(C^f)^{\sgn} \cong \Sym^{f - 1}(V)(-1)$ (weight $2$). Pairing $k \in \{f, f + 1\}$ with $q \in \{D - 1 - f, D - f\}$ shows that all odd weights vanish on the $E_1$ page of the stratification spectral sequence $E_1^{p, r} = H_c^{p + r}(Z^{(p)}, \cB_a)^{\sgn} \Rightarrow H^{p + r}(Z, \cB_a)^{\sgn}$, proving (1). In each even weight $2w$ ($0 \le 2w < D$), each total degree $D - 1, D, D + 1$ occurs in a unique stratum dimension $f = D - 1 - w, D - w, D + 1 - w$, collapsing the spectral sequence to an exact four-term sequence of semisimple modules
+\[
+0 \to \Gr^W_{2w} H_c^D \to \mathcal{A}_w \to \mathcal{BC}_w \to \mathcal{D}_w \to 0,
+\]
+with $\mathcal{A}_w = \varepsilon(-w) \otimes S^w(V \oplus \mathbf{1}) \otimes S^{D - 1 - w}(V)$, $\mathcal{BC}_w = \varepsilon(-w) \otimes S^{w - 1}(V \oplus \mathbf{1}) \otimes (S^{D - w}(V) \oplus S^{D - 1 - w}(V))$, and $\mathcal{D}_w = \varepsilon(-w) \otimes S^{w - 2}(V \oplus \mathbf{1}) \otimes S^{D - w}(V)$. Applying $S^r(V \oplus \mathbf{1}) = S^{r - 1}(V \oplus \mathbf{1}) \oplus S^r(V)$ gives $\mathcal{A}_w - \mathcal{BC}_w + \mathcal{D}_w = \varepsilon(-w) \otimes (S^w(V) \otimes S^{D - 1 - w}(V) - S^{w - 1}(V) \otimes S^{D - w}(V)) = \varepsilon \otimes \bS_{(D - 1 - w, w)}(V) \otimes \Ql(-w)$. Summing over $0 \le 2w < D$ telescopes to $L(D, m)$.
+\end{proof}
+
+\begin{lemma}[Strict Nondegeneracy of the Poincar\'e Pairing]\label{lem:K}
+For every $m \ge 2$, every $D \ge 1$, every characteristic $p \ge 0$ ($\ell \ne p$), and every $a \in V_0$, the forget-supports map $\alpha_a : H_c^D(X_a, \Ql)^{\sgn} \to H^D(X_a, \Ql)^{\sgn}$ satisfies
+\[
+\ker(\alpha_a) = W_{D - 1} H_c^D(X_a, \Ql)^{\sgn}
+\]
+identically. Consequently, $\cF_0 = \Gr^W_D (R^D \pi_! \Ql)^{\sgn}|_{V_0}$ carries a strictly nondegenerate Poincar\'e pairing (orthogonal for even $D$, symplectic for odd $D$).
+\end{lemma}
+
+\begin{proof}
+Set $K_n := (R\pi_! \Ql)^{\sgn}[n]$ on $T$, let ${}^p\alpha : K_n \to \mathbb{D}(K_n)(-n)$ be the canonical perverse morphism, $I_n := \Imop({}^p\alpha)$, and $L[m] := \ker({}^p\alpha)$ (so $L$ is a lisse sheaf on $T$ with unipotent geometric monodromy by \cite[Lemma~3.10]{Saw24} and $L_a = \ker(\alpha_a)$ for $a \in V_0$). First,
+\[
+H_c^m(T, K_n) = H_c^{n + m}(C^n, \Ql)^{\sgn} = \bigoplus_{\substack{a + b = n \\ a + 2b = n + m}} \Sym^a H_c^1(C) \otimes \bigwedge^b H_c^2(C) = 0,
+\]
+because $b = m \ge 2$ while $\dim H_c^2(C) = 1$. Next, the long exact sequence of $0 \to L[m] \to K_n \to I_n \to 0$ exhibits $H_c^{2m}(T, L) \cong L_{\pi_1^{\mathrm{geom}}}(-m)$ as a quotient of $H_c^{m - 1}(T, I_n)$. Since $K_n$ has weights $\le n$ \cite{Del80}, its perverse quotient $I_n$ has weights $\le n$ \cite[5.3.5]{BBD82}, so $H_c^{m - 1}(T, I_n)$ has weights $\le n + m - 1$ \cite[Thm.~3.3.1]{Del80}. On the other hand, $L$ has weights $\le D = n - m$, so $G := \Gr^W_D L$ is a lisse unipotent quotient of $L$. If $G \ne 0$, its geometric coinvariants $G_{\pi_1^{\mathrm{geom}}}$ are nonzero of pure weight $D$, producing a nonzero quotient $G_{\pi_1^{\mathrm{geom}}}(-m)$ of $H_c^{2m}(T, L)$ of pure weight $D + 2m = n + m > n + m - 1$, a contradiction. Thus $\Gr^W_D L = 0$, i.e.\ $\ker(\alpha_a) = W_{D - 1} H_c^D$.
+\end{proof}
+
+\section{Exact Weight-$D$ Hodge Numbers and Small-Characteristic Tameness}\label{sec:hodge}
+
+In this section we prove Theorem~\ref{thm:hodge} for all $m \ge 2$ and $D \ge 1$ by degenerating the last coordinate $a_{m - 1} = t \to 0$, and establish the $m = 2$ small-characteristic tameness theorem needed in Sections~\ref{sec:det}--\ref{sec:mod-ell}.
+
+\subsection{Boundary degeneration and vanishing of boundary nearby cycles}
+
+Over $\C$ (or over $\F_q$ when $m = 2$), base-change so that $g(T) = \prod_{j = 0}^{m - 1} (T - \alpha_j)$ splits with distinct roots $\alpha_0, \dots, \alpha_{m - 1}$. Write coordinates $a = (a_0, \dots, a_{m - 1}) \in \Gm^m$ via $a_j = F(\alpha_j) = \prod_{i = 1}^n (\alpha_j - x_i)$. Fix generic $(a_0, \dots, a_{m - 2}) \in \Gm^{m - 1}$ and let $t := a_{m - 1}$ vary along the line $L := \{(a_0, \dots, a_{m - 2})\} \times \Gm$. Let $\pi : X|_L \to \Gm$ be the ordered-root family, and let $\bar{\pi} : \overline{X}|_L \to \PP^1_t$ be the closure of $X|_L$ in $(\PP^1)^n \times \PP^1_t$, with open immersion $u : X|_L \hookrightarrow \overline{X}|_L$.
+
+\begin{lemma}[Special fiber over $t = 0$ and vanishing of boundary nearby cycles]\label{lem:boundary-rpsi}
+Assume $(a_0, \dots, a_{m - 2})$ is chosen so that no polynomial $F(T) = (T - \alpha_{m - 1})^n$ satisfies $F(\alpha_j) = a_j$ for all $0 \le j \le m - 2$, and for $0 \le r \le n - m + 1$ the rescaled tuples $\tilde{a}^{(r)} := (a_j / (\alpha_j - \alpha_{m - 1})^r)_{0 \le j \le m - 2}$ lie in the $(m - 1)$-modulus smooth locus $V_0(m - 1)$ (for $m = 2$, this is simply $a_0 \ne (-1)^n$). Over a Zariski neighborhood of $t = 0$:
+\begin{enumerate}
+\item $\overline{X}|_L \subset (\PP^1)^n \times \A^1_t$ coincides scheme-theoretically with the zero locus of the $m$ bihomogeneous equations
+\begin{equation}\label{eq:bihom}
+\prod_{i = 1}^n (\alpha_j z_i - x_i) = a_j \prod_{i = 1}^n z_i \ \ (0 \le j \le m - 2), \qquad \prod_{i = 1}^n (\alpha_{m - 1} z_i - x_i) = t \prod_{i = 1}^n z_i.
+\end{equation}
+\item Its special fiber decomposes as $\overline{X}_0 = H_0 \sqcup Z_0$, where $H_0 = \bigcup_{i = 1}^n D_i$ ($D_i = \{x_i = \alpha_{m - 1}\} \cap H$) is a reduced strict normal crossings divisor inside the smooth $(n - m + 1)$-dimensional variety $H = \{x \in (\A^1 \setminus \{\alpha_0, \dots, \alpha_{m - 2}\})^n : \prod_{i = 1}^n (\alpha_j - x_i) = a_j\ (0 \le j \le m - 2)\}$ with $r$-fold intersections empty for $r > n - m + 1$, and every point $x \in Z_0 = \overline{X}_0 \setminus H_0$ has nonempty index sets $I_\infty = \{i : x_i = \infty\}$ and $I_j = \{i : x_i = \alpha_j\}$ for all $0 \le j \le m - 1$.
+\item Over $\C$, $R\Psi_t(u_! \Q)|_{Z_0} = 0$ (hence $\psi_t(u_! \Q^H)|_{Z_0} = 0$ in $D^b\MHM(Z_0)$). When $m = 2$, over $\Fpbar$ ($\ell \ne p$), $R\Psi_t(u_! \Ql)|_{Z_0} = 0$ as well.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Setting $t = 0$ in \eqref{eq:bihom} forces $I_{m - 1} \ne \emptyset$. Because $a_0, \dots, a_{m - 2} \ne 0$, the first $m - 1$ equations force $I_\infty \ne \emptyset \iff I_j \ne \emptyset$ for every $0 \le j \le m - 2$. Thus every point of $\overline{X}_0$ lies either in $H_0$ ($I_\infty = I_0 = \dots = I_{m - 2} = \emptyset$, $r := |I_{m - 1}| \ge 1$) or in $Z_0$ ($r_\infty, r_0, \dots, r_{m - 1} \ge 1$). For a point in $H_0$ with $|I_{m - 1}| = r$, the remaining $n - r$ coordinates lie in $X_{n - r, m - 1}(\tilde{a}^{(r)})$, which is empty for $r > n - m + 1$ (since $a_j$ are generic) and smooth for $r \le n - m + 1$ because $\tilde{a}^{(r)} \in V_0(m - 1)$ (Proposition~\ref{prop:setup}(1)), making $H_0$ a reduced strict normal crossings divisor in $H$.
+
+At any point $x \in Z_0$ with sizes $r_\infty, r_0, \dots, r_{m - 1} \ge 1$ and $f = n - r_\infty - \sum_{j = 0}^{m - 1} r_j$ free coordinates, introducing local coordinates $v_i = z_i/x_i$ ($i \in I_\infty$), $w_{j, i} = \alpha_j - x_i/z_i$ ($i \in I_j$, $0 \le j \le m - 2$), and $y_k = \alpha_{m - 1} - x_k/z_k$ ($k \in I_{m - 1}$) and absorbing local units into one coordinate per block exhibits an \'etale neighborhood isomorphic to $(\overline{\cY} \times \Gm^f, \cY \times \Gm^f, t)$, where
+\[
+\overline{\cY} := \Spec\,\Z[v_i, w_{j, i}, y_k, t] \Big/ \left(\prod_{i \in I_j} w_{j, i} - \prod_{i \in I_\infty} v_i \ (0 \le j \le m - 2), \ \prod_{k \in I_{m - 1}} y_k - t \prod_{i \in I_\infty} v_i\right).
+\]
+Because the variable blocks $\{w_{0, i}\}, \dots, \{w_{m - 2, i}\}, \{y_k\}$ are pairwise disjoint, every fiber of $\overline{\cY}$ over $(v, t)$ is a product of hypersurfaces of constant dimension $\sum_{j = 0}^{m - 1}(r_j - 1)$, so $\overline{\cY}$ is a flat complete intersection (hence Cohen--Macaulay, $S_2$) containing $\cY$ densely. The Jacobian of the $m$ equations drops rank only where $\nabla_{w_j}(\prod w_{j, i}) = 0$ for some $j$ (or $\nabla_y(\prod y_k) = 0$ and $\prod v_i = 0$), which requires at least two coordinates in one block to vanish together with $\prod v_i = 0$, a locus of codimension at least $2$ in $\overline{\cY}$. By Serre's criterion ($R_1 + S_2$), $\overline{\cY}$ is normal and integral, proving (1) and (2).
+
+For (3) over $\C$, set $L_0 := r_\infty \prod_{j = 0}^{m - 1} r_j$ and define strictly positive weights $a_i = L_0 / r_\infty$ ($i \in I_\infty$), $b_{j, i} = L_0 / r_j$ ($i \in I_j$, $0 \le j \le m - 2$), and $c_k = L_0 / r_{m - 1}$ ($k \in I_{m - 1}$), so every equation of $\overline{\cY}$ is weighted-homogeneous of degree $L_0$ under the $\Gm$-action fixing $t$. Setting $N := \lcm(a_i, b_{j, i}, c_k)$ and $\rho_N := \sum |v_i|^{2N/a_i} + \sum |w_{j, i}|^{2N/b_{j, i}} + \sum |y_k|^{2N/c_k}$, the balls $B_\epsilon = \{\rho_N < \epsilon\}$ form a cofinal neighborhood basis of $0 \in \overline{\cY}$ whose boundaries meet every $\Gm$-invariant Whitney stratum transversely. For every $t \ne 0$, scaling by $\lambda \in [0, 1]$ strong-deformation-retracts both $B_\epsilon \cap \overline{\cY}_t$ and its nonempty boundary $B_\epsilon \cap \partial\overline{\cY}_t$ onto $\{0_t\}$. Hence both are contractible, and the excision sequence for $0 \to u_{t, !}\Q \to \Q \to i_{\partial, *}\Q \to 0$ gives $(R\Psi_t(u_! \Q))_0 \cong R\Gamma(B_\epsilon \cap \overline{\cY}_t, u_{t, !}\Q) = 0$. Conservativity of $\mathrm{rat} : D^b\MHM(Z_0) \to D_c^b(Z_0, \Q)$ gives $\psi_t(u_! \Q^H)|_{Z_0} = 0$.
+
+When $m = 2$, the local toric relation matrix of $\overline{\cY}$ has columns $(1, 1)$ (for $v_i$), $(-1, 0)$ (for $w_j$), $(0, -1)$ (for $y_k$), and $(0, 1)$ (for $t$). Every $2 \times 2$ minor lies in $\{0, \pm 1\}$, so the matrix is totally unimodular and every extremal ray $\phi$ of the dual cone satisfies $\phi(t) \in \{0, 1\}$ (if $\phi(t) \ge 2$, then $\sum \phi(y_k) = \phi(t) + \sum \phi(v_i) \ge 2$ yields $\phi(y_{k_0}) \ge 1$, decomposing $\phi = (e_t + e_{y_{k_0}}) + (\phi - e_t - e_{y_{k_0}})$). Thus $\overline{\cY}_{\Z} \to \A^1_{\Z}$ is saturated fs log-smooth. By Nakayama--Illusie log-smooth base change \cite[Prop.~4.2]{Nak98}, \cite[Thm.~3.2, Cor.~5.3]{Ill02}, $R\Psi_t(u_! \Ql)$ commutes with base change between $\C$ and $\Fpbar$, giving $R\Psi_t(u_! \Ql)|_{Z_0} = 0$ over $\Fpbar$.
+\end{proof}
+
+\subsection{Inductive puncture excision and proof of Theorem~\ref{thm:hodge}}
+
+For $N \ge m - 1 \ge 1$ and generic $a \in V_0(m - 1)$, write $X_{N, m - 1}^{\mathrm{punc}}(a) := X_{N, m - 1}(a) \cap \{x_i \ne \alpha_{m - 1}\ \forall i\}$ for the $1$-punctured $(m - 1)$-modulus fiber (at $m = 2$, $X_{N, 1}(c) = \{x \in \Gm^N : \prod_{i = 1}^N (-x_i) = c\}$ and $X_{N, 1}^{\mathrm{punc}}(c) = \{x \in (\A^1 \setminus \{0, 1\})^N : \prod (-x_i) = c\}$).
+
+\begin{lemma}[Inductive $1$-puncture excision]\label{lem:punc}
+Let $m \ge 2$, $N \ge m - 1$, and assume $\tilde{a}^{(r)} \in V_0(m - 1)$ for all $0 \le r \le N - m + 1$.
+\begin{enumerate}
+\item For $m = 2$ (over $\C$ or $\F_q$, $\ell \ne p$), $H_c^k(X_{N, 1}^{\mathrm{punc}}(c), \Q)^{\sgn_{S_N}}$ vanishes for $k \ne N - 1$ and is isomorphic to $\Q(0)^{\oplus N}$ (with all $\Fr_q$-eigenvalues equal to $+1$ over $\F_q$) in degree $k = N - 1$.
+\item For every $m \ge 2$ over $\C$, $H_c^k(X_{N, m - 1}^{\mathrm{punc}}(a), \Q)^{\sgn_{S_N}} = 0$ for all $k \ne N - m + 1$, and in degree $N - m + 1$ it admits a finite filtration by mixed Hodge structures whose associated graded pieces are $\bigoplus_{j = m - 1}^{N} H_c^{j - m + 1}(X_{j, m - 1}(\tilde{a}^{(N - j)}), \Q)^{\sgn_{S_j}}$, where $H_c^0(X_{m - 1, m - 1})^{\sgn} \cong \Q(0)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+First verify the $m = 2$ unpunctured fiber $Y_N(c) = X_{N, 1}(c)$. Scaling by a root $\gamma^N = c$ identifies $Y_N(1) \times \Gm \to \Gm^N$, $((y_i), s) \mapsto (s y_i)$ as an $S_N$-equivariant $\mu_N$-torsor inside the connected torus $\Gm$, so $\mu_N$ acts trivially on cohomology (compatibly with $\Fr_q$ since $\Fr_q(\gamma)/\gamma \in \mu_N$). By K\"unneth with Koszul signs on $H_c^*(\Gm) = \Q(0)[-1] \oplus \Q(-1)[-2]$, $H_c^*(\Gm^N)^{\sgn_{S_N}} = \Q(0)[-N] \oplus \Q(-1)[-(N + 1)]$, and cancelling $H_c^*(\Gm)$ gives $H_c^{N - 1}(Y_N(c))^{\sgn_{S_N}} \cong \Q(0)$ and $0$ in all other degrees.
+
+Now treat all $m \ge 2$ uniformly by induction on $N \ge m - 1$. At the base $N = m - 1$, $X_{m - 1, m - 1}(a)$ is the $0$-dimensional free $S_{m - 1}$-orbit of ordered roots of the unique degree-$(m - 1)$ polynomial congruent to $a$ modulo $\prod_{j = 0}^{m - 2}(T - \alpha_j)$ (which avoids $\alpha_{m - 1}$ for generic $a$), so $H_c^0 = \Q(0)$ and $H_c^k = 0$ for $k \ne 0$. For $N \ge m$, set $Z := X_{N, m - 1}(a) \setminus X_{N, m - 1}^{\mathrm{punc}}(a) = \bigcup_{i = 1}^N \{x_i = \alpha_{m - 1}\}$ and stratify by $J = \{i : x_i = \alpha_{m - 1}\}$ of size $s = |J| \ge 1$. For $s \ge 2$, the stabilizer contains a transposition in $S_J$ acting trivially on the stratum, killing $\sgn_{S_N}$-invariants. The remaining stratum $s = 1$ is $\bigsqcup_{i = 1}^N X_{N - 1, m - 1}^{\mathrm{punc}}(\tilde{a}^{(1)})$, so Frobenius reciprocity gives $H_c^k(Z)^{\sgn_{S_N}} \cong H_c^k(X_{N - 1, m - 1}^{\mathrm{punc}}(\tilde{a}^{(1)}))^{\sgn_{S_{N - 1}}}$, which by induction concentrates in $k = N - m$. Meanwhile $H_c^*(X_{N, m - 1}(a))^{\sgn_{S_N}}$ concentrates in degree $N - m + 1$ (Proposition~\ref{prop:setup}(2) for $m \ge 3$, and the paragraph above for $m = 2$). The localization sequence for $X_{N, m - 1}^{\mathrm{punc}} \hookrightarrow X_{N, m - 1} \hookleftarrow Z$ therefore collapses to a single short exact sequence
+\[
+0 \longrightarrow H_c^{N - m}(Z)^{\sgn_{S_N}} \longrightarrow H_c^{N - m + 1}\big(X_{N, m - 1}^{\mathrm{punc}}(a)\big)^{\sgn_{S_N}} \longrightarrow H_c^{N - m + 1}\big(X_{N, m - 1}(a)\big)^{\sgn_{S_N}} \longrightarrow 0,
+\]
+with all other degrees zero. Induction completes both (1) and (2).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hodge}]
+By proper base change for $\bar{\pi} : \overline{X}|_L \to \PP^1_t$ \cite[Thm.~2.14]{Sai90} (and Deligne SGA 7 XIII over $\F_q$ at $m = 2$) combined with Lemma~\ref{lem:boundary-rpsi}(3),
+\[
+R\Psi_t(R\pi_! \Q)^{\sgn_{S_n}} \;\cong\; R\Gamma_c\big(H_0, R\Psi_t(\Q_H)\big)^{\sgn_{S_n}}.
+\]
+Filter the strict normal crossings divisor $H_0 = \bigcup_{i = 1}^n D_i$ by $F_r = \bigcup_{|S| \ge r} D_S$ ($1 \le r \le n - m + 1$) with locally closed strata $H_0^{(r)} = \bigsqcup_{|S| = r} D_S^\circ$, where $D_S^\circ \cong X_{n - r, m - 1}^{\mathrm{punc}}(\tilde{a}^{(r)})$. On $D_S^\circ$, $t = u \prod_{i \in S} y_i$ ($y_i = \alpha_{m - 1} - x_i$, $u$ a unit), so tame inertia acts unipotently on $R\Psi_t(\Q_H)|_{D_S^\circ}$ with $\mathcal{H}^q(R\Psi_t(\Q_H))|_{D_S^\circ} \cong \bigwedge^q(V_{\mathrm{std}}(S)(-1))$. Taking $\sgn_{S_r}$-invariants isolates $q = r - 1$ as $\Q(-(r - 1))$. By Frobenius reciprocity and Lemma~\ref{lem:punc}, the Leray spectral sequence for $H_c^k(H_0^{(r)}, R\Psi_t(\Q_H))^{\sgn_{S_n}}$ has a single nonzero entry at $(m', q) = (n - r - m + 1, r - 1)$, giving total degree $k = n - m = D$ independent of $r$:
+\begin{equation}\label{eq:stratum-mhs}
+H_c^D\big(H_0^{(r)}, R\Psi_t(\Q_H)\big)^{\sgn_{S_n}} \;\cong\; H_c^{n - r - m + 1}\big(X_{n - r, m - 1}^{\mathrm{punc}}(\tilde{a}^{(r)})\big)^{\sgn_{S_{n - r}}} \otimes \Q(-(r - 1)),
+\end{equation}
+and $0$ in all degrees $k \ne D$. Hence every excision triangle for $H_0^{(r)} \hookrightarrow F_r \hookleftarrow F_{r + 1}$ collapses to a short exact sequence of mixed Hodge structures (and of $\Gal(\Fqbar/\F_q)$-modules when $m = 2$).
+
+We now prove by induction on $m \ge 2$ that for every $D \ge 1$ and $0 \le p \le D$,
+\begin{equation}\label{eq:grf-total}
+\dim \Gr_F^p H_c^D(X_{D + m, m}, \Q)^{\sgn} \;=\; \binom{p + m - 2}{m - 2}\binom{D - p + m - 1}{m - 1}.
+\end{equation}
+For $m = 2$, Lemma~\ref{lem:punc}(1) gives $H_c^D(H_0^{(r)}, R\Psi_t(\Q_H))^{\sgn} \cong \Q(-(r - 1))^{\oplus (n - r)}$ (pure type $(r - 1, r - 1)$ of dimension $D + 2 - r$), so $R\Psi_t(H_c^D)$ is purely Hodge--Tate with $\dim \Gr_F^p = \dim \Gr^W_{2p} = D + 1 - p = \binom{p}{0}\binom{D - p + 1}{1}$ ($0 \le p \le D$). For the inductive step from $m - 1$ to $m$ ($m \ge 3$), Lemma~\ref{lem:punc}(2) and the induction hypothesis (including $j = m - 1$, where $\dim \Gr_F^0 = 1 = \binom{m - 3}{m - 3}\binom{m - 2}{m - 2}$) give
+\begin{align*}
+\dim \Gr_F^{p'} H_c^{N - m + 1}\big(X_{N, m - 1}^{\mathrm{punc}}\big)^{\sgn}
+&= \sum_{j = p' + m - 1}^{N} \binom{p' + m - 3}{m - 3}\binom{j - p' - 1}{m - 2} \\
+&= \binom{p' + m - 3}{m - 3}\binom{N - p'}{m - 1}.
+\end{align*}
+Summing \eqref{eq:stratum-mhs} over $r = 1, \dots, p + 1$ with $N = n - r$ and $p' = p - (r - 1)$ (so $N - p' = n - p - 1 = D - p + m - 1$ is independent of $r$) and using the hockey-stick identity $\sum_{r = 1}^{p + 1} \binom{p - r + m - 2}{m - 3} = \binom{p + m - 2}{m - 2}$ yields \eqref{eq:grf-total}, since $\Gr_F^p$ is exact on mixed Hodge structures and invariant under $R\Psi_t$ \cite{Sai90}.
+
+Finally, apply exactness of $\Gr_F^p$ to $0 \to W_{D - 1} H_c^D \to H_c^D \to \cF_0 \to 0$. By Theorem~\ref{thm:weight-filt}, $\Gr^W_{2p} W_{D - 1} H_c^D$ has pure Hodge type $(p, p)$ of dimension $\dim \bS_{(D - 1 - p, p)}(\C^m)$ for $2p < D$ and $0$ for $2p \ge D$. Write $h_r := \binom{r + m - 1}{m - 1}$ and $g_r := \binom{r + m - 2}{m - 2} = h_r - h_{r - 1}$. For $p \ge D/2$, \eqref{eq:grf-total} immediately gives $h^{p, D - p}(\cF_{0, a}) = g_p h_{D - p}$. For $p < D/2$, the Jacobi--Trudi formula $\dim \bS_{(D - 1 - p, p)}(\C^m) = h_{D - 1 - p} h_p - h_{D - p} h_{p - 1}$ gives the exact identity
+\begin{align*}
+g_p h_{D - p} - \dim \bS_{(D - 1 - p, p)}(\C^m)
+&= (h_p - h_{p - 1}) h_{D - p} - (h_{D - 1 - p} h_p - h_{D - p} h_{p - 1}) \\
+&= (h_{D - p} - h_{D - 1 - p}) h_p = g_{D - p} h_p,
+\end{align*}
+proving \eqref{eq:all-m-hodge} for all $m \ge 2$ and $D \ge 1$.
+
+At $m = 2$, $R\Psi_t(\cF_0)$ is a quotient of the Hodge--Tate MHS $R\Psi_t(H_c^D)$, hence purely Hodge--Tate with $\dim \Gr^M_{2w} = \dim \Gr_F^w = \min(w, D - w) + 1$ ($0 \le w \le D$). Since the monodromy logarithm $N_1 = \log T_{a_1 = 0}$ induces isomorphisms $N_1^j : \Gr^M_{D + j} \xrightarrow{\sim} \Gr^M_{D - j}$ and $\dim \Gr^M_{2w}$ steps up by $1$ from $w = 0$ to $\lfloor D/2 \rfloor$, the Jordan blocks of $N_1$ have sizes $D + 1, D - 1, \dots, 2 - (D \bmod 2)$, each with multiplicity $1$. Over $\F_q$ for split $g$, dividing $\det(1 - u\,\Fr_q \mid R\Psi_t(H_c^D)) = \prod_{w = 0}^D (1 - q^w u)^{D + 1 - w}$ by $\prod_{0 \le 2w < D} (1 - q^w u)^{D - 2w}$ gives \eqref{eq:rpsi-frob}, and the quotient of a unipotent representation is unipotent.
+\end{proof}
+
+\subsection{Small-characteristic tameness at $m = 2$}
+
+To extend Theorems~\ref{thm:det} and~\ref{thm:spin-law} from $p > n$ down to every odd prime $p \nmid n$, we record the following conservation law at $m = 2$.
+
+\begin{proposition}[Small-characteristic $m = 2$ conservation and tameness]\label{prop:tame-m2}
+Let $k = \Fpbar$ ($p \ge 3$ odd), $\ell \ne p$, $g(T) = T(T - 1)$, $n \ge 3$, $D = n - 2$, and write $n = p^{v_p(n)} n'$ with $p \nmid n'$. Fix generic $a_0 \in k^\times$ so that $L_{a_0} = \{a_0\} \times \Gm$ meets the pure-power wall $W_n(a) = 0$ transversely at $n'$ distinct points $y_1, \dots, y_{n'}$, each carrying a single pure $n$-th power $F_i = (T - x_i)^n$. Set $\cK := R\pi_! \cL_{\disc}[D]$, $\delta_p(n) := \binom{n}{2} - (-1)^D \chi_c(U_{(a_0, y_i)}, \cL_{\disc})$, and $\sigma_p(n) := \Sw_{y_i}(\cK|_{L_{a_0}})$. Then:
+\begin{enumerate}
+\item $\Sw_0(\cK|_{L_{a_0}}) = \Sw_\infty(\cK|_{L_{a_0}}) = 0$, and $\delta_p(n) + \sigma_p(n) = p^{v_p(n)}$ with $\delta_p(n), \sigma_p(n) \in \Z_{\ge 0}$.
+\item Whenever $p \nmid n$, $\delta_p(n) = 1$ and $\sigma_p(n) = 0$. In particular, $\cK|_{L_{a_0}}$ and $\cF_0|_{L_{a_0}}$ are tamely ramified at every point of $\PP^1$ (at $0, \infty, y_1, \dots, y_n$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+First, over any finite extension $\F_Q$ of $\F_p$, every nontrivial multiplicative character $\chi \bmod T$ has $L(u, \chi) = 1$, hence $L(u, \chi)^{-1} = 1$, so $M_{c, T}(N, Q) := \sum_{F \in \cM_N, F(0) = c} \mu_Q(F)$ is independent of $c \in \F_Q^\times$ and equals $-1$ for all $N \ge 1$ by induction on $N$ (separating $T \mid F$). Separating $F(1) = 0$ then gives $\sum_{a_1 \in \F_Q^\times} T_{(a_0, a_1)}(n, Q) = -n$ for all $a_0 \in \F_Q^\times \setminus \{\pm 1\}$ and $n \ge 1$, so by Pellet's formula $\chi_c(L_{a_0}, \cK) = (-1)^D \chi_c(\pi^{-1}(L_{a_0}), \cL_{\disc}) = -n$.
+
+Next, as proved in Lemma~\ref{lem:boundary-rpsi}(3), $\overline{X}|_{L_{a_0}} \to \PP^1_t$ is saturated fs log-smooth over $t = 0$ (and symmetrically over $s = 1/t = 0$, where $s \prod (z_i - x_i) = \prod z_i$ again has totally unimodular relation matrix with $\phi(s) \in \{0, 1\}$ on extremal rays). By \cite[Thm.~3.2, \S 5.2]{Ill02}, $R\Psi_0$ and $R\Psi_\infty$ are tame, giving $\Sw_0(\cK|_{L_{a_0}}) = \Sw_\infty(\cK|_{L_{a_0}}) = 0$.
+
+Near each $y_i$, $j_! \cL_{\disc}[D + 1]$ is perverse on smooth $(D + 1)$-dimensional $B_S$ \cite[4.1.10]{BBD82} and $R\Phi_{y_i}(j_! \cL_{\disc})[D]$ is a perverse sheaf supported at the single point $F_i$, hence concentrated in degree $0$ of dimension $\delta_p(n) \ge 0$. Grothendieck--Ogg--Shafarevich on $U = L_{a_0} \setminus \{y_1, \dots, y_{n'}\}$ (with $\chi_c(U) = -n'$ and $\rank \cK = \binom{n}{2}$) plus the $n'$ stalks $\binom{n}{2} - \delta_p(n)$ yields $-n = \chi_c(L_{a_0}, \cK) = -n'(\delta_p(n) + \sigma_p(n))$, proving (1).
+
+When $p \nmid n$, $\delta_p(n) + \sigma_p(n) = 1$. If $\delta_p(n) = 0$, vanishing of $R\Phi_{y_i}$ forces the specialization map on $H_c^D$ to be an isomorphism \cite[Lemma~4.6]{Saw24}, so $\cK|_{L_{a_0}}$ is unramified at $y_i$, forcing $\sigma_p(n) = 0$, a contradiction. Thus $\delta_p(n) = 1$ and $\sigma_p(n) = 0$.
+\end{proof}
+
+\section{Complete Wall-Resultant Determinant Law at $m = 2$}\label{sec:det}
+
+\begin{proof}[Proof of Theorem~\ref{thm:det}]
+Let $D = 2k - 2 \ge 2$ ($n = 2k$, $R = k^2$), $p \nmid 2k$ odd, $\ell \ne p$, and let $\rho_\ell : \pi_1(V_{0, \F_p}) \to \Ogrp(k^2, \Ql)$ be the monodromy representation of the unitarized orthogonal sheaf $\cF_0(D/2)$ (strictly nondegenerate by Lemma~\ref{lem:K}). Put $\delta := \det \circ \rho_\ell : \pi_1(V_{0, \F_p}) \to \{\pm 1\}$.
+
+\textbf{Step 1 (Geometric monodromy of $\delta$ for all odd $p \nmid 2k$).}
+Work first for split $g(T) = T(T - 1)$, where $V_0 = \A^2 \setminus (\{a_0 = 0\} \cup \{a_1 = 0\} \cup \{W_n(a) = 0\})$. Since $\delta$ has order dividing $2$ and $p$ is odd, $\delta$ is tame everywhere. By Theorem~\ref{thm:hodge}, $T_{a_1 = 0}$ is unipotent, so $\delta(\gamma_1) = +1$, and by $a_0 \leftrightarrow a_1$ symmetry, $\delta(\gamma_0) = +1$.
+
+Let $R_p := W(\Fpbar)$ with fraction field $K_p \hookrightarrow \C$, and choose $a_0 \in R_p^\times$ generic modulo $p$ so that the $n$ intersections $y_1, \dots, y_n$ of $L_{a_0}$ with $W_n(a_0, a_1) = 0$ remain pairwise distinct modulo $p$ (valid since $p \nmid n$). By Proposition~\ref{prop:setup}(2) and Proposition~\ref{prop:tame-m2}(2), $\cF_0(D/2)$ is lisse on $U_{R_p} = \PP^1_{R_p} \setminus \{0, \infty, y_1, \dots, y_n\}$ and tame along the special fiber of the finite \'etale divisor $\{0, \infty, y_1, \dots, y_n\}$. By Grothendieck's specialization theorem for the tame fundamental group \cite[Exp.~XIII, Cor.~2.12]{SGA1}, the tame inertia generator $\gamma_W$ around $W_n = 0$ over $\Fpbar$ acts in $\Ogrp(k^2, \Ql)$ in the same conjugacy class as its characteristic-$0$ lift over $\C$. Over $\C$, the wall monodromy around the smooth locus of $W_n = 0$ is the Picard--Lefschetz orthogonal reflection $r_{\Gamma_{\mathrm{real}}}$ in the compact vanishing $D$-sphere $\Gamma_{\mathrm{real}} \cong S^D$ (Lemma~\ref{lem:real-sphere} below, independent of this section), so $\delta(\gamma_W) = -1$. Since $W_n(a) = 0$ is irreducible (being the image of $x \mapsto ((-x)^n, (1 - x)^n)$ on $C$), Kummer theory implies that $\det(\cF_0(D/2)) \otimes \cL_{\chi_2(W_n)}$ is geometrically constant on $V_0$, so $\delta(\Fr_a) = c_{\mathrm{sp}}(D, p)\,\chi_2(W_n(a))$ for a single sign $c_{\mathrm{sp}}(D, p) \in \{\pm 1\}$.
+
+\textbf{Step 2 (Tangential basepoint evaluation proves $c_{\mathrm{sp}}(D, p) = +1$).}
+Fix any $a_0 \in \F_p^\times \setminus \{1\}$ (which exists since $p \ge 3$) and set $K := \F_p((t))$ ($t = a_1$). At $t = 0$,
+\[
+W_n(a_0, 0) = \Res_x\big((-x)^n - a_0, (1 - x)^n\big) = (1 - a_0)^n = \big((1 - a_0)^k\big)^2 \in (\F_p^\times)^2,
+\]
+so $W_n(a_0, t)$ is a unit square in $\F_p[[t]]$, defining a $K$-point $\Spec K \to V_{0, \F_p}$ on which $\cL_{\chi_2(W_n)}$ is unramified with Frobenius eigenvalue $\chi_2(W_n(a_0, 0)) = +1$. Pulling back along $\Gal(K^{\mathrm{sep}}/K) \to \pi_1(V_{0, \F_p})$ evaluates $\rho_\ell(\widetilde{\Fr}_p)$ as $h_{\lim} := p^{-D/2}\Fr_p$ on $R\Psi_{t = 0}(\cF_0(D/2))$. By \eqref{eq:rpsi-frob}, the eigenvalues of $h_{\lim}$ are $p^{w - D/2}$ with multiplicity $\min(w, D - w) + 1$ ($0 \le w \le D$), which pair reciprocally ($w \leftrightarrow D - w$) together with $+1$ of multiplicity $k$ at $w = D/2$, giving $\det(h_{\lim}) = +1$. Hence
+\[
+c_{\mathrm{sp}}(D, p) = \frac{\det(h_{\lim})}{\chi_2(W_n(a_0, 0))} = +1.
+\]
+
+\textbf{Step 3 (Non-split modulus $g(T) = T^2 - d$).}
+An affine change of variable in $T$ between two quadratic moduli scales the wall resultant by $(\operatorname{disc} g)^{n^2/2} = (\operatorname{disc} g)^{2k^2} \in (\F_p^\times)^2$, leaving $\chi_2(W_g(a))$ invariant. Choose an odd integer $s \ge 1$ with $p^s > n$, and pick $\tilde{c} \in \F_{p^s}^\times$ so that the diagonal point $(\tilde{c}, \tilde{c})$ avoids the wall of $g_{\mathrm{sp}} = T^2 - 1$ (at most $n - 1$ forbidden values). Putting $\alpha = \sqrt{d} \in \F_{p^{2s}}$ and $c := d^k \tilde{c} \in \F_{p^s}^\times$, the rescaling $\tilde{x}_i = x_i/\alpha$ satisfies $\Fr_{p^s}(\alpha) = -\alpha$ (as $s$ is odd) and identifies the Frobenius operators on the single smooth fiber $X_{\tilde{c}, \mathrm{sp}}$ via
+\begin{equation}\label{eq:ns-twist}
+h_{c, g, \F_{p^s}} \;=\; \tau^* \circ h_{\tilde{c}, \mathrm{sp}, \F_{p^s}}, \qquad \tau(\tilde{x}_i) = -\tilde{x}_i.
+\end{equation}
+By Lemma~\ref{lem:gram}(3) below (independent of this section), $\tau^*$ has eigenspaces of dimensions $\binom{k + 1}{2}$ (eigenvalue $-1$) and $\binom{k}{2}$ (eigenvalue $+1$), so $\det(\tau^* \mid \cF_{0, \mathrm{sp}}) = (-1)^{\binom{k + 1}{2}}$. Taking determinants in \eqref{eq:ns-twist} and using $c_{\mathrm{ns}}(D, p)^s = c_{\mathrm{ns}}(D, p)$ (as $s$ is odd) yields $c_{\mathrm{ns}}(D, p) = (-1)^{\binom{k + 1}{2}}$.
+\end{proof}
+
+\section{Mellin--Barnes Periods, Plane Partitions, and the Spin-Trace Square Law}\label{sec:spin}
+
+Throughout this section, $m = 2$, $D = 2k - 2 \ge 2$ is even, $n = 2k$, and $R = k^2$.
+
+\subsection{The real vanishing sphere and rational Poincar\'e Gram matrix}
+
+Work over $\C$ with $g(T) = T(T - 1)$ and $A_0 = (-1)^n a_0 = a_0$, $A_1 = a_1$.
+
+\begin{lemma}[Compact real vanishing sphere and Mellin--Barnes period]\label{lem:real-sphere}
+For every $(A_0, A_1) \in \R_{>0}^2$ with $A_0^{1/n} + A_1^{1/n} < 1$:
+\begin{enumerate}
+\item $\Gamma_{\mathrm{real}}(A_0, A_1) := X_{(A_0, A_1)} \cap (0, 1)^n$ is a compact, smooth, totally real submanifold of $X_{(A_0, A_1)}(\C)$ diffeomorphic to $S^D$, shrinking to the pure-power point $x_1 = \dots = x_n = A_0^{1/n}$ as $A_0^{1/n} + A_1^{1/n} \to 1^-$.
+\item The nowhere-vanishing holomorphic $D$-form
+\[
+\Omega_A := \Res_{X_A} \frac{\bigwedge_{i = 1}^n \frac{dx_i}{x_i(1 - x_i)}}{\frac{df_0}{f_0} \wedge \frac{df_1}{f_1}} = \frac{1}{x_1 - x_2} \bigwedge_{j = 3}^n \frac{dx_j}{x_j(1 - x_j)}
+\]
+transforms by $\sgn_{S_n}$ and is real and nonvanishing on $\Gamma_{\mathrm{real}}$, inducing an orientation with $\Omega_A|_{\Gamma_{\mathrm{real}}} > 0$ such that $[\Gamma_{\mathrm{real}}] \in H_D(X_A(\C), \Z)^{\sgn_{S_n}}$ and $\langle \Gamma_{\mathrm{real}}, \Gamma_{\mathrm{real}} \rangle_{X_A} = (-1)^{D/2} \cdot 2$.
+\item Writing $\ell_0 := -\log A_0$ and $\ell_1 := -\log A_1$, the real period $\Pi_{\mathrm{real}}(A_0, A_1) := \int_{\Gamma_{\mathrm{real}}} \Omega_A$ has exact Mellin transform $\big(\Gamma(s_0)\Gamma(s_1)/\Gamma(s_0 + s_1)\big)^n$ ($\operatorname{Re} s_0, \operatorname{Re} s_1 > 0$), and as $(A_0, A_1) \to (0^+, 0^+)$,
+\begin{equation}\label{eq:period-asymp}
+\Pi_{\mathrm{real}}(A_0, A_1) = \sum_{j = 1}^{n - 1} \binom{n}{j} \frac{\ell_0^{n - 1 - j}}{(n - 1 - j)!}\frac{\ell_1^{j - 1}}{(j - 1)!} + P_{\le D - 2}(\ell_0, \ell_1) + O(A_0^{1 - \epsilon} + A_1^{1 - \epsilon}),
+\end{equation}
+where $P_{\le D - 2}$ is a polynomial of total degree at most $D - 2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Setting $u_i = -\log x_i > 0$ and $L = -\log A_0 > 0$, on the open simplex $\Delta_{n - 1} = \{u \in \R_{>0}^n : \sum u_i = L\}$ the function $g(u) = \sum_{i = 1}^n \log(1 - e^{-u_i})$ is strictly concave ($\frac{d^2}{du^2}\log(1 - e^{-u}) = -e^u/(e^u - 1)^2 < 0$) and tends to $-\infty$ on $\partial \Delta_{n - 1}$, with unique global maximum $u_1 = \dots = u_n = L/n$. By Morse theory, every level set $\{g(u) = \log A_1\}$ below the maximum is a compact smooth $(n - 2)$-sphere $S^D$, proving (1).
+
+In $(x_1, x_2)$, $\frac{df_0}{f_0} \wedge \frac{df_1}{f_1} = \frac{x_1 - x_2}{x_1 x_2(1 - x_1)(1 - x_2)} dx_1 \wedge dx_2$, giving the explicit formula for $\Omega_A$. Since $\bigwedge \frac{dx_i}{x_i(1 - x_i)}$ transforms by $\sgn_{S_n}$ while $f_0, f_1$ are symmetric, $\sigma^* \Omega_A = \sgn(\sigma)\Omega_A$, putting $[\Gamma_{\mathrm{real}}] \in H_D(X_A, \Z)^{\sgn}$. Because $\Gamma_{\mathrm{real}}$ is totally real in complex $D$-dimensional $X_A$, multiplication by $i$ identifies its normal bundle with $T\Gamma_{\mathrm{real}}$ with orientation comparison sign $(-1)^{D(D - 1)/2} = (-1)^{D/2}$ (even $D$), giving $\langle \Gamma_{\mathrm{real}}, \Gamma_{\mathrm{real}} \rangle = (-1)^{D/2} \chi(S^D) = (-1)^{D/2} \cdot 2$, proving (2).
+
+For (3), Fubini's theorem on $(0, 1)^n$ with $\frac{dA_0}{A_0} \wedge \frac{dA_1}{A_1} \wedge \Omega_A = \bigwedge_{i = 1}^n \frac{dx_i}{x_i(1 - x_i)}$ gives
+\begin{align*}
+\iint_{\{A_0^{1/n} + A_1^{1/n} < 1\}} A_0^{s_0} A_1^{s_1} \Pi_{\mathrm{real}}(A_0, A_1)\frac{dA_0}{A_0}\frac{dA_1}{A_1}
+&= \left(\int_0^1 x^{s_0 - 1}(1 - x)^{s_1 - 1}\,dx\right)^n \\
+&= \left(\frac{\Gamma(s_0)\Gamma(s_1)}{\Gamma(s_0 + s_1)}\right)^n.
+\end{align*}
+Stirling's formula justifies Mellin inversion and shifting both contours to $\operatorname{Re} s_0 = \operatorname{Re} s_1 = -1 + \epsilon$. At the unique pole $(0, 0)$ in $\operatorname{Re} s_0, \operatorname{Re} s_1 > -1$, the expansion $\Gamma(\epsilon) = \epsilon^{-1}\exp(-\gamma \epsilon + \sum_{m \ge 2} \frac{(-1)^m \zeta(m)}{m}\epsilon^m)$ cancels $-\gamma$ identically and leaves
+\[
+\left(\frac{\Gamma(\epsilon_0)\Gamma(\epsilon_1)}{\Gamma(\epsilon_0 + \epsilon_1)}\right)^n = \frac{(\epsilon_0 + \epsilon_1)^n}{\epsilon_0^n \epsilon_1^n} \cdot \exp\!\left(n \sum_{m \ge 2} \frac{(-1)^m \zeta(m)}{m}\big(\epsilon_0^m + \epsilon_1^m - (\epsilon_0 + \epsilon_1)^m\big)\right).
+\]
+Every $\zeta(m)$ term ($m \ge 2$) contributes degree at most $D - 2$ in $(\ell_0, \ell_1)$, so taking $\Res_{\epsilon_0 = 0}\Res_{\epsilon_1 = 0}$ against $e^{\epsilon_0 \ell_0 + \epsilon_1 \ell_1}$ yields \eqref{eq:period-asymp}.
+\end{proof}
+
+\begin{lemma}[Dual compact torus $T^D$ and rational Gram matrix]\label{lem:gram}
+Let $N_0 = \log T_{a_0 = 0}$ and $N_1 = \log T_{a_1 = 0}$ act on $\cF_0(\Q) = \Imop(H_D(X_A, \Q)^{\sgn} \to H_D^{\mathrm{BM}}(X_A, \Q)^{\sgn})$, and set
+\[
+v_{a, b} := N_0^a N_1^b [\Gamma_{\mathrm{real}}] \in \cF_0(\Q) \qquad \big(0 \le r := a + b \le D,\ 0 \le b \le \min(r, D - r)\big).
+\]
+Then:
+\begin{enumerate}
+\item $\{v_{a, b}\}$ is a $\Q$-basis of $\cF_0(\Q)$, and $\ker(N_0) \cap \ker(N_1) = M_0$ is $1$-dimensional.
+\item $B_{\Q}(v_{a_1, b_1}, v_{a_2, b_2}) = 0$ whenever $(a_1 + b_1) + (a_2 + b_2) > D$, and for $(a_1 + b_1) + (a_2 + b_2) = D$,
+\[
+B_{\Q}(v_{a_1, b_1}, v_{a_2, b_2}) = \lambda \cdot (-1)^{a_1 + b_1} \binom{n}{b_1 + b_2 + 1},
+\]
+with $\lambda \in \{+1, -1\}$ (in fact $\lambda = (-1)^{D/2}$).
+\item The involution $\tau(x_i) = 1 - x_i$ acts by $\tau_*[\Gamma_{\mathrm{real}}] = -[\Gamma_{\mathrm{real}}]$ and $\tau_*(v_{a, b}) = -v_{b, a}$, splitting $\cF_0(\Q) = V_-(\tau^*) \perp V_+(\tau^*)$ into orthogonal eigenspaces of dimensions $\binom{k + 1}{2}$ and $\binom{k}{2}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By Theorem~\ref{thm:hodge}, the iterated limiting MHS $R\Psi_{a_0 = 0} R\Psi_{a_1 = 0}(\cF_0)$ is purely Hodge--Tate with $\dim \Gr^M_{2w} = \min(w, D - w) + 1$, so $\dim M_0 = 1$, $M_{2D} = \cF_0$, and $N_0, N_1$ shift $M_\bullet$ by $-2$. Let $v_0 \in M_0$ satisfy $\int_{v_0} \Omega_A = -(2\pi i)^D(1 + O(A_0, A_1))$. Since $N_j = -2\pi i \partial / \partial \ell_j$ on periods, applying $N_0^a N_1^b$ ($a + b = D$) to \eqref{eq:period-asymp} annihilates $P_{\le D - 2}$ and isolates $j = b + 1$, giving $N_0^a N_1^b [\Gamma_{\mathrm{real}}] = (-1)^{D + 1}\binom{n}{b + 1} v_0$. Putting $\lambda := (-1)^{D + 1} B_{\Q}([\Gamma_{\mathrm{real}}], v_0) \ne 0$ and using skew-symmetry $B_{\Q}(N_j x, y) = -B_{\Q}(x, N_j y)$ yields the block upper-anti-triangular Gram matrix with anti-diagonal blocks $(-1)^r \lambda H_r$, where $(H_r)_{b_1, b_2} = \binom{n}{b_1 + b_2 + 1}$. By Lemma~\ref{lem:hankel}(1) below, $\det(H_r) \ne 0$ for all $0 \le r \le k - 1$, proving $\{v_{a, b}\}$ is a basis and $\ker(N_0) \cap \ker(N_1) = M_0$.
+
+To pin $\lambda = \pm 1$, pick $0 < A_0 \ll r_3 \cdots r_n \ll 1$ and $0 < A_1 \ll 1$, and form the embedded compact real $D$-torus $T^D := \{|x_3| = r_3, \dots, |x_n| = r_n\} \subset X_A(\C)$ (on which $x_2 = 1 + O(A_1)$ and $|x_1| \approx A_0/(r_3 \cdots r_n) \ll 1$). Loops around $A_0 = 0$ or $A_1 = 0$ preserve $T^D$, so $[P_{\sgn}(T^D)] \in \ker(N_0) \cap \ker(N_1) = M_0$. By Cauchy's residue theorem, $\int_{P_{\sgn}(T^D)} \Omega_A = \int_{T^D} \Omega_A = -(2\pi i)^D(1 + O(A_0, A_1))$, forcing $[P_{\sgn}(T^D)] = v_0$. Because $T^D$ meets $\Gamma_{\mathrm{real}}$ transversely at the single point $(r_3, \dots, r_n)$ (real directions vs imaginary directions in $\C^D$), $\lambda = -\langle \Gamma_{\mathrm{real}}, T^D \rangle = \pm 1$ (specifically $(-1)^{D/2}$, confirmed automatically in Section~\ref{subsec:spin-proof}).
+
+For (3), $\tau(x_i) = 1 - x_i$ preserves $\bigwedge \frac{dx_i}{x_i(1 - x_i)}$ (as $n$ is even) and swaps $\frac{df_0}{f_0}$ with $\frac{df_1}{f_1}$, so $\tau^* \Omega_A = -\Omega_A$, giving $\tau_*[\Gamma_{\mathrm{real}}] = -[\Gamma_{\mathrm{real}}]$ and $\tau_*(v_{a, b}) = -v_{b, a}$. In degree $r$, $a \leftrightarrow b$ fixes $1$ basis vector when $r$ is even and $0$ when $r$ is odd, giving $\Tr(\tau_*) = -k$, hence $\dim V_- = \binom{k + 1}{2}$ and $\dim V_+ = \binom{k}{2}$.
+\end{proof}
+
+\subsection{Elementary plane-partition Hankel determinants}
+
+\begin{lemma}[Binomial Hankel and centrosymmetric determinants]\label{lem:hankel}
+Let $n = 2k \ge 4$ and $H_r := \big(\binom{n}{b_1 + b_2 + 1}\big)_{0 \le b_1, b_2 \le r}$ ($0 \le r \le k - 1$). On the middle block $H^{(k)} := H_{k - 1}$, split into symmetric and antisymmetric blocks $H^{(k)}_+$ and $H^{(k)}_-$ on the rational bases $\{e_a + e_{k - 1 - a}\}$ ($0 \le a < m := \lfloor k/2 \rfloor$, plus $e_m$ if $k$ is odd) and $\{e_a - e_{k - 1 - a}\}$ ($0 \le a < m$). Then:
+\begin{enumerate}
+\item For every $0 \le r \le k - 1$,
+\[
+\det(H_r) = (-1)^{\binom{r + 1}{2}} \prod_{j = 0}^{r} \frac{(n + j)!\, j!}{(r + 1 + j)!\,(n - r - 1 + j)!} \ne 0.
+\]
+In particular, $|\det H^{(k)}| = \PPbox(k, k, k)$.
+\item For even $k = 2m$, $|\det H^{(k)}_+| = 2^m \SPPbox(k)$ and $|\det H^{(k)}_-| = 2^m \PPbox(k, k, k)/\SPPbox(k)$. For odd $k = 2m + 1$, $|\det H^{(k)}_+| = 2^{3m + 1}\PPbox(k, k, k)/\SPPbox(k)$ and $|\det H^{(k)}_-| = 2^{-(m + 1)}\SPPbox(k)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), reverse columns $b_2 \mapsto r - b_2$ (sign $(-1)^{\binom{r + 1}{2}}$) to get $M_{i, j} = \binom{n}{r + 1 + i - j}$. Applying the unit lower-triangular row operation $\mathrm{Row}_i \leftarrow \sum_{t = 0}^i \binom{i}{t}\mathrm{Row}_t$ transforms entry $(i, j)$ by Vandermonde convolution to $\binom{n + i}{r + 1 + i - j} = \frac{(n + i)!}{(r + 1 + i)!(n - r - 1 + j)!}(r + 1 + i)_j$, where $(x)_j = x(x - 1)\cdots(x - j + 1)$ is monic of degree $j$. Factoring out the row and column prefactors leaves the Vandermonde determinant $\prod_{j = 0}^r j!$, proving (1).
+
+For (2), note the elementary $4$-line determinant identity: for any $r \ge 1$ and indeterminates $X_0, \dots, X_{r - 1}$, $A_2, \dots, A_r$, $B_1, \dots, B_{r - 1}$,
+\begin{equation}\label{eq:vand-sub}
+\det_{0 \le i, j \le r - 1}\!\left(\prod_{s = j + 2}^{r}(X_i + A_s)\prod_{s = 1}^{j}(X_i + B_s)\right) = \prod_{0 \le i < j \le r - 1}(X_j - X_i)\prod_{1 \le u \le v \le r - 1}(A_{v + 1} - B_u),
+\end{equation}
+proved by subtracting $\mathrm{Col}_{j + 1}$ from $\mathrm{Col}_j$ ($0 \le j \le r - 2$), which cancels $X_i$ in $(X_i + A_{j + 2}) - (X_i + B_{j + 1}) = A_{j + 2} - B_{j + 1}$ and recurses on $r - 1$. Specializing \eqref{eq:vand-sub} to $X_i = a_0 + i$, $B_s = -(s - 1)$, $A_s = c + s - 1$ ($c \in \{0, 1, 2\}$) gives
+\begin{align*}
+D(r, a_0, c) &:= \det_{0 \le i, j \le r - 1}\!\left(\frac{1}{(a_0 + i - j)!(a_0 + i + c + j)!}\right) \\
+&= \prod_{i = 0}^{r - 1}\frac{i!}{(a_0 + i)!(a_0 + i + c + r - 1)!}\prod_{1 \le u \le v \le r - 1}(u + v + c - 1).
+\end{align*}
+For even $k = 2m$, setting $i = m - 1 - a$, $j = m - 1 - b$ gives $K^\pm_{i, j} := \binom{4m}{2m + i - j} \pm \binom{4m}{2m + i + j + 1}$ with $|\det H^{(k)}_\pm| = 2^m |\det K^\pm|$. Unit lower-triangular row operations $L^\pm_{i, r} := \binom{2i}{i - r} \pm \binom{2i}{i + r + 1}$ reduce $(L^+ K^+)_{i, j}$ to $\frac{(4m + 2i + 1)!}{(2m + i - j)!(2m + i + j + 1)!}$ and $(L^- K^-)_{i, j}$ to $\frac{(2j + 1)(4m + 2i)!}{(2m + i - j)!(2m + i + j + 1)!}$, whence $D(m, 2m, 1)$ gives $|\det K^+| = \SPPbox(2m)$ and $|\det K^-| = \PPbox(2m, 2m, 2m)/\SPPbox(2m)$.
+
+For odd $k = 2m + 1$, $K^-_{i, j} := \binom{4m + 2}{2m + 1 + i - j} - \binom{4m + 2}{2m + 3 + i + j}$ ($|\det H^{(k)}_-| = 2^m |\det K^-|$) reduces via $L^-_{i, r} = \binom{2i}{i - r} - \binom{2i}{i + r + 2}$ and $D(m, 2m + 1, 2)$ to $|\det H^{(k)}_-| = 2^{-(m + 1)}\SPPbox(2m + 1)$. For $H^{(k)}_+$, scaling $e_m$ by $2$ gives $K^+_{i, j} := \binom{4m + 2}{2m + 1 + i - j} + \binom{4m + 2}{2m + 1 + i + j}$ ($0 \le i, j \le m$, $|\det H^{(k)}_+| = 2^{m - 1}|\det K^+|$), which reduces via $L^+_{0, 0} = 1$, $L^+_{i, 0} = \frac{1}{2}\binom{2i}{i}$, $L^+_{i, r} = \binom{2i}{i - r}$ and $D(m + 1, 2m + 1, 0)$ to $|\det H^{(k)}_+| = 2^{3m + 1}\PPbox(k, k, k)/\SPPbox(k)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:pairing}]
+Because the Gram matrix of $B_{\Q}$ in the basis $\{v_{a, b}\}$ is block upper-anti-triangular, each off-middle pair $(r, D - r)$ ($0 \le r < k - 1$) contributes
+\[
+\det\begin{pmatrix} 0 & A_r \\ A_r^T & 0 \end{pmatrix} = (-1)^{r + 1}(\det A_r)^2 \equiv (-1)^{r + 1} \pmod{(\Q^\times)^2}.
+\]
+Multiplying by the middle block $\lambda^k (-1)^{k(k - 1)} \det(H^{(k)})$ and applying Lemma~\ref{lem:hankel}(1) gives
+\[
+\disc(B_{\Q}) \equiv \lambda^R \PPbox(k, k, k) \pmod{(\Q^\times)^2}.
+\] Because $\tau_*$ preserves the degree filtration $F_r = \spn\{v_{a, b} : a + b \ge r\}$ and swaps $v_{a, b} \mapsto -v_{b, a}$, the same block anti-triangular reduction on $V_-(\tau^*)$ and $V_+(\tau^*)$ gives
+\[
+|\disc(B_{\Q}|_{V_-})| \equiv |\det H^{(k)}_+|, \qquad |\disc(B_{\Q}|_{V_+})| \equiv |\det H^{(k)}_-| \pmod{(\Q^\times)^2},
+\]
+which by Lemma~\ref{lem:hankel}(2) yields Theorem~\ref{thm:pairing}.
+\end{proof}
+
+\subsection{Proof of the Universal Spin-Trace Square Law}\label{subsec:spin-proof}
+
+Fix an odd prime $p \nmid 2k$ and any prime $\ell \ne p$. Let $\theta_\ell : \Ogrp(\cF_{0, \ell}, B_\ell) \to \Ql^\times / (\Ql^\times)^2$ be the spinor norm normalized by $\theta_\ell(r_v) = B_\ell(v, v) \bmod (\Ql^\times)^2$ for every reflection $r_v$. Recall Zassenhaus's theorem \cite[p.~435]{Zas62}, \cite[Thm.~7.2.21]{HO89}: for any nondegenerate orthogonal space $(V, B)$ of dimension $R$ over a field $F$ ($\operatorname{char} F = 0$) and any $h \in \SOgrp(V, B)$ with $\det(I_R + h) \ne 0$,
+\begin{equation}\label{eq:zassenhaus}
+\theta_B(h) \;=\; \det\!\left(\frac{I_R + h}{2}\right) \;=\; \frac{1}{2^{R \bmod 2}}\det(I_R + h) \pmod{(F^\times)^2}.
+\end{equation}
+In particular, (i) $\theta_B(u) = 1$ for every unipotent $u \in \SOgrp(V, B)$, (ii) for even $R$ and $h \in \SOgrp(V, B)$ with $\det(I_R - h) \ne 0$, $\det(I_R - h) \equiv \disc(B)\,\theta_B(h)$ (using $\theta_B(-I_R) = \disc(B)$), and (iii) for odd $R$ and $h \in \Ogrp(V, B)$ with $\det(h) = -1$ and $\det(I_R - h) \ne 0$, $\frac{1}{2}\det(I_R - h) \equiv \disc(B)\,\theta_B(h)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:spin-law}]
+\textbf{Step 1 (Geometric constancy of the twisted spinor norm).}
+Work first for split $g(T) = T(T - 1)$. Since $\Ql^\times / (\Ql^\times)^2$ is finite $2$-torsion and $p$ is odd, $\Theta_\ell := \theta_\ell \circ \rho_\ell : \pi_1(V_{0, \F_p}) \to \Ql^\times / (\Ql^\times)^2$ is tame everywhere. Let $c_W(\ell) := \Theta_\ell(\gamma_W)$ be the spinor norm of the wall reflection and set $\widetilde{\Theta}_\ell(\gamma) := \Theta_\ell(\gamma)\cdot c_W(\ell)^{(1 - \delta(\gamma))/2}$. Then $\widetilde{\Theta}_\ell(\gamma_W) = c_W(\ell)^2 = 1$. Moreover, by Theorem~\ref{thm:hodge}, $\rho_\ell(\gamma_1) = T_{a_1 = 0}$ is unipotent in $\SOgrp$, so $\Theta_\ell(\gamma_1) = 1$ and $\widetilde{\Theta}_\ell(\gamma_1) = 1$, and symmetrically $\widetilde{\Theta}_\ell(\gamma_0) = 1$. (Independently, the $S_3$-action $\langle x \mapsto 1 - x, x \mapsto 1/x \rangle$ fixes $\widetilde{\Theta}_\ell|_{\pi_1^{\mathrm{geom}}}$ while having no nonzero fixed vector on $\Hom(\langle \gamma_0, \gamma_1 \rangle, \Ql^\times / (\Ql^\times)^2)$.) Thus $\widetilde{\Theta}_\ell(\Fr_a) = c_{\mathrm{arith}}(\ell, p) \in \Ql^\times / (\Ql^\times)^2$ is independent of $a \in V_0(\F_p)$.
+
+\textbf{Step 2 (Tangential-basepoint evaluation of $c_{\mathrm{arith}}(\ell, p)$).}
+Pull back $\widetilde{\Theta}_\ell$ to the tangential basepoint $\Spec\,\F_p((t)) \to V_{0, \F_p}$ at $(a_0, \partial/\partial a_1)$ ($a_0 \in \F_p^\times \setminus \{1\}$) as in Section~\ref{sec:det}. On $R\Psi_{t = 0}(\cF_0(D/2))$, $h_{\lim} = p^{-D/2}\Fr_p$ has $\det(h_{\lim}) = +1$ and, by \eqref{eq:rpsi-frob},
+\[
+\det(1 - u\,h_{\lim}) = (1 - u)^k \prod_{w = 0}^{k - 2} (1 - p^{k - 1 - w} u)^{w + 1}(1 - p^{-(k - 1 - w)} u)^{w + 1}.
+\]
+Since $p \ge 3$, $\det(I_R + h_{\lim}) \ne 0$, and Zassenhaus's formula \eqref{eq:zassenhaus} evaluates $c_{\mathrm{arith}}(\ell, p)$ directly:
+\[
+c_{\mathrm{arith}}(\ell, p) = \theta_\ell(h_{\lim}) = \prod_{w = 0}^{k - 2}\left(\frac{(1 + p^{k - 1 - w})^2}{4\,p^{k - 1 - w}}\right)^{w + 1} \equiv p^{\sum_{w = 0}^{k - 2}(k - 1 - w)(w + 1)} = p^{\binom{k + 1}{3}} \pmod{(\Ql^\times)^2}.
+\]
+
+\textbf{Step 3 (Specialization of Betti invariants and non-split twist).}
+Lifting a $\tau$-invariant point $\tilde{a} = (\tilde{c}, \tilde{c}) \in V_0(W(\Fpbar))$ and applying smooth-and-proper-with-ULA-boundary base change \cite[Lemma~3.7]{Saw24} together with Artin comparison gives a $\tau^*$-equivariant isometry $(\cF_{0, \ell}, B_\ell) \cong (\cF_{0, \mathrm{Betti}}(\Q), B_{\Q}) \otimes_{\Q} \Ql$. By the SGA~1 Exp.~XIII tame specialization of Section~\ref{sec:det} (valid for all odd $p \nmid 2k$), $\rho_\ell(\gamma_W)$ is conjugate to $r_{\Gamma_{\mathrm{real}}} \otimes \Ql$. Hence $\disc(B_\ell) \equiv \lambda^R \PPbox(k, k, k)$, $c_W(\ell) \equiv (-1)^{D/2}\cdot 2$, and $\theta_\ell(\tau^*) = \disc(B_\ell|_{V_-}) \equiv \lambda^{\binom{k + 1}{2}}\det(H^{(k)}_+)$ in $\Ql^\times / (\Ql^\times)^2$ for every $\ell \ne p$.
+
+For non-split $g(T) = T^2 - d$, choosing an odd $s \ge 1$ with $p^s > n$ and using $h_{c, g, \F_{p^s}} = \tau^* \circ h_{\tilde{c}, \mathrm{sp}, \F_{p^s}}$ from \eqref{eq:ns-twist} yields $\widetilde{\Theta}_{\ell, g}(\Fr_p) = \theta_\ell(\tau^*) c_W(\ell)^{(1 - \det \tau^*)/2} p^{E(D)}$. Substituting Lemma~\ref{lem:hankel}(2) and noting that $\binom{k + 1}{2}$ cancels every extraneous power of $2$ produces, for every prime $\ell \ne p$, the exact squarefree integer $s \in \Z_{>0}$ of Theorem~\ref{thm:spin-law} up to a single fixed sign $\epsilon_{\mathrm{sign}} \in \{\pm 1\}$ independent of $\ell$.
+
+\textbf{Step 4 (Global-to-local square completion).}
+Let $\alpha_a \in \Q$ denote the rational value $Q_a(\mp p^{-D/2}) / 2^{k \bmod 2}$ in any of the cases of Theorem~\ref{thm:spin-law}, and assume $\alpha_a \ne 0$. Because $h_a$ is conjugate over $\C$ to a real orthogonal matrix with eigenvalues $e^{\pm i\theta_j}$ (plus $\pm 1$ when $R$ is odd), we have $\alpha_a > 0$ strictly. Write $\alpha_a / (\epsilon_{\mathrm{sign}} s) = t y^2$ with $t \in \Z$ squarefree and $y \in \Q^\times$. Since $t \in (\Ql^\times)^2$ for every prime $\ell \ne p$, we have $t \in \{\pm 1, \pm p\}$.
+\begin{itemize}
+\item $t = -1$ is impossible since $-1 \notin (\Q_2^\times)^2$.
+\item If $t = -p$, Dirichlet's theorem gives an odd prime $\ell \ne p$ with $\ell \equiv 3 \pmod 4$ and $(\ell/p) = (-1)^{(p - 1)/2}$, so quadratic reciprocity yields $(-p/\ell) = -1$, contradicting $-p \in (\Ql^\times)^2$.
+\item If $t = +p$, choosing an odd prime $\ell \equiv 1 \pmod 4$ with $(\ell/p) = -1$ gives $(p/\ell) = -1$, contradicting $p \in (\Ql^\times)^2$.
+\end{itemize}
+Therefore $t = +1$, forcing both $\epsilon_{\mathrm{sign}} = +1$ (confirming $\lambda = (-1)^{D/2}$) and $\alpha_a \in s(\Q^\times)^2$.
+\end{proof}
+
+\begin{remark}[Relation to T.\ Saito's Stiefel--Whitney formula]
+For a pure weight-$2m$ orthogonal motive over $\Q$ of good reduction at $p$, Saito \cite{Sai95} relates $\theta(\Fr_p)$ to $p^{\sum_{j < m}(m - j)h^{2m - j, j}}$ up to a de Rham discriminant. Step~2 above derives the exact exponent $E(D) = \binom{k + 1}{3}$ directly from $R\Psi_{a_1 = 0}$ without requiring $p > D$ or Fontaine--Laffaille theory, and simultaneously pins the arithmetic constant to $1$ for split $g$ at every odd $p \nmid 2k$.
+\end{remark}
+
+\section{Universal Mod-$\ell$ Reducibility at All MacMahon Primes}\label{sec:macmahon-red}
+
+\begin{proof}[Proof of Theorem~\ref{thm:macmahon-red}]
+First note the elementary valuation identity for primes $\ell \in (2k, 3k)$: in $\PPbox(k, k, k) = \prod_{j = 0}^{k - 1}\frac{(2k + j)! j!}{((k + j)!)^2}$, every denominator factor has $k + j \le 2k - 1 < \ell$, while $(2k + j)!$ is divisible by $\ell$ (to the first power, as $3k - 1 < 2\ell$) precisely for $j \in \{\ell - 2k, \dots, k - 1\}$, giving $v_\ell(\PPbox(k, k, k)) = 3k - \ell$.
+
+Now let $\ell$ be any odd prime with $v_\ell(\PPbox(k, k, k))$ odd, and let $p \nmid 2k\ell$ be odd. By Theorem~\ref{thm:pairing} and Section~\ref{subsec:spin-proof} Step~3, $(\cF_{0, \ell}, B_\ell)$ is a nondegenerate $R$-dimensional orthogonal representation of $\pi_1(V_{0, \F_p})$ over $\Ql$ with $v_\ell(\disc B_\ell) \equiv v_\ell(\PPbox(k, k, k)) \equiv 1 \pmod 2$.
+
+\textbf{Proof of (1).} By compactness of $\pi_1(V_{0, \F_p})$, there exists a $\pi_1$-stable $\Zl$-lattice $L_0 \subset \cF_{0, \ell}$, and scaling $L_0$ ensures $B_\ell(L_0, L_0) \subseteq \Zl$, so $L_0 \subseteq L_0^\vee := \{x : B_\ell(x, L_0) \subseteq \Zl\}$ has finite index. Every $\pi_1$-stable integral lattice $L \supseteq L_0$ satisfies $L_0 \subseteq L \subseteq L^\vee \subseteq L_0^\vee$, so we may pick a maximal $\pi_1$-stable integral lattice $L$. We claim that $\ell L^\vee \subseteq L$. Suppose otherwise, and let $r \ge 1$ be maximal such that $\ell^r L^\vee \not\subseteq L$, so $\ell^{r + 1} L^\vee \subseteq L$. Then $L' := L + \ell^r L^\vee \supsetneq L$ is $\pi_1$-stable, and for all $z \in L$ and $x, y \in L^\vee$:
+\[
+B_\ell(z, \ell^r x) = \ell^r B_\ell(z, x) \in \Zl, \qquad B_\ell(\ell^r x, \ell^r y) = \ell^{r - 1} B_\ell(x, \ell^{r + 1} y) \in \ell^{r - 1} B_\ell(L^\vee, L) \subseteq \Zl,
+\]
+contradicting maximality of $L$. Thus $\ell L^\vee \subseteq L \subseteq L^\vee$.
+
+Set $U_1 := \ell L^\vee / \ell L \cong L^\vee / L$ and $U_2 := L / \ell L^\vee$. Then $U_1$ carries the nondegenerate $\pi_1$-invariant symmetric $\Fl$-form $B_1(\ell x, \ell y) := \ell B_\ell(x, y) \bmod \ell$ ($x, y \in L^\vee$), $U_2$ carries $B_2(x, y) := B_\ell(x, y) \bmod \ell$ ($x, y \in L$), and $d := \dim_{\Fl}(U_1) = v_\ell(\det(B_\ell|_L)) \equiv v_\ell(\disc B_\ell) \equiv 1 \pmod 2$, so $d \ge 1$ is odd.
+
+To see $d \le R - 1$ (and prove (2) simultaneously), let $r_v \in \rho_\ell(\pi_1^{\mathrm{geom}}(V_0))$ be any wall reflection around $W_g = 0$, and let $v \in L$ be a primitive vector spanning its $(-1)$-eigenspace. Since $r_v(L) = L$ and $\ell$ is odd, $r_v(x) = x - \frac{2 B_\ell(v, x)}{B_\ell(v, v)} v \in L$ forces $B_\ell(v, L) \subseteq B_\ell(v, v)\Zl$. Set $e := v_\ell(B_\ell(v, v)) \ge 0$. Because $B_\ell(v, v) \equiv c_W(\ell) = (-1)^{D/2}\cdot 2 \pmod{(\Ql^\times)^2}$ and $\ell$ is odd, $e$ is even. If $e \ge 2$, then $B_\ell(v, L) \subseteq \ell^e \Zl$ gives $\ell^{-e} v \in L^\vee$, whence $\ell^{-(e - 1)} v \in \ell L^\vee \subseteq L$, contradicting primitivity of $v \in L$ (as $e - 1 \ge 1$). Therefore $e = 0$, i.e.\ $B_\ell(v, v) \in \Zl^\times$. Consequently $v \notin \ell L^\vee$ (so $U_2 \ne 0$, giving $1 \le d \le R - 1$), and for every $x \in \ell L^\vee$ we have $B_\ell(v, x) \in \ell\Zl$, so $\frac{2 B_\ell(v, x)}{B_\ell(v, v)} v \in \ell L$, proving that $r_v$ acts as the identity on $U_1$.
+
+\textbf{Proof of (2) and (3).} Since every inertia generator around the irreducible wall $W_g = 0$ acts trivially on $U_1$, $U_1$ extends to a lisse $\Fl$-sheaf on the full torus $T$. By Theorem~\ref{thm:hodge}, Proposition~\ref{prop:tame-m2}(2), and $S_3$-symmetry swapping $a_0 = 0$ with $a_0 = \infty$, $\cF_0$ is tame along all coordinate boundary divisors of $T$ with unipotent local monodromy $T_{a_0 = 0}, T_{a_1 = 0}$. Hence $\pi_1^{\mathrm{geom, tame}}(T_{\Fpbar}) \cong \widehat{\Z}^{(p')}(1)^2$ acts unipotently on $U_1$, so $\pi_1^{\mathrm{geom}}(V_0)$ acts trivially on $U_1^{\mathrm{ss}}$. Thus $U_1^{\mathrm{ss}}$ is a pure sum of $1$-dimensional geometrically constant arithmetic characters, proving geometric reducibility of $\cF_{0, \Flbar}$.
+
+Finally, since $U_1$ is an odd-dimensional orthogonal $\Fl$-representation with constant Frobenius action, its eigenvalues on $h_a = p^{-D/2}\Fr_a$ pair reciprocally together with at least one fixed eigenvalue $\det(h_a|_{U_1}) \in \{\pm 1\}$. For split $g$, evaluating at the tangential basepoint $R\Psi_{a_1 = 0}$ shows that all eigenvalues of $h_{\lim}|_{U_1}$ lie in $\{p^j : |j| \le k - 1\}$ with reciprocal pairs plus $+1$, so $\det(h_a|_{U_1}) = +1$, forcing $(1 - p^{D/2} t) \mid Q_a(t) \pmod \ell$. When $k$ is even and $\det(h_a) = +1$, the complementary orthogonal space $U_2$ has odd dimension $k^2 - d$ and $\det(h_a|_{U_2}) = +1$, forcing a second factor $(1 - p^{D/2} t)$ in $U_2$ and hence $(1 - p^{D/2} t)^2 \mid Q_a(t) \pmod \ell$. For non-split $g$, $\det(h_a^{\mathrm{ns}}|_{U_1}) = \epsilon_\ell \in \{\pm 1\}$ is constant across $a \in V_0^{\mathrm{ns}}(\F_p)$, and by Theorem~\ref{thm:spin-law} whenever $v_\ell(\SPPbox(k))$ is odd we have $Q_a^{\mathrm{ns}}(-1/p^{D/2}) \equiv 0 \pmod \ell$ (forcing $\epsilon_\ell = -1$), with the identical odd-dimensional complement $U_2$ doubling the factor whenever $k$ is even and $\det(h_a^{\mathrm{ns}}) = +1$.
+\end{proof}
+
+\section{Denominator-Free Group-Ring Inversion and Prime-Power Fermat Congruences}\label{sec:mod-ell}
+
+\subsection{Universal group-ring Sherman--Morrison inversion}
+
+Let $\F_Q$ be any finite field ($Q = p^s$), $g \in \F_Q[T]$ squarefree monic of degree $m \ge 1$, $A_Q := (\F_Q[T]/(g))^\times$, and write $[F] \in \Z[A_Q]$ for the residue class of $F \in \cM(\F_Q)$ coprime to $g$. Set $S := \sum_{a \in A_Q} [a]$, let $\epsilon : \Z[A_Q] \to \Z$ be the augmentation $\epsilon([a]) = 1$, and put $J_d := \sum_{F \in \cM_d(\F_Q), (F, g) = 1} [F]$, $P_g(u) := \sum_{d = 0}^{m - 1} J_d u^d \in \Z[A_Q][u]$, and $p_g(u) := \epsilon(P_g(u)) \in \Z[u]$.
+
+\begin{theorem}[Universal Group-Ring Inversion and Vertical Congruence]\label{thm:sherman}
+In $\Z[A_Q][[u]]$, let $Z_g(u) := \sum_{(F, g) = 1} [F] u^{\deg F}$, so $Z_g(u)^{-1} = \sum_{n \ge 0} (\sum_{a \in A_Q} T_a(n, Q)[a]) u^n$.
+\begin{enumerate}
+\item Identically in $\Z[A_Q][[u]]$,
+\[
+\frac{1}{Z_g(u)} \;=\; \frac{1}{P_g(u)} \;-\; \frac{u^m}{p_g(u)\prod_{P \mid g}(1 - u^{\deg P})} \cdot S.
+\]
+\item For every prime $\ell$ and prime power $q_0 = \ell^r$ ($r \ge 1$), let $\Phi_{q_0} : \Fl[A_Q][[u]] \to \Fl[A_Q][[u]]$ be the Frobenius endomorphism $[a] u^k \mapsto [a^{q_0}] u^{q_0 k}$. Then identically in $\Fl[A_Q][[u]]$ (with no restriction on $Q \bmod \ell$),
+\begin{align*}
+\sum_{n = 0}^{\infty}\left(\sum_{a \in A_Q} \big(T_a(n, Q) + \alpha_g(n, Q)\big)[a]\right) u^n &= \frac{P_g(u)^{q_0 - 1}}{\Phi_{q_0}(P_g(u))}, \\
+\alpha_g(n, Q) &:= [u^n]\!\left(\frac{u^m}{p_g(u)\prod_{P \mid g}(1 - u^{\deg P})}\right).
+\end{align*}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For every $d \ge m$, reduction modulo $g$ maps $\cM_d(\F_Q)$ onto $\F_Q[T]/(g)$ with fibers of size $Q^{d - m}$, giving $Z_g(u) = P_g(u) + S u^m / (1 - Q u)$. Applying $\epsilon$ gives the zeta function of $\A^1 \setminus Z_g$: $p_g(u) + |A_Q| u^m / (1 - Q u) = \prod_{P \mid g}(1 - u^{\deg P}) / (1 - Q u)$. Since $F(u)\cdot S = \epsilon(F(u))\cdot S$ for every $F(u) \in \Z[A_Q][[u]]$, multiplying $Z_g(u)$ by the right-hand side of (1) gives $1$ identically. For (2), $P_g(u)^{q_0} = \Phi_{q_0}(P_g(u))$ in $\Fl[A_Q][[u]]$, giving $P_g(u)^{-1} = P_g(u)^{q_0 - 1} / \Phi_{q_0}(P_g(u))$.
+\end{proof}
+
+\subsection{Exact $m = 2$ master trace congruences for all $Q = p^s$ and $q_0 = \ell^r$}
+
+Specialize to $m = 2$, $p$ odd, and $g(T) = T(T - 1)$ (split) or $g(T) = T^2 - d$ (non-split). Write $J := J_1 = \sum_{c \in C(\F_Q)} [\iota(c)]$ and $J^* := \sum_{c \in C(\F_Q)} [\iota(c)^{-1}] \in \Z[A_Q]$, where $\iota(c) = (-c, 1 - c)$ (split), $\iota(c) = \sqrt{d} - c \in \F_{Q^2}^\times$ (non-split, odd $s$), or $\iota(c) = (\sqrt{d} - c, -\sqrt{d} - c)$ (non-split, even $s$). For any odd prime power $q_0 = \ell^r$, define the four Artin polynomial families:
+\begin{align*}
+P_{a, q_0}(C, Z) &:= a_0(Z - C)^{q_0} - a_1(a_0 Z^{q_0} - C^{q_0}), \\
+P_{a, q_0}^{\mathrm{ns}}(C, Z) &:= \frac{a_-(\sqrt{d} Z - C)^{q_0} + a_+(\sqrt{d} Z + C)^{q_0}}{2\sqrt{d}} - \Nm(a) Z^{q_0}, \\
+P_{a, (q_0, 1)}(c) &:= (1 - c)^{q_0}(c^{q_0} - a_0) - a_1 c^{q_0}, \\
+P_{a, (q_0, 1)}^{\mathrm{ns}}(c) &:= (c^2 - d)^{q_0} + \frac{a_+(\sqrt{d} + c)^{q_0} + a_-(\sqrt{d} - c)^{q_0}}{2\sqrt{d}},
+\end{align*}
+and denote by $N_{a, q_0}^{\mathrm{sp/ns}, \PP^1}(Q)$ and $N_{a, (q_0, 1)}^{\mathrm{sp/ns}}(Q)$ their numbers of $\F_Q$-rational roots in $\PP^1(\F_Q)$ and $\A^1(\F_Q)$. For $n = 6, \ell = 3$, let $[3] : T \to T$ be the cubing Kummer cover, with quadratic discriminants $\Delta(u_0, u_1) := (1 + u_0 - u_1)^2 - 4 u_0$ (split, $u_0^3 = a_0, u_1^3 = a_1$) and $\Delta^{\mathrm{ns}}(x + y\sqrt{d}) := y^2 - 4(x - d)$ (non-split, $(x + y\sqrt{d})^3 = a$).
+
+\begin{lemma}[Exact $m = 2$ group-ring multiplication laws]\label{lem:jjstar}
+In $\Z[A_Q]$:
+\begin{enumerate}
+\item For split $g = T(T - 1)$, letting $S_0, S_1, S_\Delta$ be the sums over $\{a_0 = 1\}, \{a_1 = 1\}, \{a_0 = a_1\}$ and $g_0 = [(-1, 1)]$:
+\begin{align*}
+J J^* &= Q[1] + S - S_0 - S_1 - S_\Delta, \\
+J^n S_0 &= \frac{(Q - 2)^n - (-1)^n}{Q - 1} S + (-1)^n g_0^n S_0, \\
+J^n S_i &= \frac{(Q - 2)^n - (-1)^n}{Q - 1} S + (-1)^n S_i \qquad (i \in \{1, \Delta\}),
+\end{align*}
+and $\alpha_{\mathrm{sp}}(n, Q) = \frac{(-1)^n(Q - 2)^n + (Q - 2) + (n - 1)(Q - 1)}{(Q - 1)^2} \in \Z[Q]$.
+\item For non-split $g = T^2 - d$ at odd $s$, letting $S_\Delta$ be the sum over $\F_Q^\times \subset \F_{Q^2}^\times$: $J J^* = Q[1] + S - S_\Delta$, $J^n S_\Delta = \frac{Q^n - (-1)^n}{Q + 1} S + (-1)^n S_\Delta$, and $\alpha_{\mathrm{ns}}(n, Q) = \frac{Q^n - 1}{Q^2 - 1} \in \Z[Q]$ (even $n$).
+\item For non-split $g = T^2 - d$ at even $s$, letting $S_+, S_-, S_\Delta$ be the sums over $\{a_+ = 1\}, \{a_- = 1\}, \{a_+ = a_-\}$ and $h_\pm = [(2\sqrt{d}, 1)], [(1, -2\sqrt{d})]$: $J J^* = Q[1] + S - S_+ - S_- - S_\Delta$, $J^n S_\pm = \frac{(Q - 2)^n - (-1)^n}{Q - 1} S + (-1)^n h_\pm^n S_\pm$, and $J^n S_\Delta = \frac{(Q - 2)^n - (-1)^n}{Q - 1} S + (-1)^n S_\Delta$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+In each case, solving $\iota(c_1) = a\,\iota(c_2)$ for $(c_1, c_2) \in C(\F_Q)^2$ yields a unique linear solution off the stated subgroups, $0$ solutions on the punctured subgroups, and $|C(\F_Q)|$ solutions at $a = 1$, giving the $J J^*$ identities. Multiplying $S_i$ by $J$ omits a single coset, giving $J S_i = S - h_i S_i$ and the $J^n S_i$ formulas by induction. Partial fractions of $u^2 / (p_g(u)\prod(1 - u^{\deg P}))$ give $\alpha_{\mathrm{sp}}$ and $\alpha_{\mathrm{ns}}$.
+\end{proof}
+
+\begin{proposition}[Denominator-free master trace congruences for all $Q = p^s$]\label{prop:master-traces}
+Let $q_0 = \ell^r$ be an odd prime power, $p \ne \ell$ odd, $Q = p^s$ ($s \ge 1$), $u := Q^{-1} \in \Fl^\times$, and $a \in V_0(\F_Q)$ (off-line or on-line).
+\begin{enumerate}
+\item For $n = q_0 - 1$ ($q_0 \ge 5$, $D = q_0 - 3$):
+\[
+\Tr(\Fr_{a, Q} \mid \cF_0) + 2 u \;\equiv\; \Tr(\Fr_Q \mid T_{q_0}^{\mathrm{sp/ns}}) + u \cdot N_{a, q_0}^{\mathrm{sp/ns}, \PP^1}(Q) \pmod \ell.
+\]
+\item For $n = q_0 + 1$ ($q_0 \ge 3$, $D = q_0 - 1$):
+\[
+\Tr(\Fr_{a, Q} \mid \cF_0) + 2 \;\equiv\; \Tr(\Fr_Q \mid U_{q_0}^{\mathrm{sp/ns}}) + N_{a, (q_0, 1)}^{\mathrm{sp/ns}}(Q) \pmod \ell.
+\]
+\item For $n = 6, \ell = 3, p \ge 5$: $\Tr(\Fr_{a, Q} \mid \cF_0) \equiv \Tr(\Fr_{a, Q} \mid [3]_*\cL_\Delta) \pmod 3$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1) in the split (or non-split even-$s$) case, multiplying Theorem~\ref{thm:sherman}(1)'s identity $\sum_a T_a(q_0 - 1, Q)[a] = J^{q_0 - 1} - \alpha_{\mathrm{sp}}(q_0 - 1, Q) S$ by $Q[1] = J J^* - S + S_0 + S_1 + S_\Delta$ (Lemma~\ref{lem:jjstar}) gives $Q \sum_a T_a(q_0 - 1, Q)[a] = J^{q_0} J^* + \widetilde{S}_0 + \widetilde{S}_1 + S_\Delta + C_{q_0}(Q) S$ in $\Z[A_Q]$, where setting $Q = 1 + x$ reduces the numerator of $C_{q_0}(Q)$ over $x^2$ in $\Fl[x]$ to $-(x - 1)^{q_0 + 1} + (x^2 - x + 1) = -x^{q_0 + 1} + x^{q_0} + x^2$ (using $(x - 1)^{q_0} = x^{q_0} - 1$ in $\Fl[x]$ for any prime power $q_0 = \ell^r$). Dividing by $x^2$ in the polynomial ring $\Fl[Q]$ (with no $Q \not\equiv 1 \pmod \ell$ restriction) gives
+\begin{align*}
+C_{q_0}(Q) &= -(1 - Q)^{q_0 - 1} - (1 - Q)^{q_0 - 2} + 1 \\
+&= -\sum_{j = 0}^{q_0 - 1} Q^j - \sum_{j = 0}^{q_0 - 2}(j + 1) Q^j + 1 \equiv -2 + \sum_{j = 1}^{q_0 - 3}(q_0 - 2 - j) Q^j \pmod \ell,
+\end{align*}
+since $(1 - Q)^{q_0 - 1} = (1 - Q^{q_0})/(1 - Q) = \sum_{j = 0}^{q_0 - 1} Q^j$, $(1 - Q)^{q_0 - 2} = \sum_{j = 0}^{q_0 - 2}(j + 1) Q^j$ in $\Fl[Q]$, and $Q^{q_0 - 1} \equiv 1 \pmod \ell$. Meanwhile, in $\Fl[A_Q]$, $J^{q_0} J^*$ counts pairs $(c, c') \in C(\F_Q)^2$ with $\iota(c)^{q_0} = a\,\iota(c')$, which eliminates $c'$ to $P_{a, q_0}(c) = 0$, while $\widetilde{S}_0 + \widetilde{S}_1 + S_\Delta$ restores the simple projective roots in $\{0, 1, \infty\}$ (resp.\ $\{\pm\sqrt{d}, \infty\}$) for every $a \in (\F_Q^\times)^2$. Dividing by $Q$ and subtracting Theorem~\ref{thm:weight-filt}'s lower-weight trace $\sum_{j = 0}^{D/2 - 1} (D - 2j) Q^j$ gives $-2u + \sum_{j = 1}^{D - 1}\min(j, D - j) Q^j = -2u + \Tr(\Fr_Q \mid T_{q_0}^{\mathrm{sp}})$.
+
+For (1) in the non-split odd-$s$ case, Lemma~\ref{lem:jjstar}(2) gives $C_{q_0}^{\mathrm{ns}}(Q) = -\sum_{r = 0}^{(q_0 - 1)/2} Q^{2r} \equiv -2 - \sum_{r = 1}^{(q_0 - 3)/2} Q^{2r} \pmod \ell$, while $S_\Delta$ restores the simple root at $\infty$ when $v_0 = 0$. Subtracting Theorem~\ref{thm:weight-filt}'s lower-weight trace ($0$ when $g$ is irreducible, as $\bS_{(D - 1 - w, w)}(V)$ with eigenvalues $\{+1, -1\}$ has trace $0$) yields $-2u - \sum_{r = 0}^{D/2 - 1} Q^{2r + 1} = -2u + \Tr(\Fr_Q \mid T_{q_0}^{\mathrm{ns}})$.
+
+Part (2) is identical using $J^{q_0 + 1} = J^{q_0}\cdot J$ in $\Fl[A_Q]$ and $\alpha_{\mathrm{sp}}(q_0 + 1, Q) \equiv (Q - 1)^{q_0 - 1} - (Q - 1)^{q_0 - 2} \equiv 3 + \sum_{j = 1}^{q_0 - 2}(j + 2) Q^j \pmod \ell$ (no excluded roots), and $\alpha_{\mathrm{ns}}(q_0 + 1, Q) \equiv 2 + \sum_{r = 1}^{(q_0 - 3)/2} Q^{2r} \pmod \ell$.
+
+For (3), in $\F_3[A_Q]$, $J^6 = (J^3)^2$ counts ordered pairs $(c_1, c_2)$ with $\iota(c_1)^3\iota(c_2)^3 = a$. Putting $u_0 = c_1 c_2, u_1 = (1 - c_1)(1 - c_2)$ (split) or $w = x + y\sqrt{d} = (\sqrt{d} - c_1)(\sqrt{d} - c_2)$ (non-split odd $s$), each solution of $u^3 = a$ contributes $1 + \chi_{2, \F_Q}(\Delta)$ on $V_0$, and combining the $1$-part with $-\alpha(6, Q)$ cancels the lower-weight trace $W_{\mathrm{low}}(4, Q) \equiv 1 - Q$ (split) or $0$ (non-split) identically in every residue class $Q \bmod 3$.
+\end{proof}
+
+\subsection{Exact discriminants, Galois groups, and proof of Theorem~\ref{thm:fermat}}
+
+\begin{lemma}[Exact symbolic discriminants]\label{lem:disc}
+For every odd integer $q_0 \ge 3$, identically in the polynomial rings over $\Z$ (resp.\ $\Z[1/2, d^{\pm 1}]$):
+\begin{align*}
+\disc_{\mathrm{hom}}(P_{a, q_0}) &= (-1)^{(q_0 - 1)/2} q_0^{q_0} a_0^{q_0 - 1} a_1^{q_0 - 1} W_{q_0 - 1}(a), \\
+\disc_{\mathrm{hom}}(P_{a, q_0}^{\mathrm{ns}}) &= (-1)^{(q_0 - 1)/2} q_0^{q_0} (4d)^{-(q_0 - 1)/2} \Nm(a)^{q_0 - 1} W_{q_0 - 1}^{\mathrm{ns}}(a), \\
+\disc(P_{a, (q_0, 1)}) &= q_0^{2q_0} a_0^{q_0 - 1} a_1^{q_0 - 1} W_{q_0 + 1}(a), \\
+\disc(P_{a, (q_0, 1)}^{\mathrm{ns}}) &= q_0^{2q_0} (4d)^{(q_0^2 - 4q_0 + 1)/2} \Nm(a)^{q_0 - 1} W_{q_0 + 1}^{\mathrm{ns}}(a).
+\end{align*}
+In particular, whenever $p \nmid 2 q_0$, all four families define finite \'etale covers of $V_0$ over $\F_p$.
+\end{lemma}
+
+\begin{proof}
+For $F = P_{a, q_0}$, Euler's identity gives $\Res(F_C, F_Z) = (-1)^{(q_0 - 1)/2} q_0^{q_0 - 2} \disc_{\mathrm{hom}}(F)$, while $A = q_0^{-1} F_C = a_1 C^{q_0 - 1} - a_0(Z - C)^{q_0 - 1}$ and $B = q_0^{-1} F_Z = a_0((Z - C)^{q_0 - 1} - a_1 Z^{q_0 - 1})$ satisfy $\Res(A, B) = a_0^{q_0 - 1} a_1^{q_0 - 1} W_{q_0 - 1}(a)$, giving the first identity. The non-split form $P_{a, q_0}^{\mathrm{ns}}$ transforms $(A, B) \mapsto (B - \sqrt{d}A, B + \sqrt{d}A)$ with determinant $-2\sqrt{d}$, yielding the second. For $P = P_{a, (q_0, 1)}$, differentiating gives $c P'(c) - q_0 P(c) = -q_0(1 - c)^{q_0 - 1}(c^{q_0 + 1} - a_0)$, and taking $\Res(P, \cdot)$ with $P(0) = -a_0$ and $P(1) = -a_1$ yields the third identity. Substituting $c = \sqrt{d}(1 - 2x)$ and $a_\pm = (2\sqrt{d})^{q_0 + 1} \tilde{a}_{1, 0}$ yields the fourth.
+\end{proof}
+
+\begin{lemma}[Geometric Galois groups and irreducible hearts]\label{lem:galois}
+Let $q_0 = \ell^r$ be an odd prime power and $p \ne \ell$ an odd prime.
+\begin{enumerate}
+\item For any integer $N \ge 5$ divisible by $\ell$, the heart $W_{N - 2} := H/L$ of the permutation module $\Flbar^N$ ($H = \{\sum x_i = 0\}$, $L = \Flbar\cdot(1, \dots, 1)$) is an irreducible $\Flbar[A_N]$-module of dimension $N - 2$, and $(\Flbar^N)^{\mathrm{ss}} \cong W_{N - 2} \oplus \Flbar^{\oplus 2}$.
+\item Over $\Fpbar(V_0)$: if $q_0 \ge 5$ and $p \nmid (q_0 - 1)$ then $G_{\mathrm{geom}}(P_{a, q_0}) = S_{q_0}$, while at $(q_0, p) = (7, 3)$ we have $G_{\mathrm{geom}}(P_{a, 7}) \supseteq A_7$. If $q_0 \ge 3$ and $p \nmid (q_0 + 1)$ then $G_{\mathrm{geom}}(P_{a, (q_0, 1)}) = S_{2q_0}$, while at $(q_0, p) = (5, 3)$ we have $G_{\mathrm{geom}}(P_{a, (5, 1)}) \supseteq A_{10}$.
+\item For $n = 6, \ell = 3, p \ge 5$, the rank-$9$ Kummer pushforward $[3]_*\cL_\Delta$ on $V_0$ is geometrically irreducible.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), if $L \subsetneq U \subseteq H$ is $A_N$-invariant and $v \in U \setminus L$ has $v_i \ne v_j$, pick distinct $r, s, t \notin \{i, j\}$. Then $u = v - (i\,j\,r)v = (v_i - v_r)e_i + (v_j - v_i)e_j + (v_r - v_j)e_r \in U$. If $v_i = v_r$ then $e_j - e_r \in U$, otherwise $u - (i\,s\,t)u = (v_i - v_r)(e_i - e_s) \in U$. By $2$-transitivity of $A_N$, $U = H$.
+
+For (2), work over $K := \Fpbar(a_0)$ with rational function $R(c) = a_1$, namely $h_{a_0}(c) = a_0(1 - c)^{q_0}/(a_0 - c^{q_0})$ (degree $q_0$) or $f_{a_0}(c) = (1 - c)^{q_0}(c^{q_0} - a_0)/c^{q_0}$ (degree $2q_0$). Coprimality of numerator and denominator gives transitivity of $G = \Gal(R(c) - a_1 / K(a_1))$. Differentiating gives $h'_{a_0}(c) = q_0 a_0(1 - c)^{q_0 - 1}(c^{q_0 - 1} - a_0)/(a_0 - c^{q_0})^2$ and $f'_{a_0}(c) = q_0(1 - c)^{q_0 - 1}(a_0 - c^{q_0 + 1})/c^{q_0 + 1}$. When $p \nmid (q_0 \mp 1)$, the finite nonzero critical points $c_j$ ($c_j^{q_0 \mp 1} = a_0$) are simple with pairwise distinct critical values $(1 - c_j)^{q_0 \mp 1} \in \overline{K}$ (transcendence of $a_0$ forbids $(1 - \zeta c_1)^{q_0 \mp 1} = (1 - c_1)^{q_0 \mp 1}$ for $\zeta \ne 1$), so each contributes a transposition in $G$. To prove primitivity (equivalently, indecomposability of $R$ by L\"uroth's theorem), suppose $R = F \circ G_0$ with $\deg F = e \ge 2$ and $\deg G_0 = d \ge 2$:
+\begin{itemize}
+\item If $F$ is ramified only over $\{0, \infty\}$, then (since $p \nmid 2q_0$ implies $p \nmid e$) Riemann--Hurwitz forces $F(u) = \alpha u^e$ after a M\"obius change of $u$, so every zero and pole of $R$ has multiplicity divisible by $e \ge 2$, contradicting the $q_0$ simple poles of $h_{a_0}$ (resp.\ $q_0$ simple zeros of $f_{a_0}$) at $c^{q_0} = a_0$.
+\item Otherwise $F$ has a critical point $u_1$ with $F(u_1) \notin \{0, \infty\}$ and ramification index $r_F \ge 2$. Every $c \in G_0^{-1}(u_1)$ maps to the finite nonzero critical value $F(u_1)$ of $R$ with ramification index $r_F \cdot e_{G_0}(c) \ge 2$. Yet every finite nonzero critical value of $R$ has a unique critical point of index exactly $2$, forcing $|G_0^{-1}(u_1)| = 1$ and $e_{G_0}(c_1) = d \ge 2$, whence $r_F \cdot e_{G_0}(c_1) \ge 4 > 2$, a contradiction.
+\end{itemize}
+Hence $G$ is primitive and contains a transposition, so $G = S_{q_0}$ (resp.\ $S_{2q_0}$). At $(q_0, p) = (7, 3)$ (resp.\ $(5, 3)$), expanding $P_{a, 7}(c_0 + h)$ (resp.\ $P_{a, (5, 1)}(c_0 + h)$) at $a_0 = c_0^6, a_1 = (1 - c_0)^6$ modulo $3$ gives leading term $-c_0^4(c_0 - 1)^4(c_0 + 1) h^3$ (resp.\ $c_0^3(c_0 - 1)^3(c_0 + 1) h^3$), so the local Newton polygon has slope $-1/3$ on $3$ roots and $0$ on the rest, supplying a $3$-cycle in $G$. Primitivity holds by prime degree $7$ (resp.\ ruling out blocks of size $2$ or $5$ via the $(5, 1^5)$ inertia cycle and the fact that inertia groups generate $G$), and Jordan's $3$-cycle theorem gives $G \supseteq A_7$ (resp.\ $A_{10}$).
+
+For (3), over $\Fpbar$, $[3]_*\cL_\Delta = \Ind_H^G \cL_\Delta$ with $G/H = \mu_3 \times \mu_3$. The $9$ conjugates $\cL_{\Delta(\zeta_3^i u_0, \zeta_3^j u_1)}$ branch along the $9$ smooth conics $\{(1 + \zeta_3^i u_0 - \zeta_3^j u_1)^2 = 4\zeta_3^i u_0\}$, which meet $\{u_0 = 0\}$ at $u_1 = \zeta_3^{-j}$ and $\{u_1 = 0\}$ at $u_0 = \zeta_3^{-i}$, hence are pairwise distinct. Thus $[3]_*\cL_\Delta|_H$ is a multiplicity-free direct sum of $9$ characters permuted transitively by $G$, forcing irreducibility over $\overline{\F}_3$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fermat}]
+Set $M := \cF_{0, \Flbar}^{\mathrm{ss}}$, and let $W$ be the irreducible heart $W_{q_0 - 2}(1)$ (case 1), $W_{2q_0 - 2}$ (case 2), or $[3]_*\cL_\Delta$ (case 3), with corresponding Tate representation $T_{\mathrm{Tate}}$ ($T_{q_0}^{\mathrm{sp/ns}}$, $U_{q_0}^{\mathrm{sp/ns}}$, or $0$). Both $M$ and $N := W \oplus T_{\mathrm{Tate}}$ factor through a finite quotient $G_{\mathrm{fin}}$ of $\pi_1(V_0)$. By Proposition~\ref{prop:master-traces}, Lemma~\ref{lem:disc}, Lemma~\ref{lem:galois}, and the Chebotarev density theorem \cite[Thm.~7]{Ser65}, $\Tr(g \mid M) = \Tr(g \mid N)$ for every $g \in G_{\mathrm{fin}}$.
+
+By Wedderburn--Artin applied to $\Flbar[G_{\mathrm{fin}}]/\rad(\Flbar[G_{\mathrm{fin}}])$, the trace functions of pairwise non-isomorphic irreducible $\Flbar[G_{\mathrm{fin}}]$-modules are linearly independent over $\Flbar$, so $m_i \equiv n_i \pmod \ell$ for the multiplicities of every irreducible constituent $V_i$ in $M$ and $N$. In particular, since $W$ is geometrically irreducible of multiplicity $1$ in $N$, its multiplicity $m(W)$ in $M$ satisfies $m(W) \equiv 1 \pmod \ell$, hence $m(W) \ge 1$. In case (3), $\dim W = 9 = \dim M$, forcing $M \cong [3]_*\cL_\Delta$ immediately.
+
+In cases (1) and (2), assume first $p \nmid n$. On $\cF_0$, the wall inertia generator $\gamma_W$ around $W_n = 0$ acts as a rank-$1$ reflection $r_v$ (Section~\ref{sec:det} Step~1), so on any $\pi_1$-stable $\Zl$-lattice $L$ we have $\rank(\overline{r_v} - I) \le 1$ on $L/\ell L$, and hence $\sum_i \rank(\overline{r_v}|_{V_i} - I) \le 1$ across all composition factors $V_i$ of $M$. On $W$, $\gamma_W$ acts as a transposition (as $W_n = 0$ is the simple branch locus of $P_a$ by Lemma~\ref{lem:disc}), which has $\rank(\overline{r_v}|_W - I) = 1$. Therefore:
+\begin{enumerate}
+\item $m(W) = 1$, and
+\item $\gamma_W$ acts trivially on every other composition factor $V_i$ of $M$.
+\end{enumerate}
+Writing $M \cong W \oplus M_{\mathrm{res}}$, every irreducible constituent of $M_{\mathrm{res}}$ is unramified over $W_n = 0$, hence extends to a tame lisse sheaf on $T$ with unipotent boundary monodromy (Theorem~\ref{thm:hodge} and Proposition~\ref{prop:tame-m2}), and is therefore a $1$-dimensional geometrically constant arithmetic character. (In the two exceptional cases $(q_0, p) = (7, 3)$ and $(5, 3)$, where $p \mid n$, every constituent of $N$ has multiplicity $\le 4 < \ell$, so $m_i \equiv n_i \pmod \ell$ together with $\dim M = \dim N$ directly forces $m_i = n_i$ and $M \cong N$ without needing wall-reflection budgeting.)
+
+It remains to identify the $1$-dimensional arithmetic characters in $M_{\mathrm{res}}$ when $p \nmid n$. Pull $M \cong W \oplus M_{\mathrm{res}}$ back to a tangential basepoint where the Frobenius characteristic polynomials of both $M$ and $W$ are explicit:
+\begin{itemize}
+\item \textbf{Split $g$ (tangential basepoint $(a_0, \partial/\partial a_1)$, $a_0 \in \F_p^\times \setminus \{1\}$):} Let $d_1 := \ord_\ell(p) \mid (\ell - 1) \mid (q_0 - 1)$. Near $a_1 = t \to 0$, $P_{a, q_0}(c) = 0$ reduces to $(1 - c)^{q_0} = \frac{a_0 - 1}{a_0} t(1 + \dots)$, on whose $q_0$ roots $\Fr_p$ acts as an affine map $x \mapsto p x + \beta$ on $\Z/q_0\Z$. If $p \equiv 1 \pmod \ell$, $x \mapsto px + \beta$ lies in the $\ell$-group $(\Z/q_0\Z) \rtimes (1 + \ell\Z/q_0\Z)$ and is unipotent mod $\ell$, with characteristic polynomial $(1 - t)^{q_0}$. If $p \not\equiv 1 \pmod \ell$, $p - 1 \in (\Z/q_0\Z)^\times$ conjugates $x \mapsto px + \beta$ to $x \mapsto px$, whose orbit sizes over $\Z/\ell^r\Z$ all divide $d_1 \ell^{r - 1}$, giving characteristic polynomial $(1 - t)(1 - t^{d_1})^{(q_0 - 1)/d_1} \pmod \ell$ in both cases. Twisting by $u = p^{-1}$ and removing $(1 - ut)^2$ yields
+\begin{align*}
+\det\big(1 - t\,\Fr_p \mid R\Psi_{a_1 = 0}(W_{q_0 - 2}(1))\big)
+&= \frac{(1 - t^{d_1})^{(q_0 - 1)/d_1}}{1 - u t} = \prod_{w = 0}^{q_0 - 3}(1 - p^w t) \\
+&\equiv \frac{\det(1 - t\,\Fr_p \mid R\Psi_{a_1 = 0}(\cF_0))}{T_{q_0}^{\mathrm{sp}}(t)} \pmod \ell,
+\end{align*}
+using \eqref{eq:rpsi-frob}. Dividing forces $\det(1 - t\,\Fr_p \mid M_{\mathrm{res}}) = T_{q_0}^{\mathrm{sp}}(t) \pmod \ell$. For $n = q_0 + 1$, $P_{a, (q_0, 1)}(c) = 0$ splits at $a_1 = t \to 0$ into two $q_0$-cycles ($c^{q_0} = a_0$ and $(1 - c)^{q_0} = t/(1 - a_0)$), yielding $\det(1 - t\,\Fr_p \mid R\Psi_{a_1 = 0}(W_{2q_0 - 2})) = (1 - t^{d_1})^{2(q_0 - 1)/d_1} \equiv \det(1 - t\,\Fr_p \mid R\Psi_{a_1 = 0}(\cF_0))/U_{q_0}^{\mathrm{sp}}(t) \pmod \ell$, forcing $\det(1 - t\,\Fr_p \mid M_{\mathrm{res}}) = U_{q_0}^{\mathrm{sp}}(t) \pmod \ell$.
+\item \textbf{Non-split $g = T^2 - d$ (diagonal tangential basepoint $a = t \in \F_p((t))$, i.e.\ $u_0 = t, v_0 = 0$):} Because the diagonal $a_0 = a_1 = t$ is $\tau$-invariant, it descends to $\F_p((t)) \to V_0^{\mathrm{ns}}$, and by Lemma~\ref{lem:gram}(3), $\tau_*$ acts on $\Gr^M_{2w} R\Psi_{\mathrm{diag}}(\cF_0)$ ($m_w = \min(w, D - w) + 1$) with eigenvalues $(-1)^{\lceil m_w/2 \rceil}, (+1)^{\lfloor m_w/2 \rfloor}$ for even $w$ and $(\pm 1)^{m_w/2}$ for odd $w$, giving
+\[
+\det(1 - t\,\Fr_p \mid R\Psi_{\mathrm{diag}}(\cF_0^{\mathrm{ns}})) = \prod_{w \text{ even}}(1 + p^w t)(1 - p^{2w} t^2)^{(m_w - 1)/2}\prod_{w \text{ odd}}(1 - p^{2w} t^2)^{m_w/2}.
+\]
+For $n = q_0 - 1$, $P_{t, q_0}^{\mathrm{ns}}(C, Z) = 0$ has $c = \infty$ plus $q_0 - 1$ finite roots satisfying $\big(\frac{c + \sqrt{d}}{c - \sqrt{d}}\big)^{q_0} = 1 + O(t)$, on which $\Fr_p$ acts by $w \mapsto w^{-p}$ (since $\Fr_p(\sqrt{d}) = -\sqrt{d}$), yielding $\det(1 - t\,\Fr_p \mid R\Psi_{\mathrm{diag}}(W_{q_0 - 2}^{\mathrm{ns}}(1))) = (1 - (ut)^{d_-})^{(q_0 - 1)/d_-}/(1 - u t)$ ($d_- := \ord_\ell(-p)$), which matches $\det(1 - t\,\Fr_p \mid R\Psi_{\mathrm{diag}}(\cF_0^{\mathrm{ns}}))/T_{q_0}^{\mathrm{ns}}(t) \pmod \ell$ identically. For $n = q_0 + 1$, $P_{t, (q_0, 1)}^{\mathrm{ns}}(c) = 0$ splits at $t \to 0$ into two $q_0$-cycles centered at $\pm\sqrt{d}$ swapped by $\Fr_p$ (with $\Fr_p^2$ acting as $x \mapsto p^2 x + \beta$), yielding $(1 - t^2)(1 - t^{2 d_2})^{(q_0 - 1)/d_2}/(1 - t)^2$ ($d_2 := \ord_\ell(p^2)$), which matches $\det(1 - t\,\Fr_p \mid R\Psi_{\mathrm{diag}}(\cF_0^{\mathrm{ns}}))/U_{q_0}^{\mathrm{ns}}(t) \pmod \ell$ identically.
+\end{itemize}
+Since $M_{\mathrm{res}}$ is geometrically constant, equality of Frobenius characteristic polynomials at the tangential basepoint implies $M_{\mathrm{res}} \cong T_{\mathrm{Tate}}$ in $\Rep_{\Flbar}^{\mathrm{ss}}(\pi_1(V_0))$, proving \eqref{eq:fermat-minus} and \eqref{eq:fermat-plus} at every $a \in V_0(\F_p)$.
+\end{proof}
+
+\begin{corollary}[Congruence proof of the Determinant Law and mod-$7$ non-semisimplicity]\label{cor:non-ss}
+\leavevmode
+\begin{enumerate}
+\item Comparing leading coefficients in \eqref{eq:fermat-minus} and \eqref{eq:fermat-plus} via Stickelberger's theorem and Lemma~\ref{lem:disc} yields an independent proof of Theorem~\ref{thm:det} for all odd primes $p \ge 3$ at $D = 2, 4$ (including $p \mid 2k$) and for all odd $p \ne 7$ at $D = 6$.
+\item At $D = 4$ ($n = 6$, $R = 9$), Theorem~\ref{thm:fermat} forces $7 \mid Q_a(1/p^2)$ at every split $\det = -1$ class and $7 \mid Q_a(-1/p^2)$ at every split $\det = +1$ class when $p \equiv -1 \pmod 7$, and forces $Q_a^{\mathrm{ns}}(1/p^2)$ to have $1/p^2$ as a root of multiplicity at least $4$ modulo $7$ at every non-split $p = 13$ class with $\det = -1$. By the snake lemma on a $\Z_7$-lattice $L$ with $\Fr_a$-invariant pairing, $v_7(p^4 Q_a^{\mathrm{ns}}(1/p^2)/2) \ge \mathrm{corank}_{\F_7}(h_a - I)$ when $h_a$ is semisimple mod $7$. Since direct computation at $p = 13$ non-split yields $v_7(p^4 Q_a^{\mathrm{ns}}(1/169)/2) = 1$ on $33/36$ classes of $\det = -1$ (and $49 \nmid k$ on $53/60$ split orbits at $p = 29$ and $104/120$ at $p = 43$), Frobenius modulo $7$ is \textbf{not semisimple} on the integral cohomology lattice, with Jordan blocks of size at least $4$ at $\det = -1$ and at least $2$ at $\det = +1$.
+\end{enumerate}
+\end{corollary}
+
+\section{Computational Verification and Open Problems}\label{sec:comp}
+
+Every theorem in Sections~\ref{sec:hodge}--\ref{sec:mod-ell} has been independently tested by exact finite-field and symbolic computations (reproducible scripts accompany the preprint):
+\begin{itemize}
+\item \textbf{Theorem~\ref{thm:hodge} (Hodge polygons across $m = 2$ and $m = 3$):} Verified at $m = 2$ for even $D = 2, 4, 6$ (including all $17/17$ coefficients of $(1, 2, 3, 4, 3, 2, 1)$ at $D = 6$ over $\F_3$, $\F_5$, and $\F_7$ via $128$-bit quad-precision FFTs at $Q = 7^8 = 5{,}764{,}801$, max trace error $1.89 \times 10^{-11}$, RH error $2.86 \times 10^{-14}$), odd $D = 3$ ($p = 7$, $13/31$ ordinary matching $(1, 2, 2, 1)$) and odd $D = 5$ ($p = 3$ non-split, $2/5$ ordinary matching $(1, 2, 3, 3, 2, 1)$), and at $m = 3$ for $(D, m) = (2, 3)$ ($R = 12$, matching $(3, 6, 3)$ across $p = 3, 5, 7$, hitting all $12/12$ nonzero coefficients on the nose at $p = 5$) and $(D, m) = (3, 3)$ ($R = 26$, matching $(4, 9, 9, 4)$ at all $27$ coefficients over $\F_3$).
+\item \textbf{Theorems~\ref{thm:det}--\ref{thm:spin-law} (Determinant and Spin-Trace Square Laws):} Verified at $D = 2$ ($p = 3, 5, 7, 11, 13$), $D = 4$ ($1{,}468/1{,}468$ nonzero split orbits across $13$ primes $p = 5, \dots, 47$ with $7 \mid k$ on $727/727$ $\det = -1$ orbits, and $88/88$ non-split classes across $p = 3, 5, 7, 13$), and $D = 6$ (split $(1, 33)$ on $4/4$ nonzero $\det = +1$ classes at $p = 7$, yielding $7^{10} Q_a(+1/343) = 2^{16}\cdot 3^3 \cdot 7^2 \cdot 11 = 2^{12}\PPbox(4, 4, 4)$ on all four classes, and non-split $(77, 21)$ over $\F_3$). The Mellin--Barnes period normalization $+1$ of Lemma~\ref{lem:real-sphere}(3) is verified numerically to $10$ digits at $n = 3$ and $n = 4$.
+\item \textbf{Theorems~\ref{thm:macmahon-red} and~\ref{thm:fermat} (Mod-$\ell$ reducibility and Fermat congruences):} Zero failures across $9{,}470/9{,}470$ split and $96/96$ non-split classes for the Fermat septic mod $7$ ($D = 4$, $p = 3, \dots, 47$, off-line and on-line), $9{,}502/9{,}502$ split and $108/108$ non-split classes mod $5$ ($D = 4$), $9{,}502/9{,}502$ split and $93/93$ non-split classes for $[3]_*\cL_\Delta$ mod $3$ ($D = 4$), $9/9$ split classes over $\F_5$ for the Fermat nonic $X^9 + Y^9 = 1$ mod $3$ ($D = 6, q_0 = 9$), $6/6$ classes over $\F_3$ for degree-$14$ mod $7$ ($D = 6$), and all $15/15$ tested classes over $\F_3$ and $\F_5$ for MacMahon mod-$11$ reducibility ($D = 6$, confirming $\dim U_1 = 1$ on generic $\F_5$ classes).
+\end{itemize}
+
+We close with three open problems suggested by our results.
+
+\begin{question}[Integral lattice discriminant and mod-$\ell$ extensions]
+In all split data at $D = 4$ ($727/727$ $\det = -1$ orbits) and $D = 6$ ($4/4$ nonzero $\det = +1$ classes at $p = 7$), the integral values $p^{E(D)} Q_a(+1/p^{D/2})$ carry the exact odd prime-power square factors of $\PPbox(k, k, k)$ ($7^2$ in $\PPbox(3, 3, 3) = 2^2\cdot 5 \cdot 7^2$ and $3^2 \cdot 7^2$ in $\PPbox(4, 4, 4) = 2^4 \cdot 3^3 \cdot 7^2 \cdot 11$). Does the integral cohomology lattice $H_D(X_a, \Z)^{\sgn}$ carry exact discriminant $\PPbox(k, k, k)$ (up to powers of $2$), and can the non-split $\mathrm{Ext}^1_{\pi_1(V_0)}$ classes glued between $W_5(1)$ and $T_7$ in Corollary~\ref{cor:non-ss}(2) be determined explicitly?
+\end{question}
+
+\begin{question}[Higher-$m$ Mellin--Barnes periods and spinor norms]
+For $m \ge 3$ and even $D \ge 2$, the real cell $X_A \cap \Delta$ has Mellin--Barnes period $\big(\Gamma(s_0)\cdots\Gamma(s_{m - 1})/\Gamma(s_0 + \dots + s_{m - 1})\big)^n$. What combinatorial family replaces MacMahon's boxed plane partitions $\PPbox(k, k, k)$ as the Poincar\'e Gram determinant of $\cF_{0, \mathrm{Betti}}(\Q)$ for $m \ge 3$?
+\end{question}
+
+\begin{question}[Vertical Sato--Tate laws at fixed $q$]
+Theorems~\ref{thm:hodge}--\ref{thm:fermat} constrain the Frobenius eigenvalues of a single fixed stalk $a \in V_0(\F_q)$ vertically as $D \to \infty$ at fixed $q$ (such as $q = 3$), where horizontal Katz--Sarnak equidistribution ($q \to \infty$) is unavailable. Can these exact Hodge, determinant, plane-partition spinor, and mod-$\ell$ constraints be combined into a vertical equidistribution theorem for the eigenvalues of $U_a = q^{-D/2}\Fr_a$ as $D \to \infty$?
+\end{question}
+
+\begin{thebibliography}{99}
+
+\bibitem{BBD82}
+A.~Beilinson, J.~Bernstein, and P.~Deligne,
+\emph{Faisceaux pervers},
+in \emph{Analyse et topologie sur les espaces singuliers (I)}, Ast\'erisque \textbf{100}, Soc. Math. France, Paris, 1982, pp.~5--171.
+
+\bibitem{Del80}
+P.~Deligne,
+\emph{La conjecture de Weil. II},
+Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{52} (1980), 137--252.
+
+\bibitem{DG14}
+V.~Drinfeld and D.~Gaitsgory,
+\emph{On a theorem of Braden},
+Transform. Groups \textbf{19} (2014), no.~2, 313--358.
+
+\bibitem{SGA1}
+A.~Grothendieck,
+\emph{Rev\^etements \'etales et groupe fondamental (SGA 1)},
+Lecture Notes in Mathematics \textbf{224}, Springer, Berlin, 1971.
+
+\bibitem{HO89}
+A.~J.~Hahn and O.~T.~O'Meara,
+\emph{The Classical Groups and $K$-Theory},
+Grundlehren der mathematischen Wissenschaften \textbf{291}, Springer, Berlin, 1989.
+
+\bibitem{Ill02}
+L.~Illusie,
+\emph{An overview of the work of K.~Fujiwara, K.~Kato, and C.~Nakayama on logarithmic \'etale cohomology},
+in \emph{Cohomologies $p$-adiques et applications arithm\'etiques (II)}, Ast\'erisque \textbf{279}, Soc. Math. France, Paris, 2002, pp.~271--322.
+
+\bibitem{Mac1897}
+P.~A.~MacMahon,
+\emph{Memoir on the theory of the partition of numbers. Part I},
+Philos. Trans. R. Soc. Lond. Ser. A \textbf{187} (1897), 619--673.
+
+\bibitem{Mac1916}
+P.~A.~MacMahon,
+\emph{Combinatory Analysis}, Vol.~2,
+Cambridge University Press, Cambridge, 1916.
+
+\bibitem{Nak98}
+C.~Nakayama,
+\emph{Nearby cycles for log smooth families},
+Compositio Math. \textbf{112} (1998), no.~1, 45--75.
+
+\bibitem{Sai90}
+M.~Saito,
+\emph{Mixed Hodge modules},
+Publ. Res. Inst. Math. Sci. \textbf{26} (1990), no.~2, 221--333.
+
+\bibitem{Sai95}
+T.~Saito,
+\emph{The sign of the functional equation of the $L$-function of an orthogonal motive},
+Invent. Math. \textbf{120} (1995), no.~1, 119--142.
+
+\bibitem{Saw24}
+W.~Sawin,
+\emph{Square-root cancellation for sums of factorization functions over short intervals in function fields},
+Acta Math. \textbf{233} (2024), no.~1, 1--84.
+
+\bibitem{SS22}
+W.~Sawin and M.~Shusterman,
+\emph{On the Chowla and twin primes conjectures over $\mathbb{F}_q[T]$},
+Ann. of Math. (2) \textbf{196} (2022), no.~2, 457--506.
+
+\bibitem{Ser65}
+J.-P.~Serre,
+\emph{Zeta and $L$ functions},
+in \emph{Arithmetical Algebraic Geometry (Proc. Conf. Purdue Univ., 1963)}, Harper \& Row, New York, 1965, pp.~82--92.
+
+\bibitem{Zas62}
+H.~Zassenhaus,
+\emph{On the spinor norm},
+Arch. Math. \textbf{13} (1962), 434--451.
+
+\end{thebibliography}
+
+\end{document}

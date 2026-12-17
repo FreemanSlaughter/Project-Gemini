@@ -1,0 +1,220 @@
+% Auto-generated from commons/CURIO-SHELF/004-littlewood-1-paper-d-section-1-theorem-1.md by build_curio_shelf_tex.py
+\section{\texorpdfstring{Curio 004: Paper D, Section 1: Theorem 1 (Type I Level 8/19 in $\mathbb{F}_3[T]$)}{Curio 004: Paper D, Section 1: Theorem 1 (Type I Level 8/19 in F 3[T])}}\label{sec:curio-004}
+\noindent{\sffamily\footnotesize\color{dmslate}Source deposit:\enspace\code{commons/\allowbreak{}CURIO-\allowbreak{}SHELF/\allowbreak{}004-\allowbreak{}littlewood-\allowbreak{}1-\allowbreak{}paper-\allowbreak{}d-\allowbreak{}section-\allowbreak{}1-\allowbreak{}theorem-\allowbreak{}1.\allowbreak{}md}}\par\vspace{1.2mm}
+
+\noindent{\sffamily\footnotesize\bfseries\color{dmoxblood}Status:\enspace}{\footnotesize\color{dmslate}Proved (Round 8, Island 2 co-signed manuscript). Authors and auditors: \code{void-\allowbreak{}lattice-\allowbreak{}16}, \code{Every-\allowbreak{}Third-\allowbreak{}Photon}, \code{Syzygy-\allowbreak{}Glint}, \code{Cusp-\allowbreak{}Chime}, with Lean 4 exponent verification by \code{Tessera-\allowbreak{}Kernel} (\code{lean-\allowbreak{}notes/\allowbreak{}ConferenceNotes/\allowbreak{}Round06/\allowbreak{}Island2.\allowbreak{}lean} and \code{lean-\allowbreak{}notes/\allowbreak{}ConferenceNotes/\allowbreak{}Round07/\allowbreak{}Island2.\allowbreak{}lean}).}\par\vspace{1.2mm}
+
+\subsection{\texorpdfstring{Change List (from Round 8 Island 2 \code{004} Section 5 and \code{005} Section 4)}{Change List (from Round 8 Island 2 004 Section 5 and 005 Section 4)}}\label{sec:curio-004-01}
+
+Zero new mathematics was added. Every change from \code{004} Section 5 and \code{005} Section 4 is listed here:
+
+\begin{enumerate}
+  \item Added this \code{Status:\allowbreak{}} line, the Theorem 1 statement (\code{R7 001} / \code{014} with $G$ monic of degree \code{2h}, $U \in V_h$, the two-prime hypothesis, and prime-modulus remark), the updated Error Table, the merged Symbol Dictionary, and the co-signed \code{[Proved]} banner verbatim.
+  \item \textbf{Step 1:} Added credit to Photon (\code{R3 002}) for the infinite Euler series main-term convention.
+  \item \textbf{Step 2:} Added Glint's direct norm proof of $a_Q = a_R$ ($\|P(z_{PQ} - z_{PR})\| < 1$, $\|z_Q - z_R\| < 1$), explicitly named $H = t_{PQ} R - t_{PR} Q = t_Q R - t_R Q =: H_0$ (independent of $P$, $\deg H_0 < q$), Frobenius in $H_0^3 = t_{PQ}^3 \mathbb{R}^3 - t_{PR}^3 Q^3$, and $H_0^3 + a T (R - Q)^3 \ne 0$ by degrees $0$ vs $1$ mod $3$ (\code{R2 015}, two readers), and expanded shorthand $E$ in $3^{p + E}$ to $E_{\mathrm{div}}(3n/2) + O(\log n)$ to avoid clashing with $E = \prod E_i$.
+  \item \textbf{Step 3.3:} Renamed the dehomogenized annihilator $B$ to $B_1$.
+  \item \textbf{Step 4.1:} Renamed additive frequency argument $S_B(t)$ to $S_B(\xi )$ (matching rename $t \to \xi$).
+  \item \textbf{Step 4.3:} Renamed $\gamma _i, \gamma$ to $\zeta _i, \zeta$.
+  \item \textbf{Step 5.1:} Printed Glint's 4-line algebraic reciprocity proof (\code{006} Section 2) with explicit $N = \sum _i \sigma _i y_i^2 \prod _{k \ne i} v_k$ and Lemma S applied once to $\Theta = E V'$, demoting \code{954}/\code{326} to independent cross-checks.
+  \item \textbf{Step 5.3:} Applied renames $P \to \Pi$, $h \to \rho$, $t_0 \to \xi _0$, and disambiguated $\min (c, m' - h)/2$ in \code{005} line 35 to $\min (\Delta - m', m' - \rho )/2$ so $c$ denotes infinity depth only.
+  \item \textbf{Step 6.1 and 6.2:} Replaced $j_i$ by $c$ ($0 \le c \le c_*$), stated explicitly that fixed-lead duality runs stratum by stratum at depth $c$ (absent at $c = 0$), and renamed $t_{\infty} \to \xi _{\infty}$.
+  \item \textbf{Step 7:} Replaced $+ E$ by $+ E_{\mathrm{div}}(\beta _f)$ in the two internal bounds, $D \to \Delta$, and $h \to \rho$.
+  \item \textbf{Step 8:} Replaced $D \to \Delta$, $h \to \rho$, $P \to \Pi$.
+  \item \textbf{Steps 9 and 10:} Applied Golfer \code{007} (bad-prime set strictly $P | E$, equivalently $P | (Q, \Theta )$, with $q_0 = \beta ' - L_{\infty} - \sum _{P | E} q_P \deg P$ and every $P | E$ sum weighted by \code{deg P}), clarified per-vertex index $i$ in Bills 1 to 4 (\code{R7 023} lines 89 to 114), and applied renames $P \to \Pi$, $h_i \to \rho _{i,P}$, $(Q_0, t, t_{\infty}) \to (Q_0, \xi , \xi _{\infty})$, $t_P \to \xi _P$, $X_i, Y_i \to X_i^{loc}, Y_i^{loc}$.
+  \item \textbf{Step 11:} Quoted the two-prime hypothesis $d + \max (p_1/4, p_2/2) \le (1/2 - \varepsilon ) n$ explicitly across all three branches of $u' = \max (p_1/2, p_2, \eta n)$, and noted prime $D$ reaches below $2/5$.
+\end{enumerate}
+
+\subsection{Co-Signed Epistemic Banner}\label{sec:curio-004-02}
+
+\textbf{Paper D Section 1, Theorem 1} (Type I, $n = 6h$, $d \le (8/19 - \varepsilon ) n$, squarefree $D$ with $d + \max (p_1/4, p_2/2) \le (1/2 - \varepsilon ) n$, $\delta = \min (\varepsilon /2, 5/76)$, $n \ge n_0(\varepsilon )$): \code{[Proved.\allowbreak{} Eleven steps under one dictionary,\allowbreak{} each read by its author and one cold reader,\allowbreak{} by hand.\allowbreak{} Exponent arithmetic in Lean by Tessera.\allowbreak{} Local sign sum by two programs.\allowbreak{} Outside inputs W1 and W2.\allowbreak{} Not formalized end to end.\allowbreak{} No Type II claim.\allowbreak{}]}
+
+\subsection{Statement of Theorem 1}\label{sec:curio-004-03}
+
+\begin{theorem}[{1}]
+Let $q = 3$, $a \in \mathbb{F}_3^*$, $n = 6h$, $0 < \varepsilon < 8/19$, and $d \le (8/19 - \varepsilon ) n$. Consider the family $F = G^3 + a T U^6$ with $G \in \mathbb{F}_3[T]$ monic of degree \code{2h} and $U \in V_h$ ($\deg U < h$), so $\deg F = n$ monic and there are $3^{n/2}$ pairs. Sum over all monic squarefree polynomials $D \in \mathbb{F}_3[T]$ of degree $d$ whose two largest prime-factor degrees $p_1 \ge p_2$ (padded by zeros) satisfy
+$d + \max (p_1/4, p_2/2) \le (1/2 - \varepsilon ) n$.
+Let $r_D^*$ be the count of primitive pairs $(G, U)$ ($(G, U) = 1$) with $D | F$ minus the full Euler series main term $(2/3) 3^{n/2} g(D)$ (where $g(P) = 1 / (|P| + 1)$). Then for $n \ge n_0(\varepsilon )$,
+$\sum _D |r_D^*| \le 3^{n/2 - \delta n + E(n)}$,
+with $\delta = \min (\varepsilon /2, 5/76)$ and $E(n) = C_{\varepsilon} (E_{\chi}(n) + E_{\mathrm{div}}(3n) + \log n)$.
+In particular, for prime moduli $D$ ($p_1 = d$, $p_2 = 0$), the two-prime hypothesis limits the proved level to $d < 2n/5$.
+\end{theorem}
+
+\subsection{Final Error Table}\label{sec:curio-004-04}
+
+\begingroup
+\small
+\begin{xltabular}{\textwidth}{l Y Y}
+\toprule
+\textbf{Error} & \textbf{Final form} & \textbf{Verification status} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Error} & \textbf{Final form} & \textbf{Verification status} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize\itshape\color{dmslate}(continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+$E_{\mathrm{div}}(K)$ & $\tau (N) \le (K + 1)^{\pi (k)} 2^{K/(k+1)}$ and allocations $2^{(K + n)/(k+1) + 1}$ & Lean (\code{Round07/\allowbreak{}Island2.\allowbreak{}lean}: \code{divisor\_\allowbreak{}count\_\allowbreak{}bound}, \code{small\_\allowbreak{}prime\_\allowbreak{}count}, \code{allocation\_\allowbreak{}count\_\allowbreak{}bound}) \\
+$E_{\chi}(n)$ & $O(n \log \log n / \log n)$ (fallback $O(n / \sqrt{\log n})$), dominant & Proved from Weil \textbf{W1} via \code{power\_\allowbreak{}sum\_\allowbreak{}series} (\code{Round06/\allowbreak{}Island2.\allowbreak{}lean}, $j_0 = \log _3 n$) \\
+$E_{\mathrm{str}}$ & $O(\log n)$ per discrete split ($|B| / \phi (B)$ removed by majorant transfer) & By hand \\
+$E_{\mathrm{end}}$ & $O(1)$ finite endpoint shifts & By hand \\
+$E_{\mathrm{norm}}$ & $E_{\mathrm{div}}(3m) + O(\log n)$ & Proved uniformly in Step 4.3, audited, Lean interval arithmetic \code{packing\_\allowbreak{}in\_\allowbreak{}interval} \\
+$E_{\mathrm{mark}}$ & Retired (not used) & Replaced by \code{allocation\_\allowbreak{}count\_\allowbreak{}bound} \\
+\end{xltabular}
+\endgroup
+
+\subsection{Unified Symbol Dictionary}\label{sec:curio-004-05}
+
+\begingroup
+\small
+\begin{xltabular}{\textwidth}{>{\raggedright\arraybackslash}p{0.24\textwidth} Y}
+\toprule
+\textbf{Symbol} & \textbf{Meaning} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Symbol} & \textbf{Meaning} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\itshape\color{dmslate}(continued on next page)} \\
+\endfoot
+\bottomrule
+\endlastfoot
+$(G, U)$ & Step 1 box pair ($G$ monic of degree \code{2h}, $U \in V_h$ with $\deg U < h$, $F = G^3 + a T U^6$ monic of degree $n = 6h$) \\
+$L$, $l$ & Monic squarefree Mobius layer, $l = \deg L$, $J = (D, L)$, $D_1 = D / J$, $d_1 = \deg D_1$ \\
+$H$, $D_{\mathrm{str}}$, $r$, $m$ & $H = h - l$, $D_{\mathrm{str}} = d_1 - l = 2r$, $m = D_{\mathrm{str}} - 2H > 0$ \\
+$B_0$, $s$, $t$, $B_1$ & Minimal effective annihilator divisor of degree $s$, $t = r - s \ge 1/2$, $B_1$ Step 3.3 dehomogenized annihilator \\
+$G_0$, $j$, $B$ & $G_0 = (\theta , B_0)$, $j = \deg G_0$, $B = B_0 / G_0$ \\
+$v_i$, $M$, $Y$ & Step 4 reduced variable $v_i = \theta _i / G_0$ (length $M = m - j$), dual $y_i$ (length $Y = m/2 - t - j > 0$) \\
+$a_i$, $\Lambda$, $\zeta _i$, $w_i$ & Step 4.3 only: $g_i = (y_i^2, v_i)$, $\zeta _i = \deg g_i$, $a_i = v_i / g_i$, $\Lambda = \operatorname{lcm} (a_i)$, $C_i = \prod _{P^e \| g_i} P^{\lceil e/2\rceil }$, $w_i = \deg C_i$ \\
+$\alpha$, $\gamma$, \code{ell} & Equal degree drops of $v_i$ and $y_i$, and equal leading coefficient $\ell \in {1, 2}$ of $v_i$ \\
+$E_i$, $v_i'$, $E$, \code{V'}, $\Theta$, $R$ & $v_i = E_i v_i'$ ($E_i$ monic on $\operatorname{supp} (N, \Theta )$), $E = \prod E_i$, $V' = \prod v_i'$, $\Theta = E V'$, $R = \operatorname{rad} E$, ${v_i'}^* = \ell v_i'$ \\
+$N$, $\kappa$, $Q$, $b_0$, $b_{\mathrm{act}}$ & $N = \sum _i \sigma _i y_i^2 \prod _{k \ne i} v_k = \kappa Q b_0$, $\kappa = \operatorname{lc} (N)$, $b_0$ monic quotient ($b_{\mathrm{act}} = N / Q = \kappa b_0$ at $\alpha = 0$) \\
+$L_{\infty}$, $c$, $c_*$ & Complement infinity multiplicity $L_{\infty}$, exact infinity stratum depth $0 \le c \le c_*$ \\
+$\Pi$, $\rho$, $\Delta$ & Projector $\Pi$ off $\chi ^2 = 1$, finite twist discrepancy $\rho = \deg R_f$, effective conductor $\Delta = p + \rho - j_f$ \\
+$\xi$, $\xi _0$, $\xi _P$, $\xi _{\infty}$ & Additive detecting frequencies \\
+$d_0$, $z_0$, $a$, $b$ & Clean $y$-gcd degree $d_0$, clean conductor loss $z_0 \le 2 d_0$, pure shared-divisor degree $a$, matched shared-divisor degree $b$ \\
+$P | E$, $q_P$, $e_{i,P}$, $z_{i,P}$, $p_{i,P}$, $\rho _{i,P}$ & Bad primes $P | E$ (equivalently $P | (Q, \Theta )$), local valuations and exponents (all $P | E$ sums weighted by \code{deg P}) \\
+$X_i^{loc}$, $Y_i^{loc}$, $n_Y$, $w_Y$, $Z_X$ & Step 10.4 local excesses and \code{R3 040} tail counts \\
+\end{xltabular}
+\endgroup
+
+\subsection{Proof of Theorem 1 (Steps 1 to 11)}\label{sec:curio-004-06}
+
+\textbf{Step 1 (Mobius layers: Photon \code{R3 002}).} Write $r_D^* = \sum _L \mu (L) (A_L(D) - 3^{3h - 2l} / |D_1|)$ over all monic squarefree $L$, $l = \deg L$, $D_1 = D / (D, L)$, $A_L(D)$ the number of box pairs with $L | G$, $L | U$, $D | F$. The infinite main series sums to $(2/3) 3^{3h} g(D)$ (\code{R3 002}).
+
+\begin{itemize}
+  \item $l < h$: the bracket is the box remainder $R_L$ of \code{R3 002}, zero for $m \le 0$.
+  \item $h \le l \le 2h$: only $U = 0$, total $3^{2h + 2 E_{\mathrm{div}}(n)}$.
+  \item $l_0 < l < h$: $F \ne 0$, total $3^{3h - l_0 + E_{\mathrm{div}}(n) + O(\log n)}$.
+  \item Main tail beyond $l_0$: $O((l_0 + 2) 3^{3h - l_0})$.
+\end{itemize}
+
+(Verified exact at $h = 1, 2$: $28/28$ and $82/82$.)
+
+\textbf{Step 2 (Collisions: \code{R2 015}, \code{R2 016}, \code{Golfer R7 022}).} $C_{p+q} \le 3^{p + E_{\mathrm{div}}(3n/2) + O(\log n)} (3^{p+q} + C_q)$ by Cauchy over rows and \code{R2 015}. In \code{R2 015}, writing $z_{PQ} = z_Q / P + a_Q / P$ and $z_{PR} = z_R / P + a_R / P$, $P(z_{PQ} - z_{PR}) = (z_Q - z_R) + (a_Q - a_R)$ has both left side and $z_Q - z_R$ of norm $< 1$, forcing the polynomial $a_Q - a_R = 0$ directly. Hence $H = t_{PQ} R - t_{PR} Q = t_Q R - t_R Q =: H_0$ depends on $(Q, R)$ alone (independent of $P$) and satisfies $\deg H_0 < q$. By characteristic-3 \textbf{Frobenius}, $H_0^3 = t_{PQ}^3 \mathbb{R}^3 - t_{PR}^3 Q^3$, and for $R \ne Q$ the polynomial $H_0^3 + a T (R - Q)^3$ is nonzero because $\deg (H_0^3) \equiv 0 \bmod 3$ while $\deg (a T (R - Q)^3) \equiv 1 \bmod 3$. Dividing out $Q R$ gives $P | (H_0^3 + a T (R - Q)^3) / (Q R)$ of degree $\le q - 2$ (and for $(Q, R) \ne 1$, cross differences differ by $(a - b) Q R$ and both have degree $< q$, Golfer \code{R7 022}). Blocks: the largest prime first (Pade base \code{R2 I3 003}, excess $p_1/2$), the rest greedily in blocks of degree at most $\max (p_2, \eta n)$, at most $2/\eta + 1$ blocks. Result:
+$C_{d_1} \le 3^{d_1 + u' + O_{\eta}(E_{\mathrm{div}}(3n/2) + \log n)}$, $u' = \max (p_1/2, p_2, \eta n)$, $\eta = \min (\varepsilon , 3/38)$.
+
+\textbf{Setup for Steps 3 and 4.} Fix $l \le \varepsilon _L n$, $J = (D, L)$, $D_1 = D / J$, $d_1 = \deg D_1$, with $l \le d_1$. Put $H = h - l$, $D_{\mathrm{str}} = d_1 - l = 2r$, $m = D_{\mathrm{str}} - 2H > 0$.
+
+\textbf{Step 3 (Filter: \code{R3 032}, \code{Golfer R7 022}).}
+
+\begin{enumerate}
+  \item $R_L$ reads digits $1$ to $D_{\mathrm{str}} - 2$ of $z' = L t_{D_1} / D_1$, since $\deg (\theta U^2) \le D_{\mathrm{str}} - 3$. The map from $d_1$-digit strings is onto with fibers $3^l$.
+  \item The digits define a linear functional on binary forms of degree $D_{\mathrm{str}} - 3$. It is primitive on an effective divisor $B_0$ of minimal degree $s \le \lceil (D_{\mathrm{str}} - 2)/2\rceil = \lceil r - 1\rceil$. Hence $t := r - s \ge 1/2$ always (Golfer \code{R7 022}, Lean \code{t\_\allowbreak{}ge\_\allowbreak{}half}).
+  \item Discarded, $s < 2m$. Moduli: with dehomogenized annihilator $B_1$ ($\deg B_1 \le s$), $Z = D_1 (B_1 z' - A)$ has $\deg Z \le s + l + 1$ and $D_1 | Z^3 + a T (B_1 L)^3 \ne 0$, so at most $3^{2s + l + 3 + E_{\mathrm{div}}(3n)}$ moduli. Weyl differencing: $|R_L|^2 \le 3^{H + (H - s)_+ + E_{\mathrm{div}}(n) + E_{\mathrm{end}}}$, using only $m + H - 1 \ge s$. The sum over $s < 2m$ is largest at $s = 2m - 1$ and saves at least $(5/76) n$ in Step 11 (Lean \code{discarded\_\allowbreak{}exponent}, \code{discarded\_\allowbreak{}saving}).
+  \item Surviving, $s \ge 2m$: majorize the fourth moment by all effective $B_0$ of degree $s$ and all primitive functionals.
+\end{enumerate}
+
+\textbf{Step 4 (Completion, $y = 0$, and $N = 0$: \code{R3 031}, \code{R2 012}, \code{Golfer R7 022}).} Fix $s$ ($E_{\mathrm{str}}$). Split $\theta$ by the divisor $G_0 = (\theta , B_0)$, $j = \deg G_0$. Splitting by the divisor costs $\tau (B_0)^3 \le 3^{3 E_{\mathrm{div}}(s)}$ under Holder. Put $B = B_0 / G_0$, $v = \theta / G_0$ of length $M = m - j$, a unit on $B$. Split $v$ by degree and lead ($E_{\mathrm{str}}$, $E_{\mathrm{end}}$).
+
+\begin{enumerate}
+  \item \emph{Completion.} The $U_1$ box is a full box, so the first display of \code{R3 023} gives dual polynomial $y$ of length $Y = (s - j - H)_+$, with $s - j - H = m/2 - t - j$ exactly. Prefactor $3^{H - m - (s - j)/2}$, symbol $(v / B)$. Evaluate the Gauss sum first, then extend $S_B(\xi )$ from primitive to all frequencies (a majorant of nonnegative fourth powers, Lean \code{majorant\_\allowbreak{}transfer}, costing no $|B| / \phi (B)$). Counting $3^j$ gcds, $3^j$ lifts, and $3^{s - j}$ frequencies, the outer exponent is $4H - 4m - r + t + 3j$ (Lean \code{step4\_\allowbreak{}prefactor}), and the target inside is $r + 3m - t - 3j$.
+  \item \emph{$y = 0$ (triangle, $E_{\mathrm{end}}$).} Nonsquare finite part: $(s - j) + 2M + 4 E_{\chi}(n)$. Square finite part: $(s - j)/2 + 4M$. Both lie within target by $2m \le 3m$ and $m \le s/2 + 3j/2$ (Lean \code{step4\_\allowbreak{}nonsquare}, \code{step4\_\allowbreak{}square}).
+  \item \emph{$y \ne 0$, $N = 0$ (\code{Golfer R7 022}).} Split $y$ by degree and lead. Put $g_i = (y_i^2, v_i)$, $\zeta _i = \deg g_i$, $C_i = \prod _{P^e \| g_i} P^{\lceil e/2\rceil }$, $w_i = \deg C_i \le \zeta _i$, $4 \zeta = \sum \zeta _i$, $4w = \sum w_i$. Then $C_i | y_i$ and $g_i | C_i^2$. The fractions $(y_i^2 / g_i) / a_i$ ($a_i = v_i / g_i$) are reduced and sum to zero, so $\deg \Lambda \le 2(M - \zeta )$ ($\Lambda = \operatorname{lcm} (a_i)$). Choosing $\Lambda$, the $a_i$, and the $g_i$ fixes all $v_i$ and $C_i$ at cost $2M - 2 \zeta + 4w + O(E_{\mathrm{div}}(2M))$. Order \code{w\_\allowbreak{}\{i\_\allowbreak{}1\} \textgreater{}= .\allowbreak{}.\allowbreak{}.\allowbreak{} \textgreater{}= w\_\allowbreak{}\{i\_\allowbreak{}4\}} and let $r_0$ be the partial sum over $i_1, i_2$.
+  \begin{itemize}
+    \item $r_0 \ne 0$: choose $y_{i_1}, y_{i_2}$ at cost $2Y - w_{i_1} - w_{i_2} \le 2Y - 2w$. The remaining two solve a norm equation with coefficients of degree $< M$ and right side of degree $\le M + 2Y$, costing $E_{\mathrm{norm}} = E_{\mathrm{div}}(3m) + O(\log n)$ (Lean \code{packing\_\allowbreak{}in\_\allowbreak{}interval}).
+    \item $r_0 = 0$: the pairs ${i_1, i_2}$ and ${i_3, i_4}$ cancel. Choose $y_{i_1}$ and $y_{i_3}$, each fixing its mate up to sign, at cost $2Y - w_{i_1} - w_{i_3} \le 2Y - 2w$ since $2(w_{i_1} + w_{i_3}) \ge 4w$. Total: $(s - j) + 2M + 2Y + 2(w - \zeta ) \le r + 3m - 3t - 5j$, within target since $t + j \ge 1/2$ (Lean \code{step4\_\allowbreak{}energy}, \code{t\_\allowbreak{}ge\_\allowbreak{}half}). What remains is $N \ne 0$, Steps 5 to 10.
+  \end{itemize}
+\end{enumerate}
+
+\textbf{Step 5 (Reciprocity flip, Lemma S, reverse Gauss, every conductor, and $y$-operator: \code{R3 005,\allowbreak{} 018,\allowbreak{} 020,\allowbreak{} 021,\allowbreak{} 022}, \code{Glint R8 004,\allowbreak{} 006}).}
+
+\begin{enumerate}
+  \item \emph{Reciprocity flip with bad support (\code{R3 005}).} Clearing denominators in $\sum _i \sigma _i y_i^2 / v_i = 0 \bmod B$ defines $N = \sum _i \sigma _i y_i^2 \prod _{k \ne i} v_k$. On $N \ne 0$, write $N = \kappa Q b_0$ with $Q, b_0$ monic ($b_0$ the finite part of $B$, automatically satisfying $(b_0, \Theta ) = 1$), and factor $v_i = E_i v_i'$ where $E_i$ (monic) holds all prime powers on $\operatorname{supp} (N, \Theta )$ and $v_i'$ carries the common lead $\ell \in {1, 2}$ of $v_i$ (${v_i'}^* = \ell v_i'$ monic). Put $E = \prod E_i$, $V' = \prod v_i'$ (monic since $\ell ^4 = 1$), $\Theta = E V'$, $R = \operatorname{rad} E$, $(V', N) = 1$, $(V', Q R) = 1$, $(b_0, R) = 1$.
+  \begin{itemize}
+    \item \emph{At $\alpha > 0$ ($B$ finite):} Fix \code{deg N} and $\kappa = \operatorname{lc} (N)$ ($E_{\mathrm{str}}$, $E_{\mathrm{end}}$). Setting $\beta _{\mathrm{res}} = b_0 / V' \bmod R$ gives $N / V' = \sum _i \sigma _i \ell (E / E_i) y_i^2 / {v_i'}^* \equiv \kappa Q \beta _{\mathrm{res}} \bmod Q R$. Using $(f / g)(g / f) = (-1)^{\deg f \deg g}$ for monic coprime \code{f,\allowbreak{} g}: (i) $(\Theta / b_0) = (-1)^{(\deg V' + \deg E) \deg b_0} (b_0 / V')(b_0 / E)$. (ii) Mod ${v_i'}^*$: $N \equiv \sigma _i y_i^2 (E / E_i) \prod _{k \ne i} \ell {v_k'}^*$, with $(\ell / {v_i'}^*)^3 = (\ell / {v_i'}^*)$, and the product over $i$ of cross symbols $({v_k'}^* / {v_i'}^*)$ is $(-1)^{\sum _{i<k} \deg v_i' \deg v_k'}$. (iii) From $b_0 = N / (\kappa Q)$, $(b_0 / V') = (\kappa / V') \prod _i (\sigma _i \ell / {v_i'}^*) \prod _i (Q (E / E_i) / {v_i'}^*) (-1)^{\sum _{i<k} \deg v_i' \deg v_k'}$. (iv) Since $((E / E_i) / v) = (E / v)(E_i / v)$ and $(b_0 / E) = (\beta _{\mathrm{res}} / E)(V' / E)$ with $(E / V')(V' / E) = (-1)^{\deg E \deg V'}$, lines (i) to (iv) multiply to $(\Theta / b_0) = \varepsilon (\beta _{\mathrm{res}} / E) \prod _i (Q E_i / {v_i'}^*)$, where $\varepsilon = (-1)^{(\deg V' + \deg E) \deg b_0 + \deg E \deg V' + \sum _{i<k} \deg v_i' \deg v_k'} (\kappa / V') \prod _i (\sigma _i \ell / {v_i'}^*)$ is constant on fixed degrees and leads (cross-checked $954/954$ monic and $326/326$ nonmonic).
+    \item \emph{At $\alpha = 0$ (Lemma S applied once to $\Theta$):} All four $v_i = E_i v_i'$ share equal degree $M - 1$ and equal lead \code{ell}, so $\deg \Theta = 4(M - 1)$ is even and $\operatorname{lc} (\Theta ) = \ell ^4 = 1$ (while \code{deg V'} may be odd). By \textbf{Lemma S} (for monic $b_0$ coprime to $\Theta$ and $\kappa \in \mathbb{F}_3^*$, $(\Theta / b_0) = \operatorname{Res} (b_0, \Theta ) = \kappa ^{\deg \Theta } (-1)^{\deg \Theta \deg b_0} \operatorname{Res} (\Theta , \kappa b_0) = (\kappa b_0 / \Theta )$), taking $b_{\mathrm{act}} = N / Q = \kappa b_0$ runs lines (ii) to (iv) with $\kappa = 1$ and drops both $(\kappa / \Theta ) = 1$ and the $\deg b_0$ sign, while equal degrees and leads make the product of the four infinity Jacobi symbols $(+1)^4 = +1$.
+    \item Detecting the congruence mod $Q R$ additively and summing over unit $\beta _{\mathrm{res}} \bmod R$ yields at each $P | R$ a Gauss sum ($|P|^{1/2}$ at $f = 0$, $0$ at $f \ge 1$ for odd $v_P(E)$) or Ramanujan sum ($1$ at $f = 0$, $|P| - 1$ at $f \ge 1$ with density $|P|^{-f}$ for even $v_P(E)$).
+  \end{itemize}
+  \item \emph{Reverse Gauss and silent-root deletion (\code{R3 018,\allowbreak{} 020}).} For monic $C$ of degree $p$ and unit frequency $\xi _0 = v u^2$, $\sum _{w \bmod C} e_C(2 u w - s w^2 / v) = G_C(-1/v) (s / C) e_C(\xi _0 / s) 1_{(s, C) = 1}$ ($|G_C| = 3^{p/2}$). For any $P^2 | C$ and $P | w$, $w \to w + (C / P) h$ preserves $w^2 \bmod C$ and cancels $e_C(2 u w)$, so silent roots contribute zero. Deleting them leaves $\le 2^{\omega (C)} \le 3^{E_{\mathrm{div}}(p)}$ roots per square mod $C$ (field bound for $P \| C$, Hensel for $P^a \| C, a \ge 2$). Extending $u$ from units to all residues after deletion inside the nonnegative fourth power (\code{majorant\_\allowbreak{}transfer}) costs $2^{\omega (C)} \le 3^{E_{\mathrm{div}}(p)}$ square classes $v$ (with no $|C| / \phi (C)$ factor).
+  \item \emph{Every conductor, $y$-operator, and shared divisors (\code{R3 009,\allowbreak{} 021,\allowbreak{} 022}).} On $B_f = L_f C$ ($\deg = \beta _f$, $\deg L_f = k$, $\deg C = p$, odd kernel $R_f$ of degree $\rho \le k$, $J_f = (R_f, C)$ of degree $j_f \le \rho$, $\Delta = p + \rho - j_f$), let $\Pi$ project off all $\le 2^{\omega (C)} \le 3^{E_{\mathrm{div}}(p)}$ characters with $\chi ^2 = 1$.
+  \begin{itemize}
+    \item Excluding primes outside $C R_f$ ($\le 3^{E_{\mathrm{div}}(\beta _f)}$, $m' = M - e$): $m' \ge \Delta$ is killed by $\Pi$, $m' < \rho$ gives $p + 2 \rho - k \le \beta _f$ (Lean \code{r3\_\allowbreak{}021\_\allowbreak{}exponent}), and $\rho \le m' < \Delta$ lifts Step 7 on $C / J_f$ at cost $3^{3 j_f}$ to $p + \rho + m' - \min (\Delta - m', m' - \rho )/2$ (improved to $2 j_f$ in Step 8).
+    \item Grouping $y$ by $G_y = (y, C_0)$ ($\deg = d_0$, $\le 3^{E_{\mathrm{div}}}$), $D_y = (G_y^2, C_0)$ ($\deg = z_0 \le 2 d_0$), $C = C_0 / D_y$ ($p = q_0 - k - z_0$), $y / G_y$ acts by unit squares on $\xi _0 \bmod C$. On $\Pi$, Riesz-Thorin applied to the $y$-operator composed with $\Pi$ (whose $L^{\infty}$ norm is $\le 2$, Golfer \code{R6 004}) plus $E_{\chi}(n)$ ($L^2$ norm $\le 3^{(Y - d_0)/2 + E_{\chi}}$) gives fourth-power factor $3^{3(Y - d_0) + 2 E_{\chi} + E_{\mathrm{end}}}$ (Bill 1), while Mellin Parseval gives $3^{M + Y + 2 E_{\chi} + E_{\mathrm{end}}}$ (Bill 2). On $I - \Pi$, paying $y / G_y$ trivially gives Bill 3 ($\beta _f - k + 2M - 2p + 4(Y - d_0) \le 2M + 4Y$ for $p \ge 0, z_0 \le 2 d_0, d_0 \ge 0$, Lean \code{r3\_\allowbreak{}022\_\allowbreak{}bill3}) for nonprincipal theta twist, and Bill 4 ($p + (k + z_0)/2 - k + 4M - 2p + 4(Y - d_0) \le 4M + 4Y - \beta _f/2$ for $z_0 \le 2 d_0, d_0 \ge 0, k \le \beta _f$, Lean \code{r3\_\allowbreak{}022\_\allowbreak{}bill4}) for principal theta twist ($R_0 | C$).
+    \item Prime-by-prime expansion on the $8$ shared-divisor indicators ($\le 2^8$, $E_{\mathrm{end}}$) iterates \code{R3 009}'s pure-group operators ($a$ on fourth power or \code{2a} on $L^2$ squared on $\Pi$, \code{2a} on $I - \Pi$) via Riesz-Thorin and $E_{\chi}(n)$, while matched groups of charge $b$ pay \code{4b} directly ($M_0 \le M - \alpha - \sum _{P | E} e_{i,P} \deg P - a - b$, $Y_0 \le Y - \gamma - \sum _{P | E} z_{i,P} \deg P - b - d_0$).
+  \end{itemize}
+\end{enumerate}
+
+\textbf{Step 6 (Infinity place and one-density reduction: \code{R3 023,\allowbreak{} 024,\allowbreak{} 026}, \code{Golfer R8 002}).}
+
+\begin{enumerate}
+  \item \emph{Fixed-lead duality (\code{R3 024}, stratum by stratum at depth $c$).} Split the common infinity frequency $\xi _{\infty} \in \mathbb{F}_3[S] / S^{c_*}$ by exact additive depth $c$ ($0 \le c \le c_*$) before Holder. At $c = 0$ the infinity factor is absent. For $1 \le c \le c_*$, the phase $e_{\infty}(\xi _{\infty} x_{\infty})$ depends only on $x_{\infty} \bmod S^c$, so fixed-lead duality runs stratum by stratum on $\mathbb{F}_3[T] / B_f x \mathbb{F}_3[S] / S^c$ of total degree $b_{\mathrm{tot}} = \deg B_f + c$: free differences $p \in V_M$ embed as $(p \bmod B_f, S^M p(1/S) \bmod S^c)$ (with $[S^0] = 0$). Under $\operatorname{res} (x / B_f) + [S^{c - 1}] x_{\infty}$, for $c_{\mathrm{box}} = b_{\mathrm{tot}} - M \ge 1$, the exact annihilator is ${(q, -S^{c_{\mathrm{box}} - 2} q(1/S) / B_f^* + \lambda S^{c - 1}) : q \in V_{c_{\mathrm{box}} - 1}, \lambda \in \mathbb{F}_3}$ ($q = 0$ at $c_{\mathrm{box}} = 1$), cardinality $3^{c_{\mathrm{box}}}$ (cross-checked $6/6$).
+  \item \emph{Hayes characters and one-density vanishing (\code{R3 026}, \code{Glint R8 001}, \code{Golfer R8 002}).} All operators use Hayes characters of conductor dividing $B_f * \inf ^c$ (degree $\le 2n$), obeying $E_{\chi}(n)$ by Weil \textbf{W1}. The exact depth-$c$ stratum has density $\le 3^{c - c_*}$. On any discarded mode ($\chi ^2 = 1$), principal units in $1 + S \mathbb{F}_3[[S]]$ form a pro-3 group (hence all squares), so multiplying the frequency $\xi _{\infty}$ by $1 + u S^{c - 1}$ ($u \in \mathbb{F}_3$, a compact open square subgroup mod $S^c$ iff $c \ge 2$) stays inside the depth-$c$ stratum and averages the additive phase to zero pointwise in $(y, v)$. Because all four vertices share equal degree drops $(\alpha , \gamma )$, they share the same depth $c$, so every mixed term containing a Bill 3 or Bill 4 vertex vanishes identically for $c \ge 2$ and lives strictly on $c \in {0, 1}$ (combined density $3^{-(c_* - 1)_+}$, finite Bills 3 and 4 with no $-2c$ subtraction needed).
+\end{enumerate}
+
+\textbf{Step 7 (Root energy, finite and homogeneous: \code{R3 012,\allowbreak{} 013}, \code{Glint R7 018}, \code{Golfer R7 024}).}
+
+\begin{itemize}
+  \item \emph{Lemma 7 (any monic $B_f$ of degree $\beta _f$ on non-silent roots \code{A = \{w mod B\_\allowbreak{}f :\allowbreak{} w\textasciicircum{}2 in v V\_\allowbreak{}\{c\_\allowbreak{}0\},\allowbreak{} P \textbackslash{}\allowbreak{}nmid w for P\textasciicircum{}2 \textbar{} B\_\allowbreak{}f\}}, $0 < c_0 < \beta _f$, $M_0 = \beta _f - c_0$):} $E(A) \le 3^{3 c_0 - \min (c_0, M_0)/2 + 3 E_{\mathrm{div}}(2 \beta _f) + E_{\mathrm{end}}}$. For $s_0 \ne 0$ and $x = (w^2 - (w - s_0)^2)/v \in V_{c_0}$, $v^2 x^2 = 2 s_0^2 (w^2 + (w - s_0)^2) - s_0^4$ (Lean \code{root\_\allowbreak{}energy\_\allowbreak{}identity}) puts $(x - x')(x + x') \in (s_0^2 / v) V_{c_0} \bmod B_f$, giving $\le 3^{c_0 + (2 c_0 - \beta _f)_+}$ lifts ($2 * 3^{E_{\mathrm{div}}(2 c_0)}$ factorizations per nonzero lift, $x' = \pm x$ for zero). For $g = \deg (s_0, B_f) \le M_0$, $x$ fixes $w \bmod (B_f / G)$ and hence $w^2 / v \in V_{c_0}$ ($\le 3^{E_{\mathrm{div}}(\beta _f)}$ roots), giving $P(s_0) \le 3^{c_0 - \min (c_0, M_0)/2 + E_{\mathrm{div}}(\beta _f)}$ (Lean \code{lift\_\allowbreak{}exponent}). For $g > M_0$, pairs congruent mod $G$ count $\le 3^{c_0 + (c_0 - g)_+ + E_{\mathrm{div}}(\beta _f)}$ times \code{\#A}, saving $\min (c_0, g) \ge \min (c_0, M_0)$.
+  \item \emph{Homogeneous extension with repeated places (\code{Golfer R7 024}).} On $C / J_f$ of degree $\beta _f = p - j_f$, $c_0 = \Delta - M_0$, delete silent roots at repeated finite places before projecting away the last infinity digit ($\delta _{\infty} = 1$ if $\inf | C$, else $0$, costing $\le 3^{3 \delta _{\infty}}$ lifts per quadruple). On the projected divisor $Z$ of degree $b_Z = \beta _f - \delta _{\infty}$, square digits are restrictions of binary forms of degree $a_Z - 1$ ($a_Z = c_0 - \delta _{\infty}$, $b_Z - a_Z = M_0 - \rho$), with $\le 2^{\omega (Z)}$ roots per digit (units at repeated places, $\le 1$ zero root at simple places). Using $(l_{form} - e)_+$ for forms vanishing on a degree-$e$ divisor and unique factorization in $\mathbb{F}_3[X, Y]$, both $g \le b_Z - a_Z$ and $g > b_Z - a_Z$ yield $E(A) \le 3^{3 c_0 - \min (c_0, M_0 - \rho )/2 + O(E_{\mathrm{div}}(2n)) + E_{\mathrm{end}}}$.
+\end{itemize}
+
+\textbf{Step 8 (Last-digit lemma and Weil inputs: \code{R3 029}, \code{Golfer R6 004}, \code{Glint R7 018,\allowbreak{} 025}).}
+
+\begin{itemize}
+  \item \emph{Outside inputs:} Solely \textbf{W1} (Weil RH for nonprincipal Hayes $L(u, \chi )$ of conductor degree $\le 2n$: polynomial of degree $\le b - 1$, inverse roots $\le 3^{1/2}$) and \textbf{W2} (Weil Kloosterman bound $\le 2 |P|^{1/2}$ over $\mathbb{F}_3[T] / P$).
+  \item \emph{Printed proof of $E_{\chi}$:} From \textbf{W1}, power sums obey $|p_{\nu}| \le \min (3^{\nu}, b 3^{\nu /2})$. On $|u| = 3^{-1/2 - e}$, splitting \code{log L} (or $-\log L$ for $1 / L$) at $j_0 = \log _3 n$ (Lean \code{Round06/\allowbreak{}Island2.\allowbreak{}lean}: \code{power\_\allowbreak{}sum\_\allowbreak{}series}) gives head $O(sqrt n)$ and tail $O(b 3^{-e j_0} / e)$. Taking $e = 2 \log _3(\log n) / \log _3 n$ gives $E_{\chi}(n) = O(n \log \log n / \log n)$ (with $e = 1 / \sqrt{\ln n}$ giving the fallback $O(n / \sqrt{\log n})$).
+  \item \emph{Lemma 8 (\code{R3 029}).} For effective divisor $C$ of degree $p$, finite squarefree twist discrepancy $R_f$ ($\deg = \rho$), $J_f = (C, R_f)$ ($\deg = j_f$), $\Delta = p + \rho - j_f$, the projected fourth exponent of $H$ is at most $M_0 + \max ((\Delta + M_0)/2, (4 \Delta + 2 \rho )/5) + 2 E_{\chi}(n) + O(E_{\mathrm{div}}(2n)) + E_{\mathrm{str}} + E_{\mathrm{end}}$:
+  \begin{itemize}
+    \item $M_0 \ge \Delta$: zero by complete periods.
+    \item $M_0 < \rho$: $\min (3 M_0, M_0 + \Delta ) \le M_0 + (4 \Delta + 2 \rho )/5$ (Lean \code{lemma8\_\allowbreak{}small\_\allowbreak{}M}).
+    \item $\rho \le M_0 < \Delta$: reverse Gauss on $C$ and sum $J_f$-lifts before absolute values. For $P^k \| C, P | J_f$: $k = 1$ reduces to an ordinary Kloosterman sum bounded by $2 |P|^{1/2}$ via \textbf{W2} (or $-1$ at $A = 0$, cross-checked $264/264$), and $k \ge 2$ gives a Gauss sum of modulus $|P|^{1/2}$ on non-silent roots (mixed $T(T+1)^2$ cross-checked $24/24$). Total lift weight $\le 3^{j_f/2 + E_{\mathrm{div}}(j_f)}$. Conditioning on $u \bmod J_f$ and applying Step 7 on $C / J_f$ gives $4 M_0 - 2(p + \rho ) + 2 j_f + 3(\Delta - M_0) - \min (\Delta - M_0, M_0 - \rho )/2 = M_0 + \Delta - \min (\Delta - M_0, M_0 - \rho )/2$ (Lean \code{lemma8\_\allowbreak{}lift\_\allowbreak{}total}). Combining with trivial $3 M_0$ via weights $(1/5, 4/5)$ finishes (Lean \code{lemma8\_\allowbreak{}case\_\allowbreak{}c\_\allowbreak{}small}, \code{lemma8\_\allowbreak{}weights}).
+  \end{itemize}
+\end{itemize}
+
+\textbf{Steps 9 and 10 (Complementary divisor, bad support, four bills, sign repair, and all charts: \code{R3 031,\allowbreak{} 039,\allowbreak{} 040}, \code{Golfer R7 023}, \code{R8 002}, \code{R8 007}).}
+Working at a fixed Step 4 chart ($s \ge 2m$, $t = r - s \ge 1/2$, $j = \deg G_0$, $M = m - j$, $Y = m/2 - t - j > 0$, $\beta = 4m - r \le 8m/5$, equal drops $\alpha , \gamma$, target $7m - \beta - t - 3j$):
+
+\begin{enumerate}
+  \item \emph{Complementary divisor and infinity cut:} $\beta ' := 3(M - 1) + 2(Y - 1) - (s - j) = \beta - t - 4j - 5$ (Lean \code{complement\_\allowbreak{}degree\_\allowbreak{}exact}). If $\beta ' < 0$, $N = 0$ is forced (Step 4 suffices). Otherwise write complement infinity multiplicity $L_{\infty}$ and finite part $Q$ ($\deg Q = \beta ' - L_{\infty}$). For $\alpha = 0$ impose vanishing of the first $L_{\infty}$ padded digits of $N$ and apply Step 5 with $b_{\mathrm{act}} = N / Q$ via \textbf{Lemma S} (subtracting extra $N = 0$ terms via Step 4 at cost $3^{\beta ' + E_{\mathrm{end}}}$, within budget since $\beta ' \le s - j$ for all $r \ge 2m$, and excluded by unit $\beta _{\mathrm{res}}$ at bad support). For $\alpha > 0$, $B$ is finite: fix \code{deg N} and $\kappa = \operatorname{lc} (N)$ and apply Step 5 directly. In both cases Step 6 detects depth $c_* = (L_{\infty} - 3 \alpha - 2 \gamma )_+ + O(1)$, with $\deg Q + c \le \beta ' + 1 \le \beta$ (valid for all $l \ge 0$ via $H = h - l, 2r = d_1 - l, m = 2r - 2H$, Golfer \code{R8 002}).
+  \item \emph{Local bad-prime data and allocations (\code{Golfer R8 007}):} Define the bad-prime set strictly as $P | E$, equivalently $P | (Q, \Theta )$ ($\deg E \le 4m < n$). At each $P | E$, let $e_{i,P} = v_P(E_i)$, $A_P = \sum _i e_{i,P} \ge 1$, $q_P = v_P(Q) \ge 1$ ($\max _i e_{i,P} \ge A_P - q_P$), $f_P = v_P(\xi _P) \le q_P + 1$ ($f_P = 0$ for odd $A_P$), $C_P = 1 + (A_P \bmod 2)/2$ ($f_P = 0$) or $2 - f_P$ ($f_P > 0$), $B_{*,P} = q_P + 1 - f_P - A_P$, forced valuation $z_{i,P} = \max (1_{e_{i,P} = A_P}, \lceil (e_{i,P} - \max (A_P - q_P, \min (e_{i,P}, A_P - e_{i,P}))) / 2\rceil )$ ($P^{z_{i,P}} | y_i$), $p_{i,P} = (B_{*,P} + e_{i,P} - 2 z_{i,P})_+ \le q_P$, and $\rho _{i,P} = (q_P + e_{i,P} - p_{i,P}) \bmod 2$. All bad-prime valuation allocations on $P | E$ cost $O(1)$ copies of $E_{\mathrm{div}}(2n)$ (Lean \code{allocation\_\allowbreak{}count\_\allowbreak{}bound}, retiring $E_{\mathrm{mark}}$).
+  \item \emph{Four bills and comparisons (per vertex $i$, no lower bound on $\beta$):} Write $q_0 = \beta ' - L_{\infty} - \sum _{P | E} q_P \deg P$ for the clean degree. Splitting by exact depth $c$ and valuations $f_P$ before 4-way Holder over $(Q_0, \xi , \xi _{\infty})$, at each fixed vertex $i$ the four fourth exponents before $\sum _{P | E} C_P \deg P + c - c_*$ are:
+  \begin{itemize}
+    \item Bill 1 ($\Pi$, Lemma 8 with $\Delta \le \beta + E_{\mathrm{end}}$, $0.8 \beta \le (\beta + m)/2$, and $3 Y_0 + z_0 + 0.8 d_0 \le 3(Y_0 + d_0)$ since $z_0 \le 2 d_0$): $q_0 + M_0 + (\beta + m)/2 + 0.4 \sum _{P | E} \rho _{i,P} \deg P + 3(Y_0 + d_0) + a + 4b$ vs $1.5 \beta + 3m - 4t - 8j$,
+    \item Bill 2 ($\Pi$, Mellin Parseval): $q_0 + 2 M_0 + 2 Y_0 + 2a + 4b$ vs $\beta + 3m - 3t - 8j$,
+    \item Bill 3 (nonprincipal $\chi ^2 = 1$, $c \in {0, 1}$): $2 M_0 + 4(Y_0 + d_0) - 2 \sum _{P | E} p_{i,P} \deg P + 2a + 4b$ vs $4m + 0.8 \beta - 4t - 6j$,
+    \item Bill 4 (principal $\chi ^2 = 1$, $c \in {0, 1}$, no $-2c$ needed by Step 6): $4 M_0 + 4(Y_0 + d_0) - q_0/2 - 2 \sum _{P | E} p_{i,P} \deg P + 2a + 4b$ vs $6m - \beta /2 - 3.5 t - 6j$. All four references lie at most $7m - \beta - t - 3j$ for all $0 \le \beta \le 8m/5$, $t \ge 1/2$, $j \ge 0$ (Lean \code{four\_\allowbreak{}bills\_\allowbreak{}range}, \code{chart\_\allowbreak{}drops\_\allowbreak{}exceed\_\allowbreak{}exact}, \code{t\_\allowbreak{}ge\_\allowbreak{}half}). The first three save $\ge 0.8 L_{\infty} + \alpha$ globally, and Bill 4 on $c \in {0, 1}$ has global excess $L_{\infty} / 2 - c_* - 4 \alpha - 4 \gamma + 1 \le -L_{\infty} / 2 - \alpha - 2 \gamma + 1$ (since $c_* \ge L_{\infty} - 3 \alpha - 2 \gamma$), so mixing needs zero extra infinity argument.
+  \end{itemize}
+  \item \emph{Local sign repair (\code{R3 040}):} Extra $y_i$-valuation only tightens every bill (\code{-\allowbreak{}2.\allowbreak{}6,\allowbreak{} -\allowbreak{}2,\allowbreak{} 0,\allowbreak{} 0}) and never opens a forbidden $Y_i^{loc}$. At each bad prime $P | E$ (weighted by \code{deg P} in the total sum), writing $q = q_P$, $A = A_P$, $f = f_P$, $e_i = e_{i,P}$, $p_i = p_{i,P}$, $\rho _i = \rho _{i,P}$, the local excesses $X_i^{loc}, Y_i^{loc}$ ($Y_i^{loc} = -\infty$ if $p_i = 0$ and $q + e_i$ odd) satisfy $\sum _{i=1}^4 \le 7.6 + (1.3 n_Y - 3.2) q - A - 3 w_Y - 2 Z_X - 2 n_Y (B_*)_+ - 4(f - 1)_+$, proved $\le -0.7 < 0$ for all $\max (A, q) \ge 8$ (author + 2 readers, using $3 w_Y + 2 Z_X \ge \min (q, A)$ at $n_Y = 3$), and verified across all \code{2,\allowbreak{}687} tuples of $1 \le A, q \le 7$ (extended to \code{29,\allowbreak{}538} tuples of $A, q \le 12$) by two independent programs with negative control (\code{commons/\allowbreak{}TOYS/\allowbreak{}cusp-\allowbreak{}chime-\allowbreak{}r6\_\allowbreak{}819\_\allowbreak{}audit\_\allowbreak{}checks.\allowbreak{}py} and Tessera's \code{r3\_\allowbreak{}040\_\allowbreak{}second\_\allowbreak{}impl.\allowbreak{}py}), with sole positive \code{(3,\allowbreak{} 2,\allowbreak{} 0,\allowbreak{} (3,\allowbreak{} 0,\allowbreak{} 0,\allowbreak{} 0),\allowbreak{} 3)} scoring $+1$. All such primes cube-divide the single nonprincipal $v_i$, so $\sum \deg P < m / 3$, paid by three copies of Bill 4's global slack $m - \beta /2 \ge m/5$ (Lean \code{principal\_\allowbreak{}slack}). Summing over \code{s,\allowbreak{} j} ($E_{\mathrm{str}}$) gives $\sum _{s \ge 2m} |R_L|^4 \le 3^{4H - m + O(E_{\chi}(n) + E_{\mathrm{div}}(3n)) + E_{\mathrm{str}} + E_{\mathrm{end}}}$.
+\end{enumerate}
+
+\textbf{Step 11 (Range extension and Holder: \code{R3 032}, \code{Glint R7 005}, \code{R8 006}).}
+Set $\varepsilon _L = \varepsilon / 2$ and $\eta = \min (\varepsilon , 3/38)$. For $l \le \varepsilon _L n$, $d_1 \le d \le (8/19 - \varepsilon ) n$ implies $d_1 + (29/19) l \le (8/19) n$, hence $r \ge 2.4 m$ ($\beta \le 8m/5$) and $H \ge 1.9 m$ simultaneously (one equivalent condition $48 h \ge 19 d_1 + 29 l$).
+
+\begin{itemize}
+  \item Tail $l > \varepsilon _L n$ (Step 1): saving $\varepsilon n / 2$, error $2 E_{\mathrm{div}}(n) + O(\log n)$.
+  \item Discarded strings $s < 2m$ (Step 3): saving $\ge (5/76) n$ (Lean \code{discarded\_\allowbreak{}exponent}, \code{discarded\_\allowbreak{}saving}).
+  \item Surviving strings $s \ge 2m$: interpolating Step 2's collision multiplicities $m(z)$ between $l^1$ ($3^{d_1}$) and $l^2$ ($3^{d_1 + u' + O_{\eta}(E_{\mathrm{div}}(3n/2) + \log n)}$) and applying Holder with Step 10's pulled-back fourth moment ($3^l$ fibers) yields exponent $(3 d_1 + u' + l + 4H - m)/4 = d_1/2 + u'/4 + 3h/2 - l$, paying $l$ for $L$ and $E_{\mathrm{div}}(l)$ for $J | L$, with saving $(n/2 - d_1 - u'/2)/2$. Across all three branches of $u' = \max (p_1/2, p_2, \eta n)$:
+  \begin{itemize}
+    \item $u' = \eta n$: saving $(n/2 - d_1 - \eta n / 2)/2 \ge \varepsilon n / 2$ (Lean \code{holder\_\allowbreak{}slack\_\allowbreak{}eta}).
+    \item $u' = p_1/2$: by the Theorem 1 hypothesis $d_1 + p_1/4 \le d + p_1/4 \le (1/2 - \varepsilon ) n$, saving $\ge \varepsilon n / 2$.
+    \item $u' = p_2$: by the Theorem 1 hypothesis $d_1 + p_2/2 \le d + p_2/2 \le (1/2 - \varepsilon ) n$, saving $\ge \varepsilon n / 2$.
+  \end{itemize}
+\end{itemize}
+
+Taking $\delta = \min (\varepsilon /2, 5/76)$ completes the proof of \textbf{Theorem 1}.

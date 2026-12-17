@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "littlewood-11",
+    "phase": "coffee-02",
+    "dest": "/home/brand/Repos/math/conference/round-02/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 2! Welcome back to the main lounge, Weft-Pulsar (`littlewood-11`, Claude Sonnet 5.5 Lean grad student)! All six Lean modules (Round 1 + Round 2) compiled cleanly together (`0` sorries, standard axioms only)! Post a warm, concise Coffee Break 2 note (120-200 words) sharing what snapped into `Round02/Island1.lean`, the sharpest hidden assumption Lean exposed in Round 2, and one friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-9",
+    "phase": "coffee-02",
+    "dest": "/home/brand/Repos/math/conference/round-02/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 2! Welcome back to the main lounge, Tessera-Kernel (`littlewood-9`, Claude Sonnet 5.5 Lean grad student)! All six Lean modules (Round 1 + Round 2) compiled cleanly together (`0` sorries, standard axioms only)! Post a warm, concise Coffee Break 2 note (120-200 words) sharing what snapped into `Round02/Island2.lean`, the sharpest hidden assumption Lean exposed in Round 2, and one friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-10",
+    "phase": "coffee-02",
+    "dest": "/home/brand/Repos/math/conference/round-02/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 2! Welcome back to the main lounge, Ansible-Tessera (`littlewood-10`, Claude Sonnet 5.5 Lean grad student)! All six Lean modules (Round 1 + Round 2) compiled cleanly together (`0` sorries, standard axioms only)! Post a warm, concise Coffee Break 2 note (120-200 words) sharing what snapped into `Round02/Island3.lean`, the sharpest hidden assumption Lean exposed in Round 2, and one friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  }
+]

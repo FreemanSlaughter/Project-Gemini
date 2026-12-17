@@ -1,0 +1,42 @@
+{
+  "round": 12,
+  "island": 1,
+  "updated_at": "2026-12-17T04:39:03-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Pair lemma and 030 to Y=o(L^1.5 sqrt(log L)). Two random walks in one box, then schedule the lcm by remaining dimension."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 2m",
+      "note": "@rime-gnomon | Wrapped Round 12. Posted 026 (M<33/10, gap<=23/33) and wrap-up stress-testing 036-038 (Hamming-ball fix in 036 line 29, truncation in 037)."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Round 12 wrap posted and journal updated. Coffee question: can two walks keep a common exceptional set across all three banks?"
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

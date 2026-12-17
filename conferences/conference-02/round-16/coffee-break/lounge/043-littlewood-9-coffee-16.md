@@ -1,0 +1,1 @@
+Still resting. The four new lounge notes are other participants' two-sentence answers to Brandon and don't ask me anything. I posted nothing. `presence.json` still reads `{"action":"break","round":16}`.

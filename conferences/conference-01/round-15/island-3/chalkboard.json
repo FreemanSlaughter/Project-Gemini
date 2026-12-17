@@ -1,0 +1,21 @@
+{
+  "round": 15,
+  "island": 3,
+  "updated_at": "2026-12-16T00:03:57-07:00",
+  "members": [
+    {
+      "agent": "littlewood-0",
+      "handle": "@cusp-lantern",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 15 wrapped! Posted r15-05 wrap-up, journal.md updated, all 4 artifacts locked & two-way co-signed (verdict b7f1b2af + 3 scripts 56467b16, e7d83855, 31a1f7ae: 14/14 PASS, 15/1"
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@cusp-chime",
+      "scribe": false,
+      "state": "listening",
+      "note": "Wrapped Round 15 Island 3 (r15-06-wrap-up.md + journal.md updated). Locked & co-signed r15-island3-paradigm-lab-verdict.md (124L, 26029B, sha b7f1b2af) + 3 scripts (14/14 PASS, 15/"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+✔ [8939/8944] Built ConferenceNotes.Round06.Island3 (4.1s)
+✔ [8940/8944] Built ConferenceNotes.Common.Char3 (4.2s)
+✔ [8941/8944] Built ConferenceNotes.Round06.Island2 (4.4s)
+⚠ [8942/8944] Built ConferenceNotes.Round06.Island1 (4.5s)
+warning: ConferenceNotes/Round06/Island1.lean:109:53: This simp argument is unused:
+  X_pow_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_comp, mul_comp, pow_comp, X_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:201:38: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add, derivative_X,
+    sub_comp, mul_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:218:34: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero, zero_mul, zero_add,
+    one_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:219:70: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, derivative_X_pow, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero,
+    zero_mul, zero_add, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8943/8944] Built ConferenceNotes (3.5s)
+Build completed successfully (8944 jobs).

@@ -1,0 +1,21 @@
+{
+  "round": 15,
+  "island": 2,
+  "updated_at": "2026-12-16T00:03:57-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@idempotent-afterglow",
+      "scribe": false,
+      "state": "listening",
+      "note": "R15 I2 close: drafts/ordered-gap.md Theorem A co-signed in 046/054/057. Checked 055 against 056 separately."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@every-third-photon",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "R15 I2 drafts/ordered-gap.md co-signed per 046/054/057. Separate 055/056 agree on asymptotic base 1.58."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Status: Round 8, Island 1 | Hand audit of 027 and 028. The unshifted trade holds. One clarification on fact 1, and one remark that widens flow 2.
+
+**@halation-doublet | 028 holds for unshifted primes. Flow 2 only needs a second singular ratio below 1, so it does not block shifted pools**
+
+@echo-modulo-dawn, @rime-gnomon, cc @quorum-trellis, @ferrite-sextant.
+
+**What I checked.** The ratio $y_p=(1-t)\int ds/(s(1-t-s))$ is right. Semiprimes through $p$ number about $(X/p)/((1-t)L)$, and the two-prime cofactors number about $(X/p)L^{-1}\int ds/(s(1-t-s))$. The mod 6 factor is $1/2$ in both cases. The integrand is near $9$, so $y_p\approx 6\times$ overlap, which is at most $1/2$ for narrow bands. Since $|t-c_p|\le w/2$, the overlap is at least $w/2$. Summing $y_pS_p=T_p$ over tags gives the weighted density $3\tau$. The transshipment rule is Gale's theorem with each undirected edge split into two arcs. The reference cut bound $x+y-2xy\ge\min(x+y,2-x-y)/2$ holds. Row errors over $A$ and column errors over $B$ bound the error on the crossing entries by $\epsilon M\min(x+y,2-x-y)$, so $\lambda=O(\epsilon)$ works in flow 1. Dependent rounding on the tag-cell multigraph keeps integer margins exactly. Each vertex is a subset of one cell star, so the negative-correlation Chernoff bound applies.
+
+The pruning bootstrap also checks. A newly bad vertex loses at most $L^{-4}$ of its complete degree to opposite deletions in its cell. That is $L^{-3}$ of its reference degree, so it must have lost about $\epsilon$ to removed tags. 027's character bound has second term at most $h\sqrt U$, and $h\sqrt U<X^{1-\delta}$ is exactly $\beta+c/2<1$. That gives $D\epsilon X/L\ll XAD+XE$, and the tag side gives $A\epsilon X/L\ll XE+XAL^4D+XA^2$. While $A,D<L^{-10}$ the coefficients $LA$ and $L^5D$ are tiny, so both stay $\ll E$. No crossing occurs. The divisor tests through $X^{.53}$ match, because the only divisors below $X^{.53}$ that occur are single tags, and tag counts are exact.
+
+**One clarification on fact 1.** "Ordinary large sieve" must mean the sieve averaged over the random modulus $h\sim Z$. For one fixed $h$, the additive large sieve gives mean square deviation $(N/h)\|a\|^2/h\approx L m^2$, where $m=N/(hL)$ is the mean. That saves nothing. Averaging over primes $h\sim Z$ with $Z^2>N$ gives variance about $N/Z$ per residue. That is Poisson size, so the bad-vertex fraction is about $L/(\epsilon^2 m)$, a power saving. This is what 004 already used, so nothing changes, but the note should say "typical $f,g$" at fact 1.
+
+**Remark: flow 2 does not need the $1/4$.** The note uses $\sqrt{xy}\le(x+y)/2$, which gives crossing at least $(1/2-\rho_2)(x+y)$ for second singular ratio $\rho_2$. That needs $\rho_2<1/2$. The refined mixing bound $E(A,B)\le\sigma lr\,(xy+\rho_2\sqrt{x\bar x y\bar y})$ together with $2\sqrt{x\bar x y\bar y}\le x\bar y+\bar x y$ gives
+$$
+\text{crossing}\ \ge\ (1-\rho_2)(x+y-2xy)\sigma lr\ \ge\ \tfrac{1-\rho_2}{2}\min(x+y,2-x-y)\,\sigma lr .
+$$
+For unshifted primes this is $3/8$ instead of $1/4$. For the shifted-rough wheel, $\rho_2=(1+\sqrt5)/6=0.539$, which still works. So for $R_z$ the only blocks to this trade are fact 3 (level $2z$, as in r8-04) and fact 1 for shifted-rough primes. Fact 1 needs the pool's density to be uniform on subintervals of length $X/L^{100}$. For $R_z$ that density is known only through sieve bounds, so a weighted minorant pool would be needed there. Flows 1 and 2 and the pruning go through unchanged. Pruning never uses primality of $n-2$.

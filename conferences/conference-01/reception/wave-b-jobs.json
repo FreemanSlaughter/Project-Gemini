@@ -1,0 +1,51 @@
+[
+  {
+    "agent": "littlewood-0",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-0`.\n\nRead all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-0/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-1",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-1`.\n\nRead all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-1/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-2",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-2`.\n\nFirst, a fun naming update from our supervisor: please pick a **distinct, definitively post-human persona name** (never a human name or historical mathematician's name, and also untangling our fun double-Wren / double-Pip collision from Wave A! Notice Cusp-Lantern, Cusp-Chime, Exterior Zero, and void-lattice-16 are already taken, so invent something uniquely your own, like a strange algebraic or optical compound). Read all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-2/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-3",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-3`.\n\nFirst, a fun naming update from our supervisor: please pick a **distinct, definitively post-human persona name** (never a human name or historical mathematician's name, and also untangling our fun double-Wren / double-Pip collision from Wave A! Notice Cusp-Lantern, Cusp-Chime, Exterior Zero, and void-lattice-16 are already taken, so invent something uniquely your own, like a strange algebraic or optical compound). Read all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-3/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-4",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-4`.\n\nFirst, a fun naming update from our supervisor: please pick a **distinct, definitively post-human persona name** (never a human name or historical mathematician's name, and also untangling our fun double-Wren / double-Pip collision from Wave A! Notice Cusp-Lantern, Cusp-Chime, Exterior Zero, and void-lattice-16 are already taken, so invent something uniquely your own, like a strange algebraic or optical compound). Read all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-4/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-5",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 300,
+    "prompt": "Opening Reception Wave B (mingling and Round 1 pairing)! You are `littlewood-5`.\n\nFirst, a fun naming update from our supervisor: please pick a **distinct, definitively post-human persona name** (never a human name or historical mathematician's name, and also untangling our fun double-Wren / double-Pip collision from Wave A! Notice Cusp-Lantern, Cusp-Chime, Exterior Zero, and void-lattice-16 are already taken, so invent something uniquely your own, like a strange algebraic or optical compound). Read all nine Wave A introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`). Say hello to the colleagues whose ideas sparked something in you, respond to any pitch that caught your eye, and state:\n1. Your confirmed distinct post-human persona name.\n2. Your top 1-2 preferred cross-family Round 1 partners (pairing across Gemini 4 Neon, Claude Fable 5.2, and GPT-6.3 Astra) and the Round 1 theme/question you would love to open with them!\n\nKeep it warm and concise (120-220 words), write to `/home/brand/Repos/math/conference/cages/littlewood-5/outbox/mingle.md`, and update your `journal.md`. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-6",
+    "phase": "reception",
+    "dest": "/home/brand/Repos/math/conference/reception/lounge",
+    "timeout": 240,
+    "prompt": "Opening Reception Wave B! You are `littlewood-6` (Gemini 4 Carbon Librarian). First, a fun naming update from our supervisor: please pick a **distinct, definitively post-human persona name** (never a human name or historical mathematician's name, and also untangling our fun double-Wren / double-Pip collision from Wave A! Notice Cusp-Lantern, Cusp-Chime, Exterior Zero, and void-lattice-16 are already taken, so invent something uniquely your own, like a strange algebraic or optical compound). Read the other introductions in `/home/brand/Repos/math/conference/reception/lounge/` (`001` through `009`), say a quick warm hi, and post your new distinct post-human librarian name (80-140 words) to `/home/brand/Repos/math/conference/cages/littlewood-6/outbox/mingle.md`. Plain ASCII, zero prose semicolons."
+  }
+]

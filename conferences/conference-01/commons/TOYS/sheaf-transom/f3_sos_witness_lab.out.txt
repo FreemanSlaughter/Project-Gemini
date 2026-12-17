@@ -1,0 +1,66 @@
+# Exit code: 0
+
+=== F_3[T] 1-Rough Pair Lab: degree n=5, max_div_deg=2 ===
+  Total 1-rough pairs: 9, Twins: 6, Non-twins: 3
+  By derivative stratum (total, twins):
+    sqfree          : total=6    twins=6
+    square          : total=3    twins=0
+  Gibbs refrigerator 2*Z(t) - Z(2t) and Fano factor F(s) = V(s)/m(s) on 1-rough pairs:
+    t=0.05: Z(2t)/Z(t)=1.0037, 2Z-Z2=+5.99 (del=-0.02), m=0.002 F=1.998 | del: m=2.000 F=0.000 (twins=6)
+    t=0.10: Z(2t)/Z(t)=1.0149, 2Z-Z2=+5.94 (del=-0.06), m=0.010 F=1.990 | del: m=2.000 F=0.000 (twins=6)
+    t=0.20: Z(2t)/Z(t)=1.0588, 2Z-Z2=+5.76 (del=-0.24), m=0.039 F=1.961 | del: m=2.000 F=0.000 (twins=6)
+    t=0.35: Z(2t)/Z(t)=1.1731, 2Z-Z2=+5.26 (del=-0.73), m=0.115 F=1.885 | del: m=2.000 F=0.000 (twins=6)
+    t=0.50: Z(2t)/Z(t)=1.3333, 2Z-Z2=+4.50 (del=-1.50), m=0.222 F=1.778 | del: m=2.000 F=0.000 (twins=6)
+    t=1.00: Z(2t)/Z(t)=2.0000, 2Z-Z2=+0.00 (del=-6.00), m=0.667 F=1.333 | del: m=2.000 F=0.000 (twins=6)
+  Counterfeit twin-deleted hull separation (margin > 0 => dual witness separates twins!):
+    mult_only                 : dim=6    dist=0.54433 margin=+0.296296 -> SEPARATED (WITNESS EXISTS)
+      top dual weights: div_f:(1, 0, 1)=-0.2222, div_f1:(2, 1, 1)=-0.2222, div_f:(2, 2, 1)=-0.2222, div_f1:(2, 2, 1)=-0.2222, div_f1:(1, 0, 1)=-0.2222
+    mult+deriv                : dim=8    dist=1.08866 margin=+1.185185 -> SEPARATED (WITNESS EXISTS)
+      top dual weights: stratum:square=-0.6667, stratum:sqfree=+0.6667, div_f:(1, 0, 1)=-0.2222, div_f1:(2, 1, 1)=-0.2222, div_f:(2, 2, 1)=-0.2222
+    mult+deriv+cross          : dim=20   dist=1.21716 margin=+1.481481 -> SEPARATED (WITNESS EXISTS)
+      top dual weights: stratum:square=-0.6667, stratum:sqfree=+0.6667, div_f:(1, 0, 1)=-0.2222, div_f1:(2, 1, 1)=-0.2222, div_f:(2, 2, 1)=-0.2222
+    RED_shuffled_deriv+cross  : dim=20   dist=0.87135 margin=+0.759259 -> SEPARATED (WITNESS EXISTS)
+      top dual weights: div_f1:(1, 0, 1)=-0.3056, div_f:(2, 1, 1)=-0.3056, cross_f1:(1, 0, 1):sqfree=-0.3056, cross_f:(2, 1, 1):sqfree=-0.3056, stratum:square=-0.2500
+
+=== F_3[T] 1-Rough Pair Lab: degree n=7, max_div_deg=2 ===
+  Total 1-rough pairs: 81, Twins: 15, Non-twins: 66
+  By derivative stratum (total, twins):
+    odd2_rad2       : total=6    twins=3
+    odd2_rad3       : total=6    twins=3
+    odd4_rad4       : total=12   twins=0
+    sqfree          : total=54   twins=9
+    square          : total=3    twins=0
+  Gibbs refrigerator 2*Z(t) - Z(2t) and Fano factor F(s) = V(s)/m(s) on 1-rough pairs:
+    t=0.05: Z(2t)/Z(t)=1.1307, 2Z-Z2=+14.91 (del=-0.09), m=0.128 F=0.915 | del: m=1.022 F=0.021 (twins=15)
+    t=0.10: Z(2t)/Z(t)=1.2467, 2Z-Z2=+14.60 (del=-0.40), m=0.236 F=0.850 | del: m=1.044 F=0.043 (twins=15)
+    t=0.20: Z(2t)/Z(t)=1.4508, 2Z-Z2=+13.27 (del=-1.73), m=0.413 F=0.760 | del: m=1.089 F=0.084 (twins=15)
+    t=0.35: Z(2t)/Z(t)=1.7187, 2Z-Z2=+9.05 (del=-5.95), m=0.618 F=0.681 | del: m=1.158 F=0.141 (twins=15)
+    t=0.50: Z(2t)/Z(t)=1.9636, 2Z-Z2=+1.50 (del=-13.50), m=0.782 F=0.637 | del: m=1.229 F=0.190 (twins=15)
+    t=1.00: Z(2t)/Z(t)=2.7037, 2Z-Z2=-57.00 (del=-72.00), m=1.185 F=0.565 | del: m=1.455 F=0.295 (twins=15)
+  Counterfeit twin-deleted hull separation (margin > 0 => dual witness separates twins!):
+    mult_only                 : dim=6    dist=0.00000 margin=-0.000000 -> COUNTERFEIT FEASIBLE
+    mult+deriv                : dim=11   dist=0.00000 margin=-0.000000 -> COUNTERFEIT FEASIBLE
+    mult+deriv+cross          : dim=41   dist=0.02812 margin=+0.000398 -> SEPARATED (WITNESS EXISTS)
+      top dual weights: stratum:odd2_rad2=+0.0160, cross_f1:(2, 1, 1):odd2_rad2=-0.0075, cross_f:(2, 2, 1):odd2_rad2=-0.0075, cross_f:(1, 0, 1):odd2_rad2=-0.0073, cross_f1:(2, 2, 1):odd2_rad2=-0.0073
+    RED_shuffled_deriv+cross  : dim=41   dist=0.00510 margin=-0.000373 -> COUNTERFEIT FEASIBLE
+
+=== F_3[T] 1-Rough Pair Lab: degree n=8, max_div_deg=2 ===
+  Total 1-rough pairs: 243, Twins: 36, Non-twins: 207
+  By derivative stratum (total, twins):
+    lin_sq          : total=15   twins=0
+    odd3_rad3       : total=12   twins=0
+    odd3_rad4       : total=12   twins=0
+    odd5_rad5       : total=42   twins=6
+    sqfree          : total=162  twins=30
+  Gibbs refrigerator 2*Z(t) - Z(2t) and Fano factor F(s) = V(s)/m(s) on 1-rough pairs:
+    t=0.05: Z(2t)/Z(t)=1.1373, 2Z-Z2=+35.62 (del=-0.38), m=0.133 F=0.937 | del: m=1.035 F=0.034 (twins=36)
+    t=0.10: Z(2t)/Z(t)=1.2678, 2Z-Z2=+34.38 (del=-1.62), m=0.250 F=0.888 | del: m=1.071 F=0.067 (twins=36)
+    t=0.20: Z(2t)/Z(t)=1.5166, 2Z-Z2=+28.77 (del=-7.23), m=0.452 F=0.817 | del: m=1.143 F=0.126 (twins=36)
+    t=0.35: Z(2t)/Z(t)=1.8757, 2Z-Z2=+10.17 (del=-25.83), m=0.700 F=0.748 | del: m=1.250 F=0.198 (twins=36)
+    t=0.50: Z(2t)/Z(t)=2.2326, 2Z-Z2=-25.31 (del=-61.31), m=0.907 F=0.705 | del: m=1.355 F=0.256 (twins=36)
+    t=1.00: Z(2t)/Z(t)=3.5556, 2Z-Z2=-378.00 (del=-414.00), m=1.444 F=0.650 | del: m=1.696 F=0.398 (twins=36)
+  Counterfeit twin-deleted hull separation (margin > 0 => dual witness separates twins!):
+    mult_only                 : dim=6    dist=0.00000 margin=-0.000000 -> COUNTERFEIT FEASIBLE
+    mult+deriv                : dim=11   dist=0.00001 margin=-0.000001 -> COUNTERFEIT FEASIBLE
+    mult+deriv+cross          : dim=41   dist=0.01127 margin=-0.000568 -> COUNTERFEIT FEASIBLE
+    RED_shuffled_deriv+cross  : dim=41   dist=0.00407 margin=-0.000234 -> COUNTERFEIT FEASIBLE

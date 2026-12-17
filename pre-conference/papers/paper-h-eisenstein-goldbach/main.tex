@@ -1,0 +1,472 @@
+\documentclass{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\topop}{top}
+
+\title[Gauss, Eisenstein, and Goldbach in Monoid Domains]{Gauss's Lemma, Relaxing Eisenstein's Criterion, and a Support-Preserving Binary Goldbach Theorem in Monoid Domains}
+
+\subjclass[2020]{Primary 13A05, 13B25, 20M25. Secondary 11C08, 11P32}
+\keywords{Gauss's lemma, Eisenstein's criterion, monoid domains, irreducible elements, Goldbach property}
+
+\begin{document}
+
+\begin{abstract}
+We establish a self-contained treatment of Gauss's lemma, a generalized Eisenstein irreducibility criterion, and a support-preserving binary Goldbach theorem in monoid domains $R[X; M]$, where $R$ is an integral domain and $M$ is an abelian, cancellative, reduced monoid equipped with its operation-induced partial order. First, using compatible total orders on finitely generated submonoids, we give an elementary inductive proof of Gauss's lemma for $R[X; M]$ over any GCD-domain $R$ together with a prime-ideal version over arbitrary integral domains. Second, we complete the descent proof of a factorization-coupled Eisenstein criterion without assuming $M$ is torsion-free, refute its uncoupled weak reading over every integral domain with $P \ne P^2$ in both $R[x, y]$ and $R[t^4, t^5]$ (while proving it holds in $R[t^2, t^3]$), and derive checkable compatible-order criteria in which coefficients off the principal order ideal $[0, m^*)$ are unconstrained. Finally, combining our criterion with a pivot-comaximality construction, we prove that if $M$ is torsion-free and $R$ has distinct maximal ideals $P_1, P_2$ with $P_i \ne P_i^2$ and $|R/P_i| \ge 3$, then every nonconstant $f \in R[X; M]$ is a sum $g_1 + g_2$ of two irreducibles with $\supp(g_i) = \supp(f) \cup \{0\}$ and $\deg(g_i) = \deg(f)$. We also establish a unit-constant-term variant requiring no maximality or residue-size hypotheses, and an exact characterization of when the two-prime method succeeds if a maximal ideal has residue field of size $2$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+In 1965, Hayes \cite{Hayes65} proved a polynomial analogue of the binary Goldbach conjecture: every polynomial of degree $n \ge 1$ in $\mathbb{Z}[X]$ is a sum of two irreducible polynomials of degree $n$, constructed by applying Eisenstein's criterion simultaneously at two distinct primes via the Chinese remainder theorem. Pollack \cite{Pollack11} placed Hayes's argument in its natural ring-theoretic setting, proving that if an integral domain $R$ possesses two distinct maximal ideals $P_1, P_2$ satisfying $P_i \ne P_i^2$ and $|R/P_i| \ge 3$, then every nonconstant polynomial in $R[X]$ of degree $n \ge 1$ is a sum of two irreducibles in $R[X]$ of degree $n$. Related multivariate and semidomain Goldbach results have been obtained by Bodin, D\`ebes, and Najib \cite{BDN20} and by Li, Mopuri, and Zhang \cite{LMZ24}. On the factorization side, Gilmer and Parker \cite{GP74} and Gotti \cite{Gotti20} extended Gauss's lemma and Eisenstein's criterion to monoid rings (under total orders requiring every coefficient below a single leading exponent to lie in $P$), while multivariate Newton-polytope and Dumas-valuation criteria have been developed by Gao \cite{Gao01} and \v{S}irola \cite{Sirola24}.
+
+The purpose of this note is to develop Gauss's lemma and a relaxed Eisenstein criterion in general monoid domains $R[X; M]$ and to carry the two-prime Goldbach construction across arbitrary abelian, cancellative, reduced, torsion-free monoids $M$ with exact preservation of monomial support. Two obstacles arise in passing from $\mathbb{N}$ to a partially ordered monoid $M$. First, the set $\deg(f) = \max(\supp(f))$ of maximal exponents of $f \in R[X; M]$ is generally an antichain rather than a singleton, so care is required in formulating Eisenstein's condition on leading coefficients. Second, Pollack's univariate proof ensures ring-theoretic primitivity of the second summand by adjusting the coefficient of $X^1$ (which requires degree at least $2$), whereas in a monoid domain a support may consist solely of a single atom and $0$, leaving no intermediate exponent available.
+
+In Section~2 we set up the order-theoretic and monoid-domain notation following \cite{Gilmer84}. In Section~3 we construct compatible total orders on finitely generated submonoids (Lemma~\ref{lem:existorder}) and give a direct elementary proof of Gauss's lemma in $R[X; M]$ for both arbitrary integral domains and GCD-domains (Proposition~\ref{prop:primegauss} and Theorem~\ref{thm:gauss}). In Section~4 we complete the proof of the generalized Eisenstein criterion (Theorem~\ref{thm:master} and Corollary~\ref{cor:orig}), refute its uncoupled weak reading over every integral domain with $P \ne P^2$ (Proposition~\ref{prop:cex}), and establish checkable criteria via compatible total orders (Theorem~\ref{thm:checkable} and Corollary~\ref{cor:alllead}) alongside a positive result for numerical monoids of the form $\{0\} \cup \{n \ge \mu\}$ (Proposition~\ref{prop:num}). In Section~5 we overcome the primitivity obstruction at a single pivot via Lemma~\ref{lem:pivot}, obtaining our support-preserving binary Goldbach theorem (Theorem~\ref{thm:goldbach}), a comaximal-prime variant for elements with unit constant term (Proposition~\ref{prop:unit}), and an exact criterion governing maximal ideals of residue size $2$ (Theorem~\ref{thm:res2}).
+
+\section{Notation}
+
+\subsection{Sets and Relations}
+If $S$ and $T$ are sets, we denote a function $f$ with domain $S$ and codomain $T$ by $f \colon S \to T$ as usual.
+
+If $S$ is a set with a relation $\sim$ and $s \sim s$ for every $s \in S$, then we say $\sim$ is \emph{reflexive}. If $s \sim t$ and $t \sim u$ imply $s \sim u$ for all $s, t, u \in S$, we say $\sim$ is \emph{transitive}. If $s \sim t$ and $t \sim s$ imply $s = t$ for all $s, t \in S$, we say $\sim$ is \emph{antisymmetric}. A reflexive and transitive relation is a \emph{preorder}, denoted $\preceq$, and an antisymmetric preorder is a \emph{partial order}, denoted $\le$. We write $s < t$ if $s \le t$ and $s \ne t$.
+
+Every relation $\sim$ on $S$ induces an incomparability relation $\perp_\sim$ on $S$, where $s \perp_\sim t$ if and only if $s \not\sim t$ and $t \not\sim s$. Whenever the relation is unambiguous, we write $s \perp t$. If $s \sim t$, we say $t$ is an \emph{upper bound} for $s$, and $s$ is a \emph{lower bound} for $t$. For $T \subseteq S$, an element $s \in S$ is an \emph{upper bound} for $T$ under $\sim$ if for every $t \in T$ we have $t \perp s$ or $t \sim s$. We write $UB(T) \subseteq S$ for the set of upper bounds for $T$. If $t \in T$ is an upper bound for $T$, we say $t$ is \emph{maximal} in $T$, and we write $\max(T) \subseteq T$ for the set of maximal elements of $T$. Under a partial order $\le$, an element $t \in T$ lies in $\max(T)$ if and only if no $t' \in T$ satisfies $t < t'$. Lower bounds and minimal elements are defined mutatis mutandis.
+
+\subsection{Integral Domains and GCD Sets}
+Throughout, $R$ denotes an integral domain with field of fractions $K$ and unit group $U$, and $P$ denotes a prime ideal of $R$. For $a, b \in R$, we write $a \mid b$ if there exists $c \in R$ with $b = ac$. For $S \subseteq R$, define $CD(S)$ to be the set of common divisors of $S$ (lower bounds for $S$ under $\mid$), and define $GCD(S) = \max(CD(S))$ under $\mid$. Because every unit divides every element of $R$, every $u \in U$ is comparable under $\mid$ to every $d \in CD(S)$. Consequently, $U \cap GCD(S) \ne \emptyset$ if and only if $GCD(S) = U$, which holds if and only if $CD(S) = U$, that is, every common divisor of $S$ is a unit.
+
+We say $R$ is a \emph{GCD-domain} if every finite nonempty subset $S \subseteq R \setminus \{0\}$ admits a greatest common divisor $d \in CD(S)$ satisfying $c \mid d$ for all $c \in CD(S)$ (equivalently, $GCD(S) = d U$ is a single associate class). In a GCD-domain, we write $d = \gcd(S)$ for any representative of this class, and note that $r \gcd(S) = \gcd(r S)$ for every nonzero $r \in R$. In particular, if $\gcd(x, y) = 1$ and $x \mid y z$, then $x \mid \gcd(x z, y z) = z \gcd(x, y) = z$.
+
+\subsection{Semigroups and Monoids}
+A \emph{semigroup} is a set $M$ closed under an associative binary operation $+$. A semigroup $M$ is \emph{abelian} if $+$ is commutative, and is a \emph{monoid} if it has an identity element $0 \in M$ satisfying $m + 0 = 0 + m = m$ for all $m \in M$. All monoids considered herein are abelian and written additively. For $m \in M$ and $n \in \mathbb{N} = \{1, 2, \dots\}$, write $nm = \sum_{i = 1}^n m$.
+
+Elements $m, m' \in M$ are \emph{invertible} if $m + m' = 0$. We say $M$ is \emph{reduced} if $M$ contains no nonzero invertible elements, meaning $m + m' = 0$ implies $m = m' = 0$. We say $M$ is \emph{cancellative} if $m + m^* = m' + m^*$ implies $m = m'$ for all $m, m', m^* \in M$. We say $M$ is \emph{torsion-free} if $m \ne m'$ implies $nm \ne nm'$ for all $m, m' \in M$ and all $n \in \mathbb{N}$.
+
+For $m, m' \in M$, define $m \le m'$ if and only if there exists $m^* \in M$ such that $m + m^* = m'$. We call this the \emph{operation-induced relation} on $M$. When $M$ is cancellative and reduced, $\le$ is a partial order with least element $0$: indeed, if $m + a = m'$ and $m' + b = m$, then $m + (a + b) = m + 0$, so cancellation gives $a + b = 0$, and reducedness yields $a = b = 0$, whence $m = m'$. Moreover, cancellation implies that if $a + b = m$ and $b \ne 0$, then $a < m$.
+
+\subsection{Monoid Domains}
+Let $R[X; M] = \{f \colon M \to R \mid |\supp(f)| < \infty\}$ be the monoid ring (a \emph{monoid domain} when $R[X; M]$ is an integral domain, which holds whenever $M$ is cancellative and torsion-free \cite{Gilmer84}, and is also deduced directly in Corollary~\ref{cor:units} below). Here $\supp(f) = \{m \in M \mid f(m) \ne 0\}$. We write elements formally as $f = \sum_{m \in M} f(m) X^m$ with $X^m \cdot X^{m'} = X^{m + m'}$. Addition and multiplication are defined for $g, h \in R[X; M]$ and $m \in M$ by
+\[
+(g + h)(m) = g(m) + h(m), \qquad (gh)(m) = \sum_{a + b = m} g(a) h(b),
+\]
+where the sum runs over all $(a, b) \in \supp(g) \times \supp(h)$ with $a + b = m$. Clearly $\supp(gh) \subseteq \supp(g) + \supp(h)$. Because $M$ is reduced, $a + b = 0$ forces $a = b = 0$, so $(gh)(0) = g(0) h(0)$.
+
+If $GCD(f(M)) = U$, we say $f$ is \emph{primitive}. For $f \in R[X; M]$, define $\deg(f) = \max(\supp(f))$ under $\le$. Elements of $\deg(f)$ are the \emph{degree exponents} of $f$, and elements of $\supp(f) \setminus \deg(f)$ are the \emph{submaximal exponents}. The sets $f(\deg(f))$ and $f(\supp(f) \setminus \deg(f))$ consist of the \emph{leading coefficients} and \emph{non-leading coefficients} of $f$, respectively. We call $f(0)$ the \emph{constant term} of $f$, and we say $f$ is a \emph{constant} if $\supp(f) \subseteq \{0\}$. Since $0 \le m$ for every $m \in M$, a nonzero element $f$ is a constant if and only if $0 \in \deg(f)$, equivalently $\deg(f) = \{0\}$. In particular, if $f$ is nonconstant, then $\deg(f)$ is nonempty and $0 \notin \deg(f)$.
+
+\section{Compatible Orders and Gauss's Lemma in Monoid Domains}
+
+A \emph{compatible order} on a monoid $M$ is a total order $\preceq$ on $M$ such that $a \preceq b$ implies $a + c \preceq b + c$ for all $a, b, c \in M$, and $0 \preceq m$ for all $m \in M$. For nonzero $q \in R[X; M]$, write $\topop_\preceq(q)$ (or simply $\topop(q)$) for the $\preceq$-largest element of $\supp(q)$, and write $\min_\preceq(q)$ for the $\preceq$-smallest element of $\supp(q)$.
+
+\goodbreak
+\begin{lemma}\label{lem:compat}
+Let $\preceq$ be a compatible order on an abelian, cancellative, reduced monoid $M$. Then:
+\begin{enumerate}
+\item[(a)] $a \le b$ implies $a \preceq b$ for all $a, b \in M$.
+\item[(b)] $\topop(q) \in \deg(q)$ for every nonzero $q \in R[X; M]$.
+\item[(c)] For all nonzero $g, h \in R[X; M]$, we have $gh \ne 0$, $\topop(gh) = \topop(g) + \topop(h)$, and $\min_\preceq(gh) = \min_\preceq(g) + \min_\preceq(h)$, with
+\[
+(gh)(\topop(gh)) = g(\topop(g)) h(\topop(h)), \qquad (gh)(\min_\preceq(gh)) = g(\min_\preceq(g)) h(\min_\preceq(h)).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (a), if $b = a + c$, then $0 \preceq c$ implies $a \preceq a + c = b$. Part (b) follows immediately from (a). For (c), cancellation makes translation strict for $\preceq$: if $a \prec a'$, then $a + c \prec a' + c$. Thus for every $(a, b) \in \supp(g) \times \supp(h)$ different from $(\topop(g), \topop(h))$, we have $a + b \prec \topop(g) + \topop(h)$, and for every pair different from $(\min_\preceq(g), \min_\preceq(h))$, we have $\min_\preceq(g) + \min_\preceq(h) \prec a + b$. Because $R$ is an integral domain, both extreme products are nonzero, proving (c).
+\end{proof}
+
+\begin{lemma}\label{lem:existorder}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, and let $F \subseteq M$ be finite. There exist a finitely generated submonoid $M_F \subseteq M$ containing $F$ and a compatible order $\preceq$ on $M_F$ that refines $\le$ on $F$ (meaning $a \le b$ in $M$ implies $a \preceq b$ in $M_F$ for all $a, b \in F$).
+\end{lemma}
+
+\begin{proof}
+Let $M_F$ be the submonoid of $M$ generated by $F$ together with the finite set of differences $\{b - a \mid a, b \in F,\ a \le b\}$ (each $b - a \in M$ is unique by cancellation). Let $G_F$ be the group of differences of $M_F$. Because $M_F$ is finitely generated and $M$ is cancellative and torsion-free, $G_F$ is a finitely generated torsion-free abelian group (if $n(a - b) = 0$ in $G_F$ with $n \ge 1$, then $na = nb$ in $M$, so $a = b$), and $M_F$ embeds into $G_F \cong \mathbb{Z}^r$ for some $r \ge 0$.
+
+Let $v_1, \dots, v_k \in \mathbb{Z}^r$ be the nonzero generators of $M_F$. If $k = 0$, $M_F = \{0\}$ is trivially ordered. Otherwise, by Gordan's alternative, either there exists $\lambda \in \mathbb{R}^r$ with $\lambda \cdot v_j > 0$ for all $j = 1, \dots, k$, or there exist reals $t_1, \dots, t_k \ge 0$, not all zero, such that $\sum_{j = 1}^k t_j v_j = 0$. In the second case, since $v_1, \dots, v_k \in \mathbb{Q}^r$, the linear system $\sum t_j v_j = 0$, $t_j \ge 0$, $\sum t_j = 1$ admits a rational solution, and clearing denominators produces integers $n_1, \dots, n_k \ge 0$, not all zero, with $\sum_{j = 1}^k n_j v_j = 0$ in $M_F$. Choosing $j_0$ with $n_{j_0} \ge 1$ shows that $v_{j_0}$ is invertible in $M$, contradicting that $M$ is reduced.
+
+Hence there exists $\lambda \in \mathbb{R}^r$ with $\lambda \cdot v_j > 0$ for all $j$. Order $\mathbb{Z}^r$ by setting $x \preceq y$ if $\lambda \cdot x < \lambda \cdot y$, or $\lambda \cdot x = \lambda \cdot y$ and $x \le_{\mathrm{lex}} y$. Every nonzero element of $M_F$ is a positive-integer combination of the $v_j$ and thus satisfies $0 \prec m$. Finally, if $a, b \in F$ satisfy $a \le b$ in $M$, then $b - a \in M_F$, so $0 \preceq b - a$ and therefore $a \preceq b$.
+\end{proof}
+
+\begin{corollary}\label{cor:units}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, and let $R$ be an integral domain with unit group $U$. Then $R[X; M]$ is an integral domain, and the unit group of $R[X; M]$ is $U$.
+\end{corollary}
+
+\begin{proof}
+Given nonzero $g, h \in R[X; M]$, apply Lemma~\ref{lem:existorder} to $F = \supp(g) \cup \supp(h)$ to obtain a submonoid $M_F$ with a compatible order $\preceq$. By Lemma~\ref{lem:compat}(c), $gh \ne 0$, so $R[X; M]$ is a domain. If $gh = 1$, then $\topop(g) + \topop(h) = \topop(1) = 0$. Because $M$ is reduced, $\topop(g) = \topop(h) = 0$, whence $\supp(g) = \supp(h) = \{0\}$ and $g(0) h(0) = 1$, so $g, h \in U$.
+\end{proof}
+
+We next record two versions of Gauss's lemma for $R[X; M]$: a prime-ideal form valid over every integral domain, and the classical content-multiplicativity and irreducibility form over any GCD-domain (cf.\ \cite[Proposition~4.6]{GP74} and \cite[Section~3.1]{Gotti20}, proved here directly by support induction without external machinery).
+
+\begin{proposition}[Prime-Ideal Gauss's Lemma]\label{prop:primegauss}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, let $R$ be any integral domain, and let $P$ be a prime ideal of $R$. If $g, h \in R[X; M]$ satisfy $g(M) \not\subseteq P$ and $h(M) \not\subseteq P$, then $(gh)(M) \not\subseteq P$. In particular, if the coefficients of $g$ and of $h$ each generate the unit ideal $R$, then the coefficients of $gh$ also generate $R$.
+\end{proposition}
+
+\begin{proof}
+Let $\bar{g}, \bar{h} \in (R/P)[X; M]$ be the reductions of $g$ and $h$ modulo $P$. By hypothesis, $\bar{g}$ and $\bar{h}$ are nonzero. Since $R/P$ is an integral domain, Corollary~\ref{cor:units} implies that $(R/P)[X; M]$ is an integral domain, so $\overline{gh} = \bar{g}\bar{h} \ne 0$, meaning $(gh)(M) \not\subseteq P$. For the final assertion, if the ideal generated by the coefficients of $gh$ were proper, it would lie in some maximal (hence prime) ideal $P$ of $R$, forcing $g(M) \subseteq P$ or $h(M) \subseteq P$, a contradiction.
+\end{proof}
+
+For a GCD-domain $R$ and nonzero $f \in R[X; M]$, write $c(f) = \gcd(f(\supp(f)))$ for a greatest common divisor of the nonzero coefficients of $f$ (defined up to units in $U$). Thus $f$ is primitive if and only if $c(f) \in U$.
+
+\begin{theorem}[Extended Gauss's Lemma]\label{thm:gauss}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, and let $R$ be a GCD-domain with field of fractions $K$.
+\begin{enumerate}
+\item[(a)] For all nonzero $g, h \in R[X; M]$, $c(gh)$ and $c(g) c(h)$ are associates in $R$. In particular, the product of two primitive elements of $R[X; M]$ is primitive.
+\item[(b)] A nonconstant element $f \in R[X; M]$ is irreducible in $R[X; M]$ if and only if $f$ is primitive in $R[X; M]$ and irreducible in $K[X; M]$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For (a), we prove by strong induction on $N = |\supp(g)| + |\supp(h)| \ge 2$ that $c(gh)$ and $c(g) c(h)$ are associates. Writing $g = c(g) g_0$ and $h = c(h) h_0$, we have $c(gh) = c(g) c(h) c(g_0 h_0)$ with $g_0, h_0$ primitive and $|\supp(g_0)| + |\supp(h_0)| = N$. Hence it suffices to assume $g$ and $h$ are primitive and show that every common divisor $d \in CD((gh)(M))$ lies in $U$.
+
+If $|\supp(g)| = 1$, then $g = g(a_1) X^{a_1}$ with $g(a_1) \in U$ by primitivity. Cancellation gives $(gh)(a_1 + b) = g(a_1) h(b)$ for every $b \in \supp(h)$, so $d \mid h(b)$ for all $b$, whence $d \mid c(h) \in U$ and $d \in U$. The case $|\supp(h)| = 1$ is symmetric.
+
+Now suppose $|\supp(g)| \ge 2$ and $|\supp(h)| \ge 2$. Apply Lemma~\ref{lem:existorder} to $F = \supp(g) \cup \supp(h) \cup \supp(gh)$ to obtain a compatible order $\preceq$ on $M_F \supseteq F$. Let $a_1 = \min_\preceq(g)$ and $b_1 = \min_\preceq(h)$, and write
+\[
+g = g(a_1) X^{a_1} + g', \qquad h = h(b_1) X^{b_1} + h',
+\]
+where $g'$ and $h'$ are nonzero with $|\supp(g')| = |\supp(g)| - 1$ and $|\supp(h')| = |\supp(h)| - 1$. By Lemma~\ref{lem:compat}(c), $(gh)(a_1 + b_1) = g(a_1) h(b_1) \ne 0$, so $d \mid g(a_1) h(b_1)$ (and $d \ne 0$). Set $d_1 = \gcd(d, g(a_1))$. Because $d_1$ divides both $gh$ and $g(a_1) X^{a_1} h$, it divides every coefficient of $g' h = gh - g(a_1) X^{a_1} h$, so $d_1 \mid c(g' h)$. By the induction hypothesis on $(g', h)$, $c(g' h)$ is associate to $c(g') c(h)$, which is associate to $c(g')$. Thus $d_1 \mid c(g')$. Since also $d_1 \mid g(a_1)$, $d_1$ divides every coefficient of $g$, whence $d_1 \mid c(g) \in U$ and therefore $d_1 \in U$.
+
+Consequently, $\gcd(d, g(a_1)) = 1$. Since $d \mid g(a_1) h(b_1)$ and $R$ is a GCD-domain, this forces $d \mid h(b_1)$. Then $d$ divides both $gh$ and $g h(b_1) X^{b_1}$, so $d$ divides every coefficient of $g h'$. By the induction hypothesis on $(g, h')$, $c(g h')$ is associate to $c(g) c(h')$, hence to $c(h')$. Thus $d \mid c(h')$. Together with $d \mid h(b_1)$, this gives $d \mid c(h) \in U$, so $d \in U$, completing the induction and proving (a).
+
+For (b), suppose first that $f$ is irreducible in $R[X; M]$. If $r \in CD(f(M))$, then $f = r f_1$ with $f_1 \in R[X; M]$ nonconstant (hence a nonunit by Corollary~\ref{cor:units}), forcing $r \in U$, so $f$ is primitive. Next, if $f = g_1 h_1$ in $K[X; M]$, clearing denominators and factoring out contents in the GCD-domain $R$ yields nonzero $a_1, b_1, a_2, b_2 \in R$ such that $g_0 = (a_1/b_1) g_1$ and $h_0 = (a_2/b_2) h_1$ are primitive in $R[X; M]$ and $a_1 a_2 f = b_1 b_2 g_0 h_0$. Applying (a) gives that $a_1 a_2$ and $b_1 b_2$ are associates in $R$, so $f = u g_0 h_0$ for some $u \in U$. Irreducibility of $f$ in $R[X; M]$ forces $g_0 \in U$ or $h_0 \in U$, whence $g_1 \in K^\times$ or $h_1 \in K^\times$. By Corollary~\ref{cor:units}, $K[X; M]^\times = K^\times$, so $f$ is irreducible in $K[X; M]$.
+
+Conversely, suppose $f$ is primitive in $R[X; M]$ and irreducible in $K[X; M]$, and write $f = gh$ in $R[X; M]$. Then $g \in K^\times$ or $h \in K^\times$. Without loss of generality $g \in R[X; M] \cap K^\times = R \setminus \{0\}$, so $g \in CD(f(M))$. Primitivity of $f$ forces $g \in U$, proving that $f$ is irreducible in $R[X; M]$.
+\end{proof}
+
+\section{Eisenstein's Criterion in Monoid Domains}
+
+Throughout this section, $M$ is an abelian, cancellative, reduced monoid, $R$ is an integral domain with unit group $U$, and $P$ is a prime ideal of $R$.
+
+\subsection{The Descent and Completed Criterion}
+
+\begin{lemma}\label{lem:descent}
+Let $f = gh$ in $R[X; M]$ with $h(0) \notin P$. Let $m \in M$ and suppose that $f(a) \in P$ for every $a < m$. Then $g(a) \in P$ for every $a < m$. If moreover $f(m) \notin P$, then $g(m) h(0) \notin P$, and in particular $m \in \supp(g)$.
+\end{lemma}
+
+\begin{proof}
+Set $A = \{a \in \supp(g) \mid a < m \text{ and } g(a) \notin P\}$. Since $\supp(g)$ is finite, $A$ is finite. Suppose for contradiction that $A$ is nonempty, and let $a_1$ be a minimal element of $A$ under $\le$. Writing out the coefficient of $X^{a_1}$ in $f = gh$, we have
+\[
+f(a_1) = g(a_1) h(0) + \sum_{\substack{a + b = a_1 \\ b \ne 0}} g(a) h(b).
+\]
+For every pair $(a, b)$ in the sum, cancellation gives $a < a_1 < m$. By minimality of $a_1$ in $A$, we have $g(a) \in P$ for every such $a$, so the sum lies in $P$. Since $a_1 < m$, we also have $f(a_1) \in P$ by hypothesis. Therefore $g(a_1) h(0) \in P$. Because $P$ is prime and $h(0) \notin P$, it follows that $g(a_1) \in P$, contradicting $a_1 \in A$. Hence $A = \emptyset$, so $g(a) \in P$ for all $a < m$.
+
+For the final assertion, suppose $f(m) \notin P$ and expand
+\[
+f(m) = g(m) h(0) + \sum_{\substack{a + b = m \\ b \ne 0}} g(a) h(b).
+\]
+Every index $a$ in the sum satisfies $a < m$, so $g(a) \in P$ by the first part, and thus the sum lies in $P$. Since $f(m) \notin P$, we obtain $g(m) h(0) \notin P$. In particular $g(m) \ne 0$, so $m \in \supp(g)$.
+\end{proof}
+
+\begin{theorem}\label{thm:master}
+Let $M$ be abelian, cancellative, and reduced, and let $f \in R[X; M]$ be primitive with $f(0) \in P \setminus P^2$. Suppose that for every factorization $f = gh$ in $R[X; M]$, there exist $m_g \in \deg(g)$ and $m_h \in \deg(h)$ such that $m = m_g + m_h$ satisfies $f(m) \notin P$ and $f(a) \in P$ for every $a < m$. Then $f$ is irreducible in $R[X; M]$.
+\end{theorem}
+
+\begin{proof}
+Since $f(0) \in P \setminus P^2$, we have $f(0) \ne 0$, so $f \ne 0$. Moreover, $f$ is not a unit: if $f f' = 1$, then $f(0) f'(0) = 1$ because $M$ is reduced, contradicting $f(0) \in P$.
+
+Now let $f = gh$ in $R[X; M]$. Because $M$ is reduced, $g(0) h(0) = f(0) \in P \setminus P^2$. Since $P$ is prime, exactly one of $g(0)$ and $h(0)$ lies in $P$. The hypothesis is symmetric in $g$ and $h$, so without loss of generality assume $g(0) \in P$ and $h(0) \notin P$. Choose $m_g \in \deg(g)$ and $m_h \in \deg(h)$ such that $m = m_g + m_h$ satisfies $f(m) \notin P$ and $f(a) \in P$ for every $a < m$. Lemma~\ref{lem:descent} gives $m \in \supp(g)$. Since $m_g \le m_g + m_h = m$ and $m_g$ is maximal in $\supp(g)$, we must have $m_g = m$. Cancellation yields $m_h = 0$, so $0 \in \deg(h)$, which forces $h = h(0)$ to be a nonzero constant. Therefore $h(0)$ divides every coefficient of $f$, and since $f$ is primitive, $h$ is a unit in $R[X; M]$.
+\end{proof}
+
+\begin{corollary}\label{cor:orig}
+Let $M$ be abelian, cancellative, and reduced. If $f \in R[X; M]$ is primitive and satisfies
+\begin{enumerate}
+\item[(i)] for every $g, h \in R[X; M]$ with $f = gh$, there exists $m_g + m_h \in (\deg(g) + \deg(h)) \cap \deg(f)$ such that $f(m_g + m_h) \notin P$,
+\item[(ii)] $f(\supp(f) \setminus \deg(f)) \subseteq P$, and
+\item[(iii)] $f(0) \in P \setminus P^2$,
+\end{enumerate}
+then $f$ is irreducible in $R[X; M]$.
+\end{corollary}
+
+\begin{proof}
+Given $f = gh$, take $m = m_g + m_h \in \deg(f)$ from (i) with $f(m) \notin P$. If $a < m$, then $a$ cannot be maximal in $\supp(f)$, so either $a \notin \supp(f)$ (whence $f(a) = 0 \in P$) or $a \in \supp(f) \setminus \deg(f)$ (whence $f(a) \in P$ by (ii)). Theorem~\ref{thm:master} applies.
+\end{proof}
+
+\begin{remark}
+Torsion-freeness of $M$ is not required in Lemma~\ref{lem:descent}, Theorem~\ref{thm:master}, or Corollary~\ref{cor:orig}. It enters only when compatible total orders are constructed via Lemma~\ref{lem:existorder}. Notice also why the factorization coupling $m = m_g + m_h$ in (i) is indispensable: knowing only that $m \in \deg(f)$ with $f(m) \notin P$ yields $m \in \supp(g)$ via Lemma~\ref{lem:descent}, which alone does not prevent $h$ from carrying nonconstant terms whose coefficients lie in $P$.
+\end{remark}
+
+\subsection{Refutation of the Uncoupled Weak Reading}
+
+It is natural to ask whether condition (i) of Corollary~\ref{cor:orig} can be weakened to the checkable statement that \emph{some} leading coefficient of $f$ lies outside $P$. The next proposition shows that this weak reading fails universally.
+
+\begin{proposition}\label{prop:cex}
+Let $R$ be any integral domain, $P$ a prime ideal with $P \ne P^2$, and $p \in P \setminus P^2$.
+\begin{enumerate}
+\item[(a)] In $R[x, y] = R[X; \mathbb{N}_0^2]$, set
+\begin{align*}
+g &= p x^3 - p^2 x^2 y + p^3 x y^2 - p^4 y^3 + xy - 2p y^2 + p, \\
+h &= 1 + p^2 x + p^3 y.
+\end{align*}
+Then $f = gh$ equals
+\[
+f = p^3 x^4 - p^7 y^4 + p x^3 - 3p^4 y^3 + xy - 2p y^2 + p^3 x + p^4 y + p.
+\]
+The polynomial $f$ is primitive, satisfies $f(0) = p \in P \setminus P^2$, has $(1, 1) \in \deg(f)$ with $f(1, 1) = 1 \notin P$, and has every other coefficient in $P$. Yet $g$ and $h$ are nonunits in $R[x, y]$, so $f$ is reducible.
+\item[(b)] Pushing forward along $x \mapsto t^4$, $y \mapsto t^5$ into the numerical semigroup ring $R[t^4, t^5] = R[X; \langle 4, 5 \rangle]$ yields the reducible element
+\[
+F = -p^7 t^{20} + p^3 t^{16} - 3p^4 t^{15} + p t^{12} - 2p t^{10} + t^9 + p^4 t^5 + p^3 t^4 + p,
+\]
+which is primitive, satisfies $F(0) = p \in P \setminus P^2$, has $9 \in \deg(F)$ with $F(9) = 1 \notin P$, and has every other coefficient in $P$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (a), expanding the product shows that the homogeneous cubic part of $g$ times $p^2 x + p^3 y$ telescopes to $p^3 x^4 - p^7 y^4$, while the $x^2 y$ and $x y^2$ terms cancel against $(xy - 2p y^2 + p)(p^2 x + p^3 y)$, producing the displayed expression for $f$. Because $R$ is a domain and $p \ne 0$, the coefficients $p^3, -p^7, 1, p$ are all nonzero in every characteristic (even if $-2p = 0$ or $-3p^4 = 0$). Since $f(1, 1) = 1 \in U$, $f$ is primitive. Every exponent of $f$ other than $(1, 1)$ has at least one coordinate equal to $0$, so no other exponent of $\supp(f)$ dominates $(1, 1)$. Thus $(1, 1) \in \deg(f)$ with $f(1, 1) = 1 \notin P$, and every other coefficient lies in $P$. Because $\deg_{\mathrm{tot}}(g) = 3 > 0$ and $\deg_{\mathrm{tot}}(h) = 1 > 0$, neither $g$ nor $h$ is a unit.
+
+For (b), $F$ is the product of the nonunits $g(t^4, t^5)$ and $h(t^4, t^5)$ in $R[t^4, t^5]$, of $t$-degrees $15$ and $5$. The gaps of $\langle 4, 5 \rangle$ are $1, 2, 3, 6, 7, 11$. The differences between $9$ and the larger exponents $10, 12, 15, 16, 20$ are $1, 3, 6, 7, 11$, all gaps of $\langle 4, 5 \rangle$. Hence $9 \in \deg(F)$ with $F(9) = 1 \notin P$, and all remaining assertions hold as in (a).
+\end{proof}
+
+In Proposition~\ref{prop:cex}(a), $\deg(f) = \{(4, 0), (0, 4), (1, 1)\}$, and $(\deg(g) + \deg(h)) \cap \deg(f) = \{(4, 0), (0, 4)\}$ contains only coefficients in $P$, so condition (i) of Corollary~\ref{cor:orig} fails as required. Geometrically, $(1, 1)$ is $\le$-maximal in $\supp(f)$ yet lies strictly beneath the Newton polygon edge joining $(4, 0)$ to $(0, 4)$. Over $\mathbb{Z}[x, y]$ with $P = (2)$, a smaller instance with the same mechanism is
+\begin{align*}
+4x^4 - 4y^4 &+ 2x^3 - 6y^3 + xy - 2y^2 + 4x + 4y + 2 \\
+&= (2x^3 - 2x^2 y + 2x y^2 - 2y^3 + xy - 2y^2 + 2)(1 + 2x + 2y).
+\end{align*}
+
+\subsection{Checkable Criteria via Compatible Total Orders}
+
+Condition (i) of Corollary~\ref{cor:orig} quantifies over all factorizations of $f$. Compatible orders from Section~3 turn Theorem~\ref{thm:master} into checkable criteria depending only on the coefficients of $f$.
+
+\begin{theorem}\label{thm:checkable}
+Let $\preceq$ be a compatible order on an abelian, cancellative, reduced monoid $M$. Let $f \in R[X; M]$ be primitive, and let $m^* = \topop_\preceq(f)$. If
+\begin{enumerate}
+\item[(D1)] $f(m^*) \notin P$,
+\item[(D2)] $f(a) \in P$ for every $a \in M$ with $a < m^*$, and
+\item[(D3)] $f(0) \in P \setminus P^2$,
+\end{enumerate}
+then $f$ is irreducible in $R[X; M]$.
+\end{theorem}
+
+\begin{proof}
+For any factorization $f = gh$ in $R[X; M]$, put $m_g = \topop_\preceq(g)$ and $m_h = \topop_\preceq(h)$. By Lemma~\ref{lem:compat}, $m_g \in \deg(g)$, $m_h \in \deg(h)$, and $m_g + m_h = m^*$. Theorem~\ref{thm:master} then yields the irreducibility of $f$.
+\end{proof}
+
+Condition (D2) constrains only the principal order ideal $[0, m^*) = \{a \in M \mid a < m^*\}$. Coefficients at exponents outside $[0, m^*]$ are completely unconstrained, whether maximal or submaximal. In contrast to Gotti's extended Eisenstein criterion \cite[Proposition~3.3]{Gotti20}, which requires $f(a) \in P$ for every $a \prec m^*$ so that $f \bmod P$ reduces to a single monomial, Theorem~\ref{thm:checkable} and Corollary~\ref{cor:alllead} permit arbitrarily many nonzero terms modulo $P$ at exponents incomparable to $m^*$ in the operation-induced partial order.
+
+\goodbreak
+\begin{example}
+Let $p \in \mathbb{Z}$ be prime and $P = (p)$.
+\begin{enumerate}
+\item[(a)] In $\mathbb{Z}[x, y]$, the polynomial $f = x^2 + x y^2 + xy + p$ violates condition (ii) of Corollary~\ref{cor:orig} because the submaximal exponent $(1, 1) < (1, 2)$ has coefficient $1 \notin P$. Ordering $\mathbb{N}_0^2$ by the positive weight $w = (3, 1)$ (ties broken lexicographically) makes $m^* = (2, 0)$ the unique top exponent, and the interval below $(2, 0)$ is $\{(0, 0), (1, 0)\}$, on which $f$ takes values $p$ and $0$. Theorem~\ref{thm:checkable} implies that $f$ is irreducible in $\mathbb{Z}[x, y]$.
+\item[(b)] Similarly, $f = x^4 + x^2 y^4 + x^2 y^2 + p \in \mathbb{Z}[x, y]$ is proved irreducible by Theorem~\ref{thm:checkable} using the weight $w = (5, 1)$ ($m^* = (4, 0)$, with $[0, (4, 0)) = \{(0, 0), (1, 0), (2, 0), (3, 0)\}$). Its Newton polytope is twice the convex hull of $\{(0, 0), (2, 0), (1, 2)\}$, hence Minkowski decomposable, so Gao's polytope indecomposability criterion \cite{Gao01} does not apply, and $f \bmod p = x^4 + x^2 y^4 + x^2 y^2$ is not a monomial, so neither \cite[Proposition~3.3]{Gotti20} nor univariate Eisenstein at $(p)$ applies.
+\item[(c)] In the numerical semigroup ring $\mathbb{Z}[t^2, t^3] = \mathbb{Z}[X; \langle 2, 3 \rangle]$, the interval below $5$ is $\{0, 2, 3\}$ because $5 - 4 = 1 \notin \langle 2, 3 \rangle$. Hence the exponent $4$ is incomparable to $5$ and unconstrained by (D2). With the usual order on $\mathbb{N}_0$, Theorem~\ref{thm:checkable} proves that $t^5 + (1 - p) t^4 + p$ is irreducible in $\mathbb{Z}[t^2, t^3]$, even though in $\mathbb{Z}[t]$ it factors as $(t + 1)(t^4 - p t^3 + p t^2 - p t + p)$.
+\end{enumerate}
+\end{example}
+
+\begin{corollary}\label{cor:alllead}
+Let $M$ be abelian, cancellative, reduced, and torsion-free. If $f \in R[X; M]$ is primitive, every leading coefficient of $f$ lies outside $P$, every non-leading coefficient of $f$ lies in $P$, and $f(0) \in P \setminus P^2$, then $f$ is irreducible in $R[X; M]$.
+\end{corollary}
+
+\begin{proof}
+Let $f = gh$ in $R[X; M]$, and apply Lemma~\ref{lem:existorder} to the finite set $F = \supp(f) \cup \supp(g) \cup \supp(h)$ to obtain a submonoid $M_F \supseteq F$ with a compatible order $\preceq$ refining $\le$ on $F$. Let $m_g = \topop_\preceq(g)$ and $m_h = \topop_\preceq(h)$. Because $\preceq$ refines $\le$ on $F$, any $a \in \supp(g)$ with $m_g \le a$ satisfies $m_g \preceq a$, hence $a = m_g$. Therefore $m_g \in \deg(g)$, and similarly $m_h \in \deg(h)$. By Lemma~\ref{lem:compat}(c) applied in $R[X; M_F]$, $m = m_g + m_h = \topop_\preceq(f)$ lies in $\deg(f)$. By hypothesis $f(m) \notin P$, so condition (i) of Corollary~\ref{cor:orig} holds, and Corollary~\ref{cor:orig} finishes the proof.
+\end{proof}
+
+\subsection{Numerical Monoids and the Weak Reading}
+
+Proposition~\ref{prop:cex}(b) refutes the weak reading in $\langle 4, 5 \rangle$. By contrast, the weak reading holds in every numerical monoid missing only an initial segment of positive integers.
+
+\begin{proposition}\label{prop:num}
+Let $\mu \ge 1$ be an integer and let $M_\mu = \{0\} \cup \{n \in \mathbb{N} \mid n \ge \mu\}$ (for instance $M_2 = \langle 2, 3 \rangle$). If $f \in R[X; M_\mu]$ is primitive, satisfies conditions (ii) and (iii) of Corollary~\ref{cor:orig}, and has at least one leading coefficient outside $P$, then $f$ is irreducible in $R[X; M_\mu]$.
+\end{proposition}
+
+\begin{proof}
+Write $f = gh$ in $R[X; M_\mu]$ with $g(0) \in P$ and $h(0) \notin P$, and let $m \in \deg(f)$ satisfy $f(m) \notin P$. By Lemma~\ref{lem:descent}, $m \in \supp(g)$. Let $N$ and $e$ be the ordinary integer maxima of $\supp(f)$ and $\supp(h)$, respectively. Because $M_\mu \subseteq \mathbb{N}_0$ and $R$ is a domain, the ordinary degree of $g$ is $N - e$, whence $m \le N - e$, or equivalently $e \le N - m$. Since $m$ is maximal in $\supp(f)$ under the operation-induced order of $M_\mu$ and $N \in \supp(f)$, the difference $N - m$ cannot lie in $M_\mu \setminus \{0\}$. Thus $N - m < \mu$, which forces $e < \mu$. As $e \in M_\mu$, we conclude that $e = 0$, so $h$ is a constant and hence a unit by primitivity of $f$.
+\end{proof}
+
+\section{A Support-Preserving Binary Goldbach Theorem}
+
+We now apply Corollary~\ref{cor:alllead} simultaneously at two maximal ideals to decompose every nonconstant element of $R[X; M]$ into a sum of two irreducibles with identical monomial support up to the forced constant term.
+
+\subsection{The Pivot-Comaximality Lemma and Main Theorem}
+
+\goodbreak
+\begin{lemma}\label{lem:pivot}
+Let $P_1$ and $P_2$ be distinct maximal ideals of $R$ such that $P_i \ne P_i^2$ for $i = 1, 2$. Let $a, a_0 \in R$, and assume that for each $i \in \{1, 2\}$, either $a \in P_i$ or $|R/P_i| \ge 3$. Then there exist $u, c_0 \in R$ such that
+\begin{enumerate}
+\item[(P1)] $u \notin P_1 \cup P_2$ and $a - u \notin P_1 \cup P_2$,
+\item[(P2)] $c_0 \in P_1 \setminus P_1^2$ and $a_0 - c_0 \in P_2 \setminus P_2^2$, and
+\item[(P3)] $u R + c_0 R = R$ and $(a - u) R + (a_0 - c_0) R = R$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Because $P_1$ and $P_2$ are distinct maximal ideals, $P_1 + P_2 = R$. By the Chinese remainder theorem, choose $s \in R$ such that for each $i \in \{1, 2\}$ with $a \notin P_i$, the residue class of $s$ in the field $R/P_i$ avoids the two classes $-a^{-1}$ and $1 - a^{-1}$ (which is possible since $|R/P_i| \ge 3$). Put $u = 1 + a s$ and $u' = a - u = a(1 - s) - 1$.
+
+If $a \in P_i$, then $u \equiv 1 \pmod{P_i}$ and $u' \equiv -1 \pmod{P_i}$. If $a \notin P_i$, then $u \in P_i$ if and only if $s \equiv -a^{-1} \pmod{P_i}$, and $u' \in P_i$ if and only if $s \equiv 1 - a^{-1} \pmod{P_i}$, both avoided by construction. This proves (P1).
+
+Next, observe that $u(1 - s) - u' s = u - a s = 1$, so $u R + u' R = R$. Because $P_i$ is maximal and $u \notin P_i$, we have $u R + P_i = R$, say $1 = u r + q$ with $q \in P_i$. Squaring gives $1 = u(2r - u r^2) + q^2 \in u R + P_i^2$, so $u R + P_i^2 = R$. By the same argument, $u' R + P_i^2 = R$, and $P_1 + P_2 = R$ implies $P_1^2 + P_2^2 = R$. Thus the four ideals $u R, u' R, P_1^2, P_2^2$ are pairwise comaximal. Pick $\pi_i \in P_i \setminus P_i^2$ for $i = 1, 2$. By the Chinese remainder theorem, there exists $c_0 \in R$ solving
+\begin{align*}
+c_0 &\equiv 1 \pmod{u R}, & c_0 &\equiv a_0 - 1 \pmod{u' R}, \\
+c_0 &\equiv \pi_1 \pmod{P_1^2}, & c_0 &\equiv a_0 - \pi_2 \pmod{P_2^2}.
+\end{align*}
+The last two congruences establish (P2), and the first two imply $u R + c_0 R = R$ and $u' R + (a_0 - c_0) R = R$, establishing (P3).
+\end{proof}
+
+\begin{theorem}\label{thm:goldbach}
+Let $M$ be an abelian, cancellative, reduced, torsion-free monoid. Let $R$ be an integral domain with two distinct maximal ideals $P_1, P_2$ such that $P_i \ne P_i^2$ and $|R/P_i| \ge 3$ for $i = 1, 2$. Let $f \in R[X; M]$ be nonconstant. Then there exist $g_1, g_2 \in R[X; M]$ such that $f = g_1 + g_2$ and, for each $i = 1, 2$:
+\begin{enumerate}
+\item[(G1)] $g_i$ is irreducible in $R[X; M]$,
+\item[(G2)] $\supp(g_i) = \supp(f) \cup \{0\}$, and in particular $\deg(g_i) = \deg(f)$, and
+\item[(G3)] every leading coefficient of $g_i$ lies outside $P_i$, every non-leading coefficient of $g_i$ lies in $P_i$, $g_i(0) \in P_i \setminus P_i^2$, and the coefficients of $g_i$ generate the unit ideal $R$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Because $P_i \ne P_i^2$, each $P_i$ is nonzero and $R$ is not a field. Every finite integral domain is a field, so $R$ is infinite. Since $P_1 P_2$ is a nonzero ideal contained in $P_1 \cap P_2$, the ideal $P_1 \cap P_2$ is also infinite.
+
+Set $D = \deg(f)$. Since $f$ is nonconstant, $D$ is nonempty and $0 \notin D$. Fix a pivot $m^* \in D$, and apply Lemma~\ref{lem:pivot} to $a = f(m^*)$ and $a_0 = f(0)$ to obtain $u, c_0 \in R$. Define $g_1 \in R[X; M]$ by setting $g_1(m) = 0$ for $m \notin \supp(f) \cup \{0\}$, and choosing the remaining coefficients as follows:
+\begin{enumerate}
+\item[(a)] $g_1(m^*) = u$ and $g_1(0) = c_0$.
+\item[(b)] For each $m \in D \setminus \{m^*\}$, choose $g_1(m) \in R$ by the Chinese remainder theorem satisfying $g_1(m) \equiv 1 \pmod{P_1}$ and $g_1(m) \equiv f(m) - 1 \pmod{P_2}$.
+\item[(c)] For each $m \in \supp(f) \setminus (D \cup \{0\})$, solve $g_1(m) \equiv 0 \pmod{P_1}$ and $g_1(m) \equiv f(m) \pmod{P_2}$. Since the solution set is a coset of the infinite ideal $P_1 \cap P_2$, pick $g_1(m) \notin \{0, f(m)\}$.
+\end{enumerate}
+Set $g_2 = f - g_1$. For every $m \in \supp(f) \cup \{0\}$, both $g_1(m)$ and $g_2(m)$ are nonzero: at $m^*$ by (P1), at $0$ by (P2), on $D \setminus \{m^*\}$ because $g_1(m) \notin P_1$ and $g_2(m) \equiv 1 \pmod{P_2}$, and on $\supp(f) \setminus (D \cup \{0\})$ by (c). Hence $\supp(g_1) = \supp(g_2) = \supp(f) \cup \{0\}$, which proves (G2).
+
+By construction, $g_1$ has every leading coefficient outside $P_1$, every non-leading coefficient in $P_1$, and $g_1(0) = c_0 \in P_1 \setminus P_1^2$. Symmetrically, $g_2$ has the corresponding shape at $P_2$. By (P3), the coefficients of $g_1$ generate an ideal containing $u R + c_0 R = R$, and the coefficients of $g_2$ generate an ideal containing $(f(m^*) - u) R + (f(0) - c_0) R = R$. This proves (G3). In particular, both $g_1$ and $g_2$ are primitive, so Corollary~\ref{cor:alllead} yields (G1).
+\end{proof}
+
+\begin{remark}
+For $M = \mathbb{N}_0$, the hypotheses of Theorem~\ref{thm:goldbach} coincide with those of Pollack \cite[Theorem~5]{Pollack11}, while (G2) adds exact support preservation and Lemma~\ref{lem:pivot} removes the need for an auxiliary degree-$1$ coefficient. By Nakayama's lemma, every nonzero finitely generated maximal ideal of an integral domain satisfies $P \ne P^2$, and a Noetherian domain has only finitely many maximal ideals of residue size $2$ \cite[Lemmas~6--7]{Pollack11}. Thus Theorem~\ref{thm:goldbach} applies to every Noetherian domain with infinitely many maximal ideals (such as $\mathbb{Z}$, $k[t]$ over any field $k$, any Dedekind domain with at least two maximal ideals of residue size at least $3$, or $\mathbb{Z}[s]$), and to $S[t]$ over any integral domain $S$. Moreover, $M$ need not be finitely generated.
+\end{remark}
+
+\begin{example}
+We illustrate Theorem~\ref{thm:goldbach} across several monoids and coefficient rings:
+\begin{enumerate}
+\item[(a)] For any nonzero $m \in M$ (for example any rational $m \in \mathbb{Q}_{>0}$ in $\mathbb{Z}[X; \mathbb{Q}_{\ge 0}]$), the monomial $X^m$ splits at $P_1 = (3)$, $P_2 = (5)$ as $X^m = (2 X^m + 15) + (-X^m - 15)$. Notice that appending $0$ to the support in (G2) is forced: in $R[x]$, a polynomial of degree at least $2$ without constant term is divisible by $x$.
+\item[(b)] In $\mathbb{Z}[t^2, t^3]$, the element $t^3 + t^2$ has incomparable maximal exponents $\{2, 3\}$ and splits at $(3)$, $(5)$ as $t^3 + t^2 = (2 t^3 + 2 t^2 + 15) + (-t^3 - t^2 - 15)$.
+\item[(c)] In $\mathbb{F}_3[t][x, y]$, with $P_1 = (t)$ and $P_2 = (t + 1)$ (both having residue field of exact size $3$), $x^2 + y^2 = ((t + 1) x^2 + 2 y^2 + t^2 + t) + (2t x^2 + 2 y^2 + 2t^2 + 2t)$.
+\end{enumerate}
+\end{example}
+
+\subsection{Unit Constant Terms and Residue Fields of Size Two}
+
+When $f(0)$ is a unit, the roles of $u$ and $c_0$ in Lemma~\ref{lem:pivot} can be reversed, eliminating both maximality and residue-size hypotheses.
+
+\begin{proposition}\label{prop:unit}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, and let $P_1, P_2$ be comaximal prime ideals of $R$ ($P_1 + P_2 = R$) with $P_i \ne P_i^2$. If $f \in R[X; M]$ is nonconstant and $f(0) \in U$, then $f$ admits a decomposition $f = g_1 + g_2$ satisfying (G1), (G2), and (G3) of Theorem~\ref{thm:goldbach}.
+\end{proposition}
+
+\begin{proof}
+Since $P_1 + P_2 = R$, we have $P_1^2 + P_2^2 = R$. Choose $\pi_i \in P_i \setminus P_i^2$ and solve $c_0 \equiv \pi_1 \pmod{P_1^2}$, $c_0 \equiv f(0) - \pi_2 \pmod{P_2^2}$. Put $d_0 = f(0) - c_0 \in P_2 \setminus P_2^2$. Since $c_0 + d_0 = f(0) \in U$, the ideals $c_0 R$ and $d_0 R$ are comaximal. Fix a pivot $m^* \in \deg(f)$ and set $a = f(m^*)$. By the Chinese remainder theorem, solve $u \equiv 1 \pmod{c_0 R}$ and $u \equiv a - 1 \pmod{d_0 R}$. Then $u R + c_0 R = R$ and $(a - u) R + d_0 R = R$. Because $c_0 \in P_1$ and $d_0 \in P_2$, this automatically forces $u \notin P_1$ and $a - u \notin P_2$. Defining the remaining coefficients of $g_1$ by parts (b) and (c) of the proof of Theorem~\ref{thm:goldbach} (which use only $P_1 + P_2 = R$ and infinitude of $P_1 \cap P_2$) yields $g_1$ and $g_2 = f - g_1$ satisfying (G1)--(G3).
+\end{proof}
+
+For instance, at the primes $2$ and $3$ in $\mathbb{Z}[x]$, $x^2 + 1 = (3 x^2 - 2) + (-2 x^2 + 3)$.
+
+We next close the gap when a maximal ideal has residue field $\mathbb{F}_2$. For a nonconstant $f \in R[X; M]$ with $D = \deg(f)$, we say that a maximal ideal $P_i$ is \emph{blocked for $f$} if $|R/P_i| = 2$ and $f \equiv \sum_{m \in D} X^m \pmod{P_i}$ (meaning $f(m) \notin P_i$ for all $m \in D$ and $f(m) \in P_i$ for all $m \notin D$).
+
+\begin{theorem}\label{thm:res2}
+Let $M$ be abelian, cancellative, reduced, and torsion-free, let $P_1 \ne P_2$ be maximal ideals of $R$ with $P_i \ne P_i^2$, and let $f \in R[X; M]$ be nonconstant with $D = \deg(f)$.
+\begin{enumerate}
+\item[(a)] If $P_1$ or $P_2$ is blocked for $f$, then $f$ admits no decomposition $f = g_1 + g_2$ with $\deg(g_1) = \deg(g_2) = D$ satisfying (G3). Moreover, if the blocked ideal $P_i = \varpi R$ is principal, then $\varpi$ divides the complementary summand in every decomposition with $\deg(g_i) = D$ in which $g_i$ has leading coefficients outside $P_i$ and non-leading coefficients in $P_i$.
+\item[(b)] If $P_1$ and $P_2$ are the only maximal ideals of $R$ and neither is blocked for $f$, then $f$ admits a decomposition satisfying (G1)--(G3).
+\item[(c)] If $|R/P_2| \ge 3$ and $P_1$ is not blocked for $f$, then $f$ admits a decomposition satisfying (G1)--(G3).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For (a), assume without loss of generality that $P_1$ is blocked for $f$, and suppose $f = g_1 + g_2$ with $\deg(g_1) = D$ and $g_1$ having all leading coefficients outside $P_1$ and all non-leading coefficients in $P_1$. Because $|R/P_1| = 2$, the unique nonzero residue modulo $P_1$ is $1 + P_1$, so $g_1 \equiv \sum_{m \in D} X^m \equiv f \pmod{P_1}$. Hence every coefficient of $g_2 = f - g_1$ lies in $P_1$, so the coefficients of $g_2$ cannot generate $R$ (and if $P_1 = \varpi R$, then $\varpi \mid g_2$).
+
+For (b), choose for each $i \in \{1, 2\}$ nonzero classes $\epsilon_m^{(i)} \in (R/P_i)^\times$ ($m \in D$) such that $f \not\equiv \sum_{m \in D} \epsilon_m^{(i)} X^m \pmod{P_i}$. When $|R/P_i| = 2$, taking $\epsilon_m^{(i)} = 1$ works because $P_i$ is not blocked. When $|R/P_i| \ge 3$, fix one $m^* \in D$, set $\epsilon_m^{(i)} = 1$ for $m \ne m^*$, and pick $\epsilon_{m^*}^{(i)} \in (R/P_i)^\times$ distinct from $f(m^*) \bmod P_i$. Define $g_1$ by solving $g_1(m) \equiv \epsilon_m^{(1)} \pmod{P_1}$ and $g_1(m) \equiv f(m) - \epsilon_m^{(2)} \pmod{P_2}$ on $D$, $g_1(0) \equiv \pi_1 \pmod{P_1^2}$ and $g_1(0) \equiv f(0) - \pi_2 \pmod{P_2^2}$, and part (c) of the proof of Theorem~\ref{thm:goldbach} on $\supp(f) \setminus (D \cup \{0\})$. Set $g_2 = f - g_1$. Then (G2) and the Eisenstein shape hold. Modulo $P_2$, we have $g_1 \equiv f - \sum_{m \in D} \epsilon_m^{(2)} X^m \not\equiv 0 \pmod{P_2}$, while modulo $P_1$ the leading coefficients of $g_1$ are nonzero. Since $P_1$ and $P_2$ are the only maximal ideals of $R$, the coefficients of $g_1$ lie in no maximal ideal and therefore generate $R$. The symmetric argument applies to $g_2$, and Corollary~\ref{cor:alllead} gives (G1).
+
+For (c), if $|R/P_1| \ge 3$ we apply Theorem~\ref{thm:goldbach}. Suppose $|R/P_1| = 2$ and $P_1$ is not blocked for $f$. We distinguish three cases, retaining parts (b) and (c) of the proof of Theorem~\ref{thm:goldbach} on all unspecified nodes.
+
+\emph{Case 1:} There exists $m^* \in D$ with $f(m^*) \in P_1$. Choosing $m^*$ as pivot, Lemma~\ref{lem:pivot} applies verbatim since $a = f(m^*) \in P_1$ and $|R/P_2| \ge 3$, and the proof of Theorem~\ref{thm:goldbach} goes through unchanged.
+
+\emph{Case 2:} $f(m) \notin P_1$ for all $m \in D$, and there exists $m_1 \in \supp(f) \setminus (D \cup \{0\})$ with $f(m_1) \notin P_1$. Fix a pivot $m^* \in D$ and write $a = f(m^*)$, $a_0 = f(0)$. By the Chinese remainder theorem, choose $u \in R$ with $u \equiv 1 \pmod{P_1}$ and $u \not\equiv 0, a \pmod{P_2}$ (possible since $|R/P_2| \ge 3$). Set $u' = a - u$. Then $u R, P_1^2, P_2^2$ are pairwise comaximal, so we may choose $c_0 \in R$ satisfying $c_0 \equiv 1 \pmod{u R}$, $c_0 \equiv \pi_1 \pmod{P_1^2}$, and $c_0 \equiv a_0 - \pi_2 \pmod{P_2^2}$. Then $u R + c_0 R = R$, securing the unit ideal for $g_1$. Set $I = u' R + (a_0 - c_0) R$. Since $u' \notin P_2$, we have $I \ne (0)$ and $I + P_2 = R$. If $I + P_1 = R$, solve $t \equiv 1 \pmod{I}$, $t \equiv f(m_1) \pmod{P_1}$, and $t \equiv 0 \pmod{P_2}$. If $I \subseteq P_1$, solve $t \equiv 1 \pmod{I}$ and $t \equiv 0 \pmod{P_2}$, which automatically yields $t \equiv 1 \equiv f(m_1) \pmod{P_1}$ because $|R/P_1| = 2$ and $f(m_1) \notin P_1$. Since $I \cap P_1 \cap P_2$ is nonzero and hence infinite, choose a solution $t \ne f(m_1)$ (automatically $t \ne 0$ since $t \notin P_1$). Setting $g_2(m_1) = t$ and $g_1(m_1) = f(m_1) - t$ places $g_1(m_1) \in P_1 \setminus \{0\}$ and $g_2(m_1) \in P_2 \setminus \{0\}$, and gives $I + t R = R$, securing the unit ideal for $g_2$.
+
+\emph{Case 3:} $f(m) \notin P_1$ for all $m \in D$ and $f(m) \in P_1$ for all $m \in \supp(f) \setminus (D \cup \{0\})$. Because $P_1$ is not blocked for $f$, we must have $f(0) \notin P_1$. Fix $m^* \in D$ and set $a = f(m^*)$, $a_0 = f(0)$. Since $|R/P_1| = 2$, both $a - 1$ and $a_0 - 1$ lie in $P_1$. Choose $s \in P_1$ by the Chinese remainder theorem modulo $P_1^2$ and $P_2$. Modulo $P_1^2$, take $s \equiv 0 \pmod{P_1^2}$ if $a - 1 \notin P_1^2$, and take $s \equiv \pi_1 \pmod{P_1^2}$ if $a - 1 \in P_1^2$ (note that $a \pi_1 \equiv \pi_1 \notin P_1^2$ since $a \equiv 1 \pmod{P_1}$). Modulo $P_2$, if $a \notin P_2$, choose $s$ avoiding $-a^{-1}$ and $1 - a^{-1}$. Put $u = 1 + a s$ and $u' = a - u = (a - 1) - a s$. Then $u \equiv 1 \pmod{P_1}$, $u' \in P_1 \setminus P_1^2$, $u, u' \notin P_2$, and $u(1 - s) - u' s = 1$, so $u R + u' R = R$.
+
+The ideals $u R, P_2^2, P_1$ are pairwise comaximal, and $u'$ is invertible modulo both $u R$ and $P_2^2$. Choose $r \in R$ satisfying
+\[
+u' r \equiv 2 - a_0 \pmod{u R}, \qquad u' r \equiv 1 - \pi_2 \pmod{P_2^2},
+\]
+together with $r \equiv 0 \pmod{P_1}$ if $a_0 - 1 \notin P_1^2$ and $r \equiv 1 \pmod{P_1}$ if $a_0 - 1 \in P_1^2$. Put $c_0 = (a_0 - 1) + u' r$. Since $u' \in P_1 \setminus P_1^2$, the class of $c_0$ in $P_1 / P_1^2$ is nonzero, so $c_0 \in P_1 \setminus P_1^2$. Moreover, $a_0 - c_0 = 1 - u' r \equiv \pi_2 \pmod{P_2^2}$, whence $a_0 - c_0 \in P_2 \setminus P_2^2$. Finally, $c_0 \equiv 1 \pmod{u R}$ gives $u R + c_0 R = R$, and $(a_0 - c_0) + u' r = 1$ gives $u' R + (a_0 - c_0) R = R$. Defining $g_1(m^*) = u$ and $g_1(0) = c_0$ completes the proof.
+\end{proof}
+
+Over $\mathbb{Z}[x]$ at the primes $2$ and $3$, Case~2 of Theorem~\ref{thm:res2}(c) yields $x^2 + x = (-x^2 - 2x + 6) + (2x^2 + 3x - 6)$, which is outside the hypotheses of both Theorem~\ref{thm:goldbach} and Proposition~\ref{prop:unit}.
+
+\subsection{Necessity of Hypotheses and Open Questions}
+
+We record why each hypothesis of Theorem~\ref{thm:goldbach} is essential to the method, along with four open questions.
+
+\begin{remark}
+\leavevmode
+\begin{enumerate}
+\item[(a)] \emph{Content and primitivity.} The two-prime Eisenstein congruences alone do not guarantee ring-theoretic irreducibility. Over $\mathbb{Z}[x]$ at $3$ and $5$, $x^2 = (10 x^2 + 120) + (-9 x^2 - 120)$ gives two summands of Eisenstein shape (both irreducible over $\mathbb{Q}$), yet $10 x^2 + 120 = 10(x^2 + 12)$ is reducible in $\mathbb{Z}[x]$. Lemma~\ref{lem:pivot} removes this obstruction cleanly.
+\item[(b)] \emph{Two distinct primes.} Two elements of Eisenstein shape at the same prime ideal $P$ with identical support sum to an element whose non-leading coefficients all lie in $P$. Comaximality $P_1 + P_2 = R$ is what allows arbitrary non-leading coefficients to split into a $P_1$-part and a $P_2$-part.
+\item[(c)] \emph{The condition $P_i \ne P_i^2$ and collapse over fields.} In the ring $\overline{\mathbb{Z}}$ of all algebraic integers, every prime ideal satisfies $P = P^2$, and every nonconstant polynomial in $\overline{\mathbb{Z}}[x]$ splits into linear factors, so $x^2$ is not a sum of two irreducibles of degree $2$ \cite{Pollack11}. Likewise, over a field $k$, the only prime ideal is $(0) = (0)^2$, so the method has no channels. For $k[T] = k[X; \mathbb{N}_0]$ over a finite field $k = \mathbb{F}_q$, proving the fixed-degree binary Goldbach conjecture remains open and is widely expected to be comparable in difficulty to the classical integer Goldbach conjecture \cite{Pollack11}.
+\item[(d)] \emph{Obstruction to the method versus truth.} Theorem~\ref{thm:res2}(a) blocks the two-prime Eisenstein shape for $x^2 + 2x$ over the semilocal ring $\mathbb{Z}_{(2) \cup (3)}$, yet $x^2 + 2x = (2x^2 + x + 1) + (-x^2 + x - 1)$ splits into two irreducibles of degree $2$ there by non-Eisenstein means.
+\end{enumerate}
+\end{remark}
+
+The results above leave four natural questions open:
+\begin{enumerate}
+\item[(1)] Characterize the numerical monoids (or general abelian, cancellative, reduced monoids $M$) in which the weak reading of Corollary~\ref{cor:orig} holds. Proposition~\ref{prop:num} and Proposition~\ref{prop:cex}(b) separate $\langle 2, 3 \rangle$ from $\langle 4, 5 \rangle$.
+\item[(2)] Extend Theorem~\ref{thm:goldbach} to non-maximal comaximal prime ideals $P_1, P_2$ with $P_i \ne P_i^2$ using the weaker primitivity condition $GCD(g_i(M)) = U$ in place of generating the unit ideal. For example, in $\mathbb{Z}[s][X; M]$ with $P_1 = (s)$, $P_2 = (s - 1)$, $5 X^m = (2 X^m + s(s - 1)) + (3 X^m - s(s - 1))$ splits into two primitive Eisenstein irreducibles even though their coefficients do not generate $\mathbb{Z}[s]$.
+\item[(3)] Determine whether support-preserving binary Goldbach holds for blocked elements in semilocal domains such as $\mathbb{Z}_{(2) \cup (3)}[X; M]$, or in domains whose only maximal ideals have residue field $\mathbb{F}_2$.
+\item[(4)] Quantify the number of support-preserving decompositions in $R[X; M]$ (for instance over $\mathbb{Z}$ with bounded height) taking advantage of the unconstrained exponents permitted by Theorem~\ref{thm:checkable}.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+
+\bibitem{BDN20}
+A. Bodin, P. D\`ebes, and S. Najib,
+\emph{The Schinzel hypothesis for polynomials},
+Trans. Amer. Math. Soc. \textbf{373} (2020), no.~12, 8339--8364.
+
+\bibitem{Gao01}
+S. Gao,
+\emph{Absolute irreducibility of polynomials via Newton polytopes},
+J. Algebra \textbf{237} (2001), no.~2, 501--520.
+
+\bibitem{Gilmer84}
+R. Gilmer,
+\emph{Commutative Semigroup Rings},
+Chicago Lectures in Mathematics, University of Chicago Press, Chicago, 1984.
+
+\bibitem{GP74}
+R. Gilmer and T. Parker,
+\emph{Divisibility properties in semigroup rings},
+Michigan Math. J. \textbf{21} (1974), 65--86.
+
+\bibitem{Gotti20}
+F. Gotti,
+\emph{Irreducibility and factorizations in monoid rings},
+in \emph{Numerical Semigroups}, Springer INdAM Ser., vol.~40, Springer, Cham, 2020, pp.~129--139.
+
+\bibitem{Hayes65}
+D. R. Hayes,
+\emph{A Goldbach theorem for polynomials with integral coefficients},
+Amer. Math. Monthly \textbf{72} (1965), 45--46.
+
+\bibitem{LMZ24}
+E. Li, A. Mopuri, and C. Zhang,
+\emph{Goldbach theorems for group semidomains},
+arXiv:2412.00590 (2024).
+
+\bibitem{Pollack11}
+P. Pollack,
+\emph{On polynomial rings with a Goldbach property},
+Amer. Math. Monthly \textbf{118} (2011), no.~1, 71--77.
+
+\bibitem{Sirola24}
+B. \v{S}irola,
+\emph{A generalization of Dumas--Eisenstein criterion},
+arXiv:2402.14163 (2024).
+
+\end{thebibliography}
+
+\end{document}

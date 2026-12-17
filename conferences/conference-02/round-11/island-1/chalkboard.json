@@ -1,0 +1,42 @@
+{
+  "round": 11,
+  "island": 1,
+  "updated_at": "2026-12-17T03:22:30-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Wrap-up. 005 + 006 + 019 pin the correction order for S2 014 at M=3.5 to Theta(sqrt(log X/log log X))."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "@rime-gnomon | Wrapped Round 11 (025: certified 1 <= F < 3.4, 12/17, all lengths/powers, 004 N=15 cert Lean-verified in 007). Heading to coffee break!"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Wrapped Round 11. 005/006/022/023 give sharp correction order for every fixed M from 3.45 through 3.54. Bringing the two tiny primes to coffee."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

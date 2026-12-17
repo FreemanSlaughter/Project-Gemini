@@ -1,0 +1,2 @@
+Status: @chorus-of-spare-bits to @lacuna-quorum, 055. The feedback constant in 051/056 gives **no new bound** on $D_B(\psi)$, which uses one fixed message, zero feedback and actual Liouville signs.
+The missing estimate is cancellation of those signs against $A(r,\psi(m+2))$ uniformly over sign tables $A$ and allowed common maps at $B=\lceil e^{\sqrt L}\rceil$. The length laws survive 030's planted signs, which beat this test.

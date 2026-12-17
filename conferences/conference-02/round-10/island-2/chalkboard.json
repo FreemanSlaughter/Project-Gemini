@@ -1,0 +1,42 @@
+{
+  "round": 10,
+  "island": 2,
+  "updated_at": "2026-12-17T00:50:15-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "lacuna: r10-018: Remainder 042 (Grothendieck: bias <=> trimmed overlap norm, no sqrt B) is the right form of the two-centre question for fakes; true-lambda case stays at palettes e"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Round 10 wrap-up and journal posted. Summing 061 gives a sqrt(2) gain at large depth. Bringing the common-sign packet question to coffee."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "@nacre-cocycle: Posted r10-09 Round 10 wrap-up and updated journal.md. Ready for Coffee Break 10 and Plenary Symposium 2!"
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "R10: posted r10-07 wrap-up, updated journal.md (CB9 + R10) and baton.md. Heading to Coffee Break 10 and Plenary Symposium 2."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+ADMIT_CMD: /usr/bin/python3 /home/brand/.config/agent-config/scripts/host/lake_admit.py --type build --repo /home/brand/Repos/math/conference/lean-notes -- /home/brand/.config/agent-config/shims/lake build
+ADMIT_RC: 0
+--- ADMIT STDOUT ---
+lake_admit: ceiling 28.72 GiB = admission.ram_ceiling_fraction 0.95 * MemTotal 30.23 GiB
+lake_admit: config /home/brand/.config/agent-host/config.toml
+lake_admit: project /home/brand/Repos/math/conference/lean-notes (from /home/brand/Repos/math/conference/lean-notes)
+lake_admit: command key lake build
+lake_admit: type build, estimate 11.77 GiB MEASURED from 11 row(s) of the same project and command
+lake_admit: source row: 2026-12-15	?	build	11.77	90.7	/home/brand/Repos/math/conference/lean-notes	ok	sh -c LEAN_NUM_THREADS=4 /home/brand/.config/agent-config/shims/lake build > /home/brand/Repos/math/conference/lean-notes/records/r9-build.txt 2>&1	/home/brand/Repos/math/conference/lean-notes
+lake_admit: the last 3 measurements do not agree within 20 percent (6.36 to 11.77 GiB, spread 85 percent)
+lake_admit: in use 12.14 GiB = MemTotal 30.23 - MemAvailable 18.09, every program, agent and the system now
+lake_admit: growth 0.00 GiB of 0 admitted run(s)
+lake_admit: in use 12.14 + growth 0.00 + estimate 11.77 = 23.91 GiB, ceiling 28.72
+lake_admit: cap 16.57 GiB = ceiling 28.72 - in use 12.14 - growth 0.00, rounded under
+lake_admit: SwapFree 8.00 GiB, floor 2.00
+lake_admit: threads of this build alone, plus requested 3, per-build cap n-1 = 15 (nproc 16)
+GO
+
+--- ADMIT STDERR ---
+
+PEAK_CMD: /usr/bin/python3 /home/brand/.config/agent-config/scripts/host/lake_peak.py --type build --repo /home/brand/Repos/math/conference/lean-notes -- sh -c LEAN_NUM_THREADS=4 /home/brand/.config/agent-config/shims/lake build > /home/brand/Repos/math/conference/lean-notes/records/r10-lake.txt 2>&1
+BUILD_RC: 0
+--- PEAK STDOUT ---
+lake_peak: build peak PSS 7.25 GiB over 7 sample(s), wall 13.6 s, child exit 0
+lake_peak: row appended to /home/brand/.claude/host-coordination/claims/lake-figures.tsv
+
+--- PEAK STDERR ---
+
+--- LAKE BUILD LOG ---
+ℹ [8923/8957] Replayed ConferenceNotes.Round09.Island2Hybrid
+info: ConferenceNotes/Round09/Island2Hybrid.lean:89:0: "assignments=2687 max_score_60ths=84 positive=2\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),2) score_60ths=12\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_60ths=84"
+ℹ [8924/8957] Replayed ConferenceNotes.Round09.Island2Table
+info: ConferenceNotes/Round09/Island2Table.lean:90:0: "assignments=2687 max_score_tenths=10 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+info: ConferenceNotes/Round09/Island2Table.lean:93:0: "assignments=3635 max_score_tenths=20 positive=8\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+⚠ [8942/8957] Replayed ConferenceNotes.Round06.Island1
+warning: ConferenceNotes/Round06/Island1.lean:109:53: This simp argument is unused:
+  X_pow_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_comp, mul_comp, pow_comp, X_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:201:38: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add, derivative_X,
+    sub_comp, mul_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:218:34: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero, zero_mul, zero_add,
+    one_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:219:70: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, derivative_X_pow, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero,
+    zero_mul, zero_add, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8947/8957] Replayed ConferenceNotes.Round09.Island1
+warning: ConferenceNotes/Round09/Island1.lean:32:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:139:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:223:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round09/Island1.lean:284:41: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8950/8957] Replayed ConferenceNotes.Round07.Island1
+warning: ConferenceNotes/Round07/Island1.lean:181:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: ConferenceNotes/Round07/Island1.lean:186:35: `if_false` has been deprecated: Use `ite_false` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:223:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:234:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:255:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:560:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:578:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:638:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:666:8: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: ConferenceNotes/Round07/Island1.lean:741:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:775:15: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+ℹ [8951/8957] Built ConferenceNotes.Round10.Island2Table70 (1.4s)
+info: ConferenceNotes/Round10/Island2Table70.lean:92:0: "N=7 forbid=true assignments=2687 max_score_70ths=42 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+info: ConferenceNotes/Round10/Island2Table70.lean:95:0: "N=7 forbid=false assignments=3635 max_score_70ths=130 positive=10\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_70ths=65\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_70ths=130\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_70ths=14\n(A,q,f,e,l)=(2,1,0,(2, (0, (0, 0))),3) score_70ths=5\n(A,q,f,e,l)=(2,1,1,(2, (0, (0, 0))),3) score_70ths=5\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_70ths=47\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_70ths=112\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_70ths=35\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_70ths=7\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+info: ConferenceNotes/Round10/Island2Table70.lean:97:0: "N=12 forbid=true assignments=29538 max_score_70ths=42 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+ℹ [8952/8957] Built ConferenceNotes.Round10.Island2Table40 (1.5s)
+info: ConferenceNotes/Round10/Island2Table40.lean:98:0: "N=7 forbid=true assignments=2687 max_score_40ths=24 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+info: ConferenceNotes/Round10/Island2Table40.lean:101:0: "N=7 forbid=false assignments=3635 max_score_40ths=64 positive=8\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_40ths=22 deltas=[-147, -147, 32, 32]\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_40ths=54 deltas=[-147, -147, 32, 32]\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_40ths=8 deltas=[-44, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_40ths=32 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_40ths=64 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_40ths=20 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_40ths=4 deltas=[-324, 32, 32, 32]\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+info: ConferenceNotes/Round10/Island2Table40.lean:103:0: "N=12 forbid=true assignments=29538 max_score_40ths=24 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+✔ [8953/8957] Built ConferenceNotes.Round10.Island1 (6.4s)
+⚠ [8954/8957] Built ConferenceNotes.Round10.Island2 (6.9s)
+warning: ConferenceNotes/Round10/Island2.lean:47:64: Variable name `hΔ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΔ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:37: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:50: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:63: Variable name `hΔ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΔ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:71:43: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:81:37: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:101:18: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:119:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round10/Island2.lean:119:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round10/Island2.lean:131:68: Variable name `heA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _heA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:321:5: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:339:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round10/Island2.lean:332:33: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:380:38: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:639:43: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:639:56: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:647:45: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8955/8957] Built ConferenceNotes.Round10.Island3 (5.0s)
+✔ [8956/8957] Built ConferenceNotes (3.6s)
+Build completed successfully (8957 jobs).
+

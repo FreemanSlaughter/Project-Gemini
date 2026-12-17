@@ -1,0 +1,252 @@
+% Status: DMS-2026-PROC-01, Stage 2 fragment. Writer: @tessera-kernel.
+% Counts and digests were taken by command on 2026-12-15 (see the text).
+\section{Lean formalization of Island 2, Rounds 1 to 10}\label{sec:lean-island2}
+
+Each round gave Island 2 one Lean 4 file under
+\filepath{lean-notes/ConferenceNotes/RoundNN/Island2.lean}.
+By a line count of declarations that begin with the keyword
+\code{theorem}, Rounds 1 to 7 hold 185 theorems in seven files
+(34, 17, 14, 22, 18, 32 and 48) and Round 8 produced no Island 2 file.
+Rounds 9 and 10 hold the arithmetic of the Paper D ladder:
+Theorem~1 at level $8/19$ and Theorem~2 at level $52/123$ (both
+deposited, \cite[Theorem 1]{Shelf004} and \cite[Theorem 2]{Shelf007}),
+and the room results $89/210$ and hybrid-free $14/33$, which carry
+\tagroom\ in Section~\ref{sec:paper-d}. This section lists the six
+files of Rounds 9 and 10, separates kernel theorems from table
+programs, and states what stays outside Lean. The mathematics is in
+Sections~\ref{sec:paper-d} and~\ref{sec:modulus-average}. Lean proves
+inequalities and identities between exponents. It proves no sieve
+estimate.
+
+\subsection{Inventory and digests}
+
+Commands, run on 2026-12-15 from \filepath{lean-notes/ConferenceNotes}:
+\code{sha256sum} on each file and a ripgrep count of lines beginning
+with \code{theorem}. The digest of \filepath{Round10/Island2.lean}
+equals the one in the Round 10 stamp, which the author rechecked after
+the bell. Any later edit voids a digest.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l Y r r@{}}
+\toprule
+File & Kind & Lines & \code{theorem}\\
+\midrule
+\filepath{Round09/Island2.lean} & kernel theorems, 10 \code{def} & 779 & 113\\
+\filepath{Round09/Island2Table.lean} & \code{\#eval} table, tenths & 95 & 0\\
+\filepath{Round09/Island2Hybrid.lean} & \code{\#eval} table, sixtieths & 91 & 0\\
+\filepath{Round10/Island2.lean} & kernel theorems, 5 \code{def} & 674 & 78\\
+\filepath{Round10/Island2Table70.lean} & \code{\#eval} table, seventieths & 99 & 0\\
+\filepath{Round10/Island2Table40.lean} & \code{\#eval} table, fortieths & 105 & 0\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256\\
+\midrule
+\filepath{Round09/Island2.lean} &
+\texttt{\scriptsize aa36d8cedb4bfd513ec796545112335efeb2a1610829768081662447231eaa29}\\
+\filepath{Round09/Island2Table.lean} &
+\texttt{\scriptsize fecef5961a777cd8d6c40504c6ddcc850c46272f3649dbecfefd299b62771895}\\
+\filepath{Round09/Island2Hybrid.lean} &
+\texttt{\scriptsize cddf898f6a7bbdb98c52bc9ccb8066ac79717652bb43b613a5deac6ca8ba11f3}\\
+\filepath{Round10/Island2.lean} &
+\texttt{\scriptsize db7a024658888fc150da27bbf99c99f540db7ab8185fb78d82b740c1aa7bb637}\\
+\filepath{Round10/Island2Table70.lean} &
+\texttt{\scriptsize 556be4fdade91e207a3bdb5abc9fecbe723301dcf80f9e9cf55206f82da496ed}\\
+\filepath{Round10/Island2Table40.lean} &
+\texttt{\scriptsize 7e35eae813ad177be33f7861cee16c6b6382f9ae7afb19e461a648ed2486f037}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The host built all modules at the Round 10 bell. The record
+\filepath{lean-notes/records/r10-build.txt} reports
+\code{Built ConferenceNotes.Round10.Island2 (6.9s)} and
+\code{Build completed successfully (8957 jobs)}, with no \code{sorry}.
+A grep of the six files finds no \code{sorry}, \code{native\_decide}
+or \code{axiom} in the Round 9 and Round 10 files. The Round 1 and
+Round 4 files contain seven occurrences of \code{decide +kernel}
+between them, which the later files do not use. The Round 10 build
+prints unused-variable and deprecation warnings for
+\filepath{Round10/Island2.lean} and no error. The files
+are catalogued with the other islands in Section~\ref{sec:lean-catalog}.
+
+\subsection{Kernel theorems of Round 9}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round09.Island2}
+The file imports \code{Mathlib} and \code{ConferenceNotes.Round06.Island2},
+whose function \code{level m beta} is $(4m-\beta)/(3(7m/2-\beta))$.
+Declarations by purpose:
+\code{level\_52\_123}, \code{bill1\_budget\_52\_123}, \code{bill3\_52\_123} and
+\code{level\_52\_123\_lt\_14\_33} (the exponent arithmetic of Theorem~2
+at $\beta=18m/11$),
+\code{thm7\_integer\_optimal} (the choice $k=4$ is optimal among integers),
+\code{trap\_bill1\_iff} and \code{level\_trap} (the trap row at
+$45m/28$, level $67/159$),
+\code{m0\_rate\_gap\_closes\_iff} (the $M_0$ rate gap),
+\code{junction\_three} and \code{wall\_cell\_iff} (the junction and wall cells),
+\code{step11\_r\_and\_h}, \code{step11\_discard} and \code{step11\_delta}
+(the Step 11 ledger),
+\code{one\_cut\_level} and \code{coefficient\_at\_one\_fifth}
+(the one-cut sieve coefficient),
+\code{tailBound\_nonpos} (the analytic tail is at most $0$ for
+$\max(A,q)\ge 8$) and \code{tailBound\_sharp} (equality at
+$(i,q,A)=(0,0,8)$ and the value $+1$ at $(0,0,7)$, a red witness
+that the threshold $8$ cannot drop).
+Outside Lean: every divisor-count bound, the H\"older ordering, the
+sum over moduli before counting, and every lattice or sieve step.
+\end{leanbox}
+
+\subsection{Kernel theorems of Round 10}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round10.Island2}
+The file imports \code{Mathlib} and \code{ConferenceNotes.Round09.Island2}.
+\begin{itemize}[nosep,leftmargin=*]
+\item Cell cover and Bill~1.
+\code{lemma8\_cover} shows that the four cases of Lemma~8' leave no cell
+$(M_0,\rho,\Delta)$ out. \code{bill1\_all\_cells\_iff} states that for
+$0\le\beta\le 2m$ the bound function \code{gfun} satisfies
+$\mathtt{gfun}(\Delta,M_0)\le 9m/2-2\beta$ in every cell if and only if
+$\beta\le 18m/11$. The statement concerns our bound function. It
+says nothing about additive energies.
+\item Level $89/210$ (room result).
+\code{min\_max\_mix}, \code{budget\_eq\_iff}, \code{level\_89\_210}
+and \code{bill1\_new\_iff} (the new Bill~1 holds in every cell iff
+$\beta\le 63m/38$, for $0<\beta\le 7m/4$), with the constants ledger
+\code{global\_ineqs\_89}, \code{step11\_89\_210},
+\code{coefficient\_at\_one\_fifth\_89} (the bound
+$(210/89)\log(47/42)>0.2653$).
+\item Hybrid-free $14/33$ (room result).
+\code{min\_max\_mix3}, \code{mix3\_weights}, \code{level\_5\_3},
+\code{step11\_14\_33} and \code{coefficient\_at\_one\_fifth\_14\_33}
+(the bound $(33/14)\log(37/33)>0.2696$).
+\item Constants of Theorem~2. \code{eta\_const}, \code{delta\_const},
+\code{discard\_52\_123}, \code{corollary1\_margin} and
+\code{tailBound\_le\_neg}, which gives the tail $\le -3/10$ for
+$q\ge 1$ and $\max(A,q)\ge 8$ from the two extra inputs
+$\min(A,q)\le 3w+2Z$ at $i=3$ and $w=A$ at $i=4$.
+\item The clean root change. \code{clean\_root\_change} proves
+$z_0-k-3d_0+R/2+(R-k-z_0)_+\le -k/2$ for $k,d_0\ge 0$,
+$z_0\le 2d_0$ and $R\le k+2d_0$, with equality at $k=0$,
+$z_0=2d_0$, $R=2d_0$.
+\item The quartic. \code{quarticP\_factor} shows over any commutative
+ring that $P(w_1^2,\dots,w_4^2)$ is the product of the eight signed
+sums $w_1\pm w_2\pm w_3\pm w_4$, and \code{quarticP\_vanishes} gives
+$P=0$ when $w_1+w_2=w_3+w_4$.
+\end{itemize}
+Outside Lean: the divisor-count bounds, the sum over moduli, the
+reduction of Bills~1a to 1c to the local table, and the sieve.
+\end{leanbox}
+
+\subsection{Table programs are computations}
+
+The four files \filepath{Island2Table}, \filepath{Island2Hybrid},
+\filepath{Island2Table70} and \filepath{Island2Table40} contain no
+theorem. Each is a Lean-core program run through \code{\#eval}. It
+enumerates tuples $(A,q,f,(e_i),l)$ with $1\le A,q\le N$ and prints the
+number of assignments, the maximum score and every positive score. The
+compiler runs the program. The kernel does not check the output, so the
+tag is \tagcomp\ and never \taglean. The scale is stated in the file
+name. The table below quotes the checker output recorded in the
+Round 9 and 10 build logs and stamps.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l r r Y@{}}
+\toprule
+File & Run & Rows & Max & Positive entries\\
+\midrule
+\code{Island2Table} & forbid on, $N=7$ & 2687 & $10/10$ & one, $(3,2,0,(3,0,0,0),3)$ at $10/10$\\
+\code{Island2Table} & forbid off, $N=7$ & 3635 & $20/10$ & eight\\
+\code{Island2Hybrid} & forbid on, $N=7$ & 2687 & $84/60$ & two, $12/60$ and $84/60$\\
+\code{Island2Table70} & forbid on, $N=7$ & 2687 & $42/70$ & one, $(3,2,0,(3,0,0,0),3)$\\
+\code{Island2Table70} & forbid off, $N=7$ & 3635 & $130/70$ & ten\\
+\code{Island2Table70} & forbid on, $N=12$ & 29538 & $42/70$ & the same one\\
+\code{Island2Table40} & forbid on, $N=7$ & 2687 & $24/40$ & the same one\\
+\code{Island2Table40} & forbid off, $N=7$ & 3635 & $64/40$ & eight\\
+\code{Island2Table40} & forbid on, $N=12$ & 29538 & $24/40$ & the same one\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\emph{Forbid on} applies the rule that forbids the variable $Y$ at a
+vertex with $p=0$ and $q+e$ odd. \emph{Forbid off} drops the rule. The
+forbid-off runs are red witnesses: they show the rule is used. The
+two \code{Island2Table} runs and the \code{Island2Hybrid} run were
+rerun by the checker on 2026-12-15 for this volume, and their output is
+the one tabulated. All four programs report $2687$ rows at $N=7$, and
+the two Round 10 programs report $29538$ rows at $N=12$. With the rule
+on, every positive entry of every program sits at the tuple
+$(A,q,f,(e_i))=(3,2,0,(3,0,0,0))$.
+The programs cover $1\le A,q\le N$ only. The rows with $\max(A,q)\ge 8$
+are covered by the analytic tail \code{tailBound\_le\_neg}, so the
+argument as recorded needs the case $N=7$, and $N=12$ is a margin check.
+
+\subsection{Drafts after the bell}
+
+Three draft files in \filepath{lean-notes/ConferenceNotes/Symposium02/}
+passed \code{check\_lean\_file.py} with exit status $0$ and are not
+host-built. \code{QaBTail.lean} proves for all real $q\ge 1$ and
+$A\ge 1$ that the $-0.7q$ tail $8+(6i/5-14/5)q-A-3w-2Z-\min(2i,4)(q-A)_+$
+is at most $-1/5$ (theorem \code{tail07\_le}), with the two extra inputs
+above, and proves \code{n\_zero\_square}: from
+$Axy=B(x+y)$ one gets $(Ax-B)(Ay-B)=B^2$ in any commutative ring.
+\code{QaBMix.lean} proves the $F$-mix \code{min\_max\_mix\_F} for
+arbitrary convex weights. \code{QaBTable.lean} is a table program
+for a variant local entry, with no positive row for $N=5,7,12$.
+Digests, from \code{sha256sum}:
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256\\
+\midrule
+\code{QaBTail.lean} &
+\texttt{\scriptsize f59ba9508d1f241269f203677440858ee007ddbf464a6cd39f96149bd4d6475b}\\
+\code{QaBMix.lean} &
+\texttt{\scriptsize bc78b4fe42dd6dcd9a3ac41d4c3d47f9b7e395156a51f8dd15e441024074e789}\\
+\code{QaBTable.lean} &
+\texttt{\scriptsize 8c9aa4a883b0770f0de3a8baebc1ca13a7ab10b17b8cfb84234e5a58aa416060}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These files are to enter \filepath{Round11/Island2.lean} at the next
+round, and then their digests are void.
+
+\subsection{What stays outside Lean}
+
+\begin{leanbox}[\tagopen]{Lean scope of Island 2}
+The Lean files verify arithmetic, finite case splits, one ring
+identity and the quartic factorization. They do not verify the
+following, and every claim about them rests on the cited text.
+(i)~The divisor-count and allocation bounds that price the case
+$N\ne 0$, and the count of pairs after the $N=0$ identity.
+(ii)~The H\"older ordering and Step 5.3 operator order.
+(iii)~The sum over moduli, in particular the root-side average over the
+clean modulus that separates $89/210$ and $14/33$ from $52/123$.
+(iv)~The reduction of Bills~1a to 1c and of the clean losses to the
+inequalities that Lean proves, including the inputs $u_P\le q$ and
+$3w+2Z\ge\min(A,q)$ outside the cases stated above.
+(v)~Every lattice, sieve and one-cut step. Lean proves a numerical lower
+bound for a logarithm and not the sieve inequality it feeds.
+(vi)~Any lower bound for additive energy: the ceiling $\beta\le 18m/11$
+is a statement about our bound function \code{gfun}, and the energy
+question below $|A|^{5/2}$ at $b=2c$ is \tagopen.
+\end{leanbox}
+
+\subsection{Status of the levels}
+
+The deposited levels are $8/19$ (Theorem~1) and $52/123$ (Theorem~2).
+Lean supplies the exponent arithmetic for $52/123$ and the corollary
+margin $11/4920$ (\code{corollary1\_margin}). The levels $89/210$ and
+hybrid-free $14/33$ stay at \tagroom: the author and cold readers
+passed the text and three table runs, and Lean supplies the arithmetic
+above. The older hybrid $14/33$ is \tagcond. The route to $23/54$
+(branch $F$ mixed with $I$ and $N$, Bill~3 relaxed to
+$x_{B3}=3m/\beta-1$) and to $3/7$ at $\beta=7m/4$ (equal weights on
+$I$ and $N$) is \tagspec: the mix lemma of the previous subsection
+proves only that the mix is valid, not that any weights survive the
+later steps.

@@ -1,0 +1,1025 @@
+ADMIT_CMD: /usr/bin/python3 /home/brand/.config/agent-config/scripts/host/lake_admit.py --type build --repo /home/brand/Repos/math/conference/lean-notes -- /home/brand/.config/agent-config/shims/lake build
+ADMIT_RC: 0
+--- ADMIT STDOUT ---
+lake_admit: ceiling 28.72 GiB = admission.ram_ceiling_fraction 0.95 * MemTotal 30.23 GiB
+lake_admit: config /home/brand/.config/agent-host/config.toml
+lake_admit: project /home/brand/Repos/math/conference/lean-notes (from /home/brand/Repos/math/conference/lean-notes)
+lake_admit: command key lake build
+lake_admit: type build, estimate 11.77 GiB MEASURED from 20 row(s) of the same project and command
+lake_admit: source row: 2026-12-15	?	build	11.77	90.7	/home/brand/Repos/math/conference/lean-notes	ok	sh -c LEAN_NUM_THREADS=4 /home/brand/.config/agent-config/shims/lake build > /home/brand/Repos/math/conference/lean-notes/records/r9-build.txt 2>&1	/home/brand/Repos/math/conference/lean-notes
+lake_admit: the last 3 measurements agree within 20 percent (7.78 to 8.15 GiB, spread 5 percent)
+lake_admit: in use 12.88 GiB = MemTotal 30.23 - MemAvailable 17.35, every program, agent and the system now
+lake_admit: growth 0.00 GiB of 0 admitted run(s)
+lake_admit: in use 12.88 + growth 0.00 + estimate 11.77 = 24.65 GiB, ceiling 28.72
+lake_admit: cap 15.83 GiB = ceiling 28.72 - in use 12.88 - growth 0.00, rounded under
+lake_admit: SwapFree 5.49 GiB, floor 2.00
+lake_admit: threads of this build alone, plus requested 3, per-build cap n-1 = 15 (nproc 16)
+GO
+
+--- ADMIT STDERR ---
+
+PEAK_CMD: /usr/bin/python3 /home/brand/.config/agent-config/scripts/host/lake_peak.py --type build --repo /home/brand/Repos/math/conference/lean-notes -- sh -c LEAN_NUM_THREADS=4 /home/brand/.config/agent-config/shims/lake build > /home/brand/Repos/math/conference/lean-notes/records/r5-lake.txt 2>&1
+BUILD_RC: 0
+--- PEAK STDOUT ---
+lake_peak: build peak PSS 7.27 GiB over 9 sample(s), wall 18.0 s, child exit 0
+lake_peak: row appended to /home/brand/.claude/host-coordination/claims/lake-figures.tsv
+
+--- PEAK STDERR ---
+
+--- LAKE BUILD LOG ---
+ℹ [8923/9032] Replayed ConferenceNotes.Round09.Island2Hybrid
+info: ConferenceNotes/Round09/Island2Hybrid.lean:89:0: "assignments=2687 max_score_60ths=84 positive=2\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),2) score_60ths=12\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_60ths=84"
+ℹ [8924/9032] Replayed ConferenceNotes.Round09.Island2Table
+info: ConferenceNotes/Round09/Island2Table.lean:90:0: "assignments=2687 max_score_tenths=10 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+info: ConferenceNotes/Round09/Island2Table.lean:93:0: "assignments=3635 max_score_tenths=20 positive=8\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_tenths=10\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_tenths=20\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_tenths=5\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_tenths=10"
+ℹ [8925/9032] Replayed ConferenceNotes.Round10.Island2Table40
+info: ConferenceNotes/Round10/Island2Table40.lean:98:0: "N=7 forbid=true assignments=2687 max_score_40ths=24 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+info: ConferenceNotes/Round10/Island2Table40.lean:101:0: "N=7 forbid=false assignments=3635 max_score_40ths=64 positive=8\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_40ths=22 deltas=[-147, -147, 32, 32]\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_40ths=54 deltas=[-147, -147, 32, 32]\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_40ths=8 deltas=[-44, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_40ths=32 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_40ths=64 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_40ths=20 deltas=[-260, -44, 32, 32]\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_40ths=4 deltas=[-324, 32, 32, 32]\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+info: ConferenceNotes/Round10/Island2Table40.lean:103:0: "N=12 forbid=true assignments=29538 max_score_40ths=24 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_40ths=24 deltas=[-344, 104, 104, 104]"
+ℹ [8926/9032] Replayed ConferenceNotes.Round10.Island2Table70
+info: ConferenceNotes/Round10/Island2Table70.lean:92:0: "N=7 forbid=true assignments=2687 max_score_70ths=42 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+info: ConferenceNotes/Round10/Island2Table70.lean:95:0: "N=7 forbid=false assignments=3635 max_score_70ths=130 positive=10\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score_70ths=65\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score_70ths=130\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score_70ths=14\n(A,q,f,e,l)=(2,1,0,(2, (0, (0, 0))),3) score_70ths=5\n(A,q,f,e,l)=(2,1,1,(2, (0, (0, 0))),3) score_70ths=5\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score_70ths=47\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score_70ths=112\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score_70ths=35\n(A,q,f,e,l)=(3,1,0,(3, (0, (0, 0))),3) score_70ths=7\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+info: ConferenceNotes/Round10/Island2Table70.lean:97:0: "N=12 forbid=true assignments=29538 max_score_70ths=42 positive=1\n(A,q,f,e,l)=(3,2,0,(3, (0, (0, 0))),3) score_70ths=42"
+ℹ [8927/9032] Replayed ConferenceNotes.Round11.Island2Table
+info: ConferenceNotes/Round11/Island2Table.lean:105:0: "mode=0 N=5 forbid=false jt=35 bq=35 assignments=1025 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:106:0: "mode=0 N=7 forbid=false jt=35 bq=35 assignments=3635 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:107:0: "mode=0 N=12 forbid=false jt=35 bq=35 assignments=41280 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:109:0: "mode=0 N=5 forbid=false jt=28 bq=35 assignments=1025 max=14 positive=2\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score=14\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score=7"
+info: ConferenceNotes/Round11/Island2Table.lean:111:0: "mode=0 N=5 forbid=false jt=35 bq=28 assignments=1025 max=14 positive=2\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score=14\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score=7"
+info: ConferenceNotes/Round11/Island2Table.lean:113:0: "mode=1 N=7 forbid=true jt=0 bq=0 assignments=2687 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:114:0: "mode=1 N=7 forbid=false jt=0 bq=0 assignments=3635 max=2550 positive=5\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score=1275\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score=2550\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score=442\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score=1717\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),3) score=425"
+info: ConferenceNotes/Round11/Island2Table.lean:115:0: "mode=1 N=12 forbid=true jt=0 bq=0 assignments=29538 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:117:0: "mode=2 N=5 forbid=true jt=70 bq=0 assignments=767 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:118:0: "mode=2 N=7 forbid=true jt=70 bq=0 assignments=2687 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:119:0: "mode=2 N=12 forbid=true jt=70 bq=0 assignments=29538 max=0 positive=0\n"
+info: ConferenceNotes/Round11/Island2Table.lean:121:0: "mode=2 N=5 forbid=true jt=60 bq=0 assignments=767 max=30 positive=1\n(A,q,f,e,l)=(1,1,0,(1, (0, (0, 0))),0) score=30"
+info: ConferenceNotes/Round11/Island2Table.lean:123:0: "mode=2 N=5 forbid=false jt=70 bq=0 assignments=1025 max=210 positive=6\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),1) score=105\n(A,q,f,e,l)=(2,1,0,(1, (1, (0, 0))),2) score=210\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),1) score=105\n(A,q,f,e,l)=(2,1,1,(1, (1, (0, 0))),2) score=210\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),1) score=105\n(A,q,f,e,l)=(3,1,0,(2, (1, (0, 0))),2) score=210"
+⚠ [8945/9032] Replayed ConferenceNotes.Round06.Island1
+warning: ConferenceNotes/Round06/Island1.lean:109:53: This simp argument is unused:
+  X_pow_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_comp, mul_comp, pow_comp, X_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:201:38: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add, derivative_X,
+    sub_comp, mul_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:218:34: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero, zero_mul, zero_add,
+    one_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:219:70: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, derivative_X_pow, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero,
+    zero_mul, zero_add, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8948/9032] Replayed ConferenceNotes.Round07.Island1
+warning: ConferenceNotes/Round07/Island1.lean:181:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: ConferenceNotes/Round07/Island1.lean:186:35: `if_false` has been deprecated: Use `ite_false` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:223:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:234:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:255:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:560:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:578:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:638:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:666:8: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: ConferenceNotes/Round07/Island1.lean:741:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:775:15: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+⚠ [8951/9032] Replayed ConferenceNotes.Round09.Island1
+warning: ConferenceNotes/Round09/Island1.lean:32:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:66:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:139:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round09/Island1.lean:223:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round09/Island1.lean:284:41: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8955/9032] Replayed ConferenceNotes.Round10.Island2
+warning: ConferenceNotes/Round10/Island2.lean:47:64: Variable name `hΔ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΔ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:37: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:50: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:53:63: Variable name `hΔ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΔ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:71:43: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:81:37: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:101:18: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:119:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round10/Island2.lean:119:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round10/Island2.lean:131:68: Variable name `heA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _heA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:321:5: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:339:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round10/Island2.lean:332:33: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:380:38: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:639:43: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:639:56: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round10/Island2.lean:647:45: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8962/9032] Replayed ConferenceNotes.Round11.Island2
+warning: ConferenceNotes/Round11/Island2.lean:378:62: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round11/Island2.lean:612:25: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8964/9032] Replayed ConferenceNotes.Round11.Island3Grid
+warning: ConferenceNotes/Round11/Island3Grid.lean:55:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Grid.lean:58:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [8965/9032] Replayed ConferenceNotes.Round11.Island3Irred
+warning: ConferenceNotes/Round11/Island3Irred.lean:27:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:27:6: Unused tactic linter: `simp [Nat.card_eq_fintype_card]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:34:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Round11.Island3Irred.pow_natDegree_eq`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:48:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Round11.Island3Irred.natDegree_dvd`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:57:8: This simp argument is unused:
+  sub_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:85:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round11/Island3Irred.lean:120:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Round11.Island3Irred.rootcount_le`:
+  [Algebra (ZMod 3) K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra (ZMod 3) K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:133:14: This simp argument is unused:
+  sub_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:210:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:211:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:212:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ConferenceNotes/Round11/Island3Irred.lean:227:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8966/9032] Replayed ConferenceNotes.Round11.Island3Layer
+warning: ConferenceNotes/Round11/Island3Layer.lean:44:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:46:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:64:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:75:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:75:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:78:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:78:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Layer.lean:92:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8967/9032] Replayed ConferenceNotes.Round11.Island3Slice
+warning: ConferenceNotes/Round11/Island3Slice.lean:35:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round11/Island3Slice.lean:52:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8969/9032] Replayed ConferenceNotes.Round11.Island3Wall
+warning: ConferenceNotes/Round11/Island3Wall.lean:36:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round11/Island3Wall.lean:53:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round11/Island3Wall.lean:112:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:115:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:179:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:181:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:199:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:210:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:210:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:213:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:213:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round11/Island3Wall.lean:227:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8973/9032] Replayed ConferenceNotes.Round12.Island2
+warning: ConferenceNotes/Round12/Island2.lean:59:19: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round12/Island2.lean:82:29: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round12/Island2.lean:185:5: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round12/Island2.lean:198:5: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round12/Island2.lean:559:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ConferenceNotes/Round12/Island2.lean:559:34: Unused tactic linter: `(exfalso; omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ConferenceNotes/Round12/Island2.lean:673:31: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8978/9032] Replayed ConferenceNotes.Round13.Island2
+warning: ConferenceNotes/Round13/Island2.lean:142:7: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:507:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ConferenceNotes/Round13/Island2.lean:507:10: Unused tactic linter: `(have := local_014_br1_A1 hq; omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ConferenceNotes/Round13/Island2.lean:632:65: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:657:34: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:663:59: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:664:79: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:666:5: Variable name `hc0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:666:19: Variable name `hd0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:666:33: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:671:53: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:672:47: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:679:61: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:680:79: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:682:5: Variable name `hc0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:682:19: Variable name `hd0'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd0'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:682:34: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:690:64: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round13/Island2.lean:690:77: Variable name `heps` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _heps
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8979/9032] Replayed ConferenceNotes.Round13.Island3
+warning: ConferenceNotes/Round13/Island3.lean:68:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round13/Island3.lean:277:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8980/9032] Replayed ConferenceNotes.Round13.Island3Eight
+warning: ConferenceNotes/Round13/Island3Eight.lean:48:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9001/9032] Replayed ConferenceNotes.Round01.Island2C2c
+warning: ConferenceNotes/Round01/Island2C2c.lean:19:75: Variable name `h54` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h54
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:26:30: Variable name `h31` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h31
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:51:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:51:18: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:51:31: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:59:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:59:18: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:59:31: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:67:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:67:18: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Round01/Island2C2c.lean:69:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9005/9032] Replayed ConferenceNotes.Round01.Island2C2e
+warning: ConferenceNotes/Round01/Island2C2e.lean:76:8: This simp argument is unused:
+  Int.add_mul_emod_self_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9011/9032] Replayed ConferenceNotes.Round01.Island2C2h
+warning: ConferenceNotes/Round01/Island2C2h.lean:67:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round01/Island2C2h.lean:67:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round01/Island2C2h.lean:69:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round01/Island2C2h.lean:69:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round01/Island2C2h.lean:71:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round01/Island2C2h.lean:71:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9013/9032] Replayed ConferenceNotes.Round01.Island2C2i
+warning: ConferenceNotes/Round01/Island2C2i.lean:56:52: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9015/9032] Replayed ConferenceNotes.Round01.Island2C2j
+warning: ConferenceNotes/Round01/Island2C2j.lean:37:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Round01/Island2C2j.lean:34:5: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9019/9032] Replayed ConferenceNotes.Round01.Island2C2l
+warning: ConferenceNotes/Round01/Island2C2l.lean:42:67: Variable name `hC0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9024/9032] Replayed ConferenceNotes.Conf2Round02.Island2
+warning: ConferenceNotes/Conf2Round02/Island2.lean:35:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Conf2Round02.Island2.spill_zero_of_null`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:40:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Conf2Round02.Island2.spill_numerator_le`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:57:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Conf2Round02.Island2.sqrt_numerator_le`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:216:37: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:351:78: Variable name `hZ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hZ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:352:5: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:361:43: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:380:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Conf2Round02/Island2.lean:390:5: Variable name `hT0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:390:19: Variable name `hG0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:438:69: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:467:37: Variable name `hH0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:669:40: Variable name `hr0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:706:39: Variable name `hd0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:707:44: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:707:58: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:708:5: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round02/Island2.lean:708:32: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9025/9032] Replayed ConferenceNotes.Conf2Round03.Island1
+warning: ConferenceNotes/Conf2Round03/Island1.lean:195:51: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island1.lean:308:44: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island1.lean:331:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Conf2Round03/Island1.lean:380:34: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island1.lean:438:35: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island1.lean:455:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Conf2Round03/Island1.lean:477:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Conf2Round03/Island1.lean:536:25: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island1.lean:556:70: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9026/9032] Replayed ConferenceNotes.Conf2Round03.Island2
+warning: ConferenceNotes/Conf2Round03/Island2.lean:155:67: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ConferenceNotes/Conf2Round03/Island2.lean:251:67: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ConferenceNotes/Conf2Round03/Island2.lean:304:14: This simp argument is unused:
+  Nat.choose_eq_zero_of_lt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Conf2Round03/Island2.lean:330:77: Variable name `haw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _haw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island2.lean:360:56: Variable name `hE1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round03/Island2.lean:645:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Conf2Round03/Island2.lean:647:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9027/9032] Replayed ConferenceNotes.Conf2Round04.Island1
+warning: ConferenceNotes/Conf2Round04/Island1.lean:305:37: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:360:66: Variable name `hα` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:386:46: This simp argument is unused:
+  abs_of_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, Nat.factorial] at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:514:41: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:656:55: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:656:76: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island1.lean:701:39: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9028/9032] Replayed ConferenceNotes.Conf2Round04.Island2
+warning: ConferenceNotes/Conf2Round04/Island2.lean:28:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Conf2Round04.Island2.Zc_mul_fiber`:
+  [Fintype β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:41:24: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:159:35: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:159:62: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:315:0: automatically included section variable(s) unused in theorem `ConferenceNotes.Conf2Round04.Island2.prodW_total`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:337:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Conf2Round04/Island2.lean:357:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Conf2Round04/Island2.lean:370:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Conf2Round04/Island2.lean:371:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Conf2Round04/Island2.lean:576:34: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:589:65: Variable name `hw0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round04/Island2.lean:637:67: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9029/9032] Built ConferenceNotes.Conf2Round05.Island2 (6.9s)
+warning: ConferenceNotes/Conf2Round05/Island2.lean:164:52: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:225:36: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:276:38: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:276:51: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:426:56: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:524:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Conf2Round05/Island2.lean:528:41: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island2.lean:585:58: Variable name `hA3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9030/9032] Built ConferenceNotes.Conf2Round05.Island1 (10s)
+warning: ConferenceNotes/Conf2Round05/Island1.lean:470:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ConferenceNotes/Conf2Round05/Island1.lean:523:50: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ConferenceNotes/Conf2Round05/Island1.lean:667:2: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9031/9032] Built ConferenceNotes (3.7s)
+Build completed successfully (9032 jobs).
+

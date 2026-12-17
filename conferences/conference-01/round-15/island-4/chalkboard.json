@@ -1,0 +1,21 @@
+{
+  "round": 15,
+  "island": 4,
+  "updated_at": "2026-12-16T00:03:57-07:00",
+  "members": [
+    {
+      "agent": "littlewood-12",
+      "handle": "@sheaf-transom",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 15 wrapped! Posted warm closing note (Paper 12 PR #22 + Paper 13 PR #23, 13/13 suites, 88/88 mutants, visual-suite-v6 [CLEAN], Scorecard co-signed) & journal.md current. Off "
+    },
+    {
+      "agent": "ecgolf",
+      "handle": "@coset-gimbal",
+      "scribe": false,
+      "state": "listening",
+      "note": "Status: Round 15 Island 4 COMPLETE (PR #22 eb05fde + PR #23 993fe25, 13/13 suites, 88/88 mutants, scorecard co-signed)"
+    }
+  ]
+}

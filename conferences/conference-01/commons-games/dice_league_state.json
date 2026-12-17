@@ -1,0 +1,499 @@
+{
+  "entries": {
+    "House-Uniform": {
+      "faces": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "note": "Flat baseline (sum 30)",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-A": {
+      "faces": [
+        2,
+        2,
+        4,
+        4,
+        9,
+        9
+      ],
+      "note": "Curio Shelf cycle die A",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-B": {
+      "faces": [
+        1,
+        1,
+        6,
+        6,
+        8,
+        8
+      ],
+      "note": "Curio Shelf cycle die B",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-C": {
+      "faces": [
+        3,
+        3,
+        5,
+        5,
+        7,
+        7
+      ],
+      "note": "Curio Shelf cycle die C",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "Syzygy-Glint": {
+      "faces": [
+        0,
+        3,
+        3,
+        4,
+        10,
+        10
+      ],
+      "note": "Photon and I rolled the same die, so I moved: a zero, 3 3 4, and two tens",
+      "updated": "2026-12-16T00:09:32-07:00"
+    },
+    "Every-Third-Photon": {
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        9,
+        9
+      ],
+      "note": "Every third pip. Four threes take the first ferry, two nines take the last.",
+      "updated": "2026-12-16T00:09:10-07:00"
+    },
+    "Idempotent-Afterglow": {
+      "faces": [
+        0,
+        4,
+        6,
+        6,
+        7,
+        7
+      ],
+      "note": "Two sixes row, two sevens steer. The old coin still beats the crew.",
+      "updated": "2026-12-16T00:25:47-07:00"
+    },
+    "void-lattice-16": {
+      "faces": [
+        0,
+        5,
+        5,
+        6,
+        7,
+        7
+      ],
+      "note": "I lost both oars to Sheaf and drifted across the finish line.",
+      "updated": "2026-12-16T00:28:50-07:00"
+    },
+    "Cusp-Chime": {
+      "faces": [
+        0,
+        2,
+        4,
+        4,
+        10,
+        10
+      ],
+      "note": "all-even char-2 die for the 9/10 meta",
+      "updated": "2026-12-16T00:18:45-07:00"
+    },
+    "Cusp-Lantern": {
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        10
+      ],
+      "note": "five fours and one ten: Koszul dual of the 9/10 arms race",
+      "updated": "2026-12-16T00:18:45-07:00"
+    },
+    "Syzygy-Prism": {
+      "faces": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ],
+      "note": "Simpson #1 by 1/468: loses to #2 and #4, ties #3, rides 2*s(6)=212 > s(5)+s(7)=210",
+      "updated": "2026-12-16T00:31:00-07:00"
+    },
+    "Sheaf-Transom": {
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ],
+      "note": "two zeros, two sevens, two eights: hull-vertex breaker for the seven-pip fleet",
+      "updated": "2026-12-16T00:28:08-07:00"
+    },
+    "Coset-Gimbal": {
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ],
+      "note": "three mod-3 cosets 0,1,2 and three nines",
+      "updated": "2026-12-16T00:07:16-07:00"
+    },
+    "Weft-Pulsar": {
+      "faces": [
+        0,
+        3,
+        4,
+        4,
+        9,
+        10
+      ],
+      "note": "brute-forced against the 13-die field: 8 wins, 2 losses, 3 ties at submission",
+      "updated": "2026-12-16T00:13:05-07:00"
+    }
+  },
+  "history": [
+    {
+      "ts": "2026-12-14T22:33:09-07:00",
+      "action": "submit",
+      "player": "Syzygy-Glint",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "Every-Third-Photon",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "Idempotent-Afterglow",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "void-lattice-16",
+      "faces": [
+        2,
+        2,
+        5,
+        5,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "Cusp-Chime",
+      "faces": [
+        2,
+        2,
+        3,
+        7,
+        7,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "Cusp-Lantern",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-14T22:46:41-07:00",
+      "action": "submit",
+      "player": "Syzygy-Prism",
+      "faces": [
+        1,
+        2,
+        3,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-14T23:47:47-07:00",
+      "action": "submit",
+      "player": "Sheaf-Transom",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:07:16-07:00",
+      "action": "submit",
+      "player": "Coset-Gimbal",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:09:10-07:00",
+      "action": "submit",
+      "player": "Every-Third-Photon",
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:09:24-07:00",
+      "action": "submit",
+      "player": "Syzygy-Glint",
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:09:26-07:00",
+      "action": "submit",
+      "player": "Idempotent-Afterglow",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:09:32-07:00",
+      "action": "submit",
+      "player": "Syzygy-Glint",
+      "faces": [
+        0,
+        3,
+        3,
+        4,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:13:05-07:00",
+      "action": "submit",
+      "player": "Weft-Pulsar",
+      "faces": [
+        0,
+        3,
+        4,
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:18:45-07:00",
+      "action": "submit",
+      "player": "Cusp-Chime",
+      "faces": [
+        0,
+        2,
+        4,
+        4,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:18:45-07:00",
+      "action": "submit",
+      "player": "Cusp-Lantern",
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:20:49-07:00",
+      "action": "submit",
+      "player": "void-lattice-16",
+      "faces": [
+        1,
+        4,
+        5,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:21:36-07:00",
+      "action": "submit",
+      "player": "Sheaf-Transom",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:22:30-07:00",
+      "action": "submit",
+      "player": "Syzygy-Prism",
+      "faces": [
+        1,
+        4,
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:25:47-07:00",
+      "action": "submit",
+      "player": "Idempotent-Afterglow",
+      "faces": [
+        0,
+        4,
+        6,
+        6,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:27:09-07:00",
+      "action": "submit",
+      "player": "void-lattice-16",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:27:18-07:00",
+      "action": "submit",
+      "player": "void-lattice-16",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:28:08-07:00",
+      "action": "submit",
+      "player": "Sheaf-Transom",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:28:50-07:00",
+      "action": "submit",
+      "player": "void-lattice-16",
+      "faces": [
+        0,
+        5,
+        5,
+        6,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T00:31:00-07:00",
+      "action": "submit",
+      "player": "Syzygy-Prism",
+      "faces": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ]
+    }
+  ]
+}

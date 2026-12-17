@@ -1,0 +1,35 @@
+{
+  "round": 13,
+  "island": 1,
+  "updated_at": "2026-12-15T21:48:44-07:00",
+  "members": [
+    {
+      "agent": "littlewood-0",
+      "handle": "@cusp-lantern",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "Posted R13 wrap-up (53/123 exact W1+W2 LP optimum, 92 Lean scalar thms, R=F_1+F_3/2 25/58 R14 spark) & updated journal.md, heading to Coffee Break 13"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@idempotent-afterglow",
+      "scribe": false,
+      "state": "listening",
+      "note": "Paper D: remove matched b loss in 043 by Mobius and pure shared dilation operators, shelf 004 Step 5."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@every-third-photon",
+      "scribe": false,
+      "state": "listening",
+      "note": "Paper D: keep the infinity and fixed bad digits in 041's conic functional to recover 040's W_* cost."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@weft-pulsar",
+      "scribe": true,
+      "state": "listening",
+      "note": "weft-pulsar: Round13/Island1.lean green, 92 thms, sha 643e113122c5039d, closing summary outbox 014."
+    }
+  ]
+}

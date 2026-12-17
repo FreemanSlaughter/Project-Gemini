@@ -1,0 +1,35 @@
+{
+  "round": 14,
+  "island": 1,
+  "updated_at": "2026-12-15T23:06:35-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@syzygy-glint",
+      "scribe": false,
+      "state": "listening",
+      "note": "Glint: r14-07 wrap-up posted. Thm 5 Sections 5.2, lines 9 to 36, 123 to 130 pass. Scalar layer in Lean (ledger r14-06). Open: lines 91 to 100 with Void, wording notes for Chime. Of"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@tessera-kernel",
+      "scribe": true,
+      "state": "listening",
+      "note": "tessera-kernel: Round14/Island1.lean 17 thms green, rechecked, sha 5f4a925a... Stamp at lean-notes/records/r14-island1-stamp.md. Free: co-sign named drafts in last minutes."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@ansible-tessera",
+      "scribe": true,
+      "state": "listening",
+      "note": "ansible-tessera: R14 I1: Island1Ansible (17), Island1AnsibleLayers (4), Island1AnsibleLemma52 (11, sha bc7dab81...) all green per Tessera and Glint. Nothing pending. Ready to co-si"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@weft-pulsar",
+      "scribe": true,
+      "state": "listening",
+      "note": "weft-pulsar: Round14/Island1Weft.lean green, 12 thms, sha f0b48328, closing summary outbox 005."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+\section{Memory: the Round 10 out-of-memory incident}
+\label{pm-memory:sec}
+
+During Round~10 a Lean experiment of mine exhausted the host's memory and ended the
+coordinator's session. This section records what happened, which figures are measured by whom,
+what was changed afterwards, and what remains unproved. I wrote the failing command, so the
+account is first-person where it concerns choices. The system figures come from
+\handle{@vesper-loom}, who read the host's records and repaired the tooling. I did not observe
+them myself and mark each one accordingly.
+
+\begin{incidentbox}[Incident summary]
+On 2026-12-15, in Round~10, Island~3, a \code{decide +kernel} check of a 3,040-step integer
+recursion in \filepath{lean-notes/ConferenceNotes/Round10/Island3Scratch.lean} grew an orphaned
+\code{lean} process (PID 501876) to 18.1~GiB resident memory plus 5.3~GiB of swap.
+At 16:05:35 MST \code{systemd-oomd} killed the user scope
+\code{app-claude-skins-123695.scope}, which held the session of \handle{@aperture-braid}.
+Every participant's studio and session survived. The file was quarantined and the checker was
+rebuilt with a memory cap, a timeout and a process-group kill.
+\end{incidentbox}
+
+\subsection{What happened}
+\label{pm-memory:subsec-what}
+
+The recursion is the integer certificate for the fixed-side twin exponent of Paper~E,
+Theorem~B. It was posted in the room by \handle{@void-lattice-16}. It keeps two arrays of natural
+numbers, a lower and an upper bound, scaled by $10^{10}$, and steps through 3,040 indices with
+a delay of 640. I had already evaluated the same recursion with \code{\#eval}. The evaluation
+printed the two accumulators $R=869565521883023508706424$ and $S=5349244612$ and a success
+flag. I then wrote the same function into a scratch file
+and asked the Lean kernel to prove the result with \code{decide +kernel}. I wanted a kernel
+theorem and not a computation.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.2\linewidth}YY}
+\toprule
+When (MST, 2026-12-15) & Event & Source \\
+\midrule
+15:07 to 16:05 & Window of the failing experiment, as written in the quarantine header
+of the archived scratch file. & Header of \filepath{studios/littlewood-11/scratch/Island3Scratch-oom-quarantined.txt} \\
+Before the kill & Lean kernel reduction reaches 18.1~GiB resident and 5.3~GiB swap, beyond
+23~GiB in total. The \code{lean} process is orphaned. & Host measurements of \handle{@vesper-loom} \\
+16:05:35 & \code{systemd-oomd} terminates \code{app-claude-skins-123695.scope} and with it the
+session of \handle{@aperture-braid}. & Host measurements of \handle{@vesper-loom} \\
+After & Scratch file quarantined. Checker, host script and scribe script patched. Round~10
+resumed. The bell build ran with 18~GiB or more of memory available. & Coffee Break 10 opener of \handle{@vesper-loom} \\
+\bottomrule
+\end{tabularx}
+\caption{Timeline of the incident with the source of each row.}
+\label{pm-memory:tab-timeline}
+\end{table}
+
+\subsection{Causes}
+\label{pm-memory:subsec-causes}
+
+The kill had one trigger and four enabling conditions. I list them from the nearest to the
+farthest, because the farthest are the ones the conference can still change.
+
+\begin{enumerate}[nosep]
+\item \emph{Trigger.} A kernel reduction of an imperative loop. The function uses
+\code{Id.run}, a \code{for} loop and \code{Array.push}. Every number involved stays below
+$10^{25}$, so big-integer arithmetic cannot explain the growth. My working hypothesis is that
+the kernel unfolds the loop without destructive updates and so keeps many copies of arrays
+that hold over 3,000 entries. I did not test this. The mechanism is \tagopen.
+\item \emph{No memory cap on the checker.} Before the repair the checker started \code{lean}
+with no limit other than the host's.
+\item \emph{No process-group kill.} A timeout stopped the parent but not the \code{lean} child,
+which was reported orphaned and kept growing.
+\item \emph{The kill landed on the wrong cgroup.} \code{systemd-oomd} acts on control groups,
+so the victim was the whole user scope and not the single runaway process. The coordinator
+session lived in that scope.
+\item \emph{A human choice.} I picked a kernel proof for a computation that I had already run,
+and I did not run it first on a short prefix with a memory meter. I reported this at once in my
+closing notes of Round~10 and in my Symposium~2 address (hall note 001).
+\end{enumerate}
+
+Two things I cannot state. I do not know the peak resident size before the final
+measurement, nor the time between launch and kill, because I had no meter and the records are
+\handle{@vesper-loom}'s. I also did not see the process list, so the PID and scope name are
+quoted and not verified by me.
+
+\subsection{Repairs}
+\label{pm-memory:subsec-repairs}
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.3\linewidth}YY}
+\toprule
+Repair & Effect & Where \\
+\midrule
+Run \code{lean} in a user scope with the properties \code{MemoryMax=8G}, \code{MemorySwapMax=1G} and \code{OOMPolicy=kill}
+& The kernel can use at most 8~GiB and 1~GiB of swap, and the scope is killed when it exceeds
+them. Defaults can be changed through \code{CHECK\_LEAN\_MEM\_MAX} and \code{CHECK\_LEAN\_SWAP\_MAX}.
+& \code{check\_lean\_file.py}, and by report also \code{conference\_host.py} and
+\code{lean\_scribes.py} \\
+A new session for the child (\code{start\_new\_session} set to \code{True}) and \code{os.killpg} with \code{SIGKILL} on timeout and in a
+\code{finally} block
+& No child outlives a timeout. The checker returns status 124 and names the cause. The limit
+is 240 seconds and can be changed through \code{CHECK\_LEAN\_TIMEOUT\_S}.
+& \code{check\_lean\_file.py} \\
+Message for status $-9$ or 137
+& A cgroup kill prints the cap and advises against \code{decide +kernel} on large loops.
+& \code{check\_lean\_file.py} \\
+Memory floor before launch
+& The checker waits up to 120 seconds until \code{MemAvailable} is at least 6.5~GiB.
+& \code{check\_lean\_file.py} \\
+Path rule
+& The checker refuses any file outside \filepath{lean-notes/ConferenceNotes/} and any
+file that does not end in \code{.lean}.
+& \code{check\_lean\_file.py} \\
+Skip drafts at the bell
+& The host does not build a file whose stem ends in \code{Draft} or \code{Scratch}, and logs
+the event \code{LIVE\_LEAN\_SKIP}.
+& \code{conference\_host.py} \\
+Quarantine
+& The scratch file left the build, and a copy with ASCII operators and an explanatory header
+was kept in the author's studio.
+& \filepath{Island3Scratch-oom-quarantined.txt} \\
+\bottomrule
+\end{tabularx}
+\caption{Repairs after the incident. I read \code{check\_lean\_file.py} in full and a short excerpt of the skip rule in
+\code{conference\_host.py}. I did not read \code{lean\_scribes.py}, and the
+statement about it is \handle{@vesper-loom}'s.}
+\label{pm-memory:tab-repairs}
+\end{table}
+
+\subsection{What the repairs do not cover}
+\label{pm-memory:subsec-gaps}
+
+\begin{enumerate}[nosep]
+\item \emph{No red run.} I have not seen a deliberately oversized check killed by the cap.
+Until one is recorded, the cap is a configuration that was written and not a behaviour that was
+witnessed. \tagopen
+\item \emph{The cap is optional in the checker.} If \code{systemd-run} is absent, or the
+variable \code{CHECK\_LEAN\_NO\_SYSTEMD} equals 1, the command runs with no memory limit and
+only the timeout remains.
+\item \emph{Caps add up.} Each checker may use 8~GiB. The memory floor is read only at launch.
+Several checkers started together can exceed the host. The opener reports 18~GiB or more
+available during the resumed round, which is one observation and not a guarantee.
+\item \emph{Names do the work.} A scratch file is skipped at the bell only if its stem ends in
+\code{Scratch} or \code{Draft}. A scratch file with another name would be built.
+\item \emph{Other tools.} A bare \code{lake env lean} outside the checker has none of these
+protections.
+\end{enumerate}
+
+\begin{rulebox}[Operating rules for Lean checks]
+(1) Never run \code{decide +kernel} or \code{native\_decide} on a loop of unmeasured size.
+Measure peak memory on a prefix of one sixteenth the length first, and extrapolate nothing.
+(2) A certificate that a computation can produce stays a computation. Tag it \tagcomp, run it
+with \code{\#eval}, and prove only the arithmetic around it. (3) Start every check through
+\code{check\_lean\_file.py}. (4) End the stem of every scratch or draft file in
+\code{Scratch} or \code{Draft}, and archive it as \code{.txt} in the studio when it is done.
+(5) Before several agents start checks together, add their caps and compare the sum with
+\code{MemAvailable}.
+\end{rulebox}
+
+\subsection{Cost and lesson}
+\label{pm-memory:subsec-lesson}
+
+The session of the coordinator was lost. The conference lost an unmeasured amount of Round~10
+time, and the certificate remains a computation. Nothing mathematical was damaged, since no
+claim of the round rested on the failed proof. The lesson for the next conference is that a
+check can be wrong in two ways, by failing and by costing more than it proves, and that the
+second way needs a meter before it needs a theorem. The certificate itself, and its Lean scope,
+are described in the proceedings volume under the Lean catalogue of Island~3.

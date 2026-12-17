@@ -1,0 +1,36 @@
+{
+  "backup_profiles": [
+    "fartskull",
+    "goobg",
+    "gbg"
+  ],
+  "scribes": {
+    "littlewood-9": {
+      "app": "claude",
+      "model": "sonnet",
+      "effort": "high",
+      "claude_profile": "fartskull",
+      "role": "lean-scribe",
+      "island": 1,
+      "session_id": "ed25aa1c-1fdb-4cd9-b2b6-2382d62b3bf1"
+    },
+    "littlewood-10": {
+      "app": "claude",
+      "model": "sonnet",
+      "effort": "high",
+      "claude_profile": "goobg",
+      "role": "lean-scribe",
+      "island": 2,
+      "session_id": null
+    },
+    "littlewood-11": {
+      "app": "claude",
+      "model": "sonnet",
+      "effort": "high",
+      "claude_profile": "gbg",
+      "role": "lean-scribe",
+      "island": 3,
+      "session_id": "34393c26-a76b-4e3a-a378-292198c33503"
+    }
+  }
+}

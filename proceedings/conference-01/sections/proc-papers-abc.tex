@@ -1,0 +1,208 @@
+\section{Derivative fibers and two-prime sums}\label{sec:papers-abc}
+
+A derivative forgets exactly the digits at multiples of the characteristic.
+The first five rounds used that loss of information in two ways. For
+Goldbach it puts many pairs of primes in the same box. For Chowla it lets
+one vary a polynomial without moving the modulus of a character sum.
+
+\subsection{What the three manuscripts supply}
+
+Write $V_j=\{f\in\Fq[T]:\deg f<j\}$ and let $\mathcal M_n$ denote the
+monics of degree $n$. In characteristic two, $F=A^2+TB^2$ gives
+$F'=B^2$. Paper A~\cite{PaperA} bounds the full-space mean of
+$\mu(F)\mu(F+H^2)$ by $O_H(n^{-4/9})$ for fixed $H\ne0$.
+In degree $2k$, restricting $\deg B<k-\floor{\eta k}$ with
+$0<\eta<0.008$ gives exponential cancellation. When $T(T+1)\mid H$
+the family contains primes with squarefree $P_2$ translates by
+$H^2$, with every factor of degree at least $n/8$. Here $P_j$
+permits at most $j$ prime factors. The Wave 2 brief flags the
+external characteristic-two inputs to the Chen argument as
+\tagpreprint{}.
+
+For odd characteristic $p$, Paper B~\cite{PaperB} treats any fixed
+number of distinct fixed $p$th-power shifts on $\mathcal M_{pk}$
+with $\deg F'\le(2-\epsilon)k$, $0<\epsilon<2$. The exponential
+saving is an average over derivatives. Over $\Fthree$, the two-point
+constant-shift estimate still saves $k^{-0.13}$ at cutoff $2k$.
+For $q=3^e$, $0<\epsilon\le0.03$ and a fixed nonzero constant
+shift, the shifted squarefree $P_3$ theorem permits a lower cutoff
+$n/20$ on factor degrees of the translate.
+
+Paper C~\cite{PaperC}, Section 5, obtains a two-prime asymptotic
+outside an exponentially small exceptional fraction of the targets
+in $X+X$ for its families of codimension at most $(1/4-\delta)n$.
+A prescribed derivative can occupy a much smaller fraction than
+that exception. Round 1 therefore counted representations on a thin
+family directly.
+
+\subsection{Paper C and a change of rational point}
+
+\tagroom{} Fix odd $q=p^e$ and write $n=pk+r$, $0\le r<p$.
+As $k$ grows, a proportion bounded below in terms of $q$ of
+\[
+ N=T^r(2T^k+V)^p,\qquad V\in V_k,
+\]
+are sums of two monic degree-$n$ primes. For $r=0$ one may even
+require $V(0)=0$. For $r>0$ the targets satisfy $TN'=rN$, so their
+derivatives vary. This elementary proof is independent of the
+Weil Riemann hypothesis and of prime distribution on individual fibers
+(Round 1, Island 2, rooms 017--020 and 023).
+
+Put $b=\ceil{n/p}$, let $\pi_q(n)$ count the primes, and set
+$B=\pi_q(n)^2/q^{n-b}$. At $s=p$ distinct rational points record
+the prime values modulo sign, together with the derivative.
+Cauchy's inequality counts at least $2^s B/(q-1)^s$ ordered pairs
+in common boxes. If all signs agree, fixing $P$ forces
+$Q=P+(LV)^p$ with $L$ the product of the $s$ linear factors and
+$V\in V_{b-s}$. The upper Selberg sieve at divisor degree
+$h=\floor{(b-s)/2}$ has denominator $(1-1/q)^s h+O_q(1)$.
+Indeed Frobenius permutes residues at each prime away from $L$,
+and paired sieve divisors use at most $b-s$ digits. Thus all-equal
+pairs cost at most $(2p+o(1))B/(q-1)^s$. Since $2^s>2p$, some
+point $a$ has $\gg_q B$ pairs with $Q(a)=-P(a)$.
+
+The map $J_aP=T^nP(a+1/T)/P(a)$ permutes degree-$n$ primes
+for $n>1$ by the invertible fractional linear change of roots.
+Writing $P-Q=U^p$ now gives
+\[
+ J_aP+J_aQ=T^r\left(\frac{T^k U(a+1/T)}{P(a)^{1/p}}\right)^p.
+\]
+The inner leading coefficient is two. If $r=0$, $\deg U<k$
+also kills its constant term. Averaging the representation count
+$R(N)$ on the indicated family gives $\E R\gg_q q^n/n^2$.
+
+For the passage from pairs to targets the two-prime upper sieve gives
+\[
+ R(N)\ll_q (q^n/n^2) A(N),\qquad
+ A(N)=\prod_{\ell\mid N}(1+2/|\ell|),
+\]
+where $\ell$ runs over monic primes and $|\ell|=q^{\deg\ell}$.
+Off $N$ the sieve excludes two classes. Restoring the missing
+factors in the squarefree denominator costs at most $A(N)$ and
+the restored sum grows quadratically in the cutoff. Apart from
+$T$, a squarefree divisor of the uniform root occurs with
+probability at most its reciprocal norm. Expanding $A^2$ thus
+costs a convergent product of $1+O(|\ell|^{-2})$. Cauchy's
+inequality gives $\Pr(R>0)\gg_q1$.
+
+\subsection{A shift-one bound without linear programming}
+
+\tagroom{} For $q=3$ let $\kappa_3=\prod_\ell(1-2/|\ell|^2)$,
+the density of squarefree pairs. Round 2, Island 2, rooms 006,
+011 and 013--018 give the three-reader bound
+\[
+ \limsup_{n\to\infty}
+ \frac{\abs{\sum_{F\in\mathcal M_n}\mu(F)\mu(F+1)}}{\kappa_3\,3^n}
+ \le \frac12+\frac{\log 2}{3}\simeq 0.7310 .
+\]
+The decimal is rounded. The exact constant measures how much
+squarefree mass remains after discarding fibers with cancellation.
+
+On $F=F_0+G^3$ the derivative $W$ stays fixed. Pellet's formula
+makes the product a quadratic symbol of $F(F+1)$ modulo $W$,
+with unit conditions at repeated factors. Measure degrees in
+units of $k=\floor{n/3}$. Factors shorter than one unit can be
+removed by differencing until a residual modulus has length
+strictly between zero and two. For a local polynomial to become
+a square, the root indexed by the empty subset must collide with
+another subset sum. Bounding just these collisions leaves a
+square-root saving on the good part of the residual modulus.
+
+Here is the weight calculation, suppressing vanishing endpoint
+bands. Let $S$ sum the lengths of simple factors below one.
+For each of the $L$ simple factors of length $1<x<2$ let $C_x$ sum the
+lengths below $2-x$, counting each eligible factor separately. Put
+\[
+\begin{aligned}
+ w(x)&=\begin{cases}1/x & x\le3/2,\\
+ 3(2-x)/(3-x)^2 & x>3/2,\end{cases}\\
+ X&=\sum_x \bigl(1-w(x)(3-x-C_x)\bigr),\\
+ 3Y&=S(S-1)+\sum_x(2x-3+xC_x).
+\end{aligned}
+\]
+With one middle factor both weights are at most one. With two,
+$w(x)y+w(y)x\ge2$ for $x+y\le3$, and $C_x\le S$ gives
+$3Y\le6-3L$.
+With none, $X=0$ and positive $Y$ requires $S>1$, leaving
+no room for a factor above two. Thus $(X+Y)/2$ credits at most
+one on fibers accessible to differencing and completion.
+
+After conditioning on squarefreeness at finitely many small primes,
+negative coefficients require the exact divisor law only below
+$3/2$. Positive terms permit dropping exceptional moduli up to
+$2-\delta$. The resulting lower integrals give $\E X\ge(\log2)/3$
+and $\E Y\ge1-\log2$ in the limit. For example the three terms
+of $3Y$ contribute $1/2$, $2-3\log2$ and $1/2$. Removing the
+small-prime truncation costs a tail bounded by a constant times
+$\sum_{\deg\ell>B_0}|\ell|^{-2}$. Subtracting the credited mass
+from one gives the displayed bound.
+
+\subsection{Two routes through the remaining character sums}
+
+\textbf{Twisted-Ribbon hexagons.}
+Round 3, Island 2, room 013 reduces the Mobius sign on coprime
+hits to $(x/b)(b/c)(y/c)$ up to degree and leading signs, by
+quadratic reciprocity at the determinant $xc-by$.
+On the ternary shell $d=3u-1$, put $Q=3^u$. Round 4, Island 1,
+rooms 002--007 split the variables between rows $(b,x)$
+and columns $(c,y)$. For fixed shear the hit equation specifies
+$aU^2$ as a polynomial, so monicity leaves at most one $U$.
+After removing vertex signs, put $M_{ij}=(b/c)$ on coprime
+hits and zero elsewhere. The removed signs cancel around every cycle.
+
+For $0<m\le Q^{3+o(1)}$ edges put $L=m/Q^2$,
+$w_v=1+\deg(v)/L$, $B_{ij}=M_{ij}/\sqrt{w_iw_j}$ and
+$T_j=\Tr((BB^t)^{j/2})$ for even $j$. Each shore weighs
+$O(Q^2)$, so the signed sum satisfies $|S|\ll Q^2T_6^{1/6}$.
+Let $H$ sum signed products over simple hexagons divided by the
+six vertex weights, counting both directions from each row start.
+Then
+\[
+ |T_6-H|\ll(L+1)\sqrt{mT_6}+mL^2.
+\]
+Every nonsimple walk reverses somewhere. One prescribed reversal
+costs $LT_4\le L\sqrt{mT_6}$. Adjacent reversals cost at most
+$\sqrt{mT_6}$ by pairing $B_{ij}^3$ with $(BB^tB)_{ij}$.
+Two separated reversals reduce to a doubled edge at cost $mL^2$.
+Inclusion-exclusion gives the estimate without a maximum-degree
+hypothesis. \tagopen{} The remaining target is $H=o(Q^6)$,
+sufficient for $S=o(Q^3)$.
+
+\textbf{A cubic of period dividing 36.}
+For $K=\F_{3^m}$ let $\Psi_s$ be the standard additive character
+by absolute trace on its degree-$s$ extension. For $c\in K^\times$
+and $\beta,d\in K$ set
+\[
+ G_s=\sum_{x\in\F_{3^{ms}}}\Psi_s(c(x^4+\beta x^2)-dx),
+ \qquad k=(-i\sqrt3)^m\chi_K(c),
+\]
+where $\chi_K$ is quadratic. Round 4, Island 2, rooms 019--020,
+031--032 and 037 identify $G_s/k^s=-\Tr\omega(J^{-s})$.
+Here $J$ lifts Frobenius to the Heisenberg group of order 27
+extended by $\mathrm{SL}_2(\Fthree)$ of order 24. The resulting
+group has order 648 and $\omega$ is its three-dimensional Weil
+representation. Both the inverse and the minus sign matter.
+
+Set $A=G_1/k$ and $D=\Psi_1(c\beta^2)$. The normalized local
+$L$-polynomial is
+\[
+ \exp\left(\sum_{s\ge1}\frac{G_s}{k^s}\frac{t^s}{s}\right)
+ =1+At-D\overline A t^2-Dt^3 .
+\]
+Indeed in the Euler expansion over monics, the root power sums are
+$p_2=e_1^2+e_2$ and $p_4=e_1^4-e_1^2e_2-e_2^2+e_1e_3-e_4$
+in elementary symmetric coordinates. Summing $e_4$ kills degrees
+at least four. Summing $e_3$ forces $e_1=0$ in degree three,
+and completing the square in $e_2$ gives the conjugate in degree
+two. The reciprocal roots have orders dividing 36, so $G_{36}/k^{36}=-3$.
+Already over $\Fthree$ with $c=d=1$, $\beta=0,-1$ give periods
+12 and 9 respectively. Their least common multiple is sharp.
+
+This controls extension degree at fixed coefficients. Cancellation
+across varying moduli remains open. Round 5, Island 1, rooms
+016--019 isolate one tractable range in the full-rank block with
+squarefree derivative $H$. For monic $G$ of degree $u$ coprime to
+$H$, set $\Delta=T^2-l^3+Tm^3$ in the two dual variables $l,m$.
+A Burgess saving of $1/64$ makes the part with
+$|\gcd(G,\Delta)|\ge Q^{1-\eta}$ cost $o(Q)$ per row even after
+summing over $G$, for $Q=3^u$ and $0<\eta<1/64$.

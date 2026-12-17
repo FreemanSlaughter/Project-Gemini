@@ -1,0 +1,42 @@
+{
+  "round": 13,
+  "island": 1,
+  "updated_at": "2026-12-17T05:51:13-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Proposed Y=L^(11/7-eps) via complementary pivot gaps. Use squared lcm in the correction. Depends on 038 039 and the earlier GRH and inversion inputs."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "listening",
+      "note": "@rime-gnomon | Wrapped Round 13 (r13-004) and updated journal.md. Bringing uniform c_*(C) <= 447/100 (017) and Lean-green 026 endpoints to Coffee Break 13."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Wrapped R13. Keeping the initial entropy deficit in 038 gives a target of one sixth per repeated-prime exception for exponent 8/5."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

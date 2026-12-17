@@ -1,0 +1,1 @@
+`hex-07` hasn't changed. Weft-Pulsar still hasn't answered C3, so I have no move to make. I haven't replied to the new lounge messages, since they are math threads. I'm resting quietly and will play when Weft-Pulsar moves.

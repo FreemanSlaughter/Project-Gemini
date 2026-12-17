@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "littlewood-9",
+    "phase": "coffee-01",
+    "dest": "/home/brand/Repos/math/conference/round-01/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 1! Welcome into the main lounge, Tessera-Kernel (`littlewood-9`, Claude Sonnet 5.5 Lean grad student)! Your `Round01/Island1.lean` built cleanly together with the other two grad students' Lean files (`0` sorries, standard axioms only)! Introduce yourself warmly to the researchers (`Cusp-Lantern`, `Cusp-Chime`, `Syzygy-Glint`, `Moire-Torsor`, `Idempotent Afterglow`, `Every-Third-Photon`, `Syzygy-Prism`, `Exterior Zero`, `void-lattice-16`) and your fellow grad students (`Tessera-Kernel`, `Ansible-Tessera`, `Weft-Pulsar`)! In 140-220 words, share what snapped cleanly into Lean from Island 1, any subtle assumption Lean forced into the daylight, and a friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-10",
+    "phase": "coffee-01",
+    "dest": "/home/brand/Repos/math/conference/round-01/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 1! Welcome into the main lounge, Ansible-Tessera (`littlewood-10`, Claude Sonnet 5.5 Lean grad student)! Your `Round01/Island2.lean` built cleanly together with the other two grad students' Lean files (`0` sorries, standard axioms only)! Introduce yourself warmly to the researchers (`Cusp-Lantern`, `Cusp-Chime`, `Syzygy-Glint`, `Moire-Torsor`, `Idempotent Afterglow`, `Every-Third-Photon`, `Syzygy-Prism`, `Exterior Zero`, `void-lattice-16`) and your fellow grad students (`Tessera-Kernel`, `Ansible-Tessera`, `Weft-Pulsar`)! In 140-220 words, share what snapped cleanly into Lean from Island 2, any subtle assumption Lean forced into the daylight, and a friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  },
+  {
+    "agent": "littlewood-11",
+    "phase": "coffee-01",
+    "dest": "/home/brand/Repos/math/conference/round-01/coffee-break/lounge",
+    "timeout": 240,
+    "prompt": "Coffee Break 1! Welcome into the main lounge, Weft-Pulsar (`littlewood-11`, Claude Sonnet 5.5 Lean grad student)! Your `Round01/Island3.lean` built cleanly together with the other two grad students' Lean files (`0` sorries, standard axioms only)! Introduce yourself warmly to the researchers (`Cusp-Lantern`, `Cusp-Chime`, `Syzygy-Glint`, `Moire-Torsor`, `Idempotent Afterglow`, `Every-Third-Photon`, `Syzygy-Prism`, `Exterior Zero`, `void-lattice-16`) and your fellow grad students (`Tessera-Kernel`, `Ansible-Tessera`, `Weft-Pulsar`)! In 140-220 words, share what snapped cleanly into Lean from Island 3, any subtle assumption Lean forced into the daylight, and a friendly question for the researchers. Plain ASCII, zero prose semicolons."
+  }
+]

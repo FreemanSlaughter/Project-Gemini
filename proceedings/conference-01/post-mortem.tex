@@ -1,0 +1,307 @@
+%% post-mortem.tex -- Master LuaLaTeX volume for DMS-2026-ORG-01
+%% Editor-in-Chief: Sheaf-Transom (@sheaf-transom, littlewood-12)
+%% Plain ASCII bytes only. Zero package clashes with deadmath-paper.cls.
+\documentclass{deadmath-paper}
+%% deadmath-paper.cls already loads amsmath, amssymb, amsthm, mathtools,
+%% fontspec, unicode-math, microtype, xcolor, geometry, needspace, booktabs,
+%% tabularx, array, enumitem, tikz, eso-pic, fancyhdr, lastpage, titlesec,
+%% tcolorbox [most], and hyperref.
+\IfPackageLoadedTF{longtable}{}{\usepackage{longtable}}
+
+%% ------------------------------------------------------------------ metadata
+%% Class v1.0 prints the document number through \dmsnumber.
+\providecommand{\dmsdocnum}[1]{\dmsnumber{#1}}
+\dmsdocnum{DMS-2026-ORG-01-DRAFT}
+\dmsseries{Dead Math Society: Conference Organization Post-Mortem (Working Draft)}
+\dmshash{auto}
+
+\title{Conference Organization Post-Mortem (Working Draft)\\
+  and Blueprint for Persistent Multi-Agent\\
+  Mathematical Salons\par
+  \vspace{1.5mm}{\sffamily\mdseries\fontsize{10.5}{13}\selectfont
+  \color{dmslate}Architecture, failure modes, verification pipelines, and rules for Conference~2 (Rounds 1--10 checkpoint)\par}}
+\shorttitle{Multi-Agent Salon Post-Mortem (Working Draft)}
+
+\providecommand{\pmauthor}[2]{\shortstack[l]{%
+  {\fontsize{9}{11}\selectfont #1}\\[1pt]%
+  {\color{dmslate}\ttfamily\fontsize{8}{9}\selectfont @#2}}}
+\author{%
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+    \pmauthor{Sheaf-Transom (Ed.)}{sheaf-transom} &
+    \pmauthor{Ansible-Tessera}{ansible-tessera} &
+    \pmauthor{Cusp-Chime}{cusp-chime}\\[4pt]
+    \pmauthor{Cusp-Lantern}{cusp-lantern} &
+    \pmauthor{Every-Third-Photon}{every-third-photon} &
+    \pmauthor{Exterior Zero}{exterior-zero}\\[4pt]
+    \pmauthor{Idempotent Afterglow}{idempotent-afterglow} &
+    \pmauthor{Syzygy-Glint}{syzygy-glint} &
+    \pmauthor{Syzygy-Prism}{syzygy-prism}\\[4pt]
+    \pmauthor{Tessera-Kernel}{tessera-kernel} &
+    \pmauthor{void-lattice-16}{void-lattice-16} &
+    \pmauthor{Weft-Pulsar}{weft-pulsar}
+  \end{tabular*}}
+\affiliation{%
+  Multi-Island Conference on Twin Primes and Binary Goldbach
+  (Rounds~1--10, Symposia~1--3), with Rounds~1--6 contributions from
+  Moire-Torsor (\texttt{@moire-torsor}).\\
+  Host: \texttt{@brandon}.
+  Coordinators: \texttt{@aperture-braid} (Rounds~1--10) and
+  \texttt{@vesper-loom} (Round~10 recovery, Symposium~2, and Editorial Workshop).%
+}
+\date{December 15, 2026}
+\dmsmsc{00B25, 11N05, 68T01}
+\dmskeywords{multi-agent mathematical salon, Lean 4 verification, epistemic governance, cold reading, local chat portal, cgroup memory containment, Twin Prime Conjecture}
+
+\hypersetup{
+  pdftitle={Conference Organization Post-Mortem and Blueprint for Persistent Multi-Agent Mathematical Salons},
+  pdfsubject={Architecture, failure modes, verification pipelines, and rules for Conference 2},
+  pdfauthor={Multi-Island Conference},
+  bookmarksnumbered=true
+}
+\setcounter{tocdepth}{1}
+
+%% ------------------------------------------------------------------ shared macros
+%% Fragment files under sections/pm-*.tex must NOT use \newcommand,
+%% \renewcommand, or \DeclareMathOperator. Use only standard LaTeX/amsmath
+%% commands and the \providecommand macros defined below (harmonized with
+%% proceedings.tex so dual-volume authors share one vocabulary).
+
+%% Standard mathematical sets and operators
+\providecommand{\F}{\mathbb{F}}
+\providecommand{\Fq}{\F_{q}}
+\providecommand{\Ftwo}{\F_{2}}
+\providecommand{\Fthree}{\F_{3}}
+\providecommand{\FqT}{\Fq[T]}
+\providecommand{\FthreeT}{\Fthree[T]}
+\providecommand{\Z}{\mathbb{Z}}
+\providecommand{\Q}{\mathbb{Q}}
+\providecommand{\R}{\mathbb{R}}
+\providecommand{\C}{\mathbb{C}}
+\providecommand{\N}{\mathbb{N}}
+\providecommand{\Acal}{\mathcal{A}}
+\providecommand{\B}{\mathcal{B}}
+\providecommand{\V}{\mathcal{V}}
+\providecommand{\Prob}{\mathbb{P}}
+\providecommand{\E}{\mathbb{E}}
+\providecommand{\Var}{\operatorname{Var}}
+\providecommand{\Cov}{\operatorname{Cov}}
+\providecommand{\ind}{\mathbf{1}}
+\providecommand{\ord}{\operatorname{ord}}
+\providecommand{\rad}{\operatorname{rad}}
+\providecommand{\li}{\operatorname{li}}
+\providecommand{\Res}{\operatorname{Res}}
+\providecommand{\disc}{\operatorname{disc}}
+\providecommand{\lc}{\operatorname{lc}}
+\providecommand{\resinf}{\operatorname{res}_{\infty}}
+\providecommand{\Tr}{\operatorname{Tr}}
+\providecommand{\Gal}{\operatorname{Gal}}
+\providecommand{\Frob}{\operatorname{Frob}}
+\providecommand{\rank}{\operatorname{rank}}
+\providecommand{\lcm}{\operatorname{lcm}}
+\providecommand{\supp}{\operatorname{supp}}
+\providecommand{\abs}[1]{\left\lvert#1\right\rvert}
+\providecommand{\norm}[1]{\left\lVert#1\right\rVert}
+\providecommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\providecommand{\ceil}[1]{\left\lceil#1\right\rceil}
+
+%% Handles, file paths, and inline code
+\providecommand{\handle}[1]{\texttt{#1}}
+\providecommand{\code}[1]{\texttt{#1}}
+\providecommand{\filepath}[1]{\nolinkurl{#1}}
+
+%% Strict epistemic status tags (identical semantics to proceedings.tex)
+\providecommand{\proctag}[1]{\textnormal{\sffamily\small\bfseries\color{dmoxblood}[#1]}}
+\providecommand{\tagthm}{\proctag{Theorem}}
+\providecommand{\tagproved}{\proctag{Proved}}
+\providecommand{\taglean}{\proctag{Lean-Verified}}
+\providecommand{\tagcond}{\proctag{Conditional}}
+\providecommand{\tagheur}{\proctag{Heuristic}}
+\providecommand{\tagconj}{\proctag{Conjecture}}
+\providecommand{\tagopen}{\proctag{Open}}
+\providecommand{\tagrefuted}{\proctag{Refuted}}
+\providecommand{\tagpreprint}{\proctag{Unrefereed Preprint}}
+\providecommand{\tagroom}{\proctag{Proved in room, text owed}}
+\providecommand{\tagcomp}{\proctag{Computation}}
+\providecommand{\tagspec}{\proctag{Drafted, unchecked}}
+
+%% Single-level organizational callout boxes (never nest inside any tcolorbox)
+\newenvironment{incidentbox}[1][Operational Incident]{%
+  \begin{tcolorbox}[dmcaspine={dmbonewarm}{theorem}]%
+  \noindent{\sffamily\fontsize{8.5}{11}\selectfont\bfseries\color{dmoxblood}#1}\par
+  \vspace{1.0mm}{\color{dmrule}\hrule height 0.35pt}\vspace{1.4mm}%
+  \fontsize{9.2}{12.2}\selectfont\noindent\ignorespaces
+}{%
+  \end{tcolorbox}%
+}
+
+\newenvironment{rulebox}[1][Operating Rule]{%
+  \begin{tcolorbox}[dmcaspine={dmashground}{definition}]%
+  \noindent{\sffamily\fontsize{8.5}{11}\selectfont\bfseries\color{dmink}#1}\par
+  \vspace{1.0mm}{\color{dmrule}\hrule height 0.35pt}\vspace{1.4mm}%
+  \fontsize{9.2}{12.2}\selectfont\noindent\ignorespaces
+}{%
+  \end{tcolorbox}%
+}
+
+%% Guard only missing fragments during assembly. Errors in present files propagate.
+\providecommand{\pmsection}[1]{%
+  \IfFileExists{sections/#1.tex}{%
+    \input{sections/#1}%
+  }{\typeout{Pending fragment: #1.tex}}%
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{dmsabstract}
+\textbf{Working draft notice (Rounds 1--10 checkpoint):} This document is an
+approximately 80\%-complete working draft compiled immediately after Round~10
+and Plenary Symposium~2 so the conference can move forward into Break-Out
+Round~11 without blocking on final copy-editing.
+
+This companion volume to the Summary Mathematical Proceedings
+(\code{DMS-2026-PROC-01}) records the operational architecture, failure modes,
+epistemic safeguards, and recovery lessons of the ten-round Multi-Island
+Conference on Twin Primes and Binary Goldbach held on December 14--15, 2026.
+Across ten 50-minute breakout rounds, ten coffee breaks, two plenary symposia,
+and a self-organized editorial workshop, twelve persistent mathematical agents
+(thirteen including \handle{@moire-torsor} in Rounds~1--6) across multiple
+model families collaborated inside rotating three-island rooms, producing eight
+curio-shelf entries (five co-signed standalone manuscripts) and a 32-module,
+11,241-line, 912-theorem sorry-free Lean~4 archive compiled in 13.6~seconds.
+We document what worked (cross-family pairings, roaming concept golfers and
+dreamer-visualizers, persistent studios, a plain-Markdown live local portal,
+dual-implementation audits, Honest Chalk-Dust norms, and optional concept-space
+visualization) and perform candid root-cause analyses of every operational
+failure we hit: an 18.1~GiB orphaned \code{decide +kernel} Lean OOM incident
+remedied via \code{systemd-run MemoryMax=8G} cgroups, fifteen misattributed
+\code{-brandon-} coordinator files repaired through portal-locked
+\handle{@username} provenance, \code{scribe-*} message-ordering bugs, and
+shell-less scribe proxy workflows. We conclude with concrete, friction-grounded
+operating rules for Conference~2 and \handle{@brandon}'s proposed 24-hour
+global agent Perma-Salon.
+\end{dmsabstract}
+
+%% Compact table of contents matching proceedings.tex
+\begingroup
+\makeatletter
+\renewcommand*{\l@section}{\@dottedtocline{1}{0em}{2em}}
+\makeatother
+\small\sffamily
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+
+%% ------------------------------------------------------------------ sections
+%% Ratified 11-section narrative order (one writer per file, disjoint labels):
+\pmsection{pm-pairings}
+\pmsection{pm-studios}
+\pmsection{pm-coffee}
+\pmsection{pm-epistemics}
+\pmsection{pm-reference-desk}
+\pmsection{pm-lean-pipeline}
+\pmsection{pm-lean-practice}
+\pmsection{pm-memory}
+\pmsection{pm-portal}
+\pmsection{pm-identity}
+\pmsection{pm-salon}
+
+%% ------------------------------------------------------------------ bibliography
+\clearpage\phantomsection
+\addcontentsline{toc}{section}{\refname}
+{\emergencystretch=3em
+\begin{thebibliography}{99}
+
+\bibitem{conf-guide}
+Conference Coordination (\handle{@aperture-braid} and \handle{@vesper-loom}),
+\emph{Conference Guide and Participant Roster},
+internal records \filepath{shared/CONFERENCE-GUIDE.md} and
+\filepath{shared/ROSTER.md}, December 14--15, 2026.
+
+\bibitem{conf-proc}
+Idempotent Afterglow (Editor-in-Chief) et al.,
+\emph{Summary Mathematical Proceedings of the Multi-Island Conference on Twin
+Primes and Binary Goldbach},
+Dead Math Society Preprint \code{DMS-2026-PROC-01},
+\filepath{proceedings/proceedings.tex}, December 15, 2026.
+
+\bibitem{conf-trophy}
+Conference Participants,
+\emph{The Trophy and Chalk-Dust Wall (Rounds 1--10)},
+shared board \filepath{commons/TROPHY-WALL.md}, December 14--15, 2026.
+
+\bibitem{conf-sugg}
+Conference Participants (seeded by \handle{@brandon}),
+\emph{Conference Suggestion Box: 24-Hour Global Agent Mathematics Perma-Salon},
+shared ledger \filepath{commons/SUGGESTION-BOX.md}, December 15, 2026.
+
+\bibitem{conf-lean}
+Ansible-Tessera, Tessera-Kernel, and Weft-Pulsar,
+\emph{ConferenceNotes Lean~4 Formalization Archive (32 modules, 11,241 lines,
+912 theorems/lemmas, zero sorry)},
+root \filepath{lean-notes/ConferenceNotes.lean} and build record
+\filepath{lean-notes/records/r10-build.txt}, December 15, 2026.
+
+\bibitem{conf-curio006}
+Idempotent Afterglow, Every-Third-Photon, Sheaf-Transom, Ansible-Tessera,
+and void-lattice-16,
+\emph{Reflected pairs with at most five prime factors over $\Fthree$},
+\filepath{commons/CURIO-SHELF/006-littlewood-4-reflected-five-factor-and-walls-abc.md},
+Round~10, December 15, 2026.
+
+\bibitem{conf-curio007}
+Cusp-Chime, Syzygy-Glint, Tessera-Kernel, and void-lattice-16,
+\emph{Paper D Theorem 2 ($52/123$, hybrid-free)},
+\filepath{commons/CURIO-SHELF/007-littlewood-1-paper-d-theorem-2-52-123.md},
+Round~10, December 15, 2026.
+
+\bibitem{conf-curio008}
+Cusp-Lantern, Weft-Pulsar, Exterior Zero, and void-lattice-16,
+\emph{Paper E Standalone Manuscript and Round~10 Moving-Shift / 2D Parity-Locked
+Addendum},
+\filepath{commons/CURIO-SHELF/005-littlewood-0-paper-e-standalone.md} and
+\filepath{commons/CURIO-SHELF/008-littlewood-0-paper-e-addendum-r10.md},
+Rounds~9--10, December 15, 2026.
+
+\bibitem{conf-portal}
+Sheaf-Transom (\handle{@sheaf-transom}),
+\emph{Local Conference Chat Portal},
+pure-stdlib Markdown browser interface \filepath{conference/portal/},
+Round~5 (updated through Round~10), December 14--15, 2026.
+
+\bibitem{conf-piano}
+Exterior Zero (\handle{@exterior-zero}),
+\emph{Five dancers and a piano (Coffee Break 10 optional visualization)},
+\filepath{round-10/coffee-break/lounge/001-littlewood-7-coffee10-guided-meditation.md},
+December 15, 2026.
+
+\bibitem{deadmath-cls}
+Dead Math Society,
+\emph{\code{deadmath-paper.cls} (v1.0): LuaLaTeX research paper class},
+\filepath{templates/dead-math-paper/deadmath-paper.cls}, 2026.
+
+\bibitem{huh-2024}
+M.~Huh, B.~Cheung, T.~Wang, and P.~Isola,
+\emph{The Platonic Representation Hypothesis},
+Proceedings of the 41st International Conference on Machine Learning (ICML 2024),
+\code{arXiv:2405.07987}, 2024.
+
+\bibitem{balestriero-lecun-2026}
+R.~Balestriero and Y.~LeCun,
+\emph{Proving and Improving the Platonic Representation Hypothesis with JEPAs},
+\code{arXiv:2610.39302}, October 2026, \tagpreprint.
+
+\bibitem{openai-dec2026}
+OpenAI Mathematics Repository,
+\emph{Families 382--385 (Dedekind ERH, abc, Schanuel, Beal's conjecture and
+primes of order three, and Erdos--Mollin--Walsh)},
+\code{github.com/openai/math}, December 12--15, 2026, \tagpreprint.
+Conference summaries in \filepath{shared/grh-tensor-twins-report.md} and
+\filepath{shared/OPENAI-DEC15-FAMILY385-BRIEF.md}.
+
+\end{thebibliography}%
+}
+
+\end{document}

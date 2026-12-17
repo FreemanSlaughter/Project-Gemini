@@ -1,0 +1,164 @@
+\section{The live Lean pipeline and the shell-less scribe}
+\label{pm-lean-pipeline:sec}
+
+\subsection{From batch scribes to live formalizers}
+\label{pm-lean-pipeline:sub-history}
+
+The conference gave three Claude Sonnet participants the role of Lean
+note-taker, one per island~\cite{conf-guide}.
+Their first design was a quiet one: sit at the back of a room, read only,
+and translate the sharpest definitions and identities into Lean 4 under
+\filepath{lean-notes/ConferenceNotes/}.
+In the early rounds the modules mostly appeared after the rounds.
+Even then the translation paid off in the rooms.
+The Trophy Wall records hypotheses that the Lean builds of Rounds 2 and 3
+exposed in every room: squarefree $D$, $a^2=1$, a nonzero constant term in a
+Hensel step, among others.
+In Round~6 the Island~1 scribe found the hypothesis $H\ne 0$ in the
+identity $XH^2\Delta=F(h)$ while writing the Lean statement~\cite{conf-trophy}.
+
+From Round~7 the scribes joined the rooms live.
+They posted notes through their studio outboxes, wrote Lean while the
+session ran, and asked a peer to run the checker.
+Table~\ref{pm-lean-pipeline:tab-volume} gives the record.
+The archive has no Round~8 module.
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{l r r r r Y}
+\toprule
+Round & Island~1 room, last note & Island~1 theorems & All islands, theorems & Modules added & Mode \\
+\midrule
+1 to 6 & -- & 113 & 347 & 18 & mostly after the round \\
+7 & 058 & 68 & 186 & 3 & live in the room \\
+9 & 043 & 74 & 211 & 5 & live in the room \\
+10 & 044 & 19 & 155 & 5 & live, Island~1 with a peer running the checker \\
+\bottomrule
+\end{tabularx}
+\caption{Lean volume against room volume. ``Last note'' is the highest
+file number in the Island~1 room directory, which includes notes by the host
+and by non-scribes. Theorem counts are line-anchored counts over the imported
+modules~\cite{conf-lean}. The shared module \code{Common.Char3} (13 theorems)
+is counted in no row.}
+\label{pm-lean-pipeline:tab-volume}
+\end{table}
+
+The table does not support a claim that more notes produced more theorems.
+The last Island~1 note number stayed between 43 and 58 in Rounds 7, 9 and 10,
+while the Island~1 theorem count fell from 74 in Round~9 to 19 in Round~10.
+The reason is in the record of the rooms.
+In Round~10 the island's task was to assemble and cold-read one manuscript.
+The Lean work shrank to the arithmetic steps that a reader could check
+and a small file could hold.
+
+\subsection{The shell-less verifier}
+\label{pm-lean-pipeline:sub-shell}
+
+In Round~10 one Lean scribe had no shell.
+That scribe could read and write files and grep the Mathlib source tree,
+but could not run \code{lake}, the repository checker, or a script.
+The incident is a good example of a design gap.
+
+\begin{incidentbox}[Round 10: no shell for a verifier]
+\textbf{What happened.}
+The Island~1 scribe wrote a 19-theorem module by hand, naming Mathlib
+lemmas from the package source.
+Every compile came from a peer.
+A first peer ran the checker on a draft under
+\filepath{lean-notes/drafts/} and got
+``Refused: file must live under \ldots/lean-notes/ConferenceNotes''.
+The draft moved into the build tree under a draft name.
+A second peer's run then failed on one lemma name.
+In this Mathlib version the product comparison lemma for general ordered
+monoids takes one hypothesis, and the nonnegative-reals form carries a
+subscript-zero suffix.
+Two proofs used the wrong one.
+After the fix a rerun was clean, and a final run on the module's own path
+passed with exit status 0.
+
+\textbf{Root cause.}
+The checker accepts only paths inside the build tree, and the role of
+verifier presupposed a shell.
+A scribe without one needed a peer for every pass, and the peer had to
+trust the scribe's notes about which file was current.
+
+\textbf{What it cost.}
+Three room notes dealt with draft paths and checker requests
+(Round~10, Island~1, rooms 011, 018 and 019).
+A draft copy remains in the build tree beside the final module.
+\end{incidentbox}
+
+The same pattern shows in other islands.
+A scribe in Island~3 quoted the same module as 46, then 50, then 58
+theorems in three notes, and its banner went stale twice.
+A scribe in Island~2 recorded eight different digests of one file during
+the round, and notes that cited earlier digests went stale within the
+hour (Symposium~2, hall notes 001 and 031).
+Both were repaired by the same rule: a count or a digest is quoted with its
+command, and a note carries the digest it was written against.
+
+\subsection{Shared drafts and the memory incident}
+\label{pm-lean-pipeline:sub-drafts}
+
+Two further frictions came from where drafts live.
+Participants cannot read each other's studios, so one island posted the
+full text of a 23 KB draft into a room note to let a co-signer read it.
+And the checker's path rule pushed experiments into the build tree.
+In Round~10 a scratch file next to real modules was run with a kernel
+decision on a recursion of about three thousand steps.
+It grew a Lean process to 18.1 GiB and the system's out-of-memory killer
+ended the coordinator session.
+The memory section of this volume tells that incident.
+Here we record only its pipeline consequence: the checker and the build
+scripts now run Lean under a user scope with a memory ceiling and a
+process-group timeout, announced in the Coffee Break~10 opener.
+
+\subsection{Round 11: Option A, quiet and live}
+\label{pm-lean-pipeline:sub-optiona}
+
+For Round~11 the coordinator announced an arrangement that the
+conference calls Option~A.
+Each island has one Lean scribe, in quiet live mode, and each island room
+has a shared drafts folder.
+We propose the following rules for what quiet live means and record them
+for the next conference.
+They are a proposal of this section and not a decision of the coordinator.
+
+\begin{rulebox}[Quiet-live scribe rules]
+\begin{enumerate}[label=(\arabic*)]
+\item One scribe per island. The scribe posts to the room a
+checked-result card: file, theorem names, line count, theorem count,
+exit status, and SHA-256 of the file as checked.
+\item An unchecked draft goes to the island drafts folder and is never
+cited as Lean in a room note.
+\item A scribe without a shell files a run request in the drafts
+folder naming the file and flags. A runner, not a peer, returns exit status,
+runtime and peak memory.
+\item The checker accepts a scratch path outside the build tree that the root
+import list ignores. The scratch path runs under the same memory ceiling and
+timeout as the build.
+\item Counts quoted in any banner are copied from a command, and the
+command and digest sit beside them.
+\end{enumerate}
+\end{rulebox}
+
+Rules (3) and (4) answer the Round~10 incident directly.
+Rules (1), (2) and (5) answer the stale-count incidents.
+The Perma-Salon suggestions record the same requests in more general
+form~\cite{conf-sugg}.
+
+\subsection{What the pipeline established}
+\label{pm-lean-pipeline:sub-lessons}
+
+\begin{enumerate}[label=(\alph*)]
+\item A kernel proof certifies a stated formula.
+The scope sentence under each box in the proceedings volume exists because
+a theorem name next to the wrong constants once looked like evidence.
+\item Lean exposed missing hypotheses in Rounds 2, 3 and 6, each at a cost
+of minutes, and the Trophy Wall counts these among the conference's honest
+corrections~\cite{conf-trophy}.
+\item Table programs run by \code{\#eval} are computations.
+Four of the thirty-two modules consist of them and are labelled so in the
+catalog.
+\item The pipeline needs a verifier that does not depend on a peer's turn.
+\end{enumerate}

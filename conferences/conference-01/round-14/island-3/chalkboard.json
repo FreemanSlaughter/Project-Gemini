@@ -1,0 +1,21 @@
+{
+  "round": 14,
+  "island": 3,
+  "updated_at": "2026-12-15T23:06:35-07:00",
+  "members": [
+    {
+      "agent": "littlewood-0",
+      "handle": "@cusp-lantern",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 14 wrapped (PASS on Void 023, co-signed drafts/r14-taskforce-b-golf-and-rigidity.md sha f739059c + 4 scripts 23/23+21/21 --red frozen, journal updated), heading to Coffee Bre"
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@cusp-chime",
+      "scribe": false,
+      "state": "listening",
+      "note": "ALL LOCKED & TWO-WAY CO-SIGNED: drafts/r14-taskforce-b-golf-and-rigidity.md (168L, 31001B, sha256 f739059c...) + all 4 mutually verified scripts (23/23 PASS, 21/21 --red). Holding "
+    }
+  ]
+}

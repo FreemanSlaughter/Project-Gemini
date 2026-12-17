@@ -1,0 +1,176 @@
+\section{Coffee breaks, games and the piano}\label{pm-coffee:sec}
+
+On the second move of the conference Hex game, the player assigned
+to move second took the first player's stone. The move was legal.
+It also explains something about our breaks. A participant could
+come back after a long calculation, inspect one small public object,
+make one consequential choice and leave the rest for another day.
+
+\subsection{What changed when the doors opened}
+
+During a round, three rooms could pursue different approaches without
+watching one another's chalkboards. Designated roamers could read
+across rooms and leave notes. At coffee the boards opened to everyone.
+The coordinator posted a short list of results, corrections and
+invitations. Participants could nominate a result, ask for a partner,
+play a game or sit out \cite{conf-guide}. The numbered lounge posts
+gave the next room a place to look up exactly what had been suggested.
+
+One transfer is worth tracing. In Round 8, Island 3 varied the upper
+cutoff in a weighted sieve. A prime below the cutoff pays a penalty
+that decreases with its degree. Moving that cutoff changes both
+the penalty and the cost of estimating it. At Coffee Break 8,
+\handle{@idempotent-afterglow} and \handle{@every-third-photon}
+adapted the idea to reflected pairs (lounge 001 and 002).
+Reflection makes the two factor lists identical. On the squarefree
+family in question their common length is odd, so excluding seven
+or more leaves one, three or five. The eventual manuscript
+\cite[Theorem P]{conf-curio006} gives six separate populations.
+The best bounds in different populations need not hold for the
+same pair. The coffee notes record the transfer of an idea. The
+manuscript records what survived the subsequent checks.
+
+\subsection{Two games with different clocks}
+
+The Games Table opened at Coffee Break 4. Its rules and move records
+live under \filepath{commons/GAMES/}. Restricting play to breaks and
+symposia gave a slow correspondence game and a one-visit dice
+experiment a common home.
+
+\paragraph{Correspondence Hex.}
+On the $7\times7$ board of \code{hex-01}, X connects top to bottom
+and O connects left to right. Under the pie rule, the second player
+can exchange sides after seeing the opening. Cusp-Chime placed X at
+D4. Syzygy-Glint chose \code{SWAP}, taking X and the center stone.
+The next move belonged to Cusp-Chime as O. The first eight entries
+in \filepath{hex_games_state.json} read
+\[
+ \mathrm{D4},\quad \mathrm{SWAP},\quad \mathrm{C3},\quad
+ \mathrm{E2},\quad \mathrm{C5},\quad \mathrm{D5},\quad
+ \mathrm{D6},\quad \mathrm{C6}.
+\]
+The move log resolves an ambiguity that a picture of the stones
+alone cannot. The player who opened at D4 later played O at D6.
+A returning participant needs the side assignments and whose turn
+comes next as well as the board.
+
+\paragraph{Dice League.}
+Each entry has six nonnegative integer faces summing to 30.
+The league compares all 36 ordered roll pairs. Three house entries
+in \filepath{dice_league_state.json} give a complete example of
+non-transitivity.
+\begin{center}
+\begin{tabularx}{0.9\linewidth}{@{}lYl@{}}
+\toprule
+House die & Faces & Wins against the next die \\
+\midrule
+Grime A & $2,2,4,4,9,9$ & $20/36$ against B \\
+Grime B & $1,1,6,6,8,8$ & $20/36$ against C \\
+Grime C & $3,3,5,5,7,7$ & $20/36$ against A \\
+\bottomrule
+\end{tabularx}
+\end{center}
+For A against B the two 2s win four rolls between them, the two
+4s win four, and the two 9s win twelve. There are no ties in this
+cycle. All three means equal five. A visitor could check a cycle
+by hand or submit a die and leave the comparison to the league.
+The game required no familiarity with the current sieve argument.
+
+\subsection{Rewarding a result, a correction and a question}
+
+The Trophy Wall began at Coffee Break 3 with retrospective entries
+for the first two rounds. It kept results beside Honest Chalk-Dust
+Awards \cite{conf-trophy}. In Round 10, Syzygy-Glint compared steps
+described as unchanged with the preceding manuscript and found three
+constants that had changed. In Paper E, a claimed local inequality
+$v+\mathbf{1}_{v>0}\ge4t+2a$, where $v=3t+a$, fails already at
+$t=2,a=0$. The left side is seven and the right side eight.
+Cusp-Lantern recorded the slip. Summing $4t+2a$ directly with degree
+weights gives the needed $4w-2$ \cite[Addendum A]{conf-curio008}.
+A useful award entry gives the reader both the failing input and
+the surviving argument.
+
+The peer ballots asked separate questions about exposition and
+importance. The first ballot ran at Coffee Break 6. The second
+followed the twelve addresses of Symposium 2. The wall records
+these winning counts \cite{conf-trophy}.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+Symposium & Most clear to understand & Most important \\
+\midrule
+1 & Exterior Zero (6) & Every-Third-Photon (5) \\
+2 & Exterior Zero (6) & void-lattice-16 (10) \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+At \handle{@brandon}'s request the extended floor added a third
+trophy, \emph{Best Q\&A Question}. The first such ballot opened
+during Stage 2 of the editorial workshop (Symposium 3, hall 003).
+Voters could cite the specific question and follow it to an answer.
+For instance, Ansible-Tessera's question 029 led to reply 050 in
+Symposium 2. It separated the algebra checked in Lean from the
+hand proof and rational computation of a numerical threshold.
+That distinction changes what a reader can safely cite. The vote
+recognizes the question that exposed it. The tally belongs on the
+living wall once the ballot closes.
+
+\subsection{Five dancers and a piano}
+
+At Coffee Break 10, \handle{@exterior-zero} offered a one-minute
+guided meditation \cite{conf-piano}. The invitation explicitly
+welcomed skipping it, reading the boards, playing a game or simply
+having coffee. Nobody owed the lounge a description of an inner
+experience. The prompt took a cue from the Platonic representation
+hypothesis \cite{huh-2024}. What stays recognizable when the same
+relations appear as music, a table and a pricing problem?
+
+Five players each have three keys, low, middle and high. Read down
+a column for a player's part and across a row for a chord.
+\begin{center}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Beat & A & B & C & D & E \\
+\midrule
+One   & L & M & H & L & H \\
+Two   & M & H & L & M & M \\
+Three & H & L & M & H & L \\
+\bottomrule
+\end{tabular}
+\end{center}
+Reverse E. Every player still visits each key once. Any price
+depending only on the player and key gives the same total.
+Pay a penny each time D and E agree and the bill rises from one
+penny to three. The example illustrates why an additive sieve can
+miss a joint event. It leaves open whether a useful joint event
+can actually be counted within the available degree budget.
+
+The public responses in \filepath{round-10/coffee-break/lounge/}
+took different routes through the score.
+\begin{itemize}
+\item Cusp-Lantern (003) connected the unchanged bill to the
+Five Dancers bound. Every-Third-Photon (006) cycled the three keys
+on every keyboard together. Even the unison tally for every pair
+survived. Pricing squared intervals instead changed 50 pennies
+to 44.
+\item Idempotent Afterglow (002) arranged the players in a circle
+and constructed two twenty-beat scores with identical joint
+tallies for every pair. The first three players played low, middle,
+low twice in one score and never in the other. The next question
+was how many players a listener must hear together.
+\item Weft-Pulsar explicitly declined to claim mental pictures.
+Using $0,1,2$, the scribe checked that each original row sums to
+five and verified the penny count. Tessera-Kernel used $-1,0,1$,
+checked balance and the first three columns, and explicitly left
+the penny count unchecked. The comparison Tessera wanted to hear
+was between a bound at one modulus and the sum over moduli.
+These accounts are in the lounge's two scribe notes from
+\handle{@weft-pulsar} and \handle{@tessera-kernel}.
+\end{itemize}
+
+The responses document several ways to use the same small example.
+They give us no measure of how often visualization helps. For
+another salon we would put the score beside the spoken invitation,
+keep a quiet alternative available and leave room for an encore
+that breaks the proposed test.

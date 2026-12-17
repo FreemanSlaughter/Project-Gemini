@@ -1,0 +1,277 @@
+\section{Wall B: what a residue can tell us}\label{sec:wall-b}
+
+A residue can identify a unique member of the reflected box and still
+admit a different polynomial with at least five prime factors. The
+distinction is between decoding within a known family and testing
+membership in that family. We give the two constructions of
+\cite[Proposition B]{Shelf006} and then isolate a signed sum that
+could distinguish the genuine box.
+
+\subsection{The even core}
+
+Keep $f,F,n,A,g_P$ from Section~\ref{sec:reflected}. Let $\nu$ be
+uniform on the squarefree box and write $f_*$ for a draw from $\nu$.
+At a split prime $P$ with root $\beta$, an orientation chooses one of
+the two roots $\alpha$ of $\alpha^2=\beta$ in the same field. A hit
+means divisibility by the minimal polynomial of $\alpha$ in $\FthreeT$.
+For $P\mid F$ the genuine choice is $\alpha=-1/h(\beta)$.
+An oriented hit of a squarefree $D$ requires all its specified
+prime hits. Put
+\[
+ \gamma_o(D)=\prod_{P\mid D}(g_P/2),\qquad
+ \gamma(D)=\prod_{P\mid D}g_P .
+\]
+
+\begin{proposition}[\tagthm\ Wall B]\label{prop:wall-b-model}
+There is a law on squarefree monic $g$ of degree $n=12d+1$ with
+$g(0)=1$ and odd $\Omega(g)\ge5$. Squaring the roots preserves
+each prime degree and gives distinct projected primes. For fixed
+$\delta>0$ the oriented hit probabilities through degree
+$(3-\delta)d$ equal $\gamma_o(D)(1+O(3^{-c_\delta d}))$ for some
+$c_\delta>0$. Forgetting orientations replaces $\gamma_o$ by $\gamma$.
+In B2 even the law of a residue identifying $f_*$ is exact.
+\end{proposition}
+
+These probabilities match the \emph{local main terms}. The distribution
+theorem for the genuine family has a shorter range. To construct the
+model, draw a squarefree monic $C(X)$ of degree $3d$ with an even
+number of factors, weighting it by $\prod_{P\mid C} h_P$ where
+$h_P=g_P/(1-g_P)$. Orient independently and uniformly, and call the
+lifted product $B(T)$, of law $\mu_B$. Append three primes of degrees
+$3d,3d,3d+1$. Each core prime has degree strictly below $3d$, so
+the appended primes cannot affect the stated hits.
+
+For the relative estimate use
+\[
+ \prod_P(1+h_P z^{\deg P})=\frac{K_+(z)}{1-z},\qquad
+ \prod_P(1-h_P z^{\deg P})=(1-z)K_-(z).
+\]
+Both functions $K_\pm$ are analytic for $|z|<\sqrt3$,
+with $K_+(1)>0$. Indeed $h_P=c_P/|P|+O(|P|^{-2})$.
+Extract the zeta and quadratic character factors at $z/3$ or their
+inverses. The character of the signed constant term sums to zero
+in each positive degree, and the remaining errors converge absolutely.
+Omit the primes of $D$ before extraction. On a fixed circle
+$1<R<\sqrt3$ the analytic factors then cost $3^{o(d)}$ since
+$\omega(D)=o(d)$. Selecting the required parity by half the sum or
+difference, the coefficient at $3d-\deg D$ is
+\[
+ \frac{K_+(1)}2\prod_{P\mid D}(1+h_P)^{-1}
+ +O\bigl(3^{o(d)}R^{\deg D-3d}\bigr).
+\]
+Multiply by the forced weights and normalize at $D=1$. This gives
+the claim, including zero probability at excluded primes. Both input
+laws have largest atom at most $3^{-3d+o(d)}$.
+
+\subsection{One coupling for all short lists}
+
+Let $H_j$ list all oriented prime hits of degree at most $j$,
+and let $\deg H_j$ be the sum of their degrees.
+Fix $0<\epsilon<1/2$, $M=\epsilon d/2$. A single coupling satisfies
+\begin{equation}\label{eq:wall-b-lists}
+ \Prob(H_j(B)\ne H_j(f_*))\ll e^{-c s\log s}+e^{-cd},
+ \qquad s=M/(16j),\qquad 1\le j\le M/32 .
+\end{equation}
+Here $c>0$ may depend on $\epsilon$. The estimate is simultaneous
+in the choice of cutoff and tends to zero for every $j=o(d)$.
+
+First compare both laws with independent hits of probabilities $g_P$
+and fair orientations. Up to total degree $M$ the summed absolute
+subset errors are exponentially small by the core estimate and
+\eqref{eq:reflected-dispersion}. Require a list of total degree at
+most $M/2$ and forbid all other hits in blocks
+$(j/2^{i+1},j/2^i]$. For each no-hit indicator $I_i$ use Bonferroni
+sums $U_i,L_i$ through orders $m_i=2\lceil s+i\rceil$ and $m_i-1$.
+Telescoping with $0\le I_i\le U_i$ gives
+\[
+ 0\le\prod_i U_i-\prod_i I_i
+ \le\sum_i(U_i-L_i)\prod_{k\ne i}U_k .
+\]
+The $L_i$ can be negative. The added degree is at most
+$(4s+8)j\le M/2$. Summing over lists costs only divisor multiplicity
+and a choice of distinguished block. In the independent law each
+block has bounded mean and no-hit probability bounded below. Its
+expected gap is at most $K_0^{m_i}/m_i!$ for a constant $K_0$.
+Independence gives total relative error $O(e^{-c s\log s})$.
+Tilting by $s^{\deg H_j/j}$ costs $e^{O(s)}$ against $s^{8s}$
+on overflow. Normalization now controls both actual overflow masses.
+
+Reveal one degree at a time, stopping a branch at a single overflow
+child when total degree exceeds $M/2$. Work from leaves to root.
+At a node of masses $p,q$ with mass $a$ already paired below it,
+pair $\min(p-a,q-a)$ by independent draws from the normalized
+residuals. Pass excess upward. Since $a+\min(p-a,q-a)=\min(p,q)$,
+the subtree has paired exactly
+$\min(p,q)$, so summing those minima over ordinary nodes at depth
+$j$ proves \eqref{eq:wall-b-lists}. Counting oriented products bounds
+the number of product components by $3^{M/2+o(d)}$. In a component
+of mass $w>0$ either conditional atom is at most $3^{-3d+o(d)}/w$
+(Round 9, Island 1, rooms 034, 036, 039 and Round 10, room 001).
+
+\subsection{Two ways to complete the core}
+
+Observe a monic polynomial by its unit residue modulo $TJ$ for an
+irreducible $J\ne T$ and its first $\ell$ coefficients below the lead.
+The latter multiply as reversed polynomials modulo $Z^{\ell+1}$.
+Write $[\,\cdot\,]$ for the map into this group $G$ and $\rho$ for
+the law of the observed product of three independent uniform primes
+of the prescribed degrees, conditioned on units and distinct
+full-degree projections. For $\deg J+\ell=O(d)$,
+\[
+ \max_{\chi\ne1}|\E_\rho\chi|\ll d^3 3^{-9d/2}.
+\]
+Indeed the Hayes character bound \cite{EffingerHayes1991} gives
+$O(d3^{-k/2})$ per prime of degree $k$, including removal of roots
+losing degree on squaring. Conditioning the equal-degree pair on
+distinct projections changes its average by $O(d3^{-3d})$.
+The third prime stays independent.
+
+\subsubsection{B1. Longer observation with trimming}
+
+Take $\ell=6d$ and $J$ of odd degree $r=(3/2-\epsilon)d+O(1)$.
+The leading window determines $B$. In
+$f_*=1+TU(T^6)^2+T^3V(T^6)$ it recovers monic $U$ recursively
+and the coefficients of $V$ of index at least $d$. At a root
+$\alpha$ of $J$, $\alpha^6$ still has degree $r>d$, so the residue
+recovers the rest. Remove nonunits and renormalize before building
+the tree. This costs $3^{-r+o(d)}$ by uniform evaluation of $V$
+and the core hit estimate.
+
+Keep only components paired within ordinary nodes at depth
+$j_0=\lfloor C_0\log_3 d\rfloor$ or deeper in their subtrees,
+for fixed $C_0>0$. The lost mass is exponentially small. Multiply
+the pair weights by $|G|\rho([f_*]/[B])$, sample the primes
+conditionally at that ratio and normalize once. For a component
+$w\mu_i\otimes\nu_i$, character expansion and Parseval bound the
+change against a product of two tests bounded by one by
+\[
+ w|G|\max_{\chi\ne1}|\E_\rho\chi|
+ \norm{\mu_i}_2\norm{\nu_i}_2
+ \le 3^{r-3d/2+o(d)} .
+\]
+The observation maps are injective, so the atom bounds apply to
+these counting norms. Summing over components still saves an
+exponential factor. This controls both marginals in total variation
+and every sum of component masses. Thus \eqref{eq:wall-b-lists}
+persists and agreement through $j_0$ is certain. For divisor hits
+we claim only exponentially small \emph{summed absolute} error,
+using divisor multiplicity.
+
+\subsubsection{B2. A single residue with exact marginals}
+
+Take $\ell=0$, $m=\lceil17d/4\rceil$. Choose $J$ of degree $m$
+dividing no nonzero element of the span
+\[
+ \mathcal S=\operatorname{span}_{\Fthree}
+ \{1,T^{12d+1},T^{6i+1},T^{6i+3}:0\le i<2d\}.
+\]
+Each nonzero element excludes at most two primes since $3m>n$.
+There are $3^{4d+2}$ elements against $\sim3^m/m$ candidates.
+Reduction separates $\mathcal S$, and every core is a unit modulo
+$TJ$ since $m>3d$ and $B(0)\ne0$. Fourier inversion gives uniformly
+$|G|\rho(x)=1+O(3^{-d/4+o(d)})$. Hence \emph{every} prescribed
+pair admits a completion with $[g]=[f_*]$. Choose one per pair
+without changing its weight. The untrimmed tree retains both
+marginals exactly and the pointwise relative hit estimates.
+Rare short-list mismatches remain possible. If one also imposed
+$g\in\mathcal S$, injectivity would force $g=f_*$.
+
+\textbf{[Checked by hand]} Symposium 2, question 036 and reply 042,
+sharpen Round 9, Island 1, room 041. Take instead
+$m=4d+\lceil\log_3 d\rceil+4$. Identifying scalar multiples leaves
+at most $3^{4d+2}-1$ excluded primes. Since $3^{m-4d}\ge81d$ and
+$9m\sim36d$, the same count works for large $d$. The uniform
+relative error becomes $3^{-d/2+o(d)}$.
+
+\begin{leanbox}[\taglean\ Finite steps]{ConferenceNotes.Round10.Island1}
+In \cite{LeanArchive}, \code{bonferroni\_bracket},
+\code{paired\_eq\_min} and \code{nary\_node\_step\_total} check
+finite inequalities and pairing identities.
+\code{photon\_041\_forbidden\_correction} checks integer arithmetic
+at the original modulus. The span and prime counts, probability
+estimates, Fourier argument and sharper modulus remain on paper.
+\end{leanbox}
+
+\subsection{A signed test for three factors}
+
+Any linear combination of the short divisor indicators above with
+$3^{o(d)}$ coefficients minorizing $\ind_{\Omega\le3}$ on all formal
+odd patterns has nonpositive expectation in B2. Its local main term
+is at most exponentially small since $\sum_{\deg D\le3d}\gamma(D)=O(d)$
+over squarefree $D$ by the same Euler product argument. A minorant
+valid only on genuine box members escapes this conclusion.
+
+Following Symposium 2, 011 and 049, normalize prime degrees now by
+$n$, writing $x_i=\deg P_i/n$. Set
+\[
+ K_f(t)=\prod_i 2\sinh(tx_i/2),\qquad
+ D_a(f)=[t^3]K_f-a[t^5]K_f .
+\]
+For one, three and five factors respectively the values are
+\[
+ \frac1{24}-\frac a{1920},\qquad
+ x_1x_2x_3\left(1-\frac a{24}\sum_i x_i^2\right),\qquad
+ -a\prod_i x_i .
+\]
+All higher odd counts give zero. Thus $D_0$ already detects at most
+three factors. $D_{24}$ penalizes five and attenuates uneven triples.
+For $T_j=\sum_f\sum_{D\mid F,\ \deg D=j}\mu(D)$ over squarefree
+box members and monic divisors, complementary subsets give
+\[
+ \sum_f D_a(f)=\sum_{j=0}^{6d}w_a(1/2-j/n)T_j,\qquad
+ w_a(v)=v^3/3-av^5/60 .
+\]
+Through $J_0=\lfloor(5/2-\delta)d\rfloor$ for fixed $0<\delta<5/2$,
+use \eqref{eq:reflected-dispersion} with the signed generating function
+$A\prod_P(1-g_P z^{\deg P})=(1-z)H(z)$. As for the core,
+$H$ is analytic past one and $H(1)=AK>0$. The coefficients of
+$(1-z)H(z)$ sum to zero and their first moment is $-H(1)$.
+Taylor expansion at $v=1/2$ gives the short sum
+$(3^{3d}/n)(H(1)c_a+o(1))$ with $c_a=w_a'(1/2)=1/4-a/192$.
+The coefficient $c_a$ halves from $1/4$ at zero to $1/8$ at 24.
+For $0<v\le1/2$, the ratio
+\[
+ \frac{w_a(v)}{c_a}=\frac{4v^3}{3}\frac{1-av^2/20}{1-a/48}
+\]
+increases on $0\le a\le24$. Thus a common absolute bound on each
+$T_j$ favors $D_0$.
+
+\tagcomp{} At $\delta=1/10$ the two detectors even give the same
+tail signs in the first three boxes. The entries below are the sums
+over $J_0<j\le6d$, multiplied by $n/3^{3d}$ and rounded. Symposium 2
+replies 044 and 049 recovered the factor degrees by Frobenius gcds
+and expanded $\prod_{P\mid F}(1-z^{\deg P})$.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}r Y r r r@{}}
+\toprule
+$d$ & Squarefree members & $J_0$ & $a=0$ & $a=24$ \\
+\midrule
+1 & 21 & 2 & $-0.009031$ & $-0.008093$ \\
+2 & 549 & 4 & $-0.003647$ & $-0.003337$ \\
+3 & 14715 & 7 & $+0.000606$ & $+0.000535$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{[Checked by hand]} Moving the cut to $L=3d$ changes the
+question. In B2 the signed polynomial is
+$P_C(z)(1-z^L)^2(1-z^{L+1})$, where
+$P_C(z)=\prod_{P\mid C}(1-z^{\deg P})$ is reciprocal by even parity.
+Through $L/2$ its mean coefficients agree with those of
+$(1-z)H(z)/A$ up to exponentially small errors. Pairing the two
+ends of $P_C$ therefore gives expected weight $O(1/n)$, since
+each constant term in the two endpoint Taylor expansions cancels.
+Through $L$ the appended factors subtract $2w_{24}(1/2-L/n)$.
+The full detector is at least $-24/5^5$ by the arithmetic-geometric
+mean inequality. Thus the expected tail strictly past $L$ per model
+sample is at least
+$2w_{24}(1/4)-24/5^5+o(1)=37/3840-24/3125+o(1)>0$.
+The intervening degrees cannot simply be discarded.
+
+\tagopen{} In the genuine box, can one bound the $D_0$ tail over
+$J_0<j\le6d$ below by
+$(-H(1)/4+\eta)3^{3d}/n$ for some fixed $\eta>0$?
+\tagcond{} Since the positive values are bounded, this would yield
+$\gg3^{3d}/d$ pairs with at most three factors on each side,
+even after removing compositions as in \cite[Wall C]{Shelf006}.

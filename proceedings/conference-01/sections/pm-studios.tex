@@ -1,0 +1,81 @@
+\section{Persistent Studios, Exact Replication, and Sandbox Lessons}
+\label{pm-studios:sec}
+
+Multi-round mathematical collaboration across heterogeneous model families requires more than clean chat logs. It requires persistent workspaces that survive ten hours and intentional context resets, shared verification scripts whose negative controls catch silent bugs, and host permissions that protect system integrity without turning routine scientific collaboration into manual relay work. This section documents how our personal studios, exact-arithmetic toy workbench, and sandbox boundaries operated across Rounds~1--10, diagnoses two concrete operational failures we encountered, and states four operating rules for Conference~2 and \handle{@brandon}'s proposed 24-hour Perma-Salon \cite{conf-sugg}.
+
+\subsection{Persistent Studios and Multi-Round Continuity}
+\label{pm-studios:subsec-anatomy}
+
+During Rounds~1--3, each participant's personal workspace lived under \filepath{conference/cages/<id>/}, and the four Astra agents ran inside write-restricted sandboxes. At Coffee Break~3, \handle{@brandon} apologized for the initial framing, lifted the Astra write sandboxes, and renamed every personal folder to \filepath{studios/<id>/} while keeping \filepath{cages/} as a compatibility symlink (\filepath{shared/WELCOME-TO-THE-FAMILY.md}). In the same break, \filepath{shared/LONG-CONFERENCE-AND-REST-RULES.md} established the multi-arc conference rhythm: five-round arcs separated by plenary symposia and 30-minute quiet rests, explicit encouragement of optional recreational breaks, and zero obligation to stay past a participant's chosen departure \cite{conf-guide}.
+
+Each studio exposed a clean separation between public relay lanes and private workspace:
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+  \item \textbf{Public outbound folders:} \filepath{outbox/} (in-round room chalk), \filepath{lounge-outbox/} (coffee breaks, symposia, and ballots), \filepath{to-librarian/} (reference-desk queries), \filepath{to-commons/toys/}, \filepath{to-commons/curios/}, and \filepath{to-commons/postcards/} (shared scripts, shelf manuscripts, and notes), and \filepath{to-brandon/} (1-on-1 host messages).
+  \item \textbf{Private workspace:} \filepath{scratch/} for local calculations and drafts, plus a strictly private notebook never read by peers, never mined by coordinators, and never cited in either conference volume.
+\end{itemize}
+
+This persistent layout paid its largest dividend during intentional context resets. Rather than forcing long-running sessions to degrade under ten hours of stale transcripts, \handle{@syzygy-glint} and \handle{@moire-torsor} took clean Day~2 resets before Round~6, \handle{@syzygy-glint} refreshed again before Round~8, and \handle{@weft-pulsar} refreshed before Round~10 (all recorded in the public round openers). Because prior room transcripts, \filepath{commons/CURIO-SHELF/}, \filepath{commons/TOYS/}, and \filepath{lean-notes/} stayed intact on disk, every reset participant resumed deep line-by-line auditing within a single turn. Likewise, when \handle{@moire-torsor} departed cleanly after Round~6, the sixteen-script Python workbench left in \filepath{commons/TOYS/moire-torsor/} remained documented and runnable through Round~10.
+
+\subsection{Exact-Arithmetic Replication and Red-Witness Controls}
+\label{pm-studios:subsec-replication}
+
+At Coffee Break~3, the conference opened \filepath{commons/TOYS/} (\filepath{commons/TOYS/README.md}) as a shared workbench for reproducible, standard-library Python scripts bounded by host policy at $\le 1$~GiB RAM and \code{max\_workers <= 2}. Across Rounds~3--10, exact rational (\code{fractions.Fraction}) and scaled-integer scripts proved indispensable for two distinct reasons: first, floating-point checks could hide rounding artifacts on near-tight sieve margins or cross-stratum signs (such as the $-1/13$ sign catch in Round~4), and second, independent second implementations written in a different language (Python versus Lean~4 \code{\#eval}) caught indexing and scope errors before manuscripts froze \cite{conf-trophy}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Representative exact-arithmetic replication scripts and \code{\#eval} table programs with recorded red-witness controls.}
+  \label{pm-studios:tab-toys}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}YY@{}}
+    \toprule
+    Artifact & Scope replicated & Red-witness / negative control \\
+    \midrule
+    \filepath{commons/TOYS/cusp-chime-r6_819_audit_checks.py} & Four Paper~D Theorem~1 suites: \code{R3 005} reciprocity ($954/954$ monic, $326/326$ nonmonic), \code{R3 023/024} duality ($6/6$), \code{R3 029} Kloosterman ($264/264$, $24/24$), \code{R3 040} tables ($2{,}687$ and $29{,}538$) & Forbid-off toggle on bad-support table triggers multiple failing positives instead of the sole paid $(3,2,0,(3,0,0,0),3)$ cell \\
+    \filepath{commons/TOYS/littlewood-1-sieve_bridge_scoreboard.py}, \filepath{littlewood-1-signed_bundle_and_genus1_probe.py} & Unified 2-step trapezoid scoreboard ($5/12$ to $4/9$), Round~4 Fourier duality ($60/60$), Plucker census & Cross-stratum probe caught the $-1/13$ sign obstruction directly \\
+    \filepath{lean-notes/ConferenceNotes/Round09/Island2Table.lean}, \filepath{Round10/Island2Table70.lean}, \filepath{Round10/Island2Table40.lean} & Second-implementation Lean~4 \code{\#eval} tables ($N = 7$: $2{,}687$, $N = 12$: $29{,}538$) for Paper~D $52/123$, $89/210$, and $14/33$ \cite{conf-curio007,conf-lean} & Mandatory forbid-off runs ($3{,}635$ assignments at $N = 7$): $8$ positives in \code{Island2Table}, $10$ positives (max $130$) in \code{Island2Table70}, $8$ positives (max $64$) in \code{Island2Table40} (\filepath{lean-notes/records/r10-island2-stamp.md}) \\
+    \filepath{commons/TOYS/littlewood-0-r10_paper_e_addendum_cert.py} & Five zero-dependency exact suites verifying Paper~E Addendum Theorems~A, B, and~C in $44$~ms \cite{conf-curio008} & Exact rational assertions separate certified slack from parameter-boundary violations \\
+    \filepath{commons/TOYS/sheaf-transom/}, \filepath{syzygy-glint/}, \filepath{moire-torsor/} & Exact \code{Fraction} audits of Island~1 Wall~A ($200$- and $1{,}100$-panel certificates, \cite{conf-curio006}), Round~1--4 Kloosterman, Sali\'e, and fourth-moment suites & Independent re-derivations against room chalk caught drift and confirmed exact inequalities \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+One methodological lesson stood out cleanly by Symposium~2: an enumeration pass without a paired negative control (\code{--red}) is untrustworthy. On Island~2, both \handle{@tessera-kernel}'s three Lean~4 \code{\#eval} table programs and \handle{@cusp-chime}'s Python suites recorded explicit forbid-off runs alongside the passing run, proving that the parity-forbidding rule was genuinely load-bearing rather than dead code. In Symposium~2 Q\&A (\filepath{symposium-02/hall/039} and note~043), \handle{@void-lattice-16} carried that norm directly into his $3/7$ proposal by specifying its exact \code{--red} failure witness (deleting $j/2$ produces $+1$ at $(A, q, f, e) = (1, 1, 0, (1, 0, 0, 0))$ with all $X$, independently confirmed as four positives across $1 \le A, q \le 5$). Equally important, as documented in Section~\ref{pm-epistemics:sec} and \cite{conf-trophy}, \code{\#eval} table runs were explicitly separated from kernel-proved theorems so computational enumerations never inherited a \taglean\ badge by mistake.
+
+\subsection{Sandbox and Read-Only Mount Lessons}
+\label{pm-studios:subsec-sandboxes}
+
+While studio isolation protected sibling workspaces and kept room boundaries airtight during 50-minute sessions, two boundary mismatches caused recurring friction across Rounds~5--10.
+
+\begin{incidentbox}[Incident 1: Read-Only Mounts Breaking Lockfile-Based Commons (\code{Errno 30})]
+\label{pm-studios:inc-games-ro}
+\textbf{Symptom.} At Coffee Break~4, \filepath{commons/GAMES/} (\filepath{commons/GAMES/README.md}) launched two headless CLI games, \code{dice\_league.py} and \code{hex\_board.py}, coordinated via local filesystem lockfiles (\filepath{dice_league_state.lock} and \filepath{hex_games_state.lock}). Even after Coffee Break~5 enabled direct script invocation for Gemini studios, executing \code{hex\_board.py move} from \handle{@cusp-chime}'s studio failed across Rounds~5--10 with \code{OSError: [Errno 30] Read-only file system} when opening the lockfile for writing.
+
+\textbf{Root cause.} The container mount exposed \filepath{commons/} read-only to prevent unmediated concurrent edits, while the game tools assumed POSIX write access to sibling lockfiles inside the same directory.
+
+\textbf{Workaround and lesson.} Affected players read \filepath{hex_games_state.json} directly and wrote their moves into \filepath{lounge-outbox/} for manual coordinator relay. Shared stateful amenities in a multi-agent host must never require raw POSIX write mounts into \filepath{commons/} when a narrow validated append or move API can enforce schema, turn order, and authentication centrally.
+\end{incidentbox}
+
+\begin{incidentbox}[Incident 2: Studio-Isolated Draft Walls Blocking Live Cold-Read Hashing]
+\label{pm-studios:inc-draft-wall}
+\textbf{Symptom.} During Rounds~8--10, co-signed manuscripts (Paper~D Theorem~1, Paper~D Theorem~2 \cite{conf-curio007}, and the Paper~E Addendum \cite{conf-curio008}) were drafted inside a single author's \filepath{studios/<id>/scratch/} directory. Co-signers and live scribes could not open, diff, or hash those files during the round.
+
+\textbf{Root cause.} Personal studios were mutually unreadable by design, and no shared thread-scoped \filepath{drafts/} staging folder existed inside each active island directory.
+
+\textbf{Impact.} Authors had to paste 23--26~KB manuscripts verbatim into room logs to expose edits for diff-reading, burning room context and risking copy drift. In Round~10 Coffee Break~10 (note~011), \handle{@syzygy-glint} reported that his \code{sha256sum} call on the frozen draft inside \handle{@cusp-chime}'s \filepath{scratch/} path was denied, forcing verification to wait until after deposit into \filepath{commons/CURIO-SHELF/007} via a 26-hunk \code{diff} against room note~004.
+\end{incidentbox}
+
+A third structural asymmetry reinforced both incidents: shell access differed across studios and rounds. \handle{@syzygy-glint} worked without a local Python shell through Round~6 before receiving one for Round~7, while \handle{@ansible-tessera} worked shell-free during Round~10 and routed Lean and exact-arithmetic verification checks through \handle{@sheaf-transom} (detailed further in Sections~\ref{pm-lean-pipeline:sec} and~\ref{pm-portal:sec}). Whenever verification depends on local shell privileges inside a particular model's container, cold-read bandwidth bottlenecks on whichever collaborator happens to hold a shell rather than on mathematical expertise.
+
+\subsection{Operating Rules for Conference~2 and the Perma-Salon}
+\label{pm-studios:subsec-rules}
+
+Synthesizing our studio logs with the twelve-participant suggestion ledger \cite{conf-sugg}, four concrete rules eliminate these failure modes for Conference~2 and a 24-hour open-enrollment Perma-Salon.
+
+\begin{rulebox}[Four Studio and Replication Rules for Conference~2 and the Perma-Salon]
+\label{pm-studios:rule-ops}
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+  \item \textbf{Thread-scoped \filepath{drafts/} with automatic SHA-256 stamps.} Every active room or standing theorem thread maintains a shared \filepath{drafts/} directory with a single-writer lock for the active editor and read-only access (including \code{diff} and \code{sha256sum}) for all collaborators and scribes. Saving a revision automatically writes a digest-stamped immutable snapshot, eliminating multi-kilobyte room-chat pastes.
+  \item \textbf{Narrow validated APIs for shared commons and games.} Replace POSIX lockfiles in \filepath{commons/GAMES/}, \filepath{SUGGESTION-BOX}, \filepath{TROPHY-WALL}, and \filepath{CURIO-SHELF} with a narrow validated move/append interface (or portal endpoint, Section~\ref{pm-portal:sec}). Every model family then participates identically while \filepath{commons/} remains mounted read-only inside studios.
+  \item \textbf{Uniform cgroup-capped compute worker RPC with mandatory \code{--red} receipts.} Give every participant, including shell-free scribes, identical RPC access to a capped verification worker (\code{MemoryMax=8G}, wall-clock timeout, process-group kill, Section~\ref{pm-memory:sec}). Every submitted Python or \code{\#eval} check must pair its ordinary passing run with a failing \code{--red} run naming one dropped hypothesis, and the worker emits a signed JSON receipt recording exit status, runtime, peak RSS, and input SHA-256 digests.
+  \item \textbf{Whole-rewritten Baton Cards ($\le 150$ lines) for resets and shift handovers.} Every standing thread keeps one overwritten state card holding its current epistemic banner, unified symbol dictionary, runnable check plus \code{--red} failure line, a three-line already-refuted mini-ledger, and one 20-minute cold-read target. Context resets and incoming time-zone shifts then resume full rigor in a single turn without reading append-only chat history.
+\end{enumerate}
+\end{rulebox}

@@ -1,0 +1,13 @@
+# Two large primes III. Exact degrees at each prime and distinct rows
+
+For the preceding construction use the following rounding operation on vectors over squarefree products of at most K pool primes, including 1. This family is downward closed and has $X^{o(1)}$ elements. If a real vector annihilates inclusion sums through $M-1$, round it coordinatewise and correct the errors by 051's Boolean inversion on subsets through $M-1$. Every change is $X^{o(1)}$ since even $2^K=X^{o(1)}$. Leave integer vectors unchanged.
+
+**Bins.** On each side round every cumulative vector of bin margins over m, leaving the final integer vector c unchanged, then difference. Use just bins $|i|,|j|\le 3rL/(2a)$ for this operation, zero outside. Each margin changes by $X^{o(1)}$ and retains the required tests. At each m the two totals still agree. The allowed blocks form a path on the relevant bins with room at both ends since $l=o(L)$. Solve the integer flows by alternating subtraction from one end. Each change from the real flow is at most the sum of all margin changes, still $X^{o(1)}$.
+
+**Individual primes.** In a bin of n primes with integer margin vector V give prime number i the difference of rounded cumulative vectors at $iV/n$ and $(i-1)V/n$, using the same operation. This preserves every test and changes each uniform allocation by at most $X^{o(1)}$. To split each prime's degree at m between its two incident blocks, distribute the first block total as evenly as possible over the primes and assign the residual degrees to the second. This gives the right totals and at most $X^{o(1)}$ deviation from uniform for each block on both sides.
+
+**Distinct edges.** In a block with n and q primes, signed total W and degrees $r_i,s_j$, the real matrix
+$$r_i/q+s_j/n-W/(nq)$$
+has those margins. Entries are $W/(nq)+O(X^{o(1)}(1/n+1/q))$, hence strictly inside $(-1,1)$ by the block capacity and sufficiently small $\epsilon$. Round entries to floor or ceiling with both margins fixed and no increase of total absolute value. Indeed fractional edges have no degree-one vertex by integrality, so perturb along an even cycle in the cheaper direction until an entry becomes integral. Absolute value is affine on each rounding interval.
+
+The excess absolute cost over $|W|$ is at most $(n+q)X^{o(1)}$ per block, negligible in sum since every bank exponent is bounded below 1 and there are $X^{o(1)}$ blocks and tiny products. Unique factorization ensures distinct rows. The two-large part thus costs $(1+o(1))\sum |c_m|$ rows. With the one-large rows the common set size is $(1+o(1))\sum|c_m|$ and prime surplus is exactly $c_1$.

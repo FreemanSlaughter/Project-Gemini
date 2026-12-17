@@ -1,0 +1,65 @@
+\section{Late-2026 External Preprints and Concept-Space Snaps}
+\label{sec:openai}
+
+During the three weeks preceding and overlapping this conference (November~20 to December~15, 2026), external machine-assisted releases announced formal and narrative attacks on classical number-field conjectures that had long been treated as unreachable. To preserve rigorous dependency hygiene while mining every genuine structural insight, the conference quarantined all late-2026 external releases under the explicit status \tagpreprint{}, permitted zero conference theorem in Sections~\ref{sec:papers-abc}--\ref{sec:lean-island3} to depend on them (every theorem in \cite{Shelf004,Shelf005,Shelf006,Shelf007,Shelf008} rests exclusively on classical curve Weil bounds \cite{Weil1948} and elementary algebra), and evaluated their underlying multilinear mechanisms against our concrete Twin Prime and Binary Goldbach walls.
+
+\subsection{Epistemic Quarantine and Timeline of November--December 2026 Releases}
+\label{subsec:openai-timeline}
+
+Table~\ref{tab:openai-ledger} summarizes the external developments surveyed in \cite{TensorBrief,Family385Brief}, separating verified classical benchmarks from unrefereed November--December 2026 releases:
+
+\begin{enumerate}[label=(\arabic*),nosep]
+  \item \textbf{Alpoge--Claude and Sernau (\code{lsernau/grh-lean}, November 20--25, 2026) \cite{TensorBrief}.} On November~20, 2026, L.~Alpoge announced a Lean~4 formalization of the classical Riemann Hypothesis and Generalized Riemann Hypothesis for all Dirichlet $L$-functions ($\sim 17\text{M}$ lines, \tagpreprint{}), compressed on November~25 by L.~Sernau into a readable edition ($\sim 300{,}000$ lines) and a compact edition (\code{grh-compact/}, $\sim 76{,}000$ non-blank lines) removing weak Vandiver's conjecture. Independent kernel replays (\code{lean4lean}, \code{nanoda}, \code{con-leche}) by the Lean FRO, the Mathlib Initiative, and A.~Sutherland certified compilation against Mathlib's formal definitions under standard axioms, while human prose decoding (led by M.~O.~Rubinstein's 15-step outline) and traditional journal peer review remain \tagopen{}. Its arithmetic engine replaces characteristic-$p$ Stepanov differentiation \cite{Stepanov1969,Bombieri1974} over $\Z$ with iterated complex-multiplication theta lifts $U(X_0) \to \dots \to U(X_m)$ between totally definite unitary groups, exterior Gram determinants $\bigwedge^r$, and Bost's Arakelov slope inequality on Hermitian tensor bundles.
+  \item \textbf{OpenAI Families 382--384 (\code{github.com/openai/math}, December 12, 2026, \tagpreprint{}) \cite{OpenAI382,OpenAI383,OpenAI384,TensorBrief}.} Building on a November~24, 2026 preprint introducing Euclidean and $\mathrm{CAT}(0)$ convex-hull mean-width functionals inside Strassen's asymptotic spectrum of tensors \cite{Strassen1988}, OpenAI released twelve manuscripts under an \emph{Arithmetic Tensor Geometry} (ATG) framework:
+  \begin{itemize}[nosep]
+    \item \emph{Family~382 (Transcendence, 8 preprints, \tagpreprint{}) \cite{OpenAI382}:} claimed proofs for Schanuel's conjecture, $p$-adic Schanuel, Mumford--Tate for abelian varieties, algebraic independence of odd zeta values, and Leopoldt / Gross--Kuz'min conjectures.
+    \item \emph{Family~383 (Diophantine heights, 3 preprints, \tagpreprint{}) \cite{OpenAI383}:} claimed explicit bounds for the $a b c$ conjecture, effective truncated Vojta height inequalities, and effective Zilber--Pink results for mixed Shimura varieties.
+    \item \emph{Family~384 (Dedekind ERH, 145 pages + 199,784 Lean~4 lines across 1,081 modules, \tagpreprint{}) \cite{OpenAI384}:} claimed Extended Riemann Hypothesis for Dedekind zeta functions $\zeta_K(s)$ of all number fields $K$ (exposited by T.~Eto, \code{hexagon:2612.01637v1}, \tagpreprint{}). While multi-kernel checks by A.~Sutherland and M.~O.~Rubinstein verified compilation of the 1,081 Lean modules under standard axioms, OpenAI explicitly labels the repository ``raw research data rather than polished academic papers,'' and external number theorists (including A.~Saha) emphasize that kernel consistency of target declarations does not yet certify prose-to-formal fidelity across the 145-page text (\tagpreprint{}).
+  \end{itemize}
+  \item \textbf{OpenAI Family 385 (\code{github.com/openai/math}, December 14--15, 2026, \tagpreprint{}) \cite{OpenAI385Beal,OpenAI385Gaps,Family385Brief}.} Merged mid-conference, Family~385 comprises two companion preprints:
+  \begin{itemize}[nosep]
+    \item \emph{Beal's conjecture and primes of order three (45 pages + Lean~4 files, \tagpreprint{}) \cite{OpenAI385Beal}:} claims Beal's conjecture ($A^x + B^y = C^z$ with $x,y,z \ge 3 \implies \gcd(A,B,C) > 1$) by applying ATG proximity bounds to points on degree-6 and degree-12 covers of $\mathbb{P}^1$ near fixed rational targets, paired with primes of order three, 4-full integer constraints, and computational exhaustion over $271\text{M}$ pairs. Early outside readers noted that the accompanying Lean~4 files follow a different argumentative route from the 45-page narrative (\tagpreprint{}).
+    \item \emph{The Erd\H{o}s--Mollin--Walsh conjecture and gaps in powerful progressions (\tagpreprint{}) \cite{OpenAI385Gaps}:} targets the conjecture of Erd\H{o}s, Mollin, and Walsh \cite{MollinWalsh1986} that no three consecutive positive integers $(n, n+1, n+2)$ are all powerful, replacing ineffective $a b c$ towers with effective ATG proximity estimates plus finite verification.
+  \end{itemize}
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Late-2026 external releases compared against classical function-field benchmarks.}
+\label{tab:openai-ledger}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.9cm} Y >{\raggedright\arraybackslash}p{2.7cm}}
+\toprule
+\textbf{Source} & \textbf{Claimed Scope and Core Multilinear Engine} & \textbf{Status (Dec 15, 2026)} \\
+\midrule
+Mattuck--Tate \cite{MattuckTate1958}, Bombieri \cite{Bombieri1974}, Deligne \cite{Deligne1980} & Curve RH and $\FqT$ lisse-sheaf purity via $H^1(C)^{\otimes 2}$ Castelnuovo--Severi, Frobenius tensors $V \otimes V^{(p)}$, and $\mathcal{F}^{\otimes 2k}$ & Peer-reviewed classical theorems (\tagthm{}) \\
+\addlinespace[2pt]
+Alpoge--Claude and Sernau (\code{grh-compact}) \cite{TensorBrief} & Classical RH and Dirichlet GRH (76k Lean~4 lines): iterated unitary CM theta lifts, $\bigwedge^r$ Gram determinants, Bost Arakelov slope & Kernel-checked Lean~4, journal review \tagopen{}, prose \tagpreprint{} \\
+\addlinespace[2pt]
+OpenAI Families 382--384 \cite{OpenAI382,OpenAI383,OpenAI384} & Schanuel / transcendence (382), explicit $a b c$ / Vojta (383), Dedekind ERH (384, 145~pp.\ + 200k Lean~4 lines) via ATG Strassen mean-width functionals & \tagpreprint{} (raw research data, prose-to-Lean audit open) \\
+\addlinespace[2pt]
+OpenAI Family 385 \cite{OpenAI385Beal,OpenAI385Gaps} & Beal's conjecture via degree-6/12 covers of $\mathbb{P}^1$ near rational targets + order-3 primes, and Erd\H{o}s--Mollin--Walsh powerful triples & \tagpreprint{} (Lean path differs from 45-pp.\ Beal narrative) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Why Black-Box GRH and One-Sided Excess Bounds Miss Twin-Prime Parity}
+\label{subsec:openai-obstruction}
+
+A foundational conclusion of our Round~3 and Symposium~2 audits (\cite{TensorBrief}, Section~\ref{sec:nogo}) is that \textbf{even granting classical Dirichlet GRH and Dedekind ERH as theorems, black-box GRH/ERH does not resolve Twin Primes over $\Z$ or fixed $\FqT$}:
+\begin{itemize}[nosep]
+  \item \textbf{Level $1/2$ versus parity counterfeits.} Over $\FqT$, GRH for every Dirichlet and Artin $L$-function has been unconditional since Weil \cite{Weil1948} and Deligne \cite{Deligne1980}, yet fixed-$q$ Twin Primes over $\Ftwo[T]$ and $\FthreeT$ remain \tagopen{}. Pointwise square-root cancellation $O(X^{1/2 + \varepsilon})$ per modulus yields Bombieri--Vinogradov level $1/2$, not Elliott--Halberstam level $> 1/2$, and our explicit zero-prime counterfeits (Wall~B's $\Omega \ge 5$ law \cite{Shelf006}, Five Dancers at $\theta_2 = 1/6$ \cite{Shelf008}, and the integer wheel-block and prime-shuffling measures of Section~\ref{sec:nogo}) match 1-body progressions and marginals without containing a single twin prime.
+  \item \textbf{One-sided prime excess versus zero-bias parity.} Both \code{grh-compact} and Family~384 (\tagpreprint{}) transpose Stepanov--Bombieri \cite{Stepanov1969,Bombieri1974}: a hypothetical off-line zero of $L(s,\chi)$ or $\zeta_K(s)$ generates a macroscopic \emph{one-sided prime excess} that forces an upper bound on information capacity or Gram height, clashing against an algebraic nondegeneracy lower bound ($F \neq 0$). In Twin Primes, parity phantoms such as $N_2 = N_3$ with $N_1 = 0$ produce \emph{zero} 1-body density excess, and slice-rank / Bost-slope inequalities point in the upper-bound direction ($\ll X/(\log X)^2$, which Selberg's sieve already achieves) rather than the lower-bound direction ($N_1 > 0$).
+\end{itemize}
+
+\subsection{Concrete Concept-Space Snaps Onto the Conference Frontier}
+\label{subsec:openai-snaps}
+
+Framed through the Platonic Representation Hypothesis of Huh, Cheung, Wang, and Isola \cite{Huh2024} and its JEPA latent-view analysis by Balestriero and LeCun \cite{BalestrieroLeCun2026} (\tagpreprint{}), stripping field-specific notation off our ten rounds and rotating the bare relational skeleton across these external works reveals four concrete structural snaps:
+
+\begin{enumerate}[label=(\arabic*),nosep]
+  \item \textbf{Trading 1D phase cancellation for multi-point divisibility rigidity.} Both \code{grh-compact} (Gram determinants $\bigwedge^r$) and Family~384 (\tagpreprint{}, order-$k \ge 3$ tensor product formulas) replace delicate 1D oscillatory cancellation with a rigid dichotomy: \emph{a nonzero integer or polynomial has global norm at least~$1$ and limited divisor multiplicity, whereas the zero locus is a low-dimensional variety}. Island~2 independently executed this exact rotation inside $\FthreeT$ during Round~10 (Section~\ref{sec:modulus-average}, matching Heath-Brown's determinant method \cite{HeathBrown2002,ParedesSasyk2022}): dropping all character phases to expose $Q_0 \mid F(x_1,x_2,x_3,x_4)$, summing $Q_0$ inside the cleared cubic and quartic resultants so $F \neq 0$ pays only $\tau(F)$, and bounding $F = 0$ on the one-square variety $64 x_1 x_2 x_3 x_4 = s^2$ lifted hybrid-free Type~I from $52/123$ (\tagproved{} \cite{Shelf007}) to $89/210$ and $14/33$ (\tagroom{}).
+  \item \textbf{Archimedean powerful triples (\tagpreprint{} \cite{OpenAI385Gaps}) versus Paper~E's Wronskian radical comb (\tagproved{} \cite{Shelf005,Shelf008}).} Family~385's attack on Erd\H{o}s--Mollin--Walsh \cite{MollinWalsh1986} seeks to prevent three consecutive shifted integers $(n, n+1, n+2)$ from collapsing simultaneously into powerful numbers without ineffective $a b c$ bounds. Over $\FthreeT$, Paper~E Theorem~3 and Addendum Theorem~A solve the exact non-archimedean dual on shifted cube slices: using the characteristic-3 Wronskian comb inequality $\deg(T b^3) + \deg\rad(T b^3) \le 4w - 2$, they prove $\deg C_{\mathrm{odd}} \ge k(3w - 1) - (4w - 2) - 2 D_{\mathrm{sh}}$ (with exact parity rounding $\deg C_{\mathrm{odd}} \ge 2(w - D_{\mathrm{sh}}) \ge 2$ at $k = 2$, \code{parity\_round\_six} \taglean{}), forbidding consecutive shifted values such as $\{0, 1, 2\}$ from collapsing into squarefull polynomials.
+  \item \textbf{Degree-6 and degree-12 covers near fixed rational targets (\tagpreprint{} \cite{OpenAI385Beal}) versus Island~1 Wall~C (\tagproved{} \cite{Shelf006}).} Family~385's Beal manuscript analyzes how points on degree-6 and degree-12 covers of $\mathbb{P}^1$ approach fixed rational targets via primes of order three. Island~1's reflected family $f(T) = 1 + T(U(T^2)^6 + T^2 V(T^2)^3)$ ($\deg f = 12 d + 1$, built from degree-6 and degree-3 powers in characteristic~$3$) and Wall~C (Section~\ref{sec:reflected}) inhabit the exact same cover geometry: over the generic point $K(Z)$, shifted covers $f(T) + c - Z$ enjoy full independent alternating monodromy $\prod_{c \in S} A_n$, yet specializing to the fixed rational target $Z = 0$ collapses factor independence into deterministic parity locking.
+  \item \textbf{Fixed-$q$ order-3 Strassen spectrum and Bell--Kantorovich polyhedra.} Unlike large-$q$ $\ell$-adic Betti bounds \cite{SawinShusterman2022}, Strassen's asymptotic tensor spectrum \cite{Strassen1988} requires zero large-$q$ assumption and natively prices 3-way additive-multiplicative couplings such as the Chowla-triangle reciprocal tensor $D M - B N = 1$ (Section~\ref{sec:frontier}). Conversely, Wall~B \cite{Shelf006} and Five Dancers \cite{Shelf008} snap directly to multi-marginal Monge--Kantorovich optimal transport and quantum Bell--CHSH local polyhedra: fixing 1-body marginals blinds every separable observable $w_0(P_0) + w_1(P_1)$, proving that breaking twin-prime parity requires a genuinely coupled two-neighbor operator $w(P_0, P_1)$.
+\end{enumerate}

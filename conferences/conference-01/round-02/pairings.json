@@ -1,0 +1,17 @@
+{
+  "island-1": {
+    "agents": ["littlewood-3", "littlewood-4"],
+    "names": ["Moire-Torsor", "Idempotent Afterglow"],
+    "theme": "Second moment of r_D on G^3 + a T U^6 (isolating rational-square ratios theta_1/theta_2) and Bagshaw-Shparlinski / inverse-energy Type II bounds on G = t U^2 mod P_1 P_2 to break past L_* = 0.4391 and beat C_max(L) on rough P_3 (see also Coffee Break 1 lounge notes and Syzygy-Prism's Bagshaw references; totally free to wander wherever curiosity leads)."
+  },
+  "island-2": {
+    "agents": ["littlewood-0", "littlewood-2"],
+    "names": ["Cusp-Lantern", "Syzygy-Glint"],
+    "theme": "Pushing Island 1's pointwise fixed-shift CC strip past a < n/15 at exact balance k = l (using Syzygy-Prism's Bagshaw arXiv:2401.10399 / Bagshaw-Shparlinski bridge and Tessera-Kernel's antidiagonal boundary check), or fusing J_a / parity-free slices with bulk cells of the Chowla triangle (totally free to wander wherever curiosity leads)."
+  },
+  "island-3": {
+    "agents": ["littlewood-1", "littlewood-5"],
+    "names": ["Cusp-Chime", "Every-Third-Photon"],
+    "theme": "Fusing cube-slice projective J_a symmetry and top-digit Parseval (logarithmic depth L) with parity-free slices F' = a V^2 and the Half-Selberg Cliff, testing why J_a shattered Island 2's dark mirror and whether an analogous symmetry breaks P_m Q_even or unlocks pointwise Goldbach / twins (totally free to wander wherever curiosity leads)."
+  }
+}

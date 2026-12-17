@@ -1,0 +1,519 @@
+Simultaneous adelic comparison
+and arithmetic tensor geometry
+OpenAI
+December 14, 2026
+
+Abstract
+We compare geometric and local values of nonzero tensors with algebraic integer
+entries and indices placed in the plane. One geometric functional and one probability
+law per prime work for every tensor at every positive scale. The sum of the expected
+losses is bounded by the scale times the average logarithmic Frobenius norm at infinity.
+In a limit of finite rings we construct measurements on frequency intervals. When
+independent inputs range over the full ring in a common sector and are initially recorded
+only at height zero, the cost of measuring a polynomial depends on it only through
+the least rescaled valuation of its nonconstant coefficients.
+
+1
+
+Introduction
+
+An integral matrix can lose rank on reduction modulo a prime. How much can it lose at
+all primes together? To count the depth of divisibility as well, we give each prime power a
+weight that depends on a positive scale λ. We use natural logarithms throughout.
+Here is the comparison for an integer matrix T of rank q > 0 with nonzero Smith
+factors d1 , . . . , dq . Write |p|p = p−1 and let ∥T ∥F be the Euclidean norm of the array of
+entries. For every λ > 0,
+X
+p
+
+log Pq
+
+q
+
+λ
+j=1 |dj |p
+
+≤ λ log ∥T ∥F .
+
+At a given prime the denominator tends to the rank modulo p as λ tends to infinity. At
+finite scale each Smith factor contributes p−λ ordp (dj ) . For a scalar the inequality is the
+product formula.
+For tensors with three or more indices there is no general Smith form. In arithmetic
+tensor geometry [20] we place the indices at points in the plane and evaluate the resulting
+tensor. The placement specifies which indices we can manipulate together. For a matrix
+with its indices one unit apart, the geometric value is log q and the local value at p is the
+logarithm of the denominator above.
+We prove a simultaneous comparison for tensors with algebraic integer entries. A
+single geometric functional and a probability law of local functionals at each prime work
+for every tensor and every positive scale. The total expected loss is bounded by λ times
+an archimedean height. We then use changes in value to measure the cost of recording
+functions of the same input at different points. For a polynomial in independent inputs we
+compute this cost on prescribed frequency intervals.
+
+1
+
+2
+
+Simultaneous adelic comparison
+
+1.1
+
+Tensor functionals
+
+A placed tensor over a field k is a finite array with each index, or leg, assigned to a point
+of R2 . Its format specifies the points and the positive dimensions of the legs. We use
+coordinate bases. Legs may be permuted, legs at a point grouped in the product basis,
+and one-dimensional legs inserted or removed. A scalar has no legs. Products are tensor
+products, with all placements retained [19, Section A1].
+Equip k with a real additive nonarchimedean valuation val, possibly trivial, with
+val(0) = +∞. Locally, integral means of nonnegative valuation.
+In the operations below S is a finite nonempty set of points containing the positions of
+all nontrivial legs under consideration.
+Definition 1.1 (Restriction and direct sum). Group the legs at each point of S, using
+N
+N
+trivial factors at missing points. A restriction of T ∈ x∈S Vx is ( x∈S fx )T for linear
+maps fx : Vx → Wx . It is integral if all entries of all the maps are integral. A map at a
+point acts at just that point.
+The direct sum on S of a nonempty finite family of tensors uses the direct sum of
+the spaces at each point. Sum the images of the tensors under the coordinate inclusions.
+Distinct summands thus occupy disjoint blocks at every point of S.
+The set of points matters. Two legs at one point can be contracted by ei ⊗ ej 7→ δij .
+At distinct points a restriction to scalars on these legs has coefficients ai bj , so it cannot
+perform the contraction in dimension greater than one.
+For n = (cos θ, sin θ) set
+W (S) = 21
+
+hS (n) = max n · x,
+x∈S
+
+Z 2π
+0
+
+hS (n) dθ.
+
+This normalized mean width [7, Example 10 and Equation (3)] equals half the perimeter
+of the convex hull, counting a segment twice. Indeed, projecting its boundary onto n gives
+total variation 2(hS (n) + hS (−n)), to whose integral each edge of length d contributes 4d.
+Thus W vanishes on a singleton and is distance on a pair. For w > 0 put
+softw (a1 , . . . , am ) = w log
+
+m
+X
+
+eaj /w ,
+
+soft0 (a1 , . . . , am ) = max aj ,
+
+j=1
+
+j
+
+with e−∞ = 0 and log 0 = −∞.
+Definition 1.2 (Tensor functional). A tensor functional Π assigns a real number to each
+nonzero placed tensor over k and −∞ to each zero tensor. It obeys three rules.
+(i) Values add under products, and Π(c) = −val(c) for scalars.
+(ii) An integral map at a point cannot increase the value.
+(iii) A direct sum on S has value softW (S) of the summand values.
+
+1.2
+
+The simultaneous comparison
+
+Fix an algebraic closure Q. A geometric tensor functional on it uses the trivial valuation
+and is homogeneous of degree one under positive dilation of the points. For a prime p and
+scale λ > 0, a local tensor functional at a place v | p uses the valuation −λ log | · |v , with
+|p|v = p−1 . We use pointwise convergence of absolute values and of tensor functionals.
+
+1
+
+Introduction
+
+3
+
+For a number field K and a place v over v0 of Q use the weights nv = [Kv : Qv0 ]/[K : Q],
+including at infinity. The archimedean size of a nonzero tensor over K is
+h∞ (T ) =
+
+X
+1
+log ∥σT ∥F .
+[K : Q] σ:K,→C
+
+Each embedding has the same number of extensions, so enlarging K leaves the average
+unchanged. In global statements, integral entries are algebraic integers.
+Write T ; x to display the list of positions of the legs of T . A single random choice at
+each prime will suffice for every scale. To scale the weight of the coefficients by a factor λ,
+we first divide all distances by λ and then multiply the entire value by λ.
+Theorem 1.3 (Simultaneous adelic comparison). There is a geometric tensor functional
+H over Q and, for each prime p, a Borel probability law on pairs (v, P1 ) consisting of a
+place v | p of Q and a local tensor functional at v of scale one. On every number field K
+the induced place has distribution (nw )w|p .
+For each pair in the support, the formula
+Pλ (T ; x) = λP1 (T ; x/λ)
+
+(λ > 0)
+
+(1.1)
+
+gives a local tensor functional at v of scale λ, continuous in λ for pointwise convergence.
+For every nonzero integral placed tensor T and every λ > 0,
+Pλ (T ) ≤ H(T ),
+
+X
+
+Eλ,p H(T ) − Pλ (T ) ≤ λh∞ (T ).
+
+
+
+
+(1.2)
+
+p
+
+The first inequality holds on the entire support of the law at each prime, simultaneously for
+all T and λ. Here Eλ,p is expectation under the induced law of (v, Pλ ).
+At fixed scale we also write P or Pv,λ for a realization in the support. For an integral
+scalar c ̸= 0 the loss is −λ log |c|v , giving equality in the sum by the product formula.
+One law for all tensors. OpenAI [19, Theorem A.1] constructed comparison laws
+over each totally imaginary number field. Section 4.3 of [23] gives a common geometric
+functional over Q and a height inequality using local suprema. A different local functional
+may approach the supremum for each tensor. We pass the laws themselves to Q. Several
+functionals may occur at the same place, but we can now evaluate all tensors in a
+construction at the same realization, even at different scales, before taking expectations.
+Rank and height. Place the two indices of the opening matrix at distance one. Unimodular row and column maps and their inverses are integral at every prime. After projecting
+off zero rows and columns, which can be reinserted integrally, we have the direct sum of
+P
+the dj . Thus H(T ) = log q and P (T ) = log j |dj |λp , proving the asserted bound. For
+instance, diag(1, pm ) with m a positive integer has loss log(2/(1 + p−mλ )) at p even though
+its entries are relatively prime.
+Rank also enters height inequalities in Arakelov geometry. Bost and Künnemann [5,
+Proposition 3.4.1] bounded the normalized Arakelov degree of a line in a tensor product of
+two Hermitian vector bundles by the sum of their normalized maximal slopes. Bost and
+Chen [4, Proposition 4.2] sharpened that bound by subtracting 12 log q when a generator
+of the line has rank q. Gaudron and Rémond [13, Theorem 1.3] bounded the infimum of
+heights of nonzero tensors over the algebraic closure from below using the corresponding
+infimum for one factor and the maximal slope of the other. In Theorem 1.3 the height of a
+fixed integral tensor controls the total expected loss in its value at finite places.
+
+4
+
+Simultaneous adelic comparison
+
+Shared labels and transmission. For any positive integer q the shared label DS (q) =
+Pq N
+x∈S ej is a direct sum of q copies of 1. Thus every tensor functional satisfies
+j=1
+Π(DS (q)) = W (S) log q. In particular, Π(DS (2))/ log 2 is the mean-width diversity of
+S defined by Bryant and Tupper [7, Example 10 and Equation (3)]. See also Zhou [36,
+Section 3.2, p. 56, after (16)]. For two distinct points this tensor is called a wire. When the
+P
+two ends coincide we still use the two legs of j ej ⊗ ej at the common point. This wire
+has value zero, since integral maps there create it from 1 and recover 1 by extracting a
+diagonal entry. Multiplying by a wire and contracting at x moves a leg of dimension q from
+x to y at cost at most ∥y − x∥ log q. Moving it back gives the same bound in the opposite
+direction. Hence every nonzero array has a Lipschitz continuous value in its placements.
+Bounds from entries. A nonzero map at a point increases the value by at most the
+largest scalar value of its entries. Divide by an entry attaining that value to make the map
+integral. Ordinary addition in a common format folds the blocks of a direct sum together
+by integral maps. Thus the value of a sum of m tensors is at most W (S) log m above the
+largest summand value. We call this the ordinary sum bound. Applying these observations
+to the coordinate expansion and projecting for the reverse bound, we obtain for any array
+with N entries on nonempty S
+max Π(Tj ) ≤ Π(T ) ≤ softW (S) (Π(Tj ))N
+j=1 ≤ max Π(Tj ) + W (S) log N.
+
+
+j
+
+j
+
+(1.3)
+
+The cost of a record. Consider a nonzero tensor T = x S(x) with summands in
+a common format, where x runs over assignments of finitely many variables with finite
+alphabets. To record a function f of the assignment at a point a, append a basis vector
+[f (x)]a indexed by its value. This gives
+P
+
+T′ =
+
+X
+
+S(x) ⊗ [f (x)]a ,
+
+cΠ = Π(T ′ ) − Π(T ).
+
+x
+
+The cost cΠ is nonnegative, since summing over the new index recovers T . If f is already
+recorded at a, we can copy it there for free. If it is recorded elsewhere, a wire bounds the
+cost of a copy.
+For integral T, T ′ , the cost at a finite place involves two evaluations at the same sample.
+Its deviation from the geometric cost is the difference of the two losses in (1.2). Taking the
+absolute value before averaging gives
+X
+
+Eλ,p |cPλ − cH | ≤ λ h∞ (T ) + h∞ (T ′ ) .
+
+
+p
+
+If the existing records already distinguish all assignments, the two heights agree. Adding
+the new record then only moves entries to new coordinates. We will use this observation to
+measure the cost of a computation while retaining control of the norms. In Corollary 11.13
+we use the same comparison of two losses to compute a geometric increment from local
+ones.
+
+1.3
+
+Tensor restriction and shared labels
+
+What plays the role of rank when the legs occupy more than two points? Strassen’s
+asymptotic spectrum grew out of the study of matrix multiplication [29, 30]. Fix a field and
+a finite set S of at least two points. A spectral point is a nonnegative invariant F of tensors
+on S that preserves zero and one, adds under direct sums on S, multiplies under tensor
+
+1
+
+Introduction
+
+5
+
+products and cannot increase under restriction. Strassen’s criterion says that F (U ) ≤ F (T )
+for every spectral point if and only if there are positive integers mn with log mn = o(n)
+such that for every n ≥ 1, U ⊗n is a restriction of the direct sum on S of mn copies of
+T ⊗n . For this formulation see [34, Definition 3.1 and Theorem 3.22]. For matrices these
+rules force rank. Over Q the geometric functional in Theorem 1.3 gives the spectral point
+T 7→ exp(H(T )/W (S)).
+Group the legs of a nonzero tensor by point and fix a probability vector of weights on
+the resulting legs. To compute the logarithm of Strassen’s upper support functional [31],
+maximize the weighted average of the marginal entropies over distributions on the nonzero
+entries, then minimize over choices of bases. For complex tensors, Christandl, Vrana and
+Zuiddam [8, Section 3.4] constructed spectral points whose logarithms are maxima of the
+same average over the entanglement polytope of Walter, Doran, Gross and Christandl [33].
+Take each leg in turn as the row index of a matrix. Its squared singular values in decreasing
+order, normalized to sum to one, give the probability vector for that leg. The polytope
+consists of the tuples obtained after simultaneous changes of bases and their limits. Using
+Hirai’s duality theorem [16, Theorem 3.19], Sakabe, Doğan and Walter [25, Theorem I.1]
+proved that these singleton quantum functionals agree with the upper support functionals.
+Which points share an index matters even for products of diagonals. Give each edge of
+a finite connected hypergraph on at least two vertices an independent binary label shared
+by its vertices. Vrana and Christandl [32, Theorem 1] showed that the largest asymptotic
+number of common bits per copy obtainable by complex tensor restrictions is the minimum
+number of edges crossing a nontrivial cut.
+On each finite set of at least two points, take a positive multiple of the logarithm of a
+spectral point. Suppose that adjoining unused points leaves all values unchanged. On the
+whole plane, if each binary wire has value log 2 times its Euclidean length, then a shared
+label on S must have value W (S) log q [21, Theorems 1.1 and 5.3]. Even when a tensor
+carries other data, copying a q-valued label from a nonempty set A of points where it is
+recorded to a further set B costs at most (W (A ∪ B) − W (A)) log q in geometric value [20,
+Corollary 4.1]. Proposition 3.5 gives this bound also for the local functionals.
+
+1.4
+
+What does a polynomial reveal?
+
+Transmission along a wire costs the same in either direction. To distinguish a high reading
+from a low one we want downward copying to be free. Fix a vertical unit vector e and a
+sector I, a closed arc of positive length in the open semicircle n · e > 0. We will retain only
+P
+the directions in I in the width integral. Starting with just the record qx=1 [x]0 at the
+origin, a copy at he will then cost
+h+ ω(I) log q,
+
+dω(n) = (n · e) dθ/2,
+
+h+ = max(h, 0).
+
+More generally, take several variables in this sector, each recorded at the origin. For a
+copy of a function of these variables at he, the method of types [9] gives an upper bound
+with log q replaced by the Shannon entropy [27] of the function under independent uniform
+assignments (Proposition 3.17).
+From powers to frequencies. Suppose a locally integral input x is recorded at the
+origin, the floor. At height h > 0 we can make a different kind of reading. Choose u of
+valuation s > 0 and append a leg at he with entries ((ux)i )i≥0 , using increasing finite
+truncations. To produce this leg, share a diagonal matrix with entries ui between the two
+points and contract at the floor against the powers xi . Before restricting directions, the
+
+6
+
+Simultaneous adelic comparison
+
+direct sum rule gives the limiting value of this matrix as
+h log
+
+X
+
+e−is/h = −h log(1 − e−s/h ).
+
+i≥0
+
+How much of this value belongs to a given sector? How much of another reading at a
+different height and valuation does it cover?
+For the local calculation fix a prime p. We take two limits in order, using nonprincipal
+ultrafilters. For each positive integer b use a local functional of scale λb > 0 at p, with
+bλb bounded. For example, take number fields KN increasing to Q and form the finite
+rings obtained by reducing their locally integral elements modulo elements of valuation at
+least N . Section 7.4 also allows formal parameters in these rings. A fresh ring variable
+ranges independently over the entire ring at each finite stage and has only its record at the
+floor. From the change in value we subtract the contribution of the reading at input zero,
+retaining any auxiliary variables. We call the resulting cost the increment, and its value on
+a fresh variable the capacity.
+First let N tend to infinity. The increasing precision makes the choice of lifts immaterial
+for the power reading, and the growing number of distinct residues lets the total capacity
+over all directions attain the diagonal bound. We show that the capacity on I is the integral
+of the height
+(h − s/ρ)+
+against a measure on I × (0, ∞) independent of h, s (Theorem 7.12 and (7.10)). We call
+the continuous variable ρ > 0 the frequency or radius. For readings of the same input
+in this sector at floor zero, the joint height is the pointwise maximum of the heights. A
+power reading starts at frequency s/h and extends to infinity. To isolate a bounded interval
+we need heights that can also decrease. For a nonzero integral scalar c of the system,
+reading cx in place of x subtracts val(c)/ρ from the height before clipping at the floor.
+On a bounded range of 1/ρ, subtracting a sufficiently large multiple of 1/ρ makes any
+Lipschitz function of this variable nonincreasing. By lowering the floor to avoid clipping
+and inverting the operation on a suitable range of readings, we obtain the desired heights
+(Section 8).
+Windows. Write ρ = r/b and let b tend to infinity. A valuation s in the height formula
+now appears as bs, and the capacity measure tends on compact intervals of positive radii to
+dω(n) dr/r (Section 10.1). A window at floor zero specifies a bounded measurable height
+F (n, r) ≥ 0, zero outside such an interval. Its capacity on a fresh ring variable is
+Z Z ∞
+I
+
+0
+
+F (n, r)
+
+dr
+dω(n).
+r
+
+Given a first window F , the largest additional increment of a second window G on the
+same input in the same sector is this integral with (G − F )+ in place of F (Theorem 10.3).
+Polynomial inputs. Let Q(X) = ν cν X ν have a fixed finite set of possible exponents
+and coefficients cν = (cν,b )b that are scalars of this system. In the example without formal
+parameters these are sequences of locally integral algebraic numbers. Put
+P
+
+β = min lim b val(cν,b ),
+ν̸=0
+
+b
+
+with β = +∞ for a constant polynomial. On independent fresh ring variables in the same
+sector, Theorem 13.7 computes the increment of reading F on Q by replacing the integrand
+
+1
+
+Introduction
+
+7
+
+F (n, r) in the capacity formula by
+(F (n, r) − β/r)+ .
+Figure 1.1 illustrates the formula for a rectangular window. An infinite β gives zero. In
+particular, if one nonconstant coefficient has rescaled valuation zero, the polynomial gives
+full capacity on every window. This holds even for a many-to-one function such as a power.
+The range of the fresh variables and the order of limits are important here. Over a fixed
+finite field different frequencies can encode the same information.
+height
+window
+
+1
+
+increment
+2/r
+1
+
+2
+
+4
+
+8
+
+r
+
+Figure 1.1: A window of height one on 1 ≤ r ≤ 8 withR β = 2. The horizontal scale is
+logarithmic. The shaded part above the curve has area 28 (1 − 2/r) dr/r = log 4 − 3/4 in
+natural logarithmic units. Multiply by ω(I) for the increment.
+
+1.5
+
+How the argument fits together
+
+The local computation of Theorem 13.7 works with a given functional at each stage. It
+uses convexity and the extension to formal variables from Section 2. The height inequality
+of Section 2.4 and the integral representatives of Section 6.7 address a separate problem.
+To make comparisons at several places we need a single finite tensor.
+From a global inequality to local measurements. Section 2 takes limits of the
+geometric functionals and the local laws at scale one over a sequence of number fields.
+Dilation gives all scales. Convexity in the positions then gives a bound for the first-order
+loss at zero (Corollary 2.2). The placewise height estimate in [22, Section 9.2] allows
+different terms of lower geometric value to be removed at different places. Our polynomial
+version uses linear inequalities on the exponents to select whole groups of coefficients. We
+combine the local corrections in one tensor by simultaneous approximation (Theorem 2.11).
+Section 3 turns the placement of an index into a choice of directions. Place copies of the
+index far away and subtract their common cost. What remains is sensitive to movement in
+a prescribed angular sector. This subtraction preserves the height inequality for polynomial
+tensors with records distinguishing the assignments (Proposition 3.21).
+A computation supplies a reading if its increment is zero even after extending the
+computation with further variables and factors (Definition 4.8). For two readings with
+additive symmetries, Section 4 asks for the largest extra cost of the second when the first
+is supplied. The maximum is attained by applying the second reading directly to the input
+variable of the first (Proposition 4.13).
+Section 5 proves that this maximum adds exactly under subdivision of the sector.
+Section 6 uses such subdivisions to pass readings through multiplication gates. For integral
+circuits over a ring free of finite rank over Z, take inputs of bounded size recorded at a
+
+8
+
+Simultaneous adelic comparison
+
+common floor. We construct integral values of controlled size whose reductions in every
+finite quotient can replace the outputs in readings up to a prescribed height. Lifting the
+pieces of a residue calculation can introduce a carry. The entropy bound makes the cost of
+recording these rare carries small (Section 6.7).
+From discrete powers to intervals. Knowing the total capacity of a power reading
+for every displacement determines its distribution over sectors by angular additivity and
+monotonicity (Theorem 7.12). Section 8 compares the capacity between successive heights
+to prove the maximum rule for joint readings, then constructs readings with measurable
+height profiles. Section 9 treats multiplication. A frequency ρ in direction n gives a vector
+ρn/(n · e). To supply a reading on a product, we compare the output height times its
+frequency with the sum of the corresponding input quantities for every decomposition of
+this vector into input vectors.
+Section 10 takes the limit at small radii giving windows, using the logarithmic density
+of Lemma 7.15. Suppose bλb = κ > 0 is fixed and q is a positive power of p. For a window
+with rF (n, r) ≤ κ log p at floor zero, the relation xq = x in Fq identifies radii differing by a
+factor q. Integrating the maximum along each such orbit over one period of logarithmic
+length log q gives the exact capacity there (Theorem 10.12).
+Computing the increment. At each index b, Section 11 uses one polynomial tensor
+for several primes. Send powers of a perturbed input and subtract the contribution at zero.
+This gives a tent-shaped window in each local limit (Theorem 11.5).
+For several linear forms, append the coordinate rows and maximize the sum of the
+heights over bases of rows, penalizing each basis by the rescaled valuation of its determinant
+divided by the radius. The integral of the excess over the coordinate basis bounds
+the joint increment, with equality for independent fresh residue labels of sufficient size
+(Proposition 11.11). Now take fixed algebraic integer coefficients, labels given by zero and
+roots of unity, and tents in a common band fitting each residue field of characteristic p. At
+scales λb = b−4 the expected losses are summable, so the local and geometric increments
+approach one another almost surely. Since bλb → 0, the penalties for nonsingular bases
+vanish in the geometric limit (Corollary 11.13).
+For products we fix total degrees in many tensor copies. Linear symmetries bound
+the increment from below by an average over the ways of distributing those degrees. This
+yields a harmonic mean bound for inputs from different sectors. Isolating one nonconstant
+monomial of least rescaled coefficient valuation then gives the exact polynomial formula in
+a common sector (Sections 12–13). Section 14 estimates the loss at a finite-field product
+when the input readings must fit into one period.
+Finally, Section 15 constructs higher-order readings on finite quotients of unramified
+integer rings with residue field Fq . For instance, return to bλb = κ > 0 and take a sufficiently
+precise quotient. At floor zero an order-j reading of constant height h on [r0 , qr0 ), with
+r0 > 0 and qr0 h ≤ κ log p, records the first j residue digits at height h. Its capacity on
+a shorter interval is still j times the ordinary capacity. Theorem 15.5 transfers readings
+between inputs whose residues are related by Frobenius. Its product rule allows even
+two ordinary input readings to supply a second-order reading at the output. For input
+heights constant on fixed intervals, Section 15.9 minimizes the total input capacity under a
+sufficient condition from this rule.
+
+

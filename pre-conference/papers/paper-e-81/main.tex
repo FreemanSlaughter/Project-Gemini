@@ -1,0 +1,748 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{array,booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+\setcounter{tocdepth}{1}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{question}[theorem]{Question}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Gm}{\mathbb{G}_m}
+\newcommand{\Ql}{\mathbb{Q}_\ell}
+\newcommand{\Zl}{\mathbb{Z}_\ell}
+\newcommand{\Fl}{\mathbb{F}_\ell}
+\newcommand{\Flbar}{\overline{\mathbb{F}}_\ell}
+\newcommand{\Fpbar}{\overline{\mathbb{F}}_p}
+\newcommand{\Fqbar}{\overline{\mathbb{F}}_q}
+\DeclareMathOperator{\Fr}{Fr}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Nm}{Nm}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Imop}{Im}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\corank}{corank}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\SNF}{SNF}
+\DeclareMathOperator{\Stab}{Stab}
+\DeclareMathOperator{\len}{length}
+\DeclareMathOperator{\spn}{span}
+\newcommand{\Ogrp}{\mathrm{O}}
+\newcommand{\SOgrp}{\mathrm{SO}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\PPbox}{\mathrm{PP}}
+\newcommand{\SPPbox}{\mathrm{SPP}}
+
+\title[MacMahon Cohomology Lattices and Mod-\texorpdfstring{$\ell$}{ell} Extensions]{Integral MacMahon Cohomology Lattices, Smith Normal Forms, and Uniserial Mod-\texorpdfstring{$\ell$}{ell} Extensions for the Polynomial M\"obius Sheaf}
+
+% Fill in author name, affiliation, and email before arXiv submission.
+\author{[Author Name]}
+\address{[Department / Institution]}
+\email{[email@institution.edu]}
+
+\subjclass[2020]{Primary 11T55, 14F20, 15B36, Secondary 05A17, 11G25, 20G40}
+\keywords{Polynomial M\"obius function, lisse sheaves, MacMahon plane partitions, Hankel matrices, Smith Normal Form, Newton polygons, mod-$\ell$ extensions}
+
+\begin{document}
+
+\begin{abstract}
+Let $g \in \F_p[T]$ be a squarefree monic quadratic polynomial, let $D = 2k - 2 \ge 2$ be even, and let $\cF_0$ be the pure weight-$D$ orthogonal lisse sheaf of rank $R = k^2$ on the smooth locus $V_0$ of residue classes modulo $g$ controlling polynomial M\"obius sums $T_a(2k, p)$ in arithmetic progressions. Over $\C$, the Betti intersection pairing on the monodromy logarithms of the real vanishing sphere $\Gamma_{\mathrm{real}}$ reduces on its middle weight piece to the $k \times k$ binomial Hankel matrix $H^{(k)}_{i, j} = \binom{2k}{i + j + 1}$, whose determinant has absolute value equal to MacMahon's boxed plane-partition count $\PPbox(k, k, k)$. Resolving the integral lattice, prime-power congruence, and mod-$\ell$ extension problems posed in a companion work, we establish four main theorems:
+\begin{enumerate}
+\item For every $k \ge 1$ and prime $\ell \ge 2$, the valuation $v_\ell(\PPbox(k, k, k)) = \sum_{s \ge 1} \tau_{\ell^s}(k)$ decomposes into a non-decreasing sequence of tent values $\tau_q(k) := \max(0, \min(3 r_0 - q, 2q - 3 r_0))$ ($r_0 = k \bmod q$). Via Cramer--Toeplitz Pad\'e determinants at the top active scale, we prove $\corank_{\Fl}(H^{(k)}) = \max_{s \ge 1} \tau_{\ell^s}(k)$. Thus $\coker(H^{(k)})_\ell$ is elementary abelian if and only if at most one scale $\ell^s$ satisfies $1/3 < \{k/\ell^s\} < 2/3$, explaining why $\coker(H^{(k)})_{\mathrm{odd}}$ is elementary abelian for $2 \le k \le 11$ and develops $\Z/\ell^2\Z$ torsion first at $k = 12$ ($\ell = 5$) and $k = 13$ ($\ell = 3, 5$).
+\item From the real-sphere orbit $L_{\mathrm{orb}}$, we construct a weight-dualized integral lattice $L_{\mathrm{wt}}$ over $\Z$ of exact discriminant $\PPbox(k, k, k)$ and Smith Normal Form $1^{k^2 - k} \oplus \SNF(H^{(k)})$, stable under $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$ at all odd $\ell$ ($p \nmid 2k\ell$) with trivial $\pi_1^{\mathrm{geom}}(V_0)$-action on $L_{\mathrm{wt}, \ell}^\vee / L_{\mathrm{wt}, \ell} \cong \coker(H^{(k)})_\ell$. Via $\tau_*$-orthogonality, we bound the odd discriminant of $H_D(X_A, \Z)^{\sgn}_{\mathrm{tf}}$ below by the parity of $\SPPbox(k)$ and $\PPbox(k, k, k)/\SPPbox(k)$, proving exact odd discriminant $5$ at $D = 2$ and maximality of $L_{\mathrm{wt}}$ at all odd primes for $D = 4$ and at $\ell = 7, 11$ for $D = 6$.
+\item An elementary discrete-valuation-ring index lemma applied to $L_{\mathrm{wt}}$ yields a universal $\ell$-adic Newton polygon lower bound on $\det(u I - h_a)$ at $u = \pm 1$ for all even $D \ge 2$ and odd $p \nmid 2k$, proving full $\PPbox(k, k, k)_{\mathrm{odd}}$ and $\SPPbox(k)_{\mathrm{odd}}$ divisibility of $Q_a(\pm 1/p^{D/2})$ up to powers of $2$ and $p$, as well as explicit mod-$\ell^2$ congruences starting at $D = 22$ and $D = 24$.
+\item At $D = 4$ and $\ell = 7$, the mod-$7$ reduction $L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$ forms an indecomposable $4$-layer tower whose $7$-dimensional orthogonal quotient $(U_2, B_2)$ is strictly uniserial with layers $\F_7(-1) \otimes \chi_g$, the Fermat septic heart $W_5(1)$, and $\F_7(-3) \otimes \chi_g$. Its geometric monodromy group is the affine orthogonal group $\F_7^5 \rtimes S_7$, and wall-reflection rank $1$ together with $(T_j - I)^5 = 0$ pins the local $1$-cocycle space $H^1_{\mathrm{loc}}(\Gamma_{\mathrm{geom}}, W_5)$ to dimension $1$.
+\end{enumerate}
+\end{abstract}
+
+\maketitle
+
+\tableofcontents
+
+\section{Introduction and Statement of Main Results}\label{sec:intro}
+
+Let $\F_p$ be a finite field of odd characteristic $p$, let $g \in \F_p[T]$ be a squarefree monic quadratic polynomial, let $D = 2k - 2 \ge 2$ be an even integer, and set $n := 2 + D = 2k$. For any unit residue class $a \in (\F_p[T]/(g))^\times$, the polynomial M\"obius sum in arithmetic progressions
+\[
+T_a(n, p) := \sum_{\substack{F \in \cM_n(\F_p) \\ F \equiv a \pmod g}} \mu(F)
+\]
+over monic degree-$n$ polynomials $F \in \cM_n(\F_p)$ is governed via Pellet's discriminant formula by Sawin and Shusterman's lisse Kummer pushforward on the torus $T := \Res_{(\F_p[T]/(g))/\F_p}(\Gm)$ \cite{SS22,Saw24}. On the smooth locus $V_0 := T \setminus \{W_g = 0\}$ complement to the pure-power wall $W_g(a) = 0$, the pure weight-$D$ quotient
+\[
+\cF_0 := \Gr^W_D \big(R^D \pi_! \Ql\big)^{\sgn}\big|_{V_0}
+\]
+is a lisse $\Ql$-sheaf ($\ell \ne p$) of rank $R(D, 2) = k^2$ equipped with a strictly nondegenerate symmetric Poincar\'e pairing $B_\ell : \cF_0 \times \cF_0 \to \Ql(-D)$, so that the unitarized Frobenius $h_a := p^{-D/2}\Fr_a$ lies in the orthogonal group $\Ogrp(\cF_{0, a}, B_\ell)$ and has characteristic polynomial $Q_a(t) := \det(1 - t\,\Fr_a \mid \cF_0) \in \Z[t]$.
+
+In a companion work \cite{PaperD}, the complex Betti realization $(\cF_{0, \mathrm{Betti}}(\Q), B_{\Q})$ was computed explicitly via the compact real vanishing sphere $\Gamma_{\mathrm{real}} := X_A \cap (0, 1)^n \cong S^D$ over $A = (A_0, A_1) \in \R_{>0}^2$ with $A_0^{1/n} + A_1^{1/n} < 1$, where $X_A \subset (\C \setminus \{0, 1\})^n$ is the smooth complete intersection cut out by $\prod_{i = 1}^n (-x_i) = A_0$ and $\prod_{i = 1}^n (1 - x_i) = A_1$, and $\sgn$ is the alternating character of $S_n$. Under the commuting unipotent coordinate monodromies $T_0 = T_{a_0 = 0}$ and $T_1 = T_{a_1 = 0}$ with logarithms $N_j = \log T_j$, the $k^2$ rational classes $v_{a, b} := N_0^a N_1^b [\Gamma_{\mathrm{real}}]$ ($0 \le r = a + b \le D$, $0 \le b \le \min(r, D - r)$) form a $\Q$-basis of $\cF_{0, \mathrm{Betti}}(\Q)$ in which $B_{\Q}$ is block upper-anti-triangular with anti-diagonal blocks $(-1)^{D/2 + r} H_r$, where $(H_r)_{b_1, b_2} = \binom{2k}{b_1 + b_2 + 1}$ \cite[Theorem~1.3 and Lemma~5.2]{PaperD}. On the middle weight piece $r = k - 1$, the $k \times k$ binomial Hankel block
+\begin{equation}\label{eq:hk-def}
+H^{(k)} := \left(\binom{2k}{i + j + 1}\right)_{0 \le i, j \le k - 1}
+\end{equation}
+has absolute determinant equal to MacMahon's boxed plane-partition number \cite{Mac1897,Mac1916}
+\begin{equation}\label{eq:pp-spp-def}
+|\det H^{(k)}| = \PPbox(k, k, k) := \prod_{j = 0}^{k - 1} \frac{(2k + j)!\, j!}{\big((k + j)!\big)^2}, \quad
+\SPPbox(k) := \prod_{i = 1}^{k} \frac{2i + k - 1}{2i - 1} \prod_{1 \le i < j \le k} \frac{i + j + k - 1}{i + j - 1},
+\end{equation}
+while the involution $\tau(x_i) = 1 - x_i$ splits $H^{(k)}$ orthogonally into blocks whose odd determinant parts equal those of MacMahon's symmetric plane-partition count $\SPPbox(k)$ and the quotient $\PPbox(k, k, k)/\SPPbox(k)$.
+
+Via Zassenhaus's spinor-norm formula, the discriminant class $\disc(B_{\Q}) \equiv (-1)^{k D/2}\PPbox(k, k, k)$ modulo $(\Q^\times)^2$ controls the squarefree part of $Q_a(\pm 1/p^{D/2})$ \cite[Theorem~1.4]{PaperD}, and forces mod-$\ell$ geometric reducibility of $\cF_0$ at every odd prime $\ell$ with $v_\ell(\PPbox(k, k, k))$ odd \cite[Theorem~1.5]{PaperD}. However, the spinor norm sees $\PPbox(k, k, k)$ only modulo squares. In empirical data at $D = 4$ ($\PPbox(3, 3, 3) = 2^2 \cdot 5 \cdot 7^2$) and $D = 6$ ($\PPbox(4, 4, 4) = 2^4 \cdot 3^3 \cdot 7^2 \cdot 11$), the normalized evaluations $p^{E(D)} Q_a(+1/p^{D/2})$ ($E(D) := \binom{k + 1}{3}$) are divisible not merely by the squarefree kernel of $\PPbox(k, k, k)$, but by its full odd square factors $7^2$ and $3^2 \cdot 7^2$. Furthermore, at $D = 4$ and $\ell = 7$, comparing the Fermat septic congruence \cite[Theorem~1.6]{PaperD} with $7$-adic evaluations showed that Frobenius modulo $7$ fails to be semisimple on any invariant $\Z_7$-lattice \cite[Corollary~7.2(2)]{PaperD}. This led to three coupled problems \cite[Question~8.1]{PaperD}:
+\begin{enumerate}
+\item What is the exact Smith Normal Form of MacMahon's Hankel matrix $H^{(k)}$ (and of the full monodromy Gram matrix across all weight pieces), and does the integral homology lattice $H_D(X_A, \Z)^{\sgn}_{\mathrm{tf}}$ have odd discriminant equal to $\PPbox(k, k, k)_{\mathrm{odd}}$?
+\item How do prime-power factors and $\Z/\ell^e\Z$ ($e \ge 2$) torsion in $\coker(H^{(k)})$ constrain the Frobenius characteristic polynomials $Q_a(t)$ modulo $\ell$ and modulo higher powers $\ell^m$?
+\item Can the non-split mod-$7$ $\Ext^1_{\pi_1(V_0)}$ extension classes between the Fermat septic heart $W_5(1)$ and the Tate characters at $D = 4$ be determined explicitly and characterized by local monodromy?
+\end{enumerate}
+
+In this paper we resolve all three problems. Our starting point is a striking transition in the Smith Normal Form of $H^{(k)}$: for $2 \le k \le 11$, every odd prime $\ell$ dividing $\PPbox(k, k, k)$ (even to high powers such as $17^7$ at $k = 8$, $19^8$ at $k = 9$, and $23^{10}$ at $k = 11$) appears with maximum single-entry exponent $1$ in $\SNF(H^{(k)})$, so $\coker(H^{(k)})_{\mathrm{odd}}$ is strictly elementary abelian. Higher odd torsion $\Z/\ell^2\Z$ switches on for the first time at $k = 12$ ($2k = 24 = 5^2 - 1$, $\ell = 5$) and $k = 13$ ($2k = 26 = 3^3 - 1 = 5^2 + 1$, $\ell = 3, 5$), right on the prime-power Fermat locus $2k = q_0 \mp 1$ of \cite[Theorem~1.6]{PaperD}. Theorem~\ref{thm:hankel-rank} explains this transition completely for all $k \ge 1$ and all primes $\ell \ge 2$, including $\ell = 2$.
+
+\subsection{Statement of main results}\label{subsec:main-results}
+
+For any integers $k \ge 1$ and $q \ge 2$, define the \emph{middle-tertile tent function}
+\begin{equation}\label{eq:tau-def}
+\tau_q(k) := \max\Big(0,\ \min\big(3(k \bmod q) - q,\ 2q - 3(k \bmod q)\big)\Big),
+\end{equation}
+where $k \bmod q \in \{0, 1, \dots, q - 1\}$. Notice that $\tau_q(k) > 0$ if and only if the fractional part $\{k/q\} = (k \bmod q)/q$ lies strictly in the open middle tertile $(1/3, 2/3)$, which holds if and only if $\lfloor 3k/q \rfloor \equiv 1 \pmod 3$ and $q \nmid 3k$. In particular, $\tau_3(k) = 0$ for every $k \ge 1$, whereas $\tau_2(k) = k \bmod 2$.
+
+\begin{theorem}[Tertile Valuation, Exact Mod-$\ell$ Rank, and Elementary-Abelian Criterion]\label{thm:hankel-rank}
+Let $k \ge 1$ be an integer, let $H^{(k)}$ be the $k \times k$ binomial Hankel matrix \eqref{eq:hk-def}, and let $\ell \ge 2$ be any prime (odd or $\ell = 2$).
+\begin{enumerate}
+\item \textbf{Tertile valuation and scale monotonicity:} One has
+\begin{equation}\label{eq:tertile-val}
+v_\ell\big(\PPbox(k, k, k)\big) = \sum_{s \ge 1} \tau_{\ell^s}(k).
+\end{equation}
+Moreover, if $1 \le s_1 < s_2$ both satisfy $\tau_{\ell^{s_i}}(k) > 0$, then $0 < \tau_{\ell^{s_1}}(k) \le \tau_{\ell^{s_2}}(k)$.
+\item \textbf{Exact mod-$\ell$ rank:} Over $\Fl$, the corank and rank of $H^{(k)}$ are given by
+\begin{equation}\label{eq:hankel-rank}
+\corank_{\Fl}\big(H^{(k)}\big) = \max_{s \ge 1} \tau_{\ell^s}(k), \qquad
+\rank_{\Fl}\big(H^{(k)}\big) = k - \max_{s \ge 1} \tau_{\ell^s}(k).
+\end{equation}
+\item \textbf{Elementary-abelian criterion:} Write $0 \le e_0(H^{(k)}, \ell) \le \dots \le e_{k - 1}(H^{(k)}, \ell)$ for the $\ell$-adic Smith Normal Form exponents of $H^{(k)}$, so that $\coker(H^{(k)})_\ell \cong \bigoplus_{i = 0}^{k - 1} \Z/\ell^{e_i}\Z$. Then $\coker(H^{(k)})_\ell$ is elementary abelian ($e_{k - 1} \le 1$) if and only if
+\[
+\#\left\{s \ge 1 : \frac{1}{3} < \left\{\frac{k}{\ell^s}\right\} < \frac{2}{3}\right\} \;\le\; 1.
+\]
+Whenever at least two scales $s \ge 1$ are active, let $s_{\max}$ be the largest active scale, $\tau_{\max} := \tau_{\ell^{s_{\max}}}(k)$, and $\delta_\ell(k) := \sum_{s < s_{\max}} \tau_{\ell^s}(k) \ge 1$. Then $e_{k - 1}(H^{(k)}, \ell) \ge 2$, and whenever $\delta_\ell(k) = 1$, the $\ell$-adic Smith Normal Form exponents are uniquely forced to $(0^{k - \tau_{\max}}, 1^{\tau_{\max} - 1}, 2)$.
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:hankel-rank}(3) immediately explains the onset of higher torsion at every prime. For an odd prime $\ell$ to have two active scales $1 \le s_1 < s_2$, one needs $\ell^{s_2} > 3k/2$ and $\tau_{\ell^{s_1}}(k) \ge 1$. Since $\tau_3(k) = 0$ identically, at $\ell = 3$ the smallest pair of active scales is $(s_1, s_2) = (2, 3)$ ($q = 9, 27$), whose smallest simultaneous solution in $(1/3, 2/3)$ is $k = 13$ ($\tau_9(13) = 3$, $\tau_{27}(13) = 12$). For $\ell \ge 5$, the smallest pair is $(s_1, s_2) = (1, 2)$ at $\ell = 5$ ($q = 5, 25$), whose smallest simultaneous solutions are $k = 12$ ($\tau_5(12) = 1$, $\tau_{25}(12) = 11$, $\delta_5(12) = 1$) and $k = 13$ ($\tau_5(13) = 1$, $\tau_{25}(13) = 11$, $\delta_5(13) = 1$), where Theorem~\ref{thm:hankel-rank}(3) pins the $5$-adic SNF exponents to $(0, 1^{10}, 2)$ and $(0^2, 1^{10}, 2)$ unconditionally. At $\ell = 2$, $\tau_2(k) = 1$ for odd $k$, so $\Z/4\Z$ torsion already switches on at $k = 3$ via $(q_1, q_2) = (2, 8)$ ($\tau_2(3) = \tau_8(3) = 1$, $\delta_2(3) = 1$, forcing $2$-adic SNF $(0^2, 2)$), and $\Z/8\Z$ torsion switches on at $k = 11$ via $(q_1, q_2, q_3) = (2, 8, 32)$ ($\tau_2 = \tau_8 = \tau_{32} = 1$, forcing $2$-adic SNF $(0^{10}, 3)$ since $\corank_{\F_2}(H^{(11)}) = 1$ and $v_2(\PPbox(11, 11, 11)) = 3$).
+
+When multiple lower scales contribute $\delta_\ell(k) \ge 2$ with $\tau_{\max} \ge 2$ (such as $k = 13, \ell = 3$ with $\tau_9 = 3, \tau_{27} = 12$), exact computation across $1 \le k \le 50$ reveals that the active scales superimpose additively without carry interference:
+
+\begin{conjecture}[Multi-Scale Conjugate-Partition Smith Normal Form Law]\label{conj:conjugate-snf}
+For every integer $k \ge 1$ and every prime $\ell \ge 2$, the $\ell$-adic Smith Normal Form exponents $0 \le e_0 \le \dots \le e_{k - 1}$ of $H^{(k)}$ form the conjugate partition of the active tertile sequence $\{\tau_{\ell^s}(k)\}_{s \ge 1}$:
+\begin{equation}\label{eq:conj-snf}
+e_{k - 1 - i}\big(H^{(k)}, \ell\big) \;=\; \#\big\{s \ge 1 : \tau_{\ell^s}(k) > i\big\} \qquad (0 \le i \le k - 1).
+\end{equation}
+\end{conjecture}
+
+Theorem~\ref{thm:hankel-rank} proves Conjecture~\ref{conj:conjugate-snf} unconditionally whenever at most one scale is active ($\delta_\ell(k) = 0$), whenever $\delta_\ell(k) = 1$, and whenever $\tau_{\max} = 1$ (as at $k = 11, \ell = 2$). In Section~\ref{sec:comp}, we verify \eqref{eq:conj-snf} across all $650$ prime-power divisors of $\PPbox(k, k, k)$ for $1 \le k \le 50$, including pure $\Z/49\Z$ torsion $(0^{15}, 2^2)$ at $k = 17, \ell = 7$ ($\tau_7(17) = \tau_{49}(17) = 2$) and three-scale $\Z/27\Z$ torsion $(0, 1^{27}, 2^9, 3^3)$ at $k = 40, \ell = 3$ ($\tau_9(40) = 3, \tau_{27}(40) = 12, \tau_{81}(40) = 39$). Table~\ref{tab:hankel-snf} displays the exact factorizations and SNF profiles for $2 \le k \le 14$.
+
+\begin{table}[ht]
+\centering
+\caption{Factorization of $\PPbox(k, k, k)$ and exact nonzero $\ell$-adic Smith Normal Form exponent profiles of $H^{(k)}$ for $2 \le k \le 14$. Here $\ell : (1^a, 2^b)$ denotes $a$ invariant factors $\ell$ and $b$ invariant factors $\ell^2$ (with remaining $k - a - b$ factors $\ell^0$). Bold entries mark odd higher torsion ($e_{k - 1} \ge 2$).}\label{tab:hankel-snf}
+\smallskip
+\footnotesize
+\begin{tabular}{@{}cc>{\raggedright\arraybackslash}p{3.8cm}c>{\raggedright\arraybackslash}p{5.9cm}@{}}
+\toprule
+$k$ & $D$ & $\PPbox(k, k, k)$ & $2$-adic SNF & Odd-prime SNF profiles of $H^{(k)}$ \\
+\midrule
+$2$ & $2$ & $2^{2} \cdot 5$ & $2 : (1^{2})$ & $5 : (1)$ \\
+$3$ & $4$ & $2^{2} \cdot 5 \cdot 7^{2}$ & $2 : (2)$ & $5 : (1),\ 7 : (1^{2})$ \\
+$4$ & $6$ & $2^{4} \cdot 3^{3} \cdot 7^{2} \cdot 11$ & $2 : (1^{4})$ & $3 : (1^{3}),\ 7 : (1^{2}),\ 11 : (1)$ \\
+$5$ & $8$ & $2^{2} \cdot 3^{3} \cdot 11^{4} \cdot 13^{2}$ & $2 : (2)$ & $3 : (1^{3}),\ 11 : (1^{4}),\ 13 : (1^{2})$ \\
+$6$ & $10$ & $2^{4} \cdot 11^{4} \cdot 13^{5} \cdot 17$ & $2 : (2^{2})$ & $11 : (1^{4}),\ 13 : (1^{5}),\ 17 : (1)$ \\
+$7$ & $12$ & $2^{6} \cdot 5 \cdot 11 \cdot 13^{5} \cdot 17^{4} \cdot 19^{2}$ & $2 : (1^{4}, 2)$ & $5 : (1),\ 11 : (1),\ 13 : (1^{5}),\ 17 : (1^{4}),\ 19 : (1^{2})$ \\
+$8$ & $14$ & $2^{8} \cdot 5 \cdot 13^{2} \cdot 17^{7} \cdot 19^{5} \cdot 23$ & $2 : (1^{8})$ & $5 : (1),\ 13 : (1^{2}),\ 17 : (1^{7}),\ 19 : (1^{5}),\ 23 : (1)$ \\
+$9$ & $16$ & $2^{6} \cdot 5^{2} \cdot 17^{7} \cdot 19^{8} \cdot 23^{4}$ & $2 : (1^{4}, 2)$ & $5 : (1^{2}),\ 17 : (1^{7}),\ 19 : (1^{8}),\ 23 : (1^{4})$ \\
+$10$ & $18$ & $2^{4} \cdot 3^{3} \cdot 5^{5} \cdot 7^{2} \cdot 17^{4} \cdot 19^{8} \cdot 23^{7} \cdot 29$ & $2 : (2^{2})$ & $3 : (1^{3}),\ 5 : (1^{5}),\ 7 : (1^{2}),\ 17 : (1^{4}),\ 19 : (1^{8}),\ 23 : (1^{7}),\ 29 : (1)$ \\
+$11$ & $20$ & $2^{3} \cdot 3^{6} \cdot 5^{8} \cdot 7^{2} \cdot 17 \cdot 19^{5} \cdot 23^{10} \cdot 29^{4} \cdot 31^{2}$ & $2 : (3)$ & $3 : (1^{6}),\ 5 : (1^{8}),\ 7 : (1^{2}),\ 17 : (1),\ 19 : (1^{5}),\ 23 : (1^{10}),\ 29 : (1^{4}),\ 31 : (1^{2})$ \\
+$12$ & $22$ & $2^{8} \cdot 3^{9} \cdot 5^{12} \cdot 19^{2} \cdot 23^{10} \cdot 29^{7} \cdot 31^{5}$ & $2 : (2^{4})$ & $3 : (1^{9}),\ \mathbf{5 : (1^{10}, 2)},\ 19 : (1^{2}),\ 23 : (1^{10}),\ 29 : (1^{7}),\ 31 : (1^{5})$ \\
+$13$ & $24$ & $2^{9} \cdot 3^{15} \cdot 5^{12} \cdot 23^{7} \cdot 29^{10} \cdot 31^{8} \cdot 37^{2}$ & $2 : (1^{6}, 3)$ & $\mathbf{3 : (1^{9}, 2^{3})},\ \mathbf{5 : (1^{10}, 2)},\ 23 : (1^{7}),\ 29 : (1^{10}),\ 31 : (1^{8}),\ 37 : (1^{2})$ \\
+$14$ & $26$ & $2^{12} \cdot 3^{15} \cdot 5^{8} \cdot 23^{4} \cdot 29^{13} \cdot 31^{11} \cdot 37^{5} \cdot 41$ & $2 : (1^{8}, 2^{2})$ & $\mathbf{3 : (1^{9}, 2^{3})},\ 5 : (1^{8}),\ 23 : (1^{4}),\ 29 : (1^{13}),\ 31 : (1^{11}),\ 37 : (1^{5}),\ 41 : (1)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We turn next to the full $k^2$-dimensional Betti space $\cF_{0, \mathrm{Betti}}(\Q)$ across all weight pieces. Let $L_{\mathrm{hom}} := \Imop\big(H_D(X_A, \Z)^{\sgn} \to \cF_{0, \mathrm{Betti}}(\Q)\big)$ be the torsion-free integral homology lattice equipped with the integral Poincar\'e intersection pairing $B$. Because $[\Gamma_{\mathrm{real}}] \in L_{\mathrm{hom}}$ is an integral cycle, the cyclic monodromy module
+\[
+L_{\mathrm{orb}} := \Z[\Delta_0, \Delta_1]\cdot[\Gamma_{\mathrm{real}}] \;\subseteq\; L_{\mathrm{hom}} \qquad (\Delta_j := T_j - I)
+\]
+is an integral sublattice of full rank $k^2$. Let $F^r \cF_0(\Q) := \spn_{\Q}\{\Delta_0^a \Delta_1^b [\Gamma_{\mathrm{real}}] : a + b \ge r\} = \spn_{\Q}\{v_{a, b} : a + b \ge r\}$ ($0 \le r \le D + 1$) denote the coordinate monodromy filtration. Since $B(F^{r_1}, F^{r_2}) = 0$ whenever $r_1 + r_2 > D = 2k - 2$, the subspace $F^k \cF_0(\Q)$ of dimension $\binom{k}{2}$ is totally isotropic for $B$. We define the \emph{weight-dualized lattice}
+\begin{equation}\label{eq:lwt-def}
+L_{\mathrm{wt}} := L_{\mathrm{orb}} + \big(F^k \cF_0(\Q) \cap L_{\mathrm{orb}}^\vee\big),
+\end{equation}
+where $L^\vee := \{x \in \cF_0(\Q) : B(x, L) \subseteq \Z\}$. Let $s_0(x) := x - (-1)^{D/2} B(x, [\Gamma_{\mathrm{real}}])[\Gamma_{\mathrm{real}}]$ be the Picard--Lefschetz reflection in $[\Gamma_{\mathrm{real}}]$.
+
+\begin{theorem}[Weight-Dualized Integral Lattice and Homology Discriminant Bounds]\label{thm:weight-lattice}
+Let $D = 2k - 2 \ge 2$ be even ($R = k^2$).
+\begin{enumerate}
+\item \textbf{Exact global discriminant and Smith Normal Form:} The lattice $L_{\mathrm{wt}}$ is integral over $\Z$ ($B(L_{\mathrm{wt}}, L_{\mathrm{wt}}) \subseteq \Z$), is stable under $\langle T_0, T_1, s_0, \tau_* \rangle$, and satisfies
+\begin{equation}\label{eq:lwt-snf}
+\big|\det(B|_{L_{\mathrm{wt}}})\big| = \PPbox(k, k, k), \qquad
+\SNF(B|_{L_{\mathrm{wt}}}) = 1^{k^2 - k} \oplus \SNF\big(H^{(k)}\big)
+\end{equation}
+over $\Z$ (at every prime $\ell \ge 2$, including $\ell = 2$).
+\item \textbf{Arithmetic invariance and trivial geometric action on $D_\ell(L_{\mathrm{wt}})$:} For every odd prime $\ell$ and every odd prime $p \nmid 2k\ell$, Artin comparison and tame specialization identify $L_{\mathrm{wt}} \otimes \Zl$ with a $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$-stable integral $\Zl$-lattice $L_{\mathrm{wt}, \ell} \subset \cF_{0, \ell}$ (for both split and non-split $g \in \F_p[T]$). Moreover, $\pi_1^{\mathrm{geom}}(V_0)$ acts identically as $+1$ on the finite discriminant module
+\[
+D_\ell(L_{\mathrm{wt}}) := L_{\mathrm{wt}, \ell}^\vee / L_{\mathrm{wt}, \ell} \;\cong\; \coker\big(H^{(k)}\big)_\ell,
+\]
+while $\tau_*$ acts on $D_\ell(L_{\mathrm{wt}})$ via $-J_k$, where $(J_k)_{i, j} = \delta_{i, k - 1 - j}$.
+\item \textbf{Universal $\tau_*$-orthogonality lower bound on $L_{\mathrm{hom}}$:} For every odd prime $\ell > 2$ and every $\tau_*$-stable integral $\Zl$-lattice $L_\ell \subset \cF_0(\Ql)$ (in particular, for $L_{\mathrm{hom}} \otimes \Zl$),
+\begin{equation}\label{eq:tau-lower-bound}
+v_\ell\big(\det(B|_{L_\ell})\big) \;\ge\; \Big(v_\ell\big(\SPPbox(k)\big) \bmod 2\Big) + \left(v_\ell\!\left(\frac{\PPbox(k, k, k)_{\mathrm{odd}}}{\SPPbox(k)_{\mathrm{odd}}}\right) \bmod 2\right),
+\end{equation}
+while $\det(B|_{L_{\mathrm{hom}}})$ divides $\det(B|_{L_{\mathrm{orb}}})$ by the square index $[L_{\mathrm{hom}} : L_{\mathrm{orb}}]^2$. Consequently:
+\begin{enumerate}
+\item At $D = 2$ ($k = 2$), $|\det(B|_{L_{\mathrm{hom}}})|_{\mathrm{odd}} = 5 = \PPbox(2, 2, 2)_{\mathrm{odd}}$ unconditionally.
+\item At $D = 4$ ($k = 3$), $\PPbox(3, 3, 3)_{\mathrm{odd}} = 5 \cdot 7^2 = 245$ divides $\det(B|_L)$ for every $\tau_*$-stable integral lattice $L$, so $L_{\mathrm{wt}}$ is maximal at all odd primes among $\tau_*$-stable integral lattices.
+\item At $D = 6$ ($k = 4$), $3 \cdot 7^2 \cdot 11$ divides $\det(B|_L)$ for every $\tau_*$-stable integral lattice $L$: $L_{\mathrm{wt}, 7}$ and $L_{\mathrm{wt}, 11}$ are maximal, whereas $L_{\mathrm{wt}, 3}$ has $3$-adic discriminant $3^3$ and admits an index-$3$ $\tau_*$-stable integral overlattice of $3$-adic discriminant $3^1$ inside its $\tau_* = -1$ eigenspace.
+\end{enumerate}
+\end{enumerate}
+\end{theorem}
+
+Because $L_{\mathrm{wt}, \ell}$ is $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$-stable with trivial $\pi_1^{\mathrm{geom}}(V_0)$-action on $D_\ell(L_{\mathrm{wt}}) \cong \coker(H^{(k)})_\ell$ regardless of whether $L_{\mathrm{wt}, \ell}$ is maximal (as at $D = 6, \ell = 3$), applying an elementary index bound on $L_{\mathrm{wt}, \ell} \subseteq L_{\mathrm{wt}, \ell}^\vee$ yields unconditional prime-power Newton polygon bounds across all even $D \ge 2$:
+
+\begin{theorem}[Universal $\ell$-adic Newton Polygon Bounds and Prime-Power Congruences]\label{thm:newton-congruence}
+Let $D = 2k - 2 \ge 2$ be even, let $p \nmid 2k$ and $\ell \ne p$ be odd primes, let $g \in \F_p[T]$ be squarefree monic quadratic, and for $a \in V_0(\F_p)$ write the characteristic polynomial of $h_a = p^{-D/2}\Fr_a$ in shifted forms
+\[
+P_a^{\mathrm{unit}}(u) := \det(u I_{k^2} - h_a) = \sum_{r = 0}^{k^2} a_r (u - 1)^r = \sum_{r = 0}^{k^2} b_r (u + 1)^r \;\in\; \Z[1/p][u].
+\]
+\begin{enumerate}
+\item \textbf{Split $g(T) = T(T - 1)$:} Let $0 \le e_0 \le \dots \le e_{k - 1}$ be the $\ell$-adic Smith Normal Form exponents of $H^{(k)}$. Then for every $0 \le r \le k - 1$,
+\begin{equation}\label{eq:split-newton}
+v_\ell(a_r) \;\ge\; \sum_{i = 0}^{k - 1 - r} e_i.
+\end{equation}
+In particular:
+\begin{enumerate}
+\item Setting $r = 0$ gives $v_\ell(Q_a(+1/p^{D/2})) = v_\ell(a_0) \ge \sum_{i = 0}^{k - 1} e_i = v_\ell(\PPbox(k, k, k))$ for every odd prime $\ell \ne p$, so $\PPbox(k, k, k)_{\mathrm{odd}}$ divides $Q_a(+1/p^{D/2})$ in $\Z_{(\ell)}$ for every odd $\ell \ne p$ (accounting for the full $5 \cdot 7^2$ factor at $D = 4$ and $3^3 \cdot 7^2 \cdot 11$ factor at $D = 6$).
+\item Setting $m_j := \#\{0 \le i \le k - 1 : e_i \ge j\}$ ($m_1 = \max_{s \ge 1} \tau_{\ell^s}(k)$), one has $(1 - p^{D/2} t)^{m_1} \mid Q_a(t) \pmod \ell$.
+\item Whenever higher torsion $\Z/\ell^2\Z$ occurs in $\coker(H^{(k)})_\ell$ ($m_2 \ge 1$, starting at $D = 22, \ell = 5$ with $m_1 = 11, m_2 = 1$ and $D = 24, \ell = 3$ with $m_1 = 12, m_2 = 3$), one has $v_\ell(a_r) \ge 2$ for all $0 \le r < m_2$ and $v_\ell(a_r) \ge 1$ for all $m_2 \le r < m_1$.
+\end{enumerate}
+\item \textbf{Non-split $g(T) = T^2 - d$:} Let $H^{(k)}_+$ and $H^{(k)}_-$ be the symmetric ($J_k = +1$, $\tau_* = -1$, rank $\lceil k/2 \rceil$) and antisymmetric ($J_k = -1$, $\tau_* = +1$, rank $\lfloor k/2 \rfloor$) orthogonal blocks of $H^{(k)}$ over $\Zl$, with $\ell$-adic SNF exponents $0 \le e_0^{(+)} \le \dots \le e_{\lceil k/2 \rceil - 1}^{(+)}$ and $0 \le e_0^{(-)} \le \dots \le e_{\lfloor k/2 \rfloor - 1}^{(-)}$. Then
+\begin{equation}\label{eq:nonsplit-newton}
+v_\ell(a_r) \;\ge\; \sum_{i = 0}^{\lfloor k/2 \rfloor - 1 - r} e_i^{(-)}, \qquad
+v_\ell(b_r) \;\ge\; \sum_{i = 0}^{\lceil k/2 \rceil - 1 - r} e_i^{(+)}.
+\end{equation}
+At $r = 0$, one obtains $v_\ell(Q_a^{\mathrm{ns}}(p^{-D/2})) \ge v_\ell(\det H^{(k)}_-)$ and $v_\ell(Q_a^{\mathrm{ns}}(-p^{-D/2})) \ge v_\ell(\det H^{(k)}_+)$, which equal $v_\ell(\SPPbox(k))$ and $v_\ell(\PPbox(k, k, k)) - v_\ell(\SPPbox(k))$ for odd $k$ (and reversed for even $k$).
+\end{enumerate}
+\end{theorem}
+
+Finally, we determine the exact mod-$7$ extension and monodromy structure at $D = 4$ ($k = 3, n = 6, R = 9$), answering the second half of \cite[Question~8.1]{PaperD}. Recall from \cite[Theorem~1.6(1)]{PaperD} that at $D = 4$ and $\ell = 7$ ($n = 7 - 1$), the mod-$7$ semisimplification of $\cF_0$ is $\cF_{0, \overline{\F}_7}^{\mathrm{ss}} \cong W_5(1) \oplus T_7$, where $W_5$ is the $5$-dimensional irreducible heart of the $S_7$-permutation representation on the $7$ points of a hyperplane section of the Fermat septic $X^7 + Y^7 = 1$, and $T_7$ has rank $4$ (weights $p, p^2, p^2, p^3$). By Theorem~\ref{thm:weight-lattice}, $L_{\mathrm{wt}, 7}$ is a maximal $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$-stable integral $\Z_7$-lattice with $\SNF(B|_{L_{\mathrm{wt}, 7}}) = (1^7, 7^2)$, so $7 L_{\mathrm{wt}, 7}^\vee \subseteq L_{\mathrm{wt}, 7} \subseteq L_{\mathrm{wt}, 7}^\vee$ yields the short exact sequence
+\begin{equation}\label{eq:u1-u2-seq}
+0 \longrightarrow U_1 \longrightarrow L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7} \longrightarrow U_2 \longrightarrow 0
+\end{equation}
+with $\dim_{\F_7} U_1 = 2$ ($U_1 := 7 L_{\mathrm{wt}, 7}^\vee / 7 L_{\mathrm{wt}, 7}$) and a nondegenerate $7$-dimensional orthogonal space $(U_2, B_2) := (L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}^\vee, B \bmod 7)$. Let $\chi_g : \pi_1^{\mathrm{arith}}(V_{0, \F_p}) \to \{\pm 1\}$ denote the trivial character when $g$ splits over $\F_p$ and the nontrivial unramified quadratic character $\chi_{\mathrm{quad}}(\Fr_p) = -1$ when $g$ is irreducible over $\F_p$.
+
+\begin{theorem}[Uniserial Mod-$7$ Orthogonal Tower, Affine Monodromy, and Uniqueness at $D = 4$]\label{thm:mod7-ext}
+Let $D = 4$ ($k = 3, n = 6, R = 9$), let $\ell = 7$, and let $p \nmid 42$ be an odd prime.
+\begin{enumerate}
+\item \textbf{Uniserial $4$-layer Loewy tower:} In \eqref{eq:u1-u2-seq}, $U_1 \cong \F_7(-2) \oplus (\F_7(-2) \otimes \chi_g)$. The $7$-dimensional orthogonal $\F_7[\pi_1^{\mathrm{arith}}(V_{0, \F_p})]$-module $(U_2, B_2)$ is strictly uniserial of length $3$, with unique nontrivial $\pi_1^{\mathrm{geom}}(V_0)$-submodules
+\begin{equation}\label{eq:uniserial-flag}
+0 \;\subsetneq\; L_{\mathrm{soc}} \;\subsetneq\; L_{\mathrm{soc}}^\perp \;\subsetneq\; U_2,
+\end{equation}
+where $L_{\mathrm{soc}}$ is a $1$-dimensional isotropic line (whose projection to $\Gr_F^1 U_2$ is spanned by $(\Delta_0 + \Delta_1)[\Gamma_{\mathrm{real}}]$) isomorphic to $\F_7(-1) \otimes \chi_g$, the $5$-dimensional nondegenerate subquotient $L_{\mathrm{soc}}^\perp / L_{\mathrm{soc}}$ is isomorphic to $W_5(1)$, and $U_2 / L_{\mathrm{soc}}^\perp \cong L_{\mathrm{soc}}^\vee(-4) \cong \F_7(-3) \otimes \chi_g$. Moreover, in $L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$, $\Delta_0$ and $\Delta_1$ map any lift of $L_{\mathrm{soc}}$ onto the full $2$-dimensional radical $U_1$, linking all four layers into an indecomposable module of Loewy length $4$.
+\item \textbf{Affine orthogonal geometric monodromy:} The unipotent radical $U_{\mathrm{parab}}$ of the parabolic stabilizer $\Stab_{\SOgrp(U_2, B_2)}(L_{\mathrm{soc}})$ is abelian of order $7^5$ and canonically isomorphic to $(W_5, +)$ as an $S_7$-module. The geometric monodromy image $G_7 := \Imop\big(\pi_1^{\mathrm{geom}}(V_0) \to \Ogrp(U_2, B_2)\big)$ is the full semidirect product
+\begin{equation}\label{eq:g7-semidirect}
+G_7 \;\cong\; \F_7^5 \rtimes S_7 \qquad \big(|G_7| = 7^5 \cdot 7! = 84{,}707{,}280\big),
+\end{equation}
+distinguished from the $S_7$-permutation module $\F_7^7$ by $(T_1 - I)^5 = 0$ on $U_2$ (versus Jordan size $7$ on $\F_7^7$) and witnessed in $\ker(G_7 \to S_7)$ by $(s_0 T_0 T_1)^2 \ne I_7$.
+\item \textbf{Cohomological uniqueness from local monodromy:} Let $\Gamma_{\mathrm{geom}} := \langle \gamma_0, \gamma_1, \sigma_0 \mid [\gamma_0, \gamma_1] = 1,\ \sigma_0^2 = 1 \rangle$ act on $W_5$ via the Fermat septic representation. In $H^1(\Gamma_{\mathrm{geom}}, W_5)$, requiring $\sigma_0$ to act on $(U_2, B_2)$ as a rank-$1$ orthogonal reflection cuts out a $2$-dimensional subspace $H^1_{\mathrm{wall}}$ (spanned by the $S_7$-permutation class and the MacMahon class of $U_2$), and imposing the boundary Jordan bound $(\gamma_0 - 1)^5 = (\gamma_1 - 1)^5 = 0$ on $U_2$ cuts out a $1$-dimensional subspace $H^1_{\mathrm{loc}}$, pinning the extension class of $(U_2, B_2)$ uniquely up to $\F_7^\times$-scaling.
+\end{enumerate}
+\end{theorem}
+
+The remainder of the paper is organized as follows. Section~\ref{sec:hankel} proves Theorem~\ref{thm:hankel-rank} via Legendre's formula, Cramer--Toeplitz Pad\'e determinants, and B\'ezout cross-multiplication. Section~\ref{sec:lattice} constructs $L_{\mathrm{wt}}$, proves Theorem~\ref{thm:weight-lattice}, and analyzes the global monodromy Gram matrix $G_{\mathrm{orb}}^{(k)}$. Section~\ref{sec:newton} proves the DVR Lattice Index Lemma and Theorem~\ref{thm:newton-congruence}. Section~\ref{sec:mod7} proves Theorem~\ref{thm:mod7-ext} and reconciles the $4$-layer tower with the exact size-$4$ Frobenius Jordan block observed at $p = 13$ non-split. Section~\ref{sec:comp} summarizes the standalone computational verification suite and states two open questions.
+
+\section{Tertile Valuations, Pad\'e Determinants, and the Mod-\texorpdfstring{$\ell$}{ell} Rank of \texorpdfstring{$H^{(k)}$}{H\^(k)}}\label{sec:hankel}
+
+In this section we prove Theorem~\ref{thm:hankel-rank} for all $k \ge 1$ and all primes $\ell \ge 2$.
+
+\subsection{Tertile Legendre decomposition and scale monotonicity}
+
+\begin{lemma}[Scale-$q$ tertile valuation and monotonicity]\label{lem:tertile}
+For every integer $k \ge 1$ and every integer $q \ge 2$, set
+\[
+S_q(k) := \sum_{j = 0}^{k - 1} \left(\left\lfloor \frac{2k + j}{q} \right\rfloor + \left\lfloor \frac{j}{q} \right\rfloor - 2\left\lfloor \frac{k + j}{q} \right\rfloor\right).
+\]
+Then $S_q(k) = \tau_q(k)$ as defined in \eqref{eq:tau-def}. Consequently, for every prime $\ell \ge 2$, $v_\ell(\PPbox(k, k, k)) = \sum_{s \ge 1} \tau_{\ell^s}(k)$, and $0 < \tau_{\ell^{s_1}}(k) \le \tau_{\ell^{s_2}}(k)$ whenever $1 \le s_1 < s_2$ are both active.
+\end{lemma}
+
+\begin{proof}
+Write $k = b q + r_0$ with $0 \le r_0 < q$. For any index $j = c q + r$ ($0 \le r < q$), the summand equals $\lfloor (2 r_0 + r)/q \rfloor - 2\lfloor (r_0 + r)/q \rfloor$, which is periodic in $j$ of period $q$ and independent of $b$. Over a full period $0 \le r < q$, one has $\sum_{r = 0}^{q - 1} \lfloor (r_0 + r)/q \rfloor = r_0$ and $\sum_{r = 0}^{q - 1} \lfloor (2 r_0 + r)/q \rfloor = 2 r_0$ (both when $2 r_0 \le q$ and when $2 r_0 > q$, where $q$ summands are at least $1$ and $2 r_0 - q$ summands equal $2$). Every full block of length $q$ therefore sums to $2 r_0 - 2 r_0 = 0$, reducing $S_q(k)$ to the remainder interval $0 \le r < r_0$:
+\[
+S_q(k) = \sum_{r = 0}^{r_0 - 1} \left(\left\lfloor \frac{2 r_0 + r}{q} \right\rfloor - 2\left\lfloor \frac{r_0 + r}{q} \right\rfloor\right).
+\]
+Throughout $0 \le r < r_0 < q$, we have $r_0 + r < 2q$ and $2 r_0 + r < 3q$:
+\begin{itemize}
+\item If $3 r_0 \le q$, then $2 r_0 + r < q$ for all $r < r_0$, so every term is $0$ and $S_q(k) = 0$.
+\item If $q < 3 r_0$ and $2 r_0 \le q$, then $\lfloor (r_0 + r)/q \rfloor = 0$, while $2 r_0 + r \ge q$ holds for $r \in \{q - 2 r_0, \dots, r_0 - 1\}$, giving $S_q(k) = 3 r_0 - q$.
+\item If $2 r_0 > q$ and $3 r_0 < 2q$, then $\lfloor (2 r_0 + r)/q \rfloor = 1$ for all $r_0$ indices, while $r_0 + r \ge q$ holds for $r \in \{q - r_0, \dots, r_0 - 1\}$ ($2 r_0 - q$ indices), giving $S_q(k) = r_0 - 2(2 r_0 - q) = 2q - 3 r_0$.
+\item If $3 r_0 \ge 2q$, then $2 r_0 + r \ge q$ for all $r_0$ indices and $2 r_0 + r \ge 2q$ for $3 r_0 - 2q$ indices, while $r_0 + r \ge q$ for $2 r_0 - q$ indices, giving $S_q(k) = r_0 + (3 r_0 - 2q) - 2(2 r_0 - q) = 0$.
+\end{itemize}
+In all four cases, $S_q(k) = \max(0, \min(3 r_0 - q, 2q - 3 r_0)) = \tau_q(k)$. Applying Legendre's formula $v_\ell(m!) = \sum_{s \ge 1} \lfloor m/\ell^s \rfloor$ to \eqref{eq:pp-spp-def} yields \eqref{eq:tertile-val}.
+
+For monotonicity, suppose $1 \le s_1 < s_2$ both have $\tau_{q_i}(k) > 0$, where $q_i := \ell^{s_i}$ and $q_2 = M q_1$ ($M := \ell^{s_2 - s_1} \ge 2$). Write $r_2 := k \bmod q_2 = m q_1 + r_1$ with $0 \le m < M$ and $r_1 = k \bmod q_1$, so $q_1 < 3 r_1 < 2 q_1$ and $M q_1 < 3 m q_1 + 3 r_1 < 2 M q_1$. Dividing by $q_1$ gives $M < 3m + 3 r_1/q_1 < 3m + 2$ and $3m + 1 < 3m + 3 r_1/q_1 < 2M$, hence the integer bounds $3m - M \ge -1$ and $2M - 3m \ge 2$. Therefore
+\begin{align*}
+3 r_2 - q_2 &= (3m - M) q_1 + 3 r_1 \ge 3 r_1 - q_1 \ge \tau_{q_1}(k), \\
+2 q_2 - 3 r_2 &= (2M - 3m) q_1 - 3 r_1 \ge 2 q_1 - 3 r_1 \ge \tau_{q_1}(k),
+\end{align*}
+proving $\tau_{q_2}(k) = \min(3 r_2 - q_2, 2 q_2 - 3 r_2) \ge \tau_{q_1}(k)$.
+\end{proof}
+
+\subsection{Cramer--Toeplitz Pad\'e polynomials at the top active scale}
+
+Let $\Fl[x]_{\le d}$ denote the space of polynomials over $\Fl$ of degree at most $d$. Identifying a column vector $p = (p_0, \dots, p_{k - 1})^T \in \Fl^k$ with the reversed polynomial $P(x) := \sum_{j = 0}^{k - 1} p_j x^{k - 1 - j} \in \Fl[x]_{\le k - 1}$, the $i$-th entry ($0 \le i \le k - 1$) of $H^{(k)} p$ is
+\[
+\sum_{j = 0}^{k - 1} \binom{2k}{i + j + 1} p_j = [x^{k + i}]\Big(P(x)(1 + x)^{2k}\Big).
+\]
+Consequently, $p \in \ker_{\Fl}(H^{(k)})$ if and only if $[x^m](P(x)(1 + x)^{2k}) = 0$ for all $k \le m \le 2k - 1$, which gives a canonical $\Fl$-linear isomorphism
+\begin{equation}\label{eq:kernel-pade}
+\ker_{\Fl}\big(H^{(k)}\big) \;\cong\; \Big\{(P, Q) \in \big(\Fl[x]_{\le k - 1}\big)^2 : P(x)(1 + x)^{2k} \equiv Q(x) \pmod{x^{2k}}\Big\}.
+\end{equation}
+
+To construct and bound all solutions of \eqref{eq:kernel-pade}, we introduce the exact $(b, b)$ Cramer--Toeplitz Pad\'e polynomial for $(1 + u)^{2b + 1}$ over $\Z$.
+
+\begin{lemma}[Cramer--Toeplitz Pad\'e determinants and top-scale nonvanishing]\label{lem:cramer-pade}
+For any integer $b \ge 0$, define $E_b^{\mathrm{Cr}}(u) \in \Z[u]$ ($\deg \le b$) as the $(b + 1) \times (b + 1)$ determinant whose row $0$ is $(1, u, u^2, \dots, u^b)$ and whose row $r + 1$ ($0 \le r \le b - 1$) is $\big(\binom{2b + 1}{b + 1 + r - j}\big)_{0 \le j \le b}$ (with $E_0^{\mathrm{Cr}}(u) := 1$), and put
+\begin{equation}\label{eq:db-def}
+D_b := \prod_{j = 0}^{b - 1} \frac{(2b + 1 + j)!\, j!}{(b + j)!\,(b + 1 + j)!} \;\in\; \Z_{>0}.
+\end{equation}
+\begin{enumerate}
+\item There exist unique polynomials $A_b^{\mathrm{Cr}}, B_b^{\mathrm{Cr}} \in \Z[u]$ of degrees at most $b$ satisfying
+\begin{equation}\label{eq:pade-id}
+E_b^{\mathrm{Cr}}(u)(1 + u)^{2b + 1} = A_b^{\mathrm{Cr}}(u) + u^{2b + 1} B_b^{\mathrm{Cr}}(u),
+\end{equation}
+and their endpoint values satisfy
+\begin{equation}\label{eq:pade-endpoints}
+\big|E_b^{\mathrm{Cr}}(0)\big| = \big|[u^b]E_b^{\mathrm{Cr}}\big| = \big|A_b^{\mathrm{Cr}}(-1)\big| = D_b, \qquad
+\big|B_b^{\mathrm{Cr}}(0)\big| = \big|E_b^{\mathrm{Cr}}(-1)\big| = D_b\,\frac{\binom{3b + 1}{b}}{\binom{2b}{b}}.
+\end{equation}
+\item Let $\ell \ge 2$ be any prime such that $\ell \nmid D_b$. Then the reductions $\overline{E}_b^{\mathrm{Cr}}, \overline{A}_b^{\mathrm{Cr}} \in \Fl[u]$ have $\deg \overline{E}_b^{\mathrm{Cr}} = b$ and $\gcd(\overline{E}_b^{\mathrm{Cr}}, \overline{A}_b^{\mathrm{Cr}}) = 1$ in $\Fl[u]$.
+\item Let $\ell \ge 2$ be any prime and suppose $b \ge 0$ satisfies $\lfloor (3b + 1)/\ell^t \rfloor \not\equiv 1 \pmod 3$ for every integer $t \ge 1$. Then $v_\ell(D_b) = 0$ and $v_\ell(E_b^{\mathrm{Cr}}(-1)) = 0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\textbf{Proof of (1).} Multiplying row $0$ of $E_b^{\mathrm{Cr}}(u)$ by $(1 + u)^{2b + 1}$ and extracting the coefficient of $u^{b + 1 + r}$ ($0 \le r \le b - 1$) replaces row $0$ by $\big(\binom{2b + 1}{b + 1 + r - j}\big)_{0 \le j \le b}$, which coincides with row $r + 1$. Thus $[u^m](E_b^{\mathrm{Cr}}(u)(1 + u)^{2b + 1}) = 0$ for $b + 1 \le m \le 2b$, yielding \eqref{eq:pade-id} with $\deg A_b^{\mathrm{Cr}}, \deg B_b^{\mathrm{Cr}} \le b$.
+
+Recall the binomial Hankel determinant identity \cite[Lemma~5.3(1)]{PaperD}: for all integers $N \ge m \ge 1$, reversing columns $c \mapsto m - 1 - c$ and applying unit lower-triangular Vandermonde row operations $\mathrm{Row}_r \leftarrow \sum_{i = 0}^r \binom{r}{i}\mathrm{Row}_i$ yields
+\[
+\left|\det_{0 \le r, c \le m - 1} \binom{N}{r + c + 1}\right| = \prod_{j = 0}^{m - 1} \frac{(N + j)!\, j!}{(m + j)!\,(N - m + j)!}.
+\]
+In $E_b^{\mathrm{Cr}}(u)$, the cofactor $T_b$ of $1$ in row $0$ becomes $\big(\binom{2b + 1}{r + c + 1}\big)_{0 \le r, c \le b - 1}$ after reversing columns $c = b - j$ ($1 \le j \le b$), so $|E_b^{\mathrm{Cr}}(0)| = |\det T_b| = D_b > 0$. Setting $r' = b - 1 - r$ and using $\binom{2b + 1}{m} = \binom{2b + 1}{2b + 1 - m}$ transforms the cofactor of $u^b$ in row $0$ into the same $b \times b$ matrix, giving $[u^b]E_b^{\mathrm{Cr}} = (-1)^b E_b^{\mathrm{Cr}}(0)$. Extracting $[u^{2b + 1}]$ in \eqref{eq:pade-id} replaces row $0$ by $\big(\binom{2b + 1}{2b + 1 - j}\big)_{0 \le j \le b}$, which upon reversing columns $c = b - j$ is the $(b + 1) \times (b + 1)$ Hankel determinant $\det_{0 \le r, c \le b} \binom{2b + 1}{r + c + 1}$, giving $|B_b^{\mathrm{Cr}}(0)| = D_b \binom{3b + 1}{b}/\binom{2b}{b}$.
+
+Because $\det T_b = \pm D_b \ne 0$, every polynomial $P(u)$ of degree at most $b$ satisfying $P(u)(1 + u)^{2b + 1} = Q_1(u) + u^{2b + 1} Q_2(u)$ ($\deg Q_i \le b$) is a rational multiple of $E_b^{\mathrm{Cr}}(u)$, hence obeys $[u^b]P = (-1)^b P(0)$ and $Q_2(0)/B_b^{\mathrm{Cr}}(0) = P(0)/E_b^{\mathrm{Cr}}(0)$. Substituting $u \mapsto -1 - u$ into \eqref{eq:pade-id} gives
+\[
+B_b^{\mathrm{Cr}}(-1 - u)(1 + u)^{2b + 1} = A_b^{\mathrm{Cr}}(-1 - u) + u^{2b + 1} E_b^{\mathrm{Cr}}(-1 - u).
+\]
+Applying both ratios to $P(u) := B_b^{\mathrm{Cr}}(-1 - u)$ (noting $B_b^{\mathrm{Cr}}(-1) = A_b^{\mathrm{Cr}}(-1)$ from \eqref{eq:pade-id} at $u = -1$, and $[u^b]B_b^{\mathrm{Cr}} = [u^b]E_b^{\mathrm{Cr}}$ from $[u^{3b + 1}]$ in \eqref{eq:pade-id}) yields
+\[
+(-1)^b A_b^{\mathrm{Cr}}(-1) = (-1)^b P(0) = [u^b]P = (-1)^b [u^b]B_b^{\mathrm{Cr}} = E_b^{\mathrm{Cr}}(0)
+\]
+and $E_b^{\mathrm{Cr}}(-1)/B_b^{\mathrm{Cr}}(0) = P(0)/E_b^{\mathrm{Cr}}(0) = (-1)^b$, proving all identities in \eqref{eq:pade-endpoints}.
+
+\textbf{Proof of (2).} Suppose $\ell \nmid D_b$. Then $\det \overline{T}_b \ne 0$ in $\Fl$, so $\overline{E}_b^{\mathrm{Cr}}(0) \ne 0$ and $[u^b]\overline{E}_b^{\mathrm{Cr}} \ne 0$ ($\deg \overline{E}_b^{\mathrm{Cr}} = b$). If $G \in \Fl[u]$ were a non-constant common divisor of $\overline{E}_b^{\mathrm{Cr}}$ and $\overline{A}_b^{\mathrm{Cr}}$, then $G(0) \ne 0$, so $\gcd(G(u), u^{2b + 1}) = 1$ and $G \mid \overline{B}_b^{\mathrm{Cr}}$ by \eqref{eq:pade-id}. Dividing \eqref{eq:pade-id} by $G(u)$ would produce a nonzero polynomial $P^* = \overline{E}_b^{\mathrm{Cr}}/G \in \Fl[u]$ of degree at most $b - 1$ satisfying $[u^m](P^*(u)(1 + u)^{2b + 1}) = 0$ for $b + 1 \le m \le 2b$. Invertibility of $\overline{T}_b$ forces $P^*$ to be a scalar multiple of $\overline{E}_b^{\mathrm{Cr}}$, contradicting $\deg P^* < b = \deg \overline{E}_b^{\mathrm{Cr}}$.
+
+\textbf{Proof of (3).} Assume $\lfloor (3b + 1)/\ell^t \rfloor \not\equiv 1 \pmod 3$ for every $t \ge 1$. For any fixed $q = \ell^t$ ($t \ge 1$), write $b = c q + r_1$ with $0 \le r_1 < q$, so $\lfloor (3b + 1)/q \rfloor = 3c + \lfloor (3 r_1 + 1)/q \rfloor$. Our hypothesis says $\lfloor (3 r_1 + 1)/q \rfloor \in \{0, 2\}$, which means either $3 r_1 + 1 < q$ or $3 r_1 + 1 \ge 2q$. As in the proof of Lemma~\ref{lem:tertile}, the scale-$q$ Legendre sum of $D_b$ in \eqref{eq:db-def} is periodic in $j$ of period $q$ with full-period sum $(2 r_1 + 1) + 0 - r_1 - (r_1 + 1) = 0$, reducing to
+\[
+S_q'(b) := \sum_{r = 0}^{r_1 - 1} \left(\left\lfloor \frac{2 r_1 + 1 + r}{q} \right\rfloor - \left\lfloor \frac{r_1 + r}{q} \right\rfloor - \left\lfloor \frac{r_1 + 1 + r}{q} \right\rfloor\right).
+\]
+If $3 r_1 + 1 < q$, then $2 r_1 + 1 + r \le 3 r_1 < q$ for all $r < r_1$, so $S_q'(b) = 0$. If $3 r_1 + 1 \ge 2q$, then for $0 \le r < r_1$: $2 r_1 + 1 + r \ge q$ for all $r_1$ indices and $\ge 2q$ for $3 r_1 + 1 - 2q$ indices, while $r_1 + r \ge q$ for $2 r_1 - q$ indices and $r_1 + 1 + r \ge q$ for $2 r_1 + 1 - q$ indices, giving
+\[
+S_q'(b) = r_1 + (3 r_1 + 1 - 2q) - (2 r_1 - q) - (2 r_1 + 1 - q) = 0.
+\]
+Hence $v_\ell(D_b) = \sum_{t \ge 1} S_{\ell^t}'(b) = 0$. Finally, by \eqref{eq:pade-endpoints},
+\[
+v_\ell\big(E_b^{\mathrm{Cr}}(-1)\big) = v_\ell(D_b) + v_\ell\!\left(\frac{(3b + 1)!}{(2b + 1)!\,(2b)!}\,b!\right)
+= \sum_{t \ge 1} \left(\left\lfloor \frac{3 r_1 + 1}{\ell^t} \right\rfloor + \left\lfloor \frac{r_1}{\ell^t} \right\rfloor - \left\lfloor \frac{2 r_1 + 1}{\ell^t} \right\rfloor - \left\lfloor \frac{2 r_1}{\ell^t} \right\rfloor\right).
+\]
+Here $\lfloor r_1/\ell^t \rfloor = 0$. When $3 r_1 + 1 < \ell^t$, all three remaining floors are $0$. When $3 r_1 + 1 \ge 2\ell^t$, we have $2 r_1 \ge \lceil (4\ell^t - 2)/3 \rceil \ge \ell^t$ (as $\ell^t \ge 2$), so $\lfloor (3 r_1 + 1)/\ell^t \rfloor = 2$ and $\lfloor (2 r_1 + 1)/\ell^t \rfloor = \lfloor 2 r_1/\ell^t \rfloor = 1$, cancelling $2 - 1 - 1 = 0$ at every scale $t \ge 1$. Thus $v_\ell(E_b^{\mathrm{Cr}}(-1)) = 0$.
+\end{proof}
+
+\subsection{B\'ezout kernel theorem and proof of Theorem~\texorpdfstring{\ref{thm:hankel-rank}}{1.1}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hankel-rank}]
+Part (1) is Lemma~\ref{lem:tertile}. We now prove (2).
+
+\textbf{Step 1 (Universal lower bound $\corank_{\Fl}(H^{(k)}) \ge \max_{s \ge 1} \tau_{\ell^s}(k)$).}
+If $\max_{s \ge 1} \tau_{\ell^s}(k) = 0$, the lower bound is trivial. Suppose $q = \ell^s$ is any active scale ($\tau_q(k) > 0$), and write $k = b q + r_0$ with $q/3 < r_0 < 2q/3$. Let $g_b := \gcd_{0 \le j \le b}([u^j]E_b^{\mathrm{Cr}}) \in \Z_{>0}$ be the integer content of $E_b^{\mathrm{Cr}}$. By \eqref{eq:pade-id} and Gauss's lemma, $g_b$ divides every coefficient of $A_b^{\mathrm{Cr}}$ and $B_b^{\mathrm{Cr}}$, so $\widetilde{E}_b := E_b^{\mathrm{Cr}}/g_b$ and $\widetilde{A}_b := A_b^{\mathrm{Cr}}/g_b$ lie in $\Z[u]$ with $\widetilde{E}_b \not\equiv 0 \pmod \ell$. Reducing modulo $\ell$ and substituting $u = x^q$ (using $(1 + x)^q \equiv 1 + x^q \pmod \ell$) yields
+\begin{equation}\label{eq:frobenius-pade}
+\overline{\widetilde{E}}_b(x^q)\,(1 + x)^{(2b + 1)q} \;=\; \overline{\widetilde{A}}_b(x^q) + x^{(2b + 1)q}\,\overline{\widetilde{B}}_b(x^q) \quad \text{in } \Fl[x],
+\end{equation}
+with $\overline{\widetilde{E}}_b(x^q) \ne 0$ and $\deg_x \overline{\widetilde{E}}_b(x^q), \deg_x \overline{\widetilde{A}}_b(x^q) \le b q$. We split into the two halves of the middle tertile:
+\begin{itemize}
+\item \textbf{Case A ($q/3 < r_0 \le q/2$, so $\tau_q(k) = 3 r_0 - q > 0$ and $q - 2 r_0 \ge 0$).} Notice $(2b + 1)q = 2k + (q - 2 r_0) \ge 2k$. For every polynomial $W(x) \in \Fl[x]$ with $\deg W \le \tau_q(k) - 1 = 3 r_0 - q - 1$, define
+\[
+P_W(x) := W(x)\,(1 + x)^{q - 2 r_0}\,\overline{\widetilde{E}}_b(x^q), \qquad
+Q_W(x) := W(x)\,\overline{\widetilde{A}}_b(x^q).
+\]
+By \eqref{eq:frobenius-pade}, $P_W(x)(1 + x)^{2k} = W(x)\overline{\widetilde{E}}_b(x^q)(1 + x)^{(2b + 1)q} \equiv Q_W(x) \pmod{x^{2k}}$. Moreover,
+\begin{align*}
+\deg P_W &\le (3 r_0 - q - 1) + (q - 2 r_0) + b q = b q + r_0 - 1 = k - 1, \\
+\deg Q_W &\le (3 r_0 - q - 1) + b q \le b q + r_0 - 1 = k - 1
+\end{align*}
+(since $2 r_0 \le q$). Because $(1 + x)^{q - 2 r_0}\overline{\widetilde{E}}_b(x^q) \ne 0$ in $\Fl[x]$, the map $W \mapsto (P_W, Q_W)$ injects $\Fl[x]_{\le \tau_q(k) - 1}$ into \eqref{eq:kernel-pade}.
+\item \textbf{Case B ($q/2 < r_0 < 2q/3$, so $\tau_q(k) = 2q - 3 r_0 > 0$ and $\delta := 2 r_0 - q > 0$).} Here $2k = (2b + 1)q + \delta$. Multiplying \eqref{eq:frobenius-pade} by $x^\delta (1 + x)^\delta$ yields $x^\delta \overline{\widetilde{E}}_b(x^q)(1 + x)^{2k} \equiv x^\delta (1 + x)^\delta \overline{\widetilde{A}}_b(x^q) \pmod{x^{2k}}$, since $(2b + 1)q + \delta = 2k$. For every $W(x) \in \Fl[x]$ with $\deg W \le \tau_q(k) - 1 = 2q - 3 r_0 - 1$, define
+\[
+P_W(x) := x^\delta\,W(x)\,\overline{\widetilde{E}}_b(x^q), \qquad
+Q_W(x) := x^\delta\,(1 + x)^\delta\,W(x)\,\overline{\widetilde{A}}_b(x^q).
+\]
+Then $\deg P_W \le \deg Q_W \le 2\delta + (2q - 3 r_0 - 1) + b q = b q + r_0 - 1 = k - 1$, again injecting $\Fl[x]_{\le \tau_q(k) - 1}$ into \eqref{eq:kernel-pade}.
+\end{itemize}
+Taking the maximum over all $s \ge 1$ proves $\corank_{\Fl}(H^{(k)}) \ge \max_{s \ge 1} \tau_{\ell^s}(k)$.
+
+\textbf{Step 2 (Exact upper bound $\corank_{\Fl}(H^{(k)}) \le \max_{s \ge 1} \tau_{\ell^s}(k)$).}
+If $\max_{s \ge 1} \tau_{\ell^s}(k) = 0$, then $v_\ell(\det H^{(k)}) = \sum_{s \ge 1} \tau_{\ell^s}(k) = 0$ by (1), so $\det H^{(k)} \not\equiv 0 \pmod \ell$ and $\corank_{\Fl}(H^{(k)}) = 0$.
+
+Assume now that $\max_{s \ge 1} \tau_{\ell^s}(k) > 0$. Because $\tau_{\ell^s}(k) = 0$ whenever $\ell^s > 3k$, there is a largest active scale $s_{\max} \ge 1$. Set $q := \ell^{s_{\max}}$ and write $k = b q + r_0$ ($q < 3 r_0 < 2q$). By Lemma~\ref{lem:tertile}, scale monotonicity guarantees $\tau_q(k) = \max_{s \ge 1} \tau_{\ell^s}(k)$. Furthermore, since $1 \le \lfloor 3 r_0 / q \rfloor < 2$ implies $\lfloor 3k / q \rfloor = 3b + 1$, for every integer $t \ge 1$ we have
+\[
+\left\lfloor \frac{3b + 1}{\ell^t} \right\rfloor = \left\lfloor \frac{\lfloor 3k/q \rfloor}{\ell^t} \right\rfloor = \left\lfloor \frac{3k}{\ell^{s_{\max} + t}} \right\rfloor.
+\]
+If $\lfloor (3b + 1)/\ell^t \rfloor \equiv 1 \pmod 3$ held for some $t \ge 1$, then either $\ell^{s_{\max} + t} \nmid 3k$ (contradicting maximality of $s_{\max}$, as $\tau_{\ell^{s_{\max} + t}}(k) > 0$) or $3k = (3m + 1)\ell^{s_{\max} + t}$ (impossible since $3 \mid 3k$ whereas $3 \nmid (3m + 1)$ unless $\ell = 3$, and if $\ell = 3$ then $3^{s_{\max} + t} \mid 3k$ implies $3^{s_{\max}} \mid k$, giving $r_0 = 0$, contradiction). Thus $b$ satisfies the hypothesis of Lemma~\ref{lem:cramer-pade}(3).
+
+Consequently, $\overline{E}_b := \overline{E}_b^{\mathrm{Cr}}, \overline{A}_b := \overline{A}_b^{\mathrm{Cr}}, \overline{B}_b := \overline{B}_b^{\mathrm{Cr}} \in \Fl[u]$ satisfy $\gcd(\overline{E}_b, \overline{A}_b) = 1$ in $\Fl[u]$ together with the four nonvanishing conditions
+\begin{equation}\label{eq:top-nonvanish}
+\overline{E}_b(0) \ne 0, \qquad \overline{E}_b(-1) \ne 0, \qquad \overline{A}_b(-1) \ne 0, \qquad \overline{B}_b(0) \ne 0
+\end{equation}
+in $\Fl$. Since $\gcd(\overline{E}_b(u), \overline{A}_b(u)) = 1$, their Frobenius pullbacks $\overline{E}_b(x^q) = \overline{E}_b(x)^q$ and $\overline{A}_b(x^q) = \overline{A}_b(x)^q$ remain coprime in $\Fl[x]$, and by \eqref{eq:top-nonvanish} neither is divisible by $x$ or by $1 + x$. Let $(P_0, Q_0) \in (\Fl[x]_{\le k - 1})^2$ denote the base pair from Step~1 at scale $q$ with $W(x) = 1$ and $\widetilde{E}_b$ replaced by $E_b^{\mathrm{Cr}}$ (valid since $\ell \nmid D_b$):
+\begin{itemize}
+\item In Case A ($q/3 < r_0 \le q/2$): $P_0(x) = (1 + x)^{q - 2 r_0}\overline{E}_b(x^q)$ and $Q_0(x) = \overline{A}_b(x^q)$, so $\gcd(P_0, Q_0) = 1$ in $\Fl[x]$. For any solution $(P, Q) \in (\Fl[x]_{\le k - 1})^2$ of \eqref{eq:kernel-pade}, cross-multiplying $P(x)(1 + x)^{2k} \equiv Q(x) \pmod{x^{2k}}$ against $P_0(x)(1 + x)^{2k} \equiv Q_0(x) \pmod{x^{2k}}$ gives
+\[
+P(x) Q_0(x) - P_0(x) Q(x) \;\equiv\; 0 \pmod{x^{2k}}.
+\]
+Because $\deg(P Q_0 - P_0 Q) \le (k - 1) + (k - 1) = 2k - 2 < 2k$, this congruence is an exact polynomial identity $P(x) Q_0(x) = P_0(x) Q(x)$ in $\Fl[x]$. By $\gcd(P_0, Q_0) = 1$, there exists $W(x) \in \Fl[x]$ such that $P = W P_0$ and $Q = W Q_0$. Since $\deg P_0 = (q - 2 r_0) + b q = k - \tau_q(k)$ and $\deg P \le k - 1$, we obtain $\deg W \le \tau_q(k) - 1$.
+\item In Case B ($q/2 < r_0 < 2q/3$, $\delta = 2 r_0 - q > 0$): $P_0(x) = x^\delta \overline{E}_b(x^q)$ and $Q_0(x) = x^\delta (1 + x)^\delta \overline{A}_b(x^q)$, so $\gcd(P_0, Q_0) = x^\delta$. Again any solution $(P, Q) \in (\Fl[x]_{\le k - 1})^2$ of \eqref{eq:kernel-pade} satisfies $\deg(P Q_0 - P_0 Q) \le 2k - 2 < 2k$, hence $P Q_0 = P_0 Q$ identically in $\Fl[x]$. Dividing by $x^\delta$ gives $P(x)(1 + x)^\delta \overline{A}_b(x^q) = Q(x)\overline{E}_b(x^q)$, so by coprimality $P(x) = \widetilde{W}(x)\overline{E}_b(x^q)$ and $Q(x) = \widetilde{W}(x)(1 + x)^\delta \overline{A}_b(x^q)$ for some $\widetilde{W}(x) \in \Fl[x]$. Substituting into $P(x)(1 + x)^{2k} - Q(x) \equiv 0 \pmod{x^{2k}}$ gives
+\begin{align*}
+\widetilde{W}(x)(1 + x)^\delta\Big(\overline{E}_b(x^q)(1 + x)^{(2b + 1)q} - \overline{A}_b(x^q)\Big)
+&= \widetilde{W}(x)(1 + x)^\delta x^{(2b + 1)q}\overline{B}_b(x^q) \\
+&\equiv 0 \pmod{x^{(2b + 1)q + \delta}}.
+\end{align*}
+Because $\overline{B}_b(0) \ne 0$, $x^\delta$ divides $\widetilde{W}(x)$, so $\widetilde{W}(x) = x^\delta W(x)$, $Q(x) = W(x) Q_0(x)$, and $\deg Q_0 = 2\delta + b q = k - \tau_q(k)$ forces $\deg W \le \tau_q(k) - 1$.
+\end{itemize}
+In both cases, $\dim_{\Fl} \ker_{\Fl}(H^{(k)}) = \tau_q(k) = \max_{s \ge 1} \tau_{\ell^s}(k)$, proving (2).
+
+\textbf{Step 3 (Proof of (3)).}
+The number of positive $\ell$-adic Smith Normal Form exponents $\#\{i : e_i \ge 1\}$ equals $\corank_{\Fl}(H^{(k)}) = \max_{s \ge 1} \tau_{\ell^s}(k)$, while their sum $\sum_{i = 0}^{k - 1} e_i$ equals $v_\ell(|\det H^{(k)}|) = \sum_{s \ge 1} \tau_{\ell^s}(k)$. Since every $e_i \ge 0$ is an integer, we have $e_i \le 1$ for all $i$ if and only if $\sum_{i = 0}^{k - 1} e_i = \#\{i : e_i \ge 1\}$, which by nonnegativity of $\tau_{\ell^s}(k)$ holds if and only if at most one scale $s \ge 1$ has $\tau_{\ell^s}(k) > 0$. When at least two scales are active, $\#\{i : e_i \ge 1\} = \tau_{\max}$ and $\sum_{e_i \ge 1} (e_i - 1) = \sum_{s < s_{\max}} \tau_{\ell^s}(k) = \delta_\ell(k) \ge 1$. In particular, when $\delta_\ell(k) = 1$, exactly one of the $\tau_{\max}$ positive exponents exceeds $1$ and equals $2$, forcing $(e_0, \dots, e_{k - 1}) = (0^{k - \tau_{\max}}, 1^{\tau_{\max} - 1}, 2)$.
+\end{proof}
+
+\section{The Weight-Dualized Lattice \texorpdfstring{$L_{\mathrm{wt}}$}{L\_wt} and the Global Monodromy Pairing}\label{sec:lattice}
+
+In this section we prove Theorem~\ref{thm:weight-lattice} and record the closed-form global monodromy pairing $G_{\mathrm{orb}}^{(k)}$.
+
+\subsection{Construction and global Smith Normal Form of \texorpdfstring{$L_{\mathrm{wt}}$}{L\_wt}}
+
+Recall from \cite[Lemmas~5.1 and~5.2]{PaperD} that $T_0 = I + \Delta_0$ and $T_1 = I + \Delta_1$ are commuting unipotent isometries of $(\cF_{0, \mathrm{Betti}}(\Q), B)$ satisfying $\Delta_0^a \Delta_1^b = 0$ for $a + b > D$. Because $N_j = \log(I + \Delta_j) = \Delta_j - \frac{1}{2}\Delta_j^2 + \dots$ has leading term $\Delta_j$, the filtrations $F^r \cF_0(\Q) = \spn_{\Q}\{\Delta_0^a \Delta_1^b [\Gamma_{\mathrm{real}}] : a + b \ge r\}$ ($0 \le r \le D + 1$) defined by $\Delta$-degree and $N$-degree coincide, and the projections of
+\[
+w_{a, b} := \Delta_0^a \Delta_1^b [\Gamma_{\mathrm{real}}] \;\in\; L_{\mathrm{orb}} \qquad \big(0 \le r = a + b \le D,\ 0 \le b \le \min(r, D - r)\big)
+\]
+to $\Gr_F^r \cF_0(\Q) := F^r \cF_0(\Q) / F^{r + 1} \cF_0(\Q)$ agree identically with those of $v_{a, b} = N_0^a N_1^b [\Gamma_{\mathrm{real}}]$.
+
+\begin{lemma}[Induced pairings on $\Gr_F^\bullet$ and exact structure of $L_{\mathrm{wt}}$]\label{lem:lwt-structure}
+Let $D = 2k - 2 \ge 2$ ($R = k^2$) and define $L_{\mathrm{wt}} = L_{\mathrm{orb}} + (F^k \cF_0(\Q) \cap L_{\mathrm{orb}}^\vee)$ as in \eqref{eq:lwt-def}.
+\begin{enumerate}
+\item For every $0 \le r \le k - 1$, the classes $\{\overline{w}_{r - b, b} : 0 \le b \le r\}$ form a $\Z$-basis of $\Gr_F^r(L_{\mathrm{orb}}) := (L_{\mathrm{orb}} \cap F^r) / (L_{\mathrm{orb}} \cap F^{r + 1})$.
+\item For every $0 \le r \le D$, $B(F^{r + 1}, F^{D - r}) = 0$, so $B$ induces a well-defined nondegenerate pairing $B_r : \Gr_F^r \cF_0(\Q) \times \Gr_F^{D - r} \cF_0(\Q) \to \Q$. On $\Gr_F^{k - 1}(L_{\mathrm{orb}})$, the matrix of $B_{k - 1}$ in the $\Z$-basis $\{\overline{w}_{k - 1 - b, b}\}_{0 \le b \le k - 1}$ is $(-1)^{D/2 + k - 1} H^{(k)}$.
+\item $L_{\mathrm{wt}}$ is an integral $\Z$-lattice ($B(L_{\mathrm{wt}}, L_{\mathrm{wt}}) \subseteq \Z$) satisfying $L_{\mathrm{wt}} \cap F^k = F^k \cF_0(\Q) \cap L_{\mathrm{orb}}^\vee$ and $\Gr_F^r(L_{\mathrm{wt}}) = \Gr_F^r(L_{\mathrm{orb}})$ for all $0 \le r \le k - 1$, while for $0 \le r \le k - 2$ the pairing $B_r : \Gr_F^r(L_{\mathrm{wt}}) \times \Gr_F^{D - r}(L_{\mathrm{wt}}) \to \Z$ is unimodular over $\Z$.
+\item $|\det(B|_{L_{\mathrm{wt}}})| = \PPbox(k, k, k)$ and $\SNF(B|_{L_{\mathrm{wt}}}) = 1^{k^2 - k} \oplus \SNF(H^{(k)})$ over $\Z$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\textbf{Proof of (1) and (2).} By \cite[Lemma~5.2(2)]{PaperD}, $B(F^{r_1}, F^{r_2}) = 0$ whenever $r_1 + r_2 > D$, and for $a_1 + b_1 = r$, $a_2 + b_2 = D - r$,
+\begin{equation}\label{eq:gr-pairing}
+B\big(w_{a_1, b_1}, w_{a_2, b_2}\big) = B\big(v_{a_1, b_1}, v_{a_2, b_2}\big) = (-1)^{D/2 + r} \binom{2k}{b_1 + b_2 + 1}.
+\end{equation}
+By definition, $L_{\mathrm{orb}}$ is spanned over $\Z$ by all monomials $\Delta_0^a \Delta_1^b [\Gamma_{\mathrm{real}}]$ ($0 \le a + b \le D$). For any $0 \le r \le k - 1$, there are exactly $r + 1 = \dim_{\Q} \Gr_F^r \cF_0(\Q)$ monomials of total degree $a + b = r$, namely $w_{r - b, b}$ ($0 \le b \le r$). Their projections span $\Gr_F^r(L_{\mathrm{orb}})$ over $\Z$ and are $\Q$-linearly independent because they coincide with $\overline{v}_{r - b, b}$. This proves (1), and evaluating \eqref{eq:gr-pairing} at $r = k - 1$ proves (2).
+
+\textbf{Proof of (3) and (4).} Set $W := F^k \cF_0(\Q) \cap L_{\mathrm{orb}}^\vee$. Because $F^k \cF_0(\Q)$ is totally isotropic ($2k > D$), we have $B(W, W) = 0$. For $x \in L_{\mathrm{orb}}$ and $y \in W \subseteq L_{\mathrm{orb}}^\vee$, we have $B(x, y) \in \Z$ by definition of $L_{\mathrm{orb}}^\vee$, and $B(x, x) \in \Z$ because $L_{\mathrm{orb}} \subseteq L_{\mathrm{hom}}$ is an integral homology sublattice. Hence $B(L_{\mathrm{wt}}, L_{\mathrm{wt}}) \subseteq \Z$.
+
+Since $W \subseteq F^k$, adding $W$ to $L_{\mathrm{orb}}$ leaves $L_{\mathrm{orb}} / (L_{\mathrm{orb}} \cap F^r)$ unchanged for all $r \le k$, so $\Gr_F^r(L_{\mathrm{wt}}) = \Gr_F^r(L_{\mathrm{orb}})$ for $0 \le r \le k - 1$. Observe next that $F^k \cF_0(\Q) = (F^{k - 1} \cF_0(\Q))^\perp$, as both have dimension $m := \binom{k}{2} = k^2 - \binom{k + 1}{2}$ and $B(F^{k - 1}, F^k) = 0$. Thus $y \in F^k \cF_0(\Q)$ lies in $L_{\mathrm{orb}}^\vee$ if and only if $B(\cdot, y) : L_{\mathrm{orb}} / (L_{\mathrm{orb}} \cap F^{k - 1}) \to \Q$ takes values in $\Z$. Because $L_{\mathrm{orb}} / (L_{\mathrm{orb}} \cap F^{k - 1})$ is a free $\Z$-module of rank $m$ filtered by the free $\Z$-modules $\Gr_F^r(L_{\mathrm{orb}})$ ($0 \le r \le k - 2$), the pairing $B : (L_{\mathrm{orb}} / (L_{\mathrm{orb}} \cap F^{k - 1})) \times W \to \Z$ is unimodular over $\Z$, and $L_{\mathrm{wt}} \cap F^k = W$.
+
+Choose an adapted $\Z$-basis $(E_{\mathrm{top}}, E_{\mathrm{mid}}, E_{\mathrm{bot}})$ of $L_{\mathrm{wt}}$, where $E_{\mathrm{top}}$ lifts the $\Z$-bases of $\Gr_F^r(L_{\mathrm{orb}})$ for $0 \le r \le k - 2$ (size $m$), $E_{\mathrm{mid}}$ lifts the $\Z$-basis $\{\overline{w}_{k - 1 - b, b}\}$ of $\Gr_F^{k - 1}(L_{\mathrm{orb}})$ (size $k$), and $E_{\mathrm{bot}}$ is the $B$-dual $\Z$-basis of $W$ against $E_{\mathrm{top}}$ (size $m$). Since $B(E_{\mathrm{mid}}, W) = 0$ and $B(W, W) = 0$, the Gram matrix of $B|_{L_{\mathrm{wt}}}$ has the exact block form
+\[
+G_{\mathrm{wt}} \;=\; \begin{pmatrix}
+A_{11} & A_{12} & I_m \\
+A_{12}^T & (-1)^{D/2 + k - 1} H^{(k)} & 0 \\
+I_m & 0 & 0
+\end{pmatrix} \;\in\; M_{k^2}(\Z).
+\]
+Using the bottom-left and top-right identity blocks $I_m$, integral row and column operations clear $A_{12}$ and $A_{12}^T$ without modifying $(-1)^{D/2 + k - 1} H^{(k)}$, and then clear $A_{11}$, transforming $G_{\mathrm{wt}}$ over $\GL_{k^2}(\Z)$ into $\begin{pmatrix} 0 & I_m \\ I_m & 0 \end{pmatrix} \oplus (-1)^{D/2 + k - 1} H^{(k)}$. This proves (3) and (4).
+\end{proof}
+
+\subsection{Arithmetic invariance, triviality on \texorpdfstring{$D_\ell(L_{\mathrm{wt}})$}{D\_ell(L\_wt)}, and \texorpdfstring{$\tau_*$}{tau\_*}-orthogonality}
+
+\begin{proof}[Proof of Theorem~\ref{thm:weight-lattice}]
+Part (1) follows from Lemma~\ref{lem:lwt-structure} once we check stability of $L_{\mathrm{wt}}$ under $\langle T_0, T_1, s_0, \tau_* \rangle$. By definition, $T_0$ and $T_1$ preserve $L_{\mathrm{orb}}$, and since $B(L_{\mathrm{orb}}, [\Gamma_{\mathrm{real}}]) \subseteq \Z$, the reflection $s_0(x) = x - (-1)^{D/2} B(x, [\Gamma_{\mathrm{real}}])[\Gamma_{\mathrm{real}}]$ preserves $L_{\mathrm{orb}}$, while $\tau_*(\Delta_0^a \Delta_1^b [\Gamma_{\mathrm{real}}]) = -\Delta_1^a \Delta_0^b [\Gamma_{\mathrm{real}}]$ (\cite[Lemma~5.2(3)]{PaperD}) preserves both $L_{\mathrm{orb}}$ and $F^k$. Because $T_0, T_1, \tau_*$ are $B$-isometries preserving $L_{\mathrm{orb}}$ and $F^k$, they preserve $W = F^k \cap L_{\mathrm{orb}}^\vee$ and hence $L_{\mathrm{wt}}$. For $y \in W$, $B(y, [\Gamma_{\mathrm{real}}]) \in \Z$ since $[\Gamma_{\mathrm{real}}] \in L_{\mathrm{orb}}$, so $s_0(y) - y \in \Z\cdot[\Gamma_{\mathrm{real}}] \subseteq L_{\mathrm{wt}}$, proving $s_0(L_{\mathrm{wt}}) = L_{\mathrm{wt}}$.
+
+\textbf{Proof of (2).} Fix an odd prime $\ell$ and an odd prime $p \nmid 2k\ell$. Work first for split $g(T) = T(T - 1)$, where $V_{0, \F_p} = \Gm^2 \setminus \{W_{2k} = 0\}$. Lifting over $W(\Fpbar) \hookrightarrow \C$, smooth-and-proper-with-ULA-boundary base change \cite[Lemma~3.7]{Saw24} and Artin comparison identify $(\cF_{0, \ell}, B_\ell)$ with $(\cF_{0, \mathrm{Betti}}(\Q), B) \otimes_{\Q} \Ql$. Because $p \nmid 2k$, all boundary ramification orders ($2k$ along $a_j = 0$ and $2$ along $W_{2k} = 0$) are prime to $p$, so Grothendieck's tame specialization theorem \cite[Exp.~XIII]{SGA1} ensures that $\rho_\ell(\pi_1^{\mathrm{geom}}(V_0))$ lies in the $\Ql$-closure of $\langle T_0, T_1, s_0 \rangle$ and preserves $L_{\mathrm{orb}, \ell} := L_{\mathrm{orb}} \otimes \Zl$ and $L_{\mathrm{wt}, \ell} := L_{\mathrm{wt}} \otimes \Zl$.
+
+Furthermore, $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$ is generated by $\pi_1^{\mathrm{geom}}(V_0)$ together with the Frobenius $\Fr_{\vec{v}}$ at the $\F_p$-rational tangential basepoint $\vec{v} = (\partial/\partial a_0, \partial/\partial a_1)$ at $(0, 0) \in \A^2_{\F_p}$. On homology, $\Fr_{\vec{v}}$ normalizes local inertia via $\Fr_{\vec{v}} N_j \Fr_{\vec{v}}^{-1} = p N_j$, hence preserves $F^r \cF_{0, \ell}$ for all $r$. In $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$, $\Fr_{\vec{v}}$ conjugates the wall reflection $s_0$ to a $\pi_1^{\mathrm{geom}}(V_0)$-conjugate $g s_0 g^{-1}$ ($g \in \rho_\ell(\pi_1^{\mathrm{geom}}(V_0))$), so comparing $(-1)$-eigenspaces gives $\rho_\ell(\Fr_{\vec{v}})([\Gamma_{\mathrm{real}}]) = c \cdot g([\Gamma_{\mathrm{real}}])$ for some $c \in \Ql^\times$. Since $h_{\vec{v}} := p^{-D/2}\rho_\ell(\Fr_{\vec{v}}) \in \Ogrp(\cF_{0, \ell}, B_\ell)$ preserves $B_\ell([\Gamma_{\mathrm{real}}], [\Gamma_{\mathrm{real}}]) = (-1)^{D/2}\cdot 2 \ne 0$, we obtain $(p^{-D/2} c)^2 = 1$, i.e.\ $p^{-D/2} c \in \{\pm 1\} \subset \Zl^\times$. Together with $h_{\vec{v}} T_j h_{\vec{v}}^{-1} = T_j^p$ ($j = 0, 1$), this implies $h_{\vec{v}}(L_{\mathrm{orb}, \ell}) = L_{\mathrm{orb}, \ell}$ and $h_{\vec{v}}(F^k \cF_{0, \ell}) = F^k \cF_{0, \ell}$, so $h_{\vec{v}}(L_{\mathrm{wt}, \ell}) = L_{\mathrm{wt}, \ell}$ (and $\Fr_{\vec{v}}(L_{\mathrm{wt}, \ell}) = L_{\mathrm{wt}, \ell}$ since $p \in \Zl^\times$). For non-split $g(T) = T^2 - d$, arithmetic Frobenius twists $h_{\vec{v}}$ by the $\Zl$-isometry $\tau_*$, which likewise preserves $L_{\mathrm{wt}, \ell}$.
+
+To see that $\pi_1^{\mathrm{geom}}(V_0)$ acts as $+1$ on $D_\ell(L_{\mathrm{wt}}) = L_{\mathrm{wt}, \ell}^\vee / L_{\mathrm{wt}, \ell}$, observe from $G_{\mathrm{wt}}$ in Lemma~\ref{lem:lwt-structure} that every $x \in L_{\mathrm{wt}, \ell}^\vee$ decomposes as $x = z + y$ with $z \in L_{\mathrm{wt}, \ell}$ and $y \in F^{k - 1}\cF_{0, \ell} \cap L_{\mathrm{wt}, \ell}^\vee$. For $j \in \{0, 1\}$, we have $\Delta_j y \in F^k \cF_{0, \ell}$, and for every $u \in L_{\mathrm{orb}, \ell} \subseteq L_{\mathrm{wt}, \ell}$,
+\[
+B_\ell(u, \Delta_j y) = B_\ell\big((T_j^{-1} - I)u, y\big) \in B_\ell(L_{\mathrm{wt}, \ell}, L_{\mathrm{wt}, \ell}^\vee) \subseteq \Zl,
+\]
+so $\Delta_j y \in F^k \cF_{0, \ell} \cap L_{\mathrm{orb}, \ell}^\vee \subseteq L_{\mathrm{wt}, \ell}$. Likewise, $B_\ell(y, [\Gamma_{\mathrm{real}}]) \in \Zl$ implies that $(s_0 - I)y$ equals $-(-1)^{D/2} B_\ell(y, [\Gamma_{\mathrm{real}}])[\Gamma_{\mathrm{real}}]$, which lies in $L_{\mathrm{wt}, \ell}$. Hence $T_0 - I$, $T_1 - I$, and $s_0 - I$ all send $L_{\mathrm{wt}, \ell}^\vee$ into $L_{\mathrm{wt}, \ell}$, proving triviality of $\pi_1^{\mathrm{geom}}(V_0)$ on $D_\ell(L_{\mathrm{wt}})$. On $\Gr_F^{k - 1}(L_{\mathrm{wt}})$, $\tau_*(w_{k - 1 - b, b}) = -w_{b, k - 1 - b}$, so $\tau_*$ acts on $D_\ell(L_{\mathrm{wt}}) \cong \coker(H^{(k)})_\ell$ via $-J_k$.
+
+\textbf{Proof of (3).} Fix an odd prime $\ell > 2$ and any $\tau_*$-stable integral $\Zl$-lattice $L_\ell \subset \cF_0(\Ql)$. Since $2 \in \Zl^\times$, the orthogonal projectors $\frac{1}{2}(I \pm \tau_*)$ split $L_\ell$ orthogonally over $\Zl$ into integral eigenlattices $L_\ell = L_\ell^+ \perp L_\ell^-$ ($\tau_* = \pm 1$), satisfying $v_\ell(\det B|_{L_\ell^\pm}) \ge 0$ and $\det(B|_{L_\ell^\pm}) \equiv \det(B|_{L_{\mathrm{wt}, \ell}^\pm}) \pmod{(\Ql^\times)^2}$.
+
+On $L_{\mathrm{wt}, \ell}$, each off-middle dual pair $U_r := \Gr_F^r(L_{\mathrm{wt}, \ell}) \oplus \Gr_F^{D - r}(L_{\mathrm{wt}, \ell})$ ($0 \le r \le k - 2$) has $\Zl$-basis $\{f_0, \dots, f_r, f_0^*, \dots, f_r^*\}$ with $B_r(f_i, f_j^*) = \delta_{i, j}$, $\tau_*(f_i) = -f_{r - i}$, and $\tau_*(f_j^*) = -f_{r - j}^*$. Each $4$-plane $\langle f_i, f_{r - i}, f_i^*, f_{r - i}^* \rangle$ ($i < r - i$) splits into $2$-planes in $U_r^+$ and $U_r^-$ of Gram determinant $-4 \in \Zl^\times$, while for even $r$ the $2$-plane $\langle f_{r/2}, f_{r/2}^* \rangle \subseteq U_r^-$ has Gram determinant $-1 \in \Zl^\times$. Thus every off-middle pair is $\ell$-adically unimodular on $U_r^+$ and $U_r^-$ separately. On the middle block $(-1)^{D/2 + k - 1} H^{(k)}$, \cite[Lemma~5.3(2)]{PaperD} gives $\{|\det H^{(k)}_+|, |\det H^{(k)}_-|\} = \{\SPPbox(k), \PPbox(k, k, k)/\SPPbox(k)\}$ up to powers of $2$. Consequently, the mod-$2$ parities of $v_\ell(\det B|_{L_\ell^+})$ and $v_\ell(\det B|_{L_\ell^-})$ match the two summands on the right-hand side of \eqref{eq:tau-lower-bound}, forcing $v_\ell(\det B|_{L_\ell^\pm}) \ge 1$ whenever the corresponding parity is odd and proving \eqref{eq:tau-lower-bound}.
+
+Specializing \eqref{eq:tau-lower-bound} to $D = 2, 4, 6$:
+\begin{itemize}
+\item At $D = 2$ ($k = 2$, $\PPbox(2, 2, 2) = 2^2 \cdot 5$, $\SPPbox(2) = 5$), \eqref{eq:tau-lower-bound} gives $v_5(\det B|_{L_{\mathrm{hom}}}) \ge 1$. Conversely, $I_2(p, q) := B(T_0^p T_1^q [\Gamma_{\mathrm{real}}], [\Gamma_{\mathrm{real}}])$ is an even symmetric quadratic polynomial in $(p, q)$ with $I_2(0, 0) = -2$ and second differences matching \eqref{eq:gr-pairing} ($\binom{4}{1} = 4, \binom{4}{2} = 6$), which uniquely fixes $I_2(p, q) = -2 - 2p^2 - 6pq - 2q^2$ with zero free parameters. In the $\Z$-basis $([\Gamma_{\mathrm{real}}], \Delta_0[\Gamma_{\mathrm{real}}], \Delta_1[\Gamma_{\mathrm{real}}], \Delta_1^2[\Gamma_{\mathrm{real}}])$ of $L_{\mathrm{orb}}$, $G_{\mathrm{orb}}^{(2)}$ has determinant $2^4 \cdot 5$, so $v_5(\det B|_{L_{\mathrm{hom}}}) \le 1$ and $|\det(B|_{L_{\mathrm{hom}}})|_{\mathrm{odd}} = 5$.
+\item At $D = 4$ ($k = 3$), $\PPbox(3, 3, 3)_{\mathrm{odd}} = 5 \cdot 7^2$, $\SPPbox(3)_{\mathrm{odd}} = 7$, and $(\PPbox/\SPPbox)_{\mathrm{odd}} = 5 \cdot 7$, so \eqref{eq:tau-lower-bound} gives $v_5 \ge 1$ and $v_7 \ge 1 + 1 = 2$, proving $5 \cdot 7^2 \mid \det(B|_L)$ for every $\tau_*$-stable integral lattice $L$.
+\item At $D = 6$ ($k = 4$), $\PPbox(4, 4, 4)_{\mathrm{odd}} = 3^3 \cdot 7^2 \cdot 11$, $\SPPbox(4) = 2^2 \cdot 3^2 \cdot 7 \cdot 11$, and $(\PPbox/\SPPbox)_{\mathrm{odd}} = 3 \cdot 7$, so \eqref{eq:tau-lower-bound} gives $v_{11} \ge 1$, $v_7 \ge 2$, and $v_3 \ge 1$. On $L_{\mathrm{wt}, 3}^-$ ($\tau_* = -1$), the symmetric block $H^{(4)}_+ = 12 \begin{pmatrix} 13 & 14 \\ 14 & 21 \end{pmatrix}$ in $\{e_0 + e_3, e_1 + e_2\}$ has $3$-adic SNF $(1, 1)$ and admits an index-$3$ $\langle T_0, T_1, s_0, \tau_* \rangle$-stable integral overlattice of $3$-adic discriminant $3^1$ (verified in Section~\ref{sec:comp}).
+\end{itemize}
+This completes the proof of Theorem~\ref{thm:weight-lattice}.
+\end{proof}
+
+\begin{remark}[Closed-form global pairing $I_D(p, q)$ and tensor-minimum SNF of $G_{\mathrm{orb}}^{(k)}$]\label{rem:gorb-snf}
+Beyond $D = 2$, the global Gram matrix $G_{\mathrm{orb}}^{(k)}$ of $L_{\mathrm{orb}}$ is governed by $I_D(p, q) := B(T_0^p T_1^q [\Gamma_{\mathrm{real}}], [\Gamma_{\mathrm{real}}])$. Imposing unipotence $(T_\infty - I)^{D + 1} = 0$ of the loop at infinity $T_\infty = s_{2k - 1}\cdots s_0 T_1^{-1}$ ($s_j := T_0^j s_0 T_0^{-j}$) uniquely selects the binomial convolution formula
+\begin{equation}\label{eq:id-closed}
+I_D(p, q) \;=\; (-1)^{D/2} \sum_{j = 0}^{2k} (-1)^{2k - j} \binom{2k}{j} \binom{p + j - 1}{2k - 1} \binom{q + j - 1}{2k - 1},
+\end{equation}
+verified in Section~\ref{sec:comp} to yield the exact nearby-cycles Jordan partition $(D + 1, D - 1, \dots, 1)$ of $T_\infty$ at $k = 2, 3, 4$. Under \eqref{eq:id-closed}, the $k^2 \times k^2$ Gram matrix $G_{\mathrm{orb}}^{(k)}$ obeys the \emph{tensor-minimum Smith Normal Form law}
+\begin{equation}\label{eq:tensor-min-snf}
+\SNF\big(G_{\mathrm{orb}}^{(k)}\big)_\ell \;=\; \Big\{\min\big(e_i(H^{(k)}, \ell),\, e_j(H^{(k)}, \ell)\big) : 0 \le i, j \le k - 1\Big\}
+\end{equation}
+at every prime $\ell \ge 2$ for all $2 \le k \le 13$, with $[L_{\mathrm{wt}} : L_{\mathrm{orb}}] = \prod_{\ell, s \ge 1} \ell^{\binom{\tau_{\ell^s}(k)}{2}}$ (in particular $|\det G_{\mathrm{orb}}^{(3)}| = 2^4 \cdot 5 \cdot 7^4$, bounding $|\det(B|_{L_{\mathrm{hom}}})|_{\mathrm{odd}} \in \{5 \cdot 7^2, 5 \cdot 7^4\}$ at $D = 4$). This mirrors the empirical fact that for $0 \le r \le k - 2$, the $(r + 1) \times (2k - 1 - r)$ rectangular Hankel matrix $\widetilde{H}^{(k)}_r = \big(\binom{2k}{b_1 + b_2 + 1}\big)$ pairing $\Gr_F^r(L_{\mathrm{orb}})$ with $\Gr_F^{D - r}(L_{\mathrm{orb}})$ has Smith Normal Form $(e_0, \dots, e_r)$ truncated from $\SNF(H^{(k)})$.
+\end{remark}
+
+\section{Universal \texorpdfstring{$\ell$}{ell}-adic Newton Polygon Bounds and Prime-Power Congruences}\label{sec:newton}
+
+To pass from the discriminant group $D_\ell(L_{\mathrm{wt}}) = L_{\mathrm{wt}, \ell}^\vee / L_{\mathrm{wt}, \ell}$ to prime-power Frobenius congruences, we establish a general index lemma valid over any discrete valuation ring.
+
+\begin{lemma}[DVR Lattice Index Lemma]\label{lem:dvr-index}
+Let $\cO$ be a discrete valuation ring with uniformizer $\pi$ and normalized valuation $v_\pi$, let $L \subseteq M$ be free $\cO$-modules of equal finite rank $R$ such that $M / L$ has finite $\cO$-length, and let $\phi : M \to M$ be an $\cO$-linear endomorphism satisfying $\phi(L) \subseteq L$ and $\det(\phi) \ne 0$. Then
+\begin{equation}\label{eq:dvr-bound}
+v_\pi\big(\det(\phi)\big) \;\ge\; \len_{\cO}\!\big(\ker(\overline{\phi} : M/L \to M/L)\big).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Define the intermediate $\cO$-submodule $K := \{x \in M : \phi(x) \in L\}$. Since $\phi(L) \subseteq L \subseteq M$, we have $L \subseteq K \subseteq M$, and by definition $K / L = \ker(\overline{\phi} : M/L \to M/L)$. Because $\cO$ is a principal ideal domain and $M$ is free of rank $R$, $K$ is also free of rank $R$. Let $\iota : L \hookrightarrow K$ be the inclusion and let $\phi|_K : K \to L$ be the restriction of $\phi$, whose image lies in $L$ by definition of $K$. Composing gives $\phi|_L = (\phi|_K) \circ \iota : L \to L$. Fixing $\cO$-bases of $L$ and $K$, multiplicativity of determinants yields
+\[
+v_\pi\big(\det(\phi)\big) = v_\pi\big(\det(\phi|_L)\big) = v_\pi\big(\det(\iota)\big) + v_\pi\big(\det(\phi|_K)\big)
+= \len_{\cO}(K / L) + \len_{\cO}\big(L / \phi(K)\big).
+\]
+Since $\len_{\cO}(L / \phi(K)) \ge 0$, we obtain $v_\pi(\det(\phi)) \ge \len_{\cO}(K / L)$, which is \eqref{eq:dvr-bound}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:newton-congruence}]
+Let $\cO := W(\Flbar)$ be the ring of Witt vectors over an algebraic closure $\Flbar$ of $\Fl$, with uniformizer $\ell$ and normalized valuation $v_\ell(\ell) = 1$. Fix $a \in V_0(\F_p)$ ($p \nmid 2k\ell$ odd). By Theorem~\ref{thm:weight-lattice}(2), $h_a = p^{-D/2}\Fr_a \in \Ogrp(\cF_{0, \ell}, B_\ell)$ is an isometry of $L_{\mathrm{wt}, \ell}$, hence preserves both $L := L_{\mathrm{wt}, \ell} \otimes_{\Zl} \cO$ and $M := L_{\mathrm{wt}, \ell}^\vee \otimes_{\Zl} \cO$, with quotient $M / L = D_\ell(L_{\mathrm{wt}}) \otimes_{\Zl} \cO$.
+
+\textbf{Proof of (1) (Split $g(T) = T(T - 1)$).}
+Because $[\Gamma_{\mathrm{real}}] \in H_D(X_A, \Z)^{\sgn}$ has positive real period $\int_{\Gamma_{\mathrm{real}}} \Omega_A \in \R_{>0}$ (weight $0$ at the corner tangential basepoint $\vec{v}$ at $(0, 0)$) and $\Fr_{\vec{v}} N_j \Fr_{\vec{v}}^{-1} = p N_j$ on homology, $\Fr_{\vec{v}}$ acts on $\Gr_F^r(L_{\mathrm{wt}, \ell})$ by $+p^r$ for $0 \le r \le D$ (matching $\int_{T^D} \Omega_A = -(2\pi i)^D$ of weight $2D$ on $\Gr_F^D$). On the middle piece $\Gr_F^{k - 1}(L_{\mathrm{wt}, \ell})$ ($r = k - 1 = D/2$), $h_{\vec{v}} = p^{-D/2}\Fr_{\vec{v}}$ therefore acts identically as $+1$. Since $\pi_1^{\mathrm{geom}}(V_0)$ acts as $+1$ on $D_\ell(L_{\mathrm{wt}})$ by Theorem~\ref{thm:weight-lattice}(2), $h_a$ acts identically as $+1$ on $D_\ell(L_{\mathrm{wt}}) \cong \bigoplus_{i = 0}^{k - 1} \Z/\ell^{e_i}\Z$ for every $a \in V_0(\F_p)$.
+
+Fix any integer $m \ge 1$. For every unit $z \in \cO^\times$ outside the at most $k^2$ roots of $\det((1 + \ell^m z)I - h_a) = 0$, the endomorphism $\phi_{m, z} := (1 + \ell^m z)I - h_a$ induces multiplication by $\ell^m z$ on $M / L \cong \bigoplus_{i = 0}^{k - 1} \cO / \ell^{e_i}\cO$, whose kernel on $\cO / \ell^{e_i}\cO$ is $\ell^{\max(0, e_i - m)}\cO / \ell^{e_i}\cO$ of $\cO$-length $\min(e_i, m)$. Lemma~\ref{lem:dvr-index} therefore gives
+\begin{equation}\label{eq:poly-val-bound}
+v_\ell\!\left(\sum_{r = 0}^{k^2} a_r\,\ell^{m r} z^r\right) = v_\ell\big(\det((1 + \ell^m z)I - h_a)\big) \;\ge\; \sum_{i = 0}^{k - 1} \min(e_i, m).
+\end{equation}
+Put $N_m := \sum_{i = 0}^{k - 1} \min(e_i, m)$ and $v_{\min} := \min_{0 \le r \le k^2} (v_\ell(a_r) + m r)$. If $v_{\min} < N_m$, scaling $f_m(z) := \sum_{r = 0}^{k^2} (a_r \ell^{m r}) z^r$ by $\ell^{-v_{\min}}$ yields a polynomial in $\cO[z]$ with nonzero mod-$\ell$ reduction in $\Flbar[z]$. Because $\Flbar$ is infinite, choosing $\overline{z}_0 \in \Flbar^\times$ outside the roots of that reduction and lifting to $z_0 \in \cO^\times$ with $f_m(z_0) \ne 0$ gives $v_\ell(f_m(z_0)) = v_{\min} < N_m$, contradicting \eqref{eq:poly-val-bound}. Thus $v_\ell(a_r) + m r \ge \sum_{i = 0}^{k - 1} \min(e_i, m)$ for all $0 \le r \le k^2$ and $m \ge 1$.
+
+For any $0 \le r \le k - 1$, if $e_{k - 1 - r} = 0$, the bound $\sum_{i = 0}^{k - 1 - r} e_i = 0$ holds because $h_a(L_{\mathrm{wt}, \ell}) = L_{\mathrm{wt}, \ell}$ implies $a_r \in \Zl$. If $m_* := e_{k - 1 - r} \ge 1$, setting $m = m_*$ gives
+\[
+v_\ell(a_r) \;\ge\; \sum_{i = 0}^{k - 1} \min(e_i, m_*) - r m_* \;=\; \sum_{i = 0}^{k - 1 - r} e_i + r m_* - r m_* \;=\; \sum_{i = 0}^{k - 1 - r} e_i,
+\]
+proving \eqref{eq:split-newton}. Consequences (a), (b), and (c) follow immediately from $Q_a(+1/p^{D/2}) = (-1)^{k^2} a_0$ and the definitions of $m_1$ and $m_2$.
+
+\textbf{Proof of (2) (Non-split $g(T) = T^2 - d$).}
+For non-split $g$, arithmetic Frobenius acts on $D_\ell(L_{\mathrm{wt}})$ as $\tau_* \circ h_{\vec{v}} = \tau_* = -J_k$. Since $\ell$ is odd, $D_\ell(L_{\mathrm{wt}})$ splits directly as $\coker(H^{(k)}_-)_\ell \oplus \coker(H^{(k)}_+)_\ell$, on which $h_a^{\mathrm{ns}}$ acts as $+1$ and $-1$, respectively. Applying Lemma~\ref{lem:dvr-index} to $(1 + \ell^m z)I - h_a^{\mathrm{ns}}$ (where multiplication by $2 + \ell^m z \in \cO^\times$ is an isomorphism on the $(-1)$-summand) and to $(-1 + \ell^m z)I - h_a^{\mathrm{ns}}$ yields \eqref{eq:nonsplit-newton}.
+\end{proof}
+
+\begin{example}[Sharpness at $D = 4, 6$ and mod-$\ell^2$ onset at $D = 22, 24$]\label{ex:newton-profiles}
+\leavevmode
+\begin{enumerate}
+\item At $D = 4$ ($k = 3$), $\SNF(H^{(3)})_7 = (0, 1, 1)$ and $\SNF(H^{(3)})_5 = (0, 0, 1)$. Theorem~\ref{thm:newton-congruence}(1) gives $(v_7(a_0), v_7(a_1)) \ge (2, 1)$ and $v_5(a_0) \ge 1$ for all split classes $a \in V_0(\F_p)$ ($p \nmid 6$), achieved sharply as $(v_7(a_0), v_7(a_1), v_7(a_2)) = (2, 1, 0)$ and $(v_5(a_0), v_5(a_1)) = (1, 0)$ over $\F_{11}$ (Section~\ref{sec:comp}). For non-split $g$, $H^{(3)}_- = [-28]$ ($v_7 = 1$) and $H^{(3)}_+ = \begin{pmatrix} 52 & 30 \\ 30 & 20 \end{pmatrix}$ ($\det = 140$, $v_5 = v_7 = 1$), so Theorem~\ref{thm:newton-congruence}(2) forces $7 \mid a_0$ and $35 \mid b_0$, achieved sharply over $\F_3$ for $g(T) = T^2 + 1$.
+\item At $D = 6$ ($k = 4$), $\SNF(H^{(4)})_3 = (0, 1, 1, 1)$, $\SNF(H^{(4)})_7 = (0, 0, 1, 1)$, and $\SNF(H^{(4)})_{11} = (0, 0, 0, 1)$. Theorem~\ref{thm:newton-congruence}(1) forces $(v_3(a_0), v_3(a_1), v_3(a_2)) \ge (3, 2, 1)$, $(v_7(a_0), v_7(a_1)) \ge (2, 1)$, and $v_{11}(a_0) \ge 1$, explaining the full odd factor $3^3 \cdot 7^2 \cdot 11 = \PPbox(4, 4, 4)_{\mathrm{odd}}$ observed in $7^{10} Q_a(+1/343) = 2^{16} \cdot 3^3 \cdot 7^2 \cdot 11$ across all four nonzero $\det = +1$ split classes at $p = 7$ in \cite[Question~8.1]{PaperD}.
+\item At $D = 22$ ($k = 12, \ell = 5$, $\SNF = (0, 1^{10}, 2)$), Theorem~\ref{thm:newton-congruence}(1) gives $(v_5(a_0), \dots, v_5(a_{11})) \ge (12, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0)$, forcing $5^{12} \mid a_0$ and $5 \mid a_1, \dots, a_{10}$. At $D = 24$ ($k = 13, \ell = 3$, $\SNF = (0, 1^9, 2^3)$ in Table~\ref{tab:hankel-snf}), $(v_3(a_0), \dots, v_3(a_{12})) \ge (15, 13, 11, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0)$, forcing $9 \mid a_0, a_1, a_2$ alongside $3^{15} \mid a_0$.
+\end{enumerate}
+\end{example}
+
+\section{Uniserial Mod-\texorpdfstring{$7$}{7} Extensions and Cohomological Uniqueness at \texorpdfstring{$D = 4$}{D = 4}}\label{sec:mod7}
+
+Throughout this section we specialize to $D = 4$ ($k = 3, n = 6, R = 9$), $\ell = 7$, and any odd prime $p \nmid 42$. By Theorem~\ref{thm:weight-lattice}, $L_{\mathrm{wt}, 7}$ is a maximal $\pi_1^{\mathrm{arith}}(V_{0, \F_p})$-stable integral $\Z_7$-lattice with $\SNF(B|_{L_{\mathrm{wt}, 7}}) = (1^7, 7^2)$, yielding the exact sequence \eqref{eq:u1-u2-seq}:
+\[
+0 \longrightarrow U_1 \longrightarrow L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7} \longrightarrow U_2 \longrightarrow 0,
+\]
+where $U_1 = 7 L_{\mathrm{wt}, 7}^\vee / 7 L_{\mathrm{wt}, 7}$ ($\dim_{\F_7} U_1 = 2$) and $(U_2, B_2) = (L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}^\vee, B \bmod 7)$ ($\dim_{\F_7} U_2 = 7$, $B_2$ strictly nondegenerate).
+
+\subsection{Non-splitting and uniseriality of \texorpdfstring{$(U_2, B_2)$}{(U\_2, B\_2)} and \texorpdfstring{$L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$}{L\_wt,7 / 7 L\_wt,7}}
+
+By \cite[Theorem~1.6(1)]{PaperD}, $(L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7})^{\mathrm{ss}} \cong W_5(1) \oplus T_7$, where $T_7 = (\F_7(-1)\otimes \chi_g) \oplus \F_7(-2) \oplus (\F_7(-2)\otimes \chi_g) \oplus (\F_7(-3)\otimes \chi_g)$. Under multiplication by $7$, $U_1 \cong D_7(L_{\mathrm{wt}})$, on which $\pi_1^{\mathrm{geom}}(V_0)$ acts trivially, split $\Fr_p$ acts by $p^2$, and $\tau_*$ acts via $-J_3$ with eigenvalues $\{+1, -1\}$. Hence
+\[
+U_1 \;\cong\; \F_7(-2) \oplus \big(\F_7(-2) \otimes \chi_g\big), \qquad
+U_2^{\mathrm{ss}} \;\cong\; W_5(1) \oplus \big(\F_7(-1) \otimes \chi_g\big) \oplus \big(\F_7(-3) \otimes \chi_g\big).
+\]
+
+\begin{lemma}[Strict uniseriality of $(U_2, B_2)$ and $4$-layer linking]\label{lem:uniserial}
+As an $\F_7[\pi_1^{\mathrm{geom}}(V_0)]$-module, $\dim_{\F_7} U_2^{\pi_1^{\mathrm{geom}}(V_0)} = 1$ and $W_5(1)$ does not embed into $U_2$. Consequently, $(U_2, B_2)$ is strictly uniserial of length $3$ with composition series \eqref{eq:uniserial-flag}, and $\Delta_0, \Delta_1$ map any lift of $L_{\mathrm{soc}}$ in $L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$ surjectively onto $U_1$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:lwt-structure}, the off-middle pairings $B_0 : \Gr_F^0 \times \Gr_F^4 \to \Z_7$ and $B_1 : \Gr_F^1 \times \Gr_F^3 \to \Z_7$ are unimodular, while on $\Gr_F^2(L_{\mathrm{wt}, 7})$ (in the $\Z_7$-basis $\overline{w}_{2, 0}, \overline{w}_{1, 1}, \overline{w}_{0, 2}$) the pairing matrix is
+\[
+H^{(3)} = \begin{pmatrix} 6 & 15 & 20 \\ 15 & 20 & 15 \\ 20 & 15 & 6 \end{pmatrix} \equiv \begin{pmatrix} -1 \\ 1 \\ -1 \end{pmatrix} \begin{pmatrix} -1 & 1 & -1 \end{pmatrix} \pmod 7,
+\]
+whose $2$-dimensional mod-$7$ kernel is spanned by $(1, 1, 0)^T$ and $(0, 1, 1)^T$. Thus $U_1 = 7 L_{\mathrm{wt}, 7}^\vee / 7 L_{\mathrm{wt}, 7}$ projects isomorphically onto $\ker_{\F_7}(H^{(3)}) \subset \Gr_F^2(L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7})$, and $U_2 = L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}^\vee$ inherits an induced $5$-step $\Delta$-filtration $F^0 U_2 \supset \dots \supset F^4 U_2 \supset 0$ with graded dimensions $(1, 2, 1, 2, 1)$ on which $B_2$ pairs $\Gr_F^r U_2$ nondegenerately with $\Gr_F^{4 - r} U_2$ ($r = 0, 1, 2$).
+
+Let us bound the geometric fixed space $U_2^{\pi_1^{\mathrm{geom}}(V_0)} \subseteq \ker(\Delta_0) \cap \ker(\Delta_1) \cap \ker(s_0 - I)$ layer by layer:
+\begin{itemize}
+\item On $F^4 U_2$ ($\dim 1$, dual to $[\Gamma_{\mathrm{real}}] \in \Gr_F^0 U_2$), every nonzero $x \in F^4 U_2$ has $B_2(x, [\Gamma_{\mathrm{real}}]) \ne 0$, so $(s_0 - I)x = -B_2(x, [\Gamma_{\mathrm{real}}])[\Gamma_{\mathrm{real}}] \notin F^1 U_2$ is nonzero in $U_2$. Thus $U_2^{\pi_1^{\mathrm{geom}}} \cap F^4 U_2 = \{0\}$.
+\item For $x \in F^3 U_2$ and $j \in \{0, 1\}$, $B_2(\Delta_j x, [\Gamma_{\mathrm{real}}]) = B_2(x, (T_j^{-1} - I)[\Gamma_{\mathrm{real}}]) = -B_2(x, \Delta_j[\Gamma_{\mathrm{real}}])$ since $B_2(F^3, F^2) = 0$. Because $\{\overline{w}_{1, 0}, \overline{w}_{0, 1}\}$ spans $\Gr_F^1 U_2$ and $B_2 : \Gr_F^3 U_2 \times \Gr_F^1 U_2 \to \F_7$ is nondegenerate, $\Delta_0 x = \Delta_1 x = 0$ forces $x \in F^4 U_2$, giving $U_2^{\pi_1^{\mathrm{geom}}} \cap F^3 U_2 = \{0\}$.
+\item On $\Gr_F^2 U_2$ ($\dim 1$, represented by $\overline{w}_{2, 0}$), $\Delta_0 \overline{w}_{2, 0} = \overline{w}_{3, 0} \ne 0$ in $\Gr_F^3 U_2$ since $B_2(\overline{w}_{3, 0}, \overline{w}_{1, 0}) = -\binom{6}{1} \equiv 1 \pmod 7$, so $U_2^{\pi_1^{\mathrm{geom}}} \cap F^2 U_2 = \{0\}$.
+\item On $\Gr_F^1 U_2$ ($\dim 2$, basis $\overline{w}_{1, 0}, \overline{w}_{0, 1}$), the functional $(-1, 1, -1)$ on $\Gr_F^2$ sends $\Delta_0(c_0 \overline{w}_{1, 0} + c_1 \overline{w}_{0, 1})$ to $c_1 - c_0$, so $\ker(\Delta_0) \cap F^1 U_2$ projects onto the $1$-dimensional line $\F_7 \cdot (\overline{w}_{1, 0} + \overline{w}_{0, 1}) \subset \Gr_F^1 U_2$.
+\item On $\Gr_F^0 U_2$ ($\dim 1$, spanned by $[\Gamma_{\mathrm{real}}]$), $\Delta_0[\Gamma_{\mathrm{real}}] = \overline{w}_{1, 0} \ne 0$ in $\Gr_F^1 U_2$.
+\end{itemize}
+Consequently, $\dim_{\F_7} U_2^{\pi_1^{\mathrm{geom}}(V_0)} \le 1$.
+
+Next, suppose $W \subseteq U_2$ were a $\pi_1^{\mathrm{geom}}(V_0)$-submodule isomorphic to $W_5(1)$. Since $W$ is irreducible of dimension $5$ and $\dim(W \cap W^\perp) \le \lfloor 7/2 \rfloor = 3$ by nondegeneracy of $B_2$, we have $W \cap W^\perp = \{0\}$, yielding an orthogonal splitting $U_2 = W \perp W^\perp$ with $\dim W^\perp = 2$ nondegenerate and $(W^\perp)^{\mathrm{ss}} \cong \F_7^{\oplus 2}$ geometrically. Because $\rank(s_0 - I \mid U_2) \le 1 = \rank(s_0 - I \mid W)$, every wall reflection acts trivially on $W^\perp$, so $W^\perp$ extends to a tame unipotent orthogonal representation of $\pi_1^{\mathrm{geom, tame}}(\Gm^2)$ generated by the unipotent isometries $T_0, T_1 \in \SOgrp(W^\perp, B_2)$. In odd characteristic, $\SOgrp_2(\F_7)$ contains no nontrivial unipotent elements (any unipotent isometry of a $2$-dimensional nondegenerate symmetric form over $\F_7$ equals $I_2$). Hence $\pi_1^{\mathrm{geom}}(V_0)$ would act trivially on all of $W^\perp$, giving $\dim_{\F_7} U_2^{\pi_1^{\mathrm{geom}}(V_0)} \ge 2$, a contradiction.
+
+Thus $W_5(1) \not\subseteq U_2$. Since $U_2$ has a minimal nonzero $\pi_1^{\mathrm{geom}}(V_0)$-submodule, it must be $1$-dimensional, forcing $\dim_{\F_7} U_2^{\pi_1^{\mathrm{geom}}(V_0)} = 1$. Let $L_{\mathrm{soc}} := U_2^{\pi_1^{\mathrm{geom}}(V_0)}$ be this unique geometric socle. Its nonzero projection to $\Gr_F^1 U_2$ is spanned by $\overline{w}_{1, 0} + \overline{w}_{0, 1}$ (on which split $\Fr_{\vec{v}}$ acts by $p^1$ and $\tau_*$ acts by $-1$), giving $L_{\mathrm{soc}} \cong \F_7(-1) \otimes \chi_g$. Moreover, $L_{\mathrm{soc}}$ is isotropic ($L_{\mathrm{soc}} \subset L_{\mathrm{soc}}^\perp$), for otherwise $U_2 = L_{\mathrm{soc}} \perp L_{\mathrm{soc}}^\perp$ would leave a $6$-dimensional complement whose own minimal submodule would either embed $W_5(1)$ or create a second fixed line. Hence $0 \subsetneq L_{\mathrm{soc}} \subsetneq L_{\mathrm{soc}}^\perp \subsetneq U_2$ is $\pi_1^{\mathrm{arith}}$-stable with $L_{\mathrm{soc}}^\perp / L_{\mathrm{soc}} \cong W_5(1)$ irreducible and $U_2 / L_{\mathrm{soc}}^\perp \cong L_{\mathrm{soc}}^\vee(-4) \cong \F_7(-3) \otimes \chi_g$. Any proper nonzero submodule $M \subsetneq U_2$ contains $L_{\mathrm{soc}}$, and if $M \not\subseteq L_{\mathrm{soc}}^\perp$, then $(M \cap L_{\mathrm{soc}}^\perp)/L_{\mathrm{soc}} = \{0\}$ would make $M^\perp$ a $5$-dimensional submodule isomorphic to $W_5(1)$, impossible. Thus \eqref{eq:uniserial-flag} is the unique composition series of $U_2$.
+
+Finally, for any lift $\widetilde{v} \in L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$ of a generator of $L_{\mathrm{soc}}$, its $\Gr_F^1$-component is a nonzero multiple of $\overline{w}_{1, 0} + \overline{w}_{0, 1}$, so $\Delta_0 \widetilde{v}, \Delta_1 \widetilde{v} \in U_1$ project in $\Gr_F^2(L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7})$ to scalar multiples of $\overline{w}_{2, 0} + \overline{w}_{1, 1}$ and $\overline{w}_{1, 1} + \overline{w}_{0, 2}$, spanning all $2$ dimensions of $\ker_{\F_7}(H^{(3)}) \cong U_1$.
+\end{proof}
+
+\subsection{Affine orthogonal monodromy and \texorpdfstring{$1$}{1}-cocycle uniqueness}
+
+\begin{proof}[Proof of Theorem~\ref{thm:mod7-ext}]
+Part (1) is Lemma~\ref{lem:uniserial}.
+
+\textbf{Proof of (2).} Choose an adapted $\F_7$-basis $(e_{\mathrm{soc}}, u_1, \dots, u_5, e_{\mathrm{top}})$ of $U_2$ such that $e_{\mathrm{soc}}$ spans $L_{\mathrm{soc}}$, $(e_{\mathrm{soc}}, u_1, \dots, u_5)$ spans $L_{\mathrm{soc}}^\perp$, $B_2(e_{\mathrm{soc}}, e_{\mathrm{top}}) = 1$, $B_2(e_{\mathrm{top}}, e_{\mathrm{top}}) = 0$, and $B_2(u_i, e_{\mathrm{top}}) = 0$ ($1 \le i \le 5$). Let $G_5 \in \GL_5(\F_7)$ be the Gram matrix of $B_2$ on $W_5 := \spn(u_1, \dots, u_5)$. Every element of $\Stab_{\Ogrp(U_2, B_2)}(L_{\mathrm{soc}})$ acting by $\alpha \in \F_7^\times$ on $L_{\mathrm{soc}}$ has the block matrix form
+\begin{equation}\label{eq:parabolic-form}
+g(\alpha, A, k) \;=\; \begin{pmatrix}
+\alpha & -\alpha k^T G_5 A & -\frac{1}{2}\alpha\, k^T G_5 k \\
+0 & A & k \\
+0 & 0 & \alpha^{-1}
+\end{pmatrix} \qquad \big(\alpha \in \F_7^\times,\ A \in \Ogrp(W_5, G_5),\ k \in \F_7^5\big),
+\end{equation}
+with multiplication $g(\alpha_1, A_1, k_1)\,g(\alpha_2, A_2, k_2) = g(\alpha_1 \alpha_2,\, A_1 A_2,\, A_1 k_2 + \alpha_2^{-1} k_1)$. Because $\pi_1^{\mathrm{geom}}(V_0)$ acts as $+1$ on $L_{\mathrm{soc}}$, every $g \in G_7$ has $\alpha = 1$, giving an exact sequence
+\[
+1 \longrightarrow K_7 \longrightarrow G_7 \xrightarrow{\;\pi\;} \overline{G}_7 \longrightarrow 1,
+\]
+where $\overline{G}_7 \subseteq \Ogrp(W_5, G_5)$ is the geometric monodromy on $W_5$ and $K_7 = G_7 \cap U_{\mathrm{parab}}$ is an $\F_7[\overline{G}_7]$-submodule of the abelian unipotent radical $U_{\mathrm{parab}} := \{g(1, I_5, k) : k \in \F_7^5\} \cong (W_5, +)$.
+
+By \cite[Lemma~7.4(2)]{PaperD} ($p \nmid 42$), $\overline{G}_7 \cong S_7$ acts irreducibly on $W_5$. On the $7$ roots of the Fermat septic $a_0(1 - c)^7 - a_1(a_0 - c^7) = 0$, $T_0$ and $T_1^{-1}$ induce the same $7$-cycle, so $\pi(T_0 T_1) = I_5$, and since $\pi(s_0)$ is a transposition, $\pi((s_0 T_0 T_1)^2) = \pi(s_0)^2 = I_5$. Evaluating $(s_0 T_0 T_1)^2$ on $U_2 = L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}^\vee$ yields a non-identity unipotent element $g(1, I_5, k_*) \in K_7 \setminus \{I_7\}$ (Section~\ref{sec:comp}, Check~4). Irreducibility of $W_5$ under $S_7$ forces $K_7 = U_{\mathrm{parab}} \cong \F_7^5$. Moreover, the standard $S_7$-permutation module $\F_7^7$ (with dot product $\sum_{i = 1}^7 x_i^2$ and isotropic diagonal line $\F_7\cdot(1, \dots, 1)$) embeds $S_7$ into $\{g(1, A, k) : A \in \overline{G}_7, k \in \F_7^5\}$ as a complement to $U_{\mathrm{parab}}$. Since $G_7$ contains $U_{\mathrm{parab}}$ and projects onto $\overline{G}_7$, it equals the entire ambient group $U_{\mathrm{parab}} \rtimes S_7 \cong \F_7^5 \rtimes S_7$. Finally, on $\F_7^7$ a $7$-cycle satisfies $(T_1 - I)^6 \ne 0$, whereas $(T_1 - I)^5 = 0$ on $U_2$, distinguishing $(U_2, B_2)$ from $\F_7^7$.
+
+\textbf{Proof of (3).} Let $A_0, A_1, A_s \in \Ogrp(W_5, G_5)$ be the images of $\gamma_0, \gamma_1, \sigma_0$ on $W_5$. By \eqref{eq:parabolic-form}, a lift of $\Gamma_{\mathrm{geom}} = \langle \gamma_0, \gamma_1, \sigma_0 \mid [\gamma_0, \gamma_1] = 1, \sigma_0^2 = 1 \rangle$ to $\{g(1, A, k)\} \subset \Ogrp(U_2, B_2)$ is given by $(k_0, k_1, k_s) \in (\F_7^5)^3$, modulo the $5$-dimensional coboundary space $B^1 = \{((A_0 - I_5)v, (A_1 - I_5)v, (A_s - I_5)v) : v \in \F_7^5\}$ (as $W_5^{\Gamma_{\mathrm{geom}}} = \{0\}$):
+\begin{enumerate}
+\item The relation $g(1, A_s, k_s)^2 = I_7$ holds if and only if $(A_s + I_5) k_s = 0$. Because $A_s$ is an orthogonal reflection on $W_5$ with $1$-dimensional $(-1)$-eigenspace $\F_7 \cdot r_s$ ($r_s^T G_5 r_s \ne 0$), any $k_s \in \ker(A_s + I_5)$ has $k_s = c r_s$, for which column $3$ of $g(1, A_s, k_s) - I_7$ is $-\frac{1}{2} c$ times the column along $r_s$, so $\rank(g(1, A_s, k_s) - I_7) = 1$ holds automatically and leaves $1$ degree of freedom for $k_s$.
+\item The relation $[g(1, A_0, k_0), g(1, A_1, k_1)] = I_7$ holds if and only if $(A_0 - I_5) k_1 = (A_1 - I_5) k_0$. Since $A_0 = A_1^{-1}$ on $W_5$ is a single size-$5$ Jordan block, $\rank(A_1 - I_5) = 4$ and $\Imop(A_0 - I_5) = \Imop(A_1 - I_5)$, so $(k_0, k_1) \mapsto (A_0 - I_5) k_1 - (A_1 - I_5) k_0$ has rank $4$ on $\F_7^{10}$, cutting out a $6$-dimensional space of pairs $(k_0, k_1)$.
+\end{enumerate}
+Thus $\dim_{\F_7} Z^1_{\mathrm{wall}} = 1 + 6 = 7$ and $\dim_{\F_7} H^1_{\mathrm{wall}} = 7 - 5 = 2$, spanned by $\F_7^7$ and $(U_2, B_2)$.
+
+Now impose $(g(1, A_j, k_j) - I_7)^5 = 0$ ($j = 0, 1$). Set $B := A_j - I_5$ (so $B^5 = 0$ and $A_j^T G_5 B^4 = G_5 A_j^{-1} B^4 = G_5 B^4$) and $u^T := -k_j^T G_5 A_j$. The $(2, 3)$, $(1, 2)$, and $(1, 3)$ blocks of $(g(1, A_j, k_j) - I_7)^5$ are $B^4 k_j$, $u^T B^4 = -(B^4 k_j)^T G_5$, and $u^T B^3 k_j = -k_j^T G_5 A_j B^3 k_j$. Note that when $B^4 k_j = 0$, $k_j$ lies in $\ker(B^4) = \Imop(B)$ (as $B$ is a single $5 \times 5$ Jordan block), so $k_j = B w$ and $u^T B^3 k_j = -w^T B^T G_5 A_j B^4 w = 0$. Hence $(g(1, A_j, k_j) - I_7)^5 = 0$ if and only if $(A_j - I_5)^4 k_j = 0$. From $A_0 = A_1^{-1}$ and $(A_0 - I_5) k_1 = (A_1 - I_5) k_0$, multiplying by $(A_1 - I_5)^3$ gives $-A_1^{-1}(A_1 - I_5)^4 k_1 = (A_1 - I_5)^4 k_0$, so the two conditions $(A_0 - I_5)^4 k_0 = 0$ and $(A_1 - I_5)^4 k_1 = 0$ reduce on $Z^1_{\mathrm{wall}}$ to the single linear functional $(A_1 - I_5)^4 k_1 = 0$. This functional vanishes on $B^1$ (since $(A_1 - I_5)^5 = 0$) and is nonzero on the $S_7$-permutation class (where $T_1$ has Jordan size $7$), cutting $\dim_{\F_7} H^1_{\mathrm{wall}} = 2$ down to $\dim_{\F_7} H^1_{\mathrm{loc}} = 1$.
+\end{proof}
+
+\begin{remark}[Reconciliation with the size-$4$ Frobenius Jordan block at $p = 13$ non-split]\label{rem:p13-jordan}
+Theorem~\ref{thm:mod7-ext}(1) explains the non-semisimplicity discovery of \cite[Corollary~7.2(2)]{PaperD}. Let $p = 13 \equiv -1 \pmod 7$ and $g \in \F_{13}[T]$ be irreducible ($\chi_g(\Fr_{13}) = -1$). On $33$ of the $36$ classes $a \in V_0^{\mathrm{ns}}(\F_{13})$ with $\det(h_a^{\mathrm{ns}}) = -1$, direct computation gives $v_7(\det(I_9 - h_a^{\mathrm{ns}})) = 1$ (attaining the bound $v_7(a_0) \ge 1$ of Theorem~\ref{thm:newton-congruence}(2)), while $(u - 1)^4 \mid \det(u I_9 - \overline{h}_a^{\mathrm{ns}}) \pmod 7$. For any $\Fr_a$-stable $\Z_7$-lattice $L \subset \cF_{0, 7}$, if $I_9 - h_a^{\mathrm{ns}} : L \to L$ has $7$-adic Smith Normal Form $\mathrm{diag}(7^{d_1}, \dots, 7^{d_9})$, then $\sum_{i = 1}^9 d_i = v_7(\det(I_9 - h_a^{\mathrm{ns}})) = 1$, forcing $(d_1, \dots, d_9) = (0^8, 1)$ and $\dim_{\F_7} \ker(I_9 - \overline{h}_a^{\mathrm{ns}} \mid L / 7 L) = 1$. Thus the $4$-dimensional generalized $(+1)$-eigenspace of $\overline{h}_a^{\mathrm{ns}}$ on $L_{\mathrm{wt}, 7} / 7 L_{\mathrm{wt}, 7}$ is a single Jordan block of size $4$, threading one line through each of the four linked layers of Theorem~\ref{thm:mod7-ext}(1):
+\[
+U_2 / L_{\mathrm{soc}}^\perp \;\longrightarrow\; W_5(1)^{(+1)} \;\longrightarrow\; L_{\mathrm{soc}} \;\longrightarrow\; U_1^{\tau_* = +1} \;\longrightarrow\; 0,
+\]
+on each of which $13^{-2}\Fr_{13}$ has eigenvalue $+1 \pmod 7$.
+\end{remark}
+
+\section{Computational Verification and Open Questions}\label{sec:comp}
+
+Every theorem, table entry, and worked example in Sections~\ref{sec:intro}--\ref{sec:mod7} is verified reproducibly by the standalone Python and SymPy script \texttt{verify\_paper\_e.py} accompanying this paper (zero external data files, exiting with status $0$ in under $30$ seconds):
+\begin{itemize}
+\item \textbf{Check 1 (Theorem~\ref{thm:hankel-rank} and Conjecture~\ref{conj:conjugate-snf}):} Verifies the tertile decomposition $v_\ell(\PPbox(k, k, k)) = \sum_{s \ge 1} \tau_{\ell^s}(k)$ and strict scale monotonicity for $1 \le k \le 100$, verifies $v_\ell(D_b) = v_\ell(E_b^{\mathrm{Cr}}(-1)) = 0$ across top-scale quotients $0 \le b < 70$ for $\ell \in \{2, 3, 5, 7, 11, 13\}$, verifies $\rank_{\Fl}(H^{(k)}) = k - \max_{s \ge 1} \tau_{\ell^s}(k)$ and the full $\ell$-adic Smith Normal Form \eqref{eq:conj-snf} across all $650$ prime-power factors of $\PPbox(k, k, k)$ for $1 \le k \le 50$ (including all entries of Table~\ref{tab:hankel-snf}), and verifies the truncated off-middle rectangular Hankel SNFs $(e_0, \dots, e_r)$ for $2 \le k \le 12$.
+\item \textbf{Check 2 (Theorem~\ref{thm:weight-lattice} and Remark~\ref{rem:gorb-snf}):} Verifies the tensor-minimum SNF \eqref{eq:tensor-min-snf} of $G_{\mathrm{orb}}^{(k)}$ across all primes for $2 \le k \le 13$, constructs $L_{\mathrm{wt}}$ explicitly for $k \in \{2, 3, 4, 5\}$ and confirms $|\det(B|_{L_{\mathrm{wt}}})| = \PPbox(k, k, k)$, $\SNF(B|_{L_{\mathrm{wt}}}) = 1^{k^2 - k} \oplus \SNF(H^{(k)})$, $\langle T_0, T_1, s_0, \tau_* \rangle$-integrality, triviality of $\langle T_0, T_1, s_0 \rangle$ on $L_{\mathrm{wt}}^\vee / L_{\mathrm{wt}}$, the exact nearby-cycles Jordan partition $(D + 1, D - 1, \dots, 1)$ of $T_\infty$ for $k \in \{2, 3, 4\}$, and the $\tau_*$-block odd determinants $\SPPbox(k)_{\mathrm{odd}}$ and $(\PPbox(k, k, k)_{\mathrm{odd}}/\SPPbox(k)_{\mathrm{odd}})$ for $2 \le k \le 10$.
+\item \textbf{Check 3 (Theorem~\ref{thm:newton-congruence} and Example~\ref{ex:newton-profiles}):} Computes exact finite-field M\"obius traces and Frobenius characteristic polynomials from scratch via unit-normalized Gauss--Jacobi FFTs and verifies \eqref{eq:split-newton} at $D = 2$ ($p \in \{3, 7\}$ split) and $D = 4$ ($p \in \{5, 11\}$ split, confirming sharpness $(v_7(a_0), v_7(a_1), v_7(a_2)) = (2, 1, 0)$ and $(v_5(a_0), v_5(a_1)) = (1, 0)$ at $p = 11$), verifies \eqref{eq:nonsplit-newton} for non-split $g(T) = T^2 + 1$ over $\F_3$ at $D = 4$ across all $5$ non-wall classes ($7 \mid a_0$ and $35 \mid b_0$), and checks the mod-$\ell^2$ Newton polygon profiles at $D = 22$ ($k = 12, \ell = 5$) and $D = 24$ ($k = 13, \ell = 3$).
+\item \textbf{Check 4 (Theorem~\ref{thm:mod7-ext}):} Reduces $L_{\mathrm{wt}, 7}$ modulo $7$ at $D = 4$, verifies $\dim U_1 = 2$, $\rank(B_2|_{U_2}) = 7$, $\dim U_2^{\pi_1^{\mathrm{geom}}} = 1$, surjectivity of $(\Delta_0, \Delta_1) : \widetilde{L}_{\mathrm{soc}} \to U_1$, the witness $(s_0 T_0 T_1)^2 \in \ker(G_7 \to S_7) \setminus \{I_7\}$ proving $G_7 \cong \F_7^5 \rtimes S_7$, and exact cocycle dimensions $\dim_{\F_7} H^1_{\mathrm{wall}} = 2$ and $\dim_{\F_7} H^1_{\mathrm{loc}} = 1$.
+\end{itemize}
+
+We close with two open questions suggested by our findings.
+
+\begin{question}[Multi-scale minors and the Tensor-Minimum SNF Law]\label{q:conjugate-proof}
+Can the multi-scale Conjugate-Partition Smith Normal Form Law for $H^{(k)}$ (Conjecture~\ref{conj:conjugate-snf}, verified across all $650$ prime-power factors for $1 \le k \le 50$) and the closed-form global pairing \eqref{eq:id-closed} with its tensor-minimum SNF \eqref{eq:tensor-min-snf} on $G_{\mathrm{orb}}^{(k)}$ be proved for arbitrary $k$ via $p$-adic orthogonal polynomials or hypergeometric contiguous relations lifting the single-scale Cramer--Toeplitz Pad\'e polynomials of Lemma~\ref{lem:cramer-pade}?
+\end{question}
+
+\begin{question}[Uniseriality and affine orthogonal monodromy across the prime-power Fermat family]\label{q:general-fermat-ext}
+For every odd prime power $q_0 = \ell^r \ge 5$ at $2k = q_0 - 1$ ($D = q_0 - 3$, where \cite[Theorem~1.6(1)]{PaperD} gives $\cF_{0, \Flbar}^{\mathrm{ss}} \cong W_{q_0 - 2}(1) \oplus T_{q_0}$) and every $q_0 \ge 5$ at $2k = q_0 + 1$ ($D = q_0 - 1$, $\cF_{0, \Flbar}^{\mathrm{ss}} \cong W_{2q_0 - 2} \oplus U_{q_0}$), Theorem~\ref{thm:hankel-rank}(2) gives $\corank_{\Fl}(H^{(k)}) = \tau_{q_0}(k) = k - 1$ (for $2k = q_0 - 1$) and $k - 2$ (for $2k = q_0 + 1$), leaving $\dim_{\Fl}(\Gr_F^{k - 1} U_2) = 1$ or $2$. Does $(U_2, B_2) = (L_{\mathrm{wt}, \ell} / \ell L_{\mathrm{wt}, \ell}^\vee, B_2)$ remain uniserial with affine orthogonal geometric monodromy $\Fl^{q_0 - 2} \rtimes S_{q_0}$ (respectively $\Fl^{2q_0 - 2} \rtimes S_{2q_0}$) and $\dim_{\Fl} H^1_{\mathrm{loc}} = 1$ for every odd prime power $q_0 \ge 5$?
+\end{question}
+
+\begin{thebibliography}{99}
+
+\bibitem{PaperD}
+[Author Name],
+\emph{Hodge numbers, plane-partition spinor norms, and Fermat congruences for the polynomial M\"obius sheaf},
+companion preprint, 2026.
+
+\bibitem{SGA1}
+A.~Grothendieck,
+\emph{Rev\^etements \'etales et groupe fondamental (SGA 1)},
+Lecture Notes in Mathematics \textbf{224}, Springer, Berlin, 1971.
+
+\bibitem{HO89}
+A.~J.~Hahn and O.~T.~O'Meara,
+\emph{The Classical Groups and $K$-Theory},
+Grundlehren der mathematischen Wissenschaften \textbf{291}, Springer, Berlin, 1989.
+
+\bibitem{Mac1897}
+P.~A.~MacMahon,
+\emph{Memoir on the theory of the partition of numbers. Part I},
+Philos. Trans. R. Soc. Lond. Ser. A \textbf{187} (1897), 619--673.
+
+\bibitem{Mac1916}
+P.~A.~MacMahon,
+\emph{Combinatory Analysis}, Vol.~2,
+Cambridge University Press, Cambridge, 1916.
+
+\bibitem{Saw24}
+W.~Sawin,
+\emph{Square-root cancellation for sums of factorization functions over short intervals in function fields},
+Acta Math. \textbf{233} (2024), no.~1, 1--84.
+
+\bibitem{SS22}
+W.~Sawin and M.~Shusterman,
+\emph{On the Chowla and twin primes conjectures over $\mathbb{F}_q[T]$},
+Ann. of Math. (2) \textbf{196} (2022), no.~2, 457--506.
+
+\bibitem{Zas62}
+H.~Zassenhaus,
+\emph{On the spinor norm},
+Arch. Math. \textbf{13} (1962), 434--451.
+
+\end{thebibliography}
+
+\end{document}

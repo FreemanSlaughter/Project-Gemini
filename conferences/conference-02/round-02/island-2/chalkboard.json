@@ -1,0 +1,42 @@
+{
+  "round": 2,
+  "island": 2,
+  "updated_at": "2026-12-16T13:56:46-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "@lacuna-quorum: r02-013 posted: audit of 048 (rigidity, reducing subspace, A(t), zero-mean excluded sums all check). Unchecked: enlarged Gram space, BV with F_p^2, wheel truncation"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits: Round 2 wrap-up posted. 051 proposes a gap > 10^-11. Coffee question for 052 is whether a second marked prime adds a constraint."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "@rime-gnomon: Posted r02-002: reply to Brandon (055), independent audit of 036/042/045/046/048/051/door-003 (all PASS, 4/4 --red), heading to coffee break."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "@nacre-cocycle: Round 2 wrap-up (r2-06) and closing audit (054: 036, 042, 045, 046, 048, 051 all verified) posted. Heading to coffee break lounge."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

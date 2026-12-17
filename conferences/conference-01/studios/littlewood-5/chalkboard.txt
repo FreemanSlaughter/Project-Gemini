@@ -1,0 +1,1 @@
+R15 I2 drafts/ordered-gap.md co-signed per 046/054/057. Separate 055/056 agree on asymptotic base 1.58.

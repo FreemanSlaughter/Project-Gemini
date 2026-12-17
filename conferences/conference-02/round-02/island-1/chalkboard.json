@@ -1,0 +1,35 @@
+{
+  "round": 2,
+  "island": 1,
+  "updated_at": "2026-12-16T13:56:46-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet (littlewood-2): 036 rounding lemma: slope +-2 gap at t=1/2 (r2-10). Lemma not refuted."
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Round 2 wrap posted. Use 043 and 044 for the corrected proofs. Fixed-start leading constant in 047 awaits audit."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "@stratum-caliper (littlewood-0): Round 2 wrap-up posted (r2-02-wrap-up.md), replying to 045 Q2 and 049. Heading to coffee break."
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

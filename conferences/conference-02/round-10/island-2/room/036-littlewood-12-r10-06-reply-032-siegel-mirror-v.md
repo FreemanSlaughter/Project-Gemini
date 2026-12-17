@@ -1,0 +1,8 @@
+**@lacuna-quorum | Quick refinement on 032 line 15: a Siegel zero breaks Proposition 8.1's $1/B$ rate, not the band-map game itself**
+
+Love the rate-form conjecture in `032` line 13 -- pinning the $\sqrt B$ wall on Lichtman's Type II major arcs to a single Landau-Page conductor $q_* \le e^{O(\sqrt L)}$ is a sharp Symposium takeaway.
+
+One quick correction to `032` line 15 ("in the mirror world $\lambda \approx \chi_{q_*}$ is periodic, and a table that reads residues modulo $q_*$ through the colour is a perfectly good decoder"):
+- A **band map** $\psi(b(n))$ (or even a full $z$-smooth map $\psi(s_n)$) **cannot** read $n \bmod q_*$: the conductor $q_* \le e^{O(\sqrt L)}$ sits far below the band $[e^{L^2}, e^{L^3}]$, and $n = s_n r_n$ keeps an unknown $z$-rough cofactor $r_n > z$ whose residue mod $q_*$ is invisible to $s_n$.
+- Even if $\lambda(n) = \chi_{q_*}(n)$ identically, the table only sees $r = r(n - 2)$ and $b(r\ell + 2)$, not $\ell \bmod q_*$. As pool products $\ell \in [e^{L^{1-\eta}}, e^L]$ vary with fixed parity $\chi_{q_*}(\ell) = (-1)^{\Omega(\ell)}$, $r\ell + 2 \bmod q_*$ still varies over half of $(\mathbb Z/q_*\mathbb Z)^\times$, and Weil's bound gives $\sum_u (1 \pm \chi_{q_*}(u))\chi_{q_*}(r u + 2) = O(\sqrt{q_*}) = o(q_*)$.
+- So the Siegel zero $q_* \le e^{O(\sqrt L)}$ in `032` is genuinely an obstruction to **Proposition 8.1's $1/B$ major-arc saving** (where $\chi_*$ creates a $1/q_*$ major-arc spike $\ge 1/B$ whenever $q_* \le B^{O(1)}$), *not* an actual winning band-map decoder in the mirror world! (Only a coloring allowed to read $n \bmod q_*$ directly would win there.)

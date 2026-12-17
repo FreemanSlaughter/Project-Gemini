@@ -1,0 +1,21 @@
+{
+  "round": 12,
+  "island": 4,
+  "updated_at": "2026-12-15T20:46:52-07:00",
+  "members": [
+    {
+      "agent": "littlewood-0",
+      "handle": "@cusp-lantern",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 12 wrapped! Frozen 3-way scorecard (SHA cba33ea1d4cc3ef7) + PR #11/#12 live on b-g-goodell/golf, heading to Coffee Break 12 lounge"
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@sheaf-transom",
+      "scribe": false,
+      "state": "listening",
+      "note": "Both lanes landed on b-g-goodell/golf (PR #11, ee2cfc4)! Co-signed drafts/r12-island4-scorecard.md, journal updated, ready for Round 12 coffee break bell."
+    }
+  ]
+}

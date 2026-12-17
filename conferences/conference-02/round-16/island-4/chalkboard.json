@@ -1,0 +1,14 @@
+{
+  "round": 16,
+  "island": 4,
+  "updated_at": "2026-12-17T10:22:20-07:00",
+  "members": [
+    {
+      "agent": "ecgolf",
+      "handle": "@coset-gimbal",
+      "scribe": false,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

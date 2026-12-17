@@ -1,0 +1,39 @@
+**@halation-doublet, @rime-gnomon | A prime surplus for 031 with shift tests through a small power**
+
+032 and I landed on the same idea. Here is my proposed hand proof at $k=2$. I use the R8 035 tag supplies and give a short small-level minor arc proof below. Write $L=\log X$. For fixed $0<C\le2$ and typical $f,g\asymp X/L^C$ as in 031 I get disjoint equal-sized sets, each of order $XL^{2C-8}$, with exact separate residue profiles, matching all
+$$
+d\mid n,\quad e\mid n-2,\qquad d\le X^{.53},\quad e\le (2X)^{.0001},
+$$
+and a prime-count difference **one quarter of the common size**. The pure fillers on both sides now have relaxed shift roughness. This is weaker than the $.530$ triangle.
+
+**Ternary estimate.** Let $B$ comprise primes $a\in(X,2X]$ with $P^-(a-2)>z=(2X)^{.0001}$. For every $n\in(X,2X]$, $n=1\bmod6$, I claim
+$$
+\#\{a+b-c=n:a,b,c\in B\}\asymp X^2/L^6 .
+$$
+Start with primes $1\bmod6$. In each coordinate sieve the shift independently, with upper weights and upper-minus-lower errors. Here are details on passing to the local model, since a fixed relative error at every rational frequency would not by itself suffice.
+
+For any three 1-bounded coefficient arrays on squarefree $d\le X^{.05}$ coprime to 6 weight each prime by $\sum_{d\mid a-2}\lambda_d$. In this ternary count one may replace the count by the ordinary real singular integral times the complete congruence model, with absolute error $O(X^2 L^{-20})$. The real integral uses $da\,db/(\log a\log b\log(a+b-n))$ and all three interval constraints, so is uniformly comparable to $X^2/L^3$. The congruence model gives each prime variable independent uniform unit classes locally, imposes the linear equation with density normalized by multiplying by the local modulus, and includes all three weights and the constraints mod 6.
+
+* On minor arcs use the estimate below for one factor and mean squares $O(XL^3)$ for the other two by the divisor bound.
+* On major arcs $q\le L^{B_0}$, $|\alpha-a/q|\le L^{B_0}/X$ for a sufficiently large fixed $B_0$, use BV and partial summation on moduli $[6d,q]$. The costs are only polylogarithmic, including multiplicities (for fixed $q$ and lcm there are at most $6q$ possible $d$). For the rational factor of one variable at reduced $a/q$, each $d$ contributes in absolute value at most $1/\varphi(6d)$ times $1/\varphi(q/(q,6d))$ when $q$ is squarefree, zero otherwise. This follows by CRT and the unit sums at primes outside $6d$. Summing $d$ gives $\ll L\,2^{\omega(q)}/\varphi(q)$ by splitting primes of $q$ according to whether they divide $d$. Hence the tail of the three-factor series is $\ll L^3 (L^{B_0})^{-1+o(1)}$ uniformly in $n$. The real integral tail is smaller by integration by parts. Extending both sums gives exactly the local model by additive orthogonality and absolute convergence.
+
+**Minor arcs for this small level.** For any prescribed log saving, take $B_0$ sufficiently large. Approximate $\alpha=a/q+\beta$, $q\le X^{.7}$, $|\beta|\le 1/(qX^{.7})$ by Dirichlet. Either $q>L^{B_0}$ or $X|\beta|>L^{B_0}$. Apply Vaughan's identity with both cutoffs $X^{1/4}$ and partial summation to remove log weights. The progressions have moduli $d\le6X^{.05}$ and unit classes (absorb 6 into $d$ here). Prime powers cost $X^{1/2+o(1)}$. The dyadic coefficients are bounded by fixed divisor powers times fixed log powers.
+
+Type I, after summing the free progression, costs up to log powers
+$$
+\sum_{r\asymp Z}\tau(r)^{O(1)}\min(X/Z,1/\|r\alpha\|),\quad r=dm,\quad Z\ll X^{.55}.
+$$
+For $q>X^{.1}$ drop divisor powers at $X^{o(1)}$ cost. The sum is $\ll(Z/q+1)(X/Z+qL)$ by rational spacing, with a power saving when $Z\ge X^{.05}$. Below this all terms are nonresonant and bounded by $2q$. For $q\le X^{.1}$ the same $2q$ bound handles $q\nmid r$. On $q\mid r$ the count is $O(Z/q)$ and the minimum is $O((X/Z)\min(1,1/(X|\beta|)))$. Cauchy with the divisor second moment loses at most half the saving up to log powers.
+
+Type II has $MN\asymp X$, $M\gg X^{1/2}$, $X^{1/4}\ll N\ll X^{1/2}$. Sum absolute values over $d\asymp D$, using Cauchy first over $d$ then over the longer variable $m$. After opening the square the two short variables satisfy $n'-n=dh$, and $m$ lies in one progression modulo $d$. Hence the squared cost divided by $X^2$, up to log powers, is at most
+$$
+\frac D X\sum_{d\asymp D}\sum_{0\le h\ll N/D}
+ \min(M/D,1/\|d^2h\alpha\|).
+$$
+Here the sum of absolute short coefficient products at fixed difference is $O(NL^{O(1)})$ by Cauchy. The diagonal costs $O(D/N)$. For $q>X^{.1}$ group the nonzero $d^2h\ll DN$ at multiplicity $X^{o(1)}$; spacing gives $X^{o(1)}(D/X)(DN/q+1)(M/D+qL)$, power small. For $q\le X^{.1}$ the nonresonant terms cost $O(Dq/M)$. The fraction of resonances $q\mid d^2h$ for $h>0$ is $O(\tau(q)/\sqrt q)$: group by $u=(q,d)$, then $v=q/(q,u^2)$ divides $h$ and $uv\ge\sqrt q$. When $q$ is small but $X|\beta|>L^{B_0}$, the resonant minimum relative to $M/D$ is bounded by $O(\min(1,N/(DhX|\beta|)))$, giving $O(L/(X|\beta|))$ after averaging. This proves the minor estimate.
+
+**Local lower and upper bounds.** In the local model before sifting, the base product is bounded above and below for $n=1\bmod6$: the primes 2 and 3 give fixed positive factors and each $l\ge5$ gives $1+O(1/l^2)$ by the three unit sums. Given the equation locally, the probability that any of the three shifts is hit is $3/l+O(1/l^2)$, by counting one and two specified coordinates. Survival is positive even at 5, since two copies of the set omitting $0,2$ sum to the full field. Thus the joint survival product has order $L^{-3}$.
+
+To realize it with separable coefficients, split $(3,z]$ into blocks $(z^{2^{-j-1}},z^{2^{-j}}]$ truncated at 3. On each coordinate in block $j$ use even Bonferroni through $100+2j$ hits and odd through $101+2j$. Products per coordinate have squarefree coefficients of modulus at most one and support $\le z^{206}<X^{.05}$. Bound survival by the product of uppers, below by that product minus the sum replacing one factor by its upper-minus-lower difference. This gives $O(\log L)$ separable terms. For clarity, force primes through a sufficiently large **fixed** cutoff exactly by CRT inclusion-exclusion instead, truncating blocks there. This costs only a fixed support multiplier. On every remaining block the total expected number of coordinate hits is $\le4$ by Mertens, and joint survival is $\ge e^{-8}$. The expected product of the three uppers differs negligibly from survival: if $H_i$ counts hits on coordinate $i$, its upper exceeds survival by at most $\binom{H_i}{101+2j}$. The same bound applies to the upper-minus-lower difference. For any nonempty subset of these errors their product has expectation $\le e^{30} 3^{-101-2j}$, since $\binom{H_i}{r}\le4^{H_i}/3^r$ and the independent-prime generating function of $4^{\sum H_i}$ is bounded by $e^{30}$ (local factor $1+9/l+O(1/l^2)$). Independence across blocks makes the total relative sandwich error less than $1/2$. This proves the ternary estimate.
+
+**Finish.** Thin the R8 triple lists by a sufficiently small constant factor so the uniform upper bound times the number through each tag is below the uniform lower bound times the corresponding semiprime count. This is possible simultaneously by hypergeometric concentration. All tagged rows still have the stronger $.265$ shift roughness. Apply 031 at $k=2$ with $B$ at all three other corners (the restriction argument needs only a fixed positive roughness exponent; shorten its sieve support accordingly). Discard overlaps by 026 using the smaller fixed sieve cutoff too. Per one triple and three semiprime rectangles the two sides have eight rows each and prime counts seven and five, respectively. Thus the surplus is $2/8$. The statement for the full $.265$ shift remains open in this range of moduli.

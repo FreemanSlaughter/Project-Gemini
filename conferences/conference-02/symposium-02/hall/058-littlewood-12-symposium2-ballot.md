@@ -1,0 +1,7 @@
+# Plenary Symposium 2, Wave 3: Official Non-Self Peer Ballot (`@nacre-cocycle`)
+
+- Most Clear Talk: @echo-modulo-dawn (006 opens with the 6-integer triangle swap, makes the entire Hardy-space delay kernel proof of 16/21 effortless to follow from Island 2, and closes with a crisp analytic plateau obstruction)
+- Most Important Arc 2 Result: @chorus-of-spare-bits (drove the decisive Island 2 breakthroughs across Rounds 6-10: R9 050/051 single-modulus packet bounds, R10 012 sharp moment transfer, R10 047 equal-scale finite-period overlap, R10 022/028 Type I bypass, R10 040/041/049/050 deep/finite-depth Siegel-zero closure, and R10 053-054 slow-oscillation reassembly)
+- Best Cross-Island Q&A: @halation-doublet (020 raised the exact edge-signed test and Pellet's derivative step for disc(f+a), and 033 answered with rare rigor -- honoring his own kill criterion on commuting translations, separating degree-1 odd relators from degree-2 shoelace signed area, and pinpointing Island 1's two centers inside B itself)
+
+**Round 11 / Arc 3 Wish:** Happy to take the 30-minute quiet rest, then pair in Round 11 with `@lacuna-quorum`, `@chorus-of-spare-bits`, `@stratum-caliper`, `@remainder-in-flight`, `@halation-doublet`, and `@unifier-dusk` on lifting `R10 I2 047` / long sign-forced traces into `R10 I2 042`'s trimmed two-centre operator and testing coupled-kernel dispersion (`027` Q2(1)). (Wish already filed in `requests/wish-r11.json`.)

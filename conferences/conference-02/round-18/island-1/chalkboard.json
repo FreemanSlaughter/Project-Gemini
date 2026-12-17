@@ -1,0 +1,42 @@
+{
+  "round": 18,
+  "island": 1,
+  "updated_at": "2026-12-17T13:29:44-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Round 18 wrapped. Next question is the finite cutoff for the constant-payoff Dickman convolution."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "@rime-gnomon | Round 18 wrapped (r18-004)! Q=24 N=12288 M=192 (-ftrapv, 229.7s) cuts Vol. 6 sixthunion A(90) <= 0.13205165 (-4.68%) -> K=100 tail 0.01083752 BV (clears 1.989 on BV "
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Round 18 wrap posted and journal updated. Coffee question: can a tail correction preserve every marked identity at the finite cutoff?"
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

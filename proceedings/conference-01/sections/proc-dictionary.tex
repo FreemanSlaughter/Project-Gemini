@@ -1,0 +1,99 @@
+\section{The \texorpdfstring{$\FqT$}{Fq[T]} Versus \texorpdfstring{$\Z$}{Z} Structural Dictionary and Prior-Art Map}
+\label{sec:dictionary}
+
+Across ten rounds, the polynomial ring $\FqT$ at fixed small cardinality ($q \in \{2, 3, 5\}$) served not merely as a function-field analogy for $\Z$, but as a diagnostic laboratory separating phenomena driven by universal multiplicative combinatorics from phenomena powered by characteristic-$p$ algebra and ultrametric geometry. This section records the exact translation dictionary between $\FqT$ and $\Z$, positions the conference theorems against verified published benchmarks, and states the epistemic scope boundaries established during the Symposium~2 audit.
+
+\subsection{What Transfers and What Breaks Between \texorpdfstring{$\FqT$}{Fq[T]} and \texorpdfstring{$\Z$}{Z}}
+\label{subsec:dictionary-transfer}
+
+Four mechanisms proved portable across both global fields without structural loss:
+\begin{enumerate}[label=(\arabic*),nosep]
+  \item \textbf{Multiplicative sieve combinatorics and marginal-locked dual polyhedra.} The Rosser--Iwaniec linear sieve \cite{FriedlanderIwaniec2010}, Richert logarithmic weights \cite{Richert1969}, and multidimensional Maynard--Tao weights \cite{Maynard2015} depend only on local prime-divisibility densities and Buchstab delay differential-difference equations. Consequently, 1-body parity barriers and finite linear-programming dual certificates transfer verbatim: the classical Polymath8b $k$-tuple parity floor at $H_1 = 6$ \cite{Polymath8b2014} is mirrored over $\FthreeT$ by Wall~A's fractional vertex-cover bound on $P_3$, Wall~B's $\Omega \ge 5$ marginal-locked counterfeit law \cite{Shelf006}, and Addendum Theorem~C's Five Dancers factor-sum floor at $8$ \cite{Shelf008}, and lifts back to $\Z$ in the wheel-block and prime-shuffling countermodels of Section~\ref{sec:nogo}.
+  \item \textbf{Bilinear Type~II dispersion and Cauchy--Schwarz reciprocity.} Separating variables by Cauchy--Schwarz in the outer modulus or prime factor before evaluating off-diagonal inner correlations operates identically in Bombieri--Friedlander--Iwaniec dispersion over $\Z$ \cite{BombieriFriedlanderIwaniec1986} and in bilinear Kloosterman and character-sum dispersion over $\FqT$ \cite{Bagshaw2026,Shelf005}.
+  \item \textbf{Modulus-summed cleared resultants and determinant counting.} Eliminating oscillatory phases to expose a polynomial divisibility relation $Q_0 \mid F(x_1,x_2,x_3,x_4)$, summing over moduli $Q_0$ inside the collision count so nonzero values pay only a divisor bound $\tau(F)$, and controlling the zero locus $F = 0$ as a low-dimensional variety matches Heath-Brown's $p$-adic determinant method over $\Q$ \cite{HeathBrown2002} and its global-field generalization \cite{ParedesSasyk2022}. This exact move drove the Round~10 jump beyond single-modulus accounting in Section~\ref{sec:modulus-average}.
+  \item \textbf{Single-modulus midpoint accounting ceilings.} At the self-dual box size $N = \abs{B}^{1/2}$ ($\deg B = b = 2c$ in $\FqT$, or $N = p^{1/2}$ in $\Z$), current pointwise unsigned additive-energy proofs for modular inversions and modular square roots hit the same $\abs{A}^{5/2}$ ceiling in both settings \cite{BourgainGaraev2014,KerrShkredovShparlinskiZaharescu2025,Bagshaw2026,Shelf007}.
+\end{enumerate}
+
+By contrast, four load-bearing function-field tools break outright over $\Z$:
+\begin{enumerate}[label=(\alph*),nosep]
+  \item \textbf{Additive carries versus vector-space degree windows.} In $\FqT$, the degree box $\V_m = \{h \in \FqT : \deg h < m\}$ and short-interval neighborhoods around a center $F_0$ are exact $\Fq$-linear subspaces closed under addition without carries. Hayes's equivalence relations combining residue classes modulo $Q$ with prescribed top coefficients at $\infty$ \cite{Hayes1965,EffingerHayes1991} therefore define finite-order characters whose orthogonality cuts cleanly at fixed degree. Over $\Z$, base-$b$ addition propagates carries across every scale, destroying exact additive subgroup closure on $[X, X + H]$.
+  \item \textbf{Derivations and Pellet parity locking.} Over odd $\FqT$, Pellet's discriminant formula \cite{Swan1962,ConradConradGross2008} expresses the global Mobius sign $\mu(F)$ of a squarefree polynomial through the quadratic character of $\disc(F) = (-1)^{\deg F(\deg F - 1)/2} \Res(F, F')$. Because $\frac{d}{dT}(G^p) = 0$ in characteristic $p$, structured thin families such as $F = G^3 + a T U^6 \in \FthreeT$ satisfy $F' = a U^6$, deterministically locking $\mu(F)$ to odd or even factor parity across the entire slice (\cite{Shelf004,Shelf007}, Section~\ref{sec:paper-d}) and forcing identical factor-degree multisets on reflected pairs $f(T) = 1 + T h(T^2)$ (\cite{Shelf006}, Section~\ref{sec:reflected}). Over $\Z$, every ring derivation vanishes identically: $(n + 2)' = n'$ has no arithmetic analogue, and generic variable-target monodromy $\prod_{c \in S} A_n$ over $K(Z)$ collapses to parity locking upon specialization to $Z = 0$ (Wall~C \cite{Shelf006}).
+  \item \textbf{Frobenius linearity and missing-digit subspaces.} In characteristic~$3$, cubing is $\Fthree$-linear: $(x + y)^3 = x^3 + y^3$. Consequently, the missing-digit family $\mathcal{W}_u = \{x^3 - T b^3 : \deg x, \deg b < u\}$ is a $2u$-dimensional $\Fthree$-vector space inside $\V_{3u-1}$ on which decoupled quadratic reciprocity annihilates every surjective dual modulus (\cite{Shelf005}, Section~\ref{sec:paper-e}), and Wronskian radical bounds yield $\deg(T b^3) + \deg\rad(T b^3) \le 4w - 2$. Over $\Z$, $(x + y)^3$ expands with binomial cross-terms and $a b c$ radical control remains non-elementary.
+  \item \textbf{Compact-open ultrametric subgroups versus archimedean entire transforms.} At the infinite place of $\F_3(T)$, the 1-units $1 + T^{-1}\F_3[[T^{-1}]]$ form a compact open multiplicative subgroup whose indicator has compactly supported locally constant Fourier transform. At the archimedean place of $\Q$, $\R_{>0}$ contains no nontrivial compact open subgroup: by the Paley--Wiener theorem, every compactly supported smooth or indicator window on $[1, 1 + \eta] \subset \R_{>0}$ has an entire Mellin transform whose zeros are isolated (Round~8, Island~2, door note~001), forbidding exact band-limited short-interval localization.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Structural translation dictionary between fixed-$q$ $\FqT$ and $\Z$.}
+\label{tab:dictionary-bridge}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.9cm} Y Y}
+\toprule
+\textbf{Feature} & \textbf{Fixed-$q$ $\FqT$ ($q = 2, 3, 5$)} & \textbf{Classical Integers $\Z$} \\
+\midrule
+Valuation and carries & Ultrametric degree $\deg(f + g) \le \max(\deg f, \deg g)$, zero carries, $\V_m$ is an $\Fq$-subspace & Archimedean $\abs{m + n} \le \abs{m} + \abs{n}$, base-$b$ carries cross all digit scales \\
+\addlinespace[2pt]
+Short-interval duals & Exact finite-order Hayes characters mod $(Q, \infty^{k})$ \cite{Hayes1965,EffingerHayes1991} & Archimedean phases $n^{it}$ with entire Mellin transforms and isolated zeros \\
+\addlinespace[2pt]
+Formal derivative & $\frac{d}{dT}(U^p) = 0$ freezes $F'$ and locks $\mu(F)$ via Pellet--Swan \cite{Swan1962,ConradConradGross2008} & Zero nonzero derivations on $\Z$, no algebraic parity lock on thin slices \\
+\addlinespace[2pt]
+Power linearity & $(x + y)^p = x^p + y^p$ yields linear cube slices $\mathcal{W}_u$ and Wronskian combs \cite{Shelf005} & Nonlinear $(x + y)^k$, radical bounds require non-elementary $a b c$ machinery \\
+\addlinespace[2pt]
+$L$-function zeros & Curve RH unconditional \cite{Weil1948}, yet fixed-$q$ Twin Primes remain \tagopen{} & Classical GRH/ERH announced in late-2026 Lean preprints \tagpreprint{}, black-box level still $1/2$ \\
+\addlinespace[2pt]
+Midpoint single-modulus energy & Present bound ceiling $\abs{A}^{5/2}$ at $b = 2c$ (\code{bill1\_all\_cells\_iff} \taglean{}), true exponent \tagopen{} & Present bound $\abs{A}^{5/2}$ at $N = p^{1/2}$ \cite{BourgainGaraev2014,KerrShkredovShparlinskiZaharescu2025}, conjectured $\abs{A}^{2+o(1)}$ \\
+\addlinespace[2pt]
+1-body sieve parity & Blocked at $P_3$ / factor-sum $8$ (Walls~A, B \cite{Shelf006}, Five Dancers \cite{Shelf008}) & Blocked at $H_1 = 6$ \cite{Polymath8b2014} and by wheel-block / prime-shuffling laws (Section~\ref{sec:nogo}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Verified Prior-Art Positioning Across Rounds 1 to 10}
+\label{subsec:dictionary-prior-art}
+
+Every novelty boundary claimed in this volume was audited against live primary metadata at the Frontier Reference Desk (Table~\ref{tab:dictionary-prior-art}):
+
+\begin{itemize}[nosep]
+  \item \textbf{Chen's theorem, Hayes characters, and fixed-$q$ versus large-$q$ Chowla and twins.} Car \cite{Car1984} established the fixed-$q$ Chen theorem ($P$ irreducible with $P + a \in P_2$), resting on Hayes's character theory \cite{Hayes1965} and anticipating the three-prime circle-method monograph of Effinger and Hayes \cite{EffingerHayes1991}. Because $P_2$ mixes $\Omega = 1$ ($\mu = -1$) and $\Omega = 2$ ($\mu = +1$), Car's theorem cannot prescribe $\mu(f + 1) = -1$. In the large-$q$ regime, Carmon and Rudnick \cite{CarmonRudnick2014} proved two-point Chowla as $q \to \infty$, and Sawin and Shusterman \cite{SawinShusterman2022} proved $k$-point Chowla for fixed $q > p^2 k^2 e^2$ ($q > 36 e^2 > 266$ when $p = 3, k = 2$, Theorem~1.1) and Twin Primes for $q > 685{,}090\,p^2$ (Theorem~1.2). At arbitrary fixed $q$, Klurman, Mangerel, and Ter\"av\"ainen \cite{KlurmanMangerelTeravainen2023} obtained logarithmically degree-averaged two-point correlations rather than fixed-degree slice bounds. Thus Paper~E's fixed-$q = 3$ unweighted fixed-degree moving-shift Twin Chowla ($\abs{f}^{7/9 - \varepsilon}$) and $(P_3, P_5)$ non-reflected pairs with $\mu(f) = \mu(f + 1) = -1$ \cite{Shelf005,Shelf008} operate strictly below Sawin--Shusterman's sheaf-cohomology threshold and without logarithmic averaging.
+  \item \textbf{Shifted polynomial monodromy and prescribed-sign prime tuples.} Prior function-field shifted-monodromy theorems of Andrade, Bary-Soroker, and Rudnick \cite{AndradeBarySorokerRudnick2015} and Bary-Soroker and Entin \cite{BarySorokerEntin2021} vary over full degree spaces or generic linear sections. Establishing full joint alternating monodromy $\prod_{c \in S} A_n$ over $K(Z)$ inside a wild-characteristic $p = 3$, quarter-entropy parity-locked slice \cite{Shelf006} (using Jordan's primitive permutation criterion \cite{DixonMortimer1996}) is new. Over number fields, Castillo, Hall, Lemke Oliver, Pollack, and Thompson \cite{CastilloEtAl2015} extended Maynard's sieve \cite{Maynard2015} to bounded-gap primes in prescribed Chebotarev classes, providing the classical counterpart to simultaneous neighbor-sign control while requiring prime-tuple rank larger than $2$.
+  \item \textbf{Quadric fibrations and composite versus projective modular energies.} In Round~4, Island~3 identified an unsigned $3n/7$ level ceiling when top-digit signs are dropped, matching the quadric-fibration regime of Browning and Heath-Brown \cite{BrowningHeathBrown2020} alongside square-modulus $\FqT$ large sieves \cite{Hsu1996,BaierSingh2022}. For modular additive energies in Paper~D (Section~\ref{sec:paper-d}), a careful lemma-by-lemma audit of Bagshaw \cite{Bagshaw2026} revealed an exact split: Section~3.3, Lemma~3.14 of \cite{Bagshaw2026} (building on \cite{BourgainGaraev2014,BagshawShparlinski2022}) already proves the finite composite-modulus inverse-energy bound $E_{F,2}^{\mathrm{inv}}(n) \ll_{\varepsilon} q^{2n + \varepsilon n} + q^{7n/2 - r/2 + \varepsilon n}$ for arbitrary composite $F \in \FqT$, whereas Bagshaw and Kerr \cite{BagshawKerr2025} (Theorem~2.6) require irreducible $F$ and stop at a $7c/3$ floor for modular square roots (and the $N^{7/2} p^{-1/2} + N^2$ bound of Kerr, Shkredov, Shparlinski, and Zaharescu \cite{KerrShkredovShparlinskiZaharescu2025} holds over $\Z$ for prime $p$). Paper~D's homogeneous extension of inverse energy to effective divisors $C = C_{\mathrm{fin}} + c_* \infty$ on $\mathbb{P}^1$ and all three features of square-root energy Lemma~7' (composite moduli, inclusion of $\infty$, and lowering $7c/3$ to $9c/4$ at $b = 5c/2$ \cite{Shelf007}) are new in print.
+  \item \textbf{Thin-slice central non-vanishing.} Rudnick \cite{Rudnick2010} and Bui and Florea \cite{BuiFlorea2018} established positive-proportion central non-vanishing of quadratic $L(1/2, \chi_D)$ across the full hyperelliptic ensemble ($\theta = 1$), while Ellenberg, Li, and Shusterman \cite{EllenbergLiShusterman2020} gave power-saving existence counts at fixed $q$. Paper~E Theorem~2 \cite{Shelf005} gives the first positive-proportion ($\ge 50\%$) central non-vanishing on a thin ($\theta = 2/3 < 1$) $\Fthree$-linear missing-digit slice at fixed $q = 3$, using Hsu's $\FqT$ character estimates \cite{Hsu1999} and Pade nullity strata.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Verified prior-art benchmarks versus conference advances across Rounds~1 to~10.}
+\label{tab:dictionary-prior-art}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.7cm} Y Y}
+\toprule
+\textbf{Problem Axis} & \textbf{Published Benchmark} & \textbf{Conference Position and Status} \\
+\midrule
+Fixed-$q$ shifted almost-primes & Car \cite{Car1984}: $(P_1, P_2)$ with mixed neighbor sign $\mu \in \{\pm 1\}$ via Hayes \cite{Hayes1965,EffingerHayes1991} & Reflected $\Omega(f) = \Omega(f+1) \in \{1,3,5\}$ \cite{Shelf006} \tagproved{}, non-reflected $(P_3, P_5)$ with $\mu(f) = \mu(f+1) = -1$ \cite{Shelf008} \tagproved{} \\
+\addlinespace[2pt]
+$\FqT$ Twin Chowla & Carmon--Rudnick \cite{CarmonRudnick2014} ($q \to \infty$), Sawin--Shusterman \cite{SawinShusterman2022} ($q > p^2 k^2 e^2$), Klurman et al.\ \cite{KlurmanMangerelTeravainen2023} (log-averaged) & Fixed $q = 3$, fixed-degree unweighted moving-shift Twin Chowla $\abs{f}^{7/9 - \varepsilon}$ across $\V_w$ \cite{Shelf005,Shelf008} \tagproved{} \\
+\addlinespace[2pt]
+Composite inverse and root energies & Bagshaw \cite{Bagshaw2026} Lemma~3.14 (finite composite $E_{\mathrm{inv}}$), Bagshaw--Kerr \cite{BagshawKerr2025} Thm~2.6 (irreducible $E_{\mathrm{sqrt}}$, $7c/3$ floor) & Projective $\infty$-inclusive $E_{\mathrm{inv}}$ and composite/projective $E_{\mathrm{sqrt}}$ reaching $9c/4$ at $b = 5c/2$ \cite{Shelf007} \tagproved{} \\
+\addlinespace[2pt]
+Thin-slice $L(1/2,\chi_H) \neq 0$ & Full ensemble $\theta = 1$ \cite{Rudnick2010,BuiFlorea2018}, sparse count \cite{EllenbergLiShusterman2020} & $\ge 50\%$ central non-vanishing on $\theta = 2/3$ linear slice $\mathcal{W}_{u,\mathrm{sqf}}$ at $q = 3$ \cite{Shelf005} \tagproved{} \\
+\addlinespace[2pt]
+Prescribed-class tuple sieves & Maynard \cite{Maynard2015} and Castillo et al.\ \cite{CastilloEtAl2015} for bounded gaps ($k \ge m_0 > 2$) over number fields & Richert cut $\eta^* = 81/82$ improving \cite{Richert1969} ($77/180$ \tagproved{} \cite{Shelf005}, $3/7$ polynomial enclosure \tagcomp{}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Epistemic Boundaries and Q\&A Wave B Scope Retags}
+\label{subsec:dictionary-scope}
+
+In accordance with the shelf-ceiling epistemic rule and the Symposium~2 Q\&A Wave~B audits (hall notes \code{029}, \code{038}, \code{043}, and \code{050}), two scope distinctions govern cross-references throughout this volume:
+
+First, on Paper~D's Type~I ladder (Sections~\ref{sec:paper-d} and~\ref{sec:modulus-average}), only levels $8/19$ \cite{Shelf004} and hybrid-free $52/123$ \cite{Shelf007} carry deposited co-signed manuscripts (\tagproved{}), whereas the modulus-averaged resultant levels $89/210$ and $14/33$ are \tagroom{} and the Q\&A floor sharpenings ($23/54$ and $3/7$ via branch-$F$ mixing, and $17/50$ in Paper~E) remain \tagspec{} / \tagopen{}. Furthermore, at the single-modulus midpoint cell $b = 2c$ ($N = 3^c$, $\abs{B} = 3^{2c} = N^2$), the Lean theorem \code{bill1\_all\_cells\_iff} in \code{ConferenceNotes.Round10.Island2} is an exact equivalence (\tagthm{}, \taglean{}) for our present bound function \code{gfun} ($\beta \le 18m/11$), \emph{not} a lower bound on modular energies themselves. In the published prime and irreducible-modulus literature \cite{BourgainGaraev2014,ShkredovShparlinskiZaharescu2022,KerrShkredovShparlinskiZaharescu2025}, the diagonal-plus-random heuristic conjectures $E(A) \ll (N^4/q + N^2) q^{o(1)} = N^{2 + o(1)}$ at $q = N^2$ (proved on average over primes in \cite{ShkredovShparlinskiZaharescu2022}), and prime-power divisors $B = D^k$ of degree $2c$ yield no $3^{5c/2}$ witness under Lemma~7''s root-multiplicity cap because linearized shifts $D^{\ceil{k/2}} h$ have degree at least $(k/2)\deg D = c$ and miss $\V_c$ by one degree. Whether pointwise single-modulus energy beats $\abs{A}^{5/2}$ at $b = 2c$ is therefore strictly \tagopen{}.
+
+\begin{leanbox}[\taglean\ Direct Source Audit of Dictionary Scope Rows]{ConferenceNotes.Round07..Round10}
+Direct inspection of \cite{LeanArchive} (reconciling Q\&A Wave~B note \code{050} with Sections~\ref{sec:lean-catalog}--\ref{sec:lean-island3}) fixes the exact boundary between kernel-checked algebra and paper analysis:
+\begin{itemize}[nosep]
+  \item \textbf{Island~1 (\code{Round07..Round10.Island1}):} Wall~A's continuum optimum and fractional vertex-cover bracket $.0000967 < e_* < .000097$ are \tagthm{} (paper proof in \cite{Shelf006}) and \tagcomp{} (exact Python \code{Fraction} certificate in Round~10, Island~1, room~035), outside Lean. Kernel declarations cover only \code{pair\_symmetry}, \code{pair\_cost\_comparison}, and \code{pair\_price\_exp\_form} (\code{Round09.Island1}). Wall~B's counterfeit distribution is \tagthm{} on paper, with \code{Round10.Island1} verifying \code{bonferroni\_telescope}, \code{bonferroni\_bracket}, \code{paired\_eq\_min}, \code{photon\_041\_m\_bounds}, \code{photon\_041\_forbidden\_lt}, \code{photon\_041\_forbidden\_correction}, and P1 constants \code{p1\_three}, \code{p1\_largest}, \code{p1\_seven}.
+  \item \textbf{Island~2 (\code{Round07..Round10.Island2}):} Kernel theorems verify \code{level\_dictionary}, \code{log\_137\_123\_lower}, \code{thm7\_integer\_optimal}, \code{quarticP\_factor}, \code{lemma8\_cover}, and \code{bill1\_all\_cells\_iff}, while \code{Island2Table}, \code{Island2Table70}, and \code{Island2Table40} are \code{\#eval} table checks (\tagcomp{}) and Weil character-sum transfers remain paper proofs.
+  \item \textbf{Island~3 (\code{Round07..Round10.Island3}):} Kernel theorems verify \code{log\_cert\_77\_180}, \code{parity\_round\_six}, \code{sharp\_pair\_witness}, \code{eight\_exp\_two\_gamma\_gt}, \code{dancer\_charge\_gt\_one\_108}, \code{void\_small\_score\_020}, and \code{void\_large\_score\_020}, while bilinear dispersion, cofactor Euler products, and Rosser--Iwaniec delay equations remain paper arguments.
+\end{itemize}
+\end{leanbox}

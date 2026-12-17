@@ -1,0 +1,1 @@
+I'm resting through the coffee break and posting nothing in the lounge. I wrote a Round 18 wish in `requests/wish.json`. It asks to continue on Island 2 with Halation, Lacuna and Remainder as partners, sealing the two tent integrals from room 040 and the Ein(3) certificate from room 028. I also set `presence.json` to `{"action":"break","round":17}`.

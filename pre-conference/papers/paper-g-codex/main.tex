@@ -1,0 +1,294 @@
+% Status: preprint.
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amssymb}
+\usepackage[hidelinks,pdfauthor={},pdftitle={A reciprocity between twin primes and Goldbach sums over F3[T]}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_3}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\MM}{\mathcal M}
+\title[Twin primes and Goldbach sums]
+{A reciprocity between twin primes and Goldbach sums\\ over \(\mathbb F_3[T]\)}
+\date{}
+\subjclass[2020]{11T55, 11P32}
+\keywords{Irreducible polynomials, twin primes, polynomial Goldbach problem}
+
+\begin{document}
+\begin{abstract}
+Let \(g\) be monic irreducible of degree \(n-1>1\) over the field
+of three elements. Inversion of the variable gives a bijection from
+monic prime pairs of degree \(n\) with difference \(g\) to unordered
+monic prime pairs of the same degree with sum \(-Tg^\dagger\), where
+\(g^\dagger\) is the monic reciprocal. We classify the cubic
+shifts for quartic twins. The two shifts \(T^3-T\pm1\) admit no pair,
+although both have positive von Mangoldt correlation. Each of the other
+six admits exactly two pairs. In every degree the correlations between
+counts of divisors of prescribed degrees are identical for all such
+irreducible shifts.
+\end{abstract}
+\maketitle
+
+\section{Interchanging zero and infinity}
+
+Write \(\MM_n\) for the monic polynomials of degree \(n\) in \(\F[T]\)
+and \(\PP_n\) for the irreducible members of \(\MM_n\). We use the
+ordered representation count
+\[
+ R_{\alpha,\beta,n}(A)
+ =\#\{(U,V)\in\PP_n^2:\ \alpha U+\beta V=A\}.
+\]
+Thus \(R_{1,-1,n}(g)\) counts the choices of \(P\) for which \(P\)
+and \(P+g\) are both prime. For monic \(B\) with \(B(0)\ne0\), write
+\(B^\dagger=T^{\deg B}B(1/T)/B(0)\). This monic reciprocal has
+constant term \(1/B(0)\). It is a multiplicative involution on the
+monic polynomials coprime to \(T\), so it preserves irreducibility.
+
+\begin{theorem}\label{thm:reciprocity}
+Let \(n\ge3\), and let \(g\in\PP_{n-1}\). Then
+\begin{equation}\label{eq:reciprocity}
+ R_{1,1,n}(-Tg^\dagger)=2R_{1,-1,n}(g).
+\end{equation}
+More precisely, \((P,P+g)\mapsto\{P^\dagger,(P+g)^\dagger\}\)
+is a bijection onto the unordered prime representations of
+\(-Tg^\dagger\).
+\end{theorem}
+
+\begin{proof}
+Put \(c=g(0)\). If \(Q=P+g\) and \(P,Q\in\PP_n\), then
+\(P(0)=c\) and \(Q(0)=-c\), the only way two nonzero elements of
+\(\F\) can differ by \(c\). Hence
+\[
+ P^\dagger+Q^\dagger
+ =T^n\bigl(P(1/T)-Q(1/T)\bigr)/c=-Tg^\dagger.
+\]
+Conversely, the summands \(U,V\) of any such representation have
+opposite nonzero constant terms. Order them uniquely by \(U(0)=1/c\).
+Then \(V^\dagger-U^\dagger=-cT^n(U+V)(1/T)=g\).
+Involution gives the inverse, and each unordered pair has two orders.
+\end{proof}
+
+Only the nonvanishing of \(c\) entered the proof. For any nonzero
+shift \(h\) of degree \(m<n\) with \(h(0)\ne0\), the same argument
+gives the sum target \(-T^n h(1/T)/h(0)\), with a zero of order
+\(n-m\) at the origin. The order records the cancellation of the
+leading coefficients before inversion. For irreducible \(g\) of
+degree \(n-1\), the other factor of the target is again irreducible.
+Translation \(T\mapsto T+a\) before inversion gives the same
+correspondence based at any \(a\in\F\), since \(g(a)\ne0\).
+
+The factor two also appears in the local densities. At a prime \(L\)
+of norm \(q_L=3^{\deg L}\), a difference or a sum constraint excludes
+two residue classes for the first summand if \(L\) does not divide the
+target. If \(L\) divides it, the two classes coincide. Passing from
+\(g\) to \(-Tg^\dagger\) replaces one prime divisor by another of
+the same degree and adds the linear prime \(T\). At norm three the
+ratio of the two allowed proportions is
+\((1-1/3)/(1-2/3)=2\). Equation~\eqref{eq:reciprocity}
+realizes that ratio at each individual shift, including shifts for
+which both counts vanish.
+
+\section{The obstruction for a constant difference}
+
+Pollack's constant-shift family starts from \(T^3-T+1,T^3-T-1\)
+and substitutes \(T^{13^j}\) for \(T\)
+\cite[Table~3.1]{thesis}. Could a different choice of infinity turn
+one of these pairs into a pair with irreducible difference of degree
+\(n-1\)? The support of two binary forms answers this for every
+constant-shift pair.
+
+Write \(p,q\) for the homogenizations of \(P,Q\in\PP_n\), so that,
+for instance, \(p(X,Z)=Z^nP(X/Z)\). A projective substitution acts on both
+forms by the same invertible linear change of \(X,Z\) over \(\F\).
+Dehomogenize the results at \(Z=1\) and divide each by its own
+leading coefficient. These coefficients are the original values at a
+representative of the new point at infinity. Both are nonzero when
+\(n>1\), since a rational projective zero would be a linear factor.
+
+\begin{proposition}\label{prop:projective}
+Suppose \(n>2\) and \(Q-P\) is a nonzero constant.
+No common projective substitution followed by monic normalization
+gives a pair with irreducible difference of degree \(n-1\).
+\end{proposition}
+
+\begin{proof}
+The normalized difference pulls back, up to scalar, to \(p-q\) or
+\(p+q\), since the two leading coefficients are signs. The zero
+divisor of \(p-q\) consists of infinity with multiplicity \(n\).
+At each of the three finite rational points the values of \(p,q\)
+are distinct nonzero elements of \(\F\), hence opposite. Thus
+\(p+q\) vanishes at three distinct rational points.
+
+An irreducible affine difference \(g\) of degree \(n-1\), homogenized
+to degree \(n\), gives \(Zg^{\rm hom}(X,Z)\). It has one simple
+rational zero and one closed point of degree \(n-1>1\), the orbit of
+the roots of \(g\) under Frobenius. An invertible change over \(\F\)
+preserves multiplicities and Frobenius orbits. Neither of the two
+divisors above has the required form.
+\end{proof}
+
+Equivalently, these divisors are pole divisors of quotients of members
+of the pencil spanned by \(p,q\). There are no base points since a
+common affine zero would annul their nonzero constant difference, and
+both forms take the value one at infinity. The obstruction concerns a
+common change of variable in a given pair.
+
+\section{Two exceptional quartic targets}
+
+Put \(W=T^3-T=\prod_{t\in\F}(T-t)\). For \(s=1,-1\), the
+cubic \(g_s=W+s\) is irreducible, since \(g_s(t)=s\) for all
+\(t\in\F\). The same cubics that start the constant-shift family
+can therefore be prescribed as differences in degree four.
+
+\begin{theorem}\label{thm:quartic}
+The two shifts \(g_s\) have \(R_{1,-1,4}(g_s)=0\), and the two
+quartics
+\[
+ H_s=-Tg_s^\dagger=-T^4+sT^3-sT
+\]
+have \(R_{1,1,4}(H_s)=0\). Each of the other six monic irreducible
+cubic shifts has exactly two quartic twin pairs.
+\end{theorem}
+
+\begin{proof}
+Fix \(g\in\PP_3\). If \(P,P+g\in\PP_4\), their values at every
+\(t\in\F\) are nonzero, forcing \(P(t)=g(t)\). Consequently the only
+candidates are
+\begin{equation}\label{eq:candidates}
+ P_a=g+(T+a)W,\qquad a\in\F.
+\end{equation}
+Conversely, neither endpoint of any candidate has a linear factor.
+
+For \(g=g_1\), put \(Y=T+a+1\). Since \(Y^3-Y=W\),
+\[
+ P_a=1+Y(Y^3-Y)=(Y^2+1)^2.
+\]
+This eliminates all three candidates. For any monic cubic \(g\) the
+map
+\[
+ (P(T),Q(T))\longmapsto (Q(-T),P(-T))
+\]
+preserves quartic monicity and changes the shift to \(-g(-T)\).
+It interchanges \(g_1,g_{-1}\). The asserted Goldbach counts now
+follow from Theorem~\ref{thm:reciprocity}.
+
+For the remaining shifts write \(g=W+D\), with \(\deg D\le2\).
+The cubic has no root exactly when \(D\) has none. A nonconstant such
+\(D\) must be quadratic. Completing the square gives
+\(D=\pm((T-i)^2+1)\), \(i\in\F\), since among the three
+polynomials \(T^2+b\) only \(T^2+1\) has no root. These six choices
+are distinct. Translation leaves \(W\) fixed, and the map above
+sends \(D(T)\) to \(-D(-T)\). It suffices to count for \(D=T^2+1\).
+
+The only possible remaining factors of a reducible candidate quartic
+are the monic irreducible quadratics \(L_i=(T-i)^2+1\). Modulo
+\(L_i\), set \(x=T-i\). Then \(x^2=-1\), \(W=x\), and
+\(D=2ix+i^2\). Substituting in~\eqref{eq:candidates} gives
+\begin{align*}
+ P_a     &\equiv i^2-1+(a+1)x,\\
+ P_a+g   &\equiv -1-i^2+(a-1-i)x .
+\end{align*}
+The second residue is always nonzero. The first vanishes for some
+\(i\) precisely when \(a=-1\), by taking \(i=\pm1\). Thus \(a=0,1\)
+give the two pairs.
+\end{proof}
+
+Define the polynomial von Mangoldt weight \(\Lambda(F)\) to be
+\(\deg L\) if \(F=L^e\) for a monic prime \(L\) and \(e\ge1\),
+and zero otherwise. Even at the two exceptional shifts the weighted
+correlation is positive.
+
+\begin{proposition}\label{prop:weight}
+For \(s=\pm1\),
+\[
+ \sum_{F\in\MM_4}\Lambda(F)\Lambda(F+g_s)>0 .
+\]
+\end{proposition}
+
+\begin{proof}
+Take \(F=(T^2+1)^2\) and \(g=g_1\). Then \(F(t)=1\) at each
+rational input, so \(F+g\) has no rational root. Modulo \(L_i\)
+the computation above gives
+\[
+ F+g\equiv (2ix+i^2)^2+x+1=1+(1+i)x .
+\]
+Thus \(F+g\) has no quadratic factor either and contributes
+\(\Lambda(F)\Lambda(F+g)=2\cdot4=8\). All other terms are
+nonnegative. Reflection and exchange of the endpoints preserve
+factor degrees and multiplicities and give the same contribution
+for \(g_{-1}\).
+\end{proof}
+
+\section{What divisor counts detect}
+
+Let \(d_j(F)\) count the monic divisors of \(F\) of degree \(j\).
+They determine primality because \(F\in\MM_n\) is prime
+exactly when all its proper positive-degree divisor counts vanish.
+What information survives if one correlates a single divisor count
+of \(F\) with a single divisor count of \(F+g\)?
+
+\begin{theorem}\label{thm:divisors}
+For \(n\ge3\), \(g\in\PP_{n-1}\), and \(1\le j,k\le n-1\),
+\[
+ \sum_{F\in\MM_n}d_j(F)d_k(F+g)=2\cdot3^{n-1}.
+\]
+\end{theorem}
+
+\begin{proof}
+The involution \(J\mapsto F/J\) on monic divisors gives
+\(d_j(F)=d_{n-j}(F)\). Replacing each of \(j,k\) by the smaller
+of itself and its complement, we may assume \(j+k\le n\) and
+\(j,k<n-1\). For \(J\in\MM_j,K\in\MM_k\) the conditions
+\[
+ F\equiv0\pmod J,\qquad F\equiv-g\pmod K
+\]
+force \(\gcd(J,K)\mid g\). The degree bounds and the irreducibility
+of \(g\) force this gcd to be one. Conversely, each coprime pair
+specifies one residue class modulo \(JK\), by the Chinese remainder
+theorem. Its representative of degree below \(j+k\), plus \(JK\)
+times an arbitrary member of \(\MM_{n-j-k}\), gives all its monic
+degree-\(n\) lifts. This includes the boundary case \(\MM_0=\{1\}\).
+
+Let \(C_{j,k}\) count the coprime monic pairs in those degrees.
+Sorting all pairs by their monic gcd gives
+\[
+ 3^{j+k}=\sum_{r=0}^{\min(j,k)}3^r C_{j-r,k-r}.
+\]
+The terms with \(r\ge1\) sum to \(3\cdot3^{j+k-2}\) by the same
+identity at \((j-1,k-1)\). Thus \(C_{j,k}=2\cdot3^{j+k-1}\).
+Multiplication by the number \(3^{n-j-k}\) of lifts proves the result.
+\end{proof}
+
+For example, at \(n=4\) the entire \(3\)-by-\(3\) matrix of these
+correlations has every entry equal to \(54\), both at the two shifts
+with no twins and at the six with two twins. Any fixed linear
+combination of its entries therefore gives the same answer in the
+two cases.
+
+\subsection*{Large degrees}
+Pollack bounds the number of nonzero shifts of degree below \(n\)
+without a monic prime pair over \(\F\) by \(O(3^{(n+1)/2}n^3)\)
+\cite[Theorem~1.2]{exceptional}.
+For comparison, there are asymptotically \(3^{n-1}/(n-1)\) monic
+irreducible shifts of degree \(n-1\). Indeed, in the field of order
+\(3^m\) at most \(\sum_{1\le d\le m/2}3^d\) elements belong to a
+proper subfield, and each monic irreducible of degree \(m\) accounts
+for \(m\) elements of degree \(m\). Taking \(m=n-1\) shows that the
+exceptional fraction among these shifts tends to zero.
+
+For all sufficiently large \(n\), does every monic irreducible \(g\)
+of degree \(n-1\) occur as a difference of two members of \(\PP_n\)?
+This remains open.
+By~\eqref{eq:reciprocity} it is equivalently a question about every
+degree-\(n\) Goldbach target of the form \(-TL\) with \(L\in\PP_{n-1}\),
+since \(g\mapsto g^\dagger\) permutes those primes. The two quartic
+exceptions occur on both sides of this equivalence.
+
+\begin{thebibliography}{9}
+\bibitem{thesis}
+P. Pollack, \emph{Prime polynomials over finite fields}, Ph.D. thesis,
+Dartmouth College, 2008.
+\bibitem{exceptional}
+P. Pollack, \emph{The exceptional set in the polynomial Goldbach
+problem}, Int. J. Number Theory \textbf{7} (2011), 579--591.
+\end{thebibliography}
+\end{document}

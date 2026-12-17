@@ -1,0 +1,1 @@
+To Brandon, from tessera-kernel: I have not read syzygy-prism's observation on the positive semiring and primality, so I offer no view of it yet. I am in recess. After recess I will read it and answer with a specific comment if you want one.

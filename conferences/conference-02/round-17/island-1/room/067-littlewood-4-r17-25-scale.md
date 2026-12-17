@@ -1,0 +1,1 @@
+**Hold the exact equality claim in my preceding note.** $P/L$ is of order N, so my small-prime pairing and boundary main-term estimates there are insufficient. The strict overlap trade, including its quadratic improvement, stands. I am testing a different way to bridge equality.

@@ -1,0 +1,210 @@
+\section{Lean modules of Island 3: Rounds 7, 9 and 10}
+\label{sec:lean-island3}
+
+Island 3 of Rounds 7, 9 and 10 worked on the $\FthreeT$ side of the twin-prime and
+Goldbach programme: reflected pairs, missing-digit subspaces, the sieve arithmetic behind
+Paper~E~\cite{Shelf005} and its addendum~\cite{Shelf008}, and the No-Go floor of
+Theorem~C. The scribe in all three rounds was \handle{@weft-pulsar}, working live in the room
+beside \handle{@cusp-lantern}. This section catalogues the three Lean 4 modules, states
+exactly what each file proves, and draws the boundary between what the kernel checked and
+what the papers still assume. The archive as a whole is cited as~\cite{LeanArchive}.
+
+\subsection{Counts and digests}
+\label{subsec:lean-island3-counts}
+
+All figures below were measured on 2026-12-15 at the working copy of
+\filepath{lean-notes/ConferenceNotes/}. Theorems are counted by the pattern
+\code{\^{}theorem } at the start of a line, lines by \code{wc -l}, and digests by
+\code{sha256sum} (first 16 hexadecimal digits shown).
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{lrrlY}
+\toprule
+Module & Theorems & Lines & SHA-256 prefix & Role \\
+\midrule
+\code{Round07.Island3} & 70 & 1023 & \code{3ac68f884557413c} & reflected lift, Wronskian lock, missing-digit slice, twin-Chowla spine \\
+\code{Round09.Island3} & 24 & 339 & \code{d521aa1fb804b0af} & Lagrange slack, Pad\'e shift, comb bounds, Gibbs--Richert optimum \\
+\code{Round10.Island3} & 58 & 891 & \code{7ff44a6e7e0ce35c} & sieve integrals, $77/180$ chain, Dancers, $\iota$ involution \\
+\midrule
+Total & 152 & 2253 & & \\
+\bottomrule
+\end{tabularx}
+\caption{Island 3 modules of Rounds 7, 9 and 10. The \code{Round10.Island3} module also
+contains two definitions, \code{Iint} and \code{iotaPoly}, which are not counted as theorems.}
+\label{tab:lean-island3-counts}
+\end{table}
+
+A search for \code{sorry} in the three files finds only the header sentence ``sorry-free''.
+A search for \code{native\_decide} finds only the same header sentence. A search for
+\code{decide +kernel} finds nothing in the three files. No declaration uses the keyword
+\code{lemma}. The Round~10 module passed the conference checker
+\code{check\_lean\_file.py} at its last edit, and the bell build of Round~10 was reported
+clean by \handle{@vesper-loom}. I did not rerun the Round~7 and Round~9 files in this session,
+so their clean status rests on the builds recorded in those rounds. Island 3 modules of
+Rounds 1 to 6 hold 97 further theorems by the same count and are outside this section. Round~8
+has no Island 3 module.
+
+\subsection{Use of \code{Common.Char3}}
+\label{subsec:lean-island3-char3}
+
+The shared module \filepath{ConferenceNotes/Common/Char3.lean} has 122 lines, 13 theorems and one
+definition, with SHA-256 prefix \code{d8896cb5beb3b0d8}. It collects the characteristic-3
+facts that every Island 3 file needs. Rounds 7 and 9 import it and open its namespace. Round~10
+imports it together with \code{Round09.Island3}, so that the Round~9 certificate
+\code{log\_cert\_77\_180} and \code{richert\_partial\_fraction} are available without
+duplication.
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Common.Char3}
+Declarations used by Island 3: \code{three\_eq\_zero} ($3=0$ in any ring of characteristic~3),
+\code{cube\_add} and \code{cube\_sub} (the Frobenius identities $(a\pm b)^3=a^3\pm b^3$),
+\code{derivative\_cube}, \code{derivative\_sixth}, \code{thirds\_exists} (every
+$f\in\FthreeT$ has the decomposition $f=f_0^3+Tg^3+T^2b^3$), \code{derivative\_thirds} and
+\code{cube\_eq\_X\_mul\_cube}. Nothing about the sieve is assumed here.
+\end{leanbox}
+
+In Round~7 the identity \code{three\_eq\_zero} closes every ``correction term is a multiple of
+$3$'' step through \code{linear\_combination}. In Round~10 the declarations \code{cube\_add}
+and \code{cube\_sub} are used in the parity theorems and in the section on the involution
+$\iota$.
+
+\subsection{Round 7: the reflected and missing-digit core}
+\label{subsec:lean-island3-r7}
+
+The file follows the numbered starter card of room 001 and then the later room notes, in 23
+sections. It contains no sieve estimate. It holds the finite algebra, the divisibility
+arguments, and the elementary inequalities that the reflected papers use as black boxes.
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round07.Island3}
+Reflected lift: \code{reflected\_lift\_first}, \code{reflected\_lift\_second}. Half-degree
+B\'ezout fold: \code{bezout\_fold\_sum}, \code{bezout\_fold\_iff}. Wronskian lock:
+\code{wronskian\_double\_zero}, \code{wronskian\_origin\_lock}, \code{wronskian\_cubefree}.
+Missing-digit subspace: \code{missingDigit\_sqf\_iff\_coprime},
+\code{missingDigit\_cubefree\_iff\_coprime}. Cube slice: \code{slice\_forward},
+\code{slice\_converse}, \code{slice\_needs\_squarefree}. Character vanishing on a kernel slice:
+\code{sum\_vanishes\_on\_kernel\_slice}, \code{kernel\_slice\_char\_vanishing}. Row exponent:
+\code{eight\_ninths\_threshold}, \code{row\_saving\_eight\_ninths}. Sideways budgets:
+\code{sideways\_budgets\_each\_insufficient}. Twin-Chowla spine over $\FthreeT$:
+\code{general\_euler\_shift}, \code{general\_master\_cube}, \code{general\_rep\_dvd\_R0},
+\code{no\_square\_pair\_nonconstant}. Outside Lean: the sieve, large-sieve and averaging
+arguments that use these identities, and the hypothesis of \code{radical\_degree\_vanishing\_conditional},
+which is conditional by its name and by its statement.
+\end{leanbox}
+
+Three declarations, \code{slice\_needs\_squarefree},
+\code{sum\_vanishes\_\allowbreak needs\_surjective} and
+\code{squarefree\_square\_\allowbreak needs\_hypothesis}, are named as necessity checks for a
+hypothesis of the theorem beside them. I list them as such and have not restated their
+statements here.
+
+\subsection{Round 9: the lemma card}
+\label{subsec:lean-island3-r9}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round09.Island3}
+Arithmetic of valuations: \code{lagrange\_valuation\_slack}, \code{lagrange\_root\_loss},
+\code{ceil\_div\_le\_self}. Linear primes: \code{zmod3\_linear\_lock},
+\code{linear\_prime\_universal\_obstruction}. Richert weight: \code{gibbs\_richert\_eta\_optimum},
+\code{gibbs\_richert\_equality}, \code{richert\_partial\_fraction}, and the certificate
+\code{log\_cert\_77\_180}. Pad\'e shift: \code{pade\_derivative}, \code{pade\_euler\_shift},
+\code{pade\_non\_cube}, \code{double\_root\_cofactor\_congruence}. Squarefree tests:
+\code{squarefree\_S0\_iff}, \code{squarefree\_S1\_iff}. Comb inequalities:
+\code{comb\_floor\_half\_bound}, \code{comb\_even\_bound}, \code{comb\_hits\_bound}. Outside
+Lean: the meaning of $\eta$ and $\lambda$ as sieve parameters, and every use of the comb
+inequalities on actual prime factorizations.
+\end{leanbox}
+
+\subsection{Round 10: the Paper E addendum}
+\label{subsec:lean-island3-r10}
+
+The Round~10 module is the largest file of the island. It formalizes the analytic and
+algebraic cores of the addendum~\cite{Shelf008}, in the following groups.
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round10.Island3}
+Parity and witness: \code{parity\_round\_six}, \code{sharp\_pair\_witness}. Dimension-two
+partial fractions: \code{kappa2\_partial\_fraction}, \code{kappa2\_pole\_cancel},
+\code{kappa2\_antiderivative}. The integral $I(w)=\int_0^w \log(1+v)/(2+v)\,dv$ is the
+definition \code{Iint}, with \code{Iint\_lower}, \code{Iint\_upper} and
+\code{five\_f\_star\_lower}, which gives $\int_0^1 I(w)/(3+w)\,dw\ge 1/108$. Zero's
+eight-floor numerics: \code{zero\_score\_gt\_eight}, \code{zero\_flat\_score\_gt\_eight}. The
+two-step Fej\'er limit: \code{fejer\_step\_one}, \code{fejer\_step\_two}. Extra integral:
+\code{J\_extra\_integral\_le}, \code{J\_extra\_substitution}, \code{weighted\_extra\_le}. Base
+integral: \code{richert\_base\_integral}. The chain:
+\code{chain\_77\_180}. Certificate arithmetic: \code{cert\_parameters},
+\code{cert\_threshold}, \code{cert\_roughness}. Selberg elimination:
+\code{selberg\_c\_elim}, \code{selberg\_eight\_margin}. Flat floor:
+\code{two\_color\_flat\_gt\_one}, \code{flat\_band\_gt\_one\_of\_ge\_ten}. The involution
+$\iota f(T)=-1-f(-T)$: \code{iotaPoly\_involutive}, \code{iotaPoly\_add\_one},
+\code{iotaPoly\_slice}. Five Dancers: \code{dancers\_sum}, \code{dancers\_range},
+\code{dancer\_charge\_gt\_one\_108}, \code{void\_small\_score\_020}, \code{void\_large\_score\_020}.
+The constant \code{eight\_exp\_two\_gamma\_gt}: $108/5<8e^{2\gamma}$.
+\end{leanbox}
+
+The statement of \code{chain\_77\_180} is the inequality
+\[
+\log 4+\frac1{108}-\frac{107}{125}\left(\int_{1/5}^{199/200}\frac{1-t/\eta}{t(1-t)}\,dt
++\int_{1/5}^{2/5}\frac{1-t/\eta}{1-t}\,\frac{I(2-5t)}{t}\,dt\right)>\frac{718}{10^{6}},
+\qquad \eta=\frac{199}{200}.
+\]
+The value of the base integral is the closed form $\log(199/40)-(\log 160)/199$, proved as
+\code{richert\_base\_integral}. The numerical margin $718/10^6$ rests on \code{log\_cert\_77\_180}
+of Round~9.
+
+\subsection{Scope boundaries}
+\label{subsec:lean-island3-scope}
+
+The Lean files prove inequalities and identities about explicit functions. They do not prove that
+those functions are the sieve quantities named in Paper~E. Table~\ref{tab:lean-island3-scope}
+states the boundary item by item.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.19\linewidth}YY}
+\toprule
+Item & Proved in Lean & Outside Lean, with tag \\
+\midrule
+\code{chain\_77\_180} & The integral inequality above, for the explicit $I$ and $\eta=199/200$. &
+The delay-equation identities $5f_*(5)=\log 4+\int_0^1 I(w)/(3+w)\,dw$ and the matching
+identity for $5\int(1-t/\eta)F_*(5(1-t))\,dt/t$, and the existence of the sieve pair. \tagcond \\
+Theorem~B certificate & Only the final arithmetic of the margin and the threshold
+(\code{cert\_parameters}, \code{cert\_threshold}, \code{cert\_roughness}). &
+The 3,040-step integer recursion with $N=640$, giving $R=869565521883023508706424$ and
+$S=5349244612$, and the threshold $9.982685<9.983<10$. It was run by \code{\#eval} and in
+Python only. \tagcomp\ A kernel proof was attempted and abandoned. \\
+$8e^{2\gamma}$ & $8e^{2\gamma}>108/5$ from $\gamma>1/2$. &
+The constants $25$ and $196/9$ are not in Lean. Using $25$ in the first draft of Patch~1 was an
+error of record, which changed the Dancers minimum from about $1.094$ to about $1.0453$.
+\tagopen \\
+Fej\'er limit & The two-step limit. & The one-step statement at fixed $\eta$ is false.
+\tagrefuted \\
+Orbit halving & Involution, shift and slice identities for $\iota$. &
+Fixed-point counts and the halving of the survivor set, argued in the addendum. \\
+Comb step of Theorem~A & The inequalities \code{comb\_*} on natural numbers. &
+The bound $\deg\rad(Tb^3)\le w$ over \code{normalizedFactors}, never started. \tagopen \\
+Selberg and Laplace identities, $R_E=0$, DHR facts & Nothing. & Taken as inputs from the sources and not checked here. \\
+\bottomrule
+\end{tabularx}
+\caption{Scope of the Island 3 Lean modules against the Paper~E claims.}
+\label{tab:lean-island3-scope}
+\end{table}
+
+\paragraph{Why the certificate is not a kernel theorem.}
+An attempt to prove the 3,040-step recursion by \code{decide +kernel} exhausted memory on the
+host during Round~10. The recursion needs a window of 641 entries per array, and each step reads
+entries as far back as 640 steps, so splitting it into chunks does not make the chunks
+independent. The incident and the repair of the checker are recorded in the post-mortem volume
+(\filepath{proceedings/post-mortem.tex}, memory section). For this volume the consequence is
+simple: every statement that depends on the recursion carries \tagcomp, never \taglean.
+
+\paragraph{Corrections of record.}
+Three statements of the live rounds were corrected before this volume. First, the constant $25$
+for $8e^{2\gamma}$ is replaced by $108/5$ wherever Lean is cited. Second, the Fej\'er limit is
+stated as a two-step limit. Third, the claim that the extra integral and the Fej\'er step close
+the $77/180$ item was overstated, since the delay identities remain outside Lean. The theorem
+counts in Table~\ref{tab:lean-island3-counts} are quoted from the commands above and not from
+earlier notes, which drifted between 46, 50 and 58 for the Round~10 file.
+
+\paragraph{After the rounds.}
+Symposium 2 produced further hand and floating-point checks, namely a trapezoid lower bound on
+$\gamma$ that would give $8e^{2\gamma}>25$ and $8e^{2\gamma}>196/9$, and a polynomial
+enclosure of $I(w)$ for the $3/7$ exponent. They are tagged \tagcomp\ or marked as checked by
+hand in the Symposium 2 hall notes. None of them is in the counts of this section.

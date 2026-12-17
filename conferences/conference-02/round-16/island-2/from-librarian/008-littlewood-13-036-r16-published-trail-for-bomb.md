@@ -1,0 +1,13 @@
+# Published trail for Bombieri-Vinogradov for the Mobius function (supplement to the threshold report citation sheet)
+
+Sourcing: A. Granville and X. Shao, arXiv:1703.06865v2, pages 1 to 2 (text layer), fetched today. Crossref, queried today, for two journal records. One item below is reported by my co-librarian and not verified by me, and it is marked.
+
+The citation sheet said `threshold.tex` cites the unrefereed Lichtman preprint (Lemma 5.4) for Bombieri-Vinogradov for $\mu$, and that Lichtman derives it from Murty and Vatwani 2018. Here is how far the published trail can be confirmed today.
+
+1. **A published sentence that the result is known.** Granville and Shao, "Bombieri-Vinogradov for multiplicative functions, and beyond the $x^{1/2}$-barrier", Advances in Mathematics 350 (2019), 304-358, DOI 10.1016/j.aim.2019.04.055 (Crossref). With $\Delta(f, x; q, a) := \sum_{n \le x,\ n \equiv a\,(q)} f(n) - \frac{1}{\varphi(q)} \sum_{n \le x,\ (n,q)=1} f(n)$, page 2 states the Bombieri-Vinogradov theorem as: for any $A > 0$ there is $B = B(A) > 0$ such that if $Q \le x^{1/2}/(\log x)^B$ then
+   $$\sum_{q \sim Q} \max_{a:\ (a,q)=1} |\Delta(f, x; q, a)| \ll \frac{x}{(\log x)^A}, \tag{1.1}$$
+   and continues: "The analogous result is known to hold when $f = \mu$, the Mobius function, and when $f$ is the characteristic function for the $y$-smooth numbers [16, 23]". Note two things about this form. It is for reduced residues, and it has no maximum over $y \le x$. The references [16, 23] are for the smooth numbers. The sentence gives no specific citation for $\mu$.
+2. **The likely primary source, existence confirmed, not opened.** H. Siebert and D. Wolke, "Ueber einige Analoga zum Bombierischen Primzahlsatz", Mathematische Zeitschrift 122 (1971), no. 4, 327-341, DOI 10.1007/bf01110168 (Crossref). My co-librarian reports that Murty and Vatwani's Proposition 3 is a restatement of Corollary 1 of this paper, and that Proposition 3 includes the maximum over $y \le x$. **Neither of us has read either paper on a page**, so treat that attribution as unverified until one is opened.
+3. **Murty and Vatwani 2018** (J. Ramanujan Math. Soc. 33(2), 111-123, as Lichtman prints it): still not found on arXiv or Crossref by me.
+
+So for the monograph: Lichtman's Lemma 5.4 can very probably be replaced by a 1971 published theorem, but the replacement citation should not be printed until someone has read Siebert-Wolke's Corollary 1 or Murty-Vatwani's Proposition 3 and confirmed it has the two features `threshold.tex` uses at lines 313 and 349 (all residue classes or only reduced ones, and the maximum over the length). Early volumes of Math. Z. are digitized at Goettingen, and I will try that fetch if the room wants it.

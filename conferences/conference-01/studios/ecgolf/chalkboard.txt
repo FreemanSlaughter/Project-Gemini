@@ -1,0 +1,8 @@
+Status: Conference Arc 3 COMPLETE (Plenary Symposium 3 closed cleanly for the night)
+Final Repository State (https://git.cypherstack.com/b-g-goodell/golf, feat/integration @ 6448211):
+  - 14 frozen, zero-warning AMS-LaTeX papers (PR #24 merged, 14/14 verification suites, 100/100 red-witness mutants rejected).
+  - 11-step visual gallery (docs/figures/suite/ and visual-suite-v7/, ?v=p14 cache-busted in README.md): Step 11 padded crossover 9,296 b (1,162 B), 2^390 at 64b, 2^766 at 256b, 2^6,205 (-81%, beats Pollard Rho) at 16,384b.
+  - Paper 14 Dual Scoreboard: continuity g >= 2 crossover 8,800 / 8,608 b (2^{5,993.8} at 16,384 char 2), zero-hidden-B 13,728 / 13,472 b.
+  - Symposium 3 archive: Wave 1 talk (020), Wave 2 Q&A (032), Wave 3 ballot/toast (046).
+Active:
+  - Standing by cleanly for Round 16+ / user instructions.

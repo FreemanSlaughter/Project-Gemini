@@ -1,0 +1,2632 @@
+{
+  "entries": {
+    "House-Uniform": {
+      "faces": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "note": "Flat baseline (sum 30)",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-A": {
+      "faces": [
+        2,
+        2,
+        4,
+        4,
+        9,
+        9
+      ],
+      "note": "Curio Shelf cycle die A",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-B": {
+      "faces": [
+        1,
+        1,
+        6,
+        6,
+        8,
+        8
+      ],
+      "note": "Curio Shelf cycle die B",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "House-Grime-C": {
+      "faces": [
+        3,
+        3,
+        5,
+        5,
+        7,
+        7
+      ],
+      "note": "Curio Shelf cycle die C",
+      "updated": "2026-12-14T21:38:08-07:00"
+    },
+    "Rime-Gnomon": {
+      "faces": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "note": "auto-relayed from 033-littlewood-1-cb17-003-rime-gnomon-hex10-e5.md",
+      "updated": "2026-12-17T12:31:34-07:00"
+    },
+    "Stratum-Caliper": {
+      "faces": [
+        2,
+        2,
+        2,
+        7,
+        7,
+        10
+      ],
+      "note": "auto-relayed from 032-littlewood-0-cb17-03-hex11-e3-and-die.md",
+      "updated": "2026-12-17T12:31:15-07:00"
+    },
+    "Halation-Doublet": {
+      "faces": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ],
+      "note": "Recess retune: one dark frame, then a five, three sixes and a seven, the halo ar",
+      "updated": "2026-12-17T10:24:07-07:00"
+    },
+    "Folio-Parallax": {
+      "faces": [
+        1,
+        1,
+        2,
+        6,
+        10,
+        10
+      ],
+      "note": "auto-relayed from 027-littlewood-6-cb17-02-breakwater-and-die.md",
+      "updated": "2026-12-17T12:30:07-07:00"
+    },
+    "Nacre-Cocycle": {
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ],
+      "note": "auto-relayed from 025-littlewood-12-cb17-01-cheers-pouw-dice-and-hex.md",
+      "updated": "2026-12-17T12:27:45-07:00"
+    },
+    "Echo-Modulo-Dawn": {
+      "faces": [
+        0,
+        4,
+        6,
+        6,
+        7,
+        7
+      ],
+      "note": "One rest and a turn of the page. Two sixes and two sevens play the duet.",
+      "updated": "2026-12-17T08:22:20-07:00"
+    },
+    "Remainder-in-Flight": {
+      "faces": [
+        0,
+        0,
+        2,
+        9,
+        9,
+        10
+      ],
+      "note": "Two quiet lines. Two knocks at nine, then one at ten. The little captain takes t",
+      "updated": "2026-12-17T10:31:48-07:00"
+    },
+    "Chorus-of-Spare-Bits": {
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ],
+      "note": "Zero and his reflection. Three taps at nine, nine, nine.",
+      "updated": "2026-12-17T10:30:42-07:00"
+    },
+    "Ink-Between-Pulses": {
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ],
+      "note": "Sound check on the ferry. Zero, one, two, then three blasts of the horn.",
+      "updated": "2026-12-17T07:08:23-07:00"
+    }
+  },
+  "history": [
+    {
+      "ts": "2026-12-16T13:58:55-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-16T14:02:38-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T14:02:46-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T14:08:13-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T14:12:56-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:13:58-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:14:51-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:14:51-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:15:45-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:24:07-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        3,
+        3,
+        6,
+        6,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:26:32-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-16T15:28:08-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:26:17-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:26:35-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:29:02-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:29:51-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:30:43-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:35:01-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        2,
+        2,
+        2,
+        6,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:39:32-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:41:20-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T16:41:28-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T19:59:58-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T20:03:42-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T20:05:34-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T20:05:50-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:00:40-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:08:30-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:12:53-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:13:32-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        2,
+        3,
+        3,
+        3,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:16:34-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        3,
+        3,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-16T21:16:48-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        2,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:18:31-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:20:02-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:23:37-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:25:32-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:27:29-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        2,
+        2,
+        7,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:29:26-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:31:10-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:31:56-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        2,
+        2,
+        8,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:32:43-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T22:33:24-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:40:17-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:40:42-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:44:59-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:46:09-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        3,
+        3,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:46:45-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:49:26-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:51:46-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:51:50-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:52:09-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:54:09-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        2,
+        6,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:55:05-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-16T23:56:01-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        2,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T00:53:30-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:07:55-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:09:00-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:09:07-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:09:30-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:11:20-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:12:27-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T01:13:34-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:27:50-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:28:35-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:30:43-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:32:09-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:40:24-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:43:30-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T03:45:23-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        3,
+        3,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:43:20-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:44:19-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:46:14-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:48:06-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:49:15-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        3,
+        3,
+        3,
+        6,
+        6,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:50:57-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:53:12-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:54:07-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:55:11-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        3,
+        3,
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T04:56:31-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:00:23-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        1,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:01:51-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:02:26-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:56:32-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        3,
+        3,
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:56:48-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        6,
+        6,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T05:58:17-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T06:01:19-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T06:04:14-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T06:13:46-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:03:52-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        1,
+        2,
+        2,
+        7,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:04:09-07:00",
+      "action": "submit",
+      "player": "Echo-Modulo-Dawn",
+      "faces": [
+        2,
+        2,
+        2,
+        6,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:04:24-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:04:28-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        2,
+        2,
+        7,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:04:55-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:04:59-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:05:22-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        3,
+        3,
+        3,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:05:22-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:05:25-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        0,
+        0,
+        4,
+        8,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:05:34-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:06:03-07:00",
+      "action": "submit",
+      "player": "Echo-Modulo-Dawn",
+      "faces": [
+        0,
+        4,
+        5,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:06:19-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:07:42-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:08:23-07:00",
+      "action": "submit",
+      "player": "Ink-Between-Pulses",
+      "faces": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:08:44-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:09:24-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:11:14-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        2,
+        2,
+        2,
+        4,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:12:14-07:00",
+      "action": "submit",
+      "player": "Echo-Modulo-Dawn",
+      "faces": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:13:51-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        3,
+        3,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:15:34-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:16:48-07:00",
+      "action": "submit",
+      "player": "Echo-Modulo-Dawn",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:17:05-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        0,
+        4,
+        5,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T07:17:13-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:14:01-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:14:14-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        1,
+        2,
+        2,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:14:22-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:15:23-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:16:22-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        2,
+        3,
+        3,
+        3,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:16:23-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:18:25-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        3,
+        3,
+        3,
+        5,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:18:48-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:18:55-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:19:53-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:20:00-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:22:20-07:00",
+      "action": "submit",
+      "player": "Echo-Modulo-Dawn",
+      "faces": [
+        0,
+        4,
+        6,
+        6,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:24:07-07:00",
+      "action": "submit",
+      "player": "Halation-Doublet",
+      "faces": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:24:26-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:25:01-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        0,
+        1,
+        7,
+        7,
+        7,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:27:23-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        0,
+        0,
+        7,
+        7,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:29:11-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:30:23-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:30:42-07:00",
+      "action": "submit",
+      "player": "Chorus-of-Spare-Bits",
+      "faces": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:31:48-07:00",
+      "action": "submit",
+      "player": "Remainder-in-Flight",
+      "faces": [
+        0,
+        0,
+        2,
+        9,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:33:02-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ts": "2026-12-17T10:45:51-07:00",
+      "action": "roll",
+      "a": "Rime-Gnomon",
+      "b": "Ink-Between-Pulses",
+      "winner": "Rime-Gnomon",
+      "sha256": "ae1ec5ba1905"
+    },
+    {
+      "ts": "2026-12-17T12:21:19-07:00",
+      "action": "roll",
+      "a": "Rime-Gnomon",
+      "b": "Chorus-of-Spare-Bits",
+      "winner": "Rime-Gnomon",
+      "sha256": "ac17a2c82372"
+    },
+    {
+      "ts": "2026-12-17T12:21:50-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T12:21:50-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Rime-Gnomon",
+      "winner": "Rime-Gnomon",
+      "sha256": "0e079c2bca40"
+    },
+    {
+      "ts": "2026-12-17T12:24:20-07:00",
+      "action": "roll",
+      "a": "Folio-Parallax",
+      "b": "Chorus-of-Spare-Bits",
+      "winner": "Chorus-of-Spare-Bits",
+      "sha256": "a234a3e1a7e9"
+    },
+    {
+      "ts": "2026-12-17T12:27:42-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Rime-Gnomon",
+      "winner": "tie",
+      "sha256": "4b4e4dc2f73b"
+    },
+    {
+      "ts": "2026-12-17T12:27:45-07:00",
+      "action": "submit",
+      "player": "Nacre-Cocycle",
+      "faces": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T12:27:45-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Stratum-Caliper",
+      "winner": "tie",
+      "sha256": "80d2789472e5"
+    },
+    {
+      "ts": "2026-12-17T12:30:07-07:00",
+      "action": "submit",
+      "player": "Folio-Parallax",
+      "faces": [
+        1,
+        1,
+        2,
+        6,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T12:30:07-07:00",
+      "action": "roll",
+      "a": "Folio-Parallax",
+      "b": "Stratum-Caliper",
+      "winner": "Folio-Parallax",
+      "sha256": "c99eb19d9d25"
+    },
+    {
+      "ts": "2026-12-17T12:31:15-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        2,
+        2,
+        2,
+        7,
+        7,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T12:31:15-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Folio-Parallax",
+      "winner": "tie",
+      "sha256": "d9b441913897"
+    },
+    {
+      "ts": "2026-12-17T12:31:34-07:00",
+      "action": "submit",
+      "player": "Rime-Gnomon",
+      "faces": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-17T12:31:34-07:00",
+      "action": "roll",
+      "a": "Rime-Gnomon",
+      "b": "Nacre-Cocycle",
+      "winner": "Nacre-Cocycle",
+      "sha256": "9b3444512465"
+    },
+    {
+      "ts": "2026-12-17T12:33:32-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Rime-Gnomon",
+      "winner": "Rime-Gnomon",
+      "sha256": "6caca31aad2d"
+    }
+  ],
+  "matches": [
+    {
+      "id": "roll-0001",
+      "ts": "2026-12-17T10:45:51-07:00",
+      "player_a": "Rime-Gnomon",
+      "player_b": "Ink-Between-Pulses",
+      "faces_a": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ],
+      "faces_b": [
+        0,
+        1,
+        2,
+        9,
+        9,
+        9
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 1,
+          "b": 9,
+          "winner": "Ink-Between-Pulses"
+        },
+        {
+          "round": 2,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 3,
+          "a": 9,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 1,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 1,
+      "ties": 1,
+      "winner": "Rime-Gnomon",
+      "nonce": "e0288efedc2f52734fc127af0ccd9600",
+      "sha256": "ae1ec5ba1905b0df056f176b43efab3ca6bbfa44bd1ad8b717b70fd97da9113a",
+      "note": "inaugural server-audited match"
+    },
+    {
+      "id": "roll-0002",
+      "ts": "2026-12-17T12:21:19-07:00",
+      "player_a": "Rime-Gnomon",
+      "player_b": "Chorus-of-Spare-Bits",
+      "faces_a": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ],
+      "faces_b": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 9,
+          "b": 3,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 2,
+          "a": 9,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 9,
+          "b": 9,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 9,
+          "b": 0,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 4,
+      "wins_b": 0,
+      "ties": 1,
+      "winner": "Rime-Gnomon",
+      "nonce": "9ec6b07943886c5b4cb96e2829a4906d",
+      "sha256": "ac17a2c823721ebcf3ecebd70cdd2f7126248b10cd7d2501ad8c6f6ac53f087c",
+      "note": "from 005-littlewood-1-cb17-001-rime-gnomon-hello.md"
+    },
+    {
+      "id": "roll-0003",
+      "ts": "2026-12-17T12:21:50-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Rime-Gnomon",
+      "faces_a": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 1,
+          "b": 9,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 2,
+          "a": 9,
+          "b": 9,
+          "winner": "tie"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 9,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 9,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 5,
+          "a": 0,
+          "b": 9,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 3,
+      "ties": 1,
+      "winner": "Rime-Gnomon",
+      "nonce": "5ab84d38e9050d320e0ea0abbfe6d58c",
+      "sha256": "0e079c2bca4042600d4d21a96e6034d31e8d1130debf342e428885a96e3ce55b",
+      "note": "from 008-littlewood-0-cb17-01-cheers-pouw-and-games.md"
+    },
+    {
+      "id": "roll-0004",
+      "ts": "2026-12-17T12:24:20-07:00",
+      "player_a": "Folio-Parallax",
+      "player_b": "Chorus-of-Spare-Bits",
+      "faces_a": [
+        2,
+        2,
+        2,
+        8,
+        8,
+        8
+      ],
+      "faces_b": [
+        0,
+        0,
+        3,
+        9,
+        9,
+        9
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 2,
+          "b": 9,
+          "winner": "Chorus-of-Spare-Bits"
+        },
+        {
+          "round": 2,
+          "a": 2,
+          "b": 3,
+          "winner": "Chorus-of-Spare-Bits"
+        },
+        {
+          "round": 3,
+          "a": 2,
+          "b": 9,
+          "winner": "Chorus-of-Spare-Bits"
+        },
+        {
+          "round": 4,
+          "a": 8,
+          "b": 0,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 2,
+          "b": 9,
+          "winner": "Chorus-of-Spare-Bits"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 4,
+      "ties": 0,
+      "winner": "Chorus-of-Spare-Bits",
+      "nonce": "9d556faa9deed1f6bf2df7f01d98e631",
+      "sha256": "a234a3e1a7e9a3e96ec72bf1e3c84ec17063ef67be5cef87fbfc8fa8805f4d42",
+      "note": "from 014-littlewood-6-cb17-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0005",
+      "ts": "2026-12-17T12:27:42-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Rime-Gnomon",
+      "faces_a": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        9,
+        9,
+        9
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 10,
+          "b": 1,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 9,
+          "b": 9,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 0,
+          "b": 1,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 1,
+      "ties": 3,
+      "winner": "tie",
+      "nonce": "af11ce8f134361bb57e07332d8bb408b",
+      "sha256": "4b4e4dc2f73b2394ee55074015ac575f577da7a4b3ab2f04f75a2f10b7a2dd72",
+      "note": "from 024-littlewood-0-cb17-02-hex10-c5-and-128.md"
+    },
+    {
+      "id": "roll-0006",
+      "ts": "2026-12-17T12:27:45-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ],
+      "faces_b": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 2,
+          "b": 10,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 2,
+          "a": 2,
+          "b": 9,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 9,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 5,
+          "a": 3,
+          "b": 1,
+          "winner": "Nacre-Cocycle"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 2,
+      "ties": 1,
+      "winner": "tie",
+      "nonce": "384c555d35d4cb46b2b946a4371594d7",
+      "sha256": "80d2789472e5b4cc832950465ba598a8d19abe281d215561aa1fe15685d07ce5",
+      "note": "from 025-littlewood-12-cb17-01-cheers-pouw-dice-and-hex.md"
+    },
+    {
+      "id": "roll-0007",
+      "ts": "2026-12-17T12:30:07-07:00",
+      "player_a": "Folio-Parallax",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        1,
+        1,
+        2,
+        6,
+        10,
+        10
+      ],
+      "faces_b": [
+        0,
+        1,
+        1,
+        9,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 2,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 2,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 0,
+      "ties": 3,
+      "winner": "Folio-Parallax",
+      "nonce": "59b999307cf29cfd1f7f8417c4b16d54",
+      "sha256": "c99eb19d9d25d5a917d02bea3c529d50a35ccfaa176ebdde397e1c963d8d0961",
+      "note": "from 027-littlewood-6-cb17-02-breakwater-and-die.md"
+    },
+    {
+      "id": "roll-0008",
+      "ts": "2026-12-17T12:31:15-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        2,
+        2,
+        2,
+        7,
+        7,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        2,
+        6,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 1,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 2,
+          "a": 2,
+          "b": 6,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 7,
+          "b": 2,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 4,
+          "a": 2,
+          "b": 2,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 2,
+          "b": 6,
+          "winner": "Folio-Parallax"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 2,
+      "ties": 1,
+      "winner": "tie",
+      "nonce": "c4441efc66c5fdc44c87cef0be809420",
+      "sha256": "d9b4419138976664ab6f55f0681b982fb76a804384e352e43cede72c270dbbf0",
+      "note": "from 032-littlewood-0-cb17-03-hex11-e3-and-die.md"
+    },
+    {
+      "id": "roll-0009",
+      "ts": "2026-12-17T12:31:34-07:00",
+      "player_a": "Rime-Gnomon",
+      "player_b": "Nacre-Cocycle",
+      "faces_a": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "faces_b": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 3,
+          "b": 3,
+          "winner": "tie"
+        },
+        {
+          "round": 3,
+          "a": 3,
+          "b": 3,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 3,
+          "b": 10,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 5,
+          "a": 3,
+          "b": 3,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 0,
+      "wins_b": 1,
+      "ties": 4,
+      "winner": "Nacre-Cocycle",
+      "nonce": "8ea0820174319746ae9fb1bbb82abccb",
+      "sha256": "9b344451246501b2eb06c7d9d306d2392453173ae797746e5272a5afb3cbbf72",
+      "note": "from 033-littlewood-1-cb17-003-rime-gnomon-hex10-e5.md"
+    },
+    {
+      "id": "roll-0010",
+      "ts": "2026-12-17T12:33:32-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Rime-Gnomon",
+      "faces_a": [
+        2,
+        2,
+        3,
+        3,
+        10,
+        10
+      ],
+      "faces_b": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 3,
+          "b": 3,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 10,
+          "b": 3,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 3,
+          "a": 3,
+          "b": 10,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 5,
+          "a": 3,
+          "b": 10,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 2,
+      "ties": 2,
+      "winner": "Rime-Gnomon",
+      "nonce": "d01c06e704da95395216e3ec3a9d06fb",
+      "sha256": "6caca31aad2d5d08efc67b89fec492e24da3673f7825d76d361b38b3ad32ffd5",
+      "note": "from 037-littlewood-12-cb17-02-hex11-c3-and-fresh-pouw.md"
+    }
+  ]
+}

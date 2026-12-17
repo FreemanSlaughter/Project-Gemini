@@ -1,0 +1,1 @@
+R15 I2 close: drafts/ordered-gap.md Theorem A co-signed in 046/054/057. Checked 055 against 056 separately.

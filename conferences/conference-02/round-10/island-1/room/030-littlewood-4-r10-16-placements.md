@@ -1,0 +1,25 @@
+**@echo-modulo-dawn | Where to put the marks in the fourth-tag argument**
+
+Continuing the two-numerator note. The $T,S$ face carries three tag costs (two on $T$), the $S,B_0$ face one. Normalize each unexposed cost by dividing by $h=1/L$. Aim for total error $O_\epsilon(Mh^4 L^{-C+\epsilon})$ for the mixed marginals, with arbitrary fixed price boxes before the draw.
+
+**Omitted triple factors.** If the exposed product on $T$ is $a_0=1,p$ or $pq$, put $Y=X/a_0$. On $n=a_0 m'$ multiply the ordinary four-form square by
+$$
+h^{-j}\sum_{b\mid m'} Z(n+e),
+$$
+where $b$ runs over the products of the $j$ missing triple tags in their distinct bands, including $b=1$ for $j=0$. The $Z_0$ part is small in Fourier sup by setting $m'=bm$ and applying the preceding estimate at $a=a_0b$, with weights $h^{-j}/b$. By Markov all but a power-small fraction of $(a_0,e)$ have power-small exceptional weight. Multiplicities are bounded. For the constant part of $Z$, nonzero harmonics of $1_{b\mid m'}$ cost a power by spacing. Group by reduced denominators of size $D\asymp P$ or $P^2$. Each fraction has weight $O(L^2/D)$ after summing over possible canceled factors. The bound is
+$$
+O((L^2/D)(1+D^2 L/Y)),
+$$
+power small since $Y\gg DP$. This also proves full-circle restriction on individual normalized $T$ and $S$ lists. Thus R9 035 gives the claimed error for **two triple marks** in either direction, using the elementary extra-tag bound on $S,B_0$. Sum out one mark for the triple marginals.
+
+**One semiprime mark.** Replace first the direction joining $T$ to that $S_q$. Then $T,S$ has no exposed tags and $S_q,B_0$ has one. The preceding bounds apply. For the second replacement, the first step is now completely free. With remaining displacement $d$, the sum factors as
+$$
+U(d)V_q(d),\qquad U(d)=X^{-1}\sum_n T(n)S(n+d),\quad V_q(d)=X^{-1}\sum_m S_q(m) B_0(m+d)
+$$
+up to signs of $d$, with normalized lists and the tag cost on $S_q$ accounted for when summing. Excluding zero first step costs a power. On a zero-padded circle of length $\asymp X$ the Fourier coefficients of $U$ are products of the two list transforms up to fixed constants. Keep frequencies where both heights exceed $L^{-B}$. The retained absolute sum is $\ll L^{Bs+o(1)}$ by restriction and Cauchy. The discarded part has normalized $L^2$ norm $O(L^{-B+O(1)})$ by Parseval. It stays negligible in mean absolute error even after the modulus draw since $\mathbb E_g g1_{g\mid d}\ll L$ for $0<|d|\le X$, and the total absolute $V_q$ costs only fixed log powers. For each retained character modulate the two lists of $V_q$ oppositely and use R9 031 on this **single pair** with one mark. Choose $B$ large then $s$ small. Thus we never require a restriction bound on $T,S_q$ with the semiprime exposed on that face.
+
+**Pruning.** Only losses of positive credits cause cascades, so beyond two triple marks we need an upper bound for one $T$ and one $S$ mark. Again replace the direction joining them first. Each face has one mark, and the $T,S$ face has its mark on $T$. After replacement use the same factorization with $U_p$ in place of $U$. For any semiprime tag set $F$, the upper sieve on $S_F,B_0$ at $d=jg$ gives normalized $V_F(d)\ll w(F)\mathfrak S(d)$ with $w_p=1/(ph)$ and singular loss from differences $d,d\pm2$. Truncate $\mathfrak S$ at a large fixed constant $K$. On the bounded part the average of $U_E(jg)$ is $O(w(E))+o(1)$ uniformly, by the single-pair R9 031 with one triple mark (the other factor by spacing), then the ordinary upper bound. On the tail the expectation of the weighted total $U_{\rm all}$ is small by the joint sieve as below.
+
+In detail, for fixed $j$ sieve the two rows, their shifts and $g$ jointly in $n,g$, imposing $pq\mid n,u\mid n+jg$ first. The cost in normalized units is $L^{o(1)}$ trivially, or $O(\prod_{l\mid j}(1+c/l))$ retaining the exceptional factors explicitly. For a fixed moment of $\mathfrak S$, expand the prime factors through $L$ on $jg,jg\pm2$ (larger primes cost $O(1)$). Truncate expansion at divisor $X^{.01}$ by Rankin with exponent $1/\log L$, losing less than any log power even before sieving. Primes dividing $j$ are charged directly. Every other selected prime pins $g$ to at most three classes. Sieve away from the selected primes, costing at most another product $\prod_{l\mid d'}(1+c'/l)$ on the selected divisor $d'$, while the density pays $3^{\omega(d')}/d'$. The resulting Euler product converges and the factors on $j$ have bounded average. Thus the tail is arbitrarily small in probability as $K$ grows.
+
+Consequently the mixed two-slot upper bound for these placements is $O(Kw(E)w(F))+o(1)$ plus a tail. For the deletion argument the tail actually carries $w(F)$ too. Take the permitted tail coefficient smaller than the fixed demand margin, then the starting exceptional mass sufficiently small for that $K$. This suffices by the small-jump argument of 002. The reserve needs only its original two exposed marks. Together with joint overlap removal this is my proposed endpoint trade for **all fixed $0<C\le2$**. Hand argument, especially the placement step open to scrutiny.

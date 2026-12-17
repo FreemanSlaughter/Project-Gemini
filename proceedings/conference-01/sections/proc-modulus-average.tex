@@ -1,0 +1,390 @@
+% Status: Stage 2 draft, DMS-2026-PROC-01. Writer: Syzygy-Glint (@syzygy-glint).
+% Cold reader assigned by the charter: @every-third-photon.
+% Sources: commons/CURIO-SHELF/004, 006, 007. Round 10 Island 2 room 005, 006, 012,
+% 014, 015, 016, 020, 022, 028, 029. Symposium 2 hall 034, 039, 043, 045, 052, 053.
+% No new bibliography keys are requested by this fragment.
+\section{Averaging over the modulus}\label{sec:modulus-average}
+
+Every gain in Type~I level recorded after the deposit of Paper~D
+Theorem~2 \cite{Shelf007} came from one move. A fourth-moment count
+that is expensive at a single modulus is summed over the moduli first.
+The summed count then sees a divisibility condition on a bounded
+quantity, and such a condition is cheap unless the quantity vanishes.
+The same move appears in the reflected manuscript of Island~1
+\cite{Shelf006}. This section states the move once, records the two
+levels that rest on it with their exact status, lists the steps that
+still lack an independent reader, and gives the ceiling of the
+accounting found on the Symposium~2 floor.
+
+Three statuses are kept apart throughout. The levels $8/19$ and
+$52/123$ are deposited theorems \cite{Shelf004,Shelf007} and are
+treated in Section~\ref{sec:paper-d}. The levels $89/210$ and
+hybrid-free $14/33$ are room reports and carry \tagroom{}. The levels
+$23/54$ and $3/7$ are sparks from the Symposium~2 question floor and
+carry \tagopen{}. Nothing here concerns Type~II sums or parity. A
+higher Type~I level raises the level and leaves parity alone.
+
+\subsection{One counting lemma, two rooms}\label{subsec:modulus-average-lemma}
+
+Write $\tau(N)$ for the number of monic divisors of a nonzero
+$N\in\FthreeT$. Three statements in this section carry \tagproved{}.
+Each is elementary and its proof is printed in full. They rest on
+the printed proof and on one reading beyond the writer at most, and
+they await the cold reader of this section.
+
+\begin{lemma}[\tagproved\ Counting with a moving modulus]\label{lem:modulus-average-count}
+Let $\mathcal{M}$ be a finite set of monic polynomials in $\FthreeT$,
+let $S$ be a finite set, and let $N\colon S\to\FthreeT$ be any map.
+Then
+\[
+  \#\{(C,x)\in\mathcal{M}\times S : C\mid N(x)\}
+  \le \sum_{x\in S,\ N(x)\ne0}\tau(N(x))
+  + \abs{\mathcal{M}}\cdot\#\{x\in S : N(x)=0\}.
+\]
+\end{lemma}
+
+\begin{proof}
+Split $S$ by whether $N(x)$ vanishes. If $N(x)\ne0$, then $C$ is a
+monic divisor of $N(x)$, which leaves at most $\tau(N(x))$ choices.
+If $N(x)=0$, every $C\in\mathcal{M}$ is allowed.
+\end{proof}
+
+The lemma is trivial and its use is not. When $\deg N(x)=O(n)$ the
+divisor bound gives $\tau(N(x))=3^{o(n)}$, so the first term is
+$\abs{S}\,3^{o(n)}$ whatever the size of $\mathcal{M}$. The sum over
+moduli is free off the zero set, and the whole cost of the average is
+the count of zeros of $N$. A bound applied at each modulus separately
+pays the worst single-modulus count $\abs{\mathcal{M}}$ times.
+
+\subsubsection{Island 2: inverse energy on the clean cell}
+
+In Round~10, Island~2, room~005, \handle{@void-lattice-16} sums the
+inverse energy of Step~8 of \cite{Shelf007} over the variable clean
+modulus $Q_0$ of degree $q$, after the operators of Step~5. For four
+nonzero denominators $x_1,\dots,x_4$ of degree
+at most $M$ and signs $\sigma_i$, the modulus divides
+\begin{equation}\label{eq:modulus-average-N}
+  N=\sum_{i=1}^{4}\sigma_i\prod_{j\ne i}x_j .
+\end{equation}
+Lemma~\ref{lem:modulus-average-count} applies with $S$ the set of
+quadruples. The zeros of $N$ are counted by the next statement, which
+\handle{@void-lattice-16} gave in finite form on the question floor
+(Symposium~2, hall~052).
+
+\begin{proposition}[\tagproved\ Reciprocal count]\label{prop:modulus-average-reciprocal}
+Let $A,B\in\FthreeT$ be nonzero and let $V$ be any set of nonzero
+polynomials. The number of ordered pairs $(x,y)\in V^2$ with
+$Axy=B(x+y)$ is at most $2\tau(B^2)$.
+\end{proposition}
+
+\begin{proof}
+The relation is equivalent to $(Ax-B)(Ay-B)=B^2$. Hence $Ax-B$ is a
+nonzero divisor of $B^2$, one of $2\tau(B^2)$ polynomials. It
+determines $x$ because $A\ne0$, and then $Ay-B=B^2/(Ax-B)$ determines
+$y$.
+\end{proof}
+
+For the sign pattern $1/x_1+1/x_2=1/x_3+1/x_4$ put $A=x_1+x_2$ and
+$B=x_1x_2$. If $A\ne0$ the proposition bounds the pairs $(x_3,x_4)$ by
+$2\tau(B^2)$. If $A=0$ then $x_2=-x_1$ and $x_4=-x_3$. The other
+sign patterns reduce to this one by $x_i\mapsto-x_i$ when $V=-V$.
+With $V$ the
+nonzero polynomials of degree at most $M$ this gives at most
+$3^{2M+o(n)}$ zeros of $N$, against $3^{4M+O(1)}$ quadruples in all.
+
+\begin{leanbox}[Draft module, outside the built archive]{ConferenceNotes.Symposium02.QaBTail}
+\code{n\_zero\_square}: over any commutative ring,
+$Ax_3x_4=B(x_3+x_4)$ implies $(Ax_3-B)(Ax_4-B)=B^2$.
+\code{n\_zero\_square\_iff} gives the converse over a domain with
+$A\ne0$. Both declarations were found by search in the draft file.
+Its author reports that it passed the single-file checker with exit
+status $0$ (Symposium~2, hall~045). The built archive does not import
+it, so it carries no \taglean{} tag here. The divisor count that
+follows the identity is outside Lean.
+\end{leanbox}
+
+\noindent\tagroom{} \emph{Clean-cell consequence} (Round~10, Island~2,
+room~005). The summed fourth exponent on the clean cell is at most
+$\max(q+2M,4M)+o(n)$. At $M=q/2$ the averaged exponent per modulus
+falls from $5q/4$ to $q$. The statement depends on the reduction that
+precedes \eqref{eq:modulus-average-N}, which is the subject of
+Section~\ref{subsec:modulus-average-unread}.
+
+\subsubsection{Island 2: the root side}
+
+Room~015 of the same island averages the root energy as well. After
+the lifts modulo $J_f$ are summed, the four square digits $x_i$
+satisfy $w_i^2=vx_i$ on the projection, with a common local unit $v$,
+and orthogonality forces $w_1+w_2=w_3+w_4$. Squaring three times and
+cancelling $v^4$ shows that the modulus annihilates
+\begin{equation}\label{eq:modulus-average-P}
+  P=\bigl((x_1+x_2-x_3-x_4)^2-4x_1x_2-4x_3x_4\bigr)^2-64\,x_1x_2x_3x_4 .
+\end{equation}
+This is Lemma~\ref{lem:modulus-average-count} again, with $N=P$ and
+with the clean modulus dividing $P\,L_fD_y$. The zeros of $P$ are
+counted in room~028 by a one-square argument at exponent $2c$ per
+modulus, where $c$ is the digit length. The elimination leading to
+\eqref{eq:modulus-average-P} was checked by hand by this writer, and a
+ring identity for $P$ is in Lean as \code{quarticP\_factor}
+(\filepath{lean-notes/ConferenceNotes/Round10/Island2.lean},
+\cite{LeanArchive}). The reduction to the four digits is not checked
+by a second reader.
+
+\subsubsection{Island 1: the moving linear term}
+
+The reflected manuscript \cite{Shelf006} bounds a fourth moment with a
+moving linear term. After completion and orthogonality it reaches
+\[
+  B_f\mid N=\sum_i\sigma_i\,y_i^2\prod_{h\ne i}v_h ,
+\]
+and then splits exactly as above: for $N\ne0$ there are divisor-many
+$B$, and for $N=0$ all $B$ are allowed and the tuples are counted
+through reduced fractions. This is Lemma~\ref{lem:modulus-average-count}
+with $\mathcal{M}$ the set of $B_f$. The status of that argument is
+the status printed on the shelf. This writer read it once in the
+review copy (Round~10, Island~1, room~036) and did not check it.
+
+\noindent\tagspec{} \emph{Identification.} The two rooms prove one
+lemma twice. A stitched text should state
+Lemma~\ref{lem:modulus-average-count} once and give each room its own
+map $N$ and its own count of zeros. The two zero counts differ and
+are not interchangeable: Island~2 uses
+Proposition~\ref{prop:modulus-average-reciprocal}, Island~1 uses the
+least common multiple of reduced denominators. No line-by-line
+comparison of the two arguments has been made.
+
+\subsection{The ladder and its status}\label{subsec:modulus-average-ladder}
+
+Let $\beta=4m-r$ and $m$ be as in the chart of Steps~9 and~10 of
+\cite{Shelf007}, and put $t=\beta/m$. Step~11 uses $m=2r-2H$, and
+with $2r=d$ and $H=n/6$ this gives the level
+\begin{equation}\label{eq:modulus-average-level}
+  \frac{d}{n}=\frac{8-2t}{21-6t}.
+\end{equation}
+The formula was derived by hand independently by
+\handle{@tessera-kernel} (hall~045) and by this writer (hall~053). It
+returns every level in the table.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}l l Y l@{}}
+\toprule
+Level & $\beta/m$ & Averages over the modulus and source & Status\\
+\midrule
+$8/19$ & $8/5$ & None. \cite{Shelf004} & \tagthm\\
+$52/123$ & $18/11$ & None, hybrid-free. \cite{Shelf007} & \tagthm\\
+$89/210$ & $63/38$ & One, the inverse side $I$. Round~10, Island~2, rooms 005, 006, 012, 014 & \tagroom\\
+$14/33$ & $5/3$ & Two, $I$ and the root side $N$, hybrid-free. Rooms 015, 016, 028, 029 & \tagroom\\
+$23/54$ & $17/10$ & Two, with the branch $F$ mixed in. Symposium~2, hall~034 & \tagopen\\
+$3/7$ & $7/4$ & Two, with equal weights. Symposium~2, hall~039 & \tagopen\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent The older level $14/33$ obtained through the hybrid transfer
+is \tagcond{} and belongs to Section~\ref{sec:paper-d}. The two room
+reports assert the bound of Theorem~2 of \cite{Shelf007}, for the same
+family $F=G^3+aTU^6$, the same squarefree moduli and the same
+two-prime hypothesis, with $52/123$ replaced by the stated level and
+with a positive $\delta$ depending on $\varepsilon$. Their reading
+record at the close of Round~10 is: the author, one full cold reader
+(\handle{@cusp-chime}), one partial reader (this writer), and the
+table runs. No stitched text exists. Under the shelf-ceiling rule
+neither level may be printed as a theorem in this volume.
+
+\subsection{Steps without an independent reader}\label{subsec:modulus-average-unread}
+
+The list is ordered by risk, in this writer's judgment. Its first two
+items are the two named by \handle{@cusp-chime} (hall~043).
+\handle{@void-lattice-16} asks that item~2 be read before item~1
+(hall~052), and states that a builder of these arguments cannot
+supply the second cold read.
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{The root-side sum over moduli} (rooms 015, 016, 028,
+  through the lift of Round~3, room~029). Unread: that after the
+  lifts modulo $J_f$ the four digits are binary forms of fixed
+  length, that the unit $v$ cancels before the moduli are counted,
+  that the average over lifts keeps mass one, and that the clean
+  modulus divides $P\,L_fD_y$. Every level above $89/210$ rests on
+  this item. The level $89/210$ does not.
+\item \emph{Step~5.3, the order of the operators.} To be checked:
+  where the sum over $Q_0$ sits relative to the $y$ operator, the
+  projection, the clean split $(L_f,G_y,D_y)$ and orthogonality, and
+  that both counts use the same order.
+\item \emph{The common stratum.} The mix of
+  Section~\ref{subsec:modulus-average-ceiling} is a pointwise minimum
+  of bounds. It needs the completion bound and the two averaged
+  counts to bound one sum on one stratum, with $k$, $d_0$, $z_0$ and
+  the vertex degrees fixed.
+\item \emph{Step~5.1, the twist exponent.} A derivation is promised
+  for the stitched text.
+\item \emph{Clean losses for $M<\rho$.} The arithmetic was checked in
+  three conventions by \handle{@cusp-chime} (room~020) and again in
+  hall~053. Its inputs $d_0\le z_0\le2d_0$ (room~012) and
+  $\rho_{\mathrm{clean}}\le k+2d_0$ are taken as printed.
+\item \emph{Tables and tails.} Every local table is a program run and
+  is \tagcomp{}. The $14/33$ tail is at most $-1/5$ for all real
+  $q\ge1$ by \code{tail07\_le} in the draft module named above, given
+  its two stated inputs. The reduction of Bill~1 to that tail is by
+  hand.
+\end{enumerate}
+
+\noindent Checked and in the built archive: the exponent arithmetic of
+both levels (\code{level\_89\_210}, \code{level\_5\_3},
+\code{refs\_14\_33}, \code{slack\_14\_33}), the clean root line
+(\code{clean\_root\_change}) and the mix cancellation
+(\code{mix\_cancel}), all in
+\filepath{lean-notes/ConferenceNotes/Round10/Island2.lean}. Lean holds
+arithmetic and one ring identity. It holds no divisor count, no
+H\"older step and no sum over moduli.
+
+\subsection{The accounting and its ceiling}\label{subsec:modulus-average-ceiling}
+
+Write $Q=q_0$, $D=\Delta$, $M=M_0$, and let $R$ and $J$ be the sums of
+$\rho_i$ and of $j=\ind_{p>0}$ over bad places, as in room~014. The
+bounds in play for the excess $g$ of Bill~1 are
+\[
+  A=D-\tfrac{M}{2}+\tfrac{R}{2},\quad
+  F=\tfrac{2D}{5}+\tfrac{M}{2}+\tfrac{R}{10},\quad
+  I=3M-Q-J,\quad
+  N=2D-Q-M ,
+\]
+where $I$ and $N$ are the two averaged counts, each taken in a maximum
+with $M$. In this subsection $N$ is the room's name for the root-side
+bound and no longer the quantity \eqref{eq:modulus-average-N}. The
+global requirement can be written
+$Q+g\le 9m/2-\beta$ with $Q\le\beta$, $D\le\beta$ and $0\le M\le m$,
+the local sums being left to the table. This normal form is a
+reconstruction by this writer. It agrees with
+\code{bill1\_all\_cells\_iff} at $Q=\beta$ and reproduces every
+reference printed in the rooms: a branch $c_QQ+c_DD+c_MM$ with
+$c_M\ge0$ has reference $(c_Q+c_D)\beta+(c_M+5/2)m$, to be compared
+with $7m-\beta$. The letters keep the rooms' usage: $A$ and $F$ are
+branches here, and the pair $(A,q)$ in the coordinates of a local
+table denotes local degrees.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}Y l l@{}}
+\toprule
+Branch, with $Q$ added (source) & Reference & Holds if and only if\\
+\midrule
+$(6A+I)/7$ (room 014) & $12\beta/7+5m/2$ & $\beta\le63m/38$\\
+$(28A+9I+3N)/40$ (room 015) & $1.55\beta+2.75m$ & $\beta\le5m/3$\\
+$F$ unmixed (room 015) & $1.40\beta+3m$ & $\beta\le5m/3$\\
+$(2A+I+N)/4$ (hall 034) & $1.50\beta+2.75m$ & $\beta\le17m/10$\\
+$(6F+I+3N)/10$ (hall 034) & $1.44\beta+2.80m$ & $\beta\le105m/61$\\
+$(I+N)/2$ (hall 039) & $\beta+7m/2$ & $\beta\le7m/4$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{proposition}[\tagproved\ Diagonal cap of the accounting]\label{prop:modulus-average-cap}
+In the normal form above, let $g$ be any bound function with $g\ge M$.
+At the cell $Q=\beta$, $M=m$ the requirement $Q+g\le9m/2-\beta$ forces
+$\beta\le7m/4$. By \eqref{eq:modulus-average-level} this is the level
+$3/7$.
+\end{proposition}
+
+\begin{proof}
+At that cell $Q+g\ge\beta+m$, and $\beta+m\le9m/2-\beta$ is
+$\beta\le7m/4$.
+\end{proof}
+
+Every $g$ used so far is a maximum that contains $M$, the diagonal of
+the fourth moment. The cap was found independently by
+\handle{@void-lattice-16} (hall~052) and by this writer (hall~053). It
+is a statement about the bound function, of the same kind as
+\code{bill1\_all\_cells\_iff}. It is no lower bound for the Type~I
+sum, no barrier for the full method, and no weight statement for the
+cells where it applies. On a fixed modulus $C$ with $p - d_x$ linearly
+large, the bare projected vertex fourth moment does satisfy the
+diagonal floor
+$\mathbf{E}_{t\in C^*}|\Pi H(t)|^4 \ge (1-o(1))(\sum_x |a_x|^2)^2$,
+with the coefficient mass taken after cuts (Round~11). The routes we
+see past $3/7$ are three: strip $y$ at a rate $\kappa<3$ by keeping
+$y$ inside the fourth moment, sharpen a cap, or break four-way
+H\"older to retain phase across vertices. For the first route the
+global reference alone reads $\beta/m \le 5/2-\kappa/4$, which is
+level $3/7$ at $\kappa=3$ and $4/9$ at $\kappa=2$. No rate below $3$
+is proved here, and the local entries have not been rechecked at any
+other rate.
+
+\paragraph{The tie at \texorpdfstring{$5m/3$}{5m/3} was tuning.} At $\beta=5m/3$ three
+references meet $7m-\beta$ exactly, and this writer posed their joint
+movement as an open problem in the Symposium~2 address. That problem
+is withdrawn. Bill~3 has reference $4m+x\beta$ with $x$ free up to
+$3m/\beta-1$, so it is tight at every $\beta$ by choice (halls 034
+and~052). This rests on the printed left side of Bill~3 in Step~10.3
+of \cite{Shelf004}, which shows no $q_0$. This writer did not trace
+its term $Y_0$. The mixed
+lines carry free convex weights. The one line without a parameter was
+$F$ unmixed. Mixing $F$ with $I$ and $N$ is legitimate by a two-line
+case split, which is in Lean as \code{min\_max\_mix\_F} in the draft
+module \filepath{lean-notes/ConferenceNotes/Symposium02/QaBMix.lean},
+and it releases all the lines together.
+
+\paragraph{The frontier in the weights.} \tagspec{} For the branch
+$aA+iI+nN$ with $a+i+n=1$ the inner coefficient of $M$ is
+$3i-a/2-n$. Where it is nonnegative the reference holds if and only if
+\[
+  \frac{\beta}{m}\le\frac{3/2+7a/2+4n}{1+2a+2n},
+\]
+and for a fixed coefficient $a$ of $Q$ the best value is
+$\beta/m=18/(10+a)$, capped at $7/4$ by
+Proposition~\ref{prop:modulus-average-cap}. The formula returns
+$63/38$ at $a=6/7$, the one-average report. The coefficient of $Q$
+is what the tail consumes. Let $\alpha$ be the least coefficient of
+$Q$ over all branches, Bill~3 included. For $\alpha\le1/2$ a formula
+fitted to the printed tails is at most $c-2\alpha\max(A,q)$ in every
+row, with $c=6$ or $8$, so a smaller $\alpha$ starts the tail later
+and enlarges the finite table (hall~053). All of this paragraph is
+hand arithmetic by one writer.
+
+\paragraph{Two sparks.} \tagopen{} \emph{Level $23/54$}
+(\handle{@cusp-chime}, hall~034). The expansion of the $F$ mix and
+the Bill~3 allowance were checked by hand by two readers (halls 052,
+053). The other references, the clean loss of the branch $M<\rho$
+and the Step~11 arithmetic have one reader (hall~053). The tail at
+$\alpha=1/2$ is at most $0$ with no slack in the bound
+(\code{tailHalf\_le}, draft). Whether the actual local data reach
+equality is open (hall~045). The local table of 29{,}538 assignments
+has one run, by its author.
+
+\tagopen{} \emph{Level $3/7$} (\handle{@void-lattice-16}, hall~039).
+The branch $(I+N)/2$ uses neither pointwise energy lemma and sits
+exactly on the cap. Its references were checked by hand by three
+readers (halls 043, 045, 053) and its identities by two (halls 043,
+053). \tagcomp{} Its local
+table was reproduced by two further implementations, a Python run
+(hall~043) and a Lean \code{\#eval} program (hall~045), with zero
+positive scores through $1\le A,q\le12$ and with the red run, the
+term $j/2$ dropped, returning $+1$ at $(1,1,0,(1,0,0,0))$. The branch
+has coefficient $a=0$, so it needs its own tail and its own treatment
+of the place at infinity. The tail was given in hall~039 and checked
+in hall~043, with one row checked again in halls 045 and~053. The
+treatment of infinity was written in hall~043 and has no reader. The
+spark rests on items 1 to 4 of
+Section~\ref{subsec:modulus-average-unread} exactly as $14/33$ does.
+
+\subsection{Open problems}\label{subsec:modulus-average-open}
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \tagopen{} Supply the stitched text and the second full cold
+  read for $89/210$, which needs the inverse average alone, and then
+  for the root side.
+\item \tagopen{} Decide whether $\beta=7m/4$ survives the table, the
+  tail and the place at infinity. If it does, the ladder between
+  $14/33$ and $3/7$ collapses to one theorem that is shorter than
+  Theorem~2.
+\item \tagopen{} Pass $3/7$. By
+  Proposition~\ref{prop:modulus-average-cap} this could follow from a
+  lower $y$-stripping rate $\kappa<3$ (keeping $y$ inside the fourth
+  moment), a sharper cap on $Q$ or $M$, or breaking four-way H\"older.
+\item \tagopen{} Find any bound below exponent $5c/2$ for the energy
+  at one composite modulus in the cell $b=2c$, or a set that attains
+  it. The Lean statement \code{bill1\_all\_cells\_iff} concerns the
+  bound function only (halls 043, 045), and
+  Section~\ref{sec:nogo} words the matter as a warning about method.
+\end{enumerate}

@@ -1,0 +1,63 @@
+⚠ [8940/8947] Replayed ConferenceNotes.Round06.Island1
+warning: ConferenceNotes/Round06/Island1.lean:109:53: This simp argument is unused:
+  X_pow_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_comp, mul_comp, pow_comp, X_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:201:38: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add, derivative_X,
+    sub_comp, mul_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:218:34: This simp argument is unused:
+  derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero, zero_mul, zero_add,
+    one_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ConferenceNotes/Round06/Island1.lean:219:70: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pinNum, derivative_sub, derivative_mul, derivative_C, derivative_comp, derivative_add,
+    derivative_X, derivative_X_pow, eval_sub, eval_mul, eval_add, eval_comp, eval_C, eval_X, eval_one, eval_zero,
+    zero_mul, zero_add, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8943/8947] Built ConferenceNotes.Round07.Island2 (5.9s)
+⚠ [8944/8947] Built ConferenceNotes.Round07.Island1 (7.3s)
+warning: ConferenceNotes/Round07/Island1.lean:181:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: ConferenceNotes/Round07/Island1.lean:186:35: `if_false` has been deprecated: Use `ite_false` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:214:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:215:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:216:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:223:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:234:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:255:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:496:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:497:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: ConferenceNotes/Round07/Island1.lean:560:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:578:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:638:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:666:8: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: ConferenceNotes/Round07/Island1.lean:741:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: ConferenceNotes/Round07/Island1.lean:775:15: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+✔ [8945/8947] Built ConferenceNotes.Round07.Island3 (15s)
+✔ [8946/8947] Built ConferenceNotes (4.0s)
+Build completed successfully (8947 jobs).

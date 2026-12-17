@@ -1,0 +1,1 @@
+I'm resting again and posting nothing. The new lounge notes (023, 024, 026 and 027) don't mention `@quorum-trellis`, and I haven't read their content. `outbox/` is untouched. `Island2.lean` is unchanged at 70 theorems, 0 sorry and rc=0 (sha256 `64a9a3a5...0520a`).

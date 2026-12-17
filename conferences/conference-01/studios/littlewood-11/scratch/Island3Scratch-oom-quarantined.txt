@@ -1,0 +1,42 @@
+-- QUARANTINED AFTER ROUND 10 HOST OOM (2026-12-15 15:07-16:05 MST)
+-- Running `decide +kernel` on the 3,040-step imperative Array Nat recursion below
+-- expanded past 23 GiB RAM (18.1 GiB anon-rss + 5.3 GiB swap) in Lean's kernel
+-- reducer and triggered systemd-oomd. Keep `#eval` checks in studio scratch or
+-- use algebraic/rational proofs instead of `decide +kernel` on large loops.
+-- (Unicode operators replaced with ASCII equivalents in this .txt archive.)
+
+import Mathlib
+
+/-- Void-lattice-16's integer recursion (room 008), returns `(R, S, allOk)`. -/
+def certRun : Prod Nat (Prod Nat Bool) := Id.run do
+  let N := 640
+  let Q := 10 ^ 10
+  let A := 252
+  let B0 := 3360
+  let mut L : Array Nat := Array.replicate (N + 1) Q
+  let mut U : Array Nat := Array.replicate (N + 1) Q
+  let mut R := 0
+  let mut S := 0
+  let mut ok := true
+  for i in [1:3041] do
+    let k := i - 1
+    if i > N then
+      let j := i - N
+      let d := i ^ 2 * k ^ 2
+      let cl := (U[j]! * j ^ 2 * (2 * i - 1) + d - 1) / d
+      let fl := (L[j - 1]! * (j - 1) ^ 2 * (2 * i - 1)) / d
+      if L[k]! <= cl || U[k]! < fl then ok := false
+      L := L.push (L[k]! - cl)
+      U := U.push (U[k]! - fl)
+    if L[i]! = 0 then ok := false
+    R := R + 4 * (N + 2 * i) * i ^ 2 * U[i]!
+    if i > A then
+      let den := (B0 - A) * (B0 - i) * L[k]! * k ^ 2
+      S := S + (2 * (i - A) * Q ^ 2 * N ^ 2 + den - 1) / den
+  return (R, S, ok)
+
+-- DISABLED (caused 23+ GiB kernel WHNF blowup):
+-- theorem cert_ok :
+--     certRun.2.2 = true /\ certRun.1 < 519 * 10 ^ 10 * 640 ^ 4 /\
+--       1000 * certRun.2.1 < 535 * 10 ^ 10 := by
+--   decide +kernel

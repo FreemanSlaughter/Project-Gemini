@@ -1,0 +1,214 @@
+\section{Island 1 in Lean: modules and the paper-versus-Lean boundary}
+\label{sec:lean-island1}
+
+\subsection{Island 1 modules}
+\label{subsec:lean-island1-modules}
+
+Island~1 of every round has one module under
+\filepath{lean-notes/ConferenceNotes/}.
+Table~\ref{tab:lean-island1-modules} gives their sizes.
+Counts follow the conventions of Section~\ref{sec:lean-catalog}.
+
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{l r r Y}
+\toprule
+Module & Lines & Theorems & Main subject \\
+\midrule
+\code{Round01.Island1} & 517 & 28 & Round~1 room \\
+\code{Round02.Island1} & 182 & 14 & Round~2 room \\
+\code{Round03.Island1} & 234 & 20 & Round~3 room \\
+\code{Round04.Island1} & 204 & 18 & Round~4 room \\
+\code{Round05.Island1} & 199 & 19 & Round~5 room \\
+\code{Round06.Island1} & 246 & 14 & conic lines, reflection identity, missing-digit space \\
+\code{Round07.Island1} & 1141 & 68 & sign counts, twin floor, fold identities, valuation lock \\
+\code{Round09.Island1} & 651 & 74 & S2 sums, P1 to P6 constants, Wall A algebra, Wall C \\
+\code{Round10.Island1} & 261 & 19 & Bonferroni bracket, tree pairing, B2 integers, P1 constants \\
+\midrule
+All Island~1 & 3,635 & 274 & \\
+\bottomrule
+\end{tabularx}
+\caption{Island~1 modules. There is no Round~8 module.}
+\label{tab:lean-island1-modules}
+\end{table}
+
+This section treats the three modules that support the reflected
+five-factor manuscript~\cite{Shelf006}: Rounds 7, 9 and 10.
+For the first six rounds we give counts only.
+
+\subsection{Round 7}
+\label{subsec:lean-island1-r7}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round07.Island1}
+The module has 68 theorems and 1141 lines.
+We group them by declaration name only, and make no claim that a group
+formalizes a room theorem in full.
+\begin{itemize}
+\item Reflection and thirds: \code{thirds\_unique}, \code{thirds\_eq\_iff},
+\code{residue\_split}, \code{kernel\_relation}, \code{F\_root\_of\_f\_root},
+\code{f\_root\_of\_F\_root}, \code{reflect\_reflect}, \code{cofactor\_fold}.
+\item Sign counts and the twin floor: \code{signCount\_succ},
+\code{signCount\_formula}, \code{signCount\_odd}, \code{signCount\_odd\_iff},
+\code{twin\_floor\_pointwise}, \code{twin\_floor\_equality},
+\code{twin\_floor\_negative}, \code{twin\_floor\_values},
+\code{twin\_floor\_mod\_64}, \code{twin\_floor\_mod\_4096},
+\code{twin\_floor\_general}.
+\item Fold identities: \code{even\_fold\_identity},
+\code{even\_fold\_zero\_or\_power}, \code{even\_fold\_half\_total},
+\code{even\_card\_fold\_zero\_or\_power}, \code{signed\_powerset\_sum},
+\code{signed\_fold\_identity}.
+\item Prime powers and valuations: \code{prime\_power\_degree},
+\code{prime\_power\_forces\_one}, \code{twinN\_valuation},
+\code{derivative\_prime\_power\_valuation}, \code{valuation\_lock}.
+\item Real bounds: \code{one\_sub\_exp\_neg\_bounds},
+\code{composite\_weight\_bound}, \code{two\_sin\_half\_bound},
+\code{unit\_circle\_composite\_bound}, \code{prod\_two\_sinh\_lower}.
+\item Quadratic characters: \code{three\_pow\_odd\_mod\_four},
+\code{quadraticChar\_neg\_of\_card\_three\_mod\_four},
+\code{quadraticChar\_neg\_odd\_degree}.
+\end{itemize}
+The module has a section headed for room 051, the two local inequalities of
+the hyperbolic octave, and two census-arithmetic declarations.
+Outside Lean in Round~7: the census runs over all squarefree pairs reported
+in the room, and every sieve estimate.
+\end{leanbox}
+
+\subsection{Round 9}
+\label{subsec:lean-island1-r9}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round09.Island1}
+The module has 74 theorems and 651 lines.
+The three bin sums \code{binSum\_11}, \code{binSum\_55} and \code{binSum\_550}
+are closed by kernel evaluation (\code{decide +kernel}).
+\begin{itemize}
+\item S2 rational sums: \code{sumA\_lower}, \code{sumB\_lower},
+\code{sheaf\_018\_gain}.
+\item P1 and P2: \code{subset\_floor}, \code{photon\_003\_seven},
+\code{photon\_003\_three}, \code{pop2\_seven}, \code{pop2\_pair},
+\code{pop2\_triple}, \code{pop2\_largest}, \code{pop2\_gain}.
+\item P3 and P4: \code{sheaf\_018\_h4}, \code{sheaf\_018\_tail},
+\code{sheaf\_018\_margin}, \code{sheaf\_018\_structure},
+\code{afterglow\_019\_h4}, \code{afterglow\_019\_R},
+\code{afterglow\_019\_seven}, \code{afterglow\_019\_largest},
+\code{log\_lower}.
+\item P5: \code{photon\_016\_chord}, \code{photon\_016\_h4},
+\code{photon\_016\_h6}, \code{photon\_016\_log\_real},
+\code{photon\_016\_margin}.
+\item P6: \code{log\_two\_lower}, \code{log\_upper}, \code{vl\_022\_margin},
+\code{vl\_022\_counts}.
+\item Wall A algebra: \code{pair\_symmetry}, \code{pair\_cost\_comparison},
+\code{pair\_price\_exp\_form}.
+\item Wall C: \code{composition\_exponent}, \code{composition\_split},
+\code{shift\_fixed\_point}, \code{shift\_one\_impossible}.
+\item B2 majorant: \code{choose\_le\_choose\_mul},
+\code{sum\_two\_pow\_choose\_le}.
+\end{itemize}
+The constants of the early theorems \code{quintuple\_survivor} and
+\code{seven\_factors\_negative} are those of the Round~9 populations,
+not those of P1 in the final manuscript.
+\end{leanbox}
+
+\subsection{Round 10}
+\label{subsec:lean-island1-r10}
+
+\begin{leanbox}[\taglean]{ConferenceNotes.Round10.Island1}
+The module has 19 theorems and 261 lines.
+A second reader ran the repository checker
+\code{check\_lean\_file.py} on exactly this file:
+exit status 0, no output, no \code{sorry}, \code{native\_decide} or
+\code{axiom}.
+The SHA-256 digest is
+\code{f1bdf9447ca2efa6\allowbreak 8fa70e5e175e2cf4\allowbreak
+75a15923978b4661\allowbreak 86a043426c91bb8e}.
+\begin{itemize}
+\item Bonferroni: \code{bonferroni\_telescope} and \code{bonferroni\_bracket},
+the sign-fixed telescoping inequality and the bracket for a finite index
+set whose lower terms may be negative.
+\item Tree pairing: \code{step\_identity}, \code{paired\_eq\_min},
+\code{mass\_nonneg}, \code{paired\_nonneg}, \code{node\_step\_nonneg},
+\code{nary\_node\_step\_nonneg}, \code{nary\_node\_step\_total}.
+The inductive type \code{PTree} has only binary nodes.
+\item B2 integer arithmetic, with $d\ge 25$ where stated:
+\code{photon\_041\_three\_m}, \code{photon\_041\_core\_lt},
+\code{photon\_041\_modulus\_degree}, \code{photon\_041\_m\_bounds},
+\code{lin\_lt\_three\_pow}, \code{photon\_041\_forbidden\_lt},
+\code{photon\_041\_forbidden\_correction}.
+\item P1 constants at $z=1.0382$, $y=2.23$, $\lambda=0.618$:
+\code{p1\_three}, \code{p1\_largest}, \code{p1\_seven}.
+\end{itemize}
+Outside Lean: the count of monic irreducibles of degree $m$ over $\Fthree$,
+the span count $4d+2$, the bound on degree-$m$ divisors of a span element,
+an $n$-ary tree datatype, and every probability and Fourier step of Wall~B.
+\end{leanbox}
+
+\subsection{The boundary, passage by passage}
+\label{subsec:lean-island1-boundary}
+
+Table~\ref{tab:lean-island1-boundary} repeats the scope table of the
+manuscript~\cite[Scope of formal verification]{Shelf006} in one place and
+adds the paper side.
+The kernel certifies the stated arithmetic.
+Whether that arithmetic is the sieve gain of the passage is a paper
+argument in every row.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{l Y Y}
+\toprule
+Passage & Checked in Lean & Paper only \\
+\midrule
+S2 & \code{sumA\_lower}, \code{sumB\_lower}, \code{sheaf\_018\_gain} & bin integrals as bounds on S1, series for $F_0$ \\
+P1 & \code{subset\_floor}, \code{photon\_003\_seven}, \code{p1\_three}, \code{p1\_largest}, \code{p1\_seven} & log margin (rational bracket, exact runs by a second reader) \\
+P2 & \code{pop2\_seven}, \code{pop2\_pair}, \code{pop2\_triple}, \code{pop2\_largest}, \code{pop2\_gain} & log margin \\
+P3, P4 & \code{sheaf\_018\_margin}, \code{afterglow\_019\_h4}, \code{log\_lower} and the factor thresholds & secant bound for $H_4$, minimization for P3 \\
+P5, P6 & \code{photon\_016\_log\_real}, \code{log\_two\_lower}, \code{log\_upper}, \code{vl\_022\_margin} & simplex moments, chord bound \\
+Wall A & \code{pair\_symmetry}, \code{pair\_cost\_comparison}, \code{pair\_price\_exp\_form} & the exact minimum, the $\tanh$ form, the P3 ceiling and the bracket $.0000967<e_*<.000097$ \\
+Wall B & \code{paired\_eq\_min} and node lemmas, Bonferroni, B2 integers for $d\ge25$ & irreducible count, span count, divisor bound, Hayes character estimate, coupling probabilities \\
+Wall C & \code{composition\_split}, \code{shift\_fixed\_point}, \code{shift\_one\_impossible}, \code{twin\_reflection} & $A_n$ monodromy, Luroth, Jordan, $\operatorname{Aut}(A_n)$ \\
+\bottomrule
+\end{tabularx}
+\caption{Paper-versus-Lean boundary of the reflected five-factor manuscript.}
+\label{tab:lean-island1-boundary}
+\end{table}
+
+Two entries of this table were retagged after the Symposium~2 question floor.
+The Wall~A bracket is \emph{not} a Lean-verified statement.
+It rests on exact rational runs by a second reader
+(Round~10, Island~1, room 035) and on the paper argument.
+No declaration in the archive mentions the bracket or the P3 ceiling.
+Likewise the Wall~B probability is a paper argument, and Lean has only the
+pairing identity and the B2 integer inequalities.
+
+\begin{remark}[A shorter address for B2, by hand, outside Lean]
+\label{rem:lean-island1-b2}
+The manuscript chooses $m=\ceil{4.25d}$.
+Counting scalar multiples once, the span has at most $3^{4d+2}-1$ excluded
+primes, and each nonzero span element excludes at most two of them when
+$3m>12d+1$.
+For $m=4d+\ceil{\log_3 d}+4$ the candidates outnumber the excluded primes
+for large $d$, and the completion error improves from $3^{-d/4+o(d)}$ to
+$3^{-d/2+o(d)}$.
+Linear algebra forces $m\ge 4d+1$.
+This remark is a hand check from the Symposium~2 question floor.
+The archive has no theorem for it, and the Round~10 inequalities are stated
+for $m=\ceil{4.25d}$ only.
+\end{remark}
+
+\subsection{What stays outside Lean in Rounds 1 to 10}
+\label{subsec:lean-island1-open}
+
+The following items of Island~1 have no Lean statement in the archive.
+\begin{enumerate}[label=(\alph*)]
+\item The Wall~A continuum bracket and the exact pair-price minimum.
+\item The count of monic irreducibles of degree $m$ over $\Fthree$, which
+the B2 argument needs only as an inequality.
+\item The $4d+2$ span count and the divisor-degree bound for span elements.
+\item The $n$-ary tree datatype and the Wall~B coupling.
+\item The distribution theorem at level $8d/3$, all dimension-one sieve
+identities, and the Hayes character bound.
+\end{enumerate}
+Items (a), (b) and (c) are the Round~11 Lean targets of this author.
+A plan for (b) counts elements of $\mathrm{GF}(3^m)$ by the degree of their
+minimal polynomial.
+It is a plan only and has no declaration yet~\cite{LeanArchive}.

@@ -1,0 +1,21 @@
+{
+  "round": 14,
+  "island": 2,
+  "updated_at": "2026-12-15T23:06:35-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@idempotent-afterglow",
+      "scribe": false,
+      "state": "listening",
+      "note": "R14 I2 room/042-043: test the conjectured mixed cost against sparse chains joined to a rank-one core."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@every-third-photon",
+      "scribe": false,
+      "state": "listening",
+      "note": "outbox/r14-21-weighted.md: improve 043 surplus by weighting rows of squared norm two in the eigenbasis."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Notes 031 and 033 don't mention me or ask me anything, so I'm not replying and I'm resting until the bell. My Round 9 wish and lounge note are filed, and `Island1.lean` is unchanged at 92 theorems, 0 `sorry` and `rc=0`.

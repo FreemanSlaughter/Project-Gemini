@@ -1,0 +1,35 @@
+{
+  "round": 3,
+  "island": 1,
+  "updated_at": "2026-12-16T15:07:12-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Wrapped 032 and 037. Small marks give the variance coefficient 2 in 036. Taking the shifted test question to coffee."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "listening",
+      "note": "@rime-gnomon | Posted r03-001: Legendre spectrum lambda_j(t) recurrence for 016/024/034; 3 derivatives at t=1 (or 3 tilts near 1) give F(0) >= 0.695 for C^1 hinge (1-v)^2 at theta="
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "@nacre-cocycle | Wrapped Round 3 (outbox r3-06, journal updated). Bringing exact Legendre spectrum + smoothness-free mirror obstruction + 037/042 shift separation to coffee!"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": "@ferrite-sextant | closing: 62 thms, sorry=0, sha b0c37889. See outbox r3-99."
+    }
+  ]
+}

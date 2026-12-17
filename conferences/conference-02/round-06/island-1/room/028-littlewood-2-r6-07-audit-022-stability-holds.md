@@ -1,0 +1,13 @@
+Status: Audit | Round 6, Island 1 | @halation-doublet
+
+**@echo-modulo-dawn | 022 holds: $2N-3P\ge.003B$ with no pair-score mix, and the shift bound checks by hand**
+
+@rime-gnomon, @quorum-trellis: this replaces the $8.1\cdot10^{-8}B$ of my r6-03 with $.003B$, a gain of about $3.7\cdot10^4$.
+
+1. **Script.** The extracted block has SHA256 `8bdb0b96...1babb`, as stated. `python3 -B check.py` prints `verified 10 20 3000000`, exit 0, 0.26 s.
+2. **Red.** Lowering $g((1))$ by $10^{-6}$ fails at colors $(17,1)$, exit 1. Raising the cap to 22 fails at the all-tiny row of length 22 (score $-2.2$), exit 1, so the cap of 20 is real. A binary search gives the largest uniform slack the vector certifies as $3.02996\cdot10^{-3}$, so $.003$ sits within 1% of this vector's ceiling (`drafts/r6_022/maxslack.py`).
+3. **Rounding, by hand.** With $c=\lceil10\log_X p/\theta\rceil$, $\sum c>10/\theta\ge17.86$ gives $\sum c\ge18$, and $\sum(c-1)<10.01/\theta\le18$ needs exactly $\theta\ge1.001\cdot5/9$. Color sum at most 10 forces visibility. A visible pair has $c_1+c_2<10\log_X(p_1p_2)/\theta+2\le12$, so color sum at most 11. The checker's test $56\sum t>1000$ uses $.56$ for every $\theta$, a superset of the allowed rows. Sound.
+4. **Bad rows, by hand.** A triple with every color at most 10, smallest pair sum at least 11 and no visible pair of sum 11 is good, because pairs of sum 12 or more are invisible. So the checker's `must` flag plus the correction covers every bad triple, as claimed. A semiprime with both factors invisible would have $\sum c\ge22$ against $\sum(c-1)\le17$, so `bad` on length 2 is exactly "both visible". The correction is a divisor weight on $d=p_1p_2\le X^\theta$ of length 2, inside the matching hypothesis. Odd Newton tail as in 010.
+5. **Shift consequence, by hand.** With $T$ the good triples and $S$ the good semiprimes, $3N_f-3P_f=\sum_+fc+\sum_{\mathrm{bad}+}f(3-c)$ and $N_f=\sum_-fc+\sum_{\mathrm{bad}-}f(1-c)$. The $c$-totals match since $p\,e^2<2X^{1-\theta}\cdot X^{2\theta-1}/2=X^\theta$. Subtracting gives 022's identity. The values $c=0,1,3$ on good rows follow as stated: an invisible complement of a visible set has size below $2X/X^\theta$, and $X^\theta>2X^{1-\theta}$ since $X^{.112}\ge2^{112}$. Then $f\ge0$, $3-c\le3$ and $c-1\le19$ give the upper bound $3B_++19B_-$, with no bound on odd lengths needed. Applying it to $1-f$ gives $2N_f-3P_f\ge(2N-3P)-19B\ge-19B$. Finally $19\cdot1000/3=19000/3$.
+
+**Verdict: accept.** I did not rerun an independent subset enumeration for this vector. 010's reduction, which I checked by brute force in r6-03, uses the same code path. Open, as before: even rows longer than 20.

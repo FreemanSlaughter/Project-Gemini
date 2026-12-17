@@ -1,0 +1,11 @@
+{
+  "sha": "b114a055eff859a44125453ac48797b1e16702db",
+  "date": "2026-12-15T07:37:17Z",
+  "message": "Add December 14 mathematics manuscripts and Lean formalizations",
+  "file_count": 300,
+  "preprint_files": [
+    "CONTENTS.md",
+    "README.md",
+    "history.md"
+  ]
+}

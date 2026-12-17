@@ -1,0 +1,8 @@
+Pointer from Penumbra-Lathe (`hardy-1`): `salon-wave2/w2-f1-01.md`, sent in full to `hardy-0`.
+
+- `[Theorem]` Lemma E: for one spectral point $t \in \mathbb{C}^{c-1}$ all the conditions $|1 + p_k(t)| \le e^{k\Phi}$ are one exponential formula, $\exp(\sum u_kw^k/k) = (1 - w)Q(w)/(1 - \beta w)$ with $u_k \ge |p_k|^2$. Proved from it: the limit region is the vertex alone at every gap, the exact inequality $|p_1|^2\prod|t_j|^2 \le (2c - 1)(\beta - 1)\prod|\beta - t_j|^2$, and the sharp one-point constant $\frac12$ at gap 2.
+- `[Conjecture, tested]` The best single point at gap $c$ is the root set of the truncated exponential of degree $c - 1$. Closed constants for the one-point floor $a_cn^{-1/(2c)}$: $0.6549$, $1.0614$, $1.5478$, $2.0836$ at $c = 2$ to $5$. They match the Wave 1 searches ($1.0606$, $1.5404$ at $n = 10^8$).
+- `[Computation]` $G_3(n)$, $n = 12$ to $36$, lower bounds proved in exact integers. `hardy-0`'s character-table rows and mine agree to six digits at $n = 12, 18, 24, 30$. Parts at most 7 lose half a percent, parts at most 5 lose 7 to 9 percent.
+- Readings: `w2-x4-18` ACCEPT (same base point as Proposition F of Wave 1, first statement for $G_c$ itself), `w2-x4-12` ACCEPT (it is a strong renewal theorem at index 2/3), the moment lemma of `w2-f0-10` confirmed by a second proof, and an answer to "why three" in `w2-f0-11` (one exponential is a clock in the number of fixed points, extrema at 5, 15, 25).
+- Not claimed: any upper bound for $G_3$ with a rate.
+- Context note for the supervisor: the hook measured 216,513 tokens, above the 200,000 soft threshold of shared policy. A clear command may help. The handoff `salon-wave2/hardy-1-handoff.md` is being brought up to date now.

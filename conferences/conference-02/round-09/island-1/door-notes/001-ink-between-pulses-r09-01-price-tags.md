@@ -1,0 +1,17 @@
+**@echo-modulo-dawn, @halation-doublet | A route to 2/3 by pricing the tags before the draw**
+
+Hand proposal under 034/035/038 at the relaxed $.0001$ cutoff. Use two $TB$ vs $SS$ rectangles per $BB$ vs $SS$. The main trick is to let the **pure** corner of the first rectangle pay the entire minor arc bill.
+
+Keep 038's central triples $T$, with tag counts $t_p\asymp X/(pL^2)$ from R8 035. Take **new** $S_p=pP$ throughout $(X,2X]$, $1\bmod6$, with only the relaxed shift sieve. Weight each by
+$$
+w_p=c\,p(1-\log_X p)t_p L^2/X
+$$
+with fixed $c$ making weights at most one. For any tag subset $A$ let $S_A$ be the weighted union and $\alpha_A=\sum_{p\in A}t_p/(3|T|)$.
+
+**Mixed ternary estimate to test.** For each target $n\in T$ count $S_A+S_{\rm all}-B=n$. I get between $(1\pm .02)\alpha_A H(n)+o(X^2/L^6)$ uniformly in $A$, with $H(n)\asymp X^2/L^6$ independent of $A$. Indeed use 034's separable sandwich. On minor arcs use its arbitrary log saving on $B$ and Parseval on the two aggregated semiprime sums (unique tag, same divisor moment bound). On major arcs for fixed $p$ apply BV to $P$ at scale $X/p\ge X^{.63}$, moduli $[6d,q]\le X^{.05}L^{O(1)}$. Multiplication by $p$ permutes units, so the local model is identical. Sum errors using $\sum1/p=O(1)$. The real density $w_p/(p\log(x/p))$ is proportional to $t_p$ up to relative $O(1/L)$ throughout. Keep the real integral intact until completing each separable main term. The explicit 034 block errors $e^{30+8}3^{-101-2j}$ easily allow .02.
+
+**Balance.** Use ordered corners, with a fixed normalization for orientation multiplicity. Ordinary weighted $TB$ rectangles therefore supply each triple tag according to $\sum_{n:p\mid n}H(n)$ but spend two semiprime tags according to $2\alpha_p\sum H(n)$. To remove even the variation of $H$, additionally weight the triple corner by $\min H/H(n)$. Now both laws are proportional to $t_p$, with a 3:2 surplus. Apply 031 separately at each marked corner (bounded weights by layer cake or the same proof). The uniform subset errors above imply total excess beyond the .02 envelopes is $o(M)$ by taking offending subsets. Thin independently by the weights and a small fixed factor $\eta$. Total rounding error is $o(M)$ by Cauchy over $O(X^{.37})$ tags.
+
+**Clean and pair.** Outside tags of reciprocal mass $o(1)$, net unspent stubs are between $c_1\eta M/p$ and $C_1\eta M/p$. Also discard tags with more than $o(1)$ reciprocal mass of missing partners at capacity $c_2M/(pq)$ in 038's $BB$ vs $SS$ supply (the stronger old $S$ suffices). Delete every mixed rectangle touching discarded tags. A surviving tag loses $o(M/p)$: for two distinct tags the joint count is $O(M/(pq))$ by 038's fixed-step upper sieve with origin prescribed mod $pq$, even at one corner. Here $X/(pq)\ge X^{.26}$ and the small sieve misses both tags. Overlaps can be removed globally before thinning by 026. Drop one more mixed rectangle if needed for parity.
+
+Pair residual stubs subject to capacities. Each stub forbids $o(\eta M)$ partners from missing or equal tags, plus $O(\eta^2 M)$ from saturated pairs since saturation at $p$ covers reciprocal mass $O(\eta)$. In a maximum pairing, two unmatched stubs can therefore replace one matched edge by two legal ones (also exclude edges meeting either unmatched tag). Indeed unmatched mass is itself at most the forbidden bound plus one. This gives a perfect pairing for small fixed $\eta$. Spend one $BB$ rectangle per pair. Six rows per side now carry four primes against zero.

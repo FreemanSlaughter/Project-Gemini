@@ -1,0 +1,723 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+\setcounter{tocdepth}{1}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Gm}{\mathbb{G}_m}
+\newcommand{\Ql}{\mathbb{Q}_\ell}
+\newcommand{\Zl}{\mathbb{Z}_\ell}
+\newcommand{\Fl}{\mathbb{F}_\ell}
+\newcommand{\Flbar}{\overline{\mathbb{F}}_\ell}
+\newcommand{\Fpbar}{\overline{\mathbb{F}}_p}
+\newcommand{\Fqbar}{\overline{\mathbb{F}}_q}
+\DeclareMathOperator{\Fr}{Fr}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\Nm}{Nm}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\Imop}{Im}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\Var}{Var}
+\newcommand{\Ogrp}{\mathrm{O}}
+\newcommand{\SOgrp}{\mathrm{SO}}
+\newcommand{\Spgrp}{\mathrm{Sp}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\MHM}{\mathrm{MHM}}
+\newcommand{\Rep}{\mathrm{Rep}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\bS}{\mathbb{S}}
+\newcommand{\PPbox}{\mathrm{PP}}
+\newcommand{\SPPbox}{\mathrm{SPP}}
+\newcommand{\std}{\mathrm{std}}
+\newcommand{\triv}{\mathbf{1}}
+
+\title[Higher-Modulus Periods, Catalecticant Gaps, and Multi-Wall Spinor Norms]{Higher-Modulus Mellin--Barnes Periods, Non-Hodge--Tate Obstructions, and Multi-Wall Spinor Norms for the Polynomial M\"obius Sheaf}
+
+% Fill in author name, affiliation, and email before arXiv submission.
+\author{[Author Name]}
+\address{[Department / Institution]}
+\email{[email@institution.edu]}
+
+\subjclass[2020]{Primary 11T55, 14F20, 14C30. Secondary 05A10, 11G25, 13H10}
+\keywords{Polynomial M\"obius function, lisse sheaves, mixed Hodge modules, Catalecticant matrices, multinomial Gram determinants, orthogonal spinor norm, mod-$\ell$ reducibility}
+
+\begin{document}
+
+\begin{abstract}
+Let $g \in \F_q[T]$ (or $\C[T]$) be a squarefree monic polynomial of degree $m \ge 2$, let $D \ge 1$, and set $n = m + D$. On the smooth locus $V_0$ of the $m$-dimensional torus $T$ of unit residue classes modulo $g$, polynomial M\"obius sums in progressions modulo $g$ are governed by the pure weight-$D$ lisse sheaf $\cF_0 = \Gr^W_D (R^D \pi_! \Ql)^{\sgn}|_{V_0}$ of rank $R(D, m) = \binom{D + 2m - 2}{D} - L(D, m)$ carrying a strictly nondegenerate Poincar\'e pairing $B$. When $m = 2$, boundary nearby cycles are purely Hodge--Tate, a single compact real vanishing sphere $\Gamma_{\mathrm{real}} \cong S^D$ is cyclic for the boundary monodromy algebra, and its Poincar\'e Gram determinant equals MacMahon's smooth boxed plane-partition count $\PPbox(k, k, k)$ ($n = 2k$). Resolving Question~8.2 of \cite{PaperD}, we establish four structural theorems describing the breakdown of each of these phenomena for $m \ge 3$ and the higher-modulus arithmetic that replaces them:
+\begin{enumerate}
+\item \emph{Non-Hodge--Tate obstruction and Catalecticant gap:} For every $m \ge 2$ and $D \ge 1$, single-boundary nearby cycles $R\Psi_{a_j = 0}(\cF_0)$ satisfy $\dim \Gr^{M^{(j)}}_{2D} = \dim \Gr^{M^{(j)}}_0 = 1$ ($\rank N_j^D = 1$, $N_j^{D + 1} = 0$), and hence are Hodge--Tate if and only if $m = 2$. Near the deepest corner $a = (0, \dots, 0)$, the punctured polydisk lies inside $V_0(\C)$, the $m$ commuting boundary logarithms $N_0, \dots, N_{m - 1}$ yield a purely Hodge--Tate iterated limit whose bottom subspace $M^{\mathrm{tot}}_0$ of dimension $\binom{D + m - 2}{m - 2}$ is spanned by $\binom{D + m - 1}{m - 1}$ embedded corner $D$-tori, and for every single cycle $v \in \cF_{0, \mathrm{Betti}}(\Q)$ (including $[\Gamma_{\mathrm{real}}]$) the nondegenerate pairing quotient of $\Q[N_0, \dots, N_{m - 1}] \cdot v$ has dimension at most $R_{\mathrm{cat}}(D, m) = \sum_{p = 0}^D \binom{\min(p, D - p) + m - 1}{m - 1} < R(D, m)$ ($m \ge 3$).
+\item \emph{Multinomial Mellin--Barnes Gram determinants:} For the $m$-nomial divided-power period module $\cV_{D, m}$, we prove the all-$m$ closed form $\det M^{(2, m)} = (-1)^{m - 1}(3m - 1)((m + 2)!/12)^m$ at $D = 2$, establish an $S_3$-isotypic parity law for $M^{(2r, 3)}$ explaining why primes from the standard block appear to even exponents ($17^2$ at $D = 4$, $29^2$ at $D = 6$, $7457^2$ at $D = 8$) while primes from $\triv \oplus \sgn$ appear to odd exponents ($179$ at $D = 6$ and $13, 17, 2677$ at $D = 8$), and prove that the shifted reciprocal-Gamma determinant at $(D, m) = (4, 3)$ carries the non-real complex factor $(3s^2 + 20s + 34)^2$ ($\Delta = -8 < 0$), ruling out any finite real Gamma-product formula.
+\item \emph{Full rank-$12$ multi-wall spinor law and mod-$7$ reducibility at $(D, m) = (2, 3)$:} At $(D, m) = (2, 3)$ ($n = 5$, $R = 12$), $T \setminus V_0 = W_{(4, 1)} \cup W_{(3, 2)}$ consists of two irreducible walls carrying rank-$1$ Picard--Lefschetz reflections in $5$ and $10$ disjoint vanishing $2$-spheres ($c_{41} c_{32} \equiv 50 \equiv 2 \pmod{\square}$). For all primes $p \ge 5$, we prove the Two-Wall Determinant Law $\det(h_a) = \chi_2(W_{(4, 1)}(a))\chi_2(W_{(3, 2)}(a))$, prove that the full $12$-dimensional Betti discriminant is $d_{\mathrm{full}}(2, 3) = 21 = 3 \cdot 7$ (cancelling the $5$-dimensional real-cell prime $5$), establish the complete Spin-Trace Square Law $(1, 21)$ and $(2, 42)$ on $(\chi_{41}, \chi_{32}) = (+1, +1)$ and $(-1, -1)$, and deduce universal mod-$7$ geometric reducibility $(1 - \epsilon_7 p t)^2 \mid Q_a(t) \pmod 7$ ($\det = +1$).
+\item \emph{Diagonal Gaussian Hodge concentration:} In the Sawin--Shusterman twin-prime regime $m = D \to \infty$ (with $\theta = 1/2$), the rank satisfies $R(D, D) \sim \frac{2\sqrt{3}}{9\sqrt{\pi D}}(27/4)^D$, the normalized Hodge profile $h^{p, D - p} / R(D, D)$ converges locally and weakly to a Gaussian of variance $\sigma_D^2 = \frac{3}{8}D$, the boundary ratio $h^{0, D} / R(D, D)$ decays as $\frac{3\sqrt{3}}{8}(16/27)^D$, and $R_{\mathrm{cat}} / R(D, D)$ decays as $\Theta((4/27)^{D/2})$.
+\end{enumerate}
+\end{abstract}
+
+\maketitle
+
+\tableofcontents
+
+\section{Introduction and Statement of Main Results}\label{sec:intro}
+
+Let $k$ be either $\C$ or a finite field $\F_q$ of odd characteristic $p$, let $\ell \ne p$ be a prime, and let $g \in k[T]$ be a squarefree monic polynomial of degree $m \ge 2$. Fix an integer $D \ge 1$ and put $n := m + D$. Over $\F_q$, the M\"obius sum in an arithmetic progression $a \in (\F_q[T]/(g))^\times$ of monic degree-$n$ polynomials $\cM_n(\F_q)$,
+\[
+T_a(n, q) := \sum_{\substack{F \in \cM_n(\F_q) \\ F \equiv a \pmod g}} \mu(F),
+\]
+is controlled via Pellet's discriminant formula by the pure weight-$D$ lisse sheaf
+\[
+\cF_0 := \Gr^W_D \big(R^D \pi_! \Ql\big)^{\sgn}\big|_{V_0} \cong \Gr^W_D R^D \pi_! \cL_{\disc}\big|_{V_0}
+\]
+on the Zariski-open smooth locus $V_0 \subset T := \Res_{(k[T]/(g))/k}(\Gm)$ consisting of unit classes $a$ over which every $F \in B_a(\bar{k}) = \{F \in \cM_n(\bar{k}) : F \equiv a \pmod g\}$ has at least $m$ distinct roots in $\bar{k}$ \cite{SS22,Saw24,PaperD}. Here $C := \A^1 \setminus Z_g$ ($Z_g = \{x \in \bar{k} : g(x) = 0\}$), $\pi : C^n \to T$ maps $(\alpha_1, \dots, \alpha_n) \mapsto \prod_{i = 1}^n (T - \alpha_i) \bmod g$ with fiber $X_a = \pi^{-1}(a)$, and $\cF_0$ has rank
+\begin{equation}\label{eq:rank-formula}
+R(D, m) = \binom{D + 2m - 2}{D} - L(D, m), \quad L(D, m) := \binom{m + \lfloor (D - 1)/2 \rfloor - 1}{\lfloor (D - 1)/2 \rfloor}\binom{m + \lfloor D/2 \rfloor - 1}{\lfloor D/2 \rfloor},
+\end{equation}
+and carries a strictly nondegenerate Poincar\'e pairing $B$, orthogonal for even $D$ and symplectic for odd $D$ \cite[Theorem~2.2 and Lemma~2.3]{PaperD}. Over $\C$, \cite[Theorem~1.1]{PaperD} establishes the exact weight-$D$ Hodge numbers of every stalk $\cF_{0, a}$ ($a \in V_0(\C)$) for all $m \ge 2$ and $D \ge 1$:
+\begin{equation}\label{eq:hodge-recall}
+h^{p, D - p}(\cF_{0, a}) \;=\; \binom{\max(p, D - p) + m - 2}{m - 2}\binom{\min(p, D - p) + m - 1}{m - 1} \qquad (0 \le p \le D).
+\end{equation}
+
+When $m = 2$, a remarkable quadruple coincidence occurs \cite[Theorems~1.1--1.5]{PaperD}:
+\begin{enumerate}
+\item $h^{0, D}(\cF_{0, a}) = h^{D, 0}(\cF_{0, a}) = 1$, and the single-boundary nearby cycles $R\Psi_{a_1 = 0}(\cF_0)$ are purely Hodge--Tate.
+\item Over $\C$, a single compact real vanishing sphere $\Gamma_{\mathrm{real}} \cong S^D$ is cyclic for the commuting boundary monodromy logarithms $\Q[N_0, N_1]$, spanning all $R(D, 2) = k^2$ dimensions of $\cF_{0, \mathrm{Betti}}(\Q)$ ($D = 2k - 2$ even, $n = 2k$).
+\item The resulting middle Hankel Gram matrix $H^{(k)}_{b_1, b_2} = \binom{2k}{b_1 + b_2 + 1}$ has determinant equal up to sign to MacMahon's smooth boxed plane-partition number $\PPbox(k, k, k) = \prod_{j = 0}^{k - 1}\frac{(2k + j)! j!}{((k + j)!)^2}$ \cite{Mac1916}.
+\item The complement $T \setminus V_0$ consists of a single irreducible pure-power wall $\{W_g(a) = 0\}$, yielding a one-character Determinant Law, a Plane-Partition Spin-Trace Square Law, and mod-$\ell$ geometric reducibility at every odd prime dividing the squarefree part of $\PPbox(k, k, k)$.
+\end{enumerate}
+
+Question~8.2 of \cite{PaperD} asks what replaces MacMahon's boxed plane partitions, the real-sphere period construction, and the orthogonal spinor-norm law when $m \ge 3$. In this paper we resolve this problem across four complementary directions, uncovering an exact geometric obstruction for single-cycle boundary orbits at $m \ge 3$, a shifted-polynomial and $S_m$-representation-theoretic structure for multinomial Mellin--Barnes Gram matrices, a complete two-wall spinor-norm and mod-$7$ reducibility theorem on the full $12$-dimensional sheaf at $(D, m) = (2, 3)$, and a Gaussian Hodge concentration law in the diagonal twin-prime regime $m = D \to \infty$.
+
+\subsection{Main results}\label{subsec:main-results}
+
+Our first theorem explains conceptually why $m = 2$ is the unique modulus degree for which single-boundary nearby cycles are Hodge--Tate and for which a single geometric cycle (such as a real vanishing sphere $\Gamma_{\mathrm{real}}$) can generate $\cF_{0, \mathrm{Betti}}(\Q)$ under boundary monodromy. Define the Catalecticant dimension bound
+\begin{equation}\label{eq:rcat-def}
+R_{\mathrm{cat}}(D, m) \;:=\; \sum_{p = 0}^{D} \binom{\min(p, D - p) + m - 1}{m - 1} \;=\; \begin{cases}
+\binom{r + m}{m} + \binom{r + m - 1}{m} & \text{if } D = 2r \text{ is even}, \\[4pt]
+2\binom{r + m}{m} & \text{if } D = 2r + 1 \text{ is odd}.
+\end{cases}
+\end{equation}
+
+\begin{theorem}[Non-Hodge--Tate Obstruction, Corner Limit, and Catalecticant Gap]\label{thm:monodromy-gap}
+Let $m \ge 2$, $D \ge 1$, $n = m + D$, and let $g(T) = \prod_{j = 0}^{m - 1}(T - \alpha_j) \in \C[T]$ have $m$ distinct roots, identifying $T \cong \Gm^m$ via $a_j = F(\alpha_j)$.
+\begin{enumerate}
+\item \textbf{Single-boundary rank-$1$ top weight and uniqueness of $m = 2$.} Along any single coordinate degeneration $a_j \to 0$ with generic remaining coordinates $(a_i)_{i \ne j}$, the local monodromy $T_j$ on $\cF_0$ is unipotent and its logarithm $N_j = \log T_j$ satisfies $N_j^{D + 1} = 0$ and
+\[
+\rank(N_j^D) \;=\; \dim \Gr^{M^{(j)}}_{2D} R\Psi_{a_j = 0}(\cF_0) \;=\; \dim \Gr^{M^{(j)}}_0 R\Psi_{a_j = 0}(\cF_0) \;=\; 1.
+\]
+Comparing with $\dim \Gr_F^D R\Psi_{a_j = 0}(\cF_0) = h^{D, 0}(\cF_0) = \binom{D + m - 2}{m - 2}$ shows that $R\Psi_{a_j = 0}(\cF_0)$ is purely Hodge--Tate if and only if $m = 2$.
+\item \textbf{Corner polydisk separation and corner Hodge--Tate limit.} Setting $\delta := \min_{i \ne j}|\alpha_i - \alpha_j| > 0$ and $\epsilon := (\delta / 2)^n$, the punctured $m$-polydisk $(\Delta_\epsilon^*)^m = \{a \in (\C^\times)^m : 0 < |a_j| < \epsilon\ \forall j\}$ is wholly contained in $V_0(\C)$. Consequently, the $m$ boundary logarithms $N_0, \dots, N_{m - 1}$ strictly commute and are skew-adjoint for $B_{\Q}$, the iterated corner limit $\psi_{a_0 = 0}\cdots\psi_{a_{m - 1} = 0}(\cF_0)$ is purely Hodge--Tate with total weight graded dimensions $\dim \Gr^{M^{\mathrm{tot}}}_{2p} = h^{p, D - p}(\cF_0)$ ($0 \le p \le D$), and its bottom subspace $M^{\mathrm{tot}}_0 = \bigcap_{j = 0}^{m - 1}\ker(N_j)$ of dimension $\binom{D + m - 2}{m - 2}$ is spanned by the $\sgn_{S_n}$-projections of $\binom{D + m - 1}{m - 1}$ explicit embedded compact $D$-tori $T^D_{\mathbf{a}} \subset X_a(\C)$ ($\mathbf{a} \in \Z_{\ge 0}^m$, $|\mathbf{a}| = D$).
+\item \textbf{Universal non-cyclicity and exact Catalecticant gap.} For every single cycle $v \in \cF_{0, \mathrm{Betti}}(\Q)$ (in particular, for every compact real vanishing cell $[\Gamma_{\mathrm{real}}]$), put $V(v) := \Q[N_0, \dots, N_{m - 1}] \cdot v$ and $\overline{V}(v) := V(v) / \rad(B_{\Q}|_{V(v)})$. Then
+\[
+\dim V(v) \;\le\; \sum_{k = 0}^{D} \min\!\left(\binom{k + m - 1}{m - 1},\; h^{D - k, k}(\cF_0)\right), \qquad \dim \overline{V}(v) \;\le\; R_{\mathrm{cat}}(D, m),
+\]
+with exact positive Catalecticant defect for all $m \ge 3$ and $D \ge 1$:
+\begin{equation}\label{eq:exact-gap}
+R(D, m) - R_{\mathrm{cat}}(D, m) \;=\; \sum_{p = 0}^{D} \left[\binom{\max(p, D - p) + m - 2}{m - 2} - 1\right]\binom{\min(p, D - p) + m - 1}{m - 1} \;>\; 0.
+\end{equation}
+In particular, $\cF_{0, \mathrm{Betti}}(\Q)$ admits a cyclic generator over $\Q[N_0, \dots, N_{m - 1}]$ if and only if $m = 2$.
+\end{enumerate}
+\end{theorem}
+
+For example, at $(D, m) = (2, 3)$, $R(2, 3) = 12$ with Hodge profile $(3, 6, 3)$, whereas any single real vanishing sphere generates a nondegenerate boundary quotient of dimension at most $R_{\mathrm{cat}}(2, 3) = 1 + 3 + 1 = 5$, leaving a $7$-dimensional orthogonal complement. At $m = 3$ and $D = 1, 2, 3, 4, 5, 6$, the pairs $(R_{\mathrm{cat}}(D, 3), R(D, 3))$ are $(2, 4)$, $(5, 12)$, $(8, 26)$, $(14, 52)$, $(20, 90)$, and $(30, 150)$.
+
+Our second theorem analyzes the algebraic model achieving the upper bound $R_{\mathrm{cat}}(D, m)$: the Macaulay inverse-system differential module $\cV_{D, m} := \Q[\partial_0, \dots, \partial_{m - 1}] \cdot P_{D, m}$ generated by the $m$-nomial divided-power period polynomial
+\begin{equation}\label{eq:pdm-def}
+P_{D, m}(\ell_0, \dots, \ell_{m - 1}) \;:=\; \sum_{\substack{a_0, \dots, a_{m - 1} \ge 0 \\ a_0 + \dots + a_{m - 1} = D}} \binom{D + m}{a_0 + 1,\, \dots,\, a_{m - 1} + 1} \prod_{j = 0}^{m - 1} \frac{\ell_j^{a_j}}{a_j!},
+\end{equation}
+whose middle Gram matrix for even $D = 2r$ ($n = 2r + m$) is the symmetric $\binom{r + m - 1}{m - 1} \times \binom{r + m - 1}{m - 1}$ multinomial matrix
+\begin{equation}\label{eq:mdm-def}
+M^{(2r, m)}_{\mathbf{a}, \mathbf{b}} \;:=\; \binom{2r + m}{a_0 + b_0 + 1,\, \dots,\, a_{m - 1} + b_{m - 1} + 1} \qquad (\mathbf{a}, \mathbf{b} \in \Z_{\ge 0}^m,\ |\mathbf{a}| = |\mathbf{b}| = r).
+\end{equation}
+When $m = 2$, $|\det M^{(2r, 2)}| = \PPbox(r + 1, r + 1, r + 1)$ factors smoothly into primes $\le 3r + 2$. For $m \ge 3$, large sporadic prime factors emerge immediately, governed by an $S_m$-representation-theoretic parity law and irreducible shifted polynomials with non-real zeros.
+
+\begin{theorem}[Multinomial Mellin--Barnes Gram Determinants and Gamma-Product Obstruction]\label{thm:multinomial-gram}
+\leavevmode
+\begin{enumerate}
+\item \textbf{Closed-form determinant at $D = 2$ for all $m \ge 2$.} For every $m \ge 2$, the $m \times m$ matrix $M^{(2, m)}$ has exact determinant
+\begin{equation}\label{eq:d2-all-m}
+\det M^{(2, m)} \;=\; (-1)^{m - 1}(3m - 1)\left(\frac{(m + 2)!}{12}\right)^m.
+\end{equation}
+In particular, $\det M^{(2, m)}$ carries the linear factor $3m - 1$ ($5, 8, 11, 14, 17, \dots$ for $m = 2, 3, 4, 5, 6, \dots$).
+\item \textbf{$S_3$-isotypic decomposition and even-exponent parity law at $m = 3$.} Under $S_3$ permuting $(a_0, a_1, a_2)$, the index space of $M^{(2r, 3)}$ ($r \ge 1$) decomposes as $\triv^{\oplus d_{\triv}(r)} \oplus \sgn^{\oplus d_{\sgn}(r)} \oplus \std^{\oplus d_{\std}(r)}$, where
+\[
+d_{\triv}(r),\, d_{\sgn}(r) = \frac{\binom{r + 2}{2} \pm 3(\lfloor r/2 \rfloor + 1) + 2\,\mathbf{1}_{3 \mid r}}{6}, \qquad d_{\std}(r) = \frac{\binom{r + 2}{2} - \mathbf{1}_{3 \mid r}}{3}.
+\]
+In an $S_3$-adapted rational basis splitting $\std^{\oplus d_{\std}(r)} = \std_+ \oplus \std_-$ by the transposition $(0\,1)$, $M^{(2r, 3)}$ block-diagonalizes as $M_{\triv} \oplus M_{\sgn} \oplus M_{\std, +} \oplus M_{\std, -}$ with $\det M_{\std, -} = 3^{d_{\std}(r)} \det M_{\std, +}$. Consequently, for every prime $\ell \ge 5$,
+\[
+v_\ell\big(\det M^{(2r, 3)}\big) \;=\; v_\ell(\det M_{\triv}) + v_\ell(\det M_{\sgn}) + 2\,v_\ell(\det M_{\std, +}),
+\]
+so every prime $\ell \ge 5$ dividing $\det M_{\std, +}$ alone appears to an even power in $\det M^{(2r, 3)}$. The exact factorizations for $m = 3$, $D \in \{2, 4, 6, 8\}$ and $m = 4$, $D \in \{2, 4\}$ are given in Table~\ref{tab:multinomial-dets}.
+\item \textbf{Complex-zero obstruction to Gamma-product formulas.} For any $r \ge 1$ and complex shift variable $s$, define the renormalized reciprocal-Gamma matrix
+\[
+\widetilde{M}^{(2r, 3)}_{\mathbf{a}, \mathbf{b}}(s) \;:=\; \prod_{u = 0}^{2} \frac{\Gamma(s + 2r + 2)}{\Gamma(s + a_u + b_u + 2)} \;=\; \prod_{u = 0}^{2} \prod_{j = a_u + b_u + 2}^{2r + 1} (s + j) \;\in\; \Z[s],
+\]
+so that $\det M^{(2r, 3)} = \big((2r + 3)! / ((2r + 1)!)^3\big)^{\binom{r + 2}{2}} \det \widetilde{M}^{(2r, 3)}(0)$. Then:
+\begin{align*}
+\det \widetilde{M}^{(2, 3)}(s) &= (s + 2)^3 (s + 3)^6 (3s + 8), \\
+\det \widetilde{M}^{(4, 3)}(s) &= 4(s + 3)^6 (s + 4)^{12} (s + 5)^{15} (3s + 8)(3s^2 + 13s + 8)(3s^2 + 20s + 34)^2,
+\end{align*}
+while $\det \widetilde{M}^{(6, 3)}(s)$ carries the irreducible cubic $9s^3 + 126s^2 + 623s + 1074$ on $\triv$ (value $6 \cdot 179$ at $s = 0$) and the irreducible quartic $(9s^4 + 117s^3 + 524s^2 + 886s + 348)^2$ on $\std$ (value $(12 \cdot 29)^2$ at $s = 0$). Because $3s^2 + 20s + 34$ has negative discriminant $\Delta = -8 < 0$ and non-real roots $s = (-10 \pm i\sqrt{2})/3 \in \C \setminus \R$, the shifted reciprocal-Gamma determinant $\det_{\mathbf{a}, \mathbf{b}}\prod_{u = 0}^2 \Gamma(s + a_u + b_u + 2)^{-1}$ at $(D, m) = (4, 3)$ admits no representation as a finite product $C \prod_{\nu = 1}^K \Gamma(\alpha_\nu s + \beta_\nu)^{\varepsilon_\nu}$ with real parameters $\alpha_\nu, \beta_\nu \in \R$ ($\alpha_\nu \ne 0$, $\varepsilon_\nu \in \Z$).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\caption{Exact multinomial Mellin--Barnes middle Gram determinants $\det M^{(D, m)}$ and their $S_3$-isotypic prime decomposition for $m = 3$ ($D = 2, 4, 6, 8$) and $m = 4$ ($D = 2, 4$).}\label{tab:multinomial-dets}
+\smallskip
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}ccccll@{}}
+\toprule
+$m$ & $D$ & $n$ & Size & Exact factorization of $\det M^{(D, m)}$ & Isotypic origin of primes $\ell \ge 5$ \\
+\midrule
+$3$ & $2$ & $5$ & $3 \times 3$ & $+2^6 \cdot 5^3$ & $\triv(1): 5$, $\std(1)^2: 5^2$ \\
+$3$ & $4$ & $7$ & $6 \times 6$ & $+2^4 \cdot 5^3 \cdot 7^6 \cdot 17^2$ & $\triv(2): 5 \cdot 7^2$, $\std(2)^2: (5 \cdot 7^2 \cdot 17)^2$ \\
+$3$ & $6$ & $9$ & $10 \times 10$ & $+2^{12} \cdot 3^{13} \cdot 5^3 \cdot 7^7 \cdot 29^2 \cdot 179$ & $\triv(3): 5 \cdot 7^2 \cdot 179$, $\sgn(1): 7$, $\std(3)^2: (5 \cdot 7^2 \cdot 29)^2$ \\
+$3$ & $8$ & $11$ & $15 \times 15$ & $+2^{10} \cdot 3^{12} \cdot 5^3 \cdot 7^3 \cdot 11^{15} \cdot 13 \cdot 17 \cdot 2677 \cdot 7457^2$ & $\triv(4): 13 \cdot 2677$, $\sgn(1): 17$, $\std(5)^2: 7457^2$ \\
+$4$ & $2$ & $6$ & $4 \times 4$ & $-2^8 \cdot 3^4 \cdot 5^4 \cdot 11$ & $\triv(1): 3m - 1 = 11$ (Theorem~\ref{thm:multinomial-gram}(1)) \\
+$4$ & $4$ & $8$ & $10 \times 10$ & $-2^{38} \cdot 3 \cdot 5^9 \cdot 7^{10}$ & $\triv(2)$: $8s^3 + 54s^2 + 109s + 24$ equals $24$ at $s = 0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Because $\dim \cV_{2, 3} = 5 < 12 = R(2, 3)$, Theorem~\ref{thm:monodromy-gap} predicts that the arithmetic of the full $12$-dimensional sheaf $\cF_0$ at $(D, m) = (2, 3)$ need not be governed by the $5$-dimensional trinomial Gram determinant $8{,}000 = 2^6 \cdot 5^3 \equiv 5 \pmod{(\Q^\times)^2}$. Our third theorem determines the exact multi-wall geometry, Determinant Law, Betti discriminant, Spin-Trace Square Law, and mod-$7$ reducibility of the full $12$-dimensional sheaf $\cF_0$ at $(D, m) = (2, 3)$.
+
+At $(D, m) = (2, 3)$ ($n = 5$), a monic quintic $F(T)$ has fewer than $3$ distinct roots if and only if its root multiplicities refine either $(4, 1)$ ($F(T) = (T - r_1)^4(T - r_2)$) or $(3, 2)$ ($F(T) = (T - r_1)^3(T - r_2)^2$). Eliminating $(r_1, r_2)$ modulo a split cubic $g(T) = (T - \alpha_0)(T - \alpha_1)(T - \alpha_2)$ cuts out two distinct irreducible hypersurfaces in $T \cong \Gm^3$,
+\[
+T \setminus V_0 \;=\; \{W_{(4, 1), g}(a) = 0\} \cup \{W_{(3, 2), g}(a) = 0\},
+\]
+of total degrees $8$ and $12$ in $(a_0, a_1, a_2)$, normalized so that at the corner line $(0, 0, a_2)$ their leading coefficients are positive fourth and sixth powers (Section~\ref{sec:m3-full}).
+
+\begin{theorem}[Multi-Wall Determinant Law, Full Spin-Trace Law, and Mod-$7$ Reducibility at $(2, 3)$]\label{thm:m3-full}
+Let $(D, m) = (2, 3)$ ($n = 5$, $R = 12$, Hodge numbers $(3, 6, 3)$, $E(2, 3) := 3$).
+\begin{enumerate}
+\item \textbf{Full Betti discriminant and two-wall spinor product.} Over $\C$, the local monodromy operators $\gamma_{41}, \gamma_{32} \in \Ogrp(\cF_{0, \mathrm{Betti}}(\Q), B_{\Q})$ around the smooth loci of $W_{(4, 1), g} = 0$ and $W_{(3, 2), g} = 0$ are rank-$1$ Picard--Lefschetz reflections in the $\sgn_{S_5}$-sums of $\binom{5}{4, 1} = 5$ and $\binom{5}{3, 2} = 10$ pairwise disjoint compact vanishing $2$-spheres, whose spinor norms $c_{41}, c_{32} \in \Q^\times / (\Q^\times)^2$ satisfy $c_{41} c_{32} \equiv 5 \cdot 10 = 50 \equiv 2 \pmod{(\Q^\times)^2}$. Meanwhile, the full $12$-dimensional Betti intersection form has rational discriminant
+\begin{equation}\label{eq:dfull-21}
+d_{\mathrm{full}}(2, 3) \;:=\; \det(B_{\Q}) \;\equiv\; 21 \;=\; 3 \cdot 7 \pmod{(\Q^\times)^2},
+\end{equation}
+cancelling the $5$-dimensional real-cell prime $5$ via its $7$-dimensional orthogonal complement (discriminant $105 \bmod \square$).
+\item \textbf{Two-Wall Determinant Law.} For every prime $p \ge 5$, every split cubic $g \in \F_p[T]$, and every $a \in V_0(\F_p)$, the unitarized Frobenius $h_a := p^{-1}\Fr_a \in \Ogrp(12, \Ql)$ ($\ell \ne p$) is tamely ramified in codimension $1$ across $(\PP^1)^3$ and satisfies
+\begin{equation}\label{eq:m3-det-law}
+\det(h_a) \;=\; \chi_2\!\big(W_{(4, 1), g}(a)\big)\,\chi_2\!\big(W_{(3, 2), g}(a)\big).
+\end{equation}
+\item \textbf{Two-Regime Spin-Trace Square Law.} Let $p \ge 5$ be prime, let $g \in \F_p[T]$ be a split cubic, and let $a \in V_0(\F_p)$ with $Q_a(t) = \det(1 - t\,\Fr_a \mid \cF_0)$. Whenever $\det(h_a) = -1$, $Q_a(-1/p) = Q_a(+1/p) = 0$ identically. Whenever $\det(h_a) = +1$, writing $\chi_{41} := \chi_2(W_{(4, 1), g}(a))$ and $\chi_{32} := \chi_2(W_{(3, 2), g}(a))$:
+\begin{align*}
+(\chi_{41}, \chi_{32}) = (+1, +1):\quad & p^3 Q_a(-1/p) \in (\Q)^2, && p^3 Q_a(+1/p) \in 21\,(\Q)^2, \\
+(\chi_{41}, \chi_{32}) = (-1, -1):\quad & p^3 Q_a(-1/p) \in 2\,(\Q)^2, && p^3 Q_a(+1/p) \in 42\,(\Q)^2.
+\end{align*}
+For an irreducible cubic $g \in \F_p[T]$ ($\Gal(g) \cong A_3$ of odd order $3$), every stalk $a \in V_0(\F_p)$ with $\det(h_a) = +1$ obeys the same two squarefree pairs $(1, 21)$ and $(2, 42)$. For a partially split cubic $g \in \F_p[T]$ ($\deg 1 \times \deg 2$, Frobenius acting on $Z_g$ as a transposition), the pairs swap to $(21, 1)$ and $(42, 2)$.
+\item \textbf{Universal Mod-$7$ Geometric Reducibility.} For every prime $p \ge 5$ with $p \ne 7$ and every squarefree cubic $g \in \F_p[T]$, the mod-$7$ reduction $\cF_{0, \overline{\F}_7}$ is geometrically reducible and splits off a nondegenerate odd-dimensional geometrically constant Tate subquotient $U_1$ fixed by both wall reflections $\gamma_{41}$ and $\gamma_{32}$. Setting $\epsilon_7 := +1$ if $g$ is split or irreducible over $\F_p$ and $\epsilon_7 := -1$ if $g$ is partially split ($\deg 1 \times \deg 2$), every stalk $a \in V_0(\F_p)$ satisfies
+\[
+(1 - \epsilon_7 p t)^2 \mid Q_a(t) \pmod 7 \quad (\det h_a = +1), \qquad (1 - p^2 t^2) \mid Q_a(t) \pmod 7 \quad (\det h_a = -1).
+\]
+By contrast, modulo $\ell = 5$, $\cF_{0, \overline{\F}_5}$ has no forced constant Tate line ($Q_a(\pm 1/p) \not\equiv 0 \pmod 5$ generically). Table~\ref{tab:m3-comparison} summarizes the transition from $\cV_{2, 3}$ to $\cF_0(2, 3)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\caption{Contrast between the $5$-dimensional trinomial Mellin--Barnes model $\cV_{2, 3}$ and the full $12$-dimensional Betti sheaf $\cF_0$ at $(D, m) = (2, 3)$ ($n = 5$), together with the resulting Spin-Trace Square Law constants $(c_-, c_+)$ for $p^3 Q_a(\mp 1/p)$ on $\det(h_a) = +1$ stalks.}\label{tab:m3-comparison}
+\smallskip
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Invariant at $(D, m) = (2, 3)$ & Trinomial model $\cV_{2, 3}$ & Full sheaf $\cF_0(2, 3)$ \\
+\midrule
+Rank and graded profile & $5 = 1 + 3 + 1$ & $12 = 3 + 6 + 3$ \\
+Gram discriminant $\bmod\,(\Q^\times)^2$ & $8{,}000 = 2^6 \cdot 5^3 \equiv 5$ & $d_{\mathrm{full}}(2, 3) = 21 = 3 \cdot 7$ \\
+Codimension-$1$ walls in $T$ & Single formal orbit & Two walls $W_{(4, 1)}, W_{(3, 2)}$ ($c_{41} c_{32} \equiv 2$) \\
+Split / irreducible $(c_-, c_+)$ & Naive $(1, 5)$ (false) & $(1, 21)$ on $(+1, +1)$, $(2, 42)$ on $(-1, -1)$ \\
+Partially split $\deg 1 \times \deg 2$ $(c_-, c_+)$ & \text{n/a} & $(21, 1)$ on $(+1, +1)$, $(42, 2)$ on $(-1, -1)$ \\
+Forced mod-$\ell$ constant Tate line & Naive $\ell = 5$ (false) & Proved at $\ell = 7$ ($7 \parallel 21$), seen at $p = 3$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Direct exhaustive computation over $\F_3$ ($s = 1, \dots, 8$) shows that both the Spin-Trace Square Law pairs $(1, 21), (2, 42)$ (for irreducible $g$) and $(21, 1), (42, 2)$ (for partially split $g$) and the mod-$7$ Tate divisibility of Theorem~\ref{thm:m3-full}(3)--(4) continue to hold without exception at $p = 3$ as well (Section~\ref{sec:comp}).
+
+Our fourth theorem analyzes the asymptotic behavior of $R(D, m)$, the Hodge numbers $h^{p, D - p}(\cF_0)$, the boundary piece $h^{0, D}(\cF_0)$, and the Catalecticant bound $R_{\mathrm{cat}}(D, m)$ in the diagonal Sawin--Shusterman twin-prime regime $m = D \to \infty$ (aspect ratio $\theta = D / n = 1/2$).
+
+\begin{theorem}[Gaussian Hodge Peak and Boundary Suppression in the Diagonal Regime $m = D$]\label{thm:diagonal-gaussian}
+As $D \to \infty$ along the diagonal $m = D$ ($n = 2D$):
+\begin{enumerate}
+\item \textbf{Exact rank asymptotics.} The total cohomology rank $N(D, D) = \binom{3D - 2}{D}$, the lower-weight rank $L(D, D)$, and the pure weight-$D$ rank $R(D, D) = N(D, D) - L(D, D)$ satisfy
+\begin{align}
+N(D, D) &= \frac{2\sqrt{3}}{9\sqrt{\pi D}}\left(\frac{27}{4}\right)^D\left(1 + O(D^{-1})\right), \qquad L(D, D) = \frac{2}{9\pi D}\left(\frac{27}{4}\right)^D\left(1 + O(D^{-1})\right), \nonumber \\
+R(D, D) &= \frac{2\sqrt{3}}{9\sqrt{\pi D}}\left(\frac{27}{4}\right)^D\left(1 - \frac{1}{\sqrt{3\pi D}} + O(D^{-1})\right). \label{eq:rdd-asymp}
+\end{align}
+\item \textbf{Local and weak Gaussian Hodge concentration.} Set $\sigma_D^2 := \frac{3}{8}D$. Uniformly for all integers $0 \le p \le D$ with $|p - D/2| = o(D^{2/3})$,
+\begin{multline}\label{eq:local-gaussian}
+\frac{h^{p, D - p}(\cF_0(D, D))}{R(D, D)} \;=\; \frac{1}{\sqrt{2\pi \sigma_D^2}} \exp\!\left(-\frac{(p - D/2)^2}{2\sigma_D^2}\right) \\
+\times \left(1 + O\!\left(\frac{1 + |p - D/2|}{D} + \frac{|p - D/2|^3}{D^2} + \frac{1}{\sqrt{D}}\right)\right).
+\end{multline}
+In particular, if $P_D \in \{0, \dots, D\}$ is drawn with probability $h^{p, D - p}(D, D) / R(D, D)$, then $(P_D - D/2)/\sqrt{D}$ converges in distribution to $\mathcal{N}(0, 3/8)$ and $\Var(P_D) / D = \frac{3}{8} + O(D^{-1/2})$.
+\item \textbf{Exponential suppression of the boundary Hodge piece and Catalecticant bound.} Setting $c_{\mathrm{cat}}(D) := 3\sqrt{2}$ for even $D$ and $c_{\mathrm{cat}}(D) := \frac{3\sqrt{6}}{2}$ for odd $D$, the extreme Hodge number $h^{0, D}(\cF_0(D, D)) = \binom{2D - 2}{D - 2}$ and the single-cycle Catalecticant bound $R_{\mathrm{cat}}(D, D)$ satisfy
+\begin{align}
+h^{0, D}(\cF_0(D, D)) &= \frac{4^{D - 1}}{\sqrt{\pi D}}\left(1 + O(D^{-1})\right), \qquad \frac{h^{0, D}(\cF_0(D, D))}{R(D, D)} = \frac{3\sqrt{3}}{8}\left(\frac{16}{27}\right)^D\left(1 + O(D^{-1/2})\right), \label{eq:boundary-supp} \\
+\frac{R_{\mathrm{cat}}(D, D)}{R(D, D)} &= c_{\mathrm{cat}}(D)\left(\frac{4}{27}\right)^{D/2}\left(1 + O(D^{-1/2})\right). \label{eq:rcat-supp}
+\end{align}
+\end{enumerate}
+\end{theorem}
+
+\subsection{Outline of the paper}
+Section~\ref{sec:monodromy} proves Theorem~\ref{thm:monodromy-gap} and records the explicit $5$-step mixed Hodge filtration of $R\Psi_{a_2 = 0}(\cF_0)$ at $(D, m) = (2, 3)$. Section~\ref{sec:gram} proves Theorem~\ref{thm:multinomial-gram}. Section~\ref{sec:m3-full} proves Theorem~\ref{thm:m3-full} together with the mod-$5$ group-ring correspondence at $(D, m) = (2, 3)$. Section~\ref{sec:asymptotics} proves Theorem~\ref{thm:diagonal-gaussian}. Section~\ref{sec:comp} documents our standalone computational suite, tabulates explicit degree-$12$ Frobenius polynomials over $\F_3$, $\F_5$, $\F_7$, and $\F_{11}$, and formulates open problems.
+
+\section{Boundary Monodromy, Corner Tori, and the Catalecticant Gap}\label{sec:monodromy}
+
+Throughout this section we work over $\C$ with $g(T) = \prod_{j = 0}^{m - 1}(T - \alpha_j)$ ($\alpha_0, \dots, \alpha_{m - 1} \in \C$ distinct), $m \ge 2$, $D \ge 1$, and $n = m + D$.
+
+\subsection{Single-boundary degeneration and uniqueness of \texorpdfstring{$m = 2$}{m = 2}}
+
+We first record the complete single-boundary mixed Hodge structure at $(D, m) = (2, 3)$, illustrating concretely how non-Hodge--Tate weight-$1$ elliptic factors appear inside $R\Psi_{a_2 = 0}(\cF_0)$ as soon as $m = 3$.
+
+\begin{proposition}[Explicit single-boundary nearby cycles at $(D, m) = (2, 3)$]\label{prop:rpsi-23}
+Let $(D, m) = (2, 3)$ ($n = 5$, $R = 12$). Fix generic $(a_0, a_1) \in (\C^\times)^2$ so that the rescaled $2$-modulus classes $\tilde{a}^{(r)} := (a_0 / (\alpha_0 - \alpha_2)^r, a_1 / (\alpha_1 - \alpha_2)^r)$ ($r = 1, 2, 3$) lie in the $2$-modulus smooth locus $V_0(2)$ and avoid $a_0 / a_1 = ((\alpha_0 - \alpha_2)/(\alpha_1 - \alpha_2))^r$. Then the limiting mixed Hodge structure $R\Psi_{a_2 = 0}(\cF_0)$ has unipotent monodromy $T_2$ whose logarithm $N_2 = \log T_2$ has Jordan block decomposition $[3] \oplus [2]^{\oplus 2} \oplus [1]^{\oplus 5}$, and its monodromy weight filtration $M_\bullet$ (centered at weight $2$) has associated graded pure Hodge structures:
+\begin{align*}
+\Gr^M_0 R\Psi_{a_2 = 0}(\cF_0) &\cong \Q(0) && (\dim 1,\ \text{type } (0, 0)), \\
+\Gr^M_1 R\Psi_{a_2 = 0}(\cF_0) &\cong \cF_0(1, 2)(\tilde{a}^{(2)}) && (\dim 2,\ \text{types } (1, 0) + (0, 1)), \\
+\Gr^M_2 R\Psi_{a_2 = 0}(\cF_0) &\cong \cF_0(2, 2)(\tilde{a}^{(1)}) \oplus \Q(-1)^{\oplus 2} && (\dim 6,\ \text{types } (2, 0) + 4(1, 1) + (0, 2)), \\
+\Gr^M_3 R\Psi_{a_2 = 0}(\cF_0) &\cong \cF_0(1, 2)(\tilde{a}^{(2)})(-1) && (\dim 2,\ \text{types } (2, 1) + (1, 2)), \\
+\Gr^M_4 R\Psi_{a_2 = 0}(\cF_0) &\cong \Q(-2) && (\dim 1,\ \text{type } (2, 2)).
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+By \cite[Lemma~3.1(3) and eq.~(3.3)]{PaperD}, $R\Psi_{a_2 = 0}(H_c^2(X_{5, 3}, \Q)^{\sgn})$ is filtered by strict normal crossings strata $r \in \{1, 2, 3\}$ with associated graded mixed Hodge structures
+\[
+\mathcal{G}_r \;=\; H_c^{3 - r}\big(X_{5 - r, 2}^{\mathrm{punc}}(\tilde{a}^{(r)}), \Q\big)^{\sgn_{S_{5 - r}}} \otimes \Q(-(r - 1)).
+\]
+Applying the $1$-puncture excision filtration of \cite[Lemma~3.2(2)]{PaperD} to each $\mathcal{G}_r$ expresses $\Gr^M_\bullet \mathcal{G}_r$ in terms of unpunctured $2$-modulus fibers $H_c^{s - 1}(X_{s, 2}(\tilde{a}^{(5 - s)}), \Q)^{\sgn_{S_s}}$ ($2 \le s \le 5 - r$):
+\begin{itemize}
+\item At $r = 1$ (twist $\Q(0)$), $s \in \{2, 3, 4\}$ contributes $\Q(0)$ ($s = 2$), $\Q(0) \oplus \cF_0(1, 2)(\tilde{a}^{(2)})$ ($s = 3$, using $L(1, 2) = 1$ and $R(1, 2) = 2$), and $\Q(0)^{\oplus 2} \oplus \cF_0(2, 2)(\tilde{a}^{(1)})$ ($s = 4$, using $L(2, 2) = 2$ and $R(2, 2) = 4$).
+\item At $r = 2$ (twist $\Q(-1)$), $s \in \{2, 3\}$ contributes $\Q(-1)$ ($s = 2$) and $\Q(-1) \oplus \cF_0(1, 2)(\tilde{a}^{(2)})(-1)$ ($s = 3$).
+\item At $r = 3$ (twist $\Q(-2)$), $s = 2$ contributes $\Q(-2)$.
+\end{itemize}
+Quotienting by $W_1 H_c^2(X_{5, 3}, \Q)^{\sgn} \cong \Q(0)^{\oplus 3}$ \cite[Theorem~2.2]{PaperD} cancels three of the four $\Q(0)$ summands in weight $0$ and yields the five stated graded pieces of dimensions $(1, 2, 6, 2, 1)$. Because $\cF_0$ is pure of weight $2$, Saito's monodromy weight theorem \cite{Sai90} ensures that the weight filtration of $R\Psi_{a_2 = 0}(\cF_0)$ coincides with the monodromy weight filtration of $N_2$ centered at $2$, so $N_2^k : \Gr^M_{2 + k} \xrightarrow{\sim} \Gr^M_{2 - k}(-k)$ is an isomorphism for $k = 1, 2$. This forces one Jordan block of size $3$ (linking $\Gr^M_4 \to \Gr^M_2 \to \Gr^M_0$), two blocks of size $2$ (linking $\Gr^M_3 \xrightarrow{\sim} \Gr^M_1(-1)$), and $6 - 1 = 5$ blocks of size $1$ on the remaining primitive subspace of $\Gr^M_2$.
+\end{proof}
+
+\subsection{Corner polydisk separation, embedded \texorpdfstring{$D$}{D}-tori, and filtered rank bound}
+
+To analyze the simultaneous action of all $m$ boundary monodromies near $a = (0, \dots, 0) \in \A^m$, we first prove that the non-smooth locus $T \setminus V_0$ never enters a quantitative polydisk around the origin.
+
+\begin{lemma}[Pigeonhole corner separation]\label{lem:corner-polydisk}
+Let $\alpha_0, \dots, \alpha_{m - 1} \in \C$ be distinct ($m \ge 2$), let $\delta := \min_{0 \le i < j \le m - 1}|\alpha_i - \alpha_j| > 0$, let $n > m$, and set $\epsilon := (\delta / 2)^n$. Then the punctured $m$-polydisk
+\[
+(\Delta_\epsilon^*)^m \;:=\; \big\{(a_0, \dots, a_{m - 1}) \in (\C^\times)^m : 0 < |a_j| < \epsilon \text{ for all } 0 \le j \le m - 1\big\}
+\]
+is wholly contained in $V_0(\C)$.
+\end{lemma}
+
+\begin{proof}
+Let $a \in (\Delta_\epsilon^*)^m$ and let $F(T) = \prod_{i = 1}^n (T - x_i) \in B_a(\C)$ be any monic degree-$n$ polynomial with $F(\alpha_j) = a_j$ ($0 \le j \le m - 1$). For each $j$, $\prod_{i = 1}^n |\alpha_j - x_i| = |a_j| < (\delta / 2)^n$, so at least one root $x_{i(j)}$ satisfies $|x_{i(j)} - \alpha_j| < \delta / 2$. Because the $m$ open disks $D(\alpha_0, \delta / 2), \dots, D(\alpha_{m - 1}, \delta / 2)$ are pairwise disjoint by definition of $\delta$, the roots $x_{i(0)}, \dots, x_{i(m - 1)}$ are $m$ pairwise distinct roots of $F$. Hence every $F \in B_a(\C)$ has at least $m$ distinct roots, placing $a$ in $V_0(\C)$.
+\end{proof}
+
+Next, we construct the $\binom{D + m - 1}{m - 1}$ embedded compact $D$-tori near the corner $a = (0, \dots, 0)$ and prove via multi-affine polynomial interpolation that their $\sgn_{S_n}$-projections span the entire $\binom{D + m - 2}{m - 2}$-dimensional bottom weight space $M^{\mathrm{tot}}_0$.
+
+\begin{proposition}[Embedded corner $D$-tori and full rank on $H^{D, 0}$]\label{prop:corner-tori}
+Let $m \ge 2$, $D \ge 1$, $n = m + D$, and write $F(T) = a(T) + g(T)(T^D + c_1 T^{D - 1} + \dots + c_D)$ on $B_a \cong \A^D_{(c_1, \dots, c_D)}$.
+\begin{enumerate}
+\item For every composition $\mathbf{a} = (a_0, \dots, a_{m - 1}) \in \Z_{\ge 0}^m$ with $|\mathbf{a}| = a_0 + \dots + a_{m - 1} = D$ and sufficiently small $|a_j| \ll 1$, fixing a partition $\{1, \dots, n\} = I_0 \sqcup \dots \sqcup I_{m - 1}$ with $|I_j| = a_j + 1$ and constraining $a_j$ coordinates in $I_j$ to small circles $\{|x_i - \alpha_j| = r_i\}$ ($|a_j| \ll \prod r_i \ll (\delta / 2)^{a_j}$) while solving the remaining $m$ coordinates uniquely via the implicit function theorem defines a smooth embedded compact real $D$-torus $T^D_{\mathbf{a}} \subset X_a(\C)$ whose homology class $v_0^{(\mathbf{a})} := [P_{\sgn}(T^D_{\mathbf{a}})] \in \cF_{0, \mathrm{Betti}}(\Q)$ lies in $\bigcap_{j = 0}^{m - 1} \ker(N_j)$.
+\item Let $Q_{\mathbf{a}}(T) := \prod_{j = 0}^{m - 1}(T - \alpha_j)^{a_j} = T^D + c_1^{(\mathbf{a})} T^{D - 1} + \dots + c_D^{(\mathbf{a})}$. As $(a_0, \dots, a_{m - 1}) \to (0, \dots, 0)$, for every polynomial $P \in \C[c_1, \dots, c_D]$ of total degree at most $m - 2$, the differential $D$-form $\Omega_a^{(P)} := P(c_1, \dots, c_D)\, w^{-1}\, dc_1 \wedge \dots \wedge dc_D$ ($w = \prod_{1 \le r < s \le n}(x_r - x_s)$) evaluates on $v_0^{(\mathbf{a})}$ to a nonzero constant multiple (depending only on $g, D$, and the orientation of $T^D_{\mathbf{a}}$) of $(2\pi i)^D P(c_1^{(\mathbf{a})}, \dots, c_D^{(\mathbf{a})})\big(1 + O(|a_0| + \dots + |a_{m - 1}|)\big)$.
+\item The linear evaluation map $\C[c_1, \dots, c_D]_{\le m - 2} \to \C^{\{\mathbf{a} : |\mathbf{a}| = D\}}$, $P \mapsto \big(P(c_1^{(\mathbf{a})}, \dots, c_D^{(\mathbf{a})})\big)_{|\mathbf{a}| = D}$, is injective. Consequently, $\dim \spn_{\Q}\{v_0^{(\mathbf{a})} : |\mathbf{a}| = D\} \ge \binom{D + m - 2}{m - 2}$, and equality holds with $\spn_{\Q}\{v_0^{(\mathbf{a})} : |\mathbf{a}| = D\} = M^{\mathrm{tot}}_0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1) and (2), write $x_i = \alpha_j + u_i$ for $i \in I_j$, choose one distinguished index $i_*(j) \in I_j$ per block, and prescribe $|u_i| = r_i$ for $i \in I_j \setminus \{i_*(j)\}$ with $0 < |a_j| \ll \prod_{i \in I_j \setminus \{i_*(j)\}} r_i \ll (\delta / 2)^{a_j}$. The equations $\prod_{k = 1}^n (\alpha_j - x_k) = a_j$ ($0 \le j \le m - 1$) take the form
+\[
+u_{i_*(j)} \;=\; \frac{(-1)^{a_j + 1} a_j}{\prod_{i \in I_j \setminus \{i_*(j)\}} u_i \cdot \prod_{k \ne j}(\alpha_j - \alpha_k)^{a_k + 1}} \big(1 + O(|u|)\big),
+\]
+which solves uniquely and holomorphically for $(u_{i_*(0)}, \dots, u_{i_*(m - 1)})$ as a single-valued function of the $D$ circle variables and $(a_0, \dots, a_{m - 1})$. Rotating $a_j \mapsto e^{2\pi i} a_j$ rotates $u_{i_*(j)}$ without changing the free circle coordinates, so $T_j([T^D_{\mathbf{a}}]) = [T^D_{\mathbf{a}}]$ and $N_j v_0^{(\mathbf{a})} = 0$ for every $0 \le j \le m - 1$. Because Vieta's map and division $F(T) = a(T) + g(T)Q(T)$ relate $dc_1 \wedge \dots \wedge dc_D / w$ to $\pm \Delta_g^{-1} \Res_{X_a}\big(dx_1 \wedge \dots \wedge dx_n / (da_0 \wedge \dots \wedge da_{m - 1})\big)$ where $\prod_{i = 1}^n g(x_i) = (-1)^{mn} a_0 \cdots a_{m - 1}$ (\cite[Lemma~5.1(2)]{PaperD}), on $T^D_{\mathbf{a}}$ we have $Q(T) = Q_{\mathbf{a}}(T) + O(|u|)$ and $\Omega_a^{(P)}$ reduces to $\pm \Delta_g \big(P(c^{(\mathbf{a})}) + O(|u|)\big) \bigwedge_{j = 0}^{m - 1}\bigwedge_{i \in I_j \setminus \{i_*(j)\}} \frac{du_i}{u_i}$, which integrates by Cauchy's residue theorem to $\pm \Delta_g (2\pi i)^D P(c^{(\mathbf{a})})(1 + O(|a|))$.
+
+For (3), suppose $P \in \C[c_1, \dots, c_D]_{\le m - 2}$ satisfies $P(c_1^{(\mathbf{a})}, \dots, c_D^{(\mathbf{a})}) = 0$ for all $|\mathbf{a}| = D$. Pull $P$ back via Vieta's map $(y_1, \dots, y_D) \mapsto (c_1, \dots, c_D)$, $c_s = (-1)^s e_s(y_1, \dots, y_D)$, to a symmetric polynomial $\widetilde{P}(y_1, \dots, y_D)$. Because each elementary symmetric polynomial $e_s(y_1, \dots, y_D)$ has degree at most $1$ in each variable $y_r$ individually, $\widetilde{P}(y_1, \dots, y_D)$ has degree at most $m - 2$ in each variable $y_1, \dots, y_D$ separately. Moreover, as $(y_1, \dots, y_D)$ ranges over the Cartesian grid $Z_g^D = \{\alpha_0, \dots, \alpha_{m - 1}\}^D$, the monic polynomial $\prod_{r = 1}^D (T - y_r)$ ranges precisely over $\{Q_{\mathbf{a}}(T) : |\mathbf{a}| = D\}$, so $\widetilde{P}$ vanishes identically on $Z_g^D$. Since $|Z_g| = m > m - 2$, univariate polynomial interpolation applied inductively to $y_1, \dots, y_D$ forces $\widetilde{P} = 0$ identically on $\C^D$, and surjectivity of Vieta's map forces $P = 0$. Since $\dim \C[c_1, \dots, c_D]_{\le m - 2} = \binom{D + m - 2}{m - 2}$, the classes $\{v_0^{(\mathbf{a})}\}$ have rank at least $\binom{D + m - 2}{m - 2}$, matching $\dim M^{\mathrm{tot}}_0$ from Theorem~\ref{thm:monodromy-gap}(2) proved below.
+\end{proof}
+
+The Catalecticant bound of Theorem~\ref{thm:monodromy-gap}(3) rests on the following general rank inequality for filtered bilinear spaces.
+
+\begin{lemma}[Filtered bilinear rank bound]\label{lem:filtered-rank}
+Let $W$ be a finite-dimensional vector space over a field $F$ equipped with a symmetric or skew-symmetric bilinear form $B : W \times W \to F$ and a decreasing filtration $W = F^0 \supseteq F^1 \supseteq \dots \supseteq F^D \supseteq F^{D + 1} = 0$ ($D \ge 1$). Assume that $B(F^k, F^\ell) = 0$ whenever $k + \ell > D$, and that $\dim(F^k / F^{k + 1}) \le d_k$ for nondecreasing integers $0 \le d_0 \le d_1 \le \dots \le d_D$. Then $\overline{W} := W / \rad(B)$ satisfies
+\[
+\dim \overline{W} \;\le\; \sum_{k = 0}^{D} \min(d_k, d_{D - k}).
+\]
+\end{lemma}
+
+\begin{proof}
+Set $m_0 := \lfloor (D + 1)/2 \rfloor$, put $U := F^{D + 1 - m_0} \subseteq W$, and let $\overline{U}$ be the image of $U$ in $\overline{W}$. Because $(D + 1 - m_0) + m_0 = D + 1 > D$, we have $B(U, F^{m_0}) = 0$. Hence for any $u \in U$, the linear functional $w \mapsto B(u, w)$ on $W$ factors through $W / F^{m_0}$, and if this functional vanishes on $W / F^{m_0}$ then $B(u, W) = 0$, placing $u \in \rad(B)$ and $\bar{u} = 0$ in $\overline{U}$. The induced map $\overline{U} \to (W / F^{m_0})^\vee$ is therefore injective, giving $\dim \overline{U} \le \dim(W / F^{m_0}) \le \sum_{k = 0}^{m_0 - 1} d_k$. Meanwhile, $\overline{W} / \overline{U}$ is a quotient of $W / U = W / F^{D + 1 - m_0}$, so $\dim(\overline{W} / \overline{U}) \le \sum_{k = 0}^{D - m_0} d_k$. Adding the two bounds gives
+\[
+\dim \overline{W} \;\le\; \sum_{k = 0}^{m_0 - 1} d_k + \sum_{k = 0}^{D - m_0} d_k \;=\; \sum_{k = 0}^{D} \min(d_k, d_{D - k}),
+\]
+where the equality holds both for even $D = 2r$ ($m_0 = r$) and for odd $D = 2r + 1$ ($m_0 = r + 1$) since $d_0 \le \dots \le d_D$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:monodromy-gap}]
+\textbf{Part (1).} Without loss of generality take $j = m - 1$. By \cite[Lemma~3.1(3) and eq.~(3.3)]{PaperD}, $R\Psi_{a_{m - 1} = 0}(H_c^D(X_{n, m}, \Q)^{\sgn})$ is filtered by $r = 1, \dots, D + 1$ with graded pieces $\mathcal{G}_r = H_c^{D + 1 - r}(X_{n - r, m - 1}^{\mathrm{punc}}(\tilde{a}^{(r)}), \Q)^{\sgn} \otimes \Q(-(r - 1))$ on which tame inertia acts unipotently. By \cite[Lemma~3.2(2)]{PaperD}, $H_c^{D + 1 - r}(X_{n - r, m - 1}^{\mathrm{punc}})^{\sgn}$ is an iterated extension of $H_c^{s - m + 1}(X_{s, m - 1}, \Q)^{\sgn}$ ($m - 1 \le s \le n - r$). Because $X_{s, m - 1}$ is smooth of dimension $s - m + 1 \le D + 1 - r$, its compactly supported cohomology in degree $s - m + 1$ has weights at most $s - m + 1 \le D + 1 - r$ \cite{Del80}, so $\mathcal{G}_r$ has weights at most $(D + 1 - r) + 2(r - 1) = D - 1 + r$. For $1 \le r \le D$, $D - 1 + r \le 2D - 1 < 2D$, while at $r = D + 1$ we have $\mathcal{G}_{D + 1} = H_c^0(X_{m - 1, m - 1})^{\sgn} \otimes \Q(-D) \cong \Q(-D)$ of pure weight $2D$ and dimension $1$. Since $W_{D - 1} H_c^D(X_{n, m})^{\sgn}$ has weights $\le D - 1 < 2D$, passing to $\cF_0 = H_c^D / W_{D - 1}$ yields $\Gr^{M^{(m - 1)}}_{2D} R\Psi_{a_{m - 1} = 0}(\cF_0) \cong \Q(-D)$ of dimension $1$. By monodromy weight duality $N_{m - 1}^D : \Gr^{M^{(m - 1)}}_{2D} \xrightarrow{\sim} \Gr^{M^{(m - 1)}}_0(-D)$ \cite{Sai90}, we obtain $\dim \Gr^{M^{(m - 1)}}_0 = 1$, $\rank(N_{m - 1}^D) = 1$, and $N_{m - 1}^{D + 1} = 0$. Since $\dim \Gr_F^D R\Psi_{a_{m - 1} = 0}(\cF_0) = h^{D, 0}(\cF_0) = \binom{D + m - 2}{m - 2}$ \cite[Theorem~1.1]{PaperD}, $R\Psi_{a_{m - 1} = 0}(\cF_0)$ can be Hodge--Tate (which requires $\Gr_F^D = \Gr^{M^{(m - 1)}}_{2D}$) only when $\binom{D + m - 2}{m - 2} = 1$, i.e., $m = 2$, where Hodge--Tate purity holds by \cite[Theorem~1.1]{PaperD}.
+
+\textbf{Part (2).} Lemma~\ref{lem:corner-polydisk} places $(\Delta_\epsilon^*)^m \subset V_0(\C)$, so $\pi_1((\Delta_\epsilon^*)^m) \cong \Z^m$ acts on $\cF_0|_{(\Delta_\epsilon^*)^m}$ by commuting automorphisms $T_0, \dots, T_{m - 1}$. Unipotence of $T_j$ along generic lines $\{a_j \to 0\}$ (Part~(1)) forces unipotence on $(\Delta_\epsilon^*)^m$, yielding commuting nilpotent logarithms $N_0, \dots, N_{m - 1}$ that are skew-adjoint for $B_{\Q}$. Applying the single-boundary reduction of Part~(1) iteratively to $\psi_{a_1 = 0} \cdots \psi_{a_{m - 1} = 0}(\cF_0)$ reduces by induction on $m$ down to $m = 1$, where $H_c^{s - 1}(X_{s, 1})^{\sgn} \cong \Q(0)$ \cite[Proof of Lemma~3.2]{PaperD} is pure Hodge--Tate of type $(0, 0)$. Hence the iterated corner limit is purely Hodge--Tate. By Cattani--Kaplan--Schmid \cite{CKS86}, any positive linear combination $N = \sum_{j = 0}^{m - 1} c_j N_j$ ($c_j > 0$) defines the same joint monodromy weight filtration $M^{\mathrm{tot}}_\bullet$ on $\cF_0$ with $N_j(M^{\mathrm{tot}}_{2p}) \subseteq M^{\mathrm{tot}}_{2p - 2}$ and $M^{\mathrm{tot}}_0 = \bigcap_{j = 0}^{m - 1} \ker(N_j)$. Hodge--Tate purity and invariance of $\dim \Gr_F^p$ under nearby cycles give $\dim \Gr^{M^{\mathrm{tot}}}_{2p} = \dim \Gr_F^p(\cF_0) = h^{p, D - p}(\cF_0)$ for all $0 \le p \le D$. In particular, $\dim M^{\mathrm{tot}}_0 = h^{0, D}(\cF_0) = \binom{D + m - 2}{m - 2}$, and Proposition~\ref{prop:corner-tori}(3) shows that $\{v_0^{(\mathbf{a})} : |\mathbf{a}| = D\}$ spans $M^{\mathrm{tot}}_0$.
+
+\textbf{Part (3).} Let $v \in \cF_{0, \mathrm{Betti}}(\Q)$ and $V(v) = \Q[N_0, \dots, N_{m - 1}] \cdot v$. Because $v \in M^{\mathrm{tot}}_{2D}$ and $N_j(M^{\mathrm{tot}}_{2p}) \subseteq M^{\mathrm{tot}}_{2p - 2}$, we have $N^{\mathbf{d}} v \in M^{\mathrm{tot}}_{2D - 2|\mathbf{d}|}$ for every $\mathbf{d} \in \Z_{\ge 0}^m$. In particular, $N^{\mathbf{d}} v = 0$ whenever $|\mathbf{d}| > D$ (since $M^{\mathrm{tot}}_{-2} = 0$), and $\Gr^{M^{\mathrm{tot}}}_{2(D - k)}(V(v))$ is spanned by the images of $\{N^{\mathbf{a}} v : |\mathbf{a}| = k\}$, giving $\dim \Gr^{M^{\mathrm{tot}}}_{2(D - k)}(V(v)) \le \min\big(\binom{k + m - 1}{m - 1}, h^{D - k, k}(\cF_0)\big)$ and summing to the stated bound on $\dim V(v)$. Next, filter $W := V(v)$ by operator degree $F^k := \spn_{\Q}\{N^{\mathbf{a}} v : |\mathbf{a}| \ge k\}$ ($0 \le k \le D$, $F^{D + 1} = 0$). Then $\dim(F^k / F^{k + 1}) \le d_k := \binom{k + m - 1}{m - 1}$ ($d_0 \le d_1 \le \dots \le d_D$), and by skew-adjointness of $N_j$,
+\[
+B_{\Q}(N^{\mathbf{a}} v, N^{\mathbf{b}} v) \;=\; (-1)^{|\mathbf{a}|} B_{\Q}(v, N^{\mathbf{a} + \mathbf{b}} v) \;=\; 0 \qquad \text{whenever } |\mathbf{a}| + |\mathbf{b}| > D.
+\]
+Lemma~\ref{lem:filtered-rank} therefore yields $\dim \overline{V}(v) \le \sum_{k = 0}^D \min(d_k, d_{D - k}) = R_{\mathrm{cat}}(D, m)$, whose closed form \eqref{eq:rcat-def} follows from the hockey-stick identity $\sum_{k = 0}^r \binom{k + m - 1}{m - 1} = \binom{r + m}{m}$. Subtracting \eqref{eq:rcat-def} term-by-term from $\sum_{p = 0}^D h^{p, D - p}(\cF_0) = R(D, m)$ using \eqref{eq:hodge-recall} gives \eqref{eq:exact-gap}, in which every summand has $\binom{\max(p, D - p) + m - 2}{m - 2} - 1 \ge \binom{1 + 1}{1} - 1 = 1 > 0$ whenever $m \ge 3$ and $D \ge 1$.
+\end{proof}
+
+\section{Multinomial Mellin--Barnes Gram Matrices and Shifted Gamma Obstructions}\label{sec:gram}
+
+Recall the divided-power multinomial form $P_{D, m}(\ell_0, \dots, \ell_{m - 1})$ of \eqref{eq:pdm-def}, which admits the Cauchy contour representation
+\[
+P_{D, m}(\ell_0, \dots, \ell_{m - 1}) \;=\; \frac{1}{(2\pi i)^m} \oint_{|t_0| = 1}\cdots\oint_{|t_{m - 1}| = 1} (t_0 + \dots + t_{m - 1})^{D + m} \exp\!\left(\sum_{j = 0}^{m - 1}\frac{\ell_j}{t_j}\right) \prod_{j = 0}^{m - 1}\frac{dt_j}{t_j^2}.
+\]
+Equipping $\cV_{D, m} = \Q[\partial_0, \dots, \partial_{m - 1}] \cdot P_{D, m}$ with the Gorenstein pairing $\langle Q_1(\partial) P_{D, m}, Q_2(\partial) P_{D, m}\rangle := (-1)^{\deg Q_1} (Q_1(\partial) Q_2(\partial) P_{D, m})(0)$ yields a block anti-triangular pairing matrix whose anti-diagonal blocks are $(-1)^k M^{(D, m)}_{k, D - k}$ ($0 \le k \le D$), where $(M^{(D, m)}_{k, D - k})_{\mathbf{a}, \mathbf{b}} = \binom{D + m}{a_0 + b_0 + 1, \dots, a_{m - 1} + b_{m - 1} + 1}$. When $D = 2r$ is even and every block $M^{(2r, m)}_{k, 2r - k}$ ($0 \le k \le r$) has full rank $\binom{k + m - 1}{m - 1}$, we have $\dim \cV_{2r, m} = R_{\mathrm{cat}}(2r, m)$ and the pairing discriminant of $\cV_{2r, m}$ reduces modulo $(\Q^\times)^2$ to $(-1)^{\binom{r + m - 1}{m}} \det M^{(2r, m)}$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:multinomial-gram}]
+\textbf{Proof of (1).} For $D = 2$ ($r = 1$, $n = m + 2$), the index set of $M^{(2, m)}$ consists of the $m$ standard basis vectors $e_0, \dots, e_{m - 1} \in \Z_{\ge 0}^m$. Every diagonal entry ($i = j$) equals $\binom{m + 2}{3, 1, \dots, 1} = (m + 2)! / 6$, and every off-diagonal entry ($i \ne j$) equals $\binom{m + 2}{2, 2, 1, \dots, 1} = (m + 2)! / 4$. Letting $J_m$ denote the $m \times m$ all-ones matrix, we have
+\[
+M^{(2, m)} \;=\; \frac{(m + 2)!}{6}\, I_m + \frac{(m + 2)!}{4}\, (J_m - I_m) \;=\; \frac{(m + 2)!}{12}\, (3 J_m - I_m).
+\]
+Since $J_m$ has eigenvalues $m$ (multiplicity $1$) and $0$ (multiplicity $m - 1$), $3 J_m - I_m$ has eigenvalues $3m - 1$ (multiplicity $1$, on $\triv$) and $-1$ (multiplicity $m - 1$, on the standard representation of $S_m$), giving \eqref{eq:d2-all-m}.
+
+\textbf{Proof of (2).} Let $W_r := \Q^{\{\mathbf{a} \in \Z_{\ge 0}^3 : a_0 + a_1 + a_2 = r\}}$ of dimension $N_r = \binom{r + 2}{2}$, with permutation character $\chi_r$ of $S_3$. We have $\chi_r(\mathrm{id}) = \binom{r + 2}{2}$. A transposition $(0\,1)$ fixes $(a_0, a_1, a_2)$ if and only if $a_0 = a_1 \in \{0, \dots, \lfloor r/2 \rfloor\}$ and $a_2 = r - 2a_0$, so $\chi_r((0\,1)) = \lfloor r/2 \rfloor + 1$. A $3$-cycle $(0\,1\,2)$ fixes $(a_0, a_1, a_2)$ if and only if $a_0 = a_1 = a_2 = r/3$, so $\chi_r((0\,1\,2)) = \mathbf{1}_{3 \mid r}$. Taking inner products of $\chi_r$ against the irreducible characters $\chi_{\triv} = (1, 1, 1)$, $\chi_{\sgn} = (1, -1, 1)$, and $\chi_{\std} = (2, 0, -1)$ on conjugacy classes of sizes $(1, 3, 2)$ gives the stated closed formulas for $d_{\triv}(r)$, $d_{\sgn}(r)$, and $d_{\std}(r)$.
+
+Because $M^{(2r, 3)}$ commutes with the orthogonal permutation representation of $S_3$ on $W_r$, $M^{(2r, 3)}$ preserves the orthogonal decomposition $W_r = W_{\triv} \perp W_{\sgn} \perp W_{\std, +} \perp W_{\std, -}$, where $P_{\triv} = \frac{1}{6}\sum_{\sigma \in S_3} \sigma$, $P_{\sgn} = \frac{1}{6}\sum_{\sigma \in S_3}\sgn(\sigma)\sigma$, $P_{\std} = I - P_{\triv} - P_{\sgn}$, and $W_{\std, \pm} = \Imop\big(P_{\std}\frac{I \pm (0\,1)}{2}\big)$. In the $2$-dimensional irreducible representation $\std$ of $S_3$, the operator $\kappa := (0\,2) - (1\,2) \in \Q[S_3]$ satisfies $(0\,1)\kappa = -\kappa(0\,1)$ and $\kappa^2 = 2\,\mathrm{id} - (0\,1\,2) - (0\,2\,1) = 3\,\mathrm{id} - (\mathrm{id} + (0\,1\,2) + (0\,2\,1)) = 3 I_{\std}$. Because $(0\,2)$ and $(1\,2)$ are symmetric orthogonal permutation matrices, $\kappa^T = \kappa$ and $\kappa^T \kappa = \kappa^2 = 3 I_{W_{\std}}$. Hence $\kappa : W_{\std, +} \xrightarrow{\sim} W_{\std, -}$ is a linear isomorphism that commutes with $M^{(2r, 3)}$ and satisfies $\kappa^T \kappa = 3 I_{W_{\std, +}}$. Choosing primitive integral bases $B_{\triv}, B_{\sgn}, B_{\std, +}$ of $W_{\triv} \cap \Z^{N_r}$, $W_{\sgn} \cap \Z^{N_r}$, $W_{\std, +} \cap \Z^{N_r}$ and setting $B_{\std, -} := \kappa B_{\std, +}$, the sublattice $L_0$ spanned by these four bases satisfies $6 \Z^{N_r} \subseteq L_0 + \frac{1}{3} L_0$, so $[\Z^{N_r} : L_0]$ is supported exclusively on the primes $\{2, 3\}$. Meanwhile $B_{\std, -}^T M^{(2r, 3)} B_{\std, -} = 3 B_{\std, +}^T M^{(2r, 3)} B_{\std, +}$, so $\det M_{\std, -} = 3^{d_{\std}(r)} \det M_{\std, +}$. Comparing determinants on $\Z^{N_r}$ and $L_0$ gives $v_\ell(\det M^{(2r, 3)}) = v_\ell(\det M_{\triv}) + v_\ell(\det M_{\sgn}) + 2 v_\ell(\det M_{\std, +})$ for every prime $\ell \ge 5$. Direct integer evaluation on these four blocks for $r = 1, 2, 3, 4$ (and on $M^{(2, 4)}, M^{(4, 4)}$) yields Table~\ref{tab:multinomial-dets}.
+
+\textbf{Proof of (3).} Since $(a_0 + b_0 + 1) + (a_1 + b_1 + 1) + (a_2 + b_2 + 1) = 2r + 3 = n$ for all $|\mathbf{a}| = |\mathbf{b}| = r$, we have
+\[
+M^{(2r, 3)}_{\mathbf{a}, \mathbf{b}} \;=\; \frac{(2r + 3)!}{((2r + 1)!)^3} \prod_{u = 0}^{2} \frac{(2r + 1)!}{(a_u + b_u + 1)!} \;=\; \frac{(2r + 3)!}{((2r + 1)!)^3}\, \widetilde{M}^{(2r, 3)}_{\mathbf{a}, \mathbf{b}}(0).
+\]
+Because $\widetilde{M}^{(2r, 3)}(s)$ remains $S_3$-equivariant for all $s$, it block-diagonalizes on the exact same rational bases $B_{\triv}, B_{\sgn}, B_{\std, +}, B_{\std, -}$ of Part~(2). For $r = 1$ ($1 \times 1$ blocks) and $r = 2$ ($2 \times 2$ blocks), symbolic evaluation of $\det(B_\rho^T \widetilde{M}^{(2r, 3)}(s) B_\rho) / \det(B_\rho^T B_\rho)$ gives
+\begin{align*}
+r = 1:\quad & P_{\triv}(s) = (s + 2)(s + 3)^2 (3s + 8), \qquad P_{\std, +}(s) = -(s + 2)(s + 3)^2, \\
+r = 2:\quad & P_{\triv}(s) = (s + 3)^2 (s + 4)^4 (s + 5)^5 (3s + 8)(3s^2 + 13s + 8), \\
+& P_{\std, +}(s) = -2(s + 3)^2 (s + 4)^4 (s + 5)^5 (3s^2 + 20s + 34),
+\end{align*}
+and multiplying $P_{\triv}(s) P_{\std, +}(s)^2$ yields the stated factorizations of $\det \widetilde{M}^{(2, 3)}(s)$ and $\det \widetilde{M}^{(4, 3)}(s)$, while $r = 3$ ($3 \times 3$ and $1 \times 1$ blocks) yields the stated irreducible cubic $9s^3 + 126s^2 + 623s + 1074$ on $\triv$ and irreducible quartic $9s^4 + 117s^3 + 524s^2 + 886s + 348$ on $\std_+$.
+
+Finally, suppose toward a contradiction that at $r = 2$ the reciprocal-Gamma determinant $D_2(s) := \det_{\mathbf{a}, \mathbf{b}}\prod_{u = 0}^2 \Gamma(s + a_u + b_u + 2)^{-1} = \Gamma(s + 6)^{-18} \det \widetilde{M}^{(4, 3)}(s)$ were equal on a nonempty open domain in $\C$ (hence meromorphically on $\C$) to $C \prod_{\nu = 1}^K \Gamma(\alpha_\nu s + \beta_\nu)^{\varepsilon_\nu}$ with $\alpha_\nu \in \R \setminus \{0\}$, $\beta_\nu \in \R$, and $\varepsilon_\nu \in \Z$. Since $1/\Gamma(z)$ is entire with zeros exclusively at $z \in \Z_{\le 0} \subset \R$, every zero and pole of $\Gamma(\alpha_\nu s + \beta_\nu)^{\varepsilon_\nu}$ lies on the real line $\R$ (at $s = (m - \beta_\nu)/\alpha_\nu$, $m \in \Z_{\le 0}$). However, $s_* := (-10 + i\sqrt{2})/3 \in \C \setminus \R$ satisfies $3 s_*^2 + 20 s_* + 34 = 0$ and $\Gamma(s_* + 6)^{-18} \ne 0$ (since $s_* + 6 \notin \R$), so $D_2(s_*) = 0$, a contradiction.
+\end{proof}
+
+\section{Multi-Wall Geometry, Spinor Norms, and Mod-\texorpdfstring{$7$}{7} Reducibility at \texorpdfstring{$(D, m) = (2, 3)$}{(D, m) = (2, 3)}}\label{sec:m3-full}
+
+Throughout this section we set $(D, m) = (2, 3)$, so $n = 5$, $R(2, 3) = \binom{6}{2} - 3 = 12$, and the Hodge numbers of $\cF_0$ are $(3, 6, 3)$.
+
+\subsection{Explicit two-wall geometry and codimension-\texorpdfstring{$1$}{1} tameness}
+
+Let $g(T) = (T - \alpha_0)(T - \alpha_1)(T - \alpha_2)$ be a split cubic over $k$ ($\operatorname{char} k \ne 2$), and identify $T \cong \Gm^3$ via $a_j = F(\alpha_j)$ ($j = 0, 1, 2$). By an affine change of coordinate $T \mapsto (\alpha_1 - \alpha_0) T + \alpha_0$ (which scales $a_j$ by $(\alpha_1 - \alpha_0)^5$, scaling each wall resultant by an even power of $(\alpha_1 - \alpha_0)$), we may assume $\alpha_0 = 0$, $\alpha_1 = 1$, and $\alpha_2 = \lambda \in k \setminus \{0, 1\}$.
+
+\begin{lemma}[Explicit two-wall resultant equations and corner squares]\label{lem:two-walls}
+For $g(T) = T(T - 1)(T - \lambda)$ ($\lambda \notin \{0, 1\}$), $T \setminus V_0 = \{W_{(4, 1), \lambda}(a) = 0\} \cup \{W_{(3, 2), \lambda}(a) = 0\}$, where:
+\begin{enumerate}
+\item $W_{(4, 1), \lambda}(a_0, a_1, a_2) \in \Z[\lambda][a_0, a_1, a_2]$ is the unique irreducible degree-$8$ polynomial (normalized to be positive at $(0, 0, 1)$ for $\lambda > 1$) dividing
+\[
+\Res_r\Big((1 - r)^4 (r^4 + a_0) - a_1 r^4,\; (\lambda - r)^4 (\lambda r^4 + a_0) - a_2 r^4\Big) \;=\; c_1(\lambda)\, a_0^4\, W_{(4, 1), \lambda}(a_0, a_1, a_2),
+\]
+and at $(a_0, a_1) = (0, 0)$ it evaluates to the exact fourth power
+\begin{equation}\label{eq:w41-corner}
+W_{(4, 1), \lambda}(0, 0, a_2) \;=\; c_{41, 0}(\lambda)^2 \big(a_2 - \lambda^4(\lambda - 1)\big)^4 \big(a_2 - \lambda(\lambda - 1)^4\big)^4,
+\end{equation}
+with $c_{41, 0}(\lambda) \in \Z[\lambda] \setminus \{0\}$ (at $\lambda = 2$, $c_{41, 0}(2) = 1$, giving $(a_2 - 16)^4(a_2 - 2)^4$).
+\item $W_{(3, 2), \lambda}(a_0, a_1, a_2) \in \Z[\lambda][a_0, a_1, a_2]$ is the unique irreducible degree-$12$ polynomial dividing
+\[
+\Res_r\Big(\lambda(\lambda - r)^3 E_1 - (1 - r)^3 E_2,\; E_1^2 + 4 a_0 r^3 (1 - r)^6\Big) \;=\; c_2(\lambda)\, a_0^6 a_1^6\, W_{(3, 2), \lambda}(a_0, a_1, a_2),
+\]
+where $E_1 := (1 - r)^3(r^3 - a_0) - a_1 r^3$ and $E_2 := (\lambda - r)^3(\lambda^2 r^3 - a_0) - a_2 r^3$, and at $(a_0, a_1) = (0, 0)$ it evaluates to the exact sixth power
+\begin{equation}\label{eq:w32-corner}
+W_{(3, 2), \lambda}(0, 0, a_2) \;=\; c_{32, 0}(\lambda)^2 \big(a_2 - \lambda^3(\lambda - 1)^2\big)^6 \big(a_2 - \lambda^2(\lambda - 1)^3\big)^6
+\end{equation}
+(at $\lambda = 2$, $c_{32, 0}(2) = 1$, giving $(a_2 - 8)^6(a_2 - 4)^6$).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A monic quintic $F \in B_a(\bar{k})$ fails to have $3$ distinct roots if and only if either $F(T) = (T - r)^4(T - s)$ or $F(T) = (T - r)^3(T - s)^2$ for some $r, s \in \bar{k} \setminus \{0, 1, \lambda\}$. In the $(4, 1)$ case, $-r^4 s = a_0$ gives $-s = a_0 / r^4$, and substituting into $(1 - r)^4(1 - s) = a_1$ and $(\lambda - r)^4(\lambda - s) = a_2$ yields the two degree-$8$ equations in $r$ of (1). Their resultant vanishes on $T$ precisely along the closure of the image of the rational parametrization $(r, s) \mapsto ((-r)^4(-s), (1 - r)^4(1 - s), (\lambda - r)^4(\lambda - s))$ (an irreducible hypersurface $W_{(4, 1), \lambda} = 0$, since its domain $(\A^1 \setminus \{0, 1, \lambda\})^2$ is irreducible and generic points have unique preimage $(r, s)$). Setting $a_0 = a_1 = 0$ forces $\{r, s\} = \{0, 1\}$, so either $(r, s) = (0, 1)$ ($a_2 = \lambda^4(\lambda - 1)$) or $(r, s) = (1, 0)$ ($a_2 = \lambda(\lambda - 1)^4$), each occurring with multiplicity $4$ in the degree-$8$ polynomial $W_{(4, 1), \lambda}(0, 0, a_2)$, proving \eqref{eq:w41-corner}.
+
+In the $(3, 2)$ case, $-r^3 s^2 = a_0$ gives $s^2 = -a_0 / r^3$, reducing $(1 - r)^3(1 - 2s + s^2) = a_1$ and $(\lambda - r)^3(\lambda^2 - 2\lambda s + s^2) = a_2$ to $2 s r^3 (1 - r)^3 = E_1$ and $2\lambda s r^3 (\lambda - r)^3 = E_2$. Eliminating $s$ linearly gives $\lambda(\lambda - r)^3 E_1 - (1 - r)^3 E_2 = 0$, while squaring $2 s r^3 (1 - r)^3 = E_1$ gives $E_1^2 + 4 a_0 r^3 (1 - r)^6 = 0$. Again the image of $(r, s) \mapsto ((-r)^3(-s)^2, (1 - r)^3(1 - s)^2, (\lambda - r)^3(\lambda - s)^2)$ is an irreducible hypersurface $W_{(3, 2), \lambda} = 0$, and setting $a_0 = a_1 = 0$ forces $(r, s) = (0, 1)$ ($a_2 = \lambda^3(\lambda - 1)^2$) or $(r, s) = (1, 0)$ ($a_2 = \lambda^2(\lambda - 1)^3$), each with multiplicity $3 \cdot 2 = 6$ in the degree-$12$ polynomial $W_{(3, 2), \lambda}(0, 0, a_2)$, proving \eqref{eq:w32-corner}.
+\end{proof}
+
+\begin{lemma}[Picard--Lefschetz wall reflections and codimension-$1$ tameness for $p \ge 5$]\label{lem:m3-tame}
+Let $(D, m) = (2, 3)$ ($n = 5$).
+\begin{enumerate}
+\item Over $\C$, the local monodromy $\gamma_{41}$ around the smooth locus of $W_{(4, 1), \lambda} = 0$ is the orthogonal Picard--Lefschetz reflection $r_{v_{41}}$ in the $\sgn_{S_5}$-sum $v_{41}$ of $\binom{5}{4, 1} = 5$ pairwise disjoint vanishing $2$-spheres in $X_a(\C)$, and $\gamma_{32}$ around the smooth locus of $W_{(3, 2), \lambda} = 0$ is the orthogonal Picard--Lefschetz reflection $r_{v_{32}}$ in the $\sgn_{S_5}$-sum $v_{32}$ of $\binom{5}{3, 2} = 10$ pairwise disjoint vanishing $2$-spheres in $X_a(\C)$. In particular, $\det(\gamma_{41}) = \det(\gamma_{32}) = -1$, and their spinor norms $c_{41} = B_{\Q}(v_{41}, v_{41})$ and $c_{32} = B_{\Q}(v_{32}, v_{32})$ satisfy
+\[
+c_{41} \cdot c_{32} \;\equiv\; 5 \cdot 10 \;=\; 50 \;\equiv\; 2 \pmod{(\Q^\times)^2}, \qquad v_7(c_{41}) \equiv v_7(c_{32}) \equiv 0 \pmod 2.
+\]
+\item Over $\Fpbar$ for every prime $p \ge 5$ and $\ell \ne p$, $\cF_0$ is tamely ramified along every codimension-$1$ divisor of $(\PP^1_{\Fpbar})^3 \setminus V_0$ (the six coordinate hyperplanes $a_j = 0, \infty$ and the two walls $W_{(4, 1), \lambda} = 0$ and $W_{(3, 2), \lambda} = 0$).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), work on the discriminant double cover $S_a : w^2 = \Delta_a(u, v) = \disc_T(a(T) + g(T)(T^2 + uT + v))$ over $B_a \cong \A^2_{(u, v)}$ via $H_c^2(U_a, \cL_{\disc}) \cong H_c^2(X_a, \Q)^{\sgn}$ \cite[Proposition~2.1(2)]{PaperD}. At a smooth point $a^* \in W_{(4, 1), \lambda}$ carrying a unique $(4, 1)$ polynomial $F_0(T) = (T - r_1)^4(T - r_2)$ ($r_1 \ne r_2$), $F(T)$ factors locally as $F_1(T) F_2(T)$ with $\deg F_1 = 4$ near $(T - r_1)^4$ and $\deg F_2 = 1$ near $T - r_2$. Because $\Res(F_1, F_2) \approx (r_1 - r_2)^4 \ne 0$ is a local unit, $\disc(F)$ is a unit multiple of $\disc(F_1)$ along a smooth $2$-dimensional transverse slice to $(T - r_1)^4$ in $\cM_4$, which is locally isomorphic to the $(m' = 2, n' = 4, D' = 2)$ pure-power degeneration of \cite[Lemma~5.1]{PaperD}. Hence $S_a$ acquires a single compact real vanishing $2$-sphere $\overline{S}_{41} \cong S^2$ ($\rank(\gamma_{41} - I_{12}) = 1$). Above $F_0$, $X_{a^*} \subset C^5$ has $\binom{5}{4, 1} = 5$ points, lifting $\overline{S}_{41}$ to $5$ pairwise disjoint vanishing $2$-spheres in $X_a(\C)$ permuted transitively by $S_5$ with stabilizer $S_4 \times S_1$, whose $\sgn_{S_5}$-sum $v_{41}$ satisfies $\langle v_{41}, v_{41} \rangle_{X_a} = 5 \cdot (-2) = -10$.
+
+Similarly, at a smooth point $a^{**} \in W_{(3, 2), \lambda}$ carrying $F_0(T) = (T - r_1)^3(T - r_2)^2$ ($r_1 \ne r_2$), factor $F(T) = F_1(T) F_2(T)$ in centered local coordinates $F_1(T) = (T - \tilde{r}_1)^3 + X(T - \tilde{r}_1) + Y$ and $F_2(T) = (T - \tilde{r}_2)^2 - Z$. Then $\{X = Y = Z = 0\}$ is the smooth codimension-$3$ $(3, 2)$-stratum in $\cM_5$ meeting $B_{a^{**}}$ transversely at $F_0$, so $(X, Y, Z)$ form local coordinates on a transverse $3$-dimensional slice $B_S \to \Delta_t$ over a disk $\Delta_t$ normal to $W_{(3, 2), \lambda}$, with $t = \alpha X + \beta Y + \gamma Z$ ($\alpha, \gamma \ne 0$ generically) and $\disc(F) = \text{unit} \cdot (-4 X^3 - 27 Y^2) Z$. Eliminating $Z$ reduces the local Milnor family to $f_t(X, Y) = (4 X^3 + 27 Y^2)(t - \alpha X - \beta Y)$. Over any finite field $\F_q$ with $q \equiv 1 \pmod 6$ (setting $\alpha = 1, \beta = 0$ after unit rescaling and local coordinate straightening), $\sum_{Y \in \F_q} \chi_2(4 X^3 + 27 Y^2)$ equals $-\chi_2(3)$ for $X \ne 0$ and $(q - 1)\chi_2(3)$ for $X = 0$, yielding
+\[
+\sum_{X, Y \in \F_q} \chi_2\big((4 X^3 + 27 Y^2)(t - X)\big) \;=\; \begin{cases} 0 & \text{if } t = 0, \\ \chi_2(3 t)\, q & \text{if } t \ne 0. \end{cases}
+\]
+By perversity of $j_! \cL_{\disc}[2]$ \cite[4.1.10]{BBD82} and comparison, $R\Phi_t(\cL_{\disc}[2])_{F_0}$ is $1$-dimensional with inertia eigenvalue $-1$ (from $\chi_2(t)$), corresponding to a single compact real vanishing $2$-sphere $\overline{S}_{32} \cong S^2$ ($\rank(\gamma_{32} - I_{12}) = 1$). Above $F_0$, $X_{a^{**}} \subset C^5$ has $\binom{5}{3, 2} = 10$ points with stabilizer $S_3 \times S_2$, lifting $\overline{S}_{32}$ to $10$ pairwise disjoint vanishing $2$-spheres whose $\sgn_{S_5}$-sum $v_{32}$ satisfies $\langle v_{32}, v_{32} \rangle_{X_a} = 10 \cdot (-2) = -20$. Since $B_{\Q} = \kappa_0 \langle \cdot, \cdot \rangle_{X_a}$ ($\kappa_0 \in \{1, 1/5!\}$), we obtain $c_{41} c_{32} = (-10\kappa_0)(-20\kappa_0) = 2(10\kappa_0)^2 \equiv 2 \pmod{(\Q^\times)^2}$ and $v_7(c_{41}) = v_7(c_{32}) = 0$.
+
+For (2), let $p \ge 5$ be prime and restrict to a generic line $L \subset \PP^3$ meeting the boundary planes and $W_{(4, 1), \lambda}, W_{(3, 2), \lambda}$ transversely at smooth points. Along $a_j = 0$, by \cite[Lemma~3.1(2)]{PaperD}, $\overline{X}_0 = H_0 \sqcup Z_0$, where $H_0$ is a reduced strict normal crossings divisor (multiplicities $1$) and on $Z_0$ the positive integers $r_\infty, r_0, r_1, r_2 \ge 1$ satisfy $r_\infty + r_0 + r_1 + r_2 \le 5$, forcing $\{r_\infty, r_0, r_1, r_2\} \subseteq \{1, 2\}$ and $L_0 = r_\infty r_0 r_1 r_2 \in \{1, 2\}$, invertible modulo $p$. Along $s = 1/a_j = 0$, $s \prod_{i = 1}^5 (\alpha_j z_i - x_i) = \prod_{i = 1}^5 z_i$ forces $r_\infty \ge 1$ and $r_k \ge 1$ for $k \ne j$ with $r_\infty + \sum_{k \ne j} r_k \le 5$, so all block exponents lie in $\{1, 2, 3\}$, invertible modulo $p$. Along smooth points of $W_{(4, 1), \lambda}$ and $W_{(3, 2), \lambda}$, the coalescing root multiplicities $\{1, 2, 3, 4\}$ divide $4! = 24$, prime to $p$ for all $p \ge 5$. By Abhyankar's lemma and Grothendieck's tame specialization theorem \cite[Exp.~XIII, Cor.~2.12]{SGA1}, $\cF_0|_L$ is tamely ramified everywhere on $L_{\Fpbar}$, with inertia generators specializing in $\Ogrp(12, \Ql)$ from characteristic $0$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:m3-full} and the mod-\texorpdfstring{$5$}{5} group-ring correspondence}
+
+\begin{proof}[Proof of Theorem~\ref{thm:m3-full}]
+Let $p \ge 5$ be prime, $\ell \ne p$, and let $\rho_\ell : \pi_1(V_{0, \F_p}) \to \Ogrp(12, \Ql)$ be the unitarized orthogonal representation of $\cF_0(1)$.
+
+\textbf{Step 1 (Two-Wall Determinant Law).} Let $g(T) = T(T - 1)(T - \lambda)$ ($\lambda \in \F_p \setminus \{0, 1\}$) be split. By Theorem~\ref{thm:monodromy-gap}(1) and Lemma~\ref{lem:m3-tame}, the boundary inertia generators around $a_0 = 0, a_1 = 0, a_2 = 0$ act unipotently (determinant $+1$), while the tame wall inertia generators $\gamma_{41}$ and $\gamma_{32}$ around the two irreducible divisors $W_{(4, 1), \lambda} = 0$ and $W_{(3, 2), \lambda} = 0$ act as reflections of determinant $-1$. Since $\det \circ \rho_\ell$ takes values in $\{\pm 1\}$ and $p$ is odd, $\det(\cF_0(1)) \otimes \cL_{\chi_2(W_{(4, 1), \lambda} W_{(3, 2), \lambda})}$ is unramified everywhere on $T_{\Fpbar}$ with trivial boundary monodromy, hence geometrically constant: $\det(h_a) = c_{\mathrm{sp}}(\lambda, p)\,\chi_2(W_{(4, 1), \lambda}(a))\chi_2(W_{(3, 2), \lambda}(a))$ for a constant sign $c_{\mathrm{sp}}(\lambda, p) \in \{\pm 1\}$.
+
+To prove $c_{\mathrm{sp}}(\lambda, p) = +1$, pass to an odd-degree extension $\F_{p^s}$ ($s$ odd, $p^s > 6$, leaving $c_{\mathrm{sp}}(\lambda, p)^s = c_{\mathrm{sp}}(\lambda, p)$ invariant) so that there exists $a_2 \in \F_{p^s}^\times \setminus \{\lambda^4(\lambda - 1), \lambda(\lambda - 1)^4, \lambda^3(\lambda - 1)^2, \lambda^2(\lambda - 1)^3\}$. Pull back along the iterated corner tangential basepoint $\Spec\,\F_{p^s}((u))((v)) \to V_0$ setting $a_0 = u, a_1 = v$. By \eqref{eq:w41-corner} and \eqref{eq:w32-corner} of Lemma~\ref{lem:two-walls}, both $W_{(4, 1), \lambda}(0, 0, a_2)$ and $W_{(3, 2), \lambda}(0, 0, a_2)$ are nonzero squares in $\F_{p^s}^\times$, so both wall characters evaluate to $+1$. Meanwhile, by Theorem~\ref{thm:monodromy-gap}(2) and Lemma~\ref{lem:m3-tame}(2), $R\Psi_{u = 0} R\Psi_{v = 0}(\cF_0)$ is purely Hodge--Tate with weight graded pieces $\Ql(0)^{\oplus 3}$, $\Ql(-1)^{\oplus 6}$, and $\Ql(-2)^{\oplus 3}$. Hence $h_{\lim} = p^{-s}\Fr_{p^s}$ has eigenvalues $(p^{-s})^3, (+1)^6, (p^s)^3$, giving $\det(h_{\lim}) = +1$ and $c_{\mathrm{sp}}(\lambda, p) = +1$, proving \eqref{eq:m3-det-law}.
+
+\textbf{Step 2 (Two-wall twisted spinor norm and corner evaluation).} Let $\Theta_\ell := \theta_\ell \circ \rho_\ell : \pi_1(V_{0, \F_p}) \to \Ql^\times / (\Ql^\times)^2$ be the spinor norm. Twisting by both wall characters defines
+\[
+\widetilde{\Theta}_\ell(\gamma) \;:=\; \Theta_\ell(\gamma) \cdot c_{41}(\ell)^{(1 - \chi_{41}(\gamma))/2} \cdot c_{32}(\ell)^{(1 - \chi_{32}(\gamma))/2},
+\]
+where $c_{41}(\ell) = \Theta_\ell(\gamma_{41})$ and $c_{32}(\ell) = \Theta_\ell(\gamma_{32})$. Then $\widetilde{\Theta}_\ell(\gamma_{41}) = \widetilde{\Theta}_\ell(\gamma_{32}) = 1$, and unipotence of $T_0, T_1, T_2$ in $\SOgrp(12, \Ql)$ gives $\Theta_\ell(T_j) = 1$ by Zassenhaus's formula \cite[p.~435]{Zas62}, \cite[Thm.~7.2.21]{HO89}, so $\widetilde{\Theta}_\ell$ is geometrically trivial on $V_0$ and constant across $a \in V_0(\F_p)$. Evaluating at the same odd-$s$ corner tangential basepoint $(u, v, a_2)$ where $\chi_{41} = \chi_{32} = +1$ and $h_{\lim}$ has eigenvalues $(p^{-s})^3, (+1)^6, (p^s)^3$ ($\det(I_{12} + h_{\lim}) \ne 0$) gives, via $\theta_\ell(h) \equiv \det((I_{12} + h)/2) \pmod{(\Ql^\times)^2}$,
+\[
+\widetilde{\Theta}_\ell(\Fr_p) \;=\; \widetilde{\Theta}_\ell(\Fr_{p^s}) \;\equiv\; \left(\frac{(1 + p^s)^2}{4 p^s}\right)^3 \cdot 1^6 \;\equiv\; p^{3s} \;\equiv\; p^3 \pmod{(\Ql^\times)^2},
+\]
+since $s$ is odd. Thus on $(\chi_{41}(a), \chi_{32}(a)) = (+1, +1)$ we have $\Theta_\ell(\Fr_a) = p^3$, while on $(-1, -1)$ we have $\det(h_a) = +1$ and $\Theta_\ell(\Fr_a) = c_{41}(\ell) c_{32}(\ell) p^3 \equiv 2 p^3 \pmod{(\Ql^\times)^2}$ by Lemma~\ref{lem:m3-tame}(1) and ULA comparison $\cF_{0, \ell} \cong \cF_{0, \mathrm{Betti}}(\Q) \otimes_{\Q} \Ql$ preserving $B$ \cite[Lemma~3.7]{Saw24}.
+
+\textbf{Step 3 (Exact Betti discriminant $d_{\mathrm{full}}(2, 3) = 21$ and non-split twists).} In even dimension $R = 12$, every $h \in \Ogrp(12, \Ql)$ with $\det(h) = -1$ has both $+1$ and $-1$ as eigenvalues of odd multiplicity, forcing $Q_a(\pm 1/p) = 0$. For $h \in \SOgrp(12, \Ql)$ with $\det(I_{12} \pm h) \ne 0$, Zassenhaus's theorem gives $\det(I_{12} + h) \equiv \theta_\ell(h)$ and $\det(I_{12} - h) \equiv \det(B_\ell)\,\theta_\ell(h) \pmod{(\Ql^\times)^2}$, where $\det(B_\ell) \equiv d_{\mathrm{full}}(2, 3) \in \Z \setminus \{0\}$ (squarefree) is the topological discriminant of $(\cF_{0, \mathrm{Betti}}(\Q), B_{\Q})$. Hence whenever $\det(h_a) = +1$ and $Q_a(\pm 1/p) \ne 0$,
+\[
+\frac{Q_a(+1/p)}{Q_a(-1/p)} \;=\; \frac{\det(I_{12} - h_a)}{\det(I_{12} + h_a)} \;\equiv\; d_{\mathrm{full}}(2, 3) \pmod{(\Ql^\times)^2}
+\]
+for every prime $\ell \ne p$. Specializing to the single tame good-reduction stalk $p_* = 7$, $g_*(T) = T(T - 1)(T - 2)$, $a_* = (1, 6, 2) \in V_0(\F_7)$ ($\chi_{41} = \chi_{32} = +1$), exact finite-field evaluation of $T_{a_*}(5, 7^s)$ for $1 \le s \le 6$ yields
+\[
+Q_{a_*}(t) = 1 + 3t + 36t^2 - 124t^3 + 3318t^4 + 5292t^5 + 214032t^6 + \sum_{j = 7}^{12} 7^{2j - 12} c_{12 - j} t^j,
+\]
+for which $7^3 Q_{a_*}(-1/7) = 2500 = 50^2$ and $7^3 Q_{a_*}(+1/7) = 3024 = 12^2 \cdot 21$, so the ratio equals $21 \cdot (6/25)^2$. Therefore $21 / d_{\mathrm{full}}(2, 3) \in (\Ql^\times)^2$ for every prime $\ell \ne 7$. Because $Q_{a_*}(\pm 1/7) > 0$, quadratic reciprocity across primes $\ell \ne 7$ (ruling out $-1 \notin (\Q_2^\times)^2$, $-7$ via $\ell \equiv 3 \pmod 4$, and $+7$ via $\ell \equiv 1 \pmod 4$ with $(7/\ell) = -1$, as in \cite[Section~5.3, Step~4]{PaperD}) forces $d_{\mathrm{full}}(2, 3) = 21$. Applying the same global-to-local square completion to $p^3 Q_a(-1/p) > 0$ and $p^3 Q_a(+1/p) > 0$ proves the split Spin-Trace Square Law for all primes $p \ge 5$.
+
+For an irreducible cubic $g \in \F_p[T]$, choosing an odd $s$ with $3 \nmid s$ splits $g$ over $\F_{p^{3s}}$ while $\Gal(\F_{p^{3s}}/\F_{p^s}) \cong \Z/3\Z$ acts on the fiber at an $\F_{p^s}$-point by an order-$3$ root-permutation automorphism $\sigma$ ($h_{a, g} = \sigma^* \circ h_{\tilde{a}, \mathrm{sp}}$). Because $\sigma^*$ has odd order $3$ while $\{\pm 1\}$ and $\Ql^\times / (\Ql^\times)^2$ have exponent $2$, we have $\det(\sigma^*) = (\det \sigma^*)^3 = +1$ and $\theta_\ell(\sigma^*) = \theta_\ell((\sigma^*)^3) = 1$, leaving the pair $(1, 21)$ or $(2, 42)$ unchanged. For a partially split cubic $g(T) = (T - \alpha_0)(T^2 - d)$ ($d \notin (\F_p^\times)^2$), $\Fr_{p^s}$ ($s$ odd) acts on a symmetric stalk via the topological order-$2$ transposition $\tau_{12}^*$ swapping the two roots $\pm\sqrt{d}$. Because $\theta_\ell(\tau_{12}^*)$ comes from the Betti involution $\tau_{12}^* \in \Ogrp(\cF_{0, \mathrm{Betti}}(\Q), B_{\Q})$ independent of $p \ge 5$, evaluating at one tame $\det = +1$ stalk of $g(T) = T(T^2 - 2)$ over $\F_5$ (Section~\ref{sec:comp}) together with quadratic reciprocity across $\ell \ne 5$ pins $\theta_\ell(\tau_{12}^*) \in \{21, 42\} \bmod (\Ql^\times)^2$, swapping $(c_-, c_+)$ to $(21, 1)$ and $(42, 2)$.
+
+\textbf{Step 4 (Universal mod-$7$ geometric reducibility).} Fix any prime $p \ge 5$ with $p \ne 7$ and put $\ell = 7$. By Step~3, $(\cF_{0, 7}, B_7)$ is a nondegenerate $12$-dimensional $\Q_7$-orthogonal representation of $\pi_1(V_{0, \F_p})$ with $v_7(\det B_7) \equiv v_7(21) = 1 \equiv 1 \pmod 2$. By compactness of $\pi_1(V_{0, \F_p})$, let $L \subset \cF_{0, 7}$ be a maximal $\pi_1(V_{0, \F_p})$-stable integral $\Z_7$-lattice ($B_7(L, L) \subseteq \Z_7$, $L \subseteq L^\vee$). As in \cite[Section~6]{PaperD}, maximality forces $7 L^\vee \subseteq L \subseteq L^\vee$ (if $7^r L^\vee \not\subseteq L$ with $7^{r + 1} L^\vee \subseteq L$ and $r \ge 1$, then $L + 7^r L^\vee$ is strictly larger and integral). Hence $U_1 := 7 L^\vee / 7 L \cong L^\vee / L$ and $U_2 := L / 7 L^\vee$ are nondegenerate orthogonal $\F_7[\pi_1(V_{0, \F_p})]$-modules fitting into $0 \to U_1 \to L / 7 L \to U_2 \to 0$, with $d := \dim_{\F_7}(U_1) = v_7(\det(B_7|_L)) \equiv 1 \pmod 2$, so $d \ge 1$ is odd.
+
+Let $r_v \in \{\rho_7(\gamma_{41}), \rho_7(\gamma_{32})\}$ be a tame reflection around either wall $W_{(4, 1)}$ or $W_{(3, 2)}$, with primitive reflection vector $v \in L$. Since $r_v(L) = L$ and $7$ is odd, $B_7(v, L) \subseteq B_7(v, v)\Z_7$. By Lemma~\ref{lem:m3-tame}(1), $e := v_7(B_7(v, v)) \ge 0$ is even. If $e \ge 2$, then $7^{-e} v \in L^\vee$ implies $7^{-(e - 1)} v \in 7 L^\vee \subseteq L$, contradicting primitivity of $v \in L$. Hence $e = 0$ on both walls: $B_7(v_{41}, v_{41}), B_7(v_{32}, v_{32}) \in \Z_7^\times$. Consequently $v_{41}, v_{32} \notin 7 L^\vee$ (forcing $U_2 \ne 0$, so $1 \le d \le 11$), and for every $x \in 7 L^\vee$ we have $\frac{2 B_7(v, x)}{B_7(v, v)} v \in 7 L$, proving that both $\gamma_{41}$ and $\gamma_{32}$ act trivially on $U_1$. Thus $U_1$ extends to a lisse $\F_7$-sheaf on the full torus $T$, tame along all boundary divisors at infinity (Lemma~\ref{lem:m3-tame}(2)) with unipotent boundary monodromy $T_0, T_1, T_2$, so $\pi_1^{\mathrm{geom}}(V_0)$ acts trivially on $U_1^{\mathrm{ss}}$. Because $d = \dim U_1$ is odd, $U_1$ carries a fixed arithmetic character eigenvalue $\epsilon_7 := \det(h_a|_{U_1}) \in \{\pm 1\}$ independent of $a \in V_0(\F_p)$. When $\det(h_a) = +1$, $U_2$ also has odd dimension $12 - d$ and $\det(h_a|_{U_2}) = \epsilon_7$, forcing a second eigenvalue $\epsilon_7$ in $U_2$ and hence $(1 - \epsilon_7 p t)^2 \mid Q_a(t) \pmod 7$. When $\det(h_a) = -1$, $\det(h_a|_{U_2}) = -\epsilon_7$ forces the opposite sign $-\epsilon_7$ in $U_2$, giving $(1 - p^2 t^2) \mid Q_a(t) \pmod 7$. Finally, on any $\det(h_a) = +1$ stalk with $Q_a(\pm 1/p) \ne 0$, Step~3 gives $7 \mid p^3 Q_a(+1/p)$ for split and irreducible $g$ ($\epsilon_7 = +1$) and $7 \mid p^3 Q_a(-1/p)$ for partially split $g$ ($\epsilon_7 = -1$).
+\end{proof}
+
+Finally, we record the exact mod-$5$ group-ring identity explaining what replaces a forced Tate line at $\ell = 5$.
+
+\begin{proposition}[Mod-$5$ Sherman--Morrison correspondence at $(D, m) = (2, 3)$]\label{prop:mod5-m3}
+Let $\F_Q$ ($Q = p^s$, $p \ne 2, 5$) be a finite field, let $g \in \F_Q[T]$ be squarefree monic of degree $3$, and write $A_Q := (\F_Q[T]/(g))^\times$ and $J_d := \sum_{F \in \cM_d(\F_Q), (F, g) = 1} [F] \in \F_5[A_Q]$ ($d = 1, 2$), with $p_g(u) := 1 + |J_1| u + |J_2| u^2$. Then for every $a \in V_0(\F_Q)$,
+\begin{align}\label{eq:mod5-m3}
+T_a(5, Q) + \alpha_g(5, Q) &\;\equiv\; [a]\big(2 J_1 J_2^2 + 4 J_1^3 J_2\big) \pmod 5, \nonumber \\
+\alpha_g(5, Q) &:= [u^5]\!\left(\frac{u^3}{p_g(u)\prod_{P \mid g}(1 - u^{\deg P})}\right).
+\end{align}
+\end{proposition}
+
+\begin{proof}
+By universal group-ring inversion \cite[Theorem~6.1(2)]{PaperD} specialized to $m = 3$ and $q_0 = \ell = 5$, in $\F_5[A_Q][[u]]$ we have
+\[
+\sum_{n = 0}^\infty \left(\sum_{a \in A_Q} \big(T_a(n, Q) + \alpha_g(n, Q)\big)[a]\right) u^n \;=\; \frac{(1 + J_1 u + J_2 u^2)^4}{1 + \Phi_5(J_1) u^5 + \Phi_5(J_2) u^{10}},
+\]
+where $\Phi_5([a]) = [a^5]$. Extracting the coefficient of $u^5$ gives $\binom{4}{1, 1, 2} J_1 J_2^2 + \binom{4}{0, 3, 1} J_1^3 J_2 - \Phi_5(J_1) \equiv 2 J_1 J_2^2 + 4 J_1^3 J_2 - \Phi_5(J_1) \pmod 5$. Since $\Phi_5(J_1) = \sum_{c \in C(\F_Q)} [(T - c)^5 \bmod g]$ is supported exclusively on pure fifth powers $(T - c)^5 \in T \setminus V_0$, its coefficient at every $a \in V_0(\F_Q)$ vanishes, proving \eqref{eq:mod5-m3}.
+\end{proof}
+
+\section{Gaussian Hodge Concentration in the Diagonal Twin-Prime Regime}\label{sec:asymptotics}
+
+In this section we prove Theorem~\ref{thm:diagonal-gaussian}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:diagonal-gaussian}]
+\textbf{Part (1).} By Stirling's formula $M! = \sqrt{2\pi M}(M/e)^M(1 + \frac{1}{12 M} + O(M^{-2}))$,
+\[
+\binom{3D}{D} \;=\; \frac{(3D)!}{D!\,(2D)!} \;=\; \sqrt{\frac{6\pi D}{2\pi D \cdot 4\pi D}} \frac{3^{3D}}{2^{2D}}\left(1 + O(D^{-1})\right) \;=\; \frac{\sqrt{3}}{2\sqrt{\pi D}}\left(\frac{27}{4}\right)^D\left(1 + O(D^{-1})\right).
+\]
+Since $N(D, D) = \binom{3D - 2}{D} = \frac{2D(2D - 1)}{3D(3D - 1)}\binom{3D}{D} = \frac{4}{9}(1 - \frac{1}{6D} + O(D^{-2}))\binom{3D}{D}$, we get $N(D, D) = \frac{2\sqrt{3}}{9\sqrt{\pi D}}(27/4)^D(1 + O(D^{-1}))$.
+
+For $L(D, D)$, treat even and odd $D$ separately:
+\begin{itemize}
+\item If $D = 2r$ is even, $\lfloor (D - 1)/2 \rfloor = r - 1$ and $\lfloor D/2 \rfloor = r$, so $L(2r, 2r) = \binom{3r - 2}{r - 1}\binom{3r - 1}{r} = \frac{2r \cdot r}{3r(3r - 1)}\binom{3r}{r} \cdot \frac{2}{3}\binom{3r}{r} = \frac{4}{27}\binom{3r}{r}^2(1 + O(r^{-1}))$. Since $\binom{3r}{r} = \frac{\sqrt{3}}{2\sqrt{\pi r}}(27/4)^r(1 + O(r^{-1}))$ and $r = D/2$, we obtain $L(2r, 2r) = \frac{4}{27} \cdot \frac{3}{4\pi (D/2)}(27/4)^D(1 + O(D^{-1})) = \frac{2}{9\pi D}(27/4)^D(1 + O(D^{-1}))$.
+\item If $D = 2r + 1$ is odd, $\lfloor (D - 1)/2 \rfloor = \lfloor D/2 \rfloor = r$ and $D + r - 1 = 3r$, so $L(2r + 1, 2r + 1) = \binom{3r}{r}^2 = \frac{3}{4\pi r}(27/4)^{2r}(1 + O(r^{-1})) = \frac{3}{2\pi D} \cdot \frac{4}{27}(27/4)^D(1 + O(D^{-1})) = \frac{2}{9\pi D}(27/4)^D(1 + O(D^{-1}))$.
+\end{itemize}
+In both parities $L(D, D) / N(D, D) = \frac{1}{\sqrt{3\pi D}}(1 + O(D^{-1}))$, proving \eqref{eq:rdd-asymp}.
+
+\textbf{Part (2).} Set $t := |p - D/2| \ge 0$ (so $t \in \Z_{\ge 0}$ if $D$ is even, and $t \in \Z_{\ge 0} + \frac{1}{2}$ if $D$ is odd). By \eqref{eq:hodge-recall} with $m = D$,
+\begin{align*}
+h^{p, D - p}(D, D) &= \binom{3D/2 - 2 + t}{D - 2}\binom{3D/2 - 1 - t}{D - 1} \\
+&= \frac{\Gamma(3D/2 - 1 + t)\,\Gamma(3D/2 - t)}{\Gamma(D - 1)\,\Gamma(D)\,\Gamma(D/2 + 1 + t)\,\Gamma(D/2 + 1 - t)}.
+\end{align*}
+Apply Stirling's expansion $\log \Gamma(A + z) = \log \Gamma(A) + z \log A + \frac{z^2 - z}{2 A} + O(\frac{1 + |z|^3}{A^2})$ ($|z| = o(A^{2/3})$) around $A_1 = 3D/2$ (with shifts $z = -1 + t$ and $z = -t$) and around $A_2 = D/2$ (with shifts $z = 1 + t$ and $z = 1 - t$):
+\begin{align*}
+\log\big(\Gamma(3D/2 - 1 + t)\Gamma(3D/2 - t)\big) &= 2\log\Gamma(3D/2) - \log(3D/2) + \frac{2 t^2}{3 D} + O\!\left(\frac{1 + t}{D} + \frac{t^3}{D^2}\right), \\
+\log\big(\Gamma(D/2 + 1 + t)\Gamma(D/2 + 1 - t)\big) &= 2\log\Gamma(D/2) + 2\log(D/2) + \frac{2 t^2}{D} + O\!\left(\frac{1 + t}{D} + \frac{t^3}{D^2}\right).
+\end{align*}
+Subtracting the second line from the first cancels the linear $\pm t \log A$ terms identically and yields the quadratic exponent $\frac{2 t^2}{3D} - \frac{2 t^2}{D} = -\frac{4 t^2}{3 D} = -\frac{t^2}{2 \sigma_D^2}$ with $\sigma_D^2 = \frac{3}{8}D$. Evaluating the constant prefactor via Stirling's formula for $\Gamma(3D/2)^2 / (\Gamma(D - 1)\Gamma(D)\Gamma(D/2)^2)$ gives
+\[
+\frac{\Gamma(3D/2)^2 \cdot (3D/2)^{-1}}{\Gamma(D - 1)\Gamma(D)\Gamma(D/2)^2 \cdot (D/2)^2} \;=\; \frac{4}{9\pi D}\left(\frac{27}{4}\right)^D\left(1 + O(D^{-1})\right).
+\]
+Dividing by $R(D, D) = \frac{2\sqrt{3}}{9\sqrt{\pi D}}(27/4)^D(1 + O(D^{-1/2}))$ produces the prefactor $\frac{4/(9\pi D)}{2\sqrt{3}/(9\sqrt{\pi D})} = \frac{2}{\sqrt{3\pi D}} = \frac{1}{\sqrt{2\pi(3D/8)}} = \frac{1}{\sqrt{2\pi \sigma_D^2}}$, proving \eqref{eq:local-gaussian}. For $t \ge D^{7/12}$, log-concavity of binomial coefficients ($\frac{d^2}{dt^2}\log h(t) = \psi'(3D/2 - 1 + t) + \psi'(3D/2 - t) - \psi'(D/2 + 1 + t) - \psi'(D/2 + 1 - t) \le -\frac{4}{3D}$ for all $0 \le t \le D/2 - 1$, since $x \mapsto \frac{1}{x} - \frac{1}{x + D}$ is positive and convex on $\R_{>0}$) implies $h(t) / h(0) \le \exp(-2 t^2 / (3D))$, giving rapid Gaussian tail decay, weak convergence to $\mathcal{N}(0, 3/8)$, and $\Var(P_D)/D = \frac{3}{8} + O(D^{-1/2})$.
+
+\textbf{Part (3).} At $p = 0$, $h^{0, D}(D, D) = \binom{2D - 2}{D - 2} = \frac{D - 1}{2(2D - 1)}\binom{2D}{D} = \frac{1}{4}(1 - \frac{1}{2D} + O(D^{-2}))\frac{4^D}{\sqrt{\pi D}}(1 + O(D^{-1})) = \frac{4^{D - 1}}{\sqrt{\pi D}}(1 + O(D^{-1}))$, and dividing by \eqref{eq:rdd-asymp} cancels $\sqrt{\pi D}$ to give $\frac{1/4}{2\sqrt{3}/9}(16/27)^D = \frac{3\sqrt{3}}{8}(16/27)^D(1 + O(D^{-1/2}))$. Finally, for $R_{\mathrm{cat}}(D, D)$ from \eqref{eq:rcat-def}:
+\begin{itemize}
+\item For even $D = 2r$, $R_{\mathrm{cat}}(2r, 2r) = \binom{3r}{2r} + \binom{3r - 1}{2r} = \frac{4}{3}\binom{3r}{r}$, giving
+\[
+R_{\mathrm{cat}}(2r, 2r) \;\sim\; \frac{4}{3}\frac{\sqrt{3}}{2\sqrt{\pi(D/2)}}\left(\frac{27}{4}\right)^{D/2} = \frac{2\sqrt{6}}{3\sqrt{\pi D}}\left(\frac{27}{4}\right)^{D/2},
+\]
+whose ratio to $R(D, D)$ is $\frac{2\sqrt{6}/3}{2\sqrt{3}/9}(4/27)^{D/2} = 3\sqrt{2}\,(4/27)^{D/2}$.
+\item For odd $D = 2r + 1$, $R_{\mathrm{cat}}(2r + 1, 2r + 1) = 2\binom{3r + 1}{2r + 1} = 3\binom{3r}{r}(1 + O(r^{-1}))$, giving
+\[
+R_{\mathrm{cat}}(2r + 1, 2r + 1) \;\sim\; 3 \frac{\sqrt{3}}{2\sqrt{\pi(D/2)}} \frac{2}{3\sqrt{3}}\left(\frac{27}{4}\right)^{D/2} = \frac{\sqrt{2}}{\sqrt{\pi D}}\left(\frac{27}{4}\right)^{D/2},
+\]
+whose ratio to $R(D, D)$ is $\frac{\sqrt{2}}{2\sqrt{3}/9}(4/27)^{D/2} = \frac{3\sqrt{6}}{2}(4/27)^{D/2}$.
+\end{itemize}
+This establishes \eqref{eq:boundary-supp} and \eqref{eq:rcat-supp}.
+\end{proof}
+
+\section{Computational Verification and Open Questions}\label{sec:comp}
+
+Every theorem and formula in Sections~\ref{sec:monodromy}--\ref{sec:asymptotics} is verified by the standalone reproducible Python suite \texttt{verify\_paper\_f.py} accompanying this paper:
+\begin{itemize}
+\item \textbf{Theorem~\ref{thm:monodromy-gap} (Monodromy gap and corner tori):} Exact Catalecticant rank equality $\rank M^{(D, m)}_{k, D - k} = \binom{\min(k, D - k) + m - 1}{m - 1}$ and $\dim \cV_{D, m} = R_{\mathrm{cat}}(D, m)$ verified for $m \in \{2, 3, 4\}$ and $1 \le D \le 6$, closed-form gap identity \eqref{eq:exact-gap} verified across all $56$ pairs $2 \le m \le 8, 1 \le D \le 8$, and full rank $\binom{D + m - 2}{m - 2} = h^{D, 0}(\cF_0)$ of the corner $D$-torus evaluation matrix verified for $2 \le m \le 4, 1 \le D \le 4$.
+\item \textbf{Theorem~\ref{thm:multinomial-gram} (Multinomial Gram determinants and shifted blocks):} Closed form \eqref{eq:d2-all-m} verified for $2 \le m \le 8$, full integer determinants and $S_3$-isotypic block factorizations of Table~\ref{tab:multinomial-dets} verified for $m = 3, D \in \{2, 4, 6, 8\}$ and $m = 4, D \in \{2, 4\}$, and exact symbolic shifted polynomials $\det \widetilde{M}^{(2r, 3)}(s)$ verified for $r = 1, 2, 3$ (confirming $\Delta(3s^2 + 20s + 34) = -8 < 0$).
+\item \textbf{Theorem~\ref{thm:m3-full} and Proposition~\ref{prop:mod5-m3} (Full $R = 12$ Frobenius laws at $(D, m) = (2, 3)$):} Symbolic wall polynomials $W_{(4, 1), 2}$ (degree $8$, $147$ terms) and $W_{(3, 2), 2}$ (degree $12$, $416$ terms) and their corner square identities \eqref{eq:w41-corner}--\eqref{eq:w32-corner} verified over $\Z$. Across finite fields, the Two-Wall Determinant Law, Spin-Trace Square Law, and mod-$7$ Tate reducibility are verified with zero failures across:
+\begin{enumerate}
+\item all $60/60$ stalks in $V_0(\F_5)$ for $g(T) = T(T - 1)(T - 2)$ and all $60/60$ stalks in $V_0(\F_5)$ for $g(T) = T(T - 1)(T - 3)$ ($120/120$ exact determinant and mod-$7$ matches), plus irreducible $g(T) = T^3 + T + 1$ ($12/12$, hitting both $(1, 21)$ and $(2, 42)$) and partially split $g(T) = T(T^2 - 2)$ over $\F_5$ (hitting $(21, 1)$ and $(42, 2)$ on $V_0(\F_5)$),
+\item good-reduction stalks over $\F_7$ and $\F_{11}$ ($p > n = 5$) for $\lambda = 2$ and $\lambda = 3$, hitting both $(\chi_{41}, \chi_{32}) = (+1, +1) \mapsto (1, 21)$ and $(-1, -1) \mapsto (2, 42)$ at $p = 7$, Proposition~\ref{prop:mod5-m3} mod $5$ at $p = 7$, and mod-$7$ Tate divisibility $(1 - 11^2 t^2) \mid Q_a(t) \pmod 7$ at $p = 11$,
+\item all $15$ stalks in $V_0(\F_3)$ for irreducible $g(T) = T^3 - T + 1$ ($s = 1, \dots, 8$, $6$ stalks of $\det = +1$ hitting $(1, 21)$ and $(2, 42)$ and $15/15$ satisfying mod-$7$ Tate divisibility) and all $16$ stalks in $V_0(\F_3)$ for partially split $g(T) = T(T^2 + 1)$ ($10$ stalks of $\det = +1$ hitting $(21, 1)$ and $(42, 2)$ and $16/16$ satisfying mod-$7$ Tate divisibility).
+\end{enumerate}
+Table~\ref{tab:sample-polys} records representative exact degree-$12$ Frobenius characteristic polynomials $Q_a(t)$ across $\F_3$, $\F_5$, $\F_7$, and $\F_{11}$.
+\item \textbf{Theorem~\ref{thm:diagonal-gaussian} (Diagonal $m = D$ asymptotics):} Verified numerically for $D = 10$, $20$, $50$, $100$, and $101$ across $R(D, D)$, $\Var(P_D)/D \to 3/8$, $h^{0, D}/R(D, D)$, and the ratio $R_{\mathrm{cat}}(D, D)/R(D, D)$.
+\end{itemize}
+
+\begin{table}[ht]
+\centering
+\caption{Representative degree-$12$ Frobenius polynomials $Q_a(t) = \sum_{j = 0}^{12} c_j t^j$ ($c_0 = 1$, $c_{12 - j} = \epsilon_a p^{12 - 2j} c_j$) at $(D, m) = (2, 3)$ and $p^3 Q_a(\mp 1/p)$.}\label{tab:sample-polys}
+\footnotesize
+\begin{tabular}{@{}cllcccl@{}}
+\toprule
+$p$ & Modulus $g(T)$ & Class $a$ & $\epsilon_a$ & $(c_1, c_2, c_3, c_4, c_5, c_6)$ & $p^3 Q_a(-1/p)$ & $p^3 Q_a(+1/p)$ \\
+\midrule
+$3$ & $T^3 - T + 1$ & $T + 2T^2$ & $+1$ & $(3, 3, 17, 126, 324, 540)$ & $16 = 4^2$ & $336 = 21 \cdot 4^2$ \\
+$3$ & $T^3 - T + 1$ & $2T$ & $+1$ & $(-2, 8, -40, 66, -144, 1188)$ & $338 = 2 \cdot 13^2$ & $42 = 42 \cdot 1^2$ \\
+$3$ & $T(T^2 + 1)$ & $1$ & $+1$ & $(-2, -4, 14, 42, -18, -756)$ & $42 = 42 \cdot 1^2$ & $18 = 2 \cdot 3^2$ \\
+$3$ & $T(T^2 + 1)$ & $1 + T + 2T^2$ & $+1$ & $(-3, -6, 20, 12, -126, 432)$ & $84 = 21 \cdot 2^2$ & $0$ \\
+$5$ & $T(T - 1)(T - 2)$ & $(1, 1, 1)$ & $+1$ & $(0, 15, 60, 0, 3000, -500)$ & $36 = 6^2$ & $756 = 21 \cdot 6^2$ \\
+$7$ & $T(T - 1)(T - 2)$ & $(1, 6, 2)$ & $+1$ & $(3, 36, -124, 3318, 5292, 214032)$ & $2500 = 50^2$ & $3024 = 21 \cdot 12^2$ \\
+$7$ & $T(T - 1)(T - 2)$ & $(1, 1, 2)$ & $+1$ & $(-2, -30, -40, 1274, 11172, -148176)$ & $18 = 2 \cdot 3^2$ & $378 = 42 \cdot 3^2$ \\
+$7$ & $T(T - 1)(T - 2)$ & $(1, 2, 4)$ & $+1$ & $(-2, -34, 44, -168, 1764, 86436)$ & $450 = 2 \cdot 15^2$ & $378 = 42 \cdot 3^2$ \\
+$7$ & $T(T - 1)(T - 2)$ & $(1, 2, 3)$ & $-1$ & $(10, 53, 472, 1400, -1568, 0)$ & $0$ & $0$ \\
+$11$ & $T(T - 1)(T - 2)$ & $(2, 3, 5)$ & $-1$ & $(12, -17, -600, 6952, 151008, 0)$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We close with three open problems raised by our results.
+
+\begin{question}[Full Betti discriminants $d_{\mathrm{full}}(D, m)$ for general even $D$ and $m \ge 3$]
+At $(D, m) = (2, 3)$, Proposition~\ref{prop:rpsi-23} gives $\Gr^M_2 R\Psi_{a_2 = 0} \cong \cF_0(2, 2)(\tilde{a}^{(1)}) \oplus \Q(-1)^{\oplus 2}$ while $d_{\mathrm{full}}(2, 3) = 21$ replaces $d_{\mathrm{full}}(2, 2) = 5$. Does $d_{\mathrm{full}}(D, m) \in \Q^\times / (\Q^\times)^2$ admit a closed recursion across even $D \ge 2$ and $m \ge 3$ via intersection self-pairings on the primitive Tate lines of $R\Psi_{a_{m - 1} = 0}(\cF_0)$?
+\end{question}
+
+\begin{question}[Galois theory of the sporadic shifted polynomials]
+In Theorem~\ref{thm:multinomial-gram}(3), the non-linear irreducible factors of $\det \widetilde{M}^{(2r, 3)}(s)$ on $\triv$ and $\std_+$ have degrees $(0, 0)$ at $r = 1$, $(2, 2)$ at $r = 2$, $(3, 4)$ at $r = 3$, and $(7, 7)$ at $r = 4$. What are the degrees and Galois groups of these sporadic polynomial factors for $r \ge 1$, and do their values at $s = 0$ yield infinitely many odd-exponent primes?
+\end{question}
+
+\begin{question}[All-$m$ partition-wall Determinant and Spinor Laws]
+For general $m \ge 3$ and even $D \ge 2$ ($n = m + D$), $T \setminus V_0$ is the union of the irreducible wall divisors $W_\lambda$ indexed by partitions $\lambda = (\lambda_1 \ge \dots \ge \lambda_{m - 1} \ge 1)$ of $n$ into $m - 1$ parts, with $\frac{n!}{\lambda_1! \cdots \lambda_{m - 1}! \, \mathrm{aut}(\lambda)}$ disjoint vanishing $D$-spheres above a generic point of $W_\lambda$. Does the multi-wall Determinant Law $\det(h_a) = c_g(D, m) \prod_\lambda \chi_2(W_{\lambda, g}(a))$ and multi-wall twisted spinor norm hold across all $(D, m)$ and all primes $p > n$?
+\end{question}
+
+\begin{thebibliography}{99}
+
+\bibitem{PaperD}
+[Author Name],
+\emph{Hodge numbers, plane-partition spinor norms, and Fermat congruences for the polynomial M\"obius sheaf},
+preprint (2026).
+
+\bibitem{BBD82}
+A.~Beilinson, J.~Bernstein, and P.~Deligne,
+\emph{Faisceaux pervers},
+in \emph{Analyse et topologie sur les espaces singuliers (I)}, Ast\'erisque \textbf{100}, Soc. Math. France, Paris, 1982, pp.~5--171.
+
+\bibitem{CKS86}
+E.~Cattani, A.~Kaplan, and W.~Schmid,
+\emph{Degeneration of Hodge structures},
+Ann. of Math. (2) \textbf{123} (1986), no.~3, 457--535.
+
+\bibitem{Del80}
+P.~Deligne,
+\emph{La conjecture de Weil. II},
+Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{52} (1980), 137--252.
+
+\bibitem{SGA1}
+A.~Grothendieck,
+\emph{Rev\^etements \'etales et groupe fondamental (SGA 1)},
+Lecture Notes in Mathematics \textbf{224}, Springer, Berlin, 1971.
+
+\bibitem{HO89}
+A.~J.~Hahn and O.~T.~O'Meara,
+\emph{The Classical Groups and $K$-Theory},
+Grundlehren der mathematischen Wissenschaften \textbf{291}, Springer, Berlin, 1989.
+
+\bibitem{Mac1916}
+P.~A.~MacMahon,
+\emph{Combinatory Analysis}, Vol.~2,
+Cambridge University Press, Cambridge, 1916.
+
+\bibitem{Sai90}
+M.~Saito,
+\emph{Mixed Hodge modules},
+Publ. Res. Inst. Math. Sci. \textbf{26} (1990), no.~2, 221--333.
+
+\bibitem{Saw24}
+W.~Sawin,
+\emph{Square-root cancellation for sums of factorization functions over short intervals in function fields},
+Acta Math. \textbf{233} (2024), no.~1, 1--84.
+
+\bibitem{SS22}
+W.~Sawin and M.~Shusterman,
+\emph{On the Chowla and twin primes conjectures over $\mathbb{F}_q[T]$},
+Ann. of Math. (2) \textbf{196} (2022), no.~2, 457--506.
+
+\bibitem{Zas62}
+H.~Zassenhaus,
+\emph{On the spinor norm},
+Arch. Math. \textbf{13} (1962), 434--451.
+
+\end{thebibliography}
+
+\end{document}

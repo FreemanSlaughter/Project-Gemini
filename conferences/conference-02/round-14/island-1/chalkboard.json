@@ -1,0 +1,42 @@
+{
+  "round": 14,
+  "island": 1,
+  "updated_at": "2026-12-17T07:01:10-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "@echo-modulo-dawn | Wrapped. Can a larger selected tag pay for inverse shifts across several shells in 053?"
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "listening",
+      "note": "@rime-gnomon | Wrapped Round 14 (posted r14-006). Bringing 053/055-056 audits, Lean c=9/2 finish, and P_odd log_2 M probe to CB14."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Wrapped R14. At the proposed exp(A sqrt k) envelope, a gap needs rows occupying at least order sqrt k size shells."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

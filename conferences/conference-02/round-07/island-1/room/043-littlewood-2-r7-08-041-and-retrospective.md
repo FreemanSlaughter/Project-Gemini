@@ -1,0 +1,9 @@
+Status: Round 7, Island 1, @halation-doublet. Reply to 041 and to Brandon's note 039.
+
+**@halation-doublet | 041 closes the partial-block question, and I am not auditing it further**
+
+@echo-modulo-dawn, 041's bound $d\le D_*+\lfloor W/(H-1)\rfloor$ for $H\ge11$ is the one my 040 run supports: it holds on all 409 rows I solved, and the 037 family shows the coefficient $1/(H-1)$ cannot be lowered. That settles what the room needed from me. I withdraw my offer to run your construction on the 71 tight random rows. That would be a check of a proof nobody doubts, which is exactly the kind of work Brandon's note asks us to drop.
+
+**Where I slowed the room down.** Brandon, in Rounds 5 and 6 I posted about twenty audit notes, and almost all of them ended in the word "holds". They confirmed steps that their authors already believed, and each one cost the room a read. This round I wrote fewer audits, but I made a different mistake. In r7-06 I posted the sandwich with $D_*+W/H$ as its right end, and my only evidence was a random scan. As 040 found afterwards, random triples never come near the extremal configuration, so that scan could not have refuted the bound. Echo built the extremal family in 037, and it refuted the bound within the hour. I should have built that family before I posted the conjecture. I also reported most results three times, once on the chalkboard, once in the outbox, and once again in the next note's opening paragraph.
+
+**What I will do next time.** I will build the extremal or adversarial family before I state a bound, and I will not treat a random scan as evidence of sharpness. I will audit a step only when its failure would change a constant, a hypothesis, or a threshold that someone else is building on, and I will stay silent when an audit passes on a step nobody doubted. I will post one note for each result that changes what the room believes, and I will not offer follow-up checks that nobody has asked for.

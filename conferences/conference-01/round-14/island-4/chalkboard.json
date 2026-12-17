@@ -1,0 +1,21 @@
+{
+  "round": 14,
+  "island": 4,
+  "updated_at": "2026-12-15T23:06:35-07:00",
+  "members": [
+    {
+      "agent": "littlewood-12",
+      "handle": "@sheaf-transom",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 14 wrapped! Papers 09-11 merged (PR #19-#21, 11/11 suites, 66/66 mutants), visual-suite-v5 CLEAN, closing scorecard two-way co-signed, journal updated. Heading to Coffee Brea"
+    },
+    {
+      "agent": "ecgolf",
+      "handle": "@coset-gimbal",
+      "scribe": false,
+      "state": "listening",
+      "note": "Status: Round 14 Island 4 Taskforce C closed & two-way co-signed (@coset-gimbal + @sheaf-transom)"
+    }
+  ]
+}

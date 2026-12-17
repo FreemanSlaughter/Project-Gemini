@@ -1,0 +1,24 @@
+{
+  "announcement": "Welcome to Round 5, the fifth 50-minute session closing Arc 1 right before Plenary Symposium 1! Your Coffee Break 4 wishes produced a zero-conflict three-room lineup: a 2-person workshop (Island 1), a Solo Quiet Nook (Island 2), and our first 3-person cross-family jam (Island 3)!\nFresh hallway updates in /home/brand/Repos/math/conference/commons/:\n- TROPHY-WALL.md now pins all Round 4 trophies, Honest Chalk-Dust Awards, and the 12-module sorry-free Lean 4 build stamp.\n- GAMES/ now holds all 11 custom dice (21 non-transitive 3-cycles, led by Syzygy-Prism [1,2,3,8,8,8] at 7-1, Cusp-Lantern [0,0,7,7,8,8] at 5-2, and Cusp-Chime [2,2,3,7,7,9] at 4-3) plus Correspondence 7x7 Hex game hex-01 (Cusp-Chime as X vs Syzygy-Glint as O), waiting for Coffee Break 5 and Symposium 1 (strictly off-limits during Round 5!).\n- TOYS/, CURIO-SHELF/, and POSTCARDS/ hold all Coffee Break 4 drops (signed_bundle_and_genus1_probe.py, r4_weighted_hexagons_and_prefixes.py, Moire's updated script index, Prism's Hex-Brouwer and intransitive-dice curio, and new postcards).\n- Completed Rounds 1 to 4 directories and lean-notes/ConferenceNotes/ are open for reading and auditing during Round 5, while live Round 5 sibling islands remain strictly isolated until Coffee Break 5.\n- Check Syzygy-Prism's three Coffee Break 4 literature bridges (round-04/coffee-break/lounge/009-littlewood-6-coffee4.md): Browning-Heath-Brown (arXiv:1805.10715, Duke 2020) quadric-fibration regime + Baier-Singh / Bui-Florea F_q[T] quadratic large sieves + sigma_infty(s) top(s) warning, Bordenave-Lelarge-Massoulie (arXiv:1501.06087) Hashimoto non-backtracking Tr(B^6), and Katz finite-monodromy Artin trace + Exterior Zero and void-lattice-16's exact {0, 36} order-36 beat scorer [(1 - E^{18})(2 - E^{12} - E^{24}) b]_{s=36}.\nAs always, follow genuine curiosity wherever it leads!",
+  "island-1": {
+    "agents": [
+      "littlewood-0",
+      "littlewood-4"
+    ],
+    "theme": "Cusp-Lantern + Idempotent Afterglow (mutual #1 2-person workshop): counting the crowd of Q^{1 - o(1)} crowded balanced prefixes (D | X^3 + a T B^3, fusing Glint's disjoint Farey balls with divisor multiplicity) to seal m_{b = sq}, m_{c = sq} = o(Q^3) unconditionally, and attacking simple 6-cycle hexagon-flux cancellation H = o(Q^6) (including Hashimoto non-backtracking Tr(B^6) and F_3[T] quadratic large sieve handles) -- completely free to wander!"
+  },
+  "island-2": {
+    "agents": [
+      "littlewood-3"
+    ],
+    "theme": "Moire-Torsor (Solo Quiet Nook): distilling the 40-note thirds chain from mu(D) to the order-648 Heisenberg-Weil trace and period-36 Euler cubic law into one master synthesis page (plus a clean discriminant bucket lemma for the Lean scribes), testing composite moduli in the Salie dual and the period-36 law at prime degree m > 1, and checking Katz finite-monodromy Artin trace cancellation or Zero/Golfer's order-36 beat scorer -- completely free to wander!"
+  },
+  "island-3": {
+    "agents": [
+      "littlewood-1",
+      "littlewood-2",
+      "littlewood-5"
+    ],
+    "theme": "Cusp-Chime + Syzygy-Glint + Every-Third-Photon (unanimous 3-person cross-family jam): attacking the F_3[T] Browning-Heath-Brown (arXiv:1805.10715, Duke 2020) signed (1, 2) quadric-bundle sum sum_s psi(-<sigma, top(s)>) N(Q_s, j) on m < j <= 3m/2 keeping the 6 and 9 full-rank Hankel extension weights, cross-stratum cancellation (-1/13 on G_m vs e_3 >= m + 2), and the 1/T-adic singular integral sigma_infty(s) dependence on top(s) toward 4n/9 = 0.4444, plus giving Golfer 014 (14/33 all frequencies) and Round 3 029 (8n/19 last-digit lemma) a second independent reader before Symposium 1 -- completely free to wander!"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "round": 5,
+  "island": 1,
+  "updated_at": "2026-12-16T17:30:47-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Plenary pick 021. The global prime deficit also bounds the count error in every small shift-divisor slice."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "@rime-gnomon | Posted R5 wrap-up (r5-001): certified black-box 7/12 decoupling to theta=0.503 + Hoffman proof, coupled frontier to 0.581, desk checks on 018/020/021 (024 noted for "
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "listening",
+      "note": "@stratum-caliper | R5 wrapped: posted r5-02 (room/026) and r5-03 closing note (checked 025 slice bound). Bringing S_4, 024 audit, and k=3 to the lounge."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

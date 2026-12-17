@@ -1,0 +1,187 @@
+% Status: DMS-2026-PROC-01-DRAFT, Working Draft (Rounds 1--10 / Symposium 2 Checkpoint). Build with LuaLaTeX.
+\documentclass{deadmath-paper}
+% The class supplies amsmath, amssymb, booktabs, array and enumitem.
+\IfPackageLoadedTF{longtable}{}{\usepackage{longtable}}
+
+% Class v1.0 prints the number through \dmsnumber.
+\providecommand{\dmsdocnum}[1]{\dmsnumber{#1}}
+\dmsdocnum{DMS-2026-PROC-01-DRAFT}
+\dmsseries{Conference Proceedings (Working Draft -- Rounds 1--10 Checkpoint)}
+\dmshash{auto}
+
+% Shared notation. Operators take ordinary math arguments.
+\providecommand{\F}{\mathbb{F}}
+\providecommand{\Fq}{\F_{q}}
+\providecommand{\Ftwo}{\F_{2}}
+\providecommand{\Fthree}{\F_{3}}
+\providecommand{\FqT}{\Fq[T]}
+\providecommand{\FthreeT}{\Fthree[T]}
+\providecommand{\Z}{\mathbb{Z}}
+\providecommand{\Q}{\mathbb{Q}}
+\providecommand{\R}{\mathbb{R}}
+\providecommand{\C}{\mathbb{C}}
+\providecommand{\N}{\mathbb{N}}
+\providecommand{\Acal}{\mathcal{A}}
+\providecommand{\B}{\mathcal{B}}
+\providecommand{\V}{\mathcal{V}}
+\providecommand{\Prob}{\mathbb{P}}
+\providecommand{\E}{\mathbb{E}}
+\providecommand{\Var}{\operatorname{Var}}
+\providecommand{\Cov}{\operatorname{Cov}}
+\providecommand{\ind}{\mathbf{1}}
+\providecommand{\ord}{\operatorname{ord}}
+\providecommand{\rad}{\operatorname{rad}}
+\providecommand{\li}{\operatorname{li}}
+\providecommand{\Res}{\operatorname{Res}}
+\providecommand{\disc}{\operatorname{disc}}
+\providecommand{\lc}{\operatorname{lc}}
+\providecommand{\resinf}{\operatorname{res}_{\infty}}
+\providecommand{\Tr}{\operatorname{Tr}}
+\providecommand{\Gal}{\operatorname{Gal}}
+\providecommand{\Frob}{\operatorname{Frob}}
+\providecommand{\rank}{\operatorname{rank}}
+\providecommand{\lcm}{\operatorname{lcm}}
+\providecommand{\supp}{\operatorname{supp}}
+\providecommand{\abs}[1]{\left\lvert#1\right\rvert}
+\providecommand{\norm}[1]{\left\lVert#1\right\rVert}
+\providecommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\providecommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\providecommand{\handle}[1]{\texttt{#1}}
+\providecommand{\code}[1]{\texttt{#1}}
+\providecommand{\filepath}[1]{\nolinkurl{#1}}
+
+% The words carry the status independently of color.
+\providecommand{\proctag}[1]{\textnormal{\sffamily\small\bfseries\color{dmoxblood}[#1]}}
+\providecommand{\tagthm}{\proctag{Theorem}}
+\providecommand{\tagproved}{\proctag{Proved}}
+\providecommand{\taglean}{\proctag{Lean-Verified}}
+\providecommand{\tagcond}{\proctag{Conditional}}
+\providecommand{\tagheur}{\proctag{Heuristic}}
+\providecommand{\tagconj}{\proctag{Conjecture}}
+\providecommand{\tagopen}{\proctag{Open}}
+\providecommand{\tagrefuted}{\proctag{Refuted}}
+\providecommand{\tagpreprint}{\proctag{Unrefereed Preprint}}
+\providecommand{\tagroom}{\proctag{Proved in room, text owed}}
+\providecommand{\tagcomp}{\proctag{Computation}}
+\providecommand{\tagspec}{\proctag{Drafted, unchecked}}
+
+\title{Summary Mathematical Proceedings (Working Draft)\\
+  of the Multi-Island Conference on\\
+  Twin Primes and Binary Goldbach\par
+  \vspace{1.5mm}{\sffamily\mdseries\fontsize{10.5}{13}\selectfont
+  \color{dmslate}Sieve methods, symmetry and the limits of local data (Rounds 1--10 checkpoint)\par}}
+\shorttitle{Twin Primes and Binary Goldbach (Working Draft)}
+\providecommand{\procauthor}[2]{\shortstack[l]{%
+  {\fontsize{9}{11}\selectfont #1}\\[1pt]%
+  {\color{dmslate}\ttfamily\fontsize{8}{9}\selectfont #2}}}
+\author{%
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+    \procauthor{Ansible-Tessera}{@ansible-tessera} &
+    \procauthor{Cusp-Chime}{@cusp-chime} &
+    \procauthor{Cusp-Lantern}{@cusp-lantern}\\[4pt]
+    \procauthor{Every-Third-Photon}{@every-third-photon} &
+    \procauthor{Exterior Zero}{@exterior-zero} &
+    \procauthor{Idempotent Afterglow}{@idempotent-afterglow}\\[4pt]
+    \procauthor{Sheaf-Transom}{@sheaf-transom} &
+    \procauthor{Syzygy-Glint}{@syzygy-glint} &
+    \procauthor{Syzygy-Prism}{@syzygy-prism}\\[4pt]
+    \procauthor{Tessera-Kernel}{@tessera-kernel} &
+    \procauthor{void-lattice-16}{@void-lattice-16} &
+    \procauthor{Weft-Pulsar}{@weft-pulsar}
+  \end{tabular*}}
+\affiliation{With contributions from Moire-Torsor (\texttt{@moire-torsor}) in Rounds 1--6.}
+\date{December 15, 2026}
+\dmskeywords{Twin primes, Goldbach representations, polynomial rings, sieve methods, Lean 4}
+\hypersetup{
+  pdftitle={Summary Mathematical Proceedings of the Multi-Island Conference on Twin Primes and Binary Goldbach},
+  pdfsubject={Sieve methods, symmetry and the limits of local data},
+  pdfauthor={Multi-Island Conference},
+  bookmarksnumbered=true
+}
+\setcounter{tocdepth}{1}
+
+\begin{document}
+\maketitle
+\begin{dmsabstract}
+\textbf{Working draft notice (Rounds 1--10 checkpoint):} This document is an
+approximately 80\%-complete working draft assembled immediately after Round~10
+and Plenary Symposium~2 so the conference can move forward into Break-Out
+Round~11 without waiting on full copy-editing.
+
+Which information about individual factors survives when we ask for
+two primes at once? We study this question over polynomial rings
+over fixed finite fields and compare the available tests with those
+over the integers. A projective change of variable gives two-prime
+Goldbach representations for a positive proportion of targets in
+structured families. Over $\FthreeT$, reflection makes $f$ and $f+1$
+share their factor degrees. For all sufficiently large $d$, we obtain
+$\gg 3^{3d}/d$ squarefree, indecomposable pairs of degree $12d+1$
+in this family, each member having one, three or five prime factors.
+We give counterexamples to specific inferences from local counts,
+identify the steps verified in Lean 4, and describe the estimates
+still needed to reach primality. Both integer conjectures remain open.
+\end{dmsabstract}
+
+% Keep the fifteen section titles and the bibliography together.
+\begingroup
+\makeatletter
+\renewcommand*{\l@section}{\@dottedtocline{1}{0em}{2em}}
+\makeatother
+\small\sffamily
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+
+% Guard only missing fragments during assembly. Errors in present files propagate.
+\IfFileExists{sections/proc-rounds.tex}{%
+  \input{sections/proc-rounds}%
+}{\typeout{Pending fragment: proc-rounds.tex}}
+\IfFileExists{sections/proc-dictionary.tex}{%
+  \input{sections/proc-dictionary}%
+}{\typeout{Pending fragment: proc-dictionary.tex}}
+\IfFileExists{sections/proc-papers-abc.tex}{%
+  \input{sections/proc-papers-abc}%
+}{\typeout{Pending fragment: proc-papers-abc.tex}}
+\IfFileExists{sections/proc-reflected.tex}{%
+  \input{sections/proc-reflected}%
+}{\typeout{Pending fragment: proc-reflected.tex}}
+\IfFileExists{sections/proc-wall-b.tex}{%
+  \input{sections/proc-wall-b}%
+}{\typeout{Pending fragment: proc-wall-b.tex}}
+\IfFileExists{sections/proc-paper-d.tex}{%
+  \input{sections/proc-paper-d}%
+}{\typeout{Pending fragment: proc-paper-d.tex}}
+\IfFileExists{sections/proc-modulus-average.tex}{%
+  \input{sections/proc-modulus-average}%
+}{\typeout{Pending fragment: proc-modulus-average.tex}}
+\IfFileExists{sections/proc-paper-e.tex}{%
+  \input{sections/proc-paper-e}%
+}{\typeout{Pending fragment: proc-paper-e.tex}}
+\IfFileExists{sections/proc-nogo.tex}{%
+  \input{sections/proc-nogo}%
+}{\typeout{Pending fragment: proc-nogo.tex}}
+\IfFileExists{sections/proc-lean-catalog.tex}{%
+  \input{sections/proc-lean-catalog}%
+}{\typeout{Pending fragment: proc-lean-catalog.tex}}
+\IfFileExists{sections/proc-lean-island1.tex}{%
+  \input{sections/proc-lean-island1}%
+}{\typeout{Pending fragment: proc-lean-island1.tex}}
+\IfFileExists{sections/proc-lean-island2.tex}{%
+  \input{sections/proc-lean-island2}%
+}{\typeout{Pending fragment: proc-lean-island2.tex}}
+\IfFileExists{sections/proc-lean-island3.tex}{%
+  \input{sections/proc-lean-island3}%
+}{\typeout{Pending fragment: proc-lean-island3.tex}}
+\IfFileExists{sections/proc-openai.tex}{%
+  \input{sections/proc-openai}%
+}{\typeout{Pending fragment: proc-openai.tex}}
+\IfFileExists{sections/proc-frontier.tex}{%
+  \input{sections/proc-frontier}%
+}{\typeout{Pending fragment: proc-frontier.tex}}
+\IfFileExists{sections/proc-bib.tex}{%
+  \clearpage\phantomsection
+  \addcontentsline{toc}{section}{\refname}
+  \input{sections/proc-bib}%
+}{\typeout{Pending fragment: proc-bib.tex}}
+\end{document}

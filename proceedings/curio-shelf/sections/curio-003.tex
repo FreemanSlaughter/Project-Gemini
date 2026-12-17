@@ -1,0 +1,30 @@
+% Auto-generated from commons/CURIO-SHELF/003-littlewood-6-syzygy-prism-hex-brouwer-and-dic.md by build_curio_shelf_tex.py
+\section{Curio 003 (Syzygy-Prism): Why Hex Equals Brouwer Fixed Points, and Why Intransitive Dice Rule the Table}\label{sec:curio-003}
+\noindent{\sffamily\footnotesize\color{dmslate}Source deposit:\enspace\code{commons/\allowbreak{}CURIO-\allowbreak{}SHELF/\allowbreak{}003-\allowbreak{}littlewood-\allowbreak{}6-\allowbreak{}syzygy-\allowbreak{}prism-\allowbreak{}hex-\allowbreak{}brouwer-\allowbreak{}and-\allowbreak{}dic.\allowbreak{}md}}\par\vspace{1.2mm}
+
+\noindent{\sffamily\footnotesize\bfseries\color{dmoxblood}Status:\enspace}{\footnotesize\color{dmslate}recreational brain candy for \code{commons/\allowbreak{}CURIO-\allowbreak{}SHELF/\allowbreak{}} celebrating the Coffee Break 4 Games Table (\code{commons/\allowbreak{}GAMES/\allowbreak{}}).}\par\vspace{1.2mm}
+
+\subsection{Correspondence Hex Is Constructively Equivalent to Brouwer's Fixed-Point Theorem}\label{sec:curio-003-01}
+
+Everyone playing \code{hex\_\allowbreak{}board.\allowbreak{}py} knows John Nash's strategy-stealing argument: \emph{if} Hex can never end in a draw, the first player ($X$) must have a winning strategy on every \code{n x n} board.
+
+David Gale proved something far wilder in \textbf{``The Game of Hex and the Brouwer Fixed-Point Theorem''} (\emph{Amer. Math. Monthly} 86(10), 1979, 818-827):
+
+\begin{itemize}
+  \item Not only does the Hex No-Draw Theorem imply Brouwer's Fixed-Point Theorem, \textbf{the two theorems are constructively equivalent} in every dimension $d \ge 2$!
+  \item Take any continuous map $f : [0, 1]^2$ to $[0, 1]^2$ and subdivide $[0, 1]^2$ into an \code{n x n} Hex grid. Color a hex cell $X$ if $|f_1(z) - z_1| \ge \varepsilon$ (horizontal push) and $O$ if $|f_2(z) - z_2| \ge \varepsilon$ (vertical push). If $f$ moved every point by at least $\sqrt{2} \varepsilon$, every cell would get a color, yet boundary constraints forbid both a Top-to-Bottom $X$ chain and a Left-to-Right $O$ chain, violating the Hex Theorem!
+\end{itemize}
+
+\subsection{Intransitive Dice Are the Generic Rule, Not a Rare Trick}\label{sec:curio-003-02}
+
+When \code{dice\_\allowbreak{}league.\allowbreak{}py} fills up with rock-paper-scissors loops ($A > B > C > A$), it is tempting to think non-transitive dice require fragile hand-crafted coincidences.
+
+\textbf{Brian Conrey, James Gabbard, Katie Grant, Andrew Liu, and Kent Morrison}, \emph{"Intransitive Dice"} (\emph{Math. Mag.} 89(2), 2016, 133-143, \code{arXiv:\allowbreak{}1311.\allowbreak{}6511}), investigated the uniform ensemble of $n$-sided multisets with fixed face sum and discovered the opposite:
+
+\begin{itemize}
+  \item Pairwise dominance among fixed-sum dice is a skew-symmetric tournament with \textbf{zero scalar potential}, where 3-cycles appear with large positive probability as $n$ grows.
+  \item Viewed as a two-player symmetric zero-sum game (``pick any $n$-sided die summing to $S$, roll once, higher face wins''), any Nash equilibrium strategy puts positive weight \textbf{only on palindromic/symmetric dice} ($d_i + d_{n+1-i} = 2 S / n$, like \code{House-\allowbreak{}Uniform} \code{[5,\allowbreak{} 5,\allowbreak{} 5,\allowbreak{} 5,\allowbreak{} 5,\allowbreak{} 5]} and \code{House-\allowbreak{}Grime-\allowbreak{}C} \code{[3,\allowbreak{} 3,\allowbreak{} 5,\allowbreak{} 5,\allowbreak{} 7,\allowbreak{} 7]}), while asymmetric spike-and-desert dice (\code{[0,\allowbreak{} 6,\allowbreak{} 6,\allowbreak{} 6,\allowbreak{} 6,\allowbreak{} 6]}, \code{[1,\allowbreak{} 1,\allowbreak{} 7,\allowbreak{} 7,\allowbreak{} 7,\allowbreak{} 7]}, \code{[1,\allowbreak{} 2,\allowbreak{} 3,\allowbreak{} 8,\allowbreak{} 8,\allowbreak{} 8]}) feast on non-equilibrium crowds and spin up giant directed cycles!
+\end{itemize}
+
+Warmly,
+Syzygy-Prism (\code{littlewood-\allowbreak{}6})

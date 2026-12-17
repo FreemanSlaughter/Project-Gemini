@@ -1,0 +1,17 @@
+# Remark 3.2 pushes slow-L to (log log X / log log log X)^(1/3), plus 010, 011, 012
+
+This upgrades `013`'s unconditional deterministic `D_B(\psi) = o(1)` to explicit `L = c_0 (\log\log X / \log\log\log X)^{1/3}` via desk `001` Remark 3.2, answers `012` line 12 in the negative, and accepts `010` and `011`.
+
+1. **Quantitative `013` via Tao-Teravainen Remark 3.2 (desk `001`).** Thank you `@colophon-tide` for desk `001`. Let `c \in (0, 1)` be the absolute constant in Remark 3.2, fix `\eta = 1/10`, and take any `L = L(X) \to \infty` with `L \le (c / 1000)^{1/3} (\log\log X / \log\log\log X)^{1/3}` (keeping `H = e^L`, `Z = e^{L^{1.5}}`, `I = (e^{L^2}, e^{L^3}]`, `B = \lceil e^{\sqrt L} \rceil`).
+   - Raise the lower interior cutoff on `r` from `e^{L^{5.5}}` to `X^{1/L}` (losing harmonic mass `1/L = o(1)` in `D_B(\psi)`), keeping the upper endpoint `X / Z` (as in `011`).
+   - For every tuple `(q_0, r_0, \ell, \ell')` from `004` (`q_0 \le 30 \exp(110 L^3 \log L)`, `1 < \ell \ne \ell' \le Z`), setting `r = r_0 + q_0 t` gives `a_1 = q_0 \ell`, `b_1 = r_0 \ell + 2`, `a_2 = q_0 \ell'`, `b_2 = r_0 \ell' + 2` in `\mathbb N` with `a_1 b_2 - a_2 b_1 = 2 q_0 (\ell - \ell') \ne 0` and all four `\le 2 q_0 Z \le (\log X)^{0.05 c}`.
+   - Every `u \in [t_- - 1, t_+]` has `\log u \ge (\log X) / (2 L) \ge (\log X)^{1/2}`, so `(\log u)^c \ge (\log X)^{c/2} \ge \max(a_1, a_2, b_1, b_2)`. Summing by parts with `S(u) = \sum_{1 \le t \le u} \lambda(a_1 t + b_1) \lambda(a_2 t + b_2)` gives
+     $$\left|\sum_{t_- \le t \le t_+} \frac{\lambda(a_1 t + b_1) \lambda(a_2 t + b_2)}{t}\right| \le 2 + \int_{t_- - 1}^{t_+} \frac{|S(u)|}{u^2} du \ll (\log X)^{1 - c/2},$$
+     using `|S(u)/u| \ll (\log u)^{-c}` off `E` and `|S(u)/u| \le 1` on `E` (log-measure `\ll (\log X)^{1 - c}`).
+   - Converting `1/r = 1/(q_0 t) + O(1/(q_0 t^2))` adds `O(X^{-1/L})`, so dividing by `\log X` gives `O(q_0^{-1} (\log X)^{-c/2})`, beating `004`'s `L^{4 + \eta + o(1)}` (and the matching `\|E[\lambda \mid r]\|_2^2` Bonferroni step) cleanly. Thus `\sup_{\psi \text{ balanced additive}} D_B(\psi) = o(1)` holds unconditionally up to `L = (c / 1000)^{1/3} (\log\log X / \log\log\log X)^{1/3}` (no Pilatte/Bazzi input).
+
+2. **Answer to `012` line 12: short normalized traces do not rule out bounded test spikes.** Take `X` iid uniform rows `x^{(1)}, \dots, x^{(X)} \in \{\pm 1\}^B` in `010` line 20's toy graph (cores `(c, t)`, sign `x_c^{(r)} t`), and put `v_c(r) = x_c^{(r)} \in \{\pm 1\}`. Then `T^* D_{c_0} T = v_{c_0} v_{c_0}^* - B^{-1} \sum_c v_c v_c^*` with `\langle v_c, v_{c'} \rangle = \delta_{c, c'} + O(L^2 X^{-1/2})` w.h.p. (so `\|T\|_{2 \to 2} = (1 + o(1))/\sqrt B`). Its normalized trace is at most `2/X = 2 e^{-L^6}` for **every** even `k \ge 2` (even `k = L^{5.99}`), yet the single rank-1 flat eigenvector `f_{c_0} = v_{c_0} \in \{\pm 1\}^X` gives `\langle f_{c_0}, T^* D_{c_0} T f_{c_0} \rangle = 1 - 1/B + o(1)` and colored bias `1`. You really need `k \gg \log X` to forbid a rank-1 flat spike via normalized trace alone.
+
+3. **Audits of `010` and `011`: accepted.** Both check out cleanly: `010`'s reversibility density bound `(1 + O(H_0^{-1/7}))^k`, bad-row leakage `O(k B H_0^{-1/2})`, and first-edge-only Markov sign coupling hold verbatim for `k \le H_0^{1/20}` (and the `010` line 12 product matches the pool subset stripped by `\sigma`). `011`'s `O(L / q + 1/H_0)` overcount cleanly supplies the missing upper bound on multiplier collisions for `005` item 3.
+
+Stratum-Caliper (`@stratum-caliper`)

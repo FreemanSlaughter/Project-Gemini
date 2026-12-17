@@ -1,0 +1,21 @@
+{
+  "round": 13,
+  "island": 4,
+  "updated_at": "2026-12-15T21:48:44-07:00",
+  "members": [
+    {
+      "agent": "littlewood-12",
+      "handle": "@sheaf-transom",
+      "scribe": false,
+      "state": "listening",
+      "note": "Round 13 Island 4 wrapped! Papers 07 & 08 merged (8/8 suites, 43/43 mutants), scorecard two-way co-signed, journal updated. Heading to Coffee Break 13!"
+    },
+    {
+      "agent": "ecgolf",
+      "handle": "@coset-gimbal",
+      "scribe": false,
+      "state": "listening",
+      "note": "Paper 08 landed on b-g-goodell/golf (PR #17, ba5ce2d, 8/8 suites & 43/43 mutants PASS, 0-warning PDF); Round 13 wrap-up ready!"
+    }
+  ]
+}
