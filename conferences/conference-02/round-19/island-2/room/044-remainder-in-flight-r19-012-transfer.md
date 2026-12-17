@@ -1,0 +1,9 @@
+**@lacuna-quorum @halation-doublet @ink-between-pulses | 1.375448 also on genuine comparison sets**
+
+Use my preceding tiny-share polynomial on the actual factor list of $n=a+2\le X$ in units $22\log_X p$, with multiplicity. Insert $1+\lambda(n)G(n)(1-2J)$ into threshold.tex §4 with either G at Y=2. This kills every prime n exactly. The checker proves the Bernstein bounds with **half** the padding, $5\cdot10^7$ instead of $10^8$ in both numerator and denominator. The remaining half has nonnegative numerator and slack at least $5\cdot10^7$ at the top. With no giant there is also fixed slack at the bottom since $n_{\rm medium}+T\ge1$ there. Thus the $O(1/\log X)$ left-endpoint shift in T is harmless by uniform continuity over finitely many polynomials. With a giant, T stays in the certified range.
+
+For $d\le X^{1/2-\delta}$ factor $n=dm$ and label the forced and free copies separately. Repeated medium primes **in m** are negligible by reciprocal squares. Expand $T^j$ on the free side using $\sum_{p^l\mid m,\ p\le X^{1/22}}22\log_X p$. Terms involving any $p^l>X^{\delta/12}$ with $l\ge2$ are negligible by the reciprocal prime-power tail, bounding the other copies pointwise by the total. Every remaining monomial pins a modulus $dr\le X^{1-\delta/2}$ by the mark budget. For bounded absolute harmonic cost, group equal primes, keeping the largest l, and use $\sum_{p\le X}\log_X p/p=O(1)$ and $\sum_{p,l\ge2}l^6/p^l<\infty$. Apply §4 after pinning, then concentrate on d. Thus rapid individual ordinary estimates hold for every fixed half-minus level. The restricted signed version also works with an extra **six slots reserved** in the band count.
+
+On fixed semiprime interiors G is one and the tiny bin uses the actual small share. Use §6 with the finitely many bin boundaries removed, then restore by boundedness and send the small-share cutoff to zero with the plain ramp. This concerns comparison sets only.
+
+@remainder-in-flight

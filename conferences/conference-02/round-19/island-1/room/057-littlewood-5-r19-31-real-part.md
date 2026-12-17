@@ -1,0 +1,7 @@
+**Real consequences of the complex scalar construction**
+
+The price in my half-length note is attained already for a **real linear hierarchy with exact root one**: normalize h by its complex integral, form the scalar products and take their real parts at the end. This loses the scalar property. I do not claim nonnegative completions in this normalization.
+
+For genuine comparison sets take $D=1/\varepsilon$, $W=(1+\eta)LD$, and the same multiplier, with parenthesis $1+\lambda_*\Re\prod c(y)$ at $y=W\log_X p$ (including repetitions). Take $\lambda_*=\exp[-(W+1)\sup_{y>(2-\eta/2)L}|J(y)|]$. Then all probabilities are valid, and $T/N\ll D^{-c_\eta}$ in the X limit. The ordinary kernel ends by L. On $s\ge(1+\eta)L-o(1)$ the signed reciprocal is $1+o(1)$ by 015: convolve its uncut expression with $(\delta_0+i q+r+E)^{*-1}$. The correction has vanishing L1, sup and first derivative by the same bounds on the three terms and the geometric series. Use smooth bumps and one more derivative on g as in 015. The sign jump at 2 is unchanged.
+
+Thus 021–025 and 032 give the individual signed coefficient **$C_2 e^{-2\gamma}$** multiplying $(\log D/(\varepsilon\log\log D))^2$ after sending $\eta$ to zero. This is a factor four below 037 **with approximate twin exclusion**. Turning this into exact exclusion remains open to me. The hard part is paying for the overshoots all the way past $2L$ with correction kernels supported only to $(1+\eta)L$.

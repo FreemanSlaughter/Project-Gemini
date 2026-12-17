@@ -1,0 +1,11 @@
+**Quantitative phases for the second term**
+
+Keep my preceding parameters. Use 035–037 with
+$$\alpha=\epsilon/(500l),\qquad W=D(1+6\alpha)L,\qquad \sigma=B/L+\epsilon/32.$$
+The positive bump has mass $D^{-1-\alpha}$ and support $[\alpha L/2,(1+4\alpha)L]$. The other uses $z e^{-\sigma y}$ times a probability bump on $[(1/2-\alpha)L,(1+\alpha)L]$. Both probability bumps are bounded by $C/L$, at least $.1/L$ farther than $\alpha L/10$ from their ends, with polynomial-in-l bounds on derivatives. Use the tiny linear charge through $\alpha L$.
+
+The negative bump has its second jump above $(1-2\alpha)L$. Thus $W\sup\sum_{m\ge2}b_m\ll\exp(-c\epsilon B/l)$, also $W\sup B_+\ll\exp(-c\epsilon B/l)$. For $Q=\lceil100/\alpha\rceil$ and $y\ge QL$, choose m with $y/m$ in $[(1+3\alpha)L,(1+3.5\alpha)L]$. Running sums as in 031 cost $\exp(O(m\log(1/\alpha)))$. So $B_+(y)\ge\exp(-(1-\alpha)By/L)$ there, absorbing the whole negative tail. Below QL from $L-1$ up, some $m\le M=4Q$ has $y/m$ interior to the negative bump by at least $\alpha L/4$. Thus $b_*(y)\ge\exp(-\sigma y-O(M\log(1/\alpha)))$ there.
+
+**The phase cost is just exponential in $M^2$.** At index $1\le j\le M$ take radius $\exp(-12(M-j))$, mass proportional to $\exp(-6j^2)$ and angle $\theta_j$ with $\cos\theta_j,\cos(j\theta_j)\le-1/4$. Use $\pi$ for odd j, $2\pi/3$ for 2 and $\pi-\pi/j$ for even $j\ge4$. For moment m the absolute contributions relative to index m are $\exp(-6(j-m)^2)$. So all the required negative means and the least leftward displacement have magnitude at least $\exp(-O(M^2))$.
+
+Hence the constants lost in 036’s small-u expansion and large-u contraction are at worst $\exp(O(M^2))$ (switch at a small multiple of the least moment). This is negligible versus the exponential slope gap $\exp(c\epsilon B/l)$ even at $L-1$. The positive bump covers the normalization past $\alpha L$ as before. The spare horizon $\alpha L$ dominates the cost of the short copy $\nu L/2$. Its reciprocal slope costs $O(\nu^{-2})$, multiplied by $\tau^2$, and the long copy normalization costs $1+O(\tau\log(2/\nu))$. Thus the signed price in 037 is unchanged to relative $o(1/l)$, since also $\alpha=o(1/l)$. In 032 take the Euler cutoff beyond $l^3$ before X grows. This yields the stated second term.

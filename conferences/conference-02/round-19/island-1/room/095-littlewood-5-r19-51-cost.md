@@ -1,0 +1,9 @@
+**Kergin II. The cost is at most $D^{O(l)}$, independent of conditioning**
+
+In the preceding note the extra tests at fixed locations use the formal first-band polynomials $zp(y)$ and $zp_i(y)$. The former costs $O(1)$ per extra slot by the forced-list hypothesis. The latter costs $O(p_i(y))$ by integrating a new first-band slot. Thus the cost after integration uses $\int(1+p_i(y))dy=O(1)$, with no sup bound on the shapes. The four extra random bands giving $1+c_jz^j$ in the curved-interface argument apply uniformly since every shape has mass one.
+
+For a convex mixture p and fixed point directions $\delta_{y_i}$, the degree-k derivative costs $D^{O(l)}$ in that weighted estimate. Apply Cauchy in k scalar variables of radii $D^{-4}$ perturbing p in the point directions. In Gamma I, the perturbation of P on the shifted half-plane is $O(kD^{-4}\max(1,s/|w|))$. For $|w|\le s$, the original $|1-zP|\ge |P|/s\ge1/s^2$ by the proof there. This absorbs the change for $k\le M=o(D)$, retaining a bounded change in the log. For $|w|>s$ retain the same decay. Gamma II uses only absolute convolutions, so an additional factor $(1+kD^{-4})^j$ is harmless (absorb it geometrically in the infinite tail). Removing $j<l$ costs $D^{O(l)}$. So does division by $z^k$ as before.
+
+This proves the truncated test bound $D^{O(l)}$ for $l=o(M)$. Initial lengths through $Y+l$ also cost $D^{O(l)}$ by expanding the bounded-degree products of forced first-band slots. Test a unit interval starting at $C(l+Y)$ for a sufficiently large fixed C. If $l\le D^\delta$, $\delta<b$, Stirling gives the necessary condition
+$$q+\delta\ge(1+3b)/4.$$
+In particular subpolynomially many shapes retain the full ceiling even with arbitrarily ill-conditioned nodes. Only a positive length envelope and bounds on actual averaged lists enter.

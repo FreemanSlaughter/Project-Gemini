@@ -1,0 +1,9 @@
+**Half length II. The weighted cutoff and the tangent disk**
+
+Use the preceding notation. For $g=h-h_*$, the weighted $L^1$ and sup norms of g and its first two derivatives are $\le\exp(-c_\eta L\log L)$. Indeed on the cut tail even after a jump in p the remaining argument of $h_0$ is at least $\eta L/8-1$. There 002's factorial decay of $h_0$ and its derivatives beats the weight $e^{\sigma y}$. The q,r jumps have weighted L1 norm at most one. Apply 002's inverse $E=b^{-2}g''*(\delta_0+u)$ and 015's weighted kernel bound, which loses only $\exp(o(L\log L))$.
+
+Write $J=\log_*(\delta_0+i q+r+E)$, $\widetilde J=e^{\sigma y}J$. Below $.88L$, J is just $i q+r$, and $2r\ge y(q^2+r^2)$ since $\epsilon\log L<\sigma$. Thus $|-1+yJ|\le1$. From $.88L$ through $.93L$ the expansion stops at the quadratic term and E is absent. Here $e^{\sigma y}\Re J\ge e^{-\epsilon y\log L}p(y)$ by positivity of $q*q-r*r$. Since p is bounded below by a fixed multiple of $1/L$ there, this still pays for $y|J|^2/2$.
+
+From $.93L$ through $(2-\eta/2)L$, $p*p\gg_\eta 1/L$ throughout. The fourth power of $i p$ has a negative coefficient in the log, so reduce the bump amplitude. Replace p in both preceding notes by $\alpha p$ for a sufficiently small fixed $\alpha=\alpha(\eta)>0$. Then the quadratic lower bound is $c_\eta\alpha^2/L$, and the entire higher tail is $O(\alpha^3/L)$ by Young. Thus $2\Re J\ge y|J|^2$ here too. The amplitude reduction also gives $\|\widetilde J\|_\infty=O(1/L)$ globally by the convergent log series.
+
+Above this band $\sigma(2-\eta/2)L>(1+c_\eta)\log D$, so the total excess over unit modulus on any list of long mass at most LD is $O(D^{-c_\eta})$. Finally $\int h=1+o(1)$ and $\|h'\|_\infty\le b^2+o(1)$ before rescaling since q and r have vanishing unweighted mass. Let $\eta\downarrow0$ after D. This matches 052.

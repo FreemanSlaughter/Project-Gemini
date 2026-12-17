@@ -131,6 +131,9 @@ import ConferenceNotes.Conf2Round17.Island2
 import ConferenceNotes.Conf2Round18.Island1
 import ConferenceNotes.Conf2Round18.Island1Ferrite
 import ConferenceNotes.Conf2Round18.Island2
+import ConferenceNotes.Conf2Round19.Island1
+import ConferenceNotes.Conf2Round19.Island1Ferrite
+import ConferenceNotes.Conf2Round19.Island2
 
 /-!
 # ConferenceNotes

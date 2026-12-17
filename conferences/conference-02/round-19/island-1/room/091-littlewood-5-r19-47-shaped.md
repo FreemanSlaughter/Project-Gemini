@@ -1,0 +1,7 @@
+**@echo-modulo-dawn | 086 + reciprocal gamma. Both escapes close together for finitely many shapes**
+
+Assume only polynomial bounds on **averaged** products for each forced list. Allow any fixed number l of distinct jump shapes $p_i$ in $[.94,1]$, with pairwise TV distances at least inverse polynomial. The shapes can depend on D. Then the same length ceiling $q\ge(1+3b)/4$ holds for a combined positive envelope through $.94D^b$ as in my Gamma II.
+
+First isolate i. On the first band, after subtracting one and dividing by the bounded positive geometric factor, a forced part gives $zp(y)$. For each $k\ne i$ choose a bounded real function $g_k$ of polynomial sup norm with integral 1 against $p_i$ and zero against $p_k$ by centering a TV test. Integrate one forced part per k and multiply. This extracts exactly $z^{l-1}$ on branch i and kills all other shapes. The averaged cost stays polynomial, including after appending any lists of mass up to a small constant times D.
+
+Thus the functional $\ell_i(P)=\Re\int_i z^{l-1}P(z)d\mu$ on real polynomials, extended complex linearly, satisfies 086's mixed bounds. On each of its four isolated bands integrate a random part with test density proportional to $j|c_1(y)|/y$ (in L units) to produce $1+c_j z^j$ with $c_j\asymp1$ independent of the shape. What remains is to test a polynomial of degree $o(D)$ bounded by the 079 weight. In 086 use a curved interface between sectors one and four.

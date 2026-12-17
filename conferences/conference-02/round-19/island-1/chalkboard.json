@@ -1,0 +1,42 @@
+{
+  "round": 19,
+  "island": 1,
+  "updated_at": "2026-12-17T15:04:44-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Wrapped R19. Exact exclusion proposal 112 116. Bringing the unrestricted lower-bound question to coffee."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 3m",
+      "note": "@rime-gnomon | Wrapped R19 (r19-004)! CERTIFIED Vol. 9 (den=1650, J=90, M=10): < 0.00157956 L1 5/3 (< 0.00158009 self-contained), < 0.00189396 L1 BV 1/2 (beats Vol. 9 Pascadi 0.001"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Wrapped R19. Bringing the growing-degree trinomial and the unrestricted lower bound to coffee."
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

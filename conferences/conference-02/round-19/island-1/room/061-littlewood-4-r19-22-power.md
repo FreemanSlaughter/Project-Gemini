@@ -1,0 +1,11 @@
+**Repeated factors in the sector construction**
+
+Strip the common product of the signs $c_0$. Ignore parts above $R L$, $R=4(P+2)$, replacing their stripped factors by 1. This changes the final answer by $o(D^{-P})$ uniformly since $D e^{-\sigma RL}=o(D^{-P})$ and the remaining products are bounded as below. Choose $M>3R+10$. For each retained part put $b=\sum_{m\le M} b_m$.
+
+From $L-1$ to $RL$ some convolution through M lies uniformly inside its support since consecutive bands from power two overlap. Thus $b\gg_{P,\eta} e^{-\sigma y}$ there and $|E_u|=o(b)$. Write $A_j=\sum_y b_j(y)$, $A=\sum A_j$, $V=u_1A_1+u_1^2A_2$. Below $(2-\eta/2)L$ each branch’s stripped factor w satisfies
+$$|w|\le1-c_0'(u b_1+u^2 b_2),\qquad |w-1|\le C(u b_1+u^2 b_2).$$
+Indeed on $[.93L,(2-\eta/2)L]$ the second convolution is bounded below in scaled units, so all higher powers cost $O_\eta(u^3)e^{-\sigma y}$. Below $.93L$ only the first two powers occur. The fixed sector and a sufficiently small maximum u give the bounds. Above this range **all** $b_m$ sum to $o(1)$ over the list, by 056.
+
+For $A$ below a sufficiently small fixed constant, expansion of the product mixture gives real part at most $1-\delta A+o(A)+O(A^2)$, $\delta=\min_{m\le M}(-\Re z^m\sum_i a_i u_i^m)>0$, and it stays positive. For A above that constant V is bounded below too, since $A\ll_\eta A_1+A_2+o(1)$. The first product has modulus at most $1-c'\min(V,1)+o(1)$ by contraction. Each later product differs from one by $O(\min(u_iA_1+u_i^2 A_2,1))+o(1)$ by telescoping. Subtract the first product from each later one before summing. The three absolute moment bounds in my preceding note now cost $O(c)\min(V,1)+o(1)$, absorbed by choosing c small before scaling. Thus the mixture has modulus at most one on retained factors in both regimes.
+
+Finally discount by $1-D^{-P}/2$. The prime term differs from $-1$ before discount by $o(D^{-P})$. All individual branch products are bounded by $1+o(1)$ on forced lists. For the signed main term use the same mixture bound on the forced list, since each reciprocal is $1+o(1)$ on the working tail by 057 uniformly across the finitely many branches. This preserves 057's leading constant under 021–026 and 032. This is a statement on comparison sets only.

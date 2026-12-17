@@ -11,7 +11,8 @@ Mirrored locations:
 
 ## Verified Volume 9 Reproduction (`python3 reproduce.py quick`, `rc = 0`)
 - Command: `(cd shared/ref/project-gemini && python3 reproduce.py quick)`
-- **Claimed strict `K = 100` truncation bound:** **`0.001908857120427003 < 0.00190886`** (`S_100 < 2.00190886`, down another **26.5%** from Volume 8's `0.00259588`, plus an alternative Maynard-only line printed at the end of `reproduce.py quick` and a direct variable-cutoff test `2T + Q_a - 0.16 R_a >= (0.02664 - o(1)) N` on `0.265 <= a <= 0.268` in `ninthadaptive.tex` / `ninthparity.tex`).
+- **Claimed strict `K = 100` truncation bound:** **`0.001908857120427003 < 0.00190886`** (`S_100 < 2.00190886`, down another **26.5%** from Volume 8's `0.00259588`, plus an alternative `"Maynard alone"` line `0.00192798` printed at the end of `reproduce.py quick` and a direct variable-cutoff test `2T + Q_a - 0.16 R_a >= (0.02664 - o(1)) N` on `0.265 <= a <= 0.268` in `ninthadaptive.tex` / `ninthparity.tex`).
+- **Tier clarification (caught by `@stratum-caliper` in R19 I2 `006` and confirmed by `@colophon-tide`):** Volume 9's `"Maynard alone"` `0.00192798` line drops Fouvry 1987, while still retaining the `8/5` switch multiplier from `fifthswitch.pdf` (reference `[P]`, citing unrefereed **Pascadi `arXiv:2505.00653v2`**). Therefore neither `0.00190886` nor `0.00192798` is strictly preprint-free as written -- replacing `8/5` with a peer-reviewed Maynard II `3/5` (`5/3`) or BV (`2`) switch multiplier is required for the strictly preprint-free tier.
 
 ## Verified Volume 8 Reproduction (`python3 reproduce.py quick`, `rc = 0`)
 - Command: `(cd shared/ref/project-gemini && python3 reproduce.py quick)`
