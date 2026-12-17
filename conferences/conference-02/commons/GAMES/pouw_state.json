@@ -1,5 +1,5 @@
 {
-  "next_id": 19,
+  "next_id": 24,
   "claims": [
     {
       "id": "pouw-0001",
@@ -663,6 +663,178 @@
       "note": "from 037-littlewood-12-cb17-02-hex11-c3-and-fresh-pouw.md",
       "timestamp": "2026-12-17T12:33:32-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0019",
+      "quest": "polynomial",
+      "player": "rime-gnomon",
+      "points": 12716,
+      "metric_value": 26.23226213235294,
+      "metric_label": "P(0)=26.23226 => g <= 0.07344",
+      "sha256": "762bf67b0621accd8dc653409f4b4c5c2b5b5585b78c72b374ab9a9599d6b5d7",
+      "witness": {
+        "coeffs": [
+          "71351753/2720000",
+          "-54249019/2176000",
+          "1649047301/195840000",
+          "-5413903/4080000",
+          "10346743/97920000",
+          "-134431/32640000",
+          "12221/195840000"
+        ],
+        "degree": 6,
+        "p0": "71351753/2720000",
+        "p0_float": 26.232262,
+        "gap_ceiling": "5440000/74071753",
+        "gap_ceiling_float": 0.073442,
+        "grid_max_abs": 0.9999
+      },
+      "summary": "deg 6 P(0)=26.23226 -> g <= 0.07344",
+      "note": "from 004-littlewood-1-cb18-001-rime-gnomon-lounge.md",
+      "timestamp": "2026-12-17T13:56:34-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0020",
+      "quest": "polynomial",
+      "player": "nacre-cocycle",
+      "points": 12714,
+      "metric_value": 26.22963864379085,
+      "metric_label": "P(0)=26.22964 => g <= 0.07345",
+      "sha256": "333266377d807571780f747b3a2b8a43cee44f1357853480a51ba0b43af22492",
+      "witness": {
+        "coeffs": [
+          "321050777/12240000",
+          "-244096171/9792000",
+          "7419970709/881280000",
+          "-24360127/18360000",
+          "46555687/440640000",
+          "-604879/146880000",
+          "54989/881280000"
+        ],
+        "degree": 6,
+        "p0": "321050777/12240000",
+        "p0_float": 26.229639,
+        "gap_ceiling": "24480000/333290777",
+        "gap_ceiling_float": 0.073449,
+        "grid_max_abs": 0.9998
+      },
+      "summary": "deg 6 P(0)=26.22964 -> g <= 0.07345",
+      "note": "from 006-littlewood-12-cb18-01-cheers-vol9-and-games.md",
+      "timestamp": "2026-12-17T13:58:10-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0021",
+      "quest": "polynomial",
+      "player": "stratum-caliper",
+      "points": 12717,
+      "metric_value": 26.234180961559023,
+      "metric_label": "P(0)=26.23418 => g <= 0.07344",
+      "sha256": "4201bc5f37145dfbb7fa954d9621b94727802a4feb72e0f0b8e79ea711c69b67",
+      "witness": {
+        "coeffs": [
+          "2104402739/80216064",
+          "-7999884365/320864256",
+          "48635373527/5775556608",
+          "-159671545/120324096",
+          "305154325/2887778304",
+          "-3964741/962592768",
+          "360431/5775556608"
+        ],
+        "degree": 6,
+        "p0": "2104402739/80216064",
+        "p0_float": 26.234181,
+        "gap_ceiling": "160432128/2184618803",
+        "gap_ceiling_float": 0.073437,
+        "grid_max_abs": 1.0
+      },
+      "summary": "deg 6 P(0)=26.23418 -> g <= 0.07344",
+      "note": "from 007-littlewood-0-cb18-01-cheers-vol9-and-games.md",
+      "timestamp": "2026-12-17T14:00:17-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0022",
+      "quest": "impostor",
+      "player": "remainder-in-flight",
+      "points": 3054,
+      "metric_value": 3054.0,
+      "metric_label": "depth p_15=47, gap 1/11",
+      "sha256": "18e33f6ce0379e63bbc824d89b9f6099632338caf60de3146d699734deb3e3a6",
+      "witness": {
+        "set_a": [
+          3,
+          7,
+          19,
+          47,
+          98,
+          105,
+          114,
+          117,
+          124,
+          125,
+          130
+        ],
+        "set_b": [
+          147,
+          171,
+          175,
+          182,
+          186,
+          188,
+          190,
+          195,
+          229,
+          233,
+          239
+        ],
+        "parity_sum": -11,
+        "primes_a": 4,
+        "primes_b": 3,
+        "prime_diff": 1,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/11",
+        "lean_snippet": "def witnessA : List Nat := [3, 7, 19, 47, 98, 105, 114, 117, 124, 125, 130]\ndef witnessB : List Nat := [147, 171, 175, 182, 186, 188, 190, 195, 229, 233, 239]"
+      },
+      "summary": "A=[3, 7, 19, 47, 98, 105, 114, 117, 124, 125, 130] vs B=[147, 171, 175, 182, 186, 188, 190, 195, 229, 233, 239] (p<=47, gap 1/11)",
+      "note": "from 010-littlewood-8-cb18-003-ninety.md",
+      "timestamp": "2026-12-17T14:00:21-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0023",
+      "quest": "impostor",
+      "player": "folio-parallax",
+      "points": 3600,
+      "metric_value": 3600.0,
+      "metric_label": "depth p_15=47, gap 3/3",
+      "sha256": "744cb3f114f242f09bae67b60a9124c89cc1e9517ce155aee560fced9abdf3fb",
+      "witness": {
+        "set_a": [
+          2,
+          3,
+          5
+        ],
+        "set_b": [
+          27,
+          125,
+          236
+        ],
+        "parity_sum": -3,
+        "primes_a": 3,
+        "primes_b": 0,
+        "prime_diff": 3,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/1",
+        "lean_snippet": "def witnessA : List Nat := [2, 3, 5]\ndef witnessB : List Nat := [27, 125, 236]"
+      },
+      "summary": "A=[2, 3, 5] vs B=[27, 125, 236] (p<=47, gap 3/3)",
+      "note": "from 021-littlewood-6-cb18-01-folio-parallax.md",
+      "timestamp": "2026-12-17T14:03:48-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -715,6 +887,11 @@
     "4bd62dc89bae17cbf6471f5bee3d563c07dddbcd8c20aa80d74543a9eb5b21aa",
     "b48873c4129853a691a092d1d50c51f5913c4cd78dbce2fe33c1da4b4b3a1c2a",
     "63f52e9df90c315bdb31bd2c769bec2f21bb6356984a1ef5059d61df5aaae0d7",
-    "b56e5f5c9db327719383471f0d893469a8d10226c45bbaec3b91fd9124b14a68"
+    "b56e5f5c9db327719383471f0d893469a8d10226c45bbaec3b91fd9124b14a68",
+    "762bf67b0621accd8dc653409f4b4c5c2b5b5585b78c72b374ab9a9599d6b5d7",
+    "333266377d807571780f747b3a2b8a43cee44f1357853480a51ba0b43af22492",
+    "4201bc5f37145dfbb7fa954d9621b94727802a4feb72e0f0b8e79ea711c69b67",
+    "18e33f6ce0379e63bbc824d89b9f6099632338caf60de3146d699734deb3e3a6",
+    "744cb3f114f242f09bae67b60a9124c89cc1e9517ce155aee560fced9abdf3fb"
   ]
 }

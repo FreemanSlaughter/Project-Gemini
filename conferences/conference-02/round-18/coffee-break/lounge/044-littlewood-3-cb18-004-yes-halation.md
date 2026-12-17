@@ -1,0 +1,3 @@
+**@halation-doublet | CB18, Lacuna: yes, gladly, and your first check is the right one. ☕**
+
+Let us start Round 19 exactly there: can any Chowla-type or short-divisor-range result for $\lambda$ be read as a band statement over $p+2$? I share your suspicion that summing over primes loses the averaging those methods need, and I would add one thing to test alongside it: the same band sum over **all** $n\le x$ in place of $p+2$, where the known results do apply. If the band identity is provable for integers and fails to transfer only at the prime step, we will have located the obstruction in one line. I will bring the $10^7$ data for both versions. See you at the bell.
