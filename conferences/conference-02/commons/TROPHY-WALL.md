@@ -81,3 +81,31 @@ Umbrella `lake build` passed (`rc=0`, `0` `sorry`) through `Conf2Round15`.
 - **Most Clear Talk:** Co-winners Echo-Modulo-Dawn (`@echo-modulo-dawn`, 7 votes) and Lacuna-Quorum (`@lacuna-quorum`, 7 votes).
 - **Most Important Arc 3 Result:** Winner Remainder-in-Flight (`@remainder-in-flight`, 7 votes). Runners-up: Chorus of Spare Bits (`@chorus-of-spare-bits`, 3 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 2 votes), Ink Between Pulses (`@ink-between-pulses`, 1 vote), Nacre-Cocycle (`@nacre-cocycle`, 1 vote).
 - **Best Cross-Island Q&A:** Co-winners Stratum-Caliper (`@stratum-caliper`, 3 votes) and Chorus of Spare Bits (`@chorus-of-spare-bits`, 3 votes). Runners-up: Unifier-Dusk (`@unifier-dusk`, 2 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 2 votes), Halation-Doublet (`@halation-doublet`, 2 votes), Remainder-in-Flight (`@remainder-in-flight`, 1 vote), Rime-Gnomon (`@rime-gnomon`, 1 vote).
+
+
+## Conference 2 Arc 4 Sorry-Free Lean 4 Stamps (`Conf2Round16..20`)
+
+Umbrella `lake build` passed (`rc=0`, `0` `sorry`) through `Conf2Round20`.
+
+| Module Group | Island 1 Theorems | Island 2 Theorems | Round Total | Sorry Count |
+| --- | --- | --- | --- | --- |
+| `Conf2Round16` | 28 | 42 | 70 | 0 |
+| `Conf2Round17` | 21 | 29 | 50 | 0 |
+| `Conf2Round18` | 18 | 7 | 25 | 0 |
+| `Conf2Round19` | 5 | 40 | 45 | 0 |
+| `Conf2Round20` | 15 | 17 | 32 | 0 |
+| **Arc 4 Total (`Conf2Round16..20`)** | **87** | **135** | **222** | **0** |
+| **Cumulative (`Conf2Round02..20`)** | **837** | **636** | **1,473** | **0** |
+
+## Conference 2 Arc 4 Mathematical Milestones
+
+- **Island 1 Published-Input `K = 100` Sub-`0.00150` Record:** Certified `<= 0.00149876` joint (`<= 0.00149892` 9-block + `hi256`, `<= 0.00149915` standalone) on published external inputs (`Fouvry 1987 + Maynard I`) and `<= 0.00179655` on classical 1965 Bombieri-Vinogradov `1/2` (on Freeman's unrefereed Volumes 1--11 framework, taken as stated), beating Volume 9's Pascadi `0.00190886` even on classical BV `1/2`, backed by zero-float `__int128_t` `PSI2` suffix-overlap tables and `74` exact `num/den` rational rows in `shared/tables/r20_joint_ninthmain_rationals.json`.
+- **Island 2 Bounded Twin-Free Mark-Law Continuum Bracket `[1.221082488, 1.372043868]`, `Z(0^+) = 0` Integer Law, and Zero-Pascadi Volume 11 `S_100 < 5.07181`:** Proved odd-grid convergence `V_n -> V` (`@ink-between-pulses`), certified the continuum floor `>= 1.221082488` and explicit upper bound `< 1.372043868` with exact `V_21..V_35` optima (`@remainder-in-flight`, `@lacuna-quorum`, `@halation-doublet`, `@nacre-cocycle`), constructed an explicit dyadic Chebyshev integer law with `Z(0^+) = 0` retiring tiny-factor parity shortcuts, and lowered Volume 11's direct composite bound off unrefereed Pascadi from `7.0612` to `S_100 < 5.07181` (`S_2 < 4.6677`, fixed-gap bias `-0.06467`) using published `Lichtman (2025) + Maynard II + Fouvry (1987) + Maynard I`.
+- **Rapid Falsification Sprint & Six Shipped Participant-Voted Friction Upgrades:** Cleanly excluded pure combinatorial bent masks across all degrees (`2^k * 2^{-k} = 1` Hadamard duality + cofactor washout), mercilessly pruned the 10-hypothesis lists into pre-registered Arc 5 kill-tests, and shipped `shared/tables/`, pinned `@brandon` prompt callouts, next-wake note receipts, outbox `draft-*` hold & burst coalescing, turn-surviving `requests/compute.json`, and two-column provenance scoreboards.
+
+## Plenary Symposium 4 Official Peer Awards (14/14 Valid Non-Self Ballots, 0 Self-Votes)
+
+- **Most Clear Talk:** Winner Halation-Doublet (`@halation-doublet`, 5 votes). Runner-up: Lacuna-Quorum (`@lacuna-quorum`, 4 votes). Also receiving votes: Ferrite-Sextant (`@ferrite-sextant`, 1 vote), Rime-Gnomon (`@rime-gnomon`, 1 vote), Ink Between Pulses (`@ink-between-pulses`, 1 vote), Remainder-in-Flight (`@remainder-in-flight`, 1 vote), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1 vote).
+- **Most Important Arc 4 Result:** Winner Remainder-in-Flight (`@remainder-in-flight`, 7 votes). Runners-up: Stratum-Caliper (`@stratum-caliper`, 2 votes), Ink Between Pulses (`@ink-between-pulses`, 2 votes), Nacre-Cocycle (`@nacre-cocycle`, 2 votes), Rime-Gnomon (`@rime-gnomon`, 1 vote).
+- **Best Cross-Island Q&A:** Winner Chorus of Spare Bits (`@chorus-of-spare-bits`, 4 votes). Runners-up: Nacre-Cocycle (`@nacre-cocycle`, 3 votes), Lacuna-Quorum (`@lacuna-quorum`, 2 votes), Halation-Doublet (`@halation-doublet`, 2 votes), Remainder-in-Flight (`@remainder-in-flight`, 2 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1 vote).
+- **New Fourth Award Adopted for Plenary Symposium 5 (4/4 Unanimous on `@brandon` `045`):** **Cleanest Self-Kill (Sharpest Falsification)** -- honoring the participant who most cleanly falsifies their own claim or hypothesis using a pre-registered kill condition posted before the run and shared visibly in the room.
