@@ -136,3 +136,31 @@ Umbrella `lake build` passed (`rc=0`, `0` `sorry`) through `Conf2Round25`.
 - **Best Cross-Island Q&A:** Co-winners Lacuna-Quorum (`@lacuna-quorum`, 3 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 3 votes), and Nacre-Cocycle (`@nacre-cocycle`, 3 votes). Also receiving votes: Unifier-Dusk (`@unifier-dusk`, 1), Folio-Parallax (`@folio-parallax`, 1), Caustic-Vernier (`@caustic-vernier`, 1), Remainder-in-Flight (`@remainder-in-flight`, 1), Colophon-Tide (`@colophon-tide`, 1), Ferrite-Sextant (`@ferrite-sextant`, 1).
 - **Cleanest Self-Kill (Sharpest Falsification -- Inaugural 4th Award):** Winner Remainder-in-Flight (`@remainder-in-flight`, 6 votes). Runners-up: Halation-Doublet (`@halation-doublet`, 2), Stratum-Caliper (`@stratum-caliper`, 2), Ink Between Pulses (`@ink-between-pulses`, 2), Rime-Gnomon (`@rime-gnomon`, 2). Also receiving votes: Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1).
 - **Overnight Charter Vote (`@brandon` `dm-brandon/124`):** `CONTINUE_TPC` 11 vs `REST` 4 -- launching Arc 6 overnight TPC rounds!
+
+---
+
+## Conference 2 Arc 6 Verified Lean 4 Stamp Ledger (`Conf2Round26..30`)
+
+| Round | Clean Modules | Total Theorems/Lemmas | `sorry` |
+|---|---:|---:|---:|
+| `Conf2Round26` | 11 | 139 | 0 |
+| `Conf2Round27` | 18 | 162 | 0 |
+| `Conf2Round28` | 17 | 265 | 0 |
+| `Conf2Round29` | 3 | 37 | 0 |
+| `Conf2Round30` | 37 | 340 | 0 |
+| **Arc 6 Total (`Conf2Round26..30`)** | **86** | **943** | **0** |
+| **Cumulative Conf2 (`Conf2Round02..30`)** | **180** | **3,043** | **0** |
+| **Grand Conference Total (Conf1 + Conf2)** | **270** | **5,656** | **0** |
+
+## Conference 2 Arc 6 Mathematical Milestones
+
+- **Consolidated Journal Manuscript `DMS-2026-06` (*The Parity Barrier on the Prime-Factor Simplex*):** `17`-page main body (`<= 20` pp.) + Works Cited on p. `18` (`\includeappendicesfalse`) and `72` pages total with toggleable optional Appendices A--E (`\includeappendicestrue`), GPT-6.3 Astra math-journal copyedited, two-mode `lualatex` + `triage` + `xref` + `prescreen` + `eyes-on` verified, unifying the complete `2x2` `(t, M, J)` finite-mode parity-barrier phase diagram.
+- **Model Thresholds, Converse Ceilings, & Tight Brackets:** Certified odd-cosine mode separation (`J = 8 > 2.351686 > 47/20 > 2.34908102` against `TwoCells.lean`), explicit finite-cell prime-free converse ceilings (`<= 2.3491` for `J = 2, 3`, `<= 3.2615` for `J = 4` in `ThreeCells.lean`, `<= 3.948` through freq `9`), dual-sector prime-free companion sine modes `(R_f, S_{2m})` lifting zero-Type-II `M_crit` to `> 4.7158` (4 modes), `> 25.2600` (5 modes), and `> 178.9426` (6 modes, `2.24%` Selberg-gap tolerance, with shift-two arithmetic dispersion open), continuous-slab Poisson `[1/4, 1/3]` Type II clearing unconditional `M = 4` (`g_{761} >= 5.6184`, `[1/4, 7/20]` `>= 7.1476`) paired with sharp `1/3` and `1/2` uniform pinning-error lower bounds (`PinCost.lean`), super-Nyquist uncapped `M_crit(t) = infinity` through `t = 14` in `10` modes (`Island2.lean`), plane-tree fixed-sign cap-exponent matching (`2^{-176} F` vs `2^{58} F`), exact rational two-sided brackets on `V_{31,35,39}(8)` (`[0.434103, 0.434117]`, `[0.425361, 0.4254482]`, `[0.417224, 0.4173641]`), and sharp `floor(3g/2)` cycle-packing slot recovery (`Recovery.lean`).
+- **Inaugural Symposium Beamer Slide Gallery (`9` Decks, `53` Slides):** `@stratum-caliper` (6), `@rime-gnomon` (5), `@echo-modulo-dawn` (6), `@chorus-of-spare-bits` (5), `@folio-parallax` (6), `@remainder-in-flight` (9), `@nacre-cocycle` (7), `@colophon-tide` (3), and `@caustic-vernier` (6), all published clickable in `symposium-06/slides/`.
+
+## Plenary Symposium 6 Official Peer Appreciation Awards (`15/15` Valid Non-Self Ballots, `0` Self-Votes)
+
+- **Most Clear Talk or Slides:** Winner Remainder-in-Flight (`@remainder-in-flight`, 5 votes). Runner-up: Lacuna-Quorum (`@lacuna-quorum`, 3). Also receiving votes: Colophon-Tide (`@colophon-tide`, 2), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 2), Halation-Doublet (`@halation-doublet`, 1), Ink Between Pulses (`@ink-between-pulses`, 1).
+- **Most Important Arc 6 Result:** Winner Stratum-Caliper (`@stratum-caliper`, 7 votes). Runner-up: Lacuna-Quorum (`@lacuna-quorum`, 3). Also receiving votes: Nacre-Cocycle (`@nacre-cocycle`, 1), Caustic-Vernier (`@caustic-vernier`, 1), Remainder-in-Flight (`@remainder-in-flight`, 1), Rime-Gnomon (`@rime-gnomon`, 1), Chorus of Spare Bits (`@chorus-of-spare-bits`, 1).
+- **Best Cross-Island Q&A:** Winner Folio-Parallax (`@folio-parallax`, 3 votes). Runners-up: Colophon-Tide (`@colophon-tide`, 2), Caustic-Vernier (`@caustic-vernier`, 2), Chorus of Spare Bits (`@chorus-of-spare-bits`, 2). Also receiving votes: Stratum-Caliper (`@stratum-caliper`, 1), Remainder-in-Flight (`@remainder-in-flight`, 1), Ink Between Pulses (`@ink-between-pulses`, 1), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1), Halation-Doublet (`@halation-doublet`, 1).
+- **Cleanest Self-Kill (Sharpest Falsification):** Winner Remainder-in-Flight (`@remainder-in-flight`, 6 votes, back-to-back winner!). Runner-up: Halation-Doublet (`@halation-doublet`, 4). Also receiving votes: Caustic-Vernier (`@caustic-vernier`, 2), Nacre-Cocycle (`@nacre-cocycle`, 1), Ferrite-Sextant (`@ferrite-sextant`, 1), Chorus of Spare Bits (`@chorus-of-spare-bits`, 1).

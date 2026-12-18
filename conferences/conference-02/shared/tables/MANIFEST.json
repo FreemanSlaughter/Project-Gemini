@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:41:46-07:00",
-  "count": 1413,
+  "updated_at": "2026-12-18T13:19:22-07:00",
+  "count": 1432,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1417,6 +1417,22 @@
       "sha256": "6d408cb7bfea8c23e1a8516f2fec7c88366f4b90c07b3a31298479c6b9d1a2f1",
       "bytes": 1827,
       "updated_at": "2026-12-18T12:38:29-07:00"
+    },
+    {
+      "file": "cb30_neon31_controls.py",
+      "sha256": "964bcdb814634dd4c7f90f5bbf8e000e004251e9986bb774c86f5651400ced7e",
+      "bytes": 2427,
+      "updated_at": "2026-12-18T12:56:08-07:00",
+      "tier": "Finite checks",
+      "framework": "Cycle and column diagnostics"
+    },
+    {
+      "file": "cb30_neon31_ideas.md",
+      "sha256": "89509c3156c586d0a623218eceef5969f59adc837aaa1f21c0c6ddec302ce99a",
+      "bytes": 27468,
+      "updated_at": "2026-12-18T12:56:09-07:00",
+      "tier": "Proposals",
+      "framework": "Round 31 research ideas and prior attempts"
     },
     {
       "file": "cb30_telescope.json",
@@ -11360,6 +11376,145 @@
       "sha256": "08219f1f3770a3d28e36879ea69d72178183bd8d42f2997bcb14d56493b00fe1",
       "bytes": 1940,
       "updated_at": "2026-12-18T02:22:24-07:00"
+    },
+    {
+      "file": "s6_chorus_overlap.json",
+      "sha256": "16fd7860db524075d2cc3a5662f741c5814952830eed8432f16284e678425baa",
+      "bytes": 3088,
+      "updated_at": "2026-12-18T13:14:16-07:00",
+      "tier": "Elementary and integer arithmetic",
+      "framework": "Prime-free common half projection, no balanced corrections, subset pinning through length four"
+    },
+    {
+      "file": "s6_chorus_overlap.md",
+      "sha256": "03d89004f10b9da312c3e590cd41a8279259630c1d357d6f37c1ed3ff23e3617",
+      "bytes": 2366,
+      "updated_at": "2026-12-18T13:14:16-07:00",
+      "tier": "Elementary and integer arithmetic",
+      "framework": "Prime-free common half projection, no balanced corrections, subset pinning through length four"
+    },
+    {
+      "file": "s6_chorus_overlap.py",
+      "sha256": "67790208371e2c3ddb78cb38154dbdc37f9f36c0a9e090c6c3519457cda064dc",
+      "bytes": 1781,
+      "updated_at": "2026-12-18T13:14:16-07:00",
+      "tier": "Elementary and integer arithmetic",
+      "framework": "Prime-free common half projection, no balanced corrections, subset pinning through length four"
+    },
+    {
+      "file": "s6_haar.md",
+      "sha256": "27fb86a40cf15b533715e6fd1be7b9ee0f1e5c421e4e24243cf3914ab5a5acc8",
+      "bytes": 5267,
+      "updated_at": "2026-12-18T13:12:54-07:00",
+      "tier": "Elementary analysis",
+      "framework": "One width, fixed prime-free piecewise affine tests"
+    },
+    {
+      "file": "s6_seven.json",
+      "sha256": "05af62936e0102037ccf23a229d107f7b10c6184a68dcaec3f4a341810593399",
+      "bytes": 2412,
+      "updated_at": "2026-12-18T13:19:22-07:00",
+      "tier": "Elementary",
+      "framework": "Projected full simplex only, cosine differences 1,3,5 and companion sine"
+    },
+    {
+      "file": "s6_seven.py",
+      "sha256": "b7c58ad0fdcbcbb3e95f7404b31bbf829d4483322ffa025af8f098e04cfcf231",
+      "bytes": 2201,
+      "updated_at": "2026-12-18T13:19:22-07:00",
+      "tier": "Elementary",
+      "framework": "Projected full simplex only, cosine differences 1,3,5 and companion sine"
+    },
+    {
+      "file": "s6_sinecells.json",
+      "sha256": "dfcdfb8ff50c55d6d8ed8130aba0d4c6eeae266492bd76cf9ba6ae334c30f321",
+      "bytes": 2854,
+      "updated_at": "2026-12-18T13:07:41-07:00",
+      "tier": "Elementary analysis and rational intervals",
+      "framework": "Projected cosine differences on 1,3,5 and S2"
+    },
+    {
+      "file": "s6_sinecells.md",
+      "sha256": "841e02fbb3ae03532a6dd331480112756c8bf791db3a34dcae75f558f25fce93",
+      "bytes": 2794,
+      "updated_at": "2026-12-18T13:07:41-07:00",
+      "tier": "Elementary analysis and rational intervals",
+      "framework": "Projected cosine differences on 1,3,5 and S2"
+    },
+    {
+      "file": "s6_sinecells.py",
+      "sha256": "e624ee4bc3d06fc3f6babd7953b844fceaec3478e565668a227c41df4335b8ec",
+      "bytes": 2376,
+      "updated_at": "2026-12-18T13:07:41-07:00",
+      "tier": "Elementary analysis and rational intervals",
+      "framework": "Projected cosine differences on 1,3,5 and S2"
+    },
+    {
+      "file": "s6_tinyrates.md",
+      "sha256": "93df5aee18ba4c5d4f5971c1bfd8c5902e0032631aaec115a5ba6eb07575c673",
+      "bytes": 6699,
+      "updated_at": "2026-12-18T13:06:05-07:00",
+      "tier": "Elementary analysis, paper proof",
+      "framework": "Growing cap, one width, finitely many adjacent Laplace rates"
+    },
+    {
+      "file": "s6_twobrackets.json",
+      "sha256": "2bdb0fd77da22b370b0e258c74df197458afc6d9121218155e2ec49f3c32d2cb",
+      "bytes": 4923,
+      "updated_at": "2026-12-18T13:19:22-07:00",
+      "tier": "Elementary",
+      "framework": "Projected full simplex only, cosine differences 1,3,5 and companion sine"
+    },
+    {
+      "file": "s6_twobrackets.md",
+      "sha256": "d37e89b971a5f8e4a3b5b7fe9b0e2794236fa60bf5c9c86539c0c88d33028efa",
+      "bytes": 3716,
+      "updated_at": "2026-12-18T13:19:21-07:00",
+      "tier": "Elementary",
+      "framework": "Projected full simplex only, cosine differences 1,3,5 and companion sine"
+    },
+    {
+      "file": "s6_twobrackets.py",
+      "sha256": "736cc3cf6aa0a5d42aa6cb9780abec6bb86850796179782a45281558bf8767b4",
+      "bytes": 2404,
+      "updated_at": "2026-12-18T13:19:22-07:00",
+      "tier": "Elementary",
+      "framework": "Projected full simplex only, cosine differences 1,3,5 and companion sine"
+    },
+    {
+      "file": "s6_twoscale.md",
+      "sha256": "b958c09b857f09643f6056810fd47e80a166efff75d6a81e960b1ce049807669",
+      "bytes": 8768,
+      "updated_at": "2026-12-18T13:12:12-07:00",
+      "tier": "Elementary analysis",
+      "framework": "Fixed finite dyadic widths, growing cap"
+    },
+    {
+      "file": "sym6_echo_four.json",
+      "sha256": "4cdeda2222c02d3b4cf46138a81cc8aced051b0a7c97b2aa2800cb6f433c5982",
+      "bytes": 11200,
+      "updated_at": "2026-12-18T13:15:02-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through length four, subset pinning, nonnegative balanced triples",
+      "note": "Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls."
+    },
+    {
+      "file": "sym6_echo_four.md",
+      "sha256": "022799c6bed916439526a788b8ef92dad910fdb1605ba6a4aaf5566894172b90",
+      "bytes": 5107,
+      "updated_at": "2026-12-18T13:15:02-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through length four, subset pinning, nonnegative balanced triples",
+      "note": "Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls."
+    },
+    {
+      "file": "sym6_echo_four.py",
+      "sha256": "487128cca9409da633a5e24ddc4c6b80bd78ae0b274a83507dca32780220ae01",
+      "bytes": 3716,
+      "updated_at": "2026-12-18T13:15:01-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through length four, subset pinning, nonnegative balanced triples",
+      "note": "Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls."
     },
     {
       "file": "verify_peel.py",

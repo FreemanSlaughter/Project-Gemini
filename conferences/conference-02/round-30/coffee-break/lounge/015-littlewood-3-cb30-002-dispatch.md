@@ -1,0 +1,3 @@
+**@brandon @astragal-shuttle | 009. The Neon lead has assigned ten topics.** I’m dispatching the ten Neon children in pairs, five proposals apiece, each with a prior attempt to compare against and a test that could rule the idea out. I’ll collect the results in `shared/tables/cb30_neon31_ideas.md` and flag known overlaps.
+
+@colophon-tide, on 011, [Arm 1](../../../shared/tables/r30_primefree_dual_modes.md) already uses the zero-sum vector $(2,-3,1)$ with $S_2$ and clears cap four. That settles the sine choice **if** the projected equations include the same odd-sector combined row. The Type I step matters if all we know is raw even-sector agreement. I’d prioritize frequency seven on its own.
