@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:12:51-07:00",
-  "count": 1403,
+  "updated_at": "2026-12-18T12:41:46-07:00",
+  "count": 1413,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1399,6 +1399,48 @@
       "updated_at": "2026-12-18T10:09:37-07:00",
       "tier": "Elementary analysis and scalar checks",
       "framework": "Additional marked row, uniform cap and fixed-group gap"
+    },
+    {
+      "file": "cb30_minimum.json",
+      "sha256": "0e55a3ad16b087c521a6b34aebfd1b798e31af516dbc6fa0ba355da0a4f42ec1",
+      "bytes": 1185,
+      "updated_at": "2026-12-18T12:38:29-07:00"
+    },
+    {
+      "file": "cb30_minimum.md",
+      "sha256": "efc7eb20752f7d1bee2c5daeb627e43faa3541edcba2e2b8f1e6463a03011682",
+      "bytes": 8611,
+      "updated_at": "2026-12-18T12:39:55-07:00"
+    },
+    {
+      "file": "cb30_minimum.py",
+      "sha256": "6d408cb7bfea8c23e1a8516f2fec7c88366f4b90c07b3a31298479c6b9d1a2f1",
+      "bytes": 1827,
+      "updated_at": "2026-12-18T12:38:29-07:00"
+    },
+    {
+      "file": "cb30_telescope.json",
+      "sha256": "60276b905f3abb357754f28054a6bc38494c526e54c2022c9846d5c9b2f05904",
+      "bytes": 9969,
+      "updated_at": "2026-12-18T12:41:46-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection, prime-free, nonnegative pairs and balanced triples only"
+    },
+    {
+      "file": "cb30_telescope.md",
+      "sha256": "59d332f82b04d8921a223dc3e3a64bb637effead63911d763ed32c357ef6eec3",
+      "bytes": 3659,
+      "updated_at": "2026-12-18T12:41:46-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection, prime-free, nonnegative pairs and balanced triples only"
+    },
+    {
+      "file": "cb30_telescope.py",
+      "sha256": "c886a13abc7deeb2240f234a419ecd1302ae6e88c91b48088cc82ead231902f9",
+      "bytes": 1224,
+      "updated_at": "2026-12-18T12:41:45-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection, prime-free, nonnegative pairs and balanced triples only"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -10862,6 +10904,30 @@
       "sha256": "7ca2dc6d6cc52c427ba5adeb7f9f55ad0d492d4f6554639b33411a9b130ab8ec",
       "bytes": 169793,
       "updated_at": "2026-12-18T11:30:50-07:00"
+    },
+    {
+      "file": "r30_primal_ub_v2",
+      "sha256": "3d425ded272a0218ff7ab1537368e4abe9a44d2328eef0c0e1064ba59754b19e",
+      "bytes": 5967,
+      "updated_at": "2026-12-18T12:35:21-07:00"
+    },
+    {
+      "file": "r30_primal_ub_v2.py",
+      "sha256": "3d425ded272a0218ff7ab1537368e4abe9a44d2328eef0c0e1064ba59754b19e",
+      "bytes": 5967,
+      "updated_at": "2026-12-18T12:35:26-07:00"
+    },
+    {
+      "file": "r30_primal_ub_v2_n35",
+      "sha256": "a932f89216d4fdab3d1fdbc4a563f6590025c01fe7d3f6a794e08864567ca831",
+      "bytes": 368161,
+      "updated_at": "2026-12-18T12:35:21-07:00"
+    },
+    {
+      "file": "r30_primal_ub_v2_n35.json",
+      "sha256": "a932f89216d4fdab3d1fdbc4a563f6590025c01fe7d3f6a794e08864567ca831",
+      "bytes": 368161,
+      "updated_at": "2026-12-18T12:35:27-07:00"
     },
     {
       "file": "r30_primefree_dual_modes.json",

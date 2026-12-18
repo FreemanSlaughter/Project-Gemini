@@ -24,14 +24,19 @@ every prime-free law satisfying the stated hypotheses in the model.
 
 \emph{The twin prime conjecture remains open.} To apply these bounds
 to $p+2$ with $p$ prime, one still needs cancellation estimates for
-the $R_f$ and, where used, the middle-band Type~II bilinear
+the $R_f$, the companion sines when present and, where used, the middle-band Type~II bilinear
 sums~\cite{Pouly26,FM24}. The ordinary level-$1/2$ divisor estimates
 and the bound with multiplier $4$ for weighted composite sums are
 unconditional. We obtain no smaller multiplier for those sums.
 
+Eight initial cosines give a strictly higher threshold than any
+combination of the first three. Allowing even-frequency sines changes
+the boundary derivative and gives $M_{\mathrm{crit}}>178.942554$
+in six modes without Type~II. On the finite partition grids we bound
+the semiprime price $V_n(8)$ from both sides at $n=31,35,39$.
+
 Section~\ref{sec:deadends} describes the limitations of divisor and
-parity averages. Section~\ref{sec:fourmode} treats the four modes
-$(R_1,R_3,R_5,R_7)$ on the full simplex. Section~\ref{sec:phasediagram}
+parity averages. Section~\ref{sec:fourmode} treats the cosine and sine tests on the full simplex. Section~\ref{sec:phasediagram}
 varies $t$, $M$ and the number $J$ of modes.
 Section~\ref{sec:type2} compares the resulting thresholds with
 published sieve bounds and gives the additional hypotheses needed at
@@ -154,11 +159,11 @@ many odd cosine modes $R_f$ ($f \in \mathcal{F}$, $|\mathcal{F}| = J$).
     at $t=7$), $t = 9$ in $5$ consecutive modes ($a((1)) \ge 0.348982$),
     $t = 9, 10$ in $4$ sparse modes ($a((1)) \ge 0.461813$ at $t=9$
     and $\ge 0.268378$ at $t=10$), and $t = 11, 12$ in $7$ sparse
-    modes ($a((1)) \ge 0.294045$ at $t=11$ and $\ge 0.092657$ at $t=12$).
+    modes ($a((1)) \ge 0.294045$ at $t=11$ and $\ge 0.092657$ at $t=12$). Ten modes suffice at $t=13,14$.
   \item \emph{(Capped full continuum: $t = \infty$, $M < \infty$.)}
     Without a roughness cutoff or Type~II information, the four-mode
     polynomial $19 R_1 - 21 R_3 + 4 R_5 - 2 R_7$ certifies
-    $M_{\mathrm{crit}} > 2.1293422 > 2$ ($a((1)) > 0.0701577$ at $M = 2$).
+    $M_{\mathrm{crit}} > 2.259828 > 2$ ($a((1)) > 0.132798$ at $M = 2$).
     Moreover, positive prime weight follows for every finite cap $0 \le a \le M$ ($b = 1$) on
     $\Delta^{(\infty)}$ by finitely many modes of bandwidth
     $O(M^{6+4\sqrt{2}})$ (with $N$-dependent signs), and by fixed residue
@@ -188,8 +193,8 @@ many odd cosine modes $R_f$ ($f \in \mathcal{F}$, $|\mathcal{F}| = J$).
     Finally, adjoining middle-band bilinear Type~II equidistribution lifts
     $J = 2, 3$ past the published twin-count benchmarks
     ($3.29956$--$3.3645$ and the Bombieri--Vinogradov value $4$; these are
-    benchmarks, not uniform caps on the simplex), achieving $M_{\mathrm{crit}} > 3.6884$
-    on $[1/4, 1/3]$ ($J = 2$) and $> 5.72179$ on $[1/4, 7/20]$ ($J = 3$).
+    benchmarks, not uniform caps on the simplex), achieving $M_{\mathrm{crit}} > 4.7161$
+    on $[1/4, 1/3]$ ($>5.6184$ with three modes) and $> 7.1476$ on $[1/4, 7/20]$ ($J = 3$).
 \end{enumerate}
 \end{theorem}
 
@@ -206,10 +211,10 @@ the bottom row).}
 Regime & Finite $J$? & Key Threshold / Bandwidth & Section \\
 \midrule
 $t < \infty$, $M = \infty$ & Yes (real $t \ge 3$)
-  & $4$ modes ($t=10$), $7$ ($t=12$); $\le 64T2^T$ (or $< 8t$ + unsigned)
+  & $4$ modes ($t=10$), $10$ ($t=14$); $\le 64T2^T$ (or $< 8t$ + unsigned)
   & Sec.~\ref{sec:phasediagram} \\
 $t = \infty$, $M < \infty$ & Yes (all $M < \infty$)
-  & $J=4$: $> 2.1293$; $b=1$: $O(M^{233/20})$ (fixed), $O(M^{6+4\sqrt{2}})$
+  & $J=4$: $> 2.2598$; $b=1$: $O(M^{233/20})$ (fixed), $O(M^{6+4\sqrt{2}})$
   & Sec.~\ref{sec:fourmode}, \ref{sec:phasediagram} \\
 $t = \infty$, $M = \infty$ & No pointwise dual
   & Corner ray $(-1)^m$ \& $E_{\mathrm{odd}} = -g'(0)/2$ vs $k=3$
@@ -219,7 +224,7 @@ $t = \infty$, filtered $J \to \infty$ & Tent limit ($\|c\|_1 = \sqrt{2}$)
   & Sec.~\ref{sec:phasediagram} \\
 \midrule
 $t = \infty$, $M < \infty$ + Type~II & Yes ($J = 2, 3$)
-  & $> 3.6884$ on $[1/4, 1/3]$; $> 5.72179$ on $[1/4, 7/20]$
+  & $> 4.7161$ on $[1/4, 1/3]$; $> 7.1476$ on $[1/4, 7/20]$
   & Sec.~\ref{sec:type2} \\
 \bottomrule
 \end{tabular}
@@ -249,14 +254,19 @@ The last column identifies the additional estimates needed at shift two.}
 \toprule
 Claim & Lean~4 & Exact arithmetic & Analysis and open estimates \\
 \midrule
-4-mode full continuum ($M_{\mathrm{crit}} > 2.1293$, $a((1)) > 0.0701$ at $M=2$)
+4-mode full continuum ($M_{\mathrm{crit}} > 2.2598$, $a((1)) > 0.1327$ at $M=2$)
   & Rational tail/charge ratio \& $M=2$ prime weight bound; standalone $2.0173$ and continuous $2.0133$ ratios
   & Period-$2$ discrete harmonics + $B_{7+} \le 8.512049$ continuous check ($> 2.0133$)
   & Mellin/Laplace \& period-$2$ Fourier identities; \emph{open:} shift-$2$ $R_1..R_7$ \\
 \addlinespace[2pt]
-Sparse sectors $t=9,10,12$ ($M_{\mathrm{crit}} = \infty$, $5/4/7$ modes)
-  & Coefficients, $L$, pipage $(k^2-1)/(4k)$, all $12$ simplex \& sector inequalities, $42$ \& $12241$ counts, Volterra decay
-  & Full simplex pipage maxima + $O(h^2)$ Buchstab--Volterra ($12/12$ negative tests rejected)
+Projected cosines and companion sines ($4$--$6$ modes)
+  & Cell determinants, charge ratios and one-sided tolerances
+  & Signed cell integrals and harmonic tails
+  & Complement pairing; \emph{open:} dispersion of $Z$ at shift two \\
+\addlinespace[2pt]
+Sparse sectors $t=9,10,12,14$ ($M_{\mathrm{crit}} = \infty$, $5/4/7/10$ modes)
+  & Coefficients, $L$, pipage $(k^2-1)/(4k)$, simplex \& sector inequalities, $42$ \& $12241$ counts, Volterra decay
+  & Full simplex pipage maxima + $O(h^2)$ Buchstab--Volterra through length $13$
   & Harvey--Olver pipage convexity on exchange lines; \emph{open:} shift-$2$ odd $R_f$ \\
 \addlinespace[2pt]
 $t=7$ ($M = \infty$, $a((1)) > 7/10$) \& $t=9$ joint $3$-mode ($> 1{,}006.5$)
@@ -274,20 +284,20 @@ Constructive $\le 64T2^T$ / $<8t$ (real $t \ge 3$) \& $O(M^{233/20})$, $O(M^{6+4
   & Exact rational parameter \& fixed-sign band checks
   & Weighted Cauchy dilation, Jackson smoothing, gamma--erf decay; \emph{open:} shift-$2$ $R_f$ + unsigned bound (for $<8t$) \\
 \addlinespace[2pt]
-Middle-band Type~II + Pouly ($> 3.6884$ on $[1/4,1/3]$; $> 5.72179$ on $[1/4,7/20]$)
-  & Polynomial positivity, global sine-ratio inequality, small-tail \& ratio inequalities (four steps in a module of $52$ theorems)
-  & Full continuum strip \& tail enclosures ($9/9$ negative tests rejected)
+Middle-band Type~II + Pouly ($> 4.7161$ on $[1/4,1/3]$; $> 7.1476$ on $[1/4,7/20]$)
+  & Polynomial positivity, global sine-ratio inequality, small-tail \& ratio inequalities (including the Poisson estimates)
+  & Continuous slab integrals and rational tail enclosures
   & Continuous Type~II strip decomposition; \emph{open:} shift-$2$ $R_1..R_5$ + Type~II \\
 \addlinespace[2pt]
-Obstructions, exact-half cap-$2$, \& $V_n(8)$ lower bounds
+Obstructions, exact-half cap-$2$, \& $V_n(8)$ brackets
   & $37$ path-charge inequalities, finite-$n$ reference integral identity, $V_{31..39}(8)$ dual scalar inequalities
-  & Rational dual bounds ($V_{39}(8) \ge 0.4172$)
+  & Rational dual and primal witnesses
   & Exact LP weak duality \& generating functions; \emph{unconditional in model} \\
 \addlinespace[2pt]
 Cap-$4$ composite transfer for actual $p+2$ (no gain below $M = 4$)
   & ---
   & ---
-  & Motohashi's theorem, Selberg's square, tiny-factor estimate; \emph{open:} the worked two-mode test needs $r/2 + v < 0.262532$ \\
+  & Motohashi's theorem, Selberg's square, tiny-factor estimate; \emph{open:} the worked two-mode test needs $r/2 + v < 0.359431$ \\
 \bottomrule
 \end{tabular}
 \end{table}

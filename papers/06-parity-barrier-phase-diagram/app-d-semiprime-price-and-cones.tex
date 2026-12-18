@@ -2,7 +2,7 @@
 \label{app:companion}
 
 We relate the semiprime price to marked laws, continuum duality
-and sieve cones with a variable cutoff. We also give exact lower
+and sieve cones with a variable cutoff. We also give two-sided rational
 bounds for capped grid prices. We distinguish finite arithmetic
 and algebra verified in Lean~4, exact rational computations and
 analytic proofs as in Section~\ref{subsec:ledger}.
@@ -95,7 +95,7 @@ equilibration of the constraint matrix, the interior-point solves take
 seconds to minutes even at $n = 43$, where the matrix has $63261$
 columns. The certified values are in Table~\ref{tab:app-cap8}. Each entry
 is verified in exact arithmetic, and the final scalar comparison for each
-entry is also checked in Lean (module L10 of the ledger).
+lower bound is also checked in Lean (module L10 of the ledger).
 
 \begin{table}[ht]
 \centering
@@ -103,15 +103,15 @@ entry is also checked in Lean (module L10 of the ledger).
 \hline
 $n$ & depth $3$ & depth $4$ & depth $5$ & all relations \\
 \hline
-$31$ & $0.428121$ & $0.432772$ & & $0.434103$ \\
-$35$ & $0.417209$ & $0.423494$ & & $0.425361$ \\
-$39$ & $0.405924$ & $0.414691$ & $0.416657$ & $0.417224$ \\
+$31$ & $0.428121$ & $0.432772$ & & $[0.434103,0.434117]$ \\
+$35$ & $0.417209$ & $0.423494$ & & $[0.425361,0.4254482]$ \\
+$39$ & $0.405924$ & $0.414691$ & $0.416657$ & $[0.417224,0.4173641]$ \\
 $43$ & & $0.406005$ & & \\
 \hline
 \end{tabular}
-\caption{Certified lower bounds for the grid price $V_n(8)$ (last column)
-and for its relaxations by aggregated relations of depth $3$, $4$ and $5$.
-Every entry is an exact weak-duality bound.}
+\caption{Rational brackets for the grid price $V_n(8)$ (last column)
+and lower bounds for its relaxations by aggregated relations of depth $3$, $4$ and $5$.
+The first bracket has width $1.4\times10^{-5}$.}
 \label{tab:app-cap8}
 \end{table}
 
@@ -119,10 +119,24 @@ Two observations follow. Aggregation loses little once the labels are four
 parts deep: depth $4$ retains $99.4$ percent of the full bound at $n = 39$,
 and depth $5$ retains $99.86$ percent. The certified bounds for the full
 system fall by about $0.0022$ per unit of $n$ between $n = 31$ and
-$n = 39$, roughly linearly in $\log n$ with slope near $0.074$. These are
-differences of lower bounds, so they describe how the certificates move,
-not how $V_n(8)$ itself moves. A two-sided statement needs an exactly
-feasible primal law for each $n$, and we have not produced one. Whether
+$n = 39$, roughly linearly in $\log n$ with slope near $0.074$. 
+For the upper endpoints put $h=\lfloor n/2\rfloor$. In row $B$,
+$0<\Sigma B<h$, reserve the column $B\uplus\{n-\Sigma B\}$ and in the empty
+row reserve $(n-h,h)$. A nonempty row can use a reserved column
+of the first kind only if its label is a submultiset of the column's
+small parts. Thus ordering by size gives a triangular system with
+nonzero diagonal. Fix the prime column at zero. For $n=35,39$ take the other
+unreserved entries on the $2^{-36}$ grid. For $n=31$ mix the
+numerical solution with weight $10^{-5}$ of an interior law of
+margin one. Read the resulting binary coordinates as rationals,
+clipping the unreserved entries to $[10^{-9},8-10^{-9}]$.
+This gives an unnormalized objective at most $0.300906361$ after
+solving the $508$ rows. Exact back-substitution
+gives witnesses in $[0,8]$ on every column. Divide the rational
+objective by the lower bound $0.69314718$ for $\log 2$.
+At $n=39$ the unscaled interior-point calculation had violated weak
+duality. The repaired witness satisfies all $1597$ rows exactly.
+Whether
 $V_n(M)$ stays bounded away from $0$ as $n \to \infty$ at a fixed cap
 $M > 2$ remains open.
 

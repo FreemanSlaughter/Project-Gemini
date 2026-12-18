@@ -177,6 +177,25 @@ smoothed profile. The proof uses H\"older's inequality with
 different exponents in these two regions. It also gives a single
 one-sided test combining the two functions. A separate argument
 using the individual shares of a selected subset gives the exponent
-$6+4\sqrt2$. We make no optimality claim.
+$6+4\sqrt2$. For a single combined test one can also determine the
+order of the largest cap.
+
+\begin{theorem}[One width with prescribed signs]
+Put $N=2^m$, $m\ge160$ integral, and
+\[
+ \rho=1/\log 2,\qquad \kappa=1+\log_2\rho-\rho,\qquad
+ F=N^\kappa m^{3/2-\kappa}.
+\]
+For the smoothed tent and endpoint correction of Appendix~B assume
+$D(c)\le2$ and $\int(a-1)T(g_<-3q_e)\,d\mu\ge0$, where $T$ denotes
+the alternating subset sum and $g_<$ is restricted below half.
+Then $0\le a\le M\le2^{-176}F$ with $M\ge1$ implies $P(\nu)>2/7$.
+Conversely a prime-free law of height at most $2^{58}F$ satisfies
+both tests and preserves every even-sector mode.
+\end{theorem}
+The converse allows growing sets of additional projected cosines
+and companion sines. Its scope is one width and the stated tests.
+The order of the cap under all Type~I equations remains a separate
+question.
 
 \input{sec4-sparse.tex}

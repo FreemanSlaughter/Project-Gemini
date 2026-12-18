@@ -1,4 +1,4 @@
-\section{A four-mode bound on the full simplex}
+\section{Cosine and sine bounds on the full simplex}
 \label{sec:fourmode}
 
 We work on the full simplex with no Type~II hypothesis. Four odd
@@ -264,6 +264,68 @@ The integral estimates use analysis and integer interval calculations.
 Lean~4 checks the finite implications for the two discrete bounds
 (modules L10 and L11), the continuous bound (L14), and supporting
 interpolation, truncation and polynomial inequalities (L12 and L13).
-The shift-$2$ hypothesis remains open. The next section lets the
-number of frequencies grow with the density cap.
+The shift-$2$ hypothesis remains open.
 \end{remark}
+
+\subsection{How much can the first modes detect?}
+Let $M^*(J)$ be the supremum of $E_{\mathrm{odd}}/C_{\mathrm{odd}}^+$
+on the full simplex for zero-sum combinations of the first $J$ odd
+frequencies with $g(0),E_{\mathrm{odd}}>0$. Only the projected
+equations enter this definition.
+
+\begin{theorem}[Separation of the cosine bounds]
+For $J=2,3,4,5$ the respective upper bounds for $M^*(J)$ are
+$2.34908102,2.34908102,3.26154476,3.948$. On the other hand
+$M^*(4)>2.259828$, $M^*(6)>2.346337$, and
+\[
+ M^*(8)\ge\frac{17993675898}{7651391875}>2.351686>
+ \frac{47}{20}>M^*(3).
+\]
+\end{theorem}
+Indeed, a common prime-free density of height $H$ matching the
+projected integrals gives $E_{\mathrm{odd}}\le H C_{\mathrm{odd}}^+$
+for every combination. Appendix~B constructs such densities on two,
+three and four cells respectively. Thus five initial cosines still
+cannot clear four by this argument. The lower bounds use the square
+integral on the region with a share above half, retaining the restriction
+that the remaining shares sum to less than half. In particular the four-mode
+vector of~\eqref{eq:four-mode-vec} now gives
+$a((1))\ge319268351/2404163057>0.132798$ at cap two with zero error.
+
+\subsection{Companion sine modes}
+The imaginary part of the same twisted M\"obius divisor sum supplies
+a second family. Indeed put
+$F_\tau(n)=\sum_{d\mid n}\mu(d)d^{-i\tau}$ with the arithmetic
+M\"obius function. At $\tau=2\pi m/\log n$ take
+$S_{2m}=\operatorname{Im}(e^{i\pi m}F_\tau(n))$.
+On squarefree integers, with $x_S=\sum_{i\in S}x_i$,
+\[
+ S_{2m}=(-1)^{m+1}\sum_S(-1)^{|S|}\sin(2\pi m x_S)
+ =\begin{cases}(-1)^{(k-1)/2}\prod_i2\sin(\pi m x_i)&k\text{ odd},\\
+ 0&k\text{ even}.\end{cases}
+\]
+This follows by expanding the product of exponential differences.
+In particular $S_{2m}$ vanishes on primes. Put
+$W=Q_{g_P}+\sum_m\beta_{2m}S_{2m}/\pi$ for a cosine profile $g_P$.
+Pairing complementary subsets on odd lists adds
+$2\sum_m(-1)^{m+1}\beta_{2m}\sin(2\pi ms)/\pi$ to the half profile.
+Its derivative at $1/2^-$ becomes $-4\sum_m m\beta_{2m}$ in place
+of zero. Thus the corner obstruction for cosines need no longer apply.
+
+\begin{theorem}[Two sectors without Type~II]
+Assume $0\le a\le M$, level-$1/2$ Type~I on the full simplex and
+$\int(a-1)Z\,d\mu\le0$ for
+$Z=\sum c_fR_f/2-\sum_m\beta_{2m}S_{2m}/\pi$.
+For suitable coefficients the strict lower bounds are
+\[
+\begin{array}{c|rrr}
+\text{number of modes}&4&5&6\\ \hline
+ M_{\mathrm{crit}}&4.715767&25.259997&178.942554\\
+ a((1))\text{ at }M=4&0.152098&0.518292&0.930139
+\end{array}
+\]
+\end{theorem}
+Indeed $W+Z$ is the original divisor test. Hence
+$g_P(0)a((1))\ge E-MC$, where $E=\int W\,d\mu$ and
+$C=\int_{\Delta\setminus\Delta_1}W_+\,d\mu$. Appendix~B gives the
+coefficients and rational bounds for both integrals.

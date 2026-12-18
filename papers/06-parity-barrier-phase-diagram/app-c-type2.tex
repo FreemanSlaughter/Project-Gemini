@@ -184,22 +184,22 @@ $1.40\times$ to $1.58\times$ above $L^1$ as $g$ sharpens near $s = 0$,
 holding the net threshold to a plateau near $2.42$ ($2.37$ at $J = 6$,
 $2.41$ at $J = 8$, $2.42$ at $J = 12$).  Simultaneously, naive truncation
 of the unshifted tent $\min(z, 2 - z)$ drives $E_{\mathrm{odd}} =
--g'(0)/2 \to 0$.  This confirms that clearing $[3.36, 4]$ with zero Type~II
-input requires either the shifted-corner scale-matched weights of
-Section~\ref{sec:phasediagram} or direct higher-length quadrature.
+-g'(0)/2 \to 0$.  This loss concerns the indicated cosine estimates.
+The companion sine modes in Section~\ref{sec:fourmode} change
+the derivative at half and avoid this restriction.
 
 \subsubsection{Rational bounds and discrete estimates}
 Table~\ref{tab:app-type2-budgets} gives the contributions for the two
 intervals. The respective computations reject all four and all five
 negative test cases.
-Both ratios in Theorem~\ref{thm:type2-fusion}(2) are additionally checked in
+Both earlier wide-band ratios are additionally checked in
 module~L9 of Appendix~\ref{app:ledger}. Lean~4 also verifies the
 polynomial inequality used to prove monotonicity for $g_{761}$.
 
 \begin{table}[ht]
 \centering
 \scriptsize
-\caption{Rational bounds for the four cases of Theorem~\ref{thm:type2-fusion}.}
+\caption{Comparison bounds before continuous slab integration.}
 \label{tab:app-type2-budgets}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
@@ -277,3 +277,49 @@ strictly in the negative region ($Q_3/g(0) \in [-0.9068, -0.0744]$),
 enforcing $M_{\mathrm{crit}}(10) = \infty$.}
 \label{fig:app-simplex-waves}
 \end{figure}}{}
+
+\subsection{Continuous slab integration}
+For two large shares write $r=k-2$. In the period-two Poisson
+estimate at exponent $3/2$ integrate in the remaining mass $s$
+on each slab $[s_a,s_b]$ before applying the absolute bound to the
+Fourier remainder. In the variable $t=s/s_b$ the weights are
+\[
+ w_0=1-s_a/s_b,\qquad
+ w_n=\frac{(-1)^n-e^{i\pi n s_a/s_b}}{i\pi n}\quad(n\ne0).
+\]
+The transform values $2\sqrt{3/2+iq/2}$ admit rational enclosures
+by squaring. For $r=5,7,9$ use respectively $8,2,1$ slabs with
+frequency cutoffs $128,64,48$. The following entries are in units
+of $10^{-6}$. The first three numerical columns bound the corresponding
+Poisson contributions from above. The last two include the signed
+low lengths, the other free classes and the Laplace remainder.
+\[
+\begin{array}{cc|rrr|rr}
+ b&g& B_7&B_9&B_{11}& E_{\rm free}\ \text{lower}& C_{\rm free}^+\ \text{upper}\\ \hline
+1/3&g_2&12957&4791&768&1305177&276749\\
+ &g_{431}&78787&28813&4612&2606258&536208\\
+ &g_{761}&117654&43185&6914&6529887&1162227\\
+7/20&g_2&10980&4052&638&1312559&238282\\
+ &g_{431}&66798&24368&3832&2948336&423992\\
+ &g_{761}&99735&36522&5744&6891192&964124
+\end{array}
+\]
+The ratios give Theorem~\ref{thm:type2-fusion}.
+
+\paragraph{Sharp local errors.}
+Put $u(t)=a_2(t,1-t)-1$ and $c_0=1-a_1$. On balanced triples only
+singletons and the empty set contribute, so
+$a_3-1+u(x)+u(y)+u(z)=2c_0$. An open neighborhood of equal thirds
+gives the wide-band inequality. For the narrow band change signs
+if necessary so $c_0\ge0$. Put $p(t)=u(1/3-t)$, $q(t)=u(1/3+t)$
+and $P=\operatorname{ess\,sup}_{0<t<1/12}p(t)\le e$.
+Using offsets $(-s,-t,s+t)$ and then their negatives gives
+\[
+ q(s+t)\ge2c_0-r-2P,\qquad p(s+t)\le4P-2c_0+3r
+ \quad(s,t>0,\ s+t<1/12).
+\]
+Each sum has a section of positive length, so the first bound holds
+almost everywhere before substitution into the second. Taking the
+essential supremum proves the claim. For $c_0=1$ take $u=1/3$
+below one third and $u=1$ above it up to half. The triple deviations
+are $\pm1/3$. For the wider band take $u=1/2$ throughout.

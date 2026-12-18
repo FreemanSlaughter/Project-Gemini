@@ -39,7 +39,9 @@ weight in a sieve model on the normalized prime-factor simplex.
 The construction depends on a lower cutoff $1/t$ on the factor
 shares and an upper bound $M$ on the density.
 On the full simplex a worked example using $(R_1,R_3,R_5,R_7)$
-gives $M_{\mathrm{crit}}>2.1293$ without Type~II input.
+gives $M_{\mathrm{crit}}>2.259828$ without Type~II input.
+Adding two companion sine modes and changing the coefficients
+raises the bound to $178.942554$.
 Approximating the von Mangoldt weight gives a sufficient bandwidth
 of $O(M^{233/20})$ for every finite cap, with coefficient signs
 fixed by the frequency modulo eight. With neither bound,
@@ -49,16 +51,16 @@ approaches based on divisor estimates, truncations and parity
 averages fail.
 
 For each finite $t\ge3$ a pointwise certificate works without a
-density cap. Explicit examples use four modes at $t=10$ and seven
-at $t=12$. With one additional upper bound on an unsigned subset
+density cap. Explicit examples use four modes at $t=10$ and ten
+at $t=14$. With one additional upper bound on an unsigned subset
 count, an integrated estimate uses only frequencies $f<8t$.
 Under additional Type~II hypotheses, two modes give
-$M_{\mathrm{crit}}>3.6884$ on $[1/4,1/3]$ and three give
-$M_{\mathrm{crit}}>5.72179$ on $[1/4,7/20]$. We distinguish
+$M_{\mathrm{crit}}>4.7161$ on $[1/4,1/3]$ and three give
+$M_{\mathrm{crit}}>7.1476$ on $[1/4,7/20]$. We distinguish
 these model thresholds from published upper bounds for prime counts.
 We distinguish finite calculations verified in Lean~4 from exact
 rational computations and analytic proofs. For shifted primes $p+2$,
-the required estimates for $R_f$ and, where applicable, the Type~II
+the required estimates for the spectral modes and, where applicable, the Type~II
 bilinear sums remain open. We do not prove the twin prime conjecture.
 \end{dmsabstract}
 

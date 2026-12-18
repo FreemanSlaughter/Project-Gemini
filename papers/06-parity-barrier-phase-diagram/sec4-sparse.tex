@@ -3,7 +3,7 @@
 
 Theorem~\ref{thm:rough-linear} proves that every finite rough sector
 $\Delta^{(t)}$ admits an uncapped ($M = \infty$) finite-mode certificate,
-but for moderate $t \le 12$ one can certify $M_{\mathrm{crit}}(t) = \infty$
+but for moderate $t \le 14$ one can certify $M_{\mathrm{crit}}(t) = \infty$
 with fewer modes by minimizing a curvature bound.
 In numerical linear-programming searches restricted to the lowest $J$
 \emph{consecutive} odd harmonics $\mathcal{F} = \{1, 3, \dots, 2J - 1\}$,
@@ -55,7 +55,7 @@ Cauchy--Schwarz yields $\sum_{i=1}^k p_i(1 - p_i) \le m_0(k - m_0)/k \le
 
 Applying Lemma~\ref{lem:pipage} together with exact $O(h^2)$ trapezoidal
 Buchstab--Volterra quadrature for $E_{\mathrm{odd}}(t; g)$ certifies the
-following bounds for $t\le12$ without a density cap.
+following bounds for $t\le14$ without a density cap.
 
 \begin{theorem}[Uncapped bounds in rough sectors]
 \label{thm:sparse-ladder}
@@ -72,8 +72,7 @@ $\varepsilon = 0$ (remaining positive for all $\varepsilon < \varepsilon_{\max}$
 \centering
 \scriptsize
 \caption{Uncapped bounds ($M_{\mathrm{crit}}(t)=\infty$, $a\ge0$)
-through $t=12$. Each entry uses exact arithmetic with four negative
-test cases. Lean~4 verifies the finite arithmetic and algebraic steps.
+through $t=14$ by exact arithmetic. Lean~4 verifies the finite arithmetic and algebraic steps.
 For comparison, the three-mode polynomial $g_3$ also achieves a finite
 joint-overlap bound $M_{\mathrm{crit}}(9) > 1{,}006.50$ at $t = 9$.}
 \label{tab:sparse-ladder}
@@ -97,6 +96,10 @@ $t = 11, 12$
   & $7$ & $\ge 0.092657$ ($t=12$) & $\ge 18.607227$ & $3, 5, 7, 9, 11$ \\
   & \quad (automatic at $t=11$ via $\Delta_k^{(11)} \subset \Delta_k^{(12)}$)
   &     & $\ge 0.294045$ ($t=11$) & $\ge 59.049750$ & $3, 5, 7, 9$ \\
+$t=13,14$ & $(1,3,5,9,13,19,23,27,35,41)$ ($h_{10}^*$)
+ & $10$ & $\ge 0.048928$ ($t=14$) & $\ge244.676532$ & $3,5,\ldots,13$\\
+ & \quad coefficients in Appendix~C & & $\ge0.227858$ ($t=13$)
+ & $\ge1139.442459$ & $3,5,\ldots,11$\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -113,3 +116,11 @@ at $N = 120$), lifting the $t=12$ threshold from finite $4.0576$ (two
 modes) and $6.1543$ (three modes) to $M_{\mathrm{crit}}(12) =
 \infty$.  Full simplex tables of maximizers, exact $O(h^2)$ Volterra decay bounds,
 and curvature comparisons are collected in the supporting appendix.
+
+At $t=14$ the highest frequency is $41$. This super-Nyquist choice
+makes the kernel negative even at length thirteen. The same signs
+hold at $t=13$ by inclusion, but the reference integral must be
+computed anew. On the full simplex a different sparse family,
+frequencies $1\bmod4$ together with $3$, gives
+$C_3^+/E_{\mathrm{odd}}\le0.037958$ in twenty modes.
+This last estimate concerns triples alone.

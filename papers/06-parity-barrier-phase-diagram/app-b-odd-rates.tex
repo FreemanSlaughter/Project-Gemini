@@ -125,3 +125,78 @@ differentiation. With $r_*$ maximizing $\kappa$, the cost is
 First choose $K$ large and then $c_*$ small. For large $N$ the
 total error after normalization is below $1/8$. Thus
 $D(c)\le2$ gives $P(\nu)\ge 7/8-1/\sqrt2>1/8$.
+
+\subsection{The cap at a single width}
+Take $n=32m$, $K=2^{40}$ and $\delta=2^{47}m/N$ in the preceding
+construction. With $b_j$ the partial fraction coefficients put
+\[
+ B_j=\frac{b_j}{2\lambda_j}(1+Kt_j/100)^{-d},\qquad
+ q_e(v)=\psi(v)\sum_j|B_j|e^{-2\lambda_jv}.
+\]
+Take $\psi$ to be the survival function of $1/4$ plus five independent
+uniforms on $[0,1/41]$ and an independent smooth variable supported
+in $(0,1/328)$. Complement pairing gives the endpoint products
+$\prod_i(1-e^{-2\lambda_jx_i})$. The factor three in the combined
+test pays for these products with loss below $1/512$.
+
+\paragraph{Origin of the logarithm.}
+In the center estimate group the small shares by dyadic size and
+condition on the deficit of the cumulative counts from the bin index.
+For a Poisson walk of unit rate minus time, staying above $-b$ for
+$l$ steps costs $O((1+b)/\sqrt l)$, also for the reflected walk.
+Apply this at the two ends and use the largest Poisson atom in the
+middle third. The resulting factor $(1+l)^{-3/2}$ occurs in both
+squares of Cauchy--Schwarz. Summation over the two deficits uses
+ratios $\sqrt2/\rho$ and $\rho/2$, with
+$\sum_{j\ge0}(1+j)^2z^j\le2/(1-z)^3$. The resulting reference
+charge at the center is bounded by $2^{160}\delta^\kappa m^{-3/2}$.
+Multiplication by $2^{-176}F$ costs less than $2^{-10}$ since
+$\kappa<7/80$. Including truncation leaves
+$1-17/24-1/512-2/1024>2/7$.
+
+\paragraph{Plane trees.}
+Take $d$ now to be the largest odd integer with
+$2^{14}\delta 2^d\le2^{-9}$. Draw $d$ shares with law proportional
+to $dx/x$ on $[2^{14}\delta,2^{14+d}\delta]$. For the counts $n_j$
+in successive dyadic bins put $S_j=j-\sum_{i\le j}n_i$.
+Nonnegative paths correspond bijectively to plane trees with preorder
+offspring counts $n_d,\ldots,n_1,0$, since after $i$ steps there are
+$1+S_{d-i}$ pending positions. The weights $\prod1/n_j!$ give the
+series $T=z\exp T$. Thus the probability of a nonnegative
+path is $d![z^{d+1}]T/d^d=(d+1)^{d-1}/d^d\ge1/d$.
+Assign cost $2^{1-p}$ at a vertex with $p$ pending positions.
+Each later sibling halves a subtree's cost, so the series for
+total cost satisfies $L=T+2(1-e^{-T/2})L$. Writing $L=G(T)$,
+Lagrange inversion bounds its coefficient ratio to $T$ by
+$G'(1)<20$. Removing one offspring at a fixed position gives
+a forest of two trees, bounding each conditional mean count by
+$[z^{d+1}]T^2/[z^{d+1}]T<2$. Markov's inequality now gives
+probability at least $1/(2d)$ for nonnegative paths with
+$\sum_j(2^{-S_j}+n_j2^{j-d})\le64$.
+Adjoin two large shares whose difference cancels a signed sum of
+the small shares to within $[\delta/4,\delta/2]$, using signs with
+an even number of minus signs. For a competing pattern whose highest
+flipped bin is $j$, integration in one flipped share bounds its
+mean absolute contribution to the rescaled center error by
+$2^{-14-j}$. There are at most $2^{j-S_j}$ competitors at that
+level. Thus their total mean is at most $64/2^{14}$, and at least
+half the samples have competing charge at most $1/64$.
+Retaining the patterns with a single dominant contribution gives a symmetric set $B$ with
+\[
+ \delta\mu(B)\ge\frac{\delta^2 2^d(d\log2)^d}{32d\,d!}
+ >2^{-51}/F.
+\]
+Here $2e\log2=2^{2-\kappa}$. Adding at most $64/(\delta\mu(B))$
+to density one on $B$ compensates for deleting the prime.
+
+For $D$ additional frequencies indexed by distinct $n_i=f$ or $4j$
+for $S_{2j}$ take $b\ge2$ integral with $2^b\ge\max(D,\max n_i)$
+and $m\ge512b(D+1)^2$. Start with increment $2^{57}F$ on $B$.
+For $r=1,\ldots,D+1$ use one large share and $2r$ shares in
+$[\epsilon/r,2\epsilon/r]$, $\epsilon=2^{-16b(D+1)}$.
+After scaling, the response matrix differs from $((-n_i^2)^r)$
+entrywise by at most $2^{-12b(D+1)}$. The polynomial
+$z\prod_i(z+n_i^2)$ gives a positive null vector in columns
+$1,\ldots,D+1$. Adding a multiple before correcting the perturbation
+by interpolation keeps the increments positive and the total height
+below $2^{58}F$. Only odd lengths change.

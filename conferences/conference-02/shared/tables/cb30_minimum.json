@@ -1,0 +1,67 @@
+{
+  "scope": "scalar checks only, asymptotic onset",
+  "pairs": 8,
+  "balanced": 12870,
+  "cap_multiplier": {
+    "num": 994646472819573284310764496293641680200912301594695434880927953786318994025066751066112,
+    "den": 1
+  },
+  "margins": {
+    "balanced_lo": {
+      "num": 1,
+      "den": 32
+    },
+    "balanced_hi": {
+      "num": 1,
+      "den": 32
+    },
+    "unbalanced": {
+      "num": 1,
+      "den": 2
+    },
+    "competitor": {
+      "num": 1,
+      "den": 4
+    },
+    "plant": {
+      "num": 603,
+      "den": 4
+    },
+    "volume": {
+      "num": 14261582200832,
+      "den": 1
+    },
+    "density": {
+      "num": 497323236409786642155382248146820840100456150797347717440463976893159497012533375533053,
+      "den": 1
+    },
+    "center_leak": {
+      "num": 125697,
+      "den": 131072000
+    },
+    "endpoint_leak": {
+      "num": 130697,
+      "den": 131072000
+    },
+    "row_margin": {
+      "num": 11,
+      "den": 75
+    },
+    "low": {
+      "num": 12,
+      "den": 25
+    },
+    "aux": {
+      "num": 1183,
+      "den": 6400
+    },
+    "tree_tilt": {
+      "num": 571,
+      "den": 2560
+    },
+    "bulk_tilt": {
+      "num": 39,
+      "den": 512
+    }
+  }
+}

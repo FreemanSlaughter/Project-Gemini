@@ -172,3 +172,34 @@ $t = 13$ (probe) & --- & --- & $(8,\; 27,\; 282.6)$ & $237.0$ \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\paragraph{Ten modes through length thirteen.}
+In the order of Table~\ref{tab:sparse-ladder} the coefficients are
+\[
+ (1644,-710,-899,285,-269,100,-151,48,-38,-10).
+\]
+Their sum is zero, $g(0)=1768\sqrt2$ and $L_g=156693\pi^2/2$ in
+the interpolation estimate. The sorted grids at $t=14$ give
+the following upper bounds after adding the interpolation error.
+\[
+\begin{array}{c|rrrrrr}
+ k&3&5&7&9&11&13\\ \hline
+ N&476&224&168&182&210&280\\
+ \text{tuples}&11844&182702&239691&214944&41373&597\\
+ \sup Q_g\le&-0.455&-9.064&-37.470&-185.302&-641.222&-10635.729
+\end{array}
+\]
+The Volterra calculation gives $E_{\mathrm{odd}}>569.721229$ at
+$t=13$ and $>122.338266$ at $t=14$. Dividing by $1768\sqrt2$
+gives the stated floors.
+
+\paragraph{A full-simplex comparison.}
+On the increasing list $\{1,5,\ldots,73\}\cup\{3\}$ with step four
+in the progression take
+\[
+ (4001,-3453,27,-264,-92,-60,-39,-26,-21,-14,
+ -13,-8,-9,-5,-7,-4,-5,-3,-4,-1).
+\]
+The triangular enclosure with denominator $200$ and $13267$ interior
+cells gives $C_3^+\le4009390607/25000000$ against
+$E_{\mathrm{odd}}\ge211259083709/50000000$.

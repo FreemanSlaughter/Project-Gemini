@@ -346,3 +346,87 @@ The latter gives $P(\nu)>0.0701577$ at $M=2$ with nonpositive
 signed mode deviation. These divisions check the numerical consequence
 of the assumed projection. They supply no estimate for its deviation
 at a fixed arithmetic shift.
+
+\subsection{Finite cells and the two spectral families}
+Write $H_{ki}=\{x\in\Delta_k:\max x_j>1-i/32\}$ and
+$U_i=(\bigcup_{k\ge7,\ k\ {\rm odd}}\Delta_k)\setminus H_{7i}$.
+In each construction take density one at even lengths and zero on
+odd lists outside the indicated cells. For $J$ frequencies form a
+matrix with columns the integrals over these cells and rows the
+differences of the first cosine and each subsequent cosine. Solve
+against the corresponding $-g'(0)/2$. For $J=3$ take
+\[
+ (\Delta_3\setminus H_{3,13})\cup H_{5,12}\cup U_{13},
+ \qquad H_{3,13}\setminus H_{3,12}.
+\]
+The determinant in absolute value exceeds $0.16494071$ and the
+weights lie in $[2.34908027,2.34908102]$, $[1.61595662,1.61595811]$.
+For $J=4$ take $H_{3,6}$, $\Delta_3\setminus H_{3,14}$ and
+$(H_{5,16}\setminus H_{5,6})\cup U_{16}$. The absolute determinant
+exceeds $0.58606$ and the positive weights are at most
+$2.40650221,3.26154476,3.25756497$.
+
+For $J=5$ take
+\[
+ (\Delta_3\setminus H_{3,15})\cup(H_{5,16}\setminus H_{5,13})
+ \cup H_{7,12}\cup B,\quad H_{3,7}\setminus H_{3,6},\quad
+ H_{3,15}\setminus H_{3,14},\quad H_{5,13}\setminus H_{5,12}.
+\]
+For $B$ permute three boxes. Normalize the vectors $(21111,11110,31110,21100,11000)$ separately to sum
+one and use them as vertices. The barycentric partial sums through
+vertex $i\le4$ are $\prod_{j=i}^4t_j$. In units of eighths take
+opposite corners $(2005,8488)$ and $(6406,8888)$, then replace
+$11110$ by $41111$ and take $(0004,8888)$. The Jacobian in barycentric
+coordinates is $t_2t_3^2t_4^3$. Integrating the signed kernel before
+rounding entries outwards to $10^{-8}$ gives absolute determinant
+between $0.00612$ and $0.00614$. Cramer's rule bounds the four positive
+weights by $3.94771069,1.39010717,1.24303780,1.82751620$.
+These laws impose no further divisor equations.
+
+\paragraph{The half interval.}
+For $k=7,9$ put $y=\sum_{i<k}x_i$ on the region $x_k>1/2$.
+In the squared factor of Cauchy--Schwarz periodize the nonnegative
+slice integral of $e^{-\sigma y}Q_g^2\prod_{i<k}x_i^{-2}$ with period
+two, extending by zero to negative $y$. The added translates give an
+upper bound. Integrating a nonconstant harmonic over $[0,1/2]$
+introduces $(e^{i\pi n/2}-1)/(i\pi n)$. The cutoffs $100,140,180$
+with respective pairs of exponents $(4,6),(4,6),(2,4)$ give the
+following rounded bounds after adding the balanced regions and tails.
+\[
+\begin{array}{c|r|r}
+ c& C_{\mathrm{odd}}^+\ \text{upper}& E_{\mathrm{odd}}/C_{\mathrm{odd}}^+\ \text{lower}\\ \hline
+(19,-21,4,-2)&12.287667425&5553603672/2457533485\\
+(51,-59,19,-13,4,-2)&27.456322405&12884360520/5491264481\\
+(62,-56,-4,2,-2,-3,2,-1)&38.256959375&17993675898/7651391875
+\end{array}
+\]
+\paragraph{Sine corrections.}
+Here $\sum c_f=\sum f^2c_f=0$, so the cosine profile vanishes
+through order three at half and its harmonic coefficients are
+$O(|n|^{-5})$. Including the sine terms before taking positive
+parts gives the following integer enclosures, in increasing order
+of frequency within each family.
+\[
+\begin{array}{c|c|r|r}
+ c&(\beta_{2m})&10^8 E\ \text{lower}&10^8 C\ \text{upper}\\ \hline
+(2,-3,1)&(383/200)&283432440&60103144\\
+(300,-402,70,32)&(1332/5)&28913334355&1144629337\\
+(600,-903,305,-2)&(5169/10,-43)&80460452951&449644038
+\end{array}
+\]
+To see the role of cancellation, the reference integral is
+$-g_P'(0)/2+2\sum_m(-1)^m m\beta_{2m}$. Write $B$ and $S$ for the
+absolute and signed integrals at odd lengths at least seven. Use
+$C=C_3^++C_5^++(B+S)/2$. The separate upper bounds in the same
+units are
+\[
+\begin{array}{r|rrrr}
+ &C_3^+&C_5^+&B&S\\ \hline
+4&20315469&37130740&14437131&-9123261\\
+5&35779621&213589300&2319428129&-528907297\\
+6&1576603&48719591&929074956&-130379268
+\end{array}
+\]
+The signed remainder is obtained by subtracting the prime, triple
+and quintuple integrals from $E$. For instance the last prime bound follows by dividing
+$78661876799$ by the upper bound $84569971030$ for $10^8g_P(0)$.

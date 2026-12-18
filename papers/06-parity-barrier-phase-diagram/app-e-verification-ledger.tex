@@ -2,7 +2,7 @@
 \label{app:ledger}
 
 This appendix lists the Lean~4 modules that back the finite arithmetic and
-algebra quoted in the paper.  Each module was re-checked in a single session
+algebra quoted in the paper.  Each of the original modules was re-checked in a single session
 with Lean~4 and Mathlib, using a checker with an 8~GiB memory cap and a
 240-second limit.  Every module compiled with return code zero and contains no
 \texttt{sorry}.  The counts below are counts of top-level \texttt{theorem}
@@ -170,8 +170,7 @@ $2.0133$ continuous
 \medskip
 The weak-duality values $V_n(8)$ for $n=31$ to $43$ are checked in L10 as
 scalar inequalities only.  Each inequality takes the dual value from the verified
-certificate as a hypothesis.  The tables of these values compare lower bounds,
-so differences between them do not describe the decay of the true value.
+certificate as a hypothesis.  The upper endpoints in Appendix~D use separate primal witnesses.
 
 \subsection*{Modules behind the rough-sector and tent claims}
 Four more modules, again listed separately from L1 to L14, back the rough-sector
@@ -373,3 +372,28 @@ corresponding JSON file. The entries give SHA-256 prefixes.
  \texttt{94ce9551}&\texttt{2b01bfac}
 \end{array}
 \]
+
+\subsection*{Additional finite calculations}
+The eight files below belong to \texttt{Conf2Round30}. Their $85$
+theorems include the scalar comparisons for the sine and Poisson
+bounds, the sparse simplex estimates, the projected converses,
+the pinning inequalities, packing recovery and primal repair.
+The integrations and enumeration of primal rows are separate
+from these formal implications.
+\begin{center}
+\scriptsize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+File & Count & SHA-256\\
+\midrule
+\texttt{Island1.lean} & 18 & \texttt{c7de1ab64977ff1d9dc04b3b817535d4af4e481ec67ac7a81298cb2adb7aa3d2}\\
+\texttt{Island2.lean} & 20 & \texttt{22aef7b50e8e9a45f4fab41fb123ecdb387fdd6a8cb0a4b64d4456db5349a6e8}\\
+\texttt{Island3.lean} & 17 & \texttt{a27b75cb62dcc6d1c1bc93d6eefdbb514aab2c3cd780c173510691d382fe382c}\\
+\texttt{PinCost.lean} & 8 & \texttt{822cc30029644158188d8f6ce9192ca1d879458a05cc65915c1572a94019d89a}\\
+\texttt{Recovery.lean} & 10 & \texttt{d1a31022ef8d441a1073773125d9848e9f1cf33c0f372a3de177433658d0294b}\\
+\texttt{TwoCells.lean} & 1 & \texttt{06fc47f255a118a9562f559b0ad4fd386144642949696cff822d07e1cbbde636}\\
+\texttt{ThreeCells.lean} & 6 & \texttt{613586986135a1ba1a3fd397d108aedd86dc418c07ec88760dc8ff52b39cb4be}\\
+\texttt{VariableRepair.lean} & 5 & \texttt{262c630b46d4fb258f0982bfd20d1c9c7c440aa1f9c1697eb11e92836400621d}\\
+\bottomrule
+\end{tabular}
+\end{center}
