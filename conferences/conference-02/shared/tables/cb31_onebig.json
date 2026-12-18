@@ -1,0 +1,22 @@
+{
+  "tier": "Rational box sums and elementary analysis",
+  "framework": "Full half-level sublist marks with finite deviation, pinning [1/4,1/3]",
+  "mesh": 1200,
+  "cells": 315214,
+  "one_big": {
+    "num": 60132856504951,
+    "den": 1000000000000000
+  },
+  "old_tail": {
+    "num": 1474127715947,
+    "den": 100000000000000
+  },
+  "floor_four": {
+    "num": 1191,
+    "den": 5000000
+  },
+  "floor_all": {
+    "num": 67,
+    "den": 50000
+  }
+}

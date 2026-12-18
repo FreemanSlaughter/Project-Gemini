@@ -173,4 +173,34 @@ theorem r31_ladder_gates :
     (9087129 / 10000000 : ℚ) < 91127 / 100000 ∧ (19219314 / 10000000 : ℚ) < 192953 / 100000 := by
   norm_num
 
+/-- The `r31_triples` rows: at `M = 4` the row `4.24264069 p + 6.35 T >= 7.77504514 - 4 * 0.316900541`
+gives `p > 0.0371` at `T = 1` and `p > 0` for `T <= 1.0247`, while `T = 1.025` leaves no positive `p`. -/
+theorem r31_triples_M4 (p T : ℝ)
+    (h : 4.24264069 * p + 6.35 * T ≥ 7.77504514 - 4 * 0.316900541) :
+    (T = 1 → (0.0371 : ℝ) < p) ∧ (T ≤ 1.0247 → 0 < p) := by
+  constructor
+  · intro hT; subst hT; norm_num at h ⊢; linarith
+  · intro hT; norm_num at h hT ⊢; linarith
+
+/-- The `r31_triples` rows at `M = 3.262`: `t = 6.05`, `C = 0.404166261`; `p > 0.0958` at `T = 1`,
+and `p > 0` for `T <= 1.0672`. -/
+theorem r31_triples_M3262 (p T : ℝ)
+    (h : 4.24264069 * p + 6.05 * T ≥ 7.77504514 - 3.262 * 0.404166261) :
+    (T = 1 → (0.0958 : ℝ) < p) ∧ (T ≤ 1.0672 → 0 < p) := by
+  constructor
+  · intro hT; subst hT; norm_num at h ⊢; linarith
+  · intro hT; norm_num at h hT ⊢; linarith
+
+/-- Red control: at `M = 4` the triple bound `T = 1.025` makes the left side of the row too small to
+force `p > 0`: with `p = 0` the row fails. -/
+theorem r31_triples_red : ¬ ((4.24264069 : ℝ) * 0 + 6.35 * 1.025 ≤ 7.77504514 - 4 * 0.316900541) := by
+  norm_num
+
+/-- The `r31_quarter` balanced-triple bound: at `U = 2`, `T = 1`, the inequality
+`p + U + (4/3) T >= 4 - 4 (0.0947 + 0.0217326)` forces `p > 0.200936`. -/
+theorem r31_quarter_p (p : ℝ) (h : p + 2 + 4 / 3 * 1 ≥ 4 - 4 * (0.0947 + 0.0217326)) :
+    (0.200936 : ℝ) < p := by
+  norm_num at h ⊢
+  linarith
+
 end Conf2Round31.Island2

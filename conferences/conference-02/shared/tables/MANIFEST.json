@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:15:30-07:00",
-  "count": 1599,
+  "updated_at": "2026-12-18T14:47:41-07:00",
+  "count": 1626,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1457,6 +1457,208 @@
       "updated_at": "2026-12-18T12:41:45-07:00",
       "tier": "Elementary",
       "framework": "Common half projection, prime-free, nonnegative pairs and balanced triples only"
+    },
+    {
+      "file": "cb31_chorus_edge.json",
+      "sha256": "c41353ba72158e65d1621053fc2904751dac0f79cc7df92387c63e5aaab4eb7c",
+      "bytes": 1076,
+      "updated_at": "2026-12-18T14:46:17-07:00",
+      "tier": "Elementary integration and rational endpoints",
+      "framework": "Echo layers assumptions, cap four and first combined projection"
+    },
+    {
+      "file": "cb31_chorus_edge.py",
+      "sha256": "163d4389b4bd48ef1a02fdc1d653b35389238f8a4ea943cc28cbb865d9302f79",
+      "bytes": 1115,
+      "updated_at": "2026-12-18T14:46:17-07:00",
+      "tier": "Elementary integration and rational endpoints",
+      "framework": "Echo layers assumptions, cap four and first combined projection"
+    },
+    {
+      "file": "cb31_chorus_mask.json",
+      "sha256": "83ec7fae7f9ffbe97d4dba92bc4e569040d0a36677f2580987a4ad12a45e8a72",
+      "bytes": 3292,
+      "updated_at": "2026-12-18T14:43:45-07:00",
+      "tier": "Elementary integration and rational endpoints",
+      "framework": "Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities"
+    },
+    {
+      "file": "cb31_chorus_mask.md",
+      "sha256": "7aa946133bc3fa4dee14faaed80007b74dee5d036befc8012504d57f0273fb35",
+      "bytes": 2001,
+      "updated_at": "2026-12-18T14:43:46-07:00",
+      "tier": "Elementary integration and rational endpoints",
+      "framework": "Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities"
+    },
+    {
+      "file": "cb31_chorus_mask.py",
+      "sha256": "44e00620b26c2bf771a80a0e7b7ca18cf643e1352c1aafa0e65d037a7de9991a",
+      "bytes": 2018,
+      "updated_at": "2026-12-18T14:43:45-07:00",
+      "tier": "Elementary integration and rational endpoints",
+      "framework": "Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities"
+    },
+    {
+      "file": "cb31_chorus_star.json",
+      "sha256": "51886f737e6c190b05d8b7665c287be061727496ca190f0563c1e24d415c6662",
+      "bytes": 2313,
+      "updated_at": "2026-12-18T14:36:39-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Quadratic identity and tail, cap four, common four-share star comparison"
+    },
+    {
+      "file": "cb31_chorus_star.md",
+      "sha256": "ef42d773ed68f074e8145597ebc2d8d339a750373c6679ce5d72f5c275fc5fad",
+      "bytes": 4003,
+      "updated_at": "2026-12-18T14:36:39-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Quadratic identity and tail, cap four, common four-share star comparison"
+    },
+    {
+      "file": "cb31_chorus_star.py",
+      "sha256": "566a54d7b630bb21bb50530e719eaa3d934cd980ecd034afd7330901b73372c4",
+      "bytes": 1992,
+      "updated_at": "2026-12-18T14:36:39-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Quadratic identity and tail, cap four, common four-share star comparison"
+    },
+    {
+      "file": "cb31_echo_layers.json",
+      "sha256": "57fde5f2ef99e4aa31dbccde0d35e378e6f48d385d1292cd6d077e0f3f673043",
+      "bytes": 1935,
+      "updated_at": "2026-12-18T14:45:04-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex cap four, quadratic identity and combined projection of CB31 009",
+      "note": "Averaged triangle saving with two negative controls."
+    },
+    {
+      "file": "cb31_echo_layers.md",
+      "sha256": "b9edeb0b6c0c9d5a7f3c92e94f5409472662ef1a4368c7bdd3dae95029141c4a",
+      "bytes": 2664,
+      "updated_at": "2026-12-18T14:45:04-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex cap four, quadratic identity and combined projection of CB31 009",
+      "note": "Averaged triangle saving with two negative controls."
+    },
+    {
+      "file": "cb31_echo_layers.py",
+      "sha256": "6df6c5dc8dedd183c1d40a421f8b8dbf3f3cc8c853a4ac1e647756b7d7a430bf",
+      "bytes": 1513,
+      "updated_at": "2026-12-18T14:45:04-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex cap four, quadratic identity and combined projection of CB31 009",
+      "note": "Averaged triangle saving with two negative controls."
+    },
+    {
+      "file": "cb31_echo_rates.json",
+      "sha256": "a79838e727bcbc49b2e1e20d80fed64e43f76c962e843b1ff9c2d0d0f3773de0",
+      "bytes": 5609,
+      "updated_at": "2026-12-18T14:36:52-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, cap four, quadratic identity and one extra real projection",
+      "note": "Combined even and odd comparison at two real rates. Three rational checks and two failing controls."
+    },
+    {
+      "file": "cb31_echo_rates.md",
+      "sha256": "15dc79d608b834061a2b1b6733e42611b2c8c3dcd16eb6809589a835e49dcb05",
+      "bytes": 3323,
+      "updated_at": "2026-12-18T14:36:52-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, cap four, quadratic identity and one extra real projection",
+      "note": "Combined even and odd comparison at two real rates. Three rational checks and two failing controls."
+    },
+    {
+      "file": "cb31_echo_rates.py",
+      "sha256": "7b83ed65343549c14fe9d6c34b84a4fa7c81b0ea6440dc0f00aaa2800a301e80",
+      "bytes": 2195,
+      "updated_at": "2026-12-18T14:36:51-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, cap four, quadratic identity and one extra real projection",
+      "note": "Combined even and odd comparison at two real rates. Three rational checks and two failing controls."
+    },
+    {
+      "file": "cb31_echo_reflect.json",
+      "sha256": "7b0ae5bb62536157368a62b327f2afe4418a70ecdea4b4c276e13c10044bfbfc",
+      "bytes": 4922,
+      "updated_at": "2026-12-18T14:40:49-07:00",
+      "tier": "Elementary",
+      "framework": "Cap-four quadratic simplex identity and star inequality, optional balanced-triple identity",
+      "note": "Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls."
+    },
+    {
+      "file": "cb31_echo_reflect.md",
+      "sha256": "55db7ee1ee01f9c112fe880a6b382e5751a35e47f1ab130b98c75a70206125c2",
+      "bytes": 4204,
+      "updated_at": "2026-12-18T14:40:49-07:00",
+      "tier": "Elementary",
+      "framework": "Cap-four quadratic simplex identity and star inequality, optional balanced-triple identity",
+      "note": "Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls."
+    },
+    {
+      "file": "cb31_echo_reflect.py",
+      "sha256": "a99a8806f24b571e6f00ed139b863522fd8915eaf5427422debe222ed55d4b26",
+      "bytes": 2343,
+      "updated_at": "2026-12-18T14:40:48-07:00",
+      "tier": "Elementary",
+      "framework": "Cap-four quadratic simplex identity and star inequality, optional balanced-triple identity",
+      "note": "Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls."
+    },
+    {
+      "file": "cb31_four.json",
+      "sha256": "7b63d83922cd12c244dcd82bd78ec467f7d04530bcdec01ed05cb62b135a0cea",
+      "bytes": 1329,
+      "updated_at": "2026-12-18T14:42:42-07:00",
+      "tier": "Elementary integration + rational comparisons",
+      "framework": "r31_halftriangle full half-level marks, [1/4,1/3] subset pinning",
+      "rational_count": 18
+    },
+    {
+      "file": "cb31_four.md",
+      "sha256": "ae6c0fad1db5dd8ba4a6f1ebda822a581bded459a3844490fffbc9882c5b2c54",
+      "bytes": 3193,
+      "updated_at": "2026-12-18T14:42:42-07:00"
+    },
+    {
+      "file": "cb31_four.py",
+      "sha256": "55e143d6c3f971455afb5ed858bc9bd82cbb193578be1c9e5c603ed9a9b9c897",
+      "bytes": 1913,
+      "updated_at": "2026-12-18T14:42:42-07:00"
+    },
+    {
+      "file": "cb31_onebig.json",
+      "sha256": "f87308f411c0103882fe962946b08bd1308e8db185e4d94294a151fe39854b26",
+      "bytes": 444,
+      "updated_at": "2026-12-18T14:45:15-07:00",
+      "tier": "Rational box sums and elementary analysis",
+      "framework": "Full half-level sublist marks with finite deviation, pinning [1/4,1/3]"
+    },
+    {
+      "file": "cb31_onebig.md",
+      "sha256": "a5b598f342cea42261b1a3fab49a153bdb41fa458b36108f44690e75eef6996b",
+      "bytes": 2618,
+      "updated_at": "2026-12-18T14:45:14-07:00"
+    },
+    {
+      "file": "cb31_onebig.py",
+      "sha256": "5a3e604d99c618e9f99ad8f4adfc12418966fe6cf93bbdf4c234cfdfd8513236",
+      "bytes": 1763,
+      "updated_at": "2026-12-18T14:45:14-07:00"
+    },
+    {
+      "file": "cb31_shrink.json",
+      "sha256": "f0e0d03c30c7b33018d910c1f179fddf5177adabd394899c5921a32db442d42b",
+      "bytes": 1175,
+      "updated_at": "2026-12-18T14:47:41-07:00",
+      "tier": "Elementary integration and exact fractions",
+      "framework": "CB31 024 and 029, cap four, quadratic and first combined projection"
+    },
+    {
+      "file": "cb31_shrink.py",
+      "sha256": "2087a8a69c6d23e7c4e411c39edd5e66e8f1456e8bfa6c5df10a7ce0aa77e39f",
+      "bytes": 1507,
+      "updated_at": "2026-12-18T14:47:41-07:00",
+      "tier": "Elementary integration and exact fractions",
+      "framework": "CB31 024 and 029, cap four, quadratic and first combined projection"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -12080,6 +12282,12 @@
       "updated_at": "2026-12-18T14:04:06-07:00"
     },
     {
+      "file": "r31_mcrit_hi_n39_M74.json",
+      "sha256": "af62c7db954cf286ec8e3a7fcbc24205dd78890b5e5e9e11d573b2ba1cdcf6e0",
+      "bytes": 752471,
+      "updated_at": "2026-12-18T14:36:04-07:00"
+    },
+    {
       "file": "r31_mcrit_lo_n31_M57.json",
       "sha256": "7645270150f5e7931d9cd2d1fd5d28193e01f270463d2abe58f987c0b3f5ec13",
       "bytes": 26793,
@@ -12096,6 +12304,12 @@
       "sha256": "3824e4e35da1e40e70d019ae5f9d2971babaf399891dd8a1e1bc2f1233401dea",
       "bytes": 89430,
       "updated_at": "2026-12-18T13:59:54-07:00"
+    },
+    {
+      "file": "r31_mcrit_lo_n39_M73.json",
+      "sha256": "362372b1ab5d79aa31ed6cbe15e21d2ab701fc01a818116d0a259e1e4e5e7639",
+      "bytes": 89435,
+      "updated_at": "2026-12-18T14:39:04-07:00"
     },
     {
       "file": "r31_mellin_c2_continuum_cert.json",

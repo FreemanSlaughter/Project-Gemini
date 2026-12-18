@@ -362,4 +362,22 @@ theorem refine_320 :
     (252887752765 : ℚ) / 1000000000016 - 4959006 / 19609729 < 277 / 100000000 := by
   norm_num
 
+/-- n = 39, cap 74: `c.x = 5.8e-8` (printed) is at most `6e-8`, so `V ≤ 1e-7`. -/
+theorem mcrit_upper_n39 (L : ℝ) (hL : L ≤ 60 / 10 ^ 9) : L / Real.log 2 ≤ (1 : ℝ) / 10 ^ 7 := by
+  have hlog : (6931471 : ℝ) / 10000000 < Real.log 2 := by
+    have := Real.log_two_gt_d9; linarith
+  have hpos : 0 < Real.log 2 := by linarith
+  rw [div_le_iff₀ hpos]; nlinarith
+
+/-- n = 39, cap 73: `L = 0.000009538` (printed, minus 1e-9) gives `V ≥ 1.3e-5`. -/
+theorem mcrit_n39_m73 (L : ℝ) (hL : (9537 : ℝ) / 10 ^ 9 ≤ L) :
+    (13 : ℝ) / 1000000 ≤ L / Real.log 2 :=
+  mcrit_gate L _ _ hL (by norm_num) (by norm_num)
+
+/-- The three zero-price brackets are `(2n-5, 2n-4]`; the left and right ends as integers. -/
+theorem mcrit_two_n_law :
+    (2 * 31 - 5 : ℕ) = 57 ∧ (2 * 31 - 4 : ℕ) = 58 ∧ (2 * 35 - 5 : ℕ) = 65 ∧
+      (2 * 35 - 4 : ℕ) = 66 ∧ (2 * 39 - 5 : ℕ) = 73 ∧ (2 * 39 - 4 : ℕ) = 74 := by
+  decide
+
 end Conf2Round31Island1

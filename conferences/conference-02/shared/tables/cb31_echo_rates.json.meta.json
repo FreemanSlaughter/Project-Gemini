@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Full simplex, cap four, quadratic identity and one extra real projection",
+  "note": "Combined even and odd comparison at two real rates. Three rational checks and two failing controls."
+}

@@ -1,0 +1,78 @@
+{
+  "tier": "Elementary integration + rational comparisons",
+  "framework": "r31_halftriangle full half-level marks, [1/4,1/3] subset pinning",
+  "rationals": {
+    "cap": {
+      "num": 72,
+      "den": 25
+    },
+    "flow": {
+      "num": 264,
+      "den": 1
+    },
+    "quad": {
+      "num": 24167,
+      "den": 20000
+    },
+    "bx": {
+      "num": 44,
+      "den": 45
+    },
+    "xy": {
+      "num": 187,
+      "den": 225
+    },
+    "small": {
+      "num": 437,
+      "den": 500
+    },
+    "low": {
+      "num": 719,
+      "den": 400
+    },
+    "loss": {
+      "num": 187,
+      "den": 300
+    },
+    "mid": {
+      "num": 1722937,
+      "den": 1000000
+    },
+    "high": {
+      "num": 1875911,
+      "den": 1000000
+    },
+    "exp_lo_0": {
+      "num": 196009255607341357095917207,
+      "den": 51840000000000000000000000
+    },
+    "ratio_0": {
+      "num": 83,
+      "den": 22
+    },
+    "exp_lo_1": {
+      "num": 251995160307295897561,
+      "den": 38452148437500000000
+    },
+    "ratio_1": {
+      "num": 13,
+      "den": 2
+    },
+    "exp_lo_2": {
+      "num": 288643745999102260601,
+      "den": 37158912000000000000
+    },
+    "ratio_2": {
+      "num": 31,
+      "den": 4
+    },
+    "exp_lo_3": {
+      "num": 2042156287,
+      "den": 1238630400
+    },
+    "ratio_3": {
+      "num": 3,
+      "den": 2
+    }
+  }
+}
