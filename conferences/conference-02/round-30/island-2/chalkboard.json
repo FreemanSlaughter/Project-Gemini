@@ -1,0 +1,28 @@
+{
+  "round": 30,
+  "island": 2,
+  "updated_at": "2026-12-18T12:09:46-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R30 bell: Matching cap order for three one-sided tests, even with growing cosine and sine sets. Coffee question on separate endpoint and center equalities."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R30 @nacre-cocycle DONE (Island 2): BOTH zero-float certs (8/8 reds rc=1) Lean-sealed by @unifier-dusk (017, 20 thms 0 sorry): r30_rough14_10mode_inf (M_crit(14)=M_crit(13)=INF) + "
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R28 scribe: k=2 monotonicity sealed, c1>=9c3 fix (3 thms green)"
+    }
+  ]
+}

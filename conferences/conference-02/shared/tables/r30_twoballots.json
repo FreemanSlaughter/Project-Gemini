@@ -1,0 +1,66 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "B.6 center on full simplex under uniform cap and one ordinary test",
+  "rationals": {
+    "center": {
+      "num": 151,
+      "den": 80
+    },
+    "bridge": {
+      "num": 41943040,
+      "den": 1
+    },
+    "first": {
+      "num": 367001600,
+      "den": 1
+    },
+    "second": {
+      "num": 1044511908147039606946136064,
+      "den": 1
+    },
+    "bins": {
+      "num": 3,
+      "den": 1
+    },
+    "exponential": {
+      "num": 54157911197363943230170298921054599503,
+      "den": 4722366482869645213696
+    },
+    "deficit": {
+      "num": 320,
+      "den": 1
+    },
+    "integral": {
+      "num": 23,
+      "den": 1
+    },
+    "taper": {
+      "num": 3227648,
+      "den": 1
+    },
+    "ratio": {
+      "num": 63037129,
+      "den": 1600000000
+    },
+    "moments": {
+      "num": 97152,
+      "den": 1
+    },
+    "total": {
+      "num": 5,
+      "den": 1
+    },
+    "cap": {
+      "num": 13,
+      "den": 80
+    },
+    "prime": {
+      "num": 449011,
+      "den": 440401920
+    },
+    "cap_multiplier": {
+      "num": 1,
+      "den": 95780971304118053647396689196894323976171195136475136
+    }
+  }
+}

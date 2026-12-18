@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:08:33-07:00",
-  "count": 1256,
+  "updated_at": "2026-12-18T12:12:51-07:00",
+  "count": 1403,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -9986,6 +9986,1210 @@
       "tier": "Elementary",
       "framework": "Four cosine modes on factor-share triples",
       "note": "Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted decimals are numerical."
+    },
+    {
+      "file": "r30_allowance.json",
+      "sha256": "96504b44c43bfe56525b581cca1558c1d127149ca0f00fa88b0ddbfc34268899",
+      "bytes": 1178,
+      "updated_at": "2026-12-18T11:43:02-07:00",
+      "tier": "Elementary",
+      "framework": "Conditional odd-mode band budgets, no Type II"
+    },
+    {
+      "file": "r30_allowance.py",
+      "sha256": "dc0e7630f7d8f754728ef9c2ed64f28d388fbadef6d5706b981c009acf37b817",
+      "bytes": 1375,
+      "updated_at": "2026-12-18T11:43:02-07:00",
+      "tier": "Elementary",
+      "framework": "Conditional odd-mode band budgets, no Type II"
+    },
+    {
+      "file": "r30_centerwidth.json",
+      "sha256": "bf3127df21a8b9402947269eb5c783c697f38eff975656c763dc96c3692a284b",
+      "bytes": 2080,
+      "updated_at": "2026-12-18T11:43:50-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Uniform cap, D <= 2, one corrected ordinary or marked inequality",
+      "rational_count": 21
+    },
+    {
+      "file": "r30_centerwidth.md",
+      "sha256": "befa211d4d9a29cc3a111a47e450498ed4b3fe267d8f5b18a87f1be0b148a8db",
+      "bytes": 7650,
+      "updated_at": "2026-12-18T11:43:28-07:00"
+    },
+    {
+      "file": "r30_centerwidth.py",
+      "sha256": "6010fc664a20468569a53cb79f75fa3fae600f3c0ecda793e6b00ce2282d1c72",
+      "bytes": 2245,
+      "updated_at": "2026-12-18T11:43:50-07:00"
+    },
+    {
+      "file": "r30_chorus_clip_dual.json",
+      "sha256": "7190f8970604b733c88fb18d3038d28f5469d83d417295bc6ce3c6849a68eee1",
+      "bytes": 5829907,
+      "updated_at": "2026-12-18T11:52:41-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_cross.json",
+      "sha256": "59ba8079eb66872ae56c8810d5cfdd06426e612a91a1239d4f8fdd1fc768f7b5",
+      "bytes": 885,
+      "updated_at": "2026-12-18T12:01:48-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md."
+    },
+    {
+      "file": "r30_chorus_cross.md",
+      "sha256": "5e7d575b24ba3b607d904177c4ceee621529f2cc25da6106c46e10ba92305025",
+      "bytes": 3218,
+      "updated_at": "2026-12-18T12:03:09-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Crossings, .1863 signed and .1929 clipped."
+    },
+    {
+      "file": "r30_chorus_cross.py",
+      "sha256": "4f74a2fa8790705be232fe6e9b6fd1f75ecf6667cc841589bfe412d5c942e301",
+      "bytes": 7330,
+      "updated_at": "2026-12-18T12:01:48-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md."
+    },
+    {
+      "file": "r30_chorus_cross_dual.json",
+      "sha256": "56d5e8f850aa5fde637e94cc5a28194bb4ab6ebf4dda197d60468c72e71f42a2",
+      "bytes": 10001633,
+      "updated_at": "2026-12-18T12:01:48-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md."
+    },
+    {
+      "file": "r30_chorus_eight.json",
+      "sha256": "5d11d67a8fc7e94ae2182b35f0ebd585c77183a4f64af740de46e98887345f90",
+      "bytes": 1049,
+      "updated_at": "2026-12-18T11:52:41-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_eight.py",
+      "sha256": "b0cac0f0dd508194b2bcfd5efe2d1458d39abeda148aa259adefe18f5f69a63b",
+      "bytes": 2414,
+      "updated_at": "2026-12-18T11:52:41-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_eight_dual.json",
+      "sha256": "40355ad8f7e5c76758a7b43d3d02a8226bf2d29cbc13750db641981fa5a1256f",
+      "bytes": 4663,
+      "updated_at": "2026-12-18T11:52:40-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_fiber.json",
+      "sha256": "0566abeea984ca0730009b19dfbf881d44d8af1ac5b5d9321601aa97df53cf59",
+      "bytes": 29665,
+      "updated_at": "2026-12-18T11:36:43-07:00",
+      "tier": "Elementary, R26/R28 prices",
+      "framework": "Nonnegative half projection with cap on negative free sixes",
+      "note": "C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights."
+    },
+    {
+      "file": "r30_chorus_fiber.md",
+      "sha256": "72e5beedc4b115d9b722a18aa9c0b5908bedaac1da9e4b3620342117cca6446a",
+      "bytes": 4300,
+      "updated_at": "2026-12-18T11:36:43-07:00",
+      "tier": "Elementary, R26/R28 prices",
+      "framework": "Nonnegative half projection with cap on negative free sixes",
+      "note": "C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights."
+    },
+    {
+      "file": "r30_chorus_fiber.py",
+      "sha256": "ebe83a54c8e557713e1c63c8895ffb4718ba3756da36ec601f690d2b1cad7856",
+      "bytes": 2940,
+      "updated_at": "2026-12-18T11:36:42-07:00",
+      "tier": "Elementary, R26/R28 prices",
+      "framework": "Nonnegative half projection with cap on negative free sixes",
+      "note": "C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights."
+    },
+    {
+      "file": "r30_chorus_flux.json",
+      "sha256": "f1d5edf05bd66fd7b09bd8d74134810354c7b9c32f1bf763eb2b828980b3254a",
+      "bytes": 860,
+      "updated_at": "2026-12-18T11:57:36-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md."
+    },
+    {
+      "file": "r30_chorus_flux.md",
+      "sha256": "2c3dcee598df3b8bcc8935f59a0c410996426ee162360e50f9afa281af7289a4",
+      "bytes": 4963,
+      "updated_at": "2026-12-18T11:58:32-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "C126 zero-integral derivative .187 signed .1932 clipped."
+    },
+    {
+      "file": "r30_chorus_flux.py",
+      "sha256": "785ac9a4d320e551bb1780444e6223b6fa2e8239336c9ca4607b325ff92f8564",
+      "bytes": 6976,
+      "updated_at": "2026-12-18T11:57:36-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md."
+    },
+    {
+      "file": "r30_chorus_flux_dual.json",
+      "sha256": "c393c33c197ae9076a6cf0e4f1e69ab951214513c4988c20f478807a4b9d844e",
+      "bytes": 5632922,
+      "updated_at": "2026-12-18T11:57:35-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md."
+    },
+    {
+      "file": "r30_chorus_joint.json",
+      "sha256": "8411cc88e4c4031c50241e708f36e2972fe48420a1fa6c79695cba807275c245",
+      "bytes": 851,
+      "updated_at": "2026-12-18T11:44:29-07:00",
+      "tier": "Elementary + earlier free prices",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "924 joint exact duals, .191 signed .196 clipped."
+    },
+    {
+      "file": "r30_chorus_joint.md",
+      "sha256": "658611b61d7810cd50811024694c8867e90fc122842d4f7a118ac8898999a462",
+      "bytes": 4118,
+      "updated_at": "2026-12-18T11:44:29-07:00",
+      "tier": "Elementary + earlier free prices",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "924 joint exact duals, .191 signed .196 clipped."
+    },
+    {
+      "file": "r30_chorus_joint.py",
+      "sha256": "abc61819b2c867ae9963dbedb40ed1c26455c57fe5f2395364d456c5fec19bc4",
+      "bytes": 4719,
+      "updated_at": "2026-12-18T11:44:28-07:00",
+      "tier": "Elementary + earlier free prices",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "924 joint exact duals, .191 signed .196 clipped."
+    },
+    {
+      "file": "r30_chorus_joint_dual.json",
+      "sha256": "2ed14144bc1b0fdcbb805833fc1451cedb2c6a49c371ea434e5f66e2bc7ed212",
+      "bytes": 3131843,
+      "updated_at": "2026-12-18T11:44:28-07:00",
+      "tier": "Elementary + earlier free prices",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "924 joint exact duals, .191 signed .196 clipped."
+    },
+    {
+      "file": "r30_chorus_pin.json",
+      "sha256": "b40e6e2246ce785afd7f7999ea00254533c710b213c77c6d95a6e6e4e87eac3f",
+      "bytes": 939,
+      "updated_at": "2026-12-18T12:01:20-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection through balanced triples",
+      "note": "Pointwise pinning forces a_1=1 even on narrow band."
+    },
+    {
+      "file": "r30_chorus_pin.md",
+      "sha256": "914650c9b604708a08863e840f194de8386e1a64536de588b76f6529bd1b7534",
+      "bytes": 3326,
+      "updated_at": "2026-12-18T12:01:20-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection through balanced triples",
+      "note": "Pointwise pinning forces a_1=1 even on narrow band."
+    },
+    {
+      "file": "r30_chorus_pin.py",
+      "sha256": "372dfd35ee25aab58de6b1f1db695dcca568f1b28d899706f511133f0884d413",
+      "bytes": 1051,
+      "updated_at": "2026-12-18T12:01:20-07:00",
+      "tier": "Elementary",
+      "framework": "Common half projection through balanced triples",
+      "note": "Pointwise pinning forces a_1=1 even on narrow band."
+    },
+    {
+      "file": "r30_chorus_scale.json",
+      "sha256": "2de2559baf66470f520fef4f43da3f3be4a0b086fd249f633d1974d1c445dcdc",
+      "bytes": 838,
+      "updated_at": "2026-12-18T11:52:42-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_scale.md",
+      "sha256": "058983a86a5649ec1167bd7caa20a124727b843b429d3c39209822726d7a0949",
+      "bytes": 5627,
+      "updated_at": "2026-12-18T11:53:34-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "C126 width, 8-part orbit bounds and cell 10 refinement, .190 signed and .195 clipped."
+    },
+    {
+      "file": "r30_chorus_scale.py",
+      "sha256": "407dc41d48580f934c3de679b7f4c758f92f004bac98cd42b0ce6c035e8927ff",
+      "bytes": 5564,
+      "updated_at": "2026-12-18T11:52:42-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_seven.json",
+      "sha256": "3ebf44e2b91ff623f9475522836e137fa1db69c7a5cae8d6ced9a7b38850571c",
+      "bytes": 9710,
+      "updated_at": "2026-12-18T11:24:37-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Low sign laws and nonnegative coarsenings of a seven-part refinement",
+      "note": "Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203."
+    },
+    {
+      "file": "r30_chorus_seven.md",
+      "sha256": "03f70352f853f9b97b161311b1937d05033e5ac7ee547dc4b1c7f8d75160c91d",
+      "bytes": 4507,
+      "updated_at": "2026-12-18T11:24:37-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Low sign laws and nonnegative coarsenings of a seven-part refinement",
+      "note": "Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203."
+    },
+    {
+      "file": "r30_chorus_seven.py",
+      "sha256": "424e8e8770d790799f330500df3cba988efe3dd37c67091a6b740d116bbc8169",
+      "bytes": 4414,
+      "updated_at": "2026-12-18T11:24:37-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Low sign laws and nonnegative coarsenings of a seven-part refinement",
+      "note": "Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203."
+    },
+    {
+      "file": "r30_chorus_ten.json",
+      "sha256": "feef98b213b79b1b49a4c7dcea5496ba08e2ce35cb55ba499e355cd6b19c323a",
+      "bytes": 138,
+      "updated_at": "2026-12-18T11:52:41-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_ten.py",
+      "sha256": "f9a1b7775e83cdda0820a180f22de819b5887d64ad49a2e44f015ea20c98afb0",
+      "bytes": 1855,
+      "updated_at": "2026-12-18T11:52:41-07:00",
+      "tier": "Elementary + prior reference masses",
+      "framework": "Nonnegative common half projection capped on negative free sixes",
+      "note": "Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md."
+    },
+    {
+      "file": "r30_chorus_twentyone.json",
+      "sha256": "068cb69fe648789f99c404dcd7f4d62f925c1cc01bf6c55c8ebd5f87c2e83c60",
+      "bytes": 5575,
+      "updated_at": "2026-12-18T11:32:25-07:00",
+      "tier": "Elementary and R26/R28 exact prices",
+      "framework": "Nonnegative common half projection, cap six on negative free sixes",
+      "note": "C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201."
+    },
+    {
+      "file": "r30_chorus_twentyone.md",
+      "sha256": "ad0305c837c44e04de73ec079fe9bd4e08bf87f71bc95bc342e1dc1282f2cafb",
+      "bytes": 6224,
+      "updated_at": "2026-12-18T11:32:26-07:00",
+      "tier": "Elementary and R26/R28 exact prices",
+      "framework": "Nonnegative common half projection, cap six on negative free sixes",
+      "note": "C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201."
+    },
+    {
+      "file": "r30_chorus_twentyone.py",
+      "sha256": "b49d7e1f9ac283a608e92a920108caa0785dec0d76462102bacc6af0ab7ce533",
+      "bytes": 4354,
+      "updated_at": "2026-12-18T11:32:25-07:00",
+      "tier": "Elementary and R26/R28 exact prices",
+      "framework": "Nonnegative common half projection, cap six on negative free sixes",
+      "note": "C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201."
+    },
+    {
+      "file": "r30_continuum_sparse_c3_tail.json",
+      "sha256": "4f3b2067bd1dd99f13dab9a6aef2d2c0896a1022668801262c886b3e7c6e711e",
+      "bytes": 5976,
+      "updated_at": "2026-12-18T11:59:46-07:00"
+    },
+    {
+      "file": "r30_continuum_sparse_c3_tail_verify.py",
+      "sha256": "9081467c5e6ac716df60e236f85225c621b12634aa7a72950f81abd348069c16",
+      "bytes": 27567,
+      "updated_at": "2026-12-18T11:59:08-07:00"
+    },
+    {
+      "file": "r30_converse.json",
+      "sha256": "8f0f47790ed51188de75db333c13618ca3e4588fc91361395fa8fd09d8e9ad21",
+      "bytes": 2654,
+      "updated_at": "2026-12-18T11:52:21-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_converse.md",
+      "sha256": "089f8e55421f381fc08e31db06e1dbd2a96f29298e4e8873da22f3715c154e75",
+      "bytes": 3979,
+      "updated_at": "2026-12-18T11:52:21-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_converse.py",
+      "sha256": "d040d369eb38d576ffa859aeee5bacfb9309fb78671a29f9f448021231f00b55",
+      "bytes": 3019,
+      "updated_at": "2026-12-18T11:52:21-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_cycle_packing.json",
+      "sha256": "f8147571fdeb56cadfc3732ff7386986e0dab2ff5cf5d84c4be6cc4861fd80d5",
+      "bytes": 1309,
+      "updated_at": "2026-12-18T11:25:43-07:00",
+      "tier": "Elementary",
+      "framework": "Finite labelled groups, all within-group permutations, marked restriction fixed",
+      "note": "Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean."
+    },
+    {
+      "file": "r30_cycle_packing.md",
+      "sha256": "01d4deb222bb1de1e01af103b5a17b617a4fd65b5f2535e8274299da0465c470",
+      "bytes": 2387,
+      "updated_at": "2026-12-18T11:25:43-07:00",
+      "tier": "Elementary",
+      "framework": "Finite labelled groups, all within-group permutations, marked restriction fixed",
+      "note": "Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean."
+    },
+    {
+      "file": "r30_cycle_packing.py",
+      "sha256": "e019ac2f3068c21896bb869b499aa6f840cd85618dda80bad476ba994e723e5b",
+      "bytes": 2240,
+      "updated_at": "2026-12-18T11:25:44-07:00",
+      "tier": "Elementary",
+      "framework": "Finite labelled groups, all within-group permutations, marked restriction fixed",
+      "note": "Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean."
+    },
+    {
+      "file": "r30_dampedlength.json",
+      "sha256": "e1ea63b91dbb2b142d0d2562993fa2d4f0699cb18844a32f6d8b9d57aa9696b5",
+      "bytes": 2505,
+      "updated_at": "2026-12-18T11:50:23-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Full simplex, fixed signs, corrected ordinary or marked projection and D <= 2",
+      "rational_count": 21
+    },
+    {
+      "file": "r30_dampedlength.md",
+      "sha256": "6a71c9be7260df69d7fa9c05fda9eb0ee163bfd2b96e5c1ee58fcadbf2d30f40",
+      "bytes": 5346,
+      "updated_at": "2026-12-18T11:50:03-07:00"
+    },
+    {
+      "file": "r30_dampedlength.py",
+      "sha256": "9ae3ddcae42a76ac8da731b27794206b6d96164f4b51167a2aeaf391a4831f16",
+      "bytes": 2042,
+      "updated_at": "2026-12-18T11:50:23-07:00"
+    },
+    {
+      "file": "r30_deficit.json",
+      "sha256": "23895311d81e00a9fb5b762a8e53f8479c492980add3da881c1703b08c2c41cc",
+      "bytes": 443,
+      "updated_at": "2026-12-18T12:04:22-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected equations alone, cap 47/20"
+    },
+    {
+      "file": "r30_deficit.md",
+      "sha256": "f296415d86701ce18ff9f3ef56515662bf21be6eaa161a125bb05d18afd85347",
+      "bytes": 1832,
+      "updated_at": "2026-12-18T12:04:22-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected equations alone, cap 47/20"
+    },
+    {
+      "file": "r30_deficit.py",
+      "sha256": "07a6c1d0b63779c6cb5dc0ee02d125e9b5978778a5c0c46a2cb2da3412e2e584",
+      "bytes": 1578,
+      "updated_at": "2026-12-18T12:04:22-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected equations alone, cap 47/20"
+    },
+    {
+      "file": "r30_extra.json",
+      "sha256": "2ac217929149c2d0d2c651e1dd5a79bb24a3557337cf6c25b010aff6148ba5ba",
+      "bytes": 31409,
+      "updated_at": "2026-12-18T12:00:29-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses and strict capacity, finitely many slots and full permutations within slots",
+      "note": "Square-root dependence on the extra-slot budget. Explicit matching odd-weight family."
+    },
+    {
+      "file": "r30_extra.md",
+      "sha256": "c018f7489d221b36d236a48531645315272877f47aec84a69543f937d86249ea",
+      "bytes": 4333,
+      "updated_at": "2026-12-18T12:00:29-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses and strict capacity, finitely many slots and full permutations within slots",
+      "note": "Square-root dependence on the extra-slot budget. Explicit matching odd-weight family."
+    },
+    {
+      "file": "r30_extra.py",
+      "sha256": "9a21286eef5f8c0addad6ac42ac59868f8c7e108eb679fb310e1791049e7e1aa",
+      "bytes": 2324,
+      "updated_at": "2026-12-18T12:00:29-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses and strict capacity, finitely many slots and full permutations within slots",
+      "note": "Square-root dependence on the extra-slot budget. Explicit matching odd-weight family."
+    },
+    {
+      "file": "r30_far.json",
+      "sha256": "db0da5472725b5eb7fa1e41fea2e0d7a5bfaa8e42d551fbbc4a9e9cf1d6a0213",
+      "bytes": 396,
+      "updated_at": "2026-12-18T11:29:48-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with odd mode equations and no Type II"
+    },
+    {
+      "file": "r30_far.md",
+      "sha256": "c688d5b79eb2c5813626e87961166754638a73f3bd5d413f473368f69cac82d6",
+      "bytes": 1807,
+      "updated_at": "2026-12-18T11:29:49-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with odd mode equations and no Type II"
+    },
+    {
+      "file": "r30_far.py",
+      "sha256": "45f552908c1cf4c7c041cbb93e8de3e4d16d9ff47187b5f21fd7ad55aa62be3d",
+      "bytes": 1834,
+      "updated_at": "2026-12-18T11:29:48-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with odd mode equations and no Type II"
+    },
+    {
+      "file": "r30_five.json",
+      "sha256": "81628aa66cad8c7c9cd23eb0e02b0f2aabbca30689ce91fdd56502dbca0723a5",
+      "bytes": 7270,
+      "updated_at": "2026-12-18T11:58:21-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projections through frequency nine, full simplex, no Type II"
+    },
+    {
+      "file": "r30_five.md",
+      "sha256": "a332ea5b41d9c1bf3e976fbb3628aa84a300cddc4b83ff4237b227d3753f6ab6",
+      "bytes": 6685,
+      "updated_at": "2026-12-18T12:02:36-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projections through frequency nine, full simplex, no Type II"
+    },
+    {
+      "file": "r30_five.py",
+      "sha256": "c687bc6a8153c2d68f4ceb95748c0f2ea4653774360f597bf16d1cb423344a2b",
+      "bytes": 6344,
+      "updated_at": "2026-12-18T11:58:21-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projections through frequency nine, full simplex, no Type II"
+    },
+    {
+      "file": "r30_giant_pb_half_zero_float_cert.json",
+      "sha256": "14595db4e438379c5d50e430add27cd6dd5b792dfbb60f20fb73ba04ad14c797",
+      "bytes": 13178,
+      "updated_at": "2026-12-18T11:59:10-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "Exact rational JSON for PB-half giant bounds & J=8 vs J=3 strict separation"
+    },
+    {
+      "file": "r30_giant_pb_half_zero_float_cert.md",
+      "sha256": "44e6210f3a833f2f35be137b182f2bd9396be9e1a2a94111ea57ec3ac25a198a",
+      "bytes": 4412,
+      "updated_at": "2026-12-18T11:59:11-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "Proof documentation for PB-half giant refinement and J=8 vs J=3 strict separation"
+    },
+    {
+      "file": "r30_giant_pb_half_zero_float_cert.py",
+      "sha256": "69eaceb34d81ea1179dd1c4f0bbd4b88897564fc955710ccb41697eb698a7b62",
+      "bytes": 21044,
+      "updated_at": "2026-12-18T11:59:10-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "3s zero-float PB-half giant refinement: J=8 > 2.351686 > 47/20 > 2.34908102 (strictly separates J=8 from J=3 converse)"
+    },
+    {
+      "file": "r30_inkcap.json",
+      "sha256": "dd761eb5b6c1c3abd8cbf6fafd4596678a755d7a029947a5423aa04ed29eeea1",
+      "bytes": 21530,
+      "updated_at": "2026-12-18T11:33:11-07:00",
+      "tier": "elementary",
+      "framework": "Full and balanced reciprocal simplex factors, no oscillatory input",
+      "note": "Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails."
+    },
+    {
+      "file": "r30_inkcap.md",
+      "sha256": "fb0126718dd33e857b5cf89125d1436962d5671efb456fdfa53abd7fde9b7605",
+      "bytes": 1970,
+      "updated_at": "2026-12-18T11:33:11-07:00",
+      "tier": "elementary",
+      "framework": "Full and balanced reciprocal simplex factors, no oscillatory input",
+      "note": "Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails."
+    },
+    {
+      "file": "r30_inkcap.py",
+      "sha256": "26c4f7180be665e32af740cddeea8316896e101c72486fc11773c6e30a5c8735",
+      "bytes": 2180,
+      "updated_at": "2026-12-18T11:33:11-07:00",
+      "tier": "elementary",
+      "framework": "Full and balanced reciprocal simplex factors, no oscillatory input",
+      "note": "Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails."
+    },
+    {
+      "file": "r30_inkdamp.json",
+      "sha256": "d6c6f0c1497fd691aa8465a4e65223fb084c9c2ef61dce973fc066b184aa2292",
+      "bytes": 1532,
+      "updated_at": "2026-12-18T11:46:36-07:00",
+      "tier": "elementary",
+      "framework": "r30_centerwidth corrected projection, uniform cap and spectral gap at most two",
+      "note": "Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width."
+    },
+    {
+      "file": "r30_inkdamp.md",
+      "sha256": "359f800004df4cec06ac96ad8e0019959c5d3379f61d26af77abc12688b05e30",
+      "bytes": 2978,
+      "updated_at": "2026-12-18T11:46:36-07:00",
+      "tier": "elementary",
+      "framework": "r30_centerwidth corrected projection, uniform cap and spectral gap at most two",
+      "note": "Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width."
+    },
+    {
+      "file": "r30_inkdamp.py",
+      "sha256": "4c3dbfbd698604506c04125a2b4431cb552f24fc3ad72f7c657300ff74ebd33c",
+      "bytes": 1078,
+      "updated_at": "2026-12-18T11:46:37-07:00",
+      "tier": "elementary",
+      "framework": "r30_centerwidth corrected projection, uniform cap and spectral gap at most two",
+      "note": "Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width."
+    },
+    {
+      "file": "r30_joint_low.json",
+      "sha256": "2e695f41ac02204de0351cbce50f395ae44cb302498c8aff64bf347ab592d257",
+      "bytes": 10390,
+      "updated_at": "2026-12-18T11:40:19-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_joint_low.py",
+      "sha256": "49e046c18a104a587707c29daa285419fd79d026ac7bad7377a690430f088ba3",
+      "bytes": 698,
+      "updated_at": "2026-12-18T11:40:11-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_joint_mid.json",
+      "sha256": "97c38f1fcc91aaecc4f0c020d7bd3ac64e89e6c2b11cd57e7a68cc2d1af27b2e",
+      "bytes": 6968,
+      "updated_at": "2026-12-18T11:40:11-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_joint_mid.py",
+      "sha256": "704fb538e3736b3fc217cbc2421f3a7f5af082b107561609540197d81e9ba11c",
+      "bytes": 634,
+      "updated_at": "2026-12-18T11:40:11-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_joint_packing.json",
+      "sha256": "b8fb6fb2f47c314954a2d62b6a22a00efad399b10aa0a919e87f44d96bc302c0",
+      "bytes": 2686,
+      "updated_at": "2026-12-18T11:45:58-07:00",
+      "tier": "Elementary",
+      "framework": "Strict fixed slots, positive label masses, unrestricted permutations per slot",
+      "note": "First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once."
+    },
+    {
+      "file": "r30_joint_packing.md",
+      "sha256": "1670e30691fd8d9a4b9c6c3f057a826a3ad75458f8946f9d92e00411f45629e8",
+      "bytes": 4261,
+      "updated_at": "2026-12-18T11:45:59-07:00",
+      "tier": "Elementary",
+      "framework": "Strict fixed slots, positive label masses, unrestricted permutations per slot",
+      "note": "First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once."
+    },
+    {
+      "file": "r30_joint_packing.py",
+      "sha256": "4fccbfc0a0eb32b196442815448de78ece843825b5ab880ba532c094b9c96d5f",
+      "bytes": 3256,
+      "updated_at": "2026-12-18T11:45:58-07:00",
+      "tier": "Elementary",
+      "framework": "Strict fixed slots, positive label masses, unrestricted permutations per slot",
+      "note": "First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once."
+    },
+    {
+      "file": "r30_low.json",
+      "sha256": "eced97029625a9765fe5c659eafe121ceac7f6931a55a90ba726bd1898bac7b9",
+      "bytes": 10474,
+      "updated_at": "2026-12-18T11:40:10-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_low.md",
+      "sha256": "8a759c6d035c8b7ebb3b077adc31d2bbc7517eacfde09a549b9066a9275907f8",
+      "bytes": 4191,
+      "updated_at": "2026-12-18T11:40:10-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_low.py",
+      "sha256": "0678f80009bd05012b54fb6e88600ac2378a7b262239a4282d89aae93cbd0b95",
+      "bytes": 9278,
+      "updated_at": "2026-12-18T11:40:10-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_markedcut.json",
+      "sha256": "54a491f9911a58be7b0858a74a2080998b81d5c63d3434fdecbffaebe232ff20",
+      "bytes": 848,
+      "updated_at": "2026-12-18T11:29:25-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Smooth cutoff of marked and ordinary subset products, M <= N",
+      "rational_count": 11
+    },
+    {
+      "file": "r30_markedcut.md",
+      "sha256": "621c4f873883d42520e7a20f9b2658d66978c830b8d975abeb5ecf2ac9ee6be3",
+      "bytes": 4035,
+      "updated_at": "2026-12-18T11:29:25-07:00"
+    },
+    {
+      "file": "r30_markedcut.py",
+      "sha256": "c7954c334a62d6ed34e9aa8046800088b680d48bb86180a651d5fff390790f84",
+      "bytes": 1938,
+      "updated_at": "2026-12-18T11:29:25-07:00"
+    },
+    {
+      "file": "r30_markedprice.json",
+      "sha256": "919fbb661f3e6ccdf613aeb15b57fdf05d05a59eda0c2840a72ba16e8aaeee80",
+      "bytes": 502,
+      "updated_at": "2026-12-18T11:21:55-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Finite marked product, conditional on the analytic error bounds",
+      "rational_count": 6
+    },
+    {
+      "file": "r30_markedprice.py",
+      "sha256": "ba48382694e781dde3fb73dc5db53dfeaac79f59ce331c72885d5a1a2de00941",
+      "bytes": 1555,
+      "updated_at": "2026-12-18T11:21:55-07:00"
+    },
+    {
+      "file": "r30_mass.json",
+      "sha256": "2600be5ed1ae33d1d5c7ab2710a2fa2a9841f5113d7f41bf3a3306a1d8574b74",
+      "bytes": 3502,
+      "updated_at": "2026-12-18T11:31:25-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, free block count, strict capacity, full within-block permutations",
+      "note": "Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program."
+    },
+    {
+      "file": "r30_mass.md",
+      "sha256": "aea85a253e8f55848c8aab121f2b30398d5f501521a04ce2b98555c513baf50c",
+      "bytes": 3071,
+      "updated_at": "2026-12-18T11:31:25-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, free block count, strict capacity, full within-block permutations",
+      "note": "Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program."
+    },
+    {
+      "file": "r30_mass.py",
+      "sha256": "90324ef9633bc83b855a9fe3033fa58829ffa5f34be778514dc5f48ae452a839",
+      "bytes": 2476,
+      "updated_at": "2026-12-18T11:31:24-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, free block count, strict capacity, full within-block permutations",
+      "note": "Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program."
+    },
+    {
+      "file": "r30_mid.json",
+      "sha256": "8b660bb68219a35f9e255f784245fabeb31a37a4e2dea5036c571d9eb98ba6de",
+      "bytes": 7045,
+      "updated_at": "2026-12-18T11:40:11-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_mid.md",
+      "sha256": "468330ec195ca8c6605a4d2fb9f1b0abbabd79e67b9a25addcf91c7d55f7b92a",
+      "bytes": 1316,
+      "updated_at": "2026-12-18T11:40:11-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_mid.py",
+      "sha256": "cce780296f1e3f04a00c54e6ac9bdceedd74e49de4e2b9fe5e842e0106d82720",
+      "bytes": 2241,
+      "updated_at": "2026-12-18T11:40:10-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected odd modes without Type II"
+    },
+    {
+      "file": "r30_narrow.json",
+      "sha256": "afd795f24b7f8b19e852fe99de55846dd80752b07e717c58049685386ee3bd79",
+      "bytes": 1419,
+      "updated_at": "2026-12-18T12:06:09-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected initial odd modes alone"
+    },
+    {
+      "file": "r30_narrow.md",
+      "sha256": "682dde750ed44c8ba96d012ed94e496db64b55b6f48fad24ee4425d8b7323386",
+      "bytes": 2750,
+      "updated_at": "2026-12-18T12:06:09-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected initial odd modes alone"
+    },
+    {
+      "file": "r30_narrow.py",
+      "sha256": "1a49c1c06f42f198e04ad598b78879f405512799b4c73c343865e73c9f6e57fe",
+      "bytes": 2255,
+      "updated_at": "2026-12-18T12:06:09-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex, projected initial odd modes alone"
+    },
+    {
+      "file": "r30_oddendpoint.json",
+      "sha256": "2cd881c5baaae2a42af46618d6438df60639968871f7e50ed63eff725e3334ad",
+      "bytes": 1771,
+      "updated_at": "2026-12-18T11:32:57-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "B.6 odd Laplace rates under one ordinary projection, with the center integral left separate",
+      "rational_count": 10
+    },
+    {
+      "file": "r30_oddendpoint.md",
+      "sha256": "f24984a3da1eaa1be81ff29d1fe526add40d61c8a1b1e33b663780f9a252e5a7",
+      "bytes": 6466,
+      "updated_at": "2026-12-18T11:32:34-07:00"
+    },
+    {
+      "file": "r30_oddendpoint.py",
+      "sha256": "4ede989779f89efb51f39df1680ec381bf06cc7df223b46d7e0676610415c91e",
+      "bytes": 1850,
+      "updated_at": "2026-12-18T11:32:57-07:00"
+    },
+    {
+      "file": "r30_pair.json",
+      "sha256": "e3df51f3e5fbb47fbb9d0f356478f91129fbe4bc24671b1d11bb9576a2d9cc97",
+      "bytes": 8159,
+      "updated_at": "2026-12-18T11:43:45-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected odd modes, power weights, no Type II"
+    },
+    {
+      "file": "r30_pair.md",
+      "sha256": "df7b223097b89a794ad6da16189081051fd6643a5e4d3bcd7bc6bec63f7b2699",
+      "bytes": 1697,
+      "updated_at": "2026-12-18T11:43:44-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected odd modes, power weights, no Type II"
+    },
+    {
+      "file": "r30_pair.py",
+      "sha256": "814303cb18f826a4403b583503f84de10c5bdc55df4eff3a7aa0642798ffa849",
+      "bytes": 3759,
+      "updated_at": "2026-12-18T11:43:44-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex projected odd modes, power weights, no Type II"
+    },
+    {
+      "file": "r30_pouly_ladder_wh_gb_zero_float_cert.json",
+      "sha256": "763a23d213084db3aba7f614027f43e36e2fbd465e60c8b677776df67bf70bf7",
+      "bytes": 30269,
+      "updated_at": "2026-12-18T11:56:00-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017)",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "Exact rational JSON for J=4,6,8 w_h + Ink ODE + Giant/Balanced ladder"
+    },
+    {
+      "file": "r30_pouly_ladder_wh_gb_zero_float_cert.md",
+      "sha256": "9dced1b659d4ea4c5e5f17380400b2db2a0cfedbc65a89eed99231681b60d149",
+      "bytes": 9439,
+      "updated_at": "2026-12-18T11:56:01-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017)",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "Proof documentation for J=4,6,8 w_h + Ink ODE + Giant/Balanced pure-int ladder"
+    },
+    {
+      "file": "r30_pouly_ladder_wh_gb_zero_float_cert.py",
+      "sha256": "5a492f44adceaf79a886e6e2ca5d33aed7d0f4ee9e9e0872d87438024459a654",
+      "bytes": 44310,
+      "updated_at": "2026-12-18T11:56:00-07:00",
+      "tier": "Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017)",
+      "framework": "Type I(<1/2) + odd-Pouly J=4,6,8 projection; ZERO Type II / rough cut / E[lambda]=0 / V",
+      "note": "100% zero-float pure-int monotone ladder: J=4 > 2.256163, J=6 > 2.331215, J=8 > 2.331660"
+    },
+    {
+      "file": "r30_primal_ub.py",
+      "sha256": "ef61d3a2b3378f7d3041ff4432837212d9862a2c76daf7d16f0b0e5c2fab6da0",
+      "bytes": 6189,
+      "updated_at": "2026-12-18T11:30:49-07:00"
+    },
+    {
+      "file": "r30_primal_ub_n31.json",
+      "sha256": "7ca2dc6d6cc52c427ba5adeb7f9f55ad0d492d4f6554639b33411a9b130ab8ec",
+      "bytes": 169793,
+      "updated_at": "2026-12-18T11:30:50-07:00"
+    },
+    {
+      "file": "r30_primefree_dual_modes.json",
+      "sha256": "96e8252aa656a18c1bc45b0da30c182440b4f29c41d86d2c0767556d8859fa0e",
+      "bytes": 7085,
+      "updated_at": "2026-12-18T11:51:00-07:00",
+      "tier": "Model-only",
+      "framework": "Zero-float period-2 Poisson-Bromwich + Bernstein certification of prime-free dual-sector R_f + S_{2m} full-continuum M_crit (zero Type II, exact C^3 O(i^-5) tail)",
+      "note": "R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.942555 (6 modes); P(M=4) > 0.1520, 0.5182, 0.9301"
+    },
+    {
+      "file": "r30_primefree_dual_modes.md",
+      "sha256": "217c0cc071140fc82966b028f05e021d5005654f6c6f04c13a09912493267962",
+      "bytes": 5482,
+      "updated_at": "2026-12-18T11:51:00-07:00",
+      "tier": "Model-only",
+      "framework": "Zero-float period-2 Poisson-Bromwich + Bernstein certification of prime-free dual-sector R_f + S_{2m} full-continuum M_crit (zero Type II, exact C^3 O(i^-5) tail)",
+      "note": "R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.942555 (6 modes); P(M=4) > 0.1520, 0.5182, 0.9301"
+    },
+    {
+      "file": "r30_primefree_dual_modes.py",
+      "sha256": "c838cacda1154e0c111bed5e2f95d4903f09d4fcbe23fdd8632859a81b655d94",
+      "bytes": 30080,
+      "updated_at": "2026-12-18T11:50:59-07:00",
+      "tier": "Model-only",
+      "framework": "Zero-float period-2 Poisson-Bromwich + Bernstein certification of prime-free dual-sector R_f + S_{2m} full-continuum M_crit (zero Type II, exact C^3 O(i^-5) tail)",
+      "note": "R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.942555 (6 modes); P(M=4) > 0.1520, 0.5182, 0.9301"
+    },
+    {
+      "file": "r30_recovery.json",
+      "sha256": "e65666793f0417ecc4b1c02006de023ce83ba891797ea4417a070a51a067e9d6",
+      "bytes": 4229,
+      "updated_at": "2026-12-18T12:08:31-07:00",
+      "tier": "Elementary",
+      "framework": "strict slot capacity, positive weights",
+      "note": "Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls."
+    },
+    {
+      "file": "r30_recovery.md",
+      "sha256": "1d6cad3601f4a428503cde1067bcf8ff9b3914317e9447893ccca71283e9637c",
+      "bytes": 3960,
+      "updated_at": "2026-12-18T12:08:31-07:00",
+      "tier": "Elementary",
+      "framework": "strict slot capacity, positive weights",
+      "note": "Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls."
+    },
+    {
+      "file": "r30_recovery.py",
+      "sha256": "1286b9b97ac6d1c84852b46e7bc342232b604b86c386a61c4341504c09c54745",
+      "bytes": 2603,
+      "updated_at": "2026-12-18T12:08:31-07:00",
+      "tier": "Elementary",
+      "framework": "strict slot capacity, positive weights",
+      "note": "Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls."
+    },
+    {
+      "file": "r30_rime_continuum_type2_poisson.json",
+      "sha256": "2997e2e4fe265007380f88452471e33da583c7f5928cca23ec61503ab60db5b4",
+      "bytes": 20097,
+      "updated_at": "2026-12-18T11:57:04-07:00",
+      "tier": "Elementary / Pure Analysis",
+      "framework": "Type I(1/2) + odd-Pouly mode hypothesis + anatomy-resolved middle-band pinning on [1/4,1/3] and [1/4,7/20], ZERO E[lambda]=0, ZERO rough cut; fused with Period-2 Continuous Slab Poisson L^2 (a=3/2, pure isqrt) + Fubini-Laplace",
+      "note": "Round 30 exact rational 6-arm true-continuum certificate (g2/g761/g431: [1/4,1/3] M>=4.716/5.618/4.860 >> 4.00, [1/4,7/20] M>=5.508/7.147/6.953)"
+    },
+    {
+      "file": "r30_rime_continuum_type2_poisson_cert.py",
+      "sha256": "2c044f053708a2110305b197d027660ee5209f8aac577573d4dda0e645383c53",
+      "bytes": 104363,
+      "updated_at": "2026-12-18T11:57:03-07:00",
+      "tier": "Elementary / Pure Analysis",
+      "framework": "Type I(1/2) + odd-Pouly mode hypothesis + anatomy-resolved middle-band pinning on [1/4,1/3] and [1/4,7/20], ZERO E[lambda]=0, ZERO rough cut; fused with Period-2 Continuous Slab Poisson L^2 (a=3/2, pure isqrt) + Fubini-Laplace",
+      "note": "Round 30 zero-float 6-arm true-continuum verifier (g2/g761/g431 on [1/4,1/3] and [1/4,7/20]; 6/6 failing --red controls)"
+    },
+    {
+      "file": "r30_rough14_10mode_inf.json",
+      "sha256": "db556a9c60a9c211901c94a00684c3e3e467dbbebf1a6de9cdcd4cb97539bc77",
+      "bytes": 7713,
+      "updated_at": "2026-12-18T11:37:16-07:00"
+    },
+    {
+      "file": "r30_rough14_10mode_inf_verify.py",
+      "sha256": "1060af885747f8b843e1d5c34dbaf8cbdd93ca41187d96c4263e102d418e3a3b",
+      "bytes": 30050,
+      "updated_at": "2026-12-18T11:35:37-07:00"
+    },
+    {
+      "file": "r30_saturated.json",
+      "sha256": "64d3baaf654d51d52ca93c0c2256654d0c8a95451b393670d370233f27de2460",
+      "bytes": 51453,
+      "updated_at": "2026-12-18T11:50:47-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, full permutations inside each slot",
+      "note": "Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition."
+    },
+    {
+      "file": "r30_saturated.md",
+      "sha256": "ce220da94571748beae21543330fc1309b2644012012f5f3267f7c115207c5ca",
+      "bytes": 3676,
+      "updated_at": "2026-12-18T11:50:47-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, full permutations inside each slot",
+      "note": "Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition."
+    },
+    {
+      "file": "r30_saturated.py",
+      "sha256": "e7feb80afe7228e3144a399d20c9a96ecc3d7e26306a6697027524f8af09b186",
+      "bytes": 2545,
+      "updated_at": "2026-12-18T11:50:47-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, full permutations inside each slot",
+      "note": "Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition."
+    },
+    {
+      "file": "r30_slots.json",
+      "sha256": "b87a7ae35caae5d3eaaa35e7ecf38c6577119c1911cde89761d233e91f831b4a",
+      "bytes": 6357,
+      "updated_at": "2026-12-18T11:39:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive label masses with a fixed slot count and strict capacity",
+      "note": "Exact mass threshold and sharp range for detection by gk+1 labels. Three controls."
+    },
+    {
+      "file": "r30_slots.md",
+      "sha256": "52d3b2063922f927ec73f0dadc1e9df1abbd8bbb963fc5018396fc347762fcf2",
+      "bytes": 4170,
+      "updated_at": "2026-12-18T11:39:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive label masses with a fixed slot count and strict capacity",
+      "note": "Exact mass threshold and sharp range for detection by gk+1 labels. Three controls."
+    },
+    {
+      "file": "r30_slots.py",
+      "sha256": "5187d3212363fd1f08b6c3f38a4abc5dec49a54a0d95cc4b8ec56b8c31089337",
+      "bytes": 3278,
+      "updated_at": "2026-12-18T11:39:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive label masses with a fixed slot count and strict capacity",
+      "note": "Exact mass threshold and sharp range for detection by gk+1 labels. Three controls."
+    },
+    {
+      "file": "r30_treecap.json",
+      "sha256": "f794635cfa650ecf455cfa3114ac56e8e5b17db37afd865d645a20dd949389b6",
+      "bytes": 6870,
+      "updated_at": "2026-12-18T11:56:43-07:00"
+    },
+    {
+      "file": "r30_treecap.md",
+      "sha256": "bcdbd903f9fa316af1381c1fc8e06fe45292528747f6c17c620ab438ecc665b7",
+      "bytes": 8339,
+      "updated_at": "2026-12-18T11:57:44-07:00"
+    },
+    {
+      "file": "r30_treecap.py",
+      "sha256": "984b841037e085b187f9e008f6936f2e510f155da3160eb33b056e1154e8b9be",
+      "bytes": 3159,
+      "updated_at": "2026-12-18T11:56:43-07:00"
+    },
+    {
+      "file": "r30_treemodes.json",
+      "sha256": "139dc7cf358bc6d8a143869e272f6ed4a20365dcdfff83e04a37ec02e1f04549",
+      "bytes": 7409,
+      "updated_at": "2026-12-18T12:04:50-07:00"
+    },
+    {
+      "file": "r30_treemodes.md",
+      "sha256": "e592779c26469485f5c71dd8ac84970d72e77e13f4873bb662f857756e2e0ceb",
+      "bytes": 6905,
+      "updated_at": "2026-12-18T12:05:50-07:00"
+    },
+    {
+      "file": "r30_treemodes.py",
+      "sha256": "6bb54ff2f079835420fb065733e41c96bbd88f78e9e3e4a70bdb45b73b9c08d0",
+      "bytes": 2225,
+      "updated_at": "2026-12-18T12:04:50-07:00"
+    },
+    {
+      "file": "r30_treesplice.json",
+      "sha256": "3a6a254960eafb5cc7a9c467d852c739c2598239232e70901c11792c50c9d4a0",
+      "bytes": 1460,
+      "updated_at": "2026-12-18T12:01:45-07:00"
+    },
+    {
+      "file": "r30_treesplice.md",
+      "sha256": "ecd8057c15b10d5ef2a6388bb70f9a17ec71e3e55a5878a31103ebaec4524fec",
+      "bytes": 5532,
+      "updated_at": "2026-12-18T12:02:34-07:00"
+    },
+    {
+      "file": "r30_treesplice.py",
+      "sha256": "13cf54c6ba9fef1de7e3b1f27d719840bcc005fe6f0705c614ef77bcb628295d",
+      "bytes": 2407,
+      "updated_at": "2026-12-18T12:01:45-07:00"
+    },
+    {
+      "file": "r30_two.json",
+      "sha256": "b69427a1c95f155725d045106057aa1db45ca79982c5cff88afc8d5d34f02bda",
+      "bytes": 1188,
+      "updated_at": "2026-12-18T11:54:20-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_two.md",
+      "sha256": "5f5ed76fa7b7049c3391cbb2e61514df1f97795713ad1d293b6e75fd137f27e9",
+      "bytes": 1470,
+      "updated_at": "2026-12-18T11:54:20-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_two.py",
+      "sha256": "84c50ddd2f20e87610b6ea3a392850ab2b9519ef09ccb7a37da5ee4205938fe1",
+      "bytes": 1432,
+      "updated_at": "2026-12-18T11:54:20-07:00",
+      "tier": "Elementary",
+      "framework": "Full simplex with projected odd modes only, no Type II"
+    },
+    {
+      "file": "r30_twoballots.json",
+      "sha256": "b360bb85a771357e3ecaa184d46efb4be0d1593bad76ae31522943ce053a32cb",
+      "bytes": 1164,
+      "updated_at": "2026-12-18T11:53:34-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "B.6 center on full simplex under uniform cap and one ordinary test",
+      "rational_count": 15
+    },
+    {
+      "file": "r30_twoballots.md",
+      "sha256": "74ecf8645451c959a1d684884d6d5885a0ae79a9fe30aef34a88da3716171ac9",
+      "bytes": 9318,
+      "updated_at": "2026-12-18T11:53:15-07:00"
+    },
+    {
+      "file": "r30_twoballots.py",
+      "sha256": "cca7259a9a5cef84ef8e4af7d7800f5d610475812e07e6eec649a0875629286a",
+      "bytes": 1888,
+      "updated_at": "2026-12-18T11:53:34-07:00"
+    },
+    {
+      "file": "r30_variable.json",
+      "sha256": "ba637595f5b37ec7afcb72f869b721989ad2d0b9fdaf8cb206515e7a58c09255",
+      "bytes": 522,
+      "updated_at": "2026-12-18T12:07:41-07:00",
+      "tier": "Elementary",
+      "framework": "Illustrative extremal coordinate repair only, no grid assumptions"
+    },
+    {
+      "file": "r30_variable.py",
+      "sha256": "c61921120dda762ca01e168d4fbc13392cad945a46000daacd7fdb1669bcbd6c",
+      "bytes": 835,
+      "updated_at": "2026-12-18T12:07:41-07:00",
+      "tier": "Elementary",
+      "framework": "Illustrative extremal coordinate repair only, no grid assumptions"
+    },
+    {
+      "file": "r30_vn8_primal_brackets.json",
+      "sha256": "e02d63ac7fe896f8965c6b4bdfc1026cb5d8241b0564b20375ac8679ba7bb8ed",
+      "bytes": 316254,
+      "updated_at": "2026-12-18T11:49:28-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_31 and P_35 full Type-I LP (0<=a<=8)",
+      "note": "R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482]"
+    },
+    {
+      "file": "r30_vn8_primal_brackets.md",
+      "sha256": "7e291e8acced6bb29cfdd2454226b202f28bf62834a53c47f703e9e57d731703",
+      "bytes": 2873,
+      "updated_at": "2026-12-18T11:49:28-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_31 and P_35 full Type-I LP (0<=a<=8)",
+      "note": "R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482]"
+    },
+    {
+      "file": "r30_vn8_primal_brackets.py",
+      "sha256": "7748d7340ed1483be3004dd026fbcfafd673ea76121fe2594b7f865a76cab3c2",
+      "bytes": 9323,
+      "updated_at": "2026-12-18T11:49:27-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_31 and P_35 full Type-I LP (0<=a<=8)",
+      "note": "R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482]"
+    },
+    {
+      "file": "r30_vn8_primal_n39.json",
+      "sha256": "491eaea202ab9bb1902a8c61a7331d8888a0e9766f4849ac49b5d89afa7f137f",
+      "bytes": 494767,
+      "updated_at": "2026-12-18T11:58:00-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_39 full Type-I LP (0<=a<=8, strictly < V_41)",
+      "note": "R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows)"
+    },
+    {
+      "file": "r30_vn8_primal_n39.md",
+      "sha256": "93afaa2c9fab3a0f7bd70503a738505f582dff9ea9d6a86cc3bd18ab7bf45e9a",
+      "bytes": 1829,
+      "updated_at": "2026-12-18T11:58:01-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_39 full Type-I LP (0<=a<=8, strictly < V_41)",
+      "note": "R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows)"
+    },
+    {
+      "file": "r30_vn8_primal_n39.py",
+      "sha256": "4643d7fb3726689616f15a613f254e1f378e9ff633d9094d9679b1e036b276da",
+      "bytes": 7860,
+      "updated_at": "2026-12-18T11:58:00-07:00",
+      "tier": "Model-only",
+      "framework": "Exact rational primal triangular back-substitution on P_39 full Type-I LP (0<=a<=8, strictly < V_41)",
+      "note": "R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows)"
+    },
+    {
+      "file": "r30_widthfamily.json",
+      "sha256": "61f0ac4cdf764510ea9de036ec8dc6512c656e82a25358944ea45f3857e35cc8",
+      "bytes": 3118,
+      "updated_at": "2026-12-18T11:46:59-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Two limiting Gaussian center responses, widths in ratio 1 to 2",
+      "rational_count": 4
+    },
+    {
+      "file": "r30_widthfamily.md",
+      "sha256": "b43cd29ee5a77bc9c4e6e70951d172adaf1c1dc625ee032aebc854320b2c6aeb",
+      "bytes": 8825,
+      "updated_at": "2026-12-18T11:46:43-07:00"
+    },
+    {
+      "file": "r30_widthfamily.py",
+      "sha256": "b53e412cf1cc0b1ba6d8e7b459fca3d701466b94104d8d724cc3fe9d89188cdd",
+      "bytes": 2011,
+      "updated_at": "2026-12-18T11:46:59-07:00"
     },
     {
       "file": "s5_colophon_reference.json",

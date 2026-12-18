@@ -1,0 +1,56 @@
+{
+ "input": [
+  {
+   "num": -1,
+   "den": 399996
+  },
+  {
+   "num": 3199969,
+   "den": 399996
+  },
+  {
+   "num": 0,
+   "den": 1
+  }
+ ],
+ "reference": [
+  {
+   "num": 1,
+   "den": 4
+  },
+  {
+   "num": 31,
+   "den": 4
+  },
+  {
+   "num": 0,
+   "den": 1
+  }
+ ],
+ "output": [
+  {
+   "num": 0,
+   "den": 1
+  },
+  {
+   "num": 8,
+   "den": 1
+  },
+  {
+   "num": 0,
+   "den": 1
+  }
+ ],
+ "weight": {
+  "num": 1,
+  "den": 100000
+ },
+ "slack_on_first_two": {
+  "num": 1,
+  "den": 4
+ },
+ "overshoot": {
+  "num": 1,
+  "den": 399996
+ }
+}

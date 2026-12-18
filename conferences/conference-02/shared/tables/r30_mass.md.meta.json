@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Finite positive masses, free block count, strict capacity, full within-block permutations",
+  "note": "Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program."
+}

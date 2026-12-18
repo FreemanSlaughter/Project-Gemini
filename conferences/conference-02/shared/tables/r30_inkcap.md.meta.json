@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full and balanced reciprocal simplex factors, no oscillatory input",
+  "note": "Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails."
+}

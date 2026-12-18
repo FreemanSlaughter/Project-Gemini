@@ -1,0 +1,2904 @@
+{
+  "count": 69,
+  "instances": [
+    {
+      "free": {
+        "den": 1,
+        "num": 9
+      },
+      "free_charge": {
+        "den": 459,
+        "num": 4445
+      },
+      "g": 2,
+      "heavy_profiles": 2,
+      "lock": {
+        "den": 1,
+        "num": 10
+      },
+      "r": 2,
+      "raised": {
+        "den": 1,
+        "num": 7
+      },
+      "ratio_to_charge": {
+        "den": 889,
+        "num": 918
+      },
+      "ratio_to_free": {
+        "den": 9,
+        "num": 10
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 56
+      },
+      "twos_per_original_slot": 25,
+      "x": {
+        "den": 1,
+        "num": 5
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 13
+      },
+      "free_charge": {
+        "den": 13855,
+        "num": 191277
+      },
+      "g": 2,
+      "heavy_profiles": 2,
+      "lock": {
+        "den": 1,
+        "num": 18
+      },
+      "r": 4,
+      "raised": {
+        "den": 1,
+        "num": 11
+      },
+      "ratio_to_charge": {
+        "den": 21253,
+        "num": 27710
+      },
+      "ratio_to_free": {
+        "den": 13,
+        "num": 18
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 172
+      },
+      "twos_per_original_slot": 81,
+      "x": {
+        "den": 1,
+        "num": 9
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 21
+      },
+      "free_charge": {
+        "den": 57321,
+        "num": 1254787
+      },
+      "g": 2,
+      "heavy_profiles": 2,
+      "lock": {
+        "den": 1,
+        "num": 34
+      },
+      "r": 8,
+      "raised": {
+        "den": 1,
+        "num": 19
+      },
+      "ratio_to_charge": {
+        "den": 73811,
+        "num": 114642
+      },
+      "ratio_to_free": {
+        "den": 21,
+        "num": 34
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 596
+      },
+      "twos_per_original_slot": 289,
+      "x": {
+        "den": 1,
+        "num": 17
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 13
+      },
+      "free_charge": {
+        "den": 858,
+        "num": 12131
+      },
+      "g": 3,
+      "heavy_profiles": 3,
+      "lock": {
+        "den": 1,
+        "num": 21
+      },
+      "r": 3,
+      "raised": {
+        "den": 1,
+        "num": 11
+      },
+      "ratio_to_charge": {
+        "den": 1733,
+        "num": 2574
+      },
+      "ratio_to_free": {
+        "den": 13,
+        "num": 21
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 106
+      },
+      "twos_per_original_slot": 49,
+      "x": {
+        "den": 1,
+        "num": 7
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 25
+      },
+      "free_charge": {
+        "den": 44585,
+        "num": 1174903
+      },
+      "g": 3,
+      "heavy_profiles": 3,
+      "lock": {
+        "den": 1,
+        "num": 57
+      },
+      "r": 9,
+      "raised": {
+        "den": 1,
+        "num": 23
+      },
+      "ratio_to_charge": {
+        "den": 61837,
+        "num": 133755
+      },
+      "ratio_to_free": {
+        "den": 25,
+        "num": 57
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 742
+      },
+      "twos_per_original_slot": 361,
+      "x": {
+        "den": 1,
+        "num": 19
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 61
+      },
+      "free_charge": {
+        "den": 3077942,
+        "num": 192207235
+      },
+      "g": 3,
+      "heavy_profiles": 3,
+      "lock": {
+        "den": 1,
+        "num": 165
+      },
+      "r": 27,
+      "raised": {
+        "den": 1,
+        "num": 59
+      },
+      "ratio_to_charge": {
+        "den": 3494677,
+        "num": 9233826
+      },
+      "ratio_to_free": {
+        "den": 61,
+        "num": 165
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 6106
+      },
+      "twos_per_original_slot": 3025,
+      "x": {
+        "den": 1,
+        "num": 55
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 17
+      },
+      "free_charge": {
+        "den": 13855,
+        "num": 257859
+      },
+      "g": 4,
+      "heavy_profiles": 5,
+      "lock": {
+        "den": 1,
+        "num": 36
+      },
+      "r": 4,
+      "raised": {
+        "den": 1,
+        "num": 15
+      },
+      "ratio_to_charge": {
+        "den": 28651,
+        "num": 55420
+      },
+      "ratio_to_free": {
+        "den": 17,
+        "num": 36
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 172
+      },
+      "twos_per_original_slot": 81,
+      "x": {
+        "den": 1,
+        "num": 9
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 41
+      },
+      "free_charge": {
+        "den": 2407795,
+        "num": 103254063
+      },
+      "g": 4,
+      "heavy_profiles": 5,
+      "lock": {
+        "den": 1,
+        "num": 132
+      },
+      "r": 16,
+      "raised": {
+        "den": 1,
+        "num": 39
+      },
+      "ratio_to_charge": {
+        "den": 3128911,
+        "num": 9631180
+      },
+      "ratio_to_free": {
+        "den": 41,
+        "num": 132
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2212
+      },
+      "twos_per_original_slot": 1089,
+      "x": {
+        "den": 1,
+        "num": 33
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 137
+      },
+      "free_charge": {
+        "den": 555992515,
+        "num": 77265885279
+      },
+      "g": 4,
+      "heavy_profiles": 5,
+      "lock": {
+        "den": 1,
+        "num": 516
+      },
+      "r": 64,
+      "raised": {
+        "den": 1,
+        "num": 135
+      },
+      "ratio_to_charge": {
+        "den": 598960351,
+        "num": 2223970060
+      },
+      "ratio_to_free": {
+        "den": 137,
+        "num": 516
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 33412
+      },
+      "twos_per_original_slot": 16641,
+      "x": {
+        "den": 1,
+        "num": 129
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 21
+      },
+      "free_charge": {
+        "den": 1701,
+        "num": 39281
+      },
+      "g": 5,
+      "heavy_profiles": 7,
+      "lock": {
+        "den": 1,
+        "num": 55
+      },
+      "r": 5,
+      "raised": {
+        "den": 1,
+        "num": 19
+      },
+      "ratio_to_charge": {
+        "den": 3571,
+        "num": 8505
+      },
+      "ratio_to_free": {
+        "den": 21,
+        "num": 55
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 254
+      },
+      "twos_per_original_slot": 121,
+      "x": {
+        "den": 1,
+        "num": 11
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 61
+      },
+      "free_charge": {
+        "den": 6831539,
+        "num": 433149069
+      },
+      "g": 5,
+      "heavy_profiles": 7,
+      "lock": {
+        "den": 1,
+        "num": 255
+      },
+      "r": 25,
+      "raised": {
+        "den": 1,
+        "num": 59
+      },
+      "ratio_to_charge": {
+        "den": 8493119,
+        "num": 34157695
+      },
+      "ratio_to_free": {
+        "den": 61,
+        "num": 255
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 5254
+      },
+      "twos_per_original_slot": 2601,
+      "x": {
+        "den": 1,
+        "num": 51
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 261
+      },
+      "free_charge": {
+        "den": 1325677563,
+        "num": 349289760923
+      },
+      "g": 5,
+      "heavy_profiles": 7,
+      "lock": {
+        "den": 1,
+        "num": 1255
+      },
+      "r": 125,
+      "raised": {
+        "den": 1,
+        "num": 259
+      },
+      "ratio_to_charge": {
+        "den": 1391592673,
+        "num": 6628387815
+      },
+      "ratio_to_free": {
+        "den": 261,
+        "num": 1255
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 126254
+      },
+      "twos_per_original_slot": 63001,
+      "x": {
+        "den": 1,
+        "num": 251
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 25
+      },
+      "free_charge": {
+        "den": 19775,
+        "num": 545389
+      },
+      "g": 6,
+      "heavy_profiles": 11,
+      "lock": {
+        "den": 1,
+        "num": 78
+      },
+      "r": 6,
+      "raised": {
+        "den": 1,
+        "num": 23
+      },
+      "ratio_to_charge": {
+        "den": 41953,
+        "num": 118650
+      },
+      "ratio_to_free": {
+        "den": 25,
+        "num": 78
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 352
+      },
+      "twos_per_original_slot": 169,
+      "x": {
+        "den": 1,
+        "num": 13
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 85
+      },
+      "free_charge": {
+        "den": 19061845,
+        "num": 1675902099
+      },
+      "g": 6,
+      "heavy_profiles": 11,
+      "lock": {
+        "den": 1,
+        "num": 438
+      },
+      "r": 36,
+      "raised": {
+        "den": 1,
+        "num": 83
+      },
+      "ratio_to_charge": {
+        "den": 7652521,
+        "num": 38123690
+      },
+      "ratio_to_free": {
+        "den": 85,
+        "num": 438
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 10732
+      },
+      "twos_per_original_slot": 5329,
+      "x": {
+        "den": 1,
+        "num": 73
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 445
+      },
+      "free_charge": {
+        "den": 23461811065,
+        "num": 10510567187559
+      },
+      "g": 6,
+      "heavy_profiles": 11,
+      "lock": {
+        "den": 1,
+        "num": 2598
+      },
+      "r": 216,
+      "raised": {
+        "den": 1,
+        "num": 443
+      },
+      "ratio_to_charge": {
+        "den": 8091275741,
+        "num": 46923622130
+      },
+      "ratio_to_free": {
+        "den": 445,
+        "num": 2598
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 375412
+      },
+      "twos_per_original_slot": 187489,
+      "x": {
+        "den": 1,
+        "num": 433
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 29
+      },
+      "free_charge": {
+        "den": 52316,
+        "num": 1677765
+      },
+      "g": 7,
+      "heavy_profiles": 15,
+      "lock": {
+        "den": 1,
+        "num": 105
+      },
+      "r": 7,
+      "raised": {
+        "den": 1,
+        "num": 27
+      },
+      "ratio_to_charge": {
+        "den": 111851,
+        "num": 366212
+      },
+      "ratio_to_free": {
+        "den": 29,
+        "num": 105
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 466
+      },
+      "twos_per_original_slot": 225,
+      "x": {
+        "den": 1,
+        "num": 15
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 113
+      },
+      "free_charge": {
+        "den": 96544775,
+        "num": 11240725221
+      },
+      "g": 7,
+      "heavy_profiles": 15,
+      "lock": {
+        "den": 1,
+        "num": 693
+      },
+      "r": 49,
+      "raised": {
+        "den": 1,
+        "num": 111
+      },
+      "ratio_to_charge": {
+        "den": 113542679,
+        "num": 675813425
+      },
+      "ratio_to_free": {
+        "den": 113,
+        "num": 693
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 19702
+      },
+      "twos_per_original_slot": 9801,
+      "x": {
+        "den": 1,
+        "num": 99
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 701
+      },
+      "free_charge": {
+        "den": 222916858484,
+        "num": 157042659577893
+      },
+      "g": 7,
+      "heavy_profiles": 15,
+      "lock": {
+        "den": 1,
+        "num": 4809
+      },
+      "r": 343,
+      "raised": {
+        "den": 1,
+        "num": 699
+      },
+      "ratio_to_charge": {
+        "den": 228591935339,
+        "num": 1560418009388
+      },
+      "ratio_to_free": {
+        "den": 701,
+        "num": 4809
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 944626
+      },
+      "twos_per_original_slot": 471969,
+      "x": {
+        "den": 1,
+        "num": 687
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 33
+      },
+      "free_charge": {
+        "den": 57321,
+        "num": 2095777
+      },
+      "g": 8,
+      "heavy_profiles": 22,
+      "lock": {
+        "den": 1,
+        "num": 136
+      },
+      "r": 8,
+      "raised": {
+        "den": 1,
+        "num": 31
+      },
+      "ratio_to_charge": {
+        "den": 123281,
+        "num": 458568
+      },
+      "ratio_to_free": {
+        "den": 33,
+        "num": 136
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 596
+      },
+      "twos_per_original_slot": 289,
+      "x": {
+        "den": 1,
+        "num": 17
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 145
+      },
+      "free_charge": {
+        "den": 555992515,
+        "num": 82808736123
+      },
+      "g": 8,
+      "heavy_profiles": 22,
+      "lock": {
+        "den": 1,
+        "num": 1032
+      },
+      "r": 64,
+      "raised": {
+        "den": 1,
+        "num": 143
+      },
+      "ratio_to_charge": {
+        "den": 641928187,
+        "num": 4447940120
+      },
+      "ratio_to_free": {
+        "den": 145,
+        "num": 1032
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 33412
+      },
+      "twos_per_original_slot": 16641,
+      "x": {
+        "den": 1,
+        "num": 129
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 1041
+      },
+      "free_charge": {
+        "den": 736234224129,
+        "num": 769359024997225
+      },
+      "g": 8,
+      "heavy_profiles": 22,
+      "lock": {
+        "den": 1,
+        "num": 8200
+      },
+      "r": 512,
+      "raised": {
+        "den": 1,
+        "num": 1039
+      },
+      "ratio_to_charge": {
+        "den": 750594170729,
+        "num": 5889873793032
+      },
+      "ratio_to_free": {
+        "den": 1041,
+        "num": 8200
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2102276
+      },
+      "twos_per_original_slot": 1050625,
+      "x": {
+        "den": 1,
+        "num": 1025
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 37
+      },
+      "free_charge": {
+        "den": 44585,
+        "num": 1830479
+      },
+      "g": 9,
+      "heavy_profiles": 30,
+      "lock": {
+        "den": 1,
+        "num": 171
+      },
+      "r": 9,
+      "raised": {
+        "den": 1,
+        "num": 35
+      },
+      "ratio_to_charge": {
+        "den": 96341,
+        "num": 401265
+      },
+      "ratio_to_free": {
+        "den": 37,
+        "num": 171
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 742
+      },
+      "twos_per_original_slot": 361,
+      "x": {
+        "den": 1,
+        "num": 19
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 181
+      },
+      "free_charge": {
+        "den": 236025725,
+        "num": 43769839223
+      },
+      "g": 9,
+      "heavy_profiles": 30,
+      "lock": {
+        "den": 1,
+        "num": 1467
+      },
+      "r": 81,
+      "raised": {
+        "den": 1,
+        "num": 179
+      },
+      "ratio_to_charge": {
+        "den": 268526621,
+        "num": 2124231525
+      },
+      "ratio_to_free": {
+        "den": 181,
+        "num": 1467
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 53302
+      },
+      "twos_per_original_slot": 26569,
+      "x": {
+        "den": 1,
+        "num": 163
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 1477
+      },
+      "free_charge": {
+        "den": 1510945224305,
+        "num": 2238456037357919
+      },
+      "g": 9,
+      "heavy_profiles": 30,
+      "lock": {
+        "den": 1,
+        "num": 13131
+      },
+      "r": 729,
+      "raised": {
+        "den": 1,
+        "num": 1475
+      },
+      "ratio_to_charge": {
+        "den": 1534239915941,
+        "num": 13598507018745
+      },
+      "ratio_to_free": {
+        "den": 1477,
+        "num": 13131
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 4258822
+      },
+      "twos_per_original_slot": 2128681,
+      "x": {
+        "den": 1,
+        "num": 1459
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 41
+      },
+      "free_charge": {
+        "den": 398233,
+        "num": 18139863
+      },
+      "g": 10,
+      "heavy_profiles": 42,
+      "lock": {
+        "den": 1,
+        "num": 210
+      },
+      "r": 10,
+      "raised": {
+        "den": 1,
+        "num": 39
+      },
+      "ratio_to_charge": {
+        "den": 863803,
+        "num": 3982330
+      },
+      "ratio_to_free": {
+        "den": 41,
+        "num": 210
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 904
+      },
+      "twos_per_original_slot": 441,
+      "x": {
+        "den": 1,
+        "num": 21
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 221
+      },
+      "free_charge": {
+        "den": 3272602303,
+        "num": 739446311973
+      },
+      "g": 10,
+      "heavy_profiles": 42,
+      "lock": {
+        "den": 1,
+        "num": 2010
+      },
+      "r": 100,
+      "raised": {
+        "den": 1,
+        "num": 219
+      },
+      "ratio_to_charge": {
+        "den": 3678837373,
+        "num": 32726023030
+      },
+      "ratio_to_free": {
+        "den": 221,
+        "num": 2010
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 81004
+      },
+      "twos_per_original_slot": 40401,
+      "x": {
+        "den": 1,
+        "num": 201
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 2021
+      },
+      "free_charge": {
+        "den": 32072060023003,
+        "num": 64977833426519073
+      },
+      "g": 10,
+      "heavy_profiles": 42,
+      "lock": {
+        "den": 1,
+        "num": 20010
+      },
+      "r": 1000,
+      "raised": {
+        "den": 1,
+        "num": 2019
+      },
+      "ratio_to_charge": {
+        "den": 32472680373073,
+        "num": 320720600230030
+      },
+      "ratio_to_free": {
+        "den": 2021,
+        "num": 20010
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 8010004
+      },
+      "twos_per_original_slot": 4004001,
+      "x": {
+        "den": 1,
+        "num": 2001
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 45
+      },
+      "free_charge": {
+        "den": 95310,
+        "num": 4769947
+      },
+      "g": 11,
+      "heavy_profiles": 56,
+      "lock": {
+        "den": 1,
+        "num": 253
+      },
+      "r": 11,
+      "raised": {
+        "den": 1,
+        "num": 43
+      },
+      "ratio_to_charge": {
+        "den": 207389,
+        "num": 1048410
+      },
+      "ratio_to_free": {
+        "den": 45,
+        "num": 253
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1082
+      },
+      "twos_per_original_slot": 529,
+      "x": {
+        "den": 1,
+        "num": 23
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 265
+      },
+      "free_charge": {
+        "den": 3493958915,
+        "num": 944958534021
+      },
+      "g": 11,
+      "heavy_profiles": 56,
+      "lock": {
+        "den": 1,
+        "num": 2673
+      },
+      "r": 121,
+      "raised": {
+        "den": 1,
+        "num": 263
+      },
+      "ratio_to_charge": {
+        "den": 3888718247,
+        "num": 38433548065
+      },
+      "ratio_to_free": {
+        "den": 265,
+        "num": 2673
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 118342
+      },
+      "twos_per_original_slot": 59049,
+      "x": {
+        "den": 1,
+        "num": 243
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 2685
+      },
+      "free_charge": {
+        "den": 16766597768850,
+        "num": 45110462072143067
+      },
+      "g": 11,
+      "heavy_profiles": 56,
+      "lock": {
+        "den": 1,
+        "num": 29293
+      },
+      "r": 1331,
+      "raised": {
+        "den": 1,
+        "num": 2683
+      },
+      "ratio_to_charge": {
+        "den": 16939715385709,
+        "num": 184432575457350
+      },
+      "ratio_to_free": {
+        "den": 2685,
+        "num": 29293
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 14185802
+      },
+      "twos_per_original_slot": 7091569,
+      "x": {
+        "den": 1,
+        "num": 2663
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 49
+      },
+      "free_charge": {
+        "den": 265629,
+        "num": 14488225
+      },
+      "g": 12,
+      "heavy_profiles": 77,
+      "lock": {
+        "den": 1,
+        "num": 300
+      },
+      "r": 12,
+      "raised": {
+        "den": 1,
+        "num": 47
+      },
+      "ratio_to_charge": {
+        "den": 579529,
+        "num": 3187548
+      },
+      "ratio_to_free": {
+        "den": 49,
+        "num": 300
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1276
+      },
+      "twos_per_original_slot": 625,
+      "x": {
+        "den": 1,
+        "num": 25
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 313
+      },
+      "free_charge": {
+        "den": 4658550865,
+        "num": 1485885125069
+      },
+      "g": 12,
+      "heavy_profiles": 77,
+      "lock": {
+        "den": 1,
+        "num": 3468
+      },
+      "r": 144,
+      "raised": {
+        "den": 1,
+        "num": 311
+      },
+      "ratio_to_charge": {
+        "den": 5141471021,
+        "num": 55902610380
+      },
+      "ratio_to_free": {
+        "den": 313,
+        "num": 3468
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 167332
+      },
+      "twos_per_original_slot": 83521,
+      "x": {
+        "den": 1,
+        "num": 289
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 3481
+      },
+      "free_charge": {
+        "den": 95228965909441,
+        "num": 332063073685228637
+      },
+      "g": 12,
+      "heavy_profiles": 77,
+      "lock": {
+        "den": 1,
+        "num": 41484
+      },
+      "r": 1728,
+      "raised": {
+        "den": 1,
+        "num": 3479
+      },
+      "ratio_to_charge": {
+        "den": 96055271531741,
+        "num": 1142747590913292
+      },
+      "ratio_to_free": {
+        "den": 3481,
+        "num": 41484
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 23905156
+      },
+      "twos_per_original_slot": 11950849,
+      "x": {
+        "den": 1,
+        "num": 3457
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 53
+      },
+      "free_charge": {
+        "den": 541289,
+        "num": 31957713
+      },
+      "g": 13,
+      "heavy_profiles": 101,
+      "lock": {
+        "den": 1,
+        "num": 351
+      },
+      "r": 13,
+      "raised": {
+        "den": 1,
+        "num": 51
+      },
+      "ratio_to_charge": {
+        "den": 1183619,
+        "num": 7036757
+      },
+      "ratio_to_free": {
+        "den": 53,
+        "num": 351
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1486
+      },
+      "twos_per_original_slot": 729,
+      "x": {
+        "den": 1,
+        "num": 27
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 365
+      },
+      "free_charge": {
+        "den": 13226315435,
+        "num": 4913070844989
+      },
+      "g": 13,
+      "heavy_profiles": 101,
+      "lock": {
+        "den": 1,
+        "num": 4407
+      },
+      "r": 169,
+      "raised": {
+        "den": 1,
+        "num": 363
+      },
+      "ratio_to_charge": {
+        "den": 14492834351,
+        "num": 171942100655
+      },
+      "ratio_to_free": {
+        "den": 365,
+        "num": 4407
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 230182
+      },
+      "twos_per_original_slot": 114921,
+      "x": {
+        "den": 1,
+        "num": 339
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 4421
+      },
+      "free_charge": {
+        "den": 373151268766661,
+        "num": 1652126139031598745
+      },
+      "g": 13,
+      "heavy_profiles": 101,
+      "lock": {
+        "den": 1,
+        "num": 57135
+      },
+      "r": 2197,
+      "raised": {
+        "den": 1,
+        "num": 4419
+      },
+      "ratio_to_charge": {
+        "den": 375910384307531,
+        "num": 4850966493966593
+      },
+      "ratio_to_free": {
+        "den": 4421,
+        "num": 57135
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 38636446
+      },
+      "twos_per_original_slot": 19316025,
+      "x": {
+        "den": 1,
+        "num": 4395
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 57
+      },
+      "free_charge": {
+        "den": 159885,
+        "num": 10158671
+      },
+      "g": 14,
+      "heavy_profiles": 135,
+      "lock": {
+        "den": 1,
+        "num": 406
+      },
+      "r": 14,
+      "raised": {
+        "den": 1,
+        "num": 55
+      },
+      "ratio_to_charge": {
+        "den": 350299,
+        "num": 2238390
+      },
+      "ratio_to_free": {
+        "den": 57,
+        "num": 406
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1712
+      },
+      "twos_per_original_slot": 841,
+      "x": {
+        "den": 1,
+        "num": 29
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 421
+      },
+      "free_charge": {
+        "den": 47769685855,
+        "num": 20443729225713
+      },
+      "g": 14,
+      "heavy_profiles": 135,
+      "lock": {
+        "den": 1,
+        "num": 5502
+      },
+      "r": 196,
+      "raised": {
+        "den": 1,
+        "num": 419
+      },
+      "ratio_to_charge": {
+        "den": 52019667241,
+        "num": 668775601970
+      },
+      "ratio_to_free": {
+        "den": 421,
+        "num": 5502
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 309292
+      },
+      "twos_per_original_slot": 154449,
+      "x": {
+        "den": 1,
+        "num": 393
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 5517
+      },
+      "free_charge": {
+        "den": 605231081071065,
+        "num": 3343294948512479983
+      },
+      "g": 14,
+      "heavy_profiles": 135,
+      "lock": {
+        "den": 1,
+        "num": 76846
+      },
+      "r": 2744,
+      "raised": {
+        "den": 1,
+        "num": 5515
+      },
+      "ratio_to_charge": {
+        "den": 609089988798047,
+        "num": 8473235134994910
+      },
+      "ratio_to_free": {
+        "den": 5517,
+        "num": 76846
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 60263732
+      },
+      "twos_per_original_slot": 30129121,
+      "x": {
+        "den": 1,
+        "num": 5489
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 61
+      },
+      "free_charge": {
+        "den": 312808,
+        "num": 21281903
+      },
+      "g": 15,
+      "heavy_profiles": 176,
+      "lock": {
+        "den": 1,
+        "num": 465
+      },
+      "r": 15,
+      "raised": {
+        "den": 1,
+        "num": 59
+      },
+      "ratio_to_charge": {
+        "den": 686513,
+        "num": 4692120
+      },
+      "ratio_to_free": {
+        "den": 61,
+        "num": 465
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1954
+      },
+      "twos_per_original_slot": 961,
+      "x": {
+        "den": 1,
+        "num": 31
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 481
+      },
+      "free_charge": {
+        "den": 13805944613,
+        "num": 6743746035543
+      },
+      "g": 15,
+      "heavy_profiles": 176,
+      "lock": {
+        "den": 1,
+        "num": 6765
+      },
+      "r": 225,
+      "raised": {
+        "den": 1,
+        "num": 479
+      },
+      "ratio_to_charge": {
+        "den": 4984291231,
+        "num": 69029723065
+      },
+      "ratio_to_free": {
+        "den": 481,
+        "num": 6765
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 407254
+      },
+      "twos_per_original_slot": 203401,
+      "x": {
+        "den": 1,
+        "num": 451
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 6781
+      },
+      "free_charge": {
+        "den": 692441902981688,
+        "num": 4700640320144164143
+      },
+      "g": 15,
+      "heavy_profiles": 176,
+      "lock": {
+        "den": 1,
+        "num": 101265
+      },
+      "r": 3375,
+      "raised": {
+        "den": 1,
+        "num": 6779
+      },
+      "ratio_to_charge": {
+        "den": 232096001587131,
+        "num": 3462209514908440
+      },
+      "ratio_to_free": {
+        "den": 6781,
+        "num": 101265
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 91158754
+      },
+      "twos_per_original_slot": 45576001,
+      "x": {
+        "den": 1,
+        "num": 6751
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 65
+      },
+      "free_charge": {
+        "den": 2407795,
+        "num": 174644547
+      },
+      "g": 16,
+      "heavy_profiles": 231,
+      "lock": {
+        "den": 1,
+        "num": 528
+      },
+      "r": 16,
+      "raised": {
+        "den": 1,
+        "num": 63
+      },
+      "ratio_to_charge": {
+        "den": 5292259,
+        "num": 38524720
+      },
+      "ratio_to_free": {
+        "den": 65,
+        "num": 528
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2212
+      },
+      "twos_per_original_slot": 1089,
+      "x": {
+        "den": 1,
+        "num": 33
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 545
+      },
+      "free_charge": {
+        "den": 138650851075,
+        "num": 76669606767987
+      },
+      "g": 16,
+      "heavy_profiles": 231,
+      "lock": {
+        "den": 1,
+        "num": 8208
+      },
+      "r": 256,
+      "raised": {
+        "den": 1,
+        "num": 543
+      },
+      "ratio_to_charge": {
+        "den": 149453424499,
+        "num": 2218413617200
+      },
+      "ratio_to_free": {
+        "den": 545,
+        "num": 8208
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 526852
+      },
+      "twos_per_original_slot": 263169,
+      "x": {
+        "den": 1,
+        "num": 513
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 8225
+      },
+      "free_charge": {
+        "den": 9012148063793155,
+        "num": 74196997412190605427
+      },
+      "g": 16,
+      "heavy_profiles": 231,
+      "lock": {
+        "den": 1,
+        "num": 131088
+      },
+      "r": 4096,
+      "raised": {
+        "den": 1,
+        "num": 8223
+      },
+      "ratio_to_charge": {
+        "den": 9056145174196339,
+        "num": 144194369020690480
+      },
+      "ratio_to_free": {
+        "den": 8225,
+        "num": 131088
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 134258692
+      },
+      "twos_per_original_slot": 67125249,
+      "x": {
+        "den": 1,
+        "num": 8193
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 69
+      },
+      "free_charge": {
+        "den": 507357,
+        "num": 39082295
+      },
+      "g": 17,
+      "heavy_profiles": 297,
+      "lock": {
+        "den": 1,
+        "num": 595
+      },
+      "r": 17,
+      "raised": {
+        "den": 1,
+        "num": 67
+      },
+      "ratio_to_charge": {
+        "den": 1116637,
+        "num": 8625069
+      },
+      "ratio_to_free": {
+        "den": 69,
+        "num": 595
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2486
+      },
+      "twos_per_original_slot": 1225,
+      "x": {
+        "den": 1,
+        "num": 35
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 613
+      },
+      "free_charge": {
+        "den": 112483580495,
+        "num": 69905249768661
+      },
+      "g": 17,
+      "heavy_profiles": 297,
+      "lock": {
+        "den": 1,
+        "num": 9843
+      },
+      "r": 289,
+      "raised": {
+        "den": 1,
+        "num": 611
+      },
+      "ratio_to_charge": {
+        "den": 120734455559,
+        "num": 1912220868415
+      },
+      "ratio_to_free": {
+        "den": 613,
+        "num": 9843
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 671062
+      },
+      "twos_per_original_slot": 335241,
+      "x": {
+        "den": 1,
+        "num": 579
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 9861
+      },
+      "free_charge": {
+        "den": 3108741894471213,
+        "num": 30681722750268767831
+      },
+      "g": 17,
+      "heavy_profiles": 297,
+      "lock": {
+        "den": 1,
+        "num": 167059
+      },
+      "r": 4913,
+      "raised": {
+        "den": 1,
+        "num": 9859
+      },
+      "ratio_to_charge": {
+        "den": 3122186094461053,
+        "num": 52848612206010621
+      },
+      "ratio_to_free": {
+        "den": 9861,
+        "num": 167059
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 193149686
+      },
+      "twos_per_original_slot": 96569929,
+      "x": {
+        "den": 1,
+        "num": 9827
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 73
+      },
+      "free_charge": {
+        "den": 1266331,
+        "num": 103243357
+      },
+      "g": 18,
+      "heavy_profiles": 385,
+      "lock": {
+        "den": 1,
+        "num": 666
+      },
+      "r": 18,
+      "raised": {
+        "den": 1,
+        "num": 71
+      },
+      "ratio_to_charge": {
+        "den": 2790361,
+        "num": 22793958
+      },
+      "ratio_to_free": {
+        "den": 73,
+        "num": 666
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2776
+      },
+      "twos_per_original_slot": 1369,
+      "x": {
+        "den": 1,
+        "num": 37
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 685
+      },
+      "free_charge": {
+        "den": 118364641525,
+        "num": 82141784690911
+      },
+      "g": 18,
+      "heavy_profiles": 385,
+      "lock": {
+        "den": 1,
+        "num": 11682
+      },
+      "r": 324,
+      "raised": {
+        "den": 1,
+        "num": 683
+      },
+      "ratio_to_charge": {
+        "den": 126566694439,
+        "num": 2130563547450
+      },
+      "ratio_to_free": {
+        "den": 685,
+        "num": 11682
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 843052
+      },
+      "twos_per_original_slot": 421201,
+      "x": {
+        "den": 1,
+        "num": 649
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 11701
+      },
+      "free_charge": {
+        "den": 12344296038470569,
+        "num": 144551687564324870035
+      },
+      "g": 18,
+      "heavy_profiles": 385,
+      "lock": {
+        "den": 1,
+        "num": 209970
+      },
+      "r": 5832,
+      "raised": {
+        "den": 1,
+        "num": 11699
+      },
+      "ratio_to_charge": {
+        "den": 12391914921930979,
+        "num": 222197328692470242
+      },
+      "ratio_to_free": {
+        "den": 11701,
+        "num": 209970
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 272156116
+      },
+      "twos_per_original_slot": 136072225,
+      "x": {
+        "den": 1,
+        "num": 11665
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 77
+      },
+      "free_charge": {
+        "den": 2343110,
+        "num": 201573177
+      },
+      "g": 19,
+      "heavy_profiles": 490,
+      "lock": {
+        "den": 1,
+        "num": 741
+      },
+      "r": 19,
+      "raised": {
+        "den": 1,
+        "num": 75
+      },
+      "ratio_to_charge": {
+        "den": 5168543,
+        "num": 44519090
+      },
+      "ratio_to_free": {
+        "den": 77,
+        "num": 741
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 3082
+      },
+      "twos_per_original_slot": 1521,
+      "x": {
+        "den": 1,
+        "num": 39
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 761
+      },
+      "free_charge": {
+        "den": 273434574155,
+        "num": 210674166098469
+      },
+      "g": 19,
+      "heavy_profiles": 490,
+      "lock": {
+        "den": 1,
+        "num": 13737
+      },
+      "r": 361,
+      "raised": {
+        "den": 1,
+        "num": 759
+      },
+      "ratio_to_charge": {
+        "den": 291388888103,
+        "num": 5195256908945
+      },
+      "ratio_to_free": {
+        "den": 761,
+        "num": 13737
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1046182
+      },
+      "twos_per_original_slot": 522729,
+      "x": {
+        "den": 1,
+        "num": 723
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 13757
+      },
+      "free_charge": {
+        "den": 35424656873633930,
+        "num": 487673489794306035417
+      },
+      "g": 19,
+      "heavy_profiles": 490,
+      "lock": {
+        "den": 1,
+        "num": 260661
+      },
+      "r": 6859,
+      "raised": {
+        "den": 1,
+        "num": 13755
+      },
+      "ratio_to_charge": {
+        "den": 35547305911094543,
+        "num": 673068480599044670
+      },
+      "ratio_to_free": {
+        "den": 13757,
+        "num": 260661
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 376435642
+      },
+      "twos_per_original_slot": 188210961,
+      "x": {
+        "den": 1,
+        "num": 13719
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 81
+      },
+      "free_charge": {
+        "den": 1906821,
+        "num": 172618241
+      },
+      "g": 20,
+      "heavy_profiles": 627,
+      "lock": {
+        "den": 1,
+        "num": 820
+      },
+      "r": 20,
+      "raised": {
+        "den": 1,
+        "num": 79
+      },
+      "ratio_to_charge": {
+        "den": 4210201,
+        "num": 38136420
+      },
+      "ratio_to_free": {
+        "den": 81,
+        "num": 820
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 3404
+      },
+      "twos_per_original_slot": 1681,
+      "x": {
+        "den": 1,
+        "num": 41
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 841
+      },
+      "free_charge": {
+        "den": 823817609203,
+        "num": 701048247763743
+      },
+      "g": 20,
+      "heavy_profiles": 627,
+      "lock": {
+        "den": 1,
+        "num": 16020
+      },
+      "r": 400,
+      "raised": {
+        "den": 1,
+        "num": 839
+      },
+      "ratio_to_charge": {
+        "den": 875216289343,
+        "num": 16476352184060
+      },
+      "ratio_to_free": {
+        "den": 841,
+        "num": 16020
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1284004
+      },
+      "twos_per_original_slot": 641601,
+      "x": {
+        "den": 1,
+        "num": 801
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 16041
+      },
+      "free_charge": {
+        "den": 43702955946728001,
+        "num": 701476091279917357381
+      },
+      "g": 20,
+      "heavy_profiles": 627,
+      "lock": {
+        "den": 1,
+        "num": 320020
+      },
+      "r": 8000,
+      "raised": {
+        "den": 1,
+        "num": 16039
+      },
+      "ratio_to_charge": {
+        "den": 43839515735261381,
+        "num": 874059118934560020
+      },
+      "ratio_to_free": {
+        "den": 16041,
+        "num": 320020
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 512080004
+      },
+      "twos_per_original_slot": 256032001,
+      "x": {
+        "den": 1,
+        "num": 16001
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 85
+      },
+      "free_charge": {
+        "den": 1152855,
+        "num": 109550627
+      },
+      "g": 21,
+      "heavy_profiles": 792,
+      "lock": {
+        "den": 1,
+        "num": 903
+      },
+      "r": 21,
+      "raised": {
+        "den": 1,
+        "num": 83
+      },
+      "ratio_to_charge": {
+        "den": 2547689,
+        "num": 24209955
+      },
+      "ratio_to_free": {
+        "den": 85,
+        "num": 903
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 3742
+      },
+      "twos_per_original_slot": 1849,
+      "x": {
+        "den": 1,
+        "num": 43
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 925
+      },
+      "free_charge": {
+        "den": 202753056545,
+        "num": 189670669229647
+      },
+      "g": 21,
+      "heavy_profiles": 792,
+      "lock": {
+        "den": 1,
+        "num": 18543
+      },
+      "r": 441,
+      "raised": {
+        "den": 1,
+        "num": 923
+      },
+      "ratio_to_charge": {
+        "den": 214802569909,
+        "num": 4257814187445
+      },
+      "ratio_to_free": {
+        "den": 925,
+        "num": 18543
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1560262
+      },
+      "twos_per_original_slot": 779689,
+      "x": {
+        "den": 1,
+        "num": 883
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 18565
+      },
+      "free_charge": {
+        "den": 39240612278984435,
+        "num": 728913948903189222667
+      },
+      "g": 21,
+      "heavy_profiles": 792,
+      "lock": {
+        "den": 1,
+        "num": 388983
+      },
+      "r": 9261,
+      "raised": {
+        "den": 1,
+        "num": 18563
+      },
+      "ratio_to_charge": {
+        "den": 39351830097888529,
+        "num": 824052857858673135
+      },
+      "ratio_to_free": {
+        "den": 18565,
+        "num": 388983
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 686221582
+      },
+      "twos_per_original_slot": 343101529,
+      "x": {
+        "den": 1,
+        "num": 18523
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 89
+      },
+      "free_charge": {
+        "den": 8292397,
+        "num": 825295815
+      },
+      "g": 22,
+      "heavy_profiles": 1002,
+      "lock": {
+        "den": 1,
+        "num": 990
+      },
+      "r": 22,
+      "raised": {
+        "den": 1,
+        "num": 87
+      },
+      "ratio_to_charge": {
+        "den": 18339907,
+        "num": 182432734
+      },
+      "ratio_to_free": {
+        "den": 89,
+        "num": 990
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 4096
+      },
+      "twos_per_original_slot": 2025,
+      "x": {
+        "den": 1,
+        "num": 45
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 1013
+      },
+      "free_charge": {
+        "den": 1764205372735,
+        "num": 1806506299098537
+      },
+      "g": 22,
+      "heavy_profiles": 1002,
+      "lock": {
+        "den": 1,
+        "num": 21318
+      },
+      "r": 484,
+      "raised": {
+        "den": 1,
+        "num": 1011
+      },
+      "ratio_to_charge": {
+        "den": 1864299586273,
+        "num": 38812518200170
+      },
+      "ratio_to_free": {
+        "den": 1013,
+        "num": 21318
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1878892
+      },
+      "twos_per_original_slot": 938961,
+      "x": {
+        "den": 1,
+        "num": 969
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 21341
+      },
+      "free_charge": {
+        "den": 411447014380295083,
+        "num": 8785216226044395516261
+      },
+      "g": 22,
+      "heavy_profiles": 1002,
+      "lock": {
+        "den": 1,
+        "num": 468534
+      },
+      "r": 10648,
+      "raised": {
+        "den": 1,
+        "num": 21339
+      },
+      "ratio_to_charge": {
+        "den": 412509565950340213,
+        "num": 9051834316366491826
+      },
+      "ratio_to_free": {
+        "den": 21341,
+        "num": 468534
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 907145716
+      },
+      "twos_per_original_slot": 453562209,
+      "x": {
+        "den": 1,
+        "num": 21297
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 93
+      },
+      "free_charge": {
+        "den": 182652,
+        "num": 19000079
+      },
+      "g": 23,
+      "heavy_profiles": 1255,
+      "lock": {
+        "den": 1,
+        "num": 1081
+      },
+      "r": 23,
+      "raised": {
+        "den": 1,
+        "num": 91
+      },
+      "ratio_to_charge": {
+        "den": 404257,
+        "num": 4200996
+      },
+      "ratio_to_free": {
+        "den": 93,
+        "num": 1081
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 4466
+      },
+      "twos_per_original_slot": 2209,
+      "x": {
+        "den": 1,
+        "num": 47
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 1105
+      },
+      "free_charge": {
+        "den": 1258313457815,
+        "num": 1404879679068069
+      },
+      "g": 23,
+      "heavy_profiles": 1255,
+      "lock": {
+        "den": 1,
+        "num": 24357
+      },
+      "r": 529,
+      "raised": {
+        "den": 1,
+        "num": 1103
+      },
+      "ratio_to_charge": {
+        "den": 1326609706391,
+        "num": 28941209529745
+      },
+      "ratio_to_free": {
+        "den": 1105,
+        "num": 24357
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2244022
+      },
+      "twos_per_original_slot": 1121481,
+      "x": {
+        "den": 1,
+        "num": 1059
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 24381
+      },
+      "free_charge": {
+        "den": 116899612283118132,
+        "num": 2851473682135047592295
+      },
+      "g": 23,
+      "heavy_profiles": 1255,
+      "lock": {
+        "den": 1,
+        "num": 559705
+      },
+      "r": 12167,
+      "raised": {
+        "den": 1,
+        "num": 24379
+      },
+      "ratio_to_charge": {
+        "den": 117175824209371177,
+        "num": 2688691082511717036
+      },
+      "ratio_to_free": {
+        "den": 24381,
+        "num": 559705
+      },
+      "sign": {
+        "den": 1,
+        "num": -1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1184408786
+      },
+      "twos_per_original_slot": 592192225,
+      "x": {
+        "den": 1,
+        "num": 24335
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 97
+      },
+      "free_charge": {
+        "den": 3882425,
+        "num": 421330273
+      },
+      "g": 24,
+      "heavy_profiles": 1575,
+      "lock": {
+        "den": 1,
+        "num": 1176
+      },
+      "r": 24,
+      "raised": {
+        "den": 1,
+        "num": 95
+      },
+      "ratio_to_charge": {
+        "den": 8598577,
+        "num": 93178200
+      },
+      "ratio_to_free": {
+        "den": 97,
+        "num": 1176
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 4852
+      },
+      "twos_per_original_slot": 2401,
+      "x": {
+        "den": 1,
+        "num": 49
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 1201
+      },
+      "free_charge": {
+        "den": 1178729795905,
+        "num": 1429774733436921
+      },
+      "g": 24,
+      "heavy_profiles": 1575,
+      "lock": {
+        "den": 1,
+        "num": 27672
+      },
+      "r": 576,
+      "raised": {
+        "den": 1,
+        "num": 1199
+      },
+      "ratio_to_charge": {
+        "den": 413349156819,
+        "num": 9429838367240
+      },
+      "ratio_to_free": {
+        "den": 1201,
+        "num": 27672
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 2659972
+      },
+      "twos_per_original_slot": 1329409,
+      "x": {
+        "den": 1,
+        "num": 1153
+      }
+    },
+    {
+      "free": {
+        "den": 1,
+        "num": 27697
+      },
+      "free_charge": {
+        "den": 389613779854401025,
+        "num": 10795807887806713084473
+      },
+      "g": 24,
+      "heavy_profiles": 1575,
+      "lock": {
+        "den": 1,
+        "num": 663576
+      },
+      "r": 13824,
+      "raised": {
+        "den": 1,
+        "num": 27695
+      },
+      "ratio_to_charge": {
+        "den": 130153084352739859,
+        "num": 3116910238835208200
+      },
+      "ratio_to_free": {
+        "den": 27697,
+        "num": 663576
+      },
+      "sign": {
+        "den": 1,
+        "num": 1
+      },
+      "strict_capacity": {
+        "den": 1,
+        "num": 1528962052
+      },
+      "twos_per_original_slot": 764467201,
+      "x": {
+        "den": 1,
+        "num": 27649
+      }
+    }
+  ],
+  "profiles_visited": 66024
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Model-only",
+  "framework": "Zero-float period-2 Poisson-Bromwich + Bernstein certification of prime-free dual-sector R_f + S_{2m} full-continuum M_crit (zero Type II, exact C^3 O(i^-5) tail)",
+  "note": "R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.942555 (6 modes); P(M=4) > 0.1520, 0.5182, 0.9301"
+}

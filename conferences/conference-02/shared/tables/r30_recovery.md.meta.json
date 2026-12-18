@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "strict slot capacity, positive weights",
+  "note": "Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls."
+}

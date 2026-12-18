@@ -1,0 +1,120 @@
+{
+ "groups": [
+  4,
+  3,
+  2
+ ],
+ "weight": {
+  "num": 1,
+  "den": 31
+ },
+ "cutoff": {
+  "num": 1,
+  "den": 6
+ },
+ "mass_bound": {
+  "num": 3,
+  "den": 31
+ },
+ "permutations": 288,
+ "terms": 17280,
+ "marked_families": 5200,
+ "histogram": [
+  {
+   "unmarked": 0,
+   "sign": {
+    "num": 1,
+    "den": 1
+   },
+   "count": 288
+  },
+  {
+   "unmarked": 1,
+   "sign": {
+    "num": -1,
+    "den": 1
+   },
+   "count": 864
+  },
+  {
+   "unmarked": 2,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 432
+  },
+  {
+   "unmarked": 2,
+   "sign": {
+    "num": 1,
+    "den": 1
+   },
+   "count": 864
+  },
+  {
+   "unmarked": 3,
+   "sign": {
+    "num": -1,
+    "den": 1
+   },
+   "count": 288
+  },
+  {
+   "unmarked": 3,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 960
+  },
+  {
+   "unmarked": 4,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 852
+  },
+  {
+   "unmarked": 5,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 432
+  },
+  {
+   "unmarked": 6,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 164
+  },
+  {
+   "unmarked": 7,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 46
+  },
+  {
+   "unmarked": 8,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 9
+  },
+  {
+   "unmarked": 9,
+   "sign": {
+    "num": 0,
+    "den": 1
+   },
+   "count": 1
+  }
+ ]
+}

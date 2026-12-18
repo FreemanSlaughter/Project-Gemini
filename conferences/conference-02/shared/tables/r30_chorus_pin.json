@@ -1,0 +1,88 @@
+{
+ "narrow_uniform": {
+  "num": 1,
+  "den": 3
+ },
+ "wide_uniform": {
+  "num": 1,
+  "den": 2
+ },
+ "halfwidth": {
+  "num": 1,
+  "den": 12
+ },
+ "examples": [
+  {
+   "pair": {
+    "num": 0,
+    "den": 1
+   },
+   "right": {
+    "num": 4,
+    "den": 3
+   },
+   "narrow": {
+    "num": 2,
+    "den": 3
+   },
+   "wide": {
+    "num": 2,
+    "den": 1
+   }
+  },
+  {
+   "pair": {
+    "num": 1,
+    "den": 3
+   },
+   "right": {
+    "num": 1,
+    "den": 1
+   },
+   "narrow": {
+    "num": 1,
+    "den": 3
+   },
+   "wide": {
+    "num": 1,
+    "den": 1
+   }
+  },
+  {
+   "pair": {
+    "num": 1,
+    "den": 2
+   },
+   "right": {
+    "num": 5,
+    "den": 6
+   },
+   "narrow": {
+    "num": 1,
+    "den": 6
+   },
+   "wide": {
+    "num": 1,
+    "den": 2
+   }
+  },
+  {
+   "pair": {
+    "num": 2,
+    "den": 3
+   },
+   "right": {
+    "num": 2,
+    "den": 3
+   },
+   "narrow": {
+    "num": 0,
+    "den": 1
+   },
+   "wide": {
+    "num": 0,
+    "den": 1
+   }
+  }
+ ]
+}

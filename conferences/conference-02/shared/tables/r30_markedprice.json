@@ -1,0 +1,30 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "Finite marked product, conditional on the analytic error bounds",
+  "rationals": {
+    "reference": {
+      "num": 2048,
+      "den": 21
+    },
+    "with_cutoff": {
+      "num": 4117,
+      "den": 21
+    },
+    "rounded": {
+      "num": 197,
+      "den": 1
+    },
+    "tau": {
+      "num": 1,
+      "den": 4096
+    },
+    "debit": {
+      "num": 197,
+      "den": 4096
+    },
+    "prime_floor": {
+      "num": 571,
+      "den": 4096
+    }
+  }
+}

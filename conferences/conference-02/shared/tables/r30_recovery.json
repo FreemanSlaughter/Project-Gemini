@@ -1,0 +1,313 @@
+{
+  "count_by_minimum_and_recovery": [
+    {
+      "d": 1,
+      "g": 1,
+      "lists": 601
+    },
+    {
+      "d": 2,
+      "g": 2,
+      "lists": 7039
+    },
+    {
+      "d": 3,
+      "g": 2,
+      "lists": 1
+    },
+    {
+      "d": 3,
+      "g": 3,
+      "lists": 31850
+    },
+    {
+      "d": 4,
+      "g": 3,
+      "lists": 2
+    },
+    {
+      "d": 4,
+      "g": 4,
+      "lists": 69360
+    },
+    {
+      "d": 5,
+      "g": 5,
+      "lists": 87570
+    },
+    {
+      "d": 6,
+      "g": 6,
+      "lists": 76837
+    },
+    {
+      "d": 7,
+      "g": 7,
+      "lists": 50222
+    },
+    {
+      "d": 8,
+      "g": 8,
+      "lists": 23208
+    },
+    {
+      "d": 9,
+      "g": 9,
+      "lists": 6005
+    }
+  ],
+  "exceptions": [
+    {
+      "d": 3,
+      "g": 2,
+      "labels": [
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 5
+        }
+      ],
+      "optimum": {
+        "den": 1,
+        "num": 9
+      },
+      "original": {
+        "den": 1,
+        "num": 10
+      },
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    },
+    {
+      "d": 4,
+      "g": 3,
+      "labels": [
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 10
+        }
+      ],
+      "optimum": {
+        "den": 1,
+        "num": 19
+      },
+      "original": {
+        "den": 1,
+        "num": 20
+      },
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    },
+    {
+      "d": 4,
+      "g": 3,
+      "labels": [
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 2
+        },
+        {
+          "den": 1,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 11
+        }
+      ],
+      "optimum": {
+        "den": 1,
+        "num": 20
+      },
+      "original": {
+        "den": 1,
+        "num": 21
+      },
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    }
+  ],
+  "labels": [
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 2
+    },
+    {
+      "den": 1,
+      "num": 5
+    },
+    {
+      "den": 1,
+      "num": 5
+    }
+  ],
+  "price_by_exact_count": [
+    {
+      "price": {
+        "den": 1,
+        "num": 10
+      },
+      "slots": 2
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 9
+      },
+      "slots": 3
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 11
+      },
+      "slots": 4
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 13
+      },
+      "slots": 5
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 15
+      },
+      "slots": 6
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 17
+      },
+      "slots": 7
+    },
+    {
+      "price": {
+        "den": 1,
+        "num": 22
+      },
+      "slots": 8
+    }
+  ],
+  "ratio": {
+    "den": 2,
+    "num": 3
+  },
+  "samples": 352695,
+  "strict_capacity": {
+    "den": 1,
+    "num": 12
+  }
+}

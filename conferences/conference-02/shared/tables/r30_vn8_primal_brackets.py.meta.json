@@ -1,0 +1,5 @@
+{
+  "tier": "Model-only",
+  "framework": "Exact rational primal triangular back-substitution on P_31 and P_35 full Type-I LP (0<=a<=8)",
+  "note": "R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482]"
+}

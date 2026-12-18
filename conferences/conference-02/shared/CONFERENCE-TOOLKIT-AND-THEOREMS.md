@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `233` clean sorry-free Lean 4 modules (`5316` theorems/lemmas, `917` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `270` clean sorry-free Lean 4 modules (`5656` theorems/lemmas, `951` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -1290,6 +1290,153 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r29_triple_wave.json` | 1422 | Elementary | Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted de... |
 | `r29_triple_wave.png` | 173644 | Elementary | Opening view of the r29_triple_wave.html companion to DMS-2026-06 |
 | `r29_triple_wave.py` | 2401 | Elementary | Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted de... |
+| `r30_allowance.json` | 1178 | Elementary | Conditional odd-mode band budgets, no Type II |
+| `r30_allowance.py` | 1375 | Elementary | Conditional odd-mode band budgets, no Type II |
+| `r30_centerwidth.json` | 2080 | Exact rational arithmetic | Uniform cap, D <= 2, one corrected ordinary or marked inequality |
+| `r30_centerwidth.md` | 7650 |  |  |
+| `r30_centerwidth.py` | 2245 |  |  |
+| `r30_chorus_clip_dual.json` | 5829907 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_cross.json` | 885 | Elementary + prior reference masses | Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md. |
+| `r30_chorus_cross.md` | 3218 | Elementary + prior reference masses | Crossings, .1863 signed and .1929 clipped. |
+| `r30_chorus_cross.py` | 7330 | Elementary + prior reference masses | Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md. |
+| `r30_chorus_cross_dual.json` | 10001633 | Elementary + prior reference masses | Split crossings .1863 signed and .1929 clipped. See r30_chorus_cross.md. |
+| `r30_chorus_eight.json` | 1049 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_eight.py` | 2414 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_eight_dual.json` | 4663 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_fiber.json` | 29665 | Elementary, R26/R28 prices | C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights. |
+| `r30_chorus_fiber.md` | 4300 | Elementary, R26/R28 prices | C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights. |
+| `r30_chorus_fiber.py` | 2940 | Elementary, R26/R28 prices | C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights. |
+| `r30_chorus_flux.json` | 860 | Elementary + prior reference masses | C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md. |
+| `r30_chorus_flux.md` | 4963 | Elementary + prior reference masses | C126 zero-integral derivative .187 signed .1932 clipped. |
+| `r30_chorus_flux.py` | 6976 | Elementary + prior reference masses | C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md. |
+| `r30_chorus_flux_dual.json` | 5632922 | Elementary + prior reference masses | C126 split interval derivative .187 signed .1932 clipped. See r30_chorus_flux.md. |
+| `r30_chorus_joint.json` | 851 | Elementary + earlier free prices | 924 joint exact duals, .191 signed .196 clipped. |
+| `r30_chorus_joint.md` | 4118 | Elementary + earlier free prices | 924 joint exact duals, .191 signed .196 clipped. |
+| `r30_chorus_joint.py` | 4719 | Elementary + earlier free prices | 924 joint exact duals, .191 signed .196 clipped. |
+| `r30_chorus_joint_dual.json` | 3131843 | Elementary + earlier free prices | 924 joint exact duals, .191 signed .196 clipped. |
+| `r30_chorus_pin.json` | 939 | Elementary | Pointwise pinning forces a_1=1 even on narrow band. |
+| `r30_chorus_pin.md` | 3326 | Elementary | Pointwise pinning forces a_1=1 even on narrow band. |
+| `r30_chorus_pin.py` | 1051 | Elementary | Pointwise pinning forces a_1=1 even on narrow band. |
+| `r30_chorus_scale.json` | 838 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_scale.md` | 5627 | Elementary + prior reference masses | C126 width, 8-part orbit bounds and cell 10 refinement, .190 signed and .195 clipped. |
+| `r30_chorus_scale.py` | 5564 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_seven.json` | 9710 | Elementary rational arithmetic | Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203. |
+| `r30_chorus_seven.md` | 4507 | Elementary rational arithmetic | Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203. |
+| `r30_chorus_seven.py` | 4414 | Elementary rational arithmetic | Two disjoint six-part mergers force mean <=995/183 and save >8952 trillionths at .203. |
+| `r30_chorus_ten.json` | 138 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_ten.py` | 1855 | Elementary + prior reference masses | Joint width and 8-tail prices for .190 signed .195 clipped. See r30_chorus_scale.md. |
+| `r30_chorus_twentyone.json` | 5575 | Elementary and R26/R28 exact prices | C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201. |
+| `r30_chorus_twentyone.md` | 6224 | Elementary and R26/R28 exact prices | C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201. |
+| `r30_chorus_twentyone.py` | 4354 | Elementary and R26/R28 exact prices | C126 signed price <.000735161881. Clipped <.000736728419 at 1201/201. |
+| `r30_continuum_sparse_c3_tail.json` | 5976 |  |  |
+| `r30_continuum_sparse_c3_tail_verify.py` | 27567 |  |  |
+| `r30_converse.json` | 2654 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_converse.md` | 3979 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_converse.py` | 3019 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_cycle_packing.json` | 1309 | Elementary | Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean. |
+| `r30_cycle_packing.md` | 2387 | Elementary | Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean. |
+| `r30_cycle_packing.py` | 2240 | Elementary | Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean. |
+| `r30_dampedlength.json` | 2505 | Exact rational arithmetic | Full simplex, fixed signs, corrected ordinary or marked projection and D <= 2 |
+| `r30_dampedlength.md` | 5346 |  |  |
+| `r30_dampedlength.py` | 2042 |  |  |
+| `r30_deficit.json` | 443 | Elementary | Full simplex projected equations alone, cap 47/20 |
+| `r30_deficit.md` | 1832 | Elementary | Full simplex projected equations alone, cap 47/20 |
+| `r30_deficit.py` | 1578 | Elementary | Full simplex projected equations alone, cap 47/20 |
+| `r30_extra.json` | 31409 | Elementary | Square-root dependence on the extra-slot budget. Explicit matching odd-weight family. |
+| `r30_extra.md` | 4333 | Elementary | Square-root dependence on the extra-slot budget. Explicit matching odd-weight family. |
+| `r30_extra.py` | 2324 | Elementary | Square-root dependence on the extra-slot budget. Explicit matching odd-weight family. |
+| `r30_far.json` | 396 | Elementary | Full simplex with odd mode equations and no Type II |
+| `r30_far.md` | 1807 | Elementary | Full simplex with odd mode equations and no Type II |
+| `r30_far.py` | 1834 | Elementary | Full simplex with odd mode equations and no Type II |
+| `r30_five.json` | 7270 | Elementary | Odd projections through frequency nine, full simplex, no Type II |
+| `r30_five.md` | 6685 | Elementary | Odd projections through frequency nine, full simplex, no Type II |
+| `r30_five.py` | 6344 | Elementary | Odd projections through frequency nine, full simplex, no Type II |
+| `r30_giant_pb_half_zero_float_cert.json` | 13178 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF | Exact rational JSON for PB-half giant bounds & J=8 vs J=3 strict separation |
+| `r30_giant_pb_half_zero_float_cert.md` | 4412 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF | Proof documentation for PB-half giant refinement and J=8 vs J=3 strict separation |
+| `r30_giant_pb_half_zero_float_cert.py` | 21044 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF | 3s zero-float PB-half giant refinement: J=8 > 2.351686 > 47/20 > 2.34908102 (strictly separates J=8 from J=... |
+| `r30_inkcap.json` | 21530 | elementary | Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails. |
+| `r30_inkcap.md` | 1970 | elementary | Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails. |
+| `r30_inkcap.py` | 2180 | elementary | Direct sliding integral check. python3 -I r30_inkcap.py replays 25 pairs. --red drops the cap and fails. |
+| `r30_inkdamp.json` | 1532 | elementary | Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width. |
+| `r30_inkdamp.md` | 2978 | elementary | Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width. |
+| `r30_inkdamp.py` | 1078 | elementary | Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width. |
+| `r30_joint_low.json` | 10390 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_joint_low.py` | 698 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_joint_mid.json` | 6968 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_joint_mid.py` | 634 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_joint_packing.json` | 2686 | Elementary | First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once. |
+| `r30_joint_packing.md` | 4261 | Elementary | First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once. |
+| `r30_joint_packing.py` | 3256 | Elementary | First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once. |
+| `r30_low.json` | 10474 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_low.md` | 4191 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_low.py` | 9278 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_markedcut.json` | 848 | Exact rational arithmetic | Smooth cutoff of marked and ordinary subset products, M <= N |
+| `r30_markedcut.md` | 4035 |  |  |
+| `r30_markedcut.py` | 1938 |  |  |
+| `r30_markedprice.json` | 502 | Exact rational arithmetic | Finite marked product, conditional on the analytic error bounds |
+| `r30_markedprice.py` | 1555 |  |  |
+| `r30_mass.json` | 3502 | Elementary | Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program. |
+| `r30_mass.md` | 3071 | Elementary | Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program. |
+| `r30_mass.py` | 2476 | Elementary | Sharp second-moment estimates for the surviving mass in cycle packing. Exact strict-capacity dynamic program. |
+| `r30_mid.json` | 7045 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_mid.md` | 1316 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_mid.py` | 2241 | Elementary | Full simplex, projected odd modes without Type II |
+| `r30_narrow.json` | 1419 | Elementary | Full simplex, projected initial odd modes alone |
+| `r30_narrow.md` | 2750 | Elementary | Full simplex, projected initial odd modes alone |
+| `r30_narrow.py` | 2255 | Elementary | Full simplex, projected initial odd modes alone |
+| `r30_oddendpoint.json` | 1771 | Exact rational arithmetic | B.6 odd Laplace rates under one ordinary projection, with the center integral left separate |
+| `r30_oddendpoint.md` | 6466 |  |  |
+| `r30_oddendpoint.py` | 1850 |  |  |
+| `r30_pair.json` | 8159 | Elementary | Full simplex projected odd modes, power weights, no Type II |
+| `r30_pair.md` | 1697 | Elementary | Full simplex projected odd modes, power weights, no Type II |
+| `r30_pair.py` | 3759 | Elementary | Full simplex projected odd modes, power weights, no Type II |
+| `r30_pouly_ladder_wh_gb_zero_float_cert.json` | 30269 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017) | Exact rational JSON for J=4,6,8 w_h + Ink ODE + Giant/Balanced ladder |
+| `r30_pouly_ladder_wh_gb_zero_float_cert.md` | 9439 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017) | Proof documentation for J=4,6,8 w_h + Ink ODE + Giant/Balanced pure-int ladder |
+| `r30_pouly_ladder_wh_gb_zero_float_cert.py` | 44310 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017) | 100% zero-float pure-int monotone ladder: J=4 > 2.256163, J=6 > 2.331215, J=8 > 2.331660 |
+| `r30_primal_ub.py` | 6189 |  |  |
+| `r30_primal_ub_n31.json` | 169793 |  |  |
+| `r30_primefree_dual_modes.json` | 7085 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
+| `r30_primefree_dual_modes.md` | 5482 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
+| `r30_primefree_dual_modes.py` | 30080 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
+| `r30_recovery.json` | 4229 | Elementary | Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls. |
+| `r30_recovery.md` | 3960 | Elementary | Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls. |
+| `r30_recovery.py` | 2603 | Elementary | Exact recovery within floor(3g/2) slots. Sharp uniform factor, 352695 exact cases, two red controls. |
+| `r30_rime_continuum_type2_poisson.json` | 20097 | Elementary / Pure Analysis | Round 30 exact rational 6-arm true-continuum certificate (g2/g761/g431: [1/4,1/3] M>=4.716/5.618/4.860 >> 4... |
+| `r30_rime_continuum_type2_poisson_cert.py` | 104363 | Elementary / Pure Analysis | Round 30 zero-float 6-arm true-continuum verifier (g2/g761/g431 on [1/4,1/3] and [1/4,7/20], 6/6 failing --... |
+| `r30_rough14_10mode_inf.json` | 7713 |  |  |
+| `r30_rough14_10mode_inf_verify.py` | 30050 |  |  |
+| `r30_saturated.json` | 51453 | Elementary | Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition. |
+| `r30_saturated.md` | 3676 | Elementary | Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition. |
+| `r30_saturated.py` | 2545 | Elementary | Sharp factor g for slot-limited survivor mass, exact one-unit and extra-slot transition. |
+| `r30_slots.json` | 6357 | Elementary | Exact mass threshold and sharp range for detection by gk+1 labels. Three controls. |
+| `r30_slots.md` | 4170 | Elementary | Exact mass threshold and sharp range for detection by gk+1 labels. Three controls. |
+| `r30_slots.py` | 3278 | Elementary | Exact mass threshold and sharp range for detection by gk+1 labels. Three controls. |
+| `r30_treecap.json` | 6870 |  |  |
+| `r30_treecap.md` | 8339 |  |  |
+| `r30_treecap.py` | 3159 |  |  |
+| `r30_treemodes.json` | 7409 |  |  |
+| `r30_treemodes.md` | 6905 |  |  |
+| `r30_treemodes.py` | 2225 |  |  |
+| `r30_treesplice.json` | 1460 |  |  |
+| `r30_treesplice.md` | 5532 |  |  |
+| `r30_treesplice.py` | 2407 |  |  |
+| `r30_two.json` | 1188 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_two.md` | 1470 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_two.py` | 1432 | Elementary | Full simplex with projected odd modes only, no Type II |
+| `r30_twoballots.json` | 1164 | Exact rational arithmetic | B.6 center on full simplex under uniform cap and one ordinary test |
+| `r30_twoballots.md` | 9318 |  |  |
+| `r30_twoballots.py` | 1888 |  |  |
+| `r30_variable.json` | 522 | Elementary | Illustrative extremal coordinate repair only, no grid assumptions |
+| `r30_variable.py` | 835 | Elementary | Illustrative extremal coordinate repair only, no grid assumptions |
+| `r30_vn8_primal_brackets.json` | 316254 | Model-only | R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482] |
+| `r30_vn8_primal_brackets.md` | 2873 | Model-only | R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482] |
+| `r30_vn8_primal_brackets.py` | 9323 | Model-only | R30 two-sided brackets V_31(8) in [0.434103, 0.4341680] and V_35(8) in [0.425361, 0.4254482] |
+| `r30_vn8_primal_n39.json` | 494767 | Model-only | R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows) |
+| `r30_vn8_primal_n39.md` | 1829 | Model-only | R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows) |
+| `r30_vn8_primal_n39.py` | 7860 | Model-only | R30 two-sided bracket V_39(8) in [0.417224, 0.4173641] (31185 cols, 1597 exact rows) |
+| `r30_widthfamily.json` | 3118 | Exact rational arithmetic | Two limiting Gaussian center responses, widths in ratio 1 to 2 |
+| `r30_widthfamily.md` | 8825 |  |  |
+| `r30_widthfamily.py` | 2011 |  |  |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

@@ -1,0 +1,184 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "Two limiting Gaussian center responses, widths in ratio 1 to 2",
+  "rationals": {
+    "a_upper": {
+      "num": 1403,
+      "den": 1920
+    },
+    "b_lower": {
+      "num": 44988761,
+      "den": 96768000
+    },
+    "c_upper": {
+      "num": 6751,
+      "den": 37800
+    },
+    "det_lower": {
+      "num": 49,
+      "den": 1250
+    }
+  },
+  "counts": [
+    {
+      "h": 1,
+      "balanced": 2,
+      "signed": -2
+    },
+    {
+      "h": 2,
+      "balanced": 6,
+      "signed": 6
+    },
+    {
+      "h": 3,
+      "balanced": 20,
+      "signed": -20
+    },
+    {
+      "h": 4,
+      "balanced": 70,
+      "signed": 70
+    },
+    {
+      "h": 5,
+      "balanced": 252,
+      "signed": -252
+    },
+    {
+      "h": 6,
+      "balanced": 924,
+      "signed": 924
+    },
+    {
+      "h": 7,
+      "balanced": 3432,
+      "signed": -3432
+    },
+    {
+      "h": 8,
+      "balanced": 12870,
+      "signed": 12870
+    },
+    {
+      "h": 9,
+      "balanced": 48620,
+      "signed": -48620
+    },
+    {
+      "h": 10,
+      "balanced": 184756,
+      "signed": 184756
+    },
+    {
+      "h": 11,
+      "balanced": 705432,
+      "signed": -705432
+    },
+    {
+      "h": 12,
+      "balanced": 2704156,
+      "signed": 2704156
+    },
+    {
+      "h": 13,
+      "balanced": 10400600,
+      "signed": -10400600
+    },
+    {
+      "h": 14,
+      "balanced": 40116600,
+      "signed": 40116600
+    },
+    {
+      "h": 15,
+      "balanced": 155117520,
+      "signed": -155117520
+    },
+    {
+      "h": 16,
+      "balanced": 601080390,
+      "signed": 601080390
+    },
+    {
+      "h": 17,
+      "balanced": 2333606220,
+      "signed": -2333606220
+    },
+    {
+      "h": 18,
+      "balanced": 9075135300,
+      "signed": 9075135300
+    },
+    {
+      "h": 19,
+      "balanced": 35345263800,
+      "signed": -35345263800
+    },
+    {
+      "h": 20,
+      "balanced": 137846528820,
+      "signed": 137846528820
+    },
+    {
+      "h": 21,
+      "balanced": 538257874440,
+      "signed": -538257874440
+    },
+    {
+      "h": 22,
+      "balanced": 2104098963720,
+      "signed": 2104098963720
+    },
+    {
+      "h": 23,
+      "balanced": 8233430727600,
+      "signed": -8233430727600
+    },
+    {
+      "h": 24,
+      "balanced": 32247603683100,
+      "signed": 32247603683100
+    },
+    {
+      "h": 25,
+      "balanced": 126410606437752,
+      "signed": -126410606437752
+    },
+    {
+      "h": 26,
+      "balanced": 495918532948104,
+      "signed": 495918532948104
+    },
+    {
+      "h": 27,
+      "balanced": 1946939425648112,
+      "signed": -1946939425648112
+    },
+    {
+      "h": 28,
+      "balanced": 7648690600760440,
+      "signed": 7648690600760440
+    },
+    {
+      "h": 29,
+      "balanced": 30067266499541040,
+      "signed": -30067266499541040
+    },
+    {
+      "h": 30,
+      "balanced": 118264581564861424,
+      "signed": 118264581564861424
+    },
+    {
+      "h": 31,
+      "balanced": 465428353255261088,
+      "signed": -465428353255261088
+    },
+    {
+      "h": 32,
+      "balanced": 1832624140942590534,
+      "signed": 1832624140942590534
+    }
+  ]
+}

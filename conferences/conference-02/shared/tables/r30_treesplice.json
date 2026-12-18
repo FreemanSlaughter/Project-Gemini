@@ -1,0 +1,90 @@
+{
+  "scope": "one dyadic width with four projected modes of zero coefficient sum",
+  "min_m": 512,
+  "cap_factor": {
+    "num": 288230376151711744,
+    "den": 1
+  },
+  "height_drift": {
+    "num": 1,
+    "den": 262144
+  },
+  "margins": {
+    "tilt": {
+      "num": 15730721,
+      "den": 100000000
+    },
+    "exponential": {
+      "num": 3417554501,
+      "den": 1638400
+    },
+    "fourier": {
+      "num": 64,
+      "den": 3
+    },
+    "sum": {
+      "num": 720896,
+      "den": 1
+    },
+    "tail": {
+      "num": 3,
+      "den": 40
+    },
+    "slope": {
+      "num": 2869,
+      "den": 10240
+    },
+    "entries": {
+      "num": 7880553,
+      "den": 12500000
+    },
+    "det": {
+      "num": 43031451136304991896139,
+      "den": 500000000000000000000000
+    },
+    "drift": {
+      "num": 1,
+      "den": 1048576
+    },
+    "lower": {
+      "num": 40650001,
+      "den": 100000000
+    },
+    "upper": {
+      "num": 131,
+      "den": 25000000
+    },
+    "repaired": {
+      "num": 73103,
+      "den": 163840000
+    },
+    "background": {
+      "num": 1489,
+      "den": 2000
+    },
+    "ordinary": {
+      "num": 77,
+      "den": 80
+    },
+    "marked": {
+      "num": 45,
+      "den": 7
+    },
+    "deficit": {
+      "num": 152969,
+      "den": 5242880
+    },
+    "response": {
+      "num": 28307,
+      "den": 7864320
+    },
+    "gain": {
+      "num": 1,
+      "den": 20
+    },
+    "cap": {
+      "num": 144115188075855868,
+      "den": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Strict fixed slots, positive label masses, unrestricted permutations per slot",
+  "note": "First fit in descending order realizes the sharp slot window and the second-moment cancellation bound at once."
+}

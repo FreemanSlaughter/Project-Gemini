@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `233` clean sorry-free modules (`5316` theorems/lemmas, `917` defs, `62700` lines, `0` sorry).
+Generated from `270` clean sorry-free modules (`5656` theorems/lemmas, `951` defs, `68233` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `143` modules, `2703` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `180` modules, `3043` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -6476,3 +6476,414 @@ Generated from `233` clean sorry-free modules (`5316` theorems/lemmas, `917` def
 - L39: `theorem continuous_gate` -- Monotone form: any absolute tail `B <= 1117459/125000` keeps the ratio above `2.013309`.
 - L49: `theorem continuous_at_two` -- Prime floor at `M = 2`: if `g(0) p + 2 C >= E` with `g(0) <= 17 * 1.414213562374` and `C = 13792223/10^6`, `E = 27768018/10^6`, then `p > 0.007635`.
 - L58: `theorem surplus_244` -- The surplus of the harmonic-244 route at `M = 2`: `E - 2 C = 1.68670751`, with `E = 27.768018` and `C = 2608131049/200000000 = 13.040655245`.
+## `ConferenceNotes.Conf2Round30.CenterWidth` (9 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/CenterWidth.lean`)
+- L14: `theorem sine_budget` -- Gaussian moments after evaluation and the resulting sine density budget.
+- L20: `theorem square_budget` -- Rational comparisons for the kernel and the two squared norms.
+- L29: `theorem center_exponent` -- The center exponent multiplied by eighteen has the required affine form.
+- L35: `theorem exponent_gates` -- Clearing the seventeenth root gives a strict saving at 11.6183.
+- L42: `theorem exponent_red` -- Even without a logarithmic overhead the same interpolation fails at 11.6182.
+- L47: `theorem log_cost` -- The loss from the logarithmic width is absorbed by the exponent margin. Here x is the binary logarithm of the cap and u that of the smoothing width.
+- L57: `theorem center_debit` -- The price bound after summing all center bands, including the unweighted tail.
+- L62: `theorem prime_floor` -- The prime floor includes the optional marked correction of size 2 to the minus 22.
+- L69: `theorem log_modes` -- The dyadic choice uses at most the stated number of odd indices in logarithms.
+## `ConferenceNotes.Conf2Round30.CyclePacking` (11 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round30/CyclePacking.lean`)
+- L18: `theorem cycle_parity` -- The length of the full cycle partition includes the fixed points.
+- L31: `theorem one_group` -- A single group contributes 1 for no labels, -1 for one label and 0 otherwise.
+- L51: `theorem cycle_packing` -- For fixed marked cycles, sum over every completion, with multiplicity one per permutation. The exponent on the right counts omitted original positions.
+- L66: `theorem surviving_mass` -- The omitted mass of a surviving family is at most the number of groups times the largest individual mass, even for arbitrarily many original labels.
+- L85: `theorem marked_parity` -- In a full permutation preserving the marked labels, the additional occurrence sign of the marked cycles removes exactly their contribution to cycle parity.
+- L98: `theorem marked_cycle_packing` -- In the full sum the marked permutation in each group stays fixed. Add its cycle count twice, once in the total and once in the occurrence sign.
+- L112: `theorem pack_labels` -- A packing below the strict cutoff exists if the average group load plus one maximal label fits. At each insertion choose a group with room to spare.
+- L148: `theorem pack_and_cancel` -- One packing works for every unmarked sublist. A mass above the stated threshold forces exact cancellation of all its completions.
+- L169: `noncomputable def completionEquiv` -- Every extension of a prescribed marked permutation acts freely by a permutation on the complement. This is a bijection, so no orbit-size weights are needed.
+- L197: `theorem full_completion_sum` -- Sum over actual full permutations extending the specified marked cycles, including all singleton cycles on either side of the split.
+- L209: `theorem packed_full_sum` -- Uniform cancellation for every marked restriction of one packing. The leftover labels are the given subset in each group. Both the packing and the strict mas...
+- L228: `theorem singleton_sign` -- A lone unmarked label has sign minus one. This is the sharp boundary for cancellation of unmarked completions in one group.
+## `ConferenceNotes.Conf2Round30.DampedLength` (9 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/DampedLength.lean`)
+- L13: `theorem reciprocal_bracket` -- Apply the previous log two bracket to the reciprocal and bound its binary logarithm.
+- L21: `theorem poisson_cost` -- The normalized Poisson majorants pay for the two lengthwise square estimates.
+- L29: `theorem lengths` -- Successive odd lengths in the two geometric series have total cost below 32.
+- L35: `theorem powers` -- Exponents after the length sum, where t is the reciprocal of twice the binary logarithm.
+- L44: `theorem frequency_totals` -- Low and high dyadic prices after converting the logarithmic average to a point value.
+- L51: `theorem discount` -- The forty-five bit cap discount suffices. Forty-four fails the same comparison.
+- L58: `theorem log_width` -- The cap holds at the rounded cutoff with binary exponent 488 plus log cap over kappa.
+- L64: `theorem absorb` -- The total debit is below the coefficient of the ordinary subset correction.
+- L69: `theorem log_gain` -- Keeping the logarithm gives a smaller count for large caps.
+## `ConferenceNotes.Conf2Round30.ExtraSlot` (13 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/ExtraSlot.lean`)
+- L15: `def Pack` -- A packing of s into nonempty blocks of strictly subcritical mass.
+- L20: `theorem fill` -- Fill the chosen block until no remaining label fits.
+- L49: `theorem compact` -- P is an available cover, possibly extending outside s. Compact it without increasing its peak sum. Each nonfinal slot spends at most one old peak on the unus...
+- L119: `theorem square` -- The squared peak sum of any g-slot packing is at most g times the second moment of the labels.
+- L132: `theorem tradeoff` -- Given an initial feasible g-slot packing P and an arbitrary comparison packing Q, either match Q in g+s slots or pay at most sqrt(g/s) times Q.
+- L168: `theorem deficit` -- A light-only slot loses at least one unit of usable load. Charge the loss in peak value to that wasted capacity.
+- L200: `def regions` -- A count vector on three consecutive intervals.
+- L204: `theorem regions_sum` -- Region totals.
+- L213: `theorem attain_deficit` -- At the matching construction there are t triple-heavy, u single-heavy and s*C light-only slots, where C=x+2n and 2t=s(C-1).
+- L254: `theorem scale` -- Choice of scale for the lower family.
+- L266: `theorem small_budget` -- The local free charge in this family is at most three per original slot.
+- L290: `theorem order_lower` -- The loss is at least sqrt(g/s)/sqrt(72) times even the upper charge for the unrestricted optimum.
+- L317: `theorem choose_odd` -- Round half the target ratio upwards to an odd integer.
+- L342: `theorem uniform_lower` -- The same deficit construction works with arbitrary g/s at least 64. The lower comparison uses the free charge, hence also the free optimum.
+- L363: `theorem family` -- At every integer budget g >= 64s there is a two-weight list fitting g slots whose optimal cost at g+s slots is at least sqrt(g/s)/8 times the unrestricted lo...
+## `ConferenceNotes.Conf2Round30.FiberPrice` (6 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round30/FiberPrice.lean`)
+- L14: `def lower` -- Order-five lower polynomial for $(1-x)^{-7}$.
+- L18: `theorem lower_bound` -- Positive remainder for the reciprocal power expanded at one.
+- L32: `theorem scaling` -- The scaled sum of the five other shares, merged share and split width.
+- L37: `theorem transfer` -- Transfer the scaled product bound to the price. Here P is the product of the six shares times the width, and k is the nonnegative negative-kernel weight.
+- L51: `theorem five_lowest` -- A fifth-order statistic gives a lower bound for the weighted average. The number t separates the five selected entries from all others.
+- L76: `theorem mean_floor` -- The supplied total of the five cheapest homogeneous weights, divided by five and by the number of degree-six coefficients, suffices for both caps.
+- L83: `theorem prices` -- Prices in trillionths at the signed and clipped padding thresholds.
+## `ConferenceNotes.Conf2Round30.FourCells` (7 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round30/FourCells.lean`)
+- L14: `theorem product_box` -- Propagate nonnegative bounds through a determinant term.
+- L33: `def den` -- The den determinant of the scaled system.
+- L37: `theorem den_box` -- Interval propagation through the den determinant.
+- L84: `def first` -- The first determinant of the scaled system.
+- L88: `theorem first_box` -- Interval propagation through the first determinant.
+- L135: `def second` -- The second determinant of the scaled system.
+- L139: `theorem second_box` -- Interval propagation through the second determinant.
+- L186: `def third` -- The third determinant of the scaled system.
+- L190: `theorem third_box` -- Interval propagation through the third determinant.
+- L237: `def fourth` -- The fourth determinant of the scaled system.
+- L241: `theorem fourth_box` -- Interval propagation through the fourth determinant.
+- L289: `theorem solution` -- Each compatible real moment matrix admits a zero-prime solution below 3.948.
+## `ConferenceNotes.Conf2Round30.Island1` (18 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round30/Island1.lean`)
+- L15: `theorem three_fifths_shift_two` -- Three-fifths shift-two gate: with `E >= 2.221439`, `T <= 1.215`, `fifth <= .002849`, `six <= .19309576`, `B <= .34620342`, `S <= .05340517` and `P >= E - T -...
+- L23: `def cycleCount` -- Number of cycles of a permutation, counting fixed points.
+- L28: `theorem cycleCount_sign` -- Sign of the cycle count: `(-1)^(number of cycles) = (-1)^n * sign sigma`, where cycles include fixed points and `n` is the size of the underlying finite type.
+- L48: `theorem cycle_count_sum_zero` -- Cycle-packing cancellation: on a finite type with at least two elements, the sum over all permutations of `(-1)^(number of cycles)` vanishes (compose with a...
+- L63: `theorem cycle_count_sum_unit` -- The hypothesis cannot be dropped: on a one-element type the sum is `-1`.
+- L76: `theorem cycle_parity_cutoff_gate` -- Parity and cutoff gate for the cycle-packing note: for naturals with `M` even, `W <= M`, `n + W = 2M`, `U == r (mod 2)` and `h + xi = M - W + U`, one has `(-...
+- L90: `theorem even_sine_prime_and_even_vanish` -- Prime-free even sine modes: the sine kernel vanishes at both endpoints, and the complement pairing `x 1 - x` flips its sign, so the even-sine sector vanishes...
+- L105: `theorem c3_fifth_order_harmonic_decay` -- Exact `C^3` harmonic decay: if `sum c = 0` and `sum c f2 = 0` over `f = 1, 3, 5, 7`, then the `1/(16u2 - f2)` sum equals the fifth-order form with `f4`.
+- L141: `theorem c3_arm_moment_gates` -- The three arms satisfy `sum c = sum c f2 = 0` and have the stated `sum |c| f4`.
+- L153: `theorem primefree_dual_modes_gates` -- Exact assembly of the three prime-free arms: the `C` totals, the `E/C` brackets and the cap-4 prime floors.
+- L175: `theorem log_two_series_lower` -- Twelve terms of the `log 2` series already exceed `69314718 / 10^8`.
+- L183: `theorem vn8_two_sided_brackets` -- Exact two-sided brackets for `V_31(8)` and `V_35(8)`: the primal objective over the rational `log 2` lower bound lies strictly above the dual bound and at mo...
+- L196: `theorem slater_box_repair` -- Slater box repair: the box constraints on the damped point are exactly the two linear threshold conditions on `lambda`, and `lambda = 1` always lands strictl...
+- L202: `theorem slater_full_damping` -- Full damping always repairs the overshoot when the interior point `s` lies in `(0, M)`.
+- L211: `theorem type2_poisson_rational_gates` -- Rational gates for one Type II band and one filter: with `sq2_hi = 141421357 / 10^8`, the ratio `E / C` lies in the stated bracket, `E - 4 C` clears its floo...
+- L235: `theorem g431_g541_monotone_polys` -- The `g431` and `g541` monotonicity polynomials on `0 <= u <= 1/2`.
+- L247: `theorem a6_exact_simplex_tail` -- Linear algebra for the six-element simplex tail: five strict simplex bounds force `3 sT < 3/4 - 2 b`, hence `sT < 1/36` at `b = 1/3` and `sT < 1/60` at `b =...
+- L259: `theorem vn8_n39_bracket` -- The `V_39(8)` primal bracket: the exact objective over the rational `log 2` lower bound lies above the dual bound and at most the published primal bound, wit...
+- L269: `theorem selberg_gap_tolerances` -- Selberg-gap tolerances for the three prime-free arms: `1 - 4C/E` exceeds 15.17%, 84.16% and 97.76%, and equals `(E - 4C) / E` in each arm.
+## `ConferenceNotes.Conf2Round30.Island2` (20 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/Island2.lean`)
+- L10: `theorem r30_h10_coeff_checks` -- Coefficients of the ten-mode jewel: sum zero, `Sigma f2 |c_f| = 313386`, `g(0) = 1768 sqrt2` since `Sigma c_f sigma_f = 3536` with `sigma_f = +/-1` the sign...
+- L17: `theorem r30_h10_simplex_3` -- `Delta_3`, `N = 476`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L23: `theorem r30_h10_simplex_5` -- `Delta_5`, `N = 224`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L29: `theorem r30_h10_simplex_7` -- `Delta_7`, `N = 168`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L35: `theorem r30_h10_simplex_9` -- `Delta_9`, `N = 182`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L41: `theorem r30_h10_simplex_11` -- `Delta_11`, `N = 210`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L47: `theorem r30_h10_simplex_13` -- `Delta_13`, `N = 280`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= pipage_err_hi` and `max_grid_hi + pipage_err_hi <= sup_Q_ub < 0`.
+- L53: `theorem r30_h10_gates_t14` -- Sector `t = 14`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `1768*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L60: `theorem r30_h10_gates_t13` -- Sector `t = 13`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `1768*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L67: `theorem r30_sqrt2_hi_sq` -- `sqrt2 <= 1414213562373095049/10^18` is supported by its square being at least `2`.
+- L72: `theorem centerwidth_exponent_gate` -- Uniform-cap exponent (room 006): `2^(9/17) < 26/17 - 10000/116183`, expressed as `(26/17 - 10000/116183)^17 > 2^9` with positive base, i.e. `1/(26/17 - 2^(9/...
+- L77: `theorem centerwidth_exponent_11_6182_fails` -- Red control: with `11.6182` the base is below `2^(9/17)`, so the 17th power is below `2^9`.
+- L84: `theorem damp_gates` -- Damping gates (door note 002): `(512 (1 - 2^-21) - 69) * 8607118/10^8 > 38`, then `38 * 17/18 > 35`, and `12 * 2^19 (2^-35 + 2^-512) < 1/4096`.
+- L96: `theorem damp_gates_510_fails` -- Red control: with `510` in place of `512` the width gate fails.
+- L102: `def partRow` -- Partition table of `n <= N` into at most `K` parts (same recursion as in the Round 28 file).
+- L106: `def partTable`
+- L110: `theorem partitions_20_le13` -- Partitions of 20 into at most 13 parts number 597, the grid size of `Delta_13` at `N = 280`.
+- L114: `theorem h10_decimal_gates` -- Decimal prime-floor gates of room note 011, with `sqrt2 < 14142136/10^7`: the rounded `L = 773300` dominates `(156693/2) * (31415927/10^7)^2`, and the two fl...
+- L128: `theorem r30_c3tail_j4` -- `r28_j4`: coefficient sum zero, `Sigma f2|c_f| = 406`, `g(0)/sqrt2 = 17` (`Sigma c_f sigma_f = 2*17`), `E_odd/(pi/sqrt2) = 25/2` (`-Sigma c_f f tau_f = 4*25/...
+- L137: `theorem r30_c3tail_s10` -- `s10_star`: coefficient sum zero, `Sigma f2|c_f| = 68536`, `g(0)/sqrt2 = 1826` (`Sigma c_f sigma_f = 2*1826`), `E_odd/(pi/sqrt2) = 1073/1` (`-Sigma c_f f tau...
+- L146: `theorem r30_c3tail_s12` -- `s12_star`: coefficient sum zero, `Sigma f2|c_f| = 85566`, `g(0)/sqrt2 = 1819` (`Sigma c_f sigma_f = 2*1819`), `E_odd/(pi/sqrt2) = 2087/2` (`-Sigma c_f f tau...
+- L155: `theorem r30_c3tail_s20` -- `s20_star`: coefficient sum zero, `Sigma f2|c_f| = 306168`, `g(0)/sqrt2 = 3616` (`Sigma c_f sigma_f = 2*3616`), `E_odd/(pi/sqrt2) = 1902/1` (`-Sigma c_f f ta...
+## `ConferenceNotes.Conf2Round30.Island3` (17 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/Island3.lean`)
+- L18: `theorem slater_coord` -- Coordinate repair: if `-delta <= a <= 8 + delta`, and the weight `lam` satisfies `delta <= lam * (1 + delta)` and `delta <= lam * (7 + delta)`, then `(1 - la...
+- L32: `theorem slater_weight` -- Any weight `lam >= delta / (1 + delta)` satisfies both inequalities of `slater_coord` (the lower one is the binding one, since `1 + delta <= 7 + delta`).
+- L42: `theorem slater_row` -- The convex combination keeps any linear equality row: if `row a = b` and `row 1 = b`, then `row ((1 - lam) a + lam 1) = b`.
+- L53: `theorem slater_objective` -- The objective of the repaired point is the same convex combination of the objectives: `c . x = (1 - lam) (c . a) + lam (c . 1)`.
+- L62: `theorem cap_gate` -- Scalar gate: `10000 B < 4278 F` with `F > 0` gives `10^6 B < 655^2 F`.
+- L67: `theorem cap_multiplier` -- The multiplier `sqrt (B / F)` of the balanced cap is below `0.655` when `10000 B < 4278 F`.
+- L74: `theorem cap_instance` -- The instance at `h = 1/250`, `k = 7`: balanced `B <= 8.272674` and full `F >= 19.339361` satisfy `10000 B < 4278 F`.
+- L82: `theorem upper_n31` -- Scalar upper gate: from `c . x <= 0.300906361` (exact in the replay) and `log 2 > 0.6931471`, `V <= c . x / log 2 <= 0.434117`.
+- L93: `theorem bracket_n31` -- The two-sided bracket at `n = 31`: the dual lower bound `0.434103` lies below the upper bound `0.434117`, with width `1.4e-5`.
+- L102: `theorem ladder_j4` -- `J = 4`: `C = L + (total + far + band)/2 = 2461525303/200000000` and `E/C = 5553603672/2461525303 > 2.256163`.
+- L110: `theorem ladder_j6` -- `J = 6`: `C = 5526886027/200000000` and `E/C = 12884360520/5526886027 > 2.331215`.
+- L118: `theorem ladder_j8` -- `J = 8`: `C = 964638677/25000000` and `E/C = 8996837949/3858554708 > 2.331660`.
+- L127: `theorem ladder_monotone` -- The ladder is strictly increasing in the displayed lower bounds: `2.256163 < 2.331215 < 2.331660`.
+- L135: `theorem pbhalf_j4` -- PB-half band, `J = 4`: `C = 2457533485 / 200000000` and `E/C = 5553603672 / 2457533485 > (2259828, '1000000')`.
+- L142: `theorem pbhalf_j6` -- PB-half band, `J = 6`: `C = 5491264481 / 200000000` and `E/C = 12884360520 / 5491264481 > (2346337, '1000000')`.
+- L149: `theorem pbhalf_j8` -- PB-half band, `J = 8`: `C = 7651391875 / 200000000` and `E/C = 17993675898 / 7651391875 > (2351686, '1000000')`.
+- L157: `theorem pbhalf_separation` -- Separation: the `J = 8` PB-half ratio clears the `47/20` cap of the two-cell test, which in turn exceeds the three-mode weight bound `117454051/50000000`.
+## `ConferenceNotes.Conf2Round30.JointAllowance` (22 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/JointAllowance.lean`)
+- L14: `theorem reciprocal` -- Truncate the reciprocal on the giant cell with an explicit positive remainder.
+- L28: `theorem interpolation` -- Outward rounding of the endpoints survives one affine interpolation step.
+- L35: `theorem signed_tail` -- An upper endpoint for the signed tail follows by subtracting three lower endpoints.
+- L40: `theorem positivity` -- A strict remaining budget forces positive prime mass under the projected inequality.
+- L46: `theorem moment_4_2` -- The signed moment of order 2 for 4 modes.
+- L51: `theorem moment_4_4` -- The signed moment of order 4 for 4 modes.
+- L56: `theorem moment_4_6` -- The abs moment of order 6 for 4 modes.
+- L61: `theorem far_4` -- Laplace transfer with 4 modes, in ordinary units.
+- L68: `theorem price_4` -- The low-length and signed upper price for 4 modes.
+- L74: `theorem threshold_4` -- The band limit for 4 modes works, and increasing it by one tick fails.
+- L80: `theorem moment_6_2` -- The signed moment of order 2 for 6 modes.
+- L85: `theorem moment_6_4` -- The signed moment of order 4 for 6 modes.
+- L90: `theorem moment_6_6` -- The abs moment of order 6 for 6 modes.
+- L95: `theorem far_6` -- Laplace transfer with 6 modes, in ordinary units.
+- L102: `theorem price_6` -- The low-length and signed upper price for 6 modes.
+- L108: `theorem threshold_6` -- The band limit for 6 modes works, and increasing it by one tick fails.
+- L114: `theorem moment_8_2` -- The signed moment of order 2 for 8 modes.
+- L120: `theorem moment_8_4` -- The signed moment of order 4 for 8 modes.
+- L126: `theorem moment_8_6` -- The abs moment of order 6 for 8 modes.
+- L132: `theorem far_8` -- Laplace transfer with 8 modes, in ordinary units.
+- L139: `theorem price_8` -- The low-length and signed upper price for 8 modes.
+- L145: `theorem threshold_8` -- The band limit for 8 modes works, and increasing it by one tick fails.
+## `ConferenceNotes.Conf2Round30.JointPacking` (12 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/JointPacking.lean`)
+- L16: `def Ordered` -- At the time y entered slot j, earlier slot i already had a blocking subset.
+- L22: `theorem cover` -- A blocking subset pays for the new peak via its local charges.
+- L44: `theorem cost` -- Every survivor uses at most the first peak plus the charges in all slots except the last. This deduction does not require a total mass bound.
+- L67: `theorem insert_first` -- Inserting the minimum into the first slot with enough room preserves order.
+- L105: `theorem count` -- If k labels always fit, rejection requires k labels already present.
+- L115: `theorem last_light` -- A light (k+1)-subset rules out a rejection with exactly k per slot. The last slot plus the new minimum are the k+1 lightest labels.
+- L156: `def Window` -- Below the first threshold no additional test is needed. In the second range every long sublist must contain a light (k+1)-subset.
+- L167: `theorem counts` -- With a common lower bound on every slot's count, a failed insertion gives a second lower bound in addition to the ordinary load bound.
+- L182: `theorem extra` -- If one slot holds an extra item, a failed insertion pays for that slot at the minimum weight and for all other slots at the rejection bound.
+- L201: `theorem room` -- Either of the two mass tests rules out rejection by all slots.
+- L274: `theorem pack_ordered` -- First fit in descending order succeeds throughout the prescribed window.
+- L298: `theorem joint` -- One strict packing cancels every full signed extension sum above the local charge bound. Even the final slot's charges can be removed.
+- L325: `theorem rigid_bin` -- A saturated two-slot example. Either slot necessarily receives exactly one heavy label, since its weight must be odd and there are only two.
+- L360: `theorem overload` -- Two blocks with a seven and seventeen twos apiece fit. Their total surviving peak mass exceeds the unrestricted local bound by 4/5.
+## `ConferenceNotes.Conf2Round30.JointPrice` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/JointPrice.lean`)
+- L14: `theorem scaling` -- Mean of the scaled shares and split width in the product estimate.
+- L18: `theorem transfer` -- Use the order-five lower bound from FiberPrice with the new scaling.
+- L30: `theorem giant_rows` -- Inversion for up to three low blocks with an additional giant.
+- L45: `theorem repair` -- The repair costs at most 5040 E when the permutation identity holds.
+- L56: `theorem deficit` -- Nonnegative row charges and cap charges yield a weighted deficit bound.
+- L67: `theorem prices` -- Prices in trillionths at the two claimed thresholds.
+## `ConferenceNotes.Conf2Round30.MarkedCut` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/MarkedCut.lean`)
+- L15: `theorem transition` -- The transition lies beyond the point where the exponential exceeds three.
+- L22: `theorem near_zero` -- The concavity estimate for the marked majorant absorbs a slope of twelve.
+- L27: `theorem away` -- Away from zero the positive branch of the shifted factor fits the majorant.
+- L36: `theorem spline_cost` -- Spline length, high-frequency suppression, two frequency integrals and dyadic prices.
+- L45: `theorem cutoff_exp` -- The threshold of 160 pays for the marked cutoff under a quadratic cap.
+- L66: `theorem threshold_red` -- Replacing twenty by nineteen fails even the rounded exponential comparison.
+## `ConferenceNotes.Conf2Round30.MarkedPrice` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/MarkedPrice.lean`)
+- L13: `theorem shifted_pole` -- The numerator after removing the empty list has three terms at the shifted pole.
+- L18: `theorem total_cube` -- Clearing the square of the rate in the total integrated majorant gives a cube.
+- L23: `theorem price_bounds` -- The reference sum, cutoff allowance, and failure of twice the proposed multiplier.
+- L29: `theorem prime_bound` -- A single modified test with the indicated endpoint error forces prime weight above 1/8.
+## `ConferenceNotes.Conf2Round30.MassPacking` (12 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/MassPacking.lean`)
+- L14: `def price` -- Charge for a label of mass x.
+- L17: `theorem price_bound` -- The local price admits a uniform quadratic bound.
+- L30: `theorem share` -- Each earlier label pays at least its proportional share of the next maximum.
+- L43: `def peak` -- A heaviest label in each nonempty block. Empty blocks have zero cost.
+- L47: `theorem peak_mem` -- The peak is attained on a nonempty block.
+- L53: `theorem next_block` -- A largest initial segment below capacity pays for every remaining label.
+- L101: `theorem pack` -- Disjoint packing below the strict capacity with a charge on its maxima.
+- L135: `theorem survivor` -- Omitting at most one label per block costs at most the sum of the peaks.
+- L164: `theorem lower` -- Every strict packing pays at least the second moment divided by capacity.
+- L184: `theorem attain` -- Selecting a heaviest omitted label in each block attains the loss.
+- L219: `theorem half` -- A strict bin holds at most one label at or above half capacity.
+- L229: `theorem compare_prices` -- Compare the local charges with both second-moment estimates.
+- L240: `theorem equal_block` -- At mass rho/k the local charge is exact on a block of k-1 labels.
+- L251: `theorem controls` -- The strict-capacity control and the two competing peak totals.
+## `ConferenceNotes.Conf2Round30.MergedSeven` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/MergedSeven.lean`)
+- L18: `theorem weighted_pair` -- Dual inequality for disjoint merges 40 and 20, with the two slots ordered. Each density is written as its alternating sum over low marked subsets.
+- L197: `theorem single_ceiling` -- Upper bound for a single merger of slots 4 and 6. Each density is written as its alternating sum over low marked subsets.
+- L289: `theorem clipped_deficit` -- Averaging the ordered inequalities and clipping both densities at two preserves the total deficit needed in the integral.
+- L299: `theorem ceiling_gap` -- The single ceiling permits the padding target while the common ceiling excludes it.
+- L306: `theorem integrated_loss` -- Given the projected deficit integral and the pointwise weight lower bound, the loss exceeds 8952 trillionths. The volume and projection are independent inputs.
+- L313: `theorem volume_gate` -- The fiber width and arithmetic floor used in the projection.
+## `ConferenceNotes.Conf2Round30.NarrowCells` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/NarrowCells.lean`)
+- L12: `theorem solution` -- Every matrix in the entry intervals has a solution strictly inside the cap.
+- L40: `theorem compare` -- The PB-half six-mode lower threshold lies above both comparison caps.
+- L53: `theorem six` -- A one-sided bound on the three added differences suffices when the first three frequencies agree. The input includes the analytic composite charge.
+- L61: `theorem separate` -- At exact agreement the atom is positive. At zero mass an added difference fails.
+## `ConferenceNotes.Conf2Round30.OddEndpoint` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/OddEndpoint.lean`)
+- L13: `theorem width` -- With the stated rate and order the smoothing width is at most the inverse square root.
+- L27: `theorem rate_saving` -- Clearing the fractional power gives a saving of fifteen binary digits.
+- L32: `theorem margins` -- The small frequency margin leaves room for changing the first coefficient.
+- L39: `theorem normalization` -- The endpoint and residual budgets leave the normalized value above nine tenths.
+- L45: `theorem endpoint_price` -- The reference and cutoff costs of the whole sum after normalization.
+- L51: `theorem endpoint_absorb` -- A single aggregate correction suffices even when the positive sum is unknown.
+## `ConferenceNotes.Conf2Round30.PairScale` (7 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round30/PairScale.lean`)
+- L13: `def cubic` -- Cubic obtained by making the reciprocal estimate exact at two widths.
+- L17: `theorem width` -- The error after multiplication by the width is a square.
+- L27: `theorem tangent` -- The extra seventh argument in AM-GM is the reciprocal scaled product. Here S is the sum of six scaled shares, P their unscaled product, and V the product of...
+- L35: `theorem combine` -- The width polynomial need not be nonnegative when the tangent is.
+- L46: `theorem orbit` -- Orbit averaging: nonnegative densities added to the singleton row give a constant, so the latter row is bounded by the same constant.
+- L54: `theorem tail` -- Bounds from the five exact orbit certificates, and the grouped tail.
+- L61: `theorem replace_cell` -- Replace the old upper quadrature before rounding, allowing one trillionth for the ceiling of the cell being replaced.
+- L67: `theorem prices` -- Comparison in trillionths from the integer replay totals.
+## `ConferenceNotes.Conf2Round30.PinCost` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/PinCost.lean`)
+- L15: `theorem conservation` -- With empty coefficient c, a singleton has density 1-c. For a balanced triple only singleton marks and the empty mark are low.
+- L20: `theorem right_lower` -- Use the upper bound P for each of the two left shares.
+- L24: `theorem left_upper` -- Transfer the lower bound on two right shares back to the left.
+- L29: `theorem narrow` -- Take the essential supremum over the same interval.
+- L33: `theorem wide` -- With all three shares inside the band we have a stronger inequality.
+- L38: `theorem narrow_extremum` -- Two left and one right share, or one left and two right shares.
+- L43: `theorem wide_extremum` -- Uniform pair deviation on the wide band.
+- L46: `theorem uniform` -- The local uniform errors cannot be smaller than one third and one half.
+## `ConferenceNotes.Conf2Round30.PowerWeights` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/PowerWeights.lean`)
+- L13: `theorem tail_6` -- The seven absolute costs add to the reported upper bound at 6 modes.
+- L19: `theorem charge_6` -- Combine both positive low charges and the signed tail at 6 modes.
+- L25: `theorem threshold_6` -- Two lies below the sufficient ratio, which lies below three.
+- L36: `theorem tail_8` -- The seven absolute costs add to the reported upper bound at 8 modes.
+- L42: `theorem charge_8` -- Combine both positive low charges and the signed tail at 8 modes.
+- L48: `theorem threshold_8` -- Two lies below the sufficient ratio, which lies below three.
+## `ConferenceNotes.Conf2Round30.ProjectedGap` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/ProjectedGap.lean`)
+- L13: `theorem charge` -- Assemble the PB-half charge and compare it with the three-mode cap.
+- L25: `theorem budget` -- With residuals E minus observed for each difference against frequency one, the deficit pays for the errors of the first two and last five differences.
+- L34: `theorem miss` -- The last five oriented residuals cannot all be small at zero prime mass.
+- L39: `theorem positive` -- The same cap forces a positive atom under exact projected agreement.
+- L44: `theorem common` -- Independent errors on both groups can also be bounded by a common tolerance.
+- L49: `theorem box_error` -- The quadrature margin for each of the three boxes in the five-mode converse.
+## `ConferenceNotes.Conf2Round30.Recovery` (10 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round30/Recovery.lean`)
+- L8: `def Before`
+- L11: `def Ordered`
+- L15: `theorem arrange` -- Fill the block containing a heaviest remaining label first.
+- L81: `noncomputable def score`
+- L86: `theorem pair`
+- L98: `theorem unavoidable` -- If every slot has a label at least half the capacity, the slot peaks already realize a lower bound on every packing.
+- L131: `theorem score_bound`
+- L171: `theorem heavy` -- A light load with a heavy peak forces later labels above one third.
+- L235: `theorem light` -- Without an underloaded heavy peak there are at most two underloaded blocks. A pair containing all of them has mass at least one capacity.
+- L315: `theorem recover` -- Every comparison cost can be matched or improved using floor(3g/2) slots, where g is the number of slots in any known feasible packing.
+- L344: `theorem witness_slot` -- Capacity 12, labels of masses five and two. Each occupied slot has at most two fives. The second inequality counts the available twos.
+- L351: `theorem witness_lower` -- A slots contain fives and B contain only twos. Sum the two slot inequalities over two fives and six twos.
+- L355: `theorem witness_attain`
+## `ConferenceNotes.Conf2Round30.SaturatedPacking` (17 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Conf2Round30/SaturatedPacking.lean`)
+- L19: `def Valid` -- Counts of heavy and light labels in d nonempty slots.
+- L24: `def loss` -- The heaviest item has weight x in each slot containing one.
+- L28: `theorem total` -- Total mass is independent of the packing.
+- L34: `theorem slots` -- Both load limits require at least g slots.
+- L42: `theorem floor_cost` -- Some slot pays x and all others pay at least two.
+- L62: `theorem locked` -- At the old limit every slot is saturated and has odd load, so the g heavy labels must occupy g distinct slots.
+- L84: `theorem signed` -- Omitting all the heavy labels survives every such packing, with the same sign for every prescribed marked permutation.
+- L98: `theorem balanced` -- The original budget is feasible.
+- L104: `def together` -- Every heavy label goes to the first slot.
+- L107: `theorem together_loss` -- Value when all the other slots contain only light labels.
+- L112: `theorem more_slots` -- With a single extra slot, use g light slots and one heavy slot.
+- L129: `theorem free_lower` -- The optimum over any number of nonempty slots, provided the saturated cost is at least the cost of opening one extra slot.
+- L140: `theorem more_load` -- Raising the allowed load by one lets each light-only slot take r+1 additional twos, where x=2r+1.
+- L163: `theorem relaxed_lower` -- No feasible partition at the larger load uses fewer than g slots.
+- L170: `noncomputable def budget` -- The free local charge of the two weight classes in the strict convention.
+- L174: `theorem charge_bound` -- With n at least x squared, both charges together cost at most 5g/2.
+- L189: `theorem parameters` -- Conditions for both constructions and both matching lower bounds.
+- L200: `theorem gap` -- For every proposed factor below g an odd mass makes both the unrestricted optimum and the local charge too small to cover the forced cost at that factor.
+- L224: `theorem upper` -- Every unrestricted partition pays for the largest item. Each of d slots in a restricted partition pays at most that much.
+- L250: `theorem stability` -- With capacity halfway between two integers, perturbations of total absolute mass below one half preserve every admissible block.
+- L267: `theorem change` -- Taking a single maximum from each disjoint block changes the resulting peak sum by at most the total absolute perturbation.
+## `ConferenceNotes.Conf2Round30.SignedScreen` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/SignedScreen.lean`)
+- L14: `theorem two_moments` -- Expand the coefficient to two signed moments before taking absolute values.
+- L21: `theorem affine_bound` -- The affine term is controlled by its endpoints.
+- L36: `theorem moments` -- The signed second and fourth moments and absolute sixth moment of the four modes.
+- L43: `theorem far` -- Reprice the common Laplace integral at frequency cutoff 3000.
+- L50: `theorem charge` -- Add the old finite samples and the new high-frequency estimate.
+- L57: `theorem ratio` -- The exact ratio clears 2.14117402 and misses the 2.142 control.
+- L64: `theorem force` -- Below the ratio the projected inequality forces positive mass.
+- L72: `theorem cap_two` -- The conditional mass floor at cap two.
+## `ConferenceNotes.Conf2Round30.SlotPacking` (17 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/SlotPacking.lean`)
+- L16: `def Fits` -- A strict packing can leave some slots empty.
+- L21: `theorem obstruction` -- A failed insertion into an otherwise feasible prefix forces every slot to contain at least k labels and to be within one label of capacity.
+- L122: `theorem rigidity` -- At or below the threshold, the only positive obstruction for at least two slots consists of exactly gk+1 identical labels.
+- L157: `theorem boundary` -- The constant list at the threshold fails by the pigeonhole principle.
+- L170: `theorem strict` -- The strict threshold also holds with zero masses and with one group.
+- L188: `theorem prepend` -- Given a light block, put it in slot zero and shift all remaining indices.
+- L209: `theorem tight` -- Every obstruction with the fewest possible labels has no light (k+1)-subset.
+- L225: `theorem forbidden` -- A set of gk+1 labels with no light (k+1)-subset prevents packing.
+- L242: `theorem second` -- Below the second reciprocal threshold the small obstruction is complete when g <= k+3.
+- L267: `theorem second_sharp` -- At the second threshold the constant list fails, yet all (k+1)-subsets fit.
+- L282: `theorem many` -- For more than k+3 slots the smaller test remains complete up to and including the mass of gk+2 equal labels.
+- L309: `def twoWeights` -- The three light labels have mass q-keps and every other label has mass q+eps.
+- L313: `theorem mass` -- Total on a block depends only on its size and light count.
+- L320: `theorem light_count` -- A slot containing more than k items needs two light labels.
+- L346: `theorem competing` -- Three light labels do not suffice for two extra positions, even though each deletion admits a light block. The excess above the endpoint tends to zero.
+- L389: `theorem reciprocal` -- When the label cap is exactly the reciprocal, the second threshold is valid for every slot count. Only labels at full mass can obstruct.
+- L428: `theorem admissible` -- Both weights lie strictly inside the admissible band for a sufficiently small positive perturbation.
+- L444: `theorem comparison` -- Exact gains over the elementary bound and the difference of the two candidate endpoints, in units of q.
+- L451: `theorem perturbation` -- In the many-slot range the excess mass of the three-light example is positive and can be chosen below any tolerance at any cap b > q.
+## `ConferenceNotes.Conf2Round30.SplitCross` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/SplitCross.lean`)
+- L13: `theorem hinge` -- On a rank interval the contribution of a crossing above r uses slope sign/2 exactly when this hinge is active.
+- L27: `theorem hinge_tie` -- The two affine branches agree at the crossing.
+- L33: `theorem counts` -- Number of coefficients, degree-six subsets, and ordered pairs.
+- L38: `theorem prices` -- Comparison in trillionths from the integer replay totals.
+## `ConferenceNotes.Conf2Round30.SplitFlux` (6 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/SplitFlux.lean`)
+- L14: `def potential` -- A primitive that vanishes at the two endpoints.
+- L17: `def change` -- The correction includes the slope s of the affine factor A.
+- L20: `theorem endpoints` -- The endpoints depend on the width alone.
+- L25: `theorem piece` -- The exact quadratic integral on a single rank interval.
+- L34: `theorem cancel` -- The endpoint terms telescope even with unrelated slopes.
+- L49: `theorem admissible` -- Both split shares meet the lower cutoff whenever the complementary triple is low. The two remaining bounds come from the largest pair.
+- L57: `theorem polarized` -- In the product expansion the two affine slots are distinct.
+- L64: `theorem prices` -- Comparison in trillionths from the integer replay totals.
+## `ConferenceNotes.Conf2Round30.ThreeCells` (6 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Conf2Round30/ThreeCells.lean`)
+- L14: `theorem product_box` -- A monotone product of three nonnegative factors preserves endpoint bounds.
+- L28: `def den` -- The den determinant of the scaled system.
+- L32: `theorem den_box` -- Interval propagation through the den determinant.
+- L54: `def first` -- The first determinant of the scaled system.
+- L58: `theorem first_box` -- Interval propagation through the first determinant.
+- L80: `def second` -- The second determinant of the scaled system.
+- L84: `theorem second_box` -- Interval propagation through the second determinant.
+- L106: `def third` -- The third determinant of the scaled system.
+- L110: `theorem third_box` -- Interval propagation through the third determinant.
+- L132: `theorem solution` -- Each compatible real moment matrix admits a zero-prime solution below 3.262.
+## `ConferenceNotes.Conf2Round30.TreeCap` (9 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/TreeCap.lean`)
+- L13: `theorem tree_equation` -- Solving the marked tree equation gives the geometric factor.
+- L19: `theorem tree_cost` -- The geometric series and its first moment bound the conditional cost.
+- L25: `theorem forest` -- The coefficient ratio for the ordered forest is less than two.
+- L30: `theorem plant` -- Planted and competing signs leave a positive contribution.
+- L37: `theorem marked` -- The marked terms on sorted lists have a summable geometric cost.
+- L43: `theorem response` -- The same lower bound covers both ordinary tests and the marked test.
+- L50: `theorem volume` -- The two large shares and placements give the measure prefactor.
+- L56: `theorem cap` -- The exponent of the volume and its conversion to a density cap.
+- L65: `theorem replace_atom` -- Any projection with the indicated positive response repays the prime debit.
+## `ConferenceNotes.Conf2Round30.TreeModes` (10 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/TreeModes.lean`)
+- L12: `theorem nodes` -- The squared nodes are distinct when their positive indices are distinct.
+- L16: `theorem factor` -- Adding a factor with positive constant term preserves a sign-changing root relation.
+- L19: `theorem mean` -- The common small-share mean is independent of the number of pairs.
+- L25: `theorem residual` -- The tilted bound makes the normalized residual smaller than one half.
+- L30: `theorem perturb` -- Total entry error after scaling the rows and columns.
+- L34: `theorem correction` -- A perturbation below one half permits a correction of at most twice its first term.
+- L38: `theorem positive` -- The positive null vector leaves room for the initial solution and the correction.
+- L43: `theorem height` -- The factorial and scale losses are covered by the density budget.
+- L49: `theorem width` -- The width multiplier and the red control straddle the lower exponent used here.
+- L54: `theorem cost` -- Even the largest correction box has negligible cost after summing the boxes.
+## `ConferenceNotes.Conf2Round30.TreeSplice` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/TreeSplice.lean`)
+- L13: `theorem tilt` -- Three integrations by parts and the length tilt give a summable series.
+- L21: `theorem tail` -- A tangent-line majorant for the binary logarithm suffices from 512 onwards.
+- L27: `theorem red` -- At 511 the same affine estimate with log bounded by nine misses this gate.
+- L31: `theorem minor` -- A minor of order two with entries bounded by four has modulus at most 32.
+- L40: `theorem drift` -- The adjugate correction to each cell height is below four millionths.
+- L54: `theorem heights` -- The three updated heights remain strictly inside the original cap.
+- L60: `theorem background` -- A bounded background of height four qualifies for the damped center estimate.
+- L67: `theorem gain` -- The response on the planted set pays for all three one-sided tests.
+## `ConferenceNotes.Conf2Round30.TwentyOne` (10 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round30/TwentyOne.lean`)
+- L16: `theorem mean_le` -- Average low coefficients on lists of types 1, 11, 111, 12, 2 and 3 are a, b, c, d, e and f, respectively. Nonnegativity on six partition types bounds the mea...
+- L28: `theorem attaining_table` -- A symmetric local table attaining the upper bound. The rows correspond to the integer partitions of seven, ending with the single block.
+- L43: `theorem fiber` -- The two largest of the five remaining parts dominate twice their mean. Here f is the merged share and h is the available length of the splitting interval.
+- L49: `theorem vertices` -- A single exceptional weight can use at most a fifth of the total deficit. The analogous three-exception inequality uses the smaller weight on that group.
+- L59: `theorem clip` -- Nonnegative capped densities give a proportional saving even after clipping.
+- L68: `theorem five_caps` -- For the two caps there are at least five caps of deficit among 21 entries.
+- L73: `theorem prices` -- Price upper bounds in trillionths after projection of the seven-part simplex. The starting six-part mass, tail and target are supplied by the earlier estimates.
+- L83: `def weight` -- Weight after bounding the product of the five unmerged entries and the split width.
+- L86: `theorem weight_samples` -- All distinct pair sums on the seven vertices give the required floors.
+- L94: `def curvature` -- Polynomial controlling the sign of the second derivative.
+- L97: `theorem curvature_pos` -- Positive expansion on the closed interval of all merged shares.
+- L115: `theorem volume` -- The determinant magnitude, normalized by the seven row sums and six factorial.
+## `ConferenceNotes.Conf2Round30.TwoBallots` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/TwoBallots.lean`)
+- L13: `theorem survival` -- Conditional overshoots of first two moments at most two and six give the survival bound.
+- L19: `theorem bridge` -- Survival on two ends and a local bound in the middle.
+- L24: `theorem bins` -- Binwise cosine cost and the exponential-series constants for the second square.
+- L31: `theorem reindex` -- Splitting the deficit into two independent geometric sums.
+- L37: `theorem sums` -- Bounds on the two geometric moments and on the physical and frequency sums.
+- L45: `theorem taper` -- Compact taper constants through the fourth derivative.
+- L51: `theorem cap_gate` -- With no center correction the cap discount pays for the center charge.
+- L58: `theorem corrected` -- Paying the optional center correction in the previous sufficient test.
+## `ConferenceNotes.Conf2Round30.TwoCells` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/TwoCells.lean`)
+- L12: `theorem solution` -- Every matrix in the entry intervals has a solution strictly inside the cap.
+## `ConferenceNotes.Conf2Round30.VariableRepair` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/VariableRepair.lean`)
+- L13: `theorem exact_weight` -- Sharp conditions on the mixing weight for errors in both directions at one coordinate.
+- L28: `theorem uniform` -- A reference at distance at least s from both faces permits weight d/(s+d).
+- L43: `theorem objective` -- The objective identity for any reference and any finite support.
+- L50: `theorem row` -- Feasibility of the same linear row for both inputs suffices.
+- L57: `theorem boundary` -- A reference on the lower face cannot repair negative overshoot at weight below one.
+## `ConferenceNotes.Conf2Round30.WidthFamily` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round30/WidthFamily.lean`)
+- L14: `theorem balanced_count` -- The balanced sign count grows without bound, with all terms of one parity.
+- L18: `theorem unbalanced_gap` -- Every other number of negative signs puts the signed total at distance at least two.
+- L24: `theorem support_half` -- The normalized supporting functional stays positive on a perturbed basis column.
+- L40: `theorem erf_intervals` -- The two alternating series comparisons at the chosen arguments.
+- L49: `theorem pair_det` -- A determinant separated from zero for the two limiting center responses.
+- L55: `theorem coincident` -- Coincident smoothing widths give a singular response matrix.

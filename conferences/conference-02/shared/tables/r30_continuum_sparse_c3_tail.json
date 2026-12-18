@@ -1,0 +1,299 @@
+{
+  "certificate_id": "r30_continuum_sparse_c3_tail",
+  "scope": "Zero-float exact algebraic identities, exact 2D full-continuum Delta_3 C_3^+ upper enclosures, and exact period-1 Fourier tail constants for the sparse 1-mod-4 + {3} ladder (J=10, 12, 20) vs R28 J=4. Empirical k=5..15 Monte Carlo validation values are tagged separately as non-rigorous.",
+  "provenance": "ZERO-FLOAT pure int/Fraction (python3 -I); shift-2 spectral estimates remain conditional/open in arithmetic setting.",
+  "polynomials": {
+    "r28_j4": {
+      "label": "R28 4-mode baseline (F<=7)",
+      "J": 4,
+      "F_max": 7,
+      "fs": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "cs": [
+        19,
+        -21,
+        4,
+        -2
+      ],
+      "sum_cs": 0,
+      "sum_f_abs": 116,
+      "sum_f2_abs": 406,
+      "g0_over_sqrt2": {
+        "num": 17,
+        "den": 1
+      },
+      "E_odd_over_pi_div_sqrt2": {
+        "num": 25,
+        "den": 2
+      },
+      "E_odd_lo": {
+        "num": 694200459,
+        "den": 25000000
+      },
+      "M_den": 160,
+      "n_interior_cells": 8480,
+      "c3_total_hi": {
+        "num": 94901293,
+        "den": 12500000
+      },
+      "c3_ratio_hi": {
+        "num": 68353,
+        "den": 250000
+      },
+      "c3_ratio_gate": {
+        "num": 11,
+        "den": 40
+      },
+      "sum_abs_bn_1_120_over_E_hi": {
+        "num": 75571,
+        "den": 500000
+      },
+      "C_b_tail_over_E_hi": {
+        "num": 4967,
+        "den": 5000
+      },
+      "empirical_validation_non_rigorous": {
+        "M_3_to_15": "2.5788",
+        "M_wc_plus_B17plus": "2.5700"
+      }
+    },
+    "s10_star": {
+      "label": "R30 Sparse 1mod4+3 J=10 (F<=33, clears Lichtman 3.36447)",
+      "J": 10,
+      "F_max": 33,
+      "fs": [
+        1,
+        3,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33
+      ],
+      "cs": [
+        2000,
+        -1777,
+        20,
+        -133,
+        -44,
+        -28,
+        -17,
+        -10,
+        -8,
+        -3
+      ],
+      "sum_cs": 0,
+      "sum_f_abs": 10614,
+      "sum_f2_abs": 68536,
+      "g0_over_sqrt2": {
+        "num": 1826,
+        "den": 1
+      },
+      "E_odd_over_pi_div_sqrt2": {
+        "num": 1073,
+        "den": 1
+      },
+      "E_odd_lo": {
+        "num": 3724385463,
+        "den": 1562500
+      },
+      "M_den": 160,
+      "n_interior_cells": 8480,
+      "c3_total_hi": {
+        "num": 9016106803,
+        "den": 50000000
+      },
+      "c3_ratio_hi": {
+        "num": 75651,
+        "den": 1000000
+      },
+      "c3_ratio_gate": {
+        "num": 19,
+        "den": 250
+      },
+      "sum_abs_bn_1_120_over_E_hi": {
+        "num": 3669,
+        "den": 50000
+      },
+      "C_b_tail_over_E_hi": {
+        "num": 9811,
+        "den": 5000
+      },
+      "empirical_validation_non_rigorous": {
+        "M_3_to_15": "3.5232 (+/- 0.055)",
+        "M_wc_plus_B17plus": "3.4296 (2-sigma lo 3.3281)"
+      }
+    },
+    "s12_star": {
+      "label": "R30 Sparse 1mod4+3 J=12 (F<=41, 2-sigma clears Lichtman 3.36447)",
+      "J": 12,
+      "F_max": 41,
+      "fs": [
+        1,
+        3,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41
+      ],
+      "cs": [
+        2000,
+        -1760,
+        19,
+        -133,
+        -45,
+        -29,
+        -18,
+        -11,
+        -9,
+        -6,
+        -6,
+        -2
+      ],
+      "sum_cs": 0,
+      "sum_f_abs": 11066,
+      "sum_f2_abs": 85566,
+      "g0_over_sqrt2": {
+        "num": 1819,
+        "den": 1
+      },
+      "E_odd_over_pi_div_sqrt2": {
+        "num": 2087,
+        "den": 2
+      },
+      "E_odd_lo": {
+        "num": 115903708649,
+        "den": 50000000
+      },
+      "M_den": 180,
+      "n_interior_cells": 10740,
+      "c3_total_hi": {
+        "num": 3479131133,
+        "den": 25000000
+      },
+      "c3_ratio_hi": {
+        "num": 12007,
+        "den": 200000
+      },
+      "c3_ratio_gate": {
+        "num": 61,
+        "den": 1000
+      },
+      "sum_abs_bn_1_120_over_E_hi": {
+        "num": 15417,
+        "den": 250000
+      },
+      "C_b_tail_over_E_hi": {
+        "num": 12627,
+        "den": 5000
+      },
+      "empirical_validation_non_rigorous": {
+        "M_3_to_15": "3.6078 (+/- 0.059)",
+        "M_wc_plus_B17plus": "3.4813 (2-sigma lo 3.3756 > 3.36447)"
+      }
+    },
+    "s20_star": {
+      "label": "R30 Sparse 1mod4+3 J=20 (F<=73, C_3^+ collapses >6.5x zero-float / 13.4x true)",
+      "J": 20,
+      "F_max": 73,
+      "fs": [
+        1,
+        3,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69,
+        73
+      ],
+      "cs": [
+        4001,
+        -3453,
+        27,
+        -264,
+        -92,
+        -60,
+        -39,
+        -26,
+        -21,
+        -14,
+        -13,
+        -8,
+        -9,
+        -5,
+        -7,
+        -4,
+        -5,
+        -3,
+        -4,
+        -1
+      ],
+      "sum_cs": 0,
+      "sum_f_abs": 24534,
+      "sum_f2_abs": 306168,
+      "g0_over_sqrt2": {
+        "num": 3616,
+        "den": 1
+      },
+      "E_odd_over_pi_div_sqrt2": {
+        "num": 1902,
+        "den": 1
+      },
+      "E_odd_lo": {
+        "num": 211259083709,
+        "den": 50000000
+      },
+      "M_den": 200,
+      "n_interior_cells": 13267,
+      "c3_total_hi": {
+        "num": 4009390607,
+        "den": 25000000
+      },
+      "c3_ratio_hi": {
+        "num": 18979,
+        "den": 500000
+      },
+      "c3_ratio_gate": {
+        "num": 19,
+        "den": 500
+      },
+      "sum_abs_bn_1_120_over_E_hi": {
+        "num": 4627,
+        "den": 125000
+      },
+      "C_b_tail_over_E_hi": {
+        "num": 25183,
+        "den": 5000
+      },
+      "empirical_validation_non_rigorous": {
+        "M_3_to_15": "3.8367 (+/- 0.068)",
+        "M_wc_plus_B17plus": "3.5550 (2-sigma lo 3.4414)"
+      }
+    }
+  }
+}

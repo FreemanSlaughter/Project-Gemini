@@ -1,0 +1,597 @@
+{
+  "certificate": "r30_giant_pb_half_zero_float_cert",
+  "provenance": "[Elementary / Pure Analysis + Peer-Reviewed Lichtman (2025, ANT 19(1)) scale benchmark + Rimer Zurita (2026, Scientia Ser. A 36, p. 185) / NIST DLMF 4.23.26, 4.6.4 | Type I(< 1/2) + one-sided odd-Pouly J-mode projection hypothesis; ZERO E[lambda]=0, ZERO semiprime V, ZERO Type II, ZERO rough cut]",
+  "scales": {
+    "I": "100000000000000000000000000000000000000000000",
+    "L": "1000000000000000000000000000000000000"
+  },
+  "external_tables_verified": [
+    "r30_pouly_ladder_wh_gb_zero_float_cert.json",
+    "r30_joint_low.json",
+    "r30_joint_mid.json",
+    "r30_two.json"
+  ],
+  "separation_vs_J3_converse": {
+    "r30_two_J3_cap_hi": {
+      "num": 117454051,
+      "den": 50000000
+    },
+    "J8_M_crit_lo": {
+      "num": 17993675898,
+      "den": 7651391875
+    },
+    "strict_gap_lo": {
+      "num": 1594917428423,
+      "den": 612111350000000
+    }
+  },
+  "rows": {
+    "4": {
+      "frequencies": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "coefficients": [
+        19,
+        -21,
+        4,
+        -2
+      ],
+      "pb_half_details": {
+        "7": {
+          "k": 7,
+          "sig": 4,
+          "N_n": 100,
+          "M_max": 50,
+          "A_m": 313126,
+          "B_giant_pb_half_hi": {
+            "num": 557999,
+            "den": 5000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 3,
+            "den": 10000000000
+          }
+        },
+        "9": {
+          "k": 9,
+          "sig": 6,
+          "N_n": 100,
+          "M_max": 50,
+          "A_m": 13229902,
+          "B_giant_pb_half_hi": {
+            "num": 34489,
+            "den": 25000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          }
+        }
+      },
+      "per_k": {
+        "7": {
+          "B_bal_hi": {
+            "num": 152793493,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 557999,
+            "den": 5000000
+          },
+          "giant_method": "pb_half_sig4_N100",
+          "B_used_hi": {
+            "num": 158373483,
+            "den": 50000000
+          }
+        },
+        "9": {
+          "B_bal_hi": {
+            "num": 102722567,
+            "den": 100000000
+          },
+          "B_giant_hi": {
+            "num": 34489,
+            "den": 25000000
+          },
+          "giant_method": "pb_half_sig6_N100",
+          "B_used_hi": {
+            "num": 102860523,
+            "den": 100000000
+          }
+        },
+        "11": {
+          "B_bal_hi": {
+            "num": 8124807,
+            "den": 25000000
+          },
+          "B_giant_hi": {
+            "num": 789,
+            "den": 100000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 32500017,
+            "den": 100000000
+          }
+        },
+        "13": {
+          "B_bal_hi": {
+            "num": 4399257,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 1,
+            "den": 50000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 2199629,
+            "den": 25000000
+          }
+        },
+        "15": {
+          "B_bal_hi": {
+            "num": 2167323,
+            "den": 100000000
+          },
+          "B_giant_hi": {
+            "num": 1,
+            "den": 100000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 541831,
+            "den": 25000000
+          }
+        }
+      },
+      "assembly": {
+        "E_lo": {
+          "num": 694200459,
+          "den": 25000000
+        },
+        "G_hi": {
+          "num": 2404163057,
+          "den": 100000000
+        },
+        "L_hi": {
+          "num": 463196627,
+          "den": 50000000
+        },
+        "B_band_hi": {
+          "num": 231536673,
+          "den": 50000000
+        },
+        "mid_hi": {
+          "num": 12069597,
+          "den": 10000000
+        },
+        "far_hi": {
+          "num": 20977661,
+          "den": 100000000
+        },
+        "B7p_hi": {
+          "num": 604746977,
+          "den": 100000000
+        },
+        "C_odd_hi": {
+          "num": 491506697,
+          "den": 40000000
+        },
+        "M_crit_lo": {
+          "num": 5553603672,
+          "den": 2457533485
+        },
+        "M_crit_floor_1e6": {
+          "num": 564957,
+          "den": 250000
+        },
+        "margin_M2_lo": {
+          "num": 319268351,
+          "den": 100000000
+        },
+        "a1_M2_lo": {
+          "num": 319268351,
+          "den": 2404163057
+        },
+        "a1_M2_floor_1e6": {
+          "num": 66399,
+          "den": 500000
+        }
+      }
+    },
+    "6": {
+      "frequencies": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "coefficients": [
+        51,
+        -59,
+        19,
+        -13,
+        4,
+        -2
+      ],
+      "pb_half_details": {
+        "7": {
+          "k": 7,
+          "sig": 4,
+          "N_n": 140,
+          "M_max": 78,
+          "A_m": 7538260,
+          "B_giant_pb_half_hi": {
+            "num": 55628239,
+            "den": 100000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 1,
+            "den": 1250000000
+          }
+        },
+        "9": {
+          "k": 9,
+          "sig": 6,
+          "N_n": 140,
+          "M_max": 78,
+          "A_m": 683656084,
+          "B_giant_pb_half_hi": {
+            "num": 1945577,
+            "den": 100000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          }
+        }
+      },
+      "per_k": {
+        "7": {
+          "B_bal_hi": {
+            "num": 472094171,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 55628239,
+            "den": 100000000
+          },
+          "giant_method": "pb_half_sig4_N140",
+          "B_used_hi": {
+            "num": 999816581,
+            "den": 100000000
+          }
+        },
+        "9": {
+          "B_bal_hi": {
+            "num": 359053187,
+            "den": 100000000
+          },
+          "B_giant_hi": {
+            "num": 1945577,
+            "den": 100000000
+          },
+          "giant_method": "pb_half_sig6_N140",
+          "B_used_hi": {
+            "num": 90249691,
+            "den": 25000000
+          }
+        },
+        "11": {
+          "B_bal_hi": {
+            "num": 56014387,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 1173,
+            "den": 4000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 112058099,
+            "den": 100000000
+          }
+        },
+        "13": {
+          "B_bal_hi": {
+            "num": 740609,
+            "den": 2500000
+          },
+          "B_giant_hi": {
+            "num": 23,
+            "den": 20000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 1184979,
+            "den": 4000000
+          }
+        },
+        "15": {
+          "B_bal_hi": {
+            "num": 113221,
+            "den": 1562500
+          },
+          "B_giant_hi": {
+            "num": 1,
+            "den": 100000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 1449229,
+            "den": 20000000
+          }
+        }
+      },
+      "assembly": {
+        "E_lo": {
+          "num": 322109013,
+          "den": 5000000
+        },
+        "G_hi": {
+          "num": 2969848481,
+          "den": 50000000
+        },
+        "L_hi": {
+          "num": 877315619,
+          "den": 50000000
+        },
+        "B_band_hi": {
+          "num": 23589751,
+          "den": 1562500
+        },
+        "mid_hi": {
+          "num": 402332393,
+          "den": 100000000
+        },
+        "far_hi": {
+          "num": 17481387,
+          "den": 25000000
+        },
+        "B7p_hi": {
+          "num": 396400401,
+          "den": 20000000
+        },
+        "C_odd_hi": {
+          "num": 5491264481,
+          "den": 200000000
+        },
+        "M_crit_lo": {
+          "num": 12884360520,
+          "den": 5491264481
+        },
+        "M_crit_floor_1e6": {
+          "num": 2346337,
+          "den": 1000000
+        },
+        "margin_M2_lo": {
+          "num": 950915779,
+          "den": 100000000
+        },
+        "a1_M2_lo": {
+          "num": 950915779,
+          "den": 5939696962
+        },
+        "a1_M2_floor_1e6": {
+          "num": 80047,
+          "den": 500000
+        }
+      }
+    },
+    "8": {
+      "frequencies": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "coefficients": [
+        62,
+        -56,
+        -4,
+        2,
+        -2,
+        -3,
+        2,
+        -1
+      ],
+      "pb_half_details": {
+        "7": {
+          "k": 7,
+          "sig": 2,
+          "N_n": 180,
+          "M_max": 106,
+          "A_m": 27760492,
+          "B_giant_pb_half_hi": {
+            "num": 21448699,
+            "den": 25000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 1,
+            "den": 2000000000
+          }
+        },
+        "9": {
+          "k": 9,
+          "sig": 4,
+          "N_n": 180,
+          "M_max": 106,
+          "A_m": 4936981732,
+          "B_giant_pb_half_hi": {
+            "num": 5617787,
+            "den": 100000000
+          },
+          "err_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          },
+          "tail_over_E_upper": {
+            "num": 1,
+            "den": 10000000000
+          }
+        }
+      },
+      "per_k": {
+        "7": {
+          "B_bal_hi": {
+            "num": 690192427,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 21448699,
+            "den": 25000000
+          },
+          "giant_method": "pb_half_sig2_N180",
+          "B_used_hi": {
+            "num": 29323593,
+            "den": 2000000
+          }
+        },
+        "9": {
+          "B_bal_hi": {
+            "num": 532618969,
+            "den": 100000000
+          },
+          "B_giant_hi": {
+            "num": 5617787,
+            "den": 100000000
+          },
+          "giant_method": "pb_half_sig4_N180",
+          "B_used_hi": {
+            "num": 134559189,
+            "den": 25000000
+          }
+        },
+        "11": {
+          "B_bal_hi": {
+            "num": 85872613,
+            "den": 50000000
+          },
+          "B_giant_hi": {
+            "num": 219663,
+            "den": 50000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 21523069,
+            "den": 12500000
+          }
+        },
+        "13": {
+          "B_bal_hi": {
+            "num": 9113077,
+            "den": 20000000
+          },
+          "B_giant_hi": {
+            "num": 3881,
+            "den": 100000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 22784633,
+            "den": 50000000
+          }
+        },
+        "15": {
+          "B_bal_hi": {
+            "num": 11099827,
+            "den": 100000000
+          },
+          "B_giant_hi": {
+            "num": 19,
+            "den": 100000000
+          },
+          "giant_method": "pk_sine_interp",
+          "B_used_hi": {
+            "num": 5549923,
+            "den": 50000000
+          }
+        }
+      },
+      "assembly": {
+        "E_lo": {
+          "num": 8996837949,
+          "den": 100000000
+        },
+        "G_hi": {
+          "num": 8626702731,
+          "den": 100000000
+        },
+        "L_hi": {
+          "num": 1174057789,
+          "den": 50000000
+        },
+        "B_band_hi": {
+          "num": 223327007,
+          "den": 10000000
+        },
+        "mid_hi": {
+          "num": 153751111,
+          "den": 25000000
+        },
+        "far_hi": {
+          "num": 21377241,
+          "den": 20000000
+        },
+        "B7p_hi": {
+          "num": 2955160719,
+          "den": 100000000
+        },
+        "C_odd_hi": {
+          "num": 12242227,
+          "den": 320000
+        },
+        "M_crit_lo": {
+          "num": 17993675898,
+          "den": 7651391875
+        },
+        "M_crit_floor_1e6": {
+          "num": 1175843,
+          "den": 500000
+        },
+        "margin_M2_lo": {
+          "num": 672723037,
+          "den": 50000000
+        },
+        "a1_M2_lo": {
+          "num": 1345446074,
+          "den": 8626702731
+        },
+        "a1_M2_floor_1e6": {
+          "num": 77981,
+          "den": 500000
+        }
+      }
+    }
+  }
+}

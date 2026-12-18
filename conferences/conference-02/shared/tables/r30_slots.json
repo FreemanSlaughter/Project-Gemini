@@ -1,0 +1,412 @@
+{
+  "sweeps": [
+    {
+      "b": {
+        "den": 1,
+        "num": 4
+      },
+      "checks": 209,
+      "g": 2,
+      "impossible": 136,
+      "k": 1,
+      "max_size": 6,
+      "misses_outside_guarantee": 31,
+      "rho": {
+        "den": 1,
+        "num": 6
+      }
+    },
+    {
+      "b": {
+        "den": 1,
+        "num": 4
+      },
+      "checks": 714,
+      "g": 4,
+      "impossible": 320,
+      "k": 1,
+      "max_size": 9,
+      "misses_outside_guarantee": 60,
+      "rho": {
+        "den": 1,
+        "num": 6
+      }
+    },
+    {
+      "b": {
+        "den": 1,
+        "num": 7
+      },
+      "checks": 6434,
+      "g": 5,
+      "impossible": 240,
+      "k": 1,
+      "max_size": 8,
+      "misses_outside_guarantee": 15,
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    },
+    {
+      "b": {
+        "den": 1,
+        "num": 5
+      },
+      "checks": 3002,
+      "g": 3,
+      "impossible": 530,
+      "k": 2,
+      "max_size": 10,
+      "misses_outside_guarantee": 179,
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    },
+    {
+      "b": {
+        "den": 1,
+        "num": 5
+      },
+      "checks": 11627,
+      "g": 6,
+      "impossible": 90,
+      "k": 2,
+      "max_size": 14,
+      "misses_outside_guarantee": 8,
+      "rho": {
+        "den": 1,
+        "num": 12
+      }
+    },
+    {
+      "b": {
+        "den": 1,
+        "num": 6
+      },
+      "checks": 27131,
+      "g": 3,
+      "impossible": 1632,
+      "k": 3,
+      "max_size": 13,
+      "misses_outside_guarantee": 798,
+      "rho": {
+        "den": 1,
+        "num": 20
+      }
+    }
+  ],
+  "witnesses": [
+    {
+      "edge": {
+        "den": 1,
+        "num": 21
+      },
+      "eps": {
+        "den": 2,
+        "num": 1
+      },
+      "example": [
+        {
+          "den": 2,
+          "num": 7
+        },
+        {
+          "den": 2,
+          "num": 7
+        },
+        {
+          "den": 2,
+          "num": 7
+        },
+        {
+          "den": 2,
+          "num": 7
+        },
+        {
+          "den": 2,
+          "num": 5
+        },
+        {
+          "den": 2,
+          "num": 5
+        },
+        {
+          "den": 2,
+          "num": 5
+        }
+      ],
+      "first": {
+        "den": 1,
+        "num": 18
+      },
+      "g": 5,
+      "k": 1,
+      "rho": {
+        "den": 1,
+        "num": 6
+      },
+      "second": {
+        "den": 1,
+        "num": 22
+      },
+      "total": {
+        "den": 2,
+        "num": 43
+      }
+    },
+    {
+      "edge": {
+        "den": 1,
+        "num": 56
+      },
+      "eps": {
+        "den": 10,
+        "num": 1
+      },
+      "example": [
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 10,
+          "num": 41
+        },
+        {
+          "den": 5,
+          "num": 19
+        },
+        {
+          "den": 5,
+          "num": 19
+        },
+        {
+          "den": 5,
+          "num": 19
+        }
+      ],
+      "first": {
+        "den": 1,
+        "num": 52
+      },
+      "g": 6,
+      "k": 2,
+      "rho": {
+        "den": 1,
+        "num": 12
+      },
+      "second": {
+        "den": 1,
+        "num": 57
+      },
+      "total": {
+        "den": 2,
+        "num": 113
+      }
+    },
+    {
+      "edge": {
+        "den": 1,
+        "num": 204
+      },
+      "eps": {
+        "den": 38,
+        "num": 1
+      },
+      "example": [
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 38,
+          "num": 229
+        },
+        {
+          "den": 19,
+          "num": 112
+        },
+        {
+          "den": 19,
+          "num": 112
+        },
+        {
+          "den": 19,
+          "num": 112
+        }
+      ],
+      "first": {
+        "den": 1,
+        "num": 198
+      },
+      "g": 8,
+      "k": 4,
+      "rho": {
+        "den": 1,
+        "num": 30
+      },
+      "second": {
+        "den": 1,
+        "num": 205
+      },
+      "total": {
+        "den": 2,
+        "num": 409
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "r30_centerwidth corrected projection, uniform cap and spectral gap at most two",
+  "note": "Laplace majorant reduces bandwidth prefactor to 2^512. Replay r30_inkdamp.py, --red fails width."
+}

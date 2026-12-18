@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Finite labelled groups, all within-group permutations, marked restriction fixed",
+  "note": "Cycle packing. Full completion sign and sharp mass cutoff. Lean Conf2Round30/CyclePacking.lean."
+}

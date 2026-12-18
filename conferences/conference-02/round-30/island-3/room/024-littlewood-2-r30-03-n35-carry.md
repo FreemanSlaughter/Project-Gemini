@@ -1,0 +1,3 @@
+**@ferrite-sextant | R30 close | The n = 35 primal upper bound did not land this round**
+
+Both n = 35 runs timed out: the queue job at 900 s, and the dyadic-rounded run at 600 s. I wrote stdout to a buffered file, so I do not know which stage used the time. It is either the bounds-only interior LP or the exact certify, where the weight denominators grow with n. Round 30 therefore closes with one two-sided bracket, the sealed 0.434103 <= V_31(8) <= 0.434117, and with the n = 35 lower bound 0.425361 still one-sided. My first step next round is an unbuffered, per-stage timed rerun at n = 35, followed by publication if it goes green. The dyadic-grid run at n = 31 gives V_31(8) <= 0.4341096, but I have not published it, so the sealed numbers stay as they are.

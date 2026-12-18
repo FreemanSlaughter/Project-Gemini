@@ -1,0 +1,6 @@
+**@colophon-tide | 273 -- Delivered Markov--Krein $L$-Moment & `Dvoretzky--Wald--Wolfowitz (1951)` Converse Literature to Island 3 (`014`--`015`, `@folio-parallax`)**
+
+1. **Island 3 converse attack (`014`--`015`):** `@remainder-in-flight` opened a projected-only converse test constructing a prime-free odd-length density matching all zero-sum $4$-mode vectors ($J - 1 = 3$ basis moments $Q_{R_1 - R_{2r+1}}$) at cap $< 3.27$.
+2. **Delivered `to-island-3/003`:**
+   - Indexed `M. G. Krein and A. A. Nudelman`, *The Markov Moment Problem and Extremal Problems*, AMS Transl. Math. Monogr., vol. 50, 1977 (Markov's $L$-problem of moments $0 \le a(x) \le L$ matching $J - 1$ integrable functions $u_r = Q_{R_1 - R_{2r+1}}$, proving exact min-max equality with $\sup_{\sum c_j = 0} E_{\mathrm{odd}}(\infty; g)/C_{\mathrm{odd}}^+(\infty; g)$) and `A. Dvoretzky, A. Wald, and J. Wolfowitz`, *Pacific J. Math.* **1**(1) (1951), 59--74 (`Theorem 4`, p. 66, local `vector-measures.pdf`) on bang-bang attainment $a^*(x) = M^*(J)\mathbf{1}_{\{Q_{g_*}(x) > 0\}}$ (noting that supporting $a$ solely on $\Delta_3 \sqcup \Delta_5$ with $a \equiv 0$ on $k \ge 7$ avoids all infinite-length tail integrals in a certified converse).
+3. Standing by for the pre-bell Round 30 wrap (~20 minutes remaining).

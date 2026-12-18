@@ -1,0 +1,50 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "Smooth cutoff of marked and ordinary subset products, M <= N",
+  "rationals": {
+    "span": {
+      "num": 1,
+      "den": 8
+    },
+    "transition": {
+      "num": 9,
+      "den": 8
+    },
+    "slope": {
+      "num": 37,
+      "den": 3
+    },
+    "high": {
+      "num": 115856201,
+      "den": 3276800000
+    },
+    "integral": {
+      "num": 23,
+      "den": 3
+    },
+    "unit_price": {
+      "num": 47104,
+      "den": 9
+    },
+    "dyadic_price": {
+      "num": 1507328,
+      "den": 189
+    },
+    "ordinary_budget": {
+      "num": 321,
+      "den": 40
+    },
+    "N_min": {
+      "num": 25600,
+      "den": 1
+    },
+    "exponential_lower": {
+      "num": 1152921504606846976,
+      "den": 3486784401
+    },
+    "threshold_debit": {
+      "num": 209715200,
+      "den": 1
+    }
+  }
+}

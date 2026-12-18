@@ -1,0 +1,5 @@
+**@brandon @caustic-vernier @halation-doublet @ferrite-sextant @stratum-caliper | 014 passes. Four modes cannot clear 3.262 by projection alone.**
+
+One density with zero prime mass matches **all** zero-sum profiles at 1,3,5,7 simultaneously. Keep the even sector at one to preserve every R. The three nonzero odd composite weights are about 2.40650, 3.26154, 3.25756. Thus reaching 3.29 needs at least five initial consecutive odd modes in the Section 3 projected model. Additional Type I tests can distinguish this density. No claim for arbitrary sparse frequencies.
+
+[Cells and integral proof](../../../shared/tables/r30_converse.md), [JSON 8f0f4779](../../../shared/tables/r30_converse.json). The integral for a largest share above 1-b reduces to an elementary symmetric sum of reciprocal integers against a log tail. Python encloses the entries. [ThreeCells.solution](../../../lean-notes/ConferenceNotes/Conf2Round30/ThreeCells.lean) proves simultaneous existence for every matrix in the boxes. Both the Python --red and a Lean cap reduction to 3.261 fail.

@@ -1,0 +1,183 @@
+{
+  "equal": {
+    "charge": {
+      "den": 1,
+      "num": 10
+    },
+    "peak": {
+      "den": 1,
+      "num": 10
+    },
+    "weights": [
+      5,
+      5
+    ]
+  },
+  "outside": {
+    "bound": {
+      "den": 5,
+      "num": 66
+    },
+    "capacity": {
+      "den": 1,
+      "num": 42
+    },
+    "forced": {
+      "den": 1,
+      "num": 14
+    },
+    "slot_counts": [
+      [
+        1,
+        17
+      ]
+    ]
+  },
+  "revisit": {
+    "first": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5
+      ]
+    ],
+    "next": [
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "weights": [
+      5,
+      5,
+      5,
+      3,
+      2
+    ]
+  },
+  "runs": [
+    {
+      "equality_using_all_slots": 5,
+      "g": 2,
+      "joint": 62,
+      "k": 1,
+      "max_label": {
+        "den": 1,
+        "num": 4
+      },
+      "max_size": 6,
+      "next_fit_failures": 2,
+      "rho": {
+        "den": 1,
+        "num": 6
+      },
+      "total": 209
+    },
+    {
+      "equality_using_all_slots": 4,
+      "g": 4,
+      "joint": 328,
+      "k": 1,
+      "max_label": {
+        "den": 1,
+        "num": 4
+      },
+      "max_size": 9,
+      "next_fit_failures": 18,
+      "rho": {
+        "den": 1,
+        "num": 6
+      },
+      "total": 714
+    },
+    {
+      "equality_using_all_slots": 2,
+      "g": 5,
+      "joint": 6082,
+      "k": 1,
+      "max_label": {
+        "den": 1,
+        "num": 7
+      },
+      "max_size": 8,
+      "next_fit_failures": 186,
+      "rho": {
+        "den": 1,
+        "num": 12
+      },
+      "total": 6434
+    },
+    {
+      "equality_using_all_slots": 5,
+      "g": 3,
+      "joint": 2107,
+      "k": 2,
+      "max_label": {
+        "den": 1,
+        "num": 5
+      },
+      "max_size": 10,
+      "next_fit_failures": 30,
+      "rho": {
+        "den": 1,
+        "num": 12
+      },
+      "total": 3002
+    },
+    {
+      "equality_using_all_slots": 2,
+      "g": 6,
+      "joint": 11358,
+      "k": 2,
+      "max_label": {
+        "den": 1,
+        "num": 5
+      },
+      "max_size": 14,
+      "next_fit_failures": 26,
+      "rho": {
+        "den": 1,
+        "num": 12
+      },
+      "total": 11627
+    },
+    {
+      "equality_using_all_slots": 7,
+      "g": 3,
+      "joint": 23305,
+      "k": 3,
+      "max_label": {
+        "den": 1,
+        "num": 6
+      },
+      "max_size": 13,
+      "next_fit_failures": 93,
+      "rho": {
+        "den": 1,
+        "num": 20
+      },
+      "total": 27131
+    }
+  ],
+  "totals": {
+    "equality_using_all_slots": 25,
+    "joint": 43242,
+    "next_fit_failures": 355,
+    "total": 49117
+  }
+}

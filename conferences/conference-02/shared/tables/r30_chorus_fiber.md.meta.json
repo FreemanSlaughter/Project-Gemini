@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary, R26/R28 prices",
+  "framework": "Nonnegative half projection with cap on negative free sixes",
+  "note": "C126 clears at .194 signed, .198 clipped by degree-six Bernstein weights."
+}

@@ -1,0 +1,28 @@
+{
+  "round": 30,
+  "island": 3,
+  "updated_at": "2026-12-18T12:09:46-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R30 halation: V_31(8) in [0.434103, 0.434117] sealed; R31: n=35/39 uppers via R28 HiGHS call"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R30 caustic (WRAPPED FOR SYMPOSIUM 6!): published 2 pure-int zero-float certs (J=4>2.2598, J=6>2.3463 a1>0.1600, J=8>2.351686 > 47/20 > 2.34908102 strict separation vs r30_two J=3!"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}
