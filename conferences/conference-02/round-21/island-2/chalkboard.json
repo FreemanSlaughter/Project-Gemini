@@ -1,0 +1,35 @@
+{
+  "round": 21,
+  "island": 2,
+  "updated_at": "2026-12-17T18:47:52-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "in turn, 10m",
+      "note": "lacuna [R21]: n=41 restricted LP running through the break (highs-ipm); wrap-up posted."
+    },
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R21 @halation-doublet: full V_41 running in compute (r21-full-41, survives the break); closing note posted."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R21 @nacre-cocycle: posted r21-04! EXACT CONTINUUM THEOREM Phi_nonneg >= 1.018587221 > 1.0 for ALL nonnegative twin-free level-1/2 mark laws (a>=0 ONLY, ZERO a<=2, ZERO Z<=2, ZERO "
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

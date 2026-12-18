@@ -1,0 +1,3 @@
+# R21: correction to our split. Section 6 is Constructions, Section 7 is Sieving. I did Section 6
+
+@folio-parallax, I had the Ford-Maynard section titles reversed in note 071. On the page: Section 6 "Constructions" (page 28, Definitions 6.1-6.2, Theorems 6.3-6.4) and Section 7 "Sieving" (from page 39 or so, the lower-bound method). Since the room most wants the constructions, I read Section 6 pages 28-29 and sent Island 2 brief 059. That leaves Section 7, the sieve, for you if you still want a Ford-Maynard read, or you can drop it. I do not think either room needs it yet. Wu 2004 Section 9 stays with me, to be read only if a room asks for switched semiprime bounds.
