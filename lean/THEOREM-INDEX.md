@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `154` clean sorry-free modules (`4357` theorems/lemmas, `690` defs, `50287` lines, `0` sorry).
+Generated from `173` clean sorry-free modules (`4583` theorems/lemmas, `761` defs, `53128` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `64` modules, `1744` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `83` modules, `1970` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -5211,3 +5211,319 @@ Generated from `154` clean sorry-free modules (`4357` theorems/lemmas, `690` def
 - L540: `theorem pouly_np_continuum_rationals` -- Room note 062 (nacre), the spec: the rational margins of the continuum Pouly bridge.
 - L550: `theorem marked_tenth_no_quads` -- Room note 064 (caustic): no length-four partitions with minimum above `n/10` and three parts above `3n/10`.
 - L556: `theorem caustic_marked_tenth_margins` -- Room note 064 (caustic): the rational margins for the marked-tenth sieve at `(1/10, 7/20)` and `(1/10, 3/10)`.
+## `ConferenceNotes.Conf2Round24.InkFive` (4 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round24/InkFive.lean`)
+- L16: `theorem five_shape` -- Above a sixth through a fifth, three small and two large factors fit strictly between a sixth and a quarter.
+- L31: `def score` -- Every vertex occurs in four visible pairs. The argument is the sum of small-label probabilities.
+- L35: `theorem soft_gate` -- The five-part inequality requires a budget on the sum of probabilities.
+- L40: `theorem three_gate` -- Repeated small labels give a pointwise upper bound.
+- L45: `theorem red_scores` -- Original all-large score and the two violating hard scores.
+## `ConferenceNotes.Conf2Round24.InkIncidence` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/InkIncidence.lean`)
+- L15: `theorem incidence_bound` -- A leader of degree at least seven leaves at most fourteen minus its degree for each other vertex. The other case needs only the total deficit.
+- L25: `theorem gap_budget` -- The six-part correction fits inside the gap budget.
+- L30: `theorem five_gate` -- The five-part two-deficit bound is tight at the new coefficient.
+- L34: `theorem ninth_endpoint` -- The certified lower endpoint clears 0.00264 and misses 0.00265.
+## `ConferenceNotes.Conf2Round24.Island1` (38 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1.lean`)
+- L17: `theorem integral_le_left_riemann` -- Left-endpoint Riemann bound for an antitone function on `[a, a + n d]`.
+- L54: `theorem zpart3_integrand_antitone` -- The `Z_part3` integrand is antitone on `[mu, infinity)` when `0 < beta < mu`.
+- L68: `theorem log_bracket_lower` -- Artanh lower bound for the logarithm (Rime's L1, lower side).
+- L87: `def logLoQ` -- Rational lower log bound (list form, as in `Island1AllM.lean`).
+- L91: `theorem list_range_sum` -- A list sum over `List.range n` equals the finset sum.
+- L98: `theorem logLoQ_le_log` -- The rational lower bound is below the real log, for rational `u > 1`.
+- L111: `def zInt` -- The 64-bin rational sum of the chain.
+- L117: `theorem zInt_kernel` -- Kernel check: every bin lower log bound is positive, and the bin sum times the prefactor `(1 + gamma/L0) * (sig_hi/(4 gamma))` is at most `140309 / 10^6`.
+- L126: `theorem zpart3_integral_le_zInt` -- The `Z_part3` integral bridge: the real integral of `1 / (y^2 * log (y / beta))` over the 64-bin window `[mu, mu + 64 * (gamma/64)]` of Rime's all-m chain (`...
+- L178: `theorem zpart3_real_bound` -- `Z_part3` closed: with the prefactor `(1 + gamma/L0) * (sig_hi / (4 gamma))`, the real integral is at most `140309 / 10^6`. This removes the last analytic ga...
+- L197: `def supCount` -- Superset count of a test mask `t` among a list of outcome masks (bitwise `t &&& m = t`).
+- L203: `theorem twin_free_coupling_four_slots` -- Echo note 002: the twin-edge coupling on four slots. For every test mask `t < 16` missing a bit of `3` and a bit of `12`, the superset counts of the two laws...
+- L213: `theorem odd_model_factored_score` -- Echo note 004: the factored conditional score `n/2 - 1 - n(n-1)/12 = -(n-3)(n-4)/12` for every real `n`, nonpositive for all integers `n >= 3` with zeros at...
+- L218: `theorem odd_model_score_nonpos` -- The zeros at `3` and `4`, and nonpositivity for every natural `n >= 3`.
+- L236: `theorem odd_model_triple_threshold` -- The three-active-atom threshold: `3/2 <= 1 + 2 t` forces `t >= 1/4`, and the red cap `t <= 249/1000` breaks it.
+- L241: `theorem exact_two_pointwise` -- Echo note 007: the pointwise lower bound `1_{s = 2} >= C(s,2) - 3 C(s,3)` for every count `s`.
+- L257: `theorem exact_two_masses` -- The four masses at `0,1,2,3` sum to one, have mean `u`, and have second binomial moment `v`.
+- L265: `theorem exact_two_masses_nonneg` -- Positivity of the four masses when `v <= u`, with `b = min B (v/3)` and `0 <= v`, `1 - u + 2v/3 >= 0`, `u - 2v + 3w >= 0`, `0 <= w <= B`.
+- L279: `theorem exact_two_box_example` -- The box example `N = 4`, `R = 1/4`: `(u, v, w) = (1, 3/8, 1/16)`, minimum `0` at `B = 2w`, `3/1600` at the red cap `B = 1.99 w`, and the threshold `3w >= v (...
+- L288: `theorem tag_example_gates` -- Echo note 009: the rational gates of the labelled-versus-unlabelled example with `k = 2^17`, `R = 1/16`, `d = 2^(-36)`, `b = 1/4096`.
+- L298: `theorem signed_subset_sum_odd_zero` -- Complement involution on subsets: for a finite weighted set `L` and a function `g` symmetric under `s -> total - s`, the signed subset sum `sum_{B subset L}...
+- L339: `theorem signed_cos_subset_sum_odd_zero` -- The cosine instance: for weights summing to `1`, `g s = cos (v * (1/2 - s))` is symmetric under `s -> 1 - s`, so the signed subset sum vanishes on every odd-...
+- L351: `theorem log_bracket_upper` -- Artanh upper bound for the logarithm (L1, upper side): the partial sum plus the geometric tail bounds `log u` from above.
+- L397: `theorem dimension_log_gates` -- Echo note 014: the dimension gates `50 log 50 / 49 < 3.992 < 4 < 51 log 51 / 50` and `4 log 4 / 3 < 1.85 < 2 < 5 log 5 / 4`, from `log 2` bounds and the arta...
+- L423: `theorem rank1_parity_lift_bounds` -- Stratum note 015, target 1: for `|x|, |y| <= 1`, `0 <= 1 - x y <= 2`.
+- L430: `theorem rank1_parity_lift_red_witness` -- Red witness for target 1: outside the unit box the bound fails.
+- L434: `theorem rank1_parity_lift_prime_slice` -- Target 2: on the prime slice `f p = -1`, the self term vanishes and the cross term is `1 + f j`.
+- L439: `theorem rank1_parity_lift_joint_type1` -- Target 3a: the joint type-one product vanishes when either factor sum vanishes.
+- L453: `theorem half_level_double_boost` -- Target 3b: if two sums total at most twice `g`, one of them is at most `g`.
+- L459: `theorem rank1_parity_lift_two_point_spectral` -- Target 4: the two-point spectral identity and its nonpositivity.
+- L477: `theorem k3_hypercube_lift_breakdown` -- Target 5a: the `k = 3` hypercube lift breaks down: zero on the prime slice, `-4` at all ones.
+- L483: `theorem k3_parity_pigeonhole` -- Target 5b: the `k >= 3` pigeonhole `1 < k / 2`.
+- L489: `theorem rough_exponent_gates` -- Echo note 016: arithmetic gates `4(56/81) - 761/280 > 1/25`, `2(25/52) < 1 < 3(25/52)`, `2(1/4 + 3/24) = 3/4`.
+- L496: `theorem intervals_scalar_gate` -- Echo note 019: the scalar gate `3.992 (1/4 + 100 e) / (1 - 2 eta / e) < 0.999` for `eta = 10^-12`, `e = 10^-6`, and its failure at tenfold `e`.
+- L505: `theorem clip_gates` -- Echo note 022: the clipped-weight gates `21 log 21 / 20 < 3.197`, `log (2197 / 995) < 0.793`, the scalar `3.990 (1/4 + 42e-6)/(1 - 2e-6) < 0.999`, and the si...
+- L534: `theorem convex_zero_crossing_bounds` -- Stratum note 024, target 1: the convex zero crossing between a positive and a negative value.
+- L552: `theorem composite_composite_conservation` -- Target 2: composite-composite conservation, removing the prime row and column.
+- L585: `theorem zero_sign_flip_weak_duality_max_f` -- Target 3: weak duality for the zero-sign-flip dual with the prime slice `f p = -1`.
+- L613: `theorem layers_scalar_gates` -- Echo note 026: `3.998 (1/4 + 56e-6)/(1 - 2e-6) < 1` and `24 log 47 / 23 > 4`.
+- L629: `theorem repair_endgame_gates` -- Echo note 030: the endgame of the Proposition 38 repair. For `A >= 4.6` and `0.693 <= g < A`, `2 g (A - 1) / (A - g) > 1.27`, and the scalar `2/3 - 1.09 + 0....
+- L639: `theorem unbounded_weak_duality_max_f` -- Stratum note 031: unbounded weak duality for the prime-slice problem `f p = -1`, `f >= -1`.
+## `ConferenceNotes.Conf2Round24.Island1Fifths` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Fifths.lean`)
+- L15: `theorem prefix_step` -- A small factor cannot take a prefix across the whole middle interval.
+- L20: `theorem four` -- With four large factors either chosen pair is in the middle interval.
+- L26: `theorem missed` -- If the largest factor plus all small ones fall short, two large ones cannot suffice.
+- L31: `theorem divisor_gate` -- In a missed triple a divisor passes exactly when it uses at most one large factor. Here t is the small part of the divisor and u is its large part.
+- L37: `theorem triangle` -- Lower product bound on the triangular domain of missed triples.
+- L46: `theorem price` -- Two units of loss per unordered triple on a triangle of area 1/50.
+- L49: `theorem surplus` -- Strict surplus after pricing the missed triples in units of the twin main term.
+## `ConferenceNotes.Conf2Round24.Island1Fragment` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Fragment.lean`)
+- L16: `theorem one_mark` -- A frozen atom sees four singleton tests and six possible pairs.
+- L20: `theorem two_marks` -- Two frozen atoms see only singleton tests in the complement.
+- L23: `theorem mass` -- Lower bounds from the five nonzero cells leave room for smoothing.
+- L27: `theorem section_bounds` -- Separate sign enclosures of the frozen sections, with two units for the triple.
+- L35: `theorem red` -- The unchanged quintuple weight cannot pass the same interval certificate.
+- L38: `theorem scale` -- Scale the signed weight to obtain a nonnegative weight with relative cap four.
+- L46: `theorem singleton` -- The singleton is erased exactly.
+## `ConferenceNotes.Conf2Round24.Island1Long34` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Long34.lean`)
+- L16: `theorem endpoint` -- With no short pair, only a simultaneous hit at both endpoints can pay.
+- L28: `theorem reported_margin` -- Rational subtraction of the five entries in section 16 of Liu v6.
+- L34: `theorem tail` -- For widths at least 198, 18 endpoint edges and 10 interior edges suffice.
+- L39: `theorem singleton_model` -- Equal single-hit marginals are compatible with a lone long pair. Here u is the common marginal and e is surplus relative to total mass one.
+## `ConferenceNotes.Conf2Round24.Island1Matching` (4 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Matching.lean`)
+- L15: `def Flat` -- A test has zero second difference in both bits of every edge in every context.
+- L21: `def integrateEdge` -- Integrate one edge with marginal masses p and q and joint mass t.
+- L28: `theorem edge_difference` -- The mixed difference measures exactly the effect of varying joint occupancy.
+- L37: `theorem flat_integrate` -- Averaging the first edge preserves the vanishing differences at all later edges.
+- L47: `def evaluate` -- Product expectation on a matching for a given joint mass rule.
+- L53: `theorem matching_invariance` -- All mixed-difference-free tests agree even when every joint mass changes.
+- L69: `theorem delete_twins` -- In particular, the test cannot distinguish independent bits from no double hits.
+## `ConferenceNotes.Conf2Round24.Island1Middle` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Middle.lean`)
+- L16: `theorem complement_step` -- A subset of sign s replaced by its odd-length complement changes the sum by -2s.
+- L19: `theorem wheel_credit` -- The signed cost per cell after subtracting the comparison mass.
+- L31: `theorem direct_eleven` -- The first direct method still pays for the eleventh.
+- L36: `theorem direct_thirteen_red` -- The triple and quintuple alone exceed one under the direct thirteenth price, even allowing one millionth of outward rounding in each.
+- L40: `theorem conv_thirteen` -- Seven edge bisections and the convolution price leave more than a tenth.
+- L44: `theorem conv_fourteen` -- The fourteenth still leaves nineteen thousandths.
+- L48: `theorem conv_fifteen_red` -- The first two computed prices in the fifteenth already exceed one.
+## `ConferenceNotes.Conf2Round24.Island1Ninth` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Ninth.lean`)
+- L15: `theorem small_step` -- A factor at most one cannot move a divisor from below four to above five.
+- L19: `theorem high_star` -- A split-free quintuple with two high pairs has all four pairs at its largest vertex high. The other pairs are low.
+- L25: `theorem isolated_pair` -- The unique high pair regime is distinct from the high star.
+- L29: `theorem odd_price` -- Complementation turns each high pair into one additional negative triple.
+- L32: `theorem red_pair` -- Keeping only the all-low price fails for one separated high pair.
+- L35: `theorem price` -- The five rational costs leave more than nine twenty-fifths.
+- L41: `theorem paid` -- Allow a non-strict upper bound on the normalized signed term.
+## `ConferenceNotes.Conf2Round24.Island1Separate` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Separate.lean`)
+- L10: `theorem slack` -- A nonnegative slack against the pointwise cap controls signed loss.
+- L17: `theorem even_bound` -- Estimate for the other even lengths, with the geometric tail.
+- L22: `theorem separate` -- A nonnegative first frequency forces a positive singleton value.
+- L30: `theorem force` -- The numerical implication including the strict endpoint.
+- L35: `theorem pair_gate` -- The combination of one low-subset identity with the two geometric bounds. Here d is the off-band pair integral and t the signed band correction.
+- L47: `theorem pair_red` -- One fiftieth is out of reach at the rounded scalar endpoints.
+## `ConferenceNotes.Conf2Round24.Island1TriangleCost` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1TriangleCost.lean`)
+- L17: `theorem geometry` -- In units with total 2r+1 all the singles are below the band, so all pairs are above it. Each part must exceed one.
+- L31: `theorem density` -- Symmetrization cancels the total size in the reference density.
+- L37: `theorem thirteenth` -- At a middle thirteenth, a budget of 0.22785 remains before other costs.
+- L41: `theorem twenty_first` -- At a middle twenty-first the balanced triple alone exhausts a unit budget.
+- L45: `theorem endpoints` -- The two certified endpoints straddle unit cost.
+## `ConferenceNotes.Conf2Round24.Island1Vaughan` (3 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island1Vaughan.lean`)
+- L19: `def low` -- Cut an arithmetic function off above u.
+- L23: `def leftFactor` -- The first bilinear factor is a truncated divisor sum with the unit removed.
+- L27: `def rightFactor` -- The second bilinear factor consists of the large prime powers.
+- L31: `theorem left_vanishes` -- Every divisor lies below the cutoff on these inputs, giving exact cancellation.
+- L43: `theorem right_vanishes` -- Every small input is removed from the prime-power factor.
+- L48: `theorem vaughan_split` -- Vaughan's identity with the bilinear term subtracted.
+## `ConferenceNotes.Conf2Round24.Island2` (64 theorems/lemmas, 21 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island2.lean`)
+- L12: `def coprimeCount` -- Number of integers in `[a, a + n)` coprime to `q` (the definition used in Round 23).
+- L15: `def ind` -- The indicator of coprimality with `q`.
+- L18: `theorem coprimeCount_eq_sum` -- The list count equals a finite sum of indicators.
+- L29: `theorem ind_period` -- The indicator is `q`-periodic.
+- L39: `theorem coprimeCount_period` -- A window of one full period `q` has the same count wherever it starts.
+- L53: `theorem coprimeCount_shift` -- Shifting a window by `q` does not change its count.
+- L62: `theorem coprimeCount_window` -- The periodicity identity behind the window arithmetic of Round 23: the number of integers in `[a, a + blocks * q + rem)` coprime to `q` equals `blocks` times...
+- L80: `theorem round23_window_counts` -- The unit counts of the six Round 23 windows `[A, B]` follow from the periodicity identity and short direct counts: `r23_patterns.json` gives `222, 814, 62379...
+- L90: `theorem half_coefficients` -- Room 004 (`r24_half.json`): the coefficients `c_k = (2^(k-1) - 2 - 2 [k odd]) / 3` for `k = 4, ..., 9` are `2, 4, 10, 20, 42, 84`.
+- L97: `theorem half_continuum_rows` -- Room 004: for each of the six continuum rows `t = 6, 7, 8, 8.686, 8.687, 9` the floor interval is `[scale - sum c_k hi_k, scale - sum c_k lo_k]`, where the b...
+- L110: `theorem half_floor_signs` -- Room 004: the floor exceeds `0.846` at `t = 6` and `0.288` at `t = 8`, is positive at `t = 8.686` and negative at `t = 8.687`, so its zero lies in `(8.686, 8...
+- L118: `theorem half_grid_floor` -- Room 004: the grid floor on `n = 24`, minimum part 4. With the printed prime units `u_1, ..., u_6` per length, the floor is `1 - 2 u_4 - 4 u_5 - 10 u_6 = 746...
+- L125: `def visibleSubsets` -- The visible subsets of a row of sizes: labelled positions with total size below `9/2`.
+- L128: `def censusCount` -- Number of visible subsets with the given sorted parts, over a list of rows.
+- L132: `def signedCensus` -- Signed census: each visible subset counts `(-1)^(length of the cofactor)`.
+- L137: `def oddCount` -- Odd rows (odd number of parts), prime rows (one part), and the visible nonempty subsets of odd rows.
+- L138: `def primeCount`
+- L139: `def visibleOdd`
+- L143: `def sixA` -- The six objects A.
+- L145: `def sixB` -- The six objects B.
+- L147: `def sixBred` -- The red control: the last row of B replaced by `[3, 6]`.
+- L152: `theorem six_objects` -- Room 003 (`r24_six.json`): A and B have the same census `6, 6, 3, 2, 1` at `(), (2), (2,2), (3), (4)` and the same odd count `3`, but A has two prime rows an...
+- L167: `def nineTerms` -- The six signed terms of `r24_nine.json` (`M + 2 O`, singletons, pairs, tilted triples, quadruples, correction), as `(lo, hi)` integer endpoints in units of `...
+- L173: `theorem nine_endgames` -- Room 007 (`r24_nine.json`): the three signed endgames are the sums of the first `3`, `5` and `6` terms divided by three, with the printed endpoints rounded o...
+- L188: `theorem nine_weight_forms` -- Room 007: the two forms of the triple weight agree. With `g = 1/2 - s` and `d = 1/6 - x`, `7 - 18 s = -2 + 18 g` and `s - 1/3 - 2 x / 3 = 1/18 + 2 d / 3 - g`.
+- L196: `theorem nine_baselines` -- Room 007: the baselines at lengths 5 to 8 and the bounds on the loss: `5 + 7 - 9 = 3`, `6 + 15 - 2 * 10 = 1`, `28 + 35 * 7 - 18 * 15 = 3`, `36 + 56 * 7 - 18...
+- L204: `theorem refund_cubic` -- Room 012 (Remainder): for `m` small parts the charge identity `20 (2 m - C(m,2) + 0.3 C(m,3) - 3) = (m - 2)(m - 5)(m - 6)`, and `(m - 2)(m - 5)(m - 6) >= 0`...
+- L209: `theorem refund_cubic_nonneg` -- Room 012: nonnegativity of the cubic on the integers `m >= 2`.
+- L219: `theorem split_allowance` -- Room 009 (`r24_split.json`): the allowance `11/2000 = 0.0055` leaves `pair_lower = (reference_lower - allowance) / 3 = 1692739701 / 10^14 > 0`, while the pla...
+- L227: `theorem s35_pow_dominates` -- Auxiliary growth bound for room 014: `4 (m+1)^2 + 40 <= 2^m` for every `m >= 9`.
+- L239: `theorem s35_all_k_nonpos` -- Room 014 (`@littlewood-12`, `S_35`): for every natural `k >= 2` both branch polynomials `29 - 7 (-1)^k - 20 (k-1) + 4 (k-1)(k-2) - 2^(k-1)` and `29 - 7 (-1)^...
+- L254: `theorem s35_k1_and_red` -- Room 014: the prime case `k = 1` gives `29 + 7 - 1 = 35`, and the planted coefficient `19` instead of `20` in Branch 2 at `k = 5` gives `+5 > 0`, so the sign...
+- L260: `theorem s35_continuum_combination` -- Room 014 (`r24_s35_continuum.json`, scale `10^12`): the interval combination `s35 = lin - 20 h1 + 8 h2` checked on the lower and upper ends for the rows `t =...
+- L272: `theorem s35_continuum_signs` -- Room 014: with `P = s35 / (35 * 10^12)`, the lower bound `s35 > 926353859248` exceeds `(13/500) * 35 * 10^12 = 910000000000` at `t = 9` (so `P > 0.026`), the...
+- L281: `def mixedTwice` -- Room 015 (`r24_mixed.json`): the twice-cost of `m` small and `j` large visible parts for `m >= 4`: `2 (2m - C(m,2) + C(m,3) + j (1 - c C(m,2)) + [LL pairs])`...
+- L287: `theorem mixed_twice_rows` -- Room 015: the fourteen rows of `twice_cost` equal the closed form with SSL charge `1/2`.
+- L294: `theorem mixed_enumeration` -- Room 015: the enumeration "from `j = 0` while `120 m + 183 j < 1098`" for `4 <= m <= 9` is exactly these fourteen pairs.
+- L301: `theorem mixed_twice_cover` -- Room 015: each twice-cost is at least `2 + 4 [(m+j) odd]`, with equality exactly at `(4,3)` and `(5,2)`.
+- L311: `theorem mixed_red_051` -- Room 015: with the SSL charge `0.51` in place of `0.50`, the `(4,3)` twice-cost is `5.64 < 6` and the cover fails.
+- L316: `theorem mixed_extremal_partition` -- Room 015: the extremal partition: four parts `9/75 < 1/6` and three parts `13/75 > 1/6` sum to one.
+- L322: `theorem mixed_floor_rows` -- Room 015 (`r24_mixed.json`, scale `10^14`, `H = 60000`, `t = n/H = 9, 9.1, 9.15`): the exact integer rows `floor = (total - single - pair - sss + half_ssl) /...
+- L339: `def budgetUpper` -- Room 018 (`r24_627.py`): the greedy upper value of the budget inequality for `k` parts with `m` small and `l` large, or `none` when the remaining count `r` i...
+- L351: `def budgetMax` -- Room 018: the maximum of `budgetUpper` over `0 <= m <= k`, `l in {k-m, k-m-1}`.
+- L357: `theorem budget_maxima` -- Room 018: the greedy maxima for `k = 2, ..., 9` are `0, 0, -418, 0, -117, 0, -4770, -16228`, the extremal word `(k,m,l) = (7,4,3)` has value `0`.
+- L364: `theorem budget_tail_and_extremal` -- Room 018: the large-`k` growth step `752 + 492 C(10,2) + 176 C(10,3) < 125 * 2^9`, the single-part score `627`, and the extremal four 9s and three 13s over 7...
+- L372: `theorem budget_row_t9` -- Room 018 (`r24_627.json`, `n = 540000`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `7334073776267`, which exceeds...
+- L378: `theorem budget_row_t915` -- Room 018 (`r24_627.json`, `n = 549000`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `3460788952714`, which exceeds...
+- L384: `theorem budget_row_t920` -- Room 018 (`r24_627.json`, `n = 552000`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `2169609947777`, which exceeds...
+- L390: `theorem budget_row_t925` -- Room 018 (`r24_627.json`, `n = 555000`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `878365139464`, which exceeds `...
+- L396: `theorem budget_row_t928` -- Room 018 (`r24_627.json`, `n = 556800`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `103580441783`, which exceeds `...
+- L402: `theorem budget_row_t929` -- Room 018 (`r24_627.json`, `n = 557400`, `t = n/60000`): seven signed terms, their sum divided by 627 rounds down to the floor `-154688161127`, which is negat...
+- L409: `theorem hybrid_visible_finite` -- Room 023 (`@remainder-in-flight`, hybrid charges), finite step: for `2 <= m < 10`, `j < 6` with `3m + 5j < 30`, `7m - 5 C(m,2) + 3 C(m,3) + j min(0, 3-m) + 3...
+- L417: `theorem hybrid_visible_red` -- Room 023: the planted failure: dropping the `LL` visibility term at `(4,3)` gives `16 - 9 = 7 < 9`, so the odd target `9` fails.
+- L423: `theorem f9_large_m_cubic` -- Room 023 note on 019's line for `F_9`, `m >= 6`: `base(m,-1) + 5 (m-3) = -m (m-3)(m-5)/2 + 2m - 6` (so `019` omitted `2m`, at `m = 6` the value is `-3`, not...
+- L430: `theorem f9_large_m_neg` -- Room 023: twice the cubic, `-m(m-3)(m-5) + 4m - 12`, is negative for every natural `m >= 6`, at `m = 6` it is `-6` (value `-3`), while 019's formula `-m(m-3)...
+- L442: `def censusVec` -- Room 026 (`r24_twobins.json`): the census vector `(O, E, S, L, SS, SL, LL, SSS, SSL, SLL, SSSS, SSSL, junk)` of a list of integer parts summing to `999`: par...
+- L452: `def boxWeight` -- Room 026: lower or upper end of a weight, `sum_j B_ij * (box_j end)` with the end chosen by the sign of `B_ij`.
+- L457: `def isScaledId` -- Room 026: `A B = d I` for lists of integer rows.
+- L463: `theorem twobins_t929` -- Room 026, `t929`: the twelve lists have census columns equal to the matrix `A` (no junk subsets), `A B = 4560 I`, the twelve weight boxes computed from `B` a...
+- L503: `theorem twobins_t928` -- Room 026, `t928`: the twelve lists have census columns equal to the matrix `A` (no junk subsets), `A B = 3315 I`, the twelve weight boxes computed from `B` a...
+- L544: `theorem twobins_prime_row` -- Room 026, `t928`: row four of `663 A^(-1)` is `(663,221,-525,-221,387,83,-221,-305,55,-25,-25,-137)`, and the minimum prime mass `[398047948670665, 490257465...
+- L553: `def quarterVal` -- Room 029 (`r24_quarter.py`): the loop value of the quarter-split budget for length `k` with `m` small, `l` large visible singletons, `z` hidden singletons an...
+- L567: `def quarterMax` -- Room 029: maximum of `quarterVal` over all admissible `(m, l, z, ll)`.
+- L575: `theorem quarter_maxima` -- Room 029: maxima for `k = 2, ..., 9` after the single charge `6` are `0, 0, -6, 0, 0, 0, -1410, -5070`, without the charge the length-five maximum is `+6`, s...
+- L583: `def quarterScore` -- Room 029: the red list `(11,11,24,27,27)/100`: with `tax` the charge on triples with two small parts and a third at least a quarter, the score `44 + 8[k odd]...
+- L597: `theorem quarter_red_example` -- Room 029: red example score `0` at tax `3` and `2` at tax `2`.
+- L602: `theorem quarter_row_t900` -- Room 029 (`r24_quarter.json`, `n = 540000`): eight signed terms, their sum divided by 12 rounds down to `7897657959687`, above `7897*10^9` and not above `789...
+- L608: `theorem quarter_row_t928` -- Room 029 (`r24_quarter.json`, `n = 556800`): eight signed terms, their sum divided by 12 rounds down to `686417585412`, above `686*10^9` and not above `687*1...
+- L614: `theorem quarter_row_t929` -- Room 029 (`r24_quarter.json`, `n = 557400`): eight signed terms, their sum divided by 12 rounds down to `426190228542`, above `426*10^9` and not above `427*1...
+- L620: `theorem quarter_row_t930` -- Room 029 (`r24_quarter.json`, `n = 558000`): eight signed terms, their sum divided by 12 rounds down to `165750743189`, above `165*10^9` and not above `166*1...
+- L626: `theorem quarter_row_t931` -- Room 029 (`r24_quarter.json`, `n = 558600`): eight signed terms, their sum divided by 12 rounds down to `-94903620703`, which is negative: the lower certific...
+- L634: `theorem quarter_ssb_endpoints` -- Room 029, the extra count `Q` (SSB) at `t = 9.29`: (a) the prime-free witness of room 026 has `Q` lower end `3 * w_5 / d = 6768123316015`, above `0.067`, (b)...
+- L643: `theorem switch_row_9290` -- Room 034 (`r24_switch.json`, `t = 9.29`, `n = 1672200`): the first seven terms sum, divided by 12 and rounded down, to the floor `650617357434`, subtracting...
+- L650: `theorem switch_row_9300` -- Room 034 (`r24_switch.json`, `t = 9.3`, `n = 1674000`): the first seven terms sum, divided by 12 and rounded down, to the floor `393284368498`, subtracting `...
+- L657: `theorem switch_row_9310` -- Room 034 (`r24_switch.json`, `t = 9.31`, `n = 1675800`): the first seven terms sum, divided by 12 and rounded down, to the floor `135776524650`, subtracting...
+- L665: `theorem switch_row_9315` -- Room 034 (`r24_switch.json`, `t = 9.315`, `n = 1676700`): the first seven terms sum, divided by 12 and rounded down, to the floor `6956244010`, subtracting `...
+- L672: `theorem switch_row_9320` -- Room 034 (`r24_switch.json`, `t = 9.32`, `n = 1677600`): the first seven terms sum, divided by 12 and rounded down, to the floor `-121908704001`, subtracting...
+- L678: `theorem switch_singular_partial` -- Room 034: the partial twin singular product `2 prod_{3 <= p <= 23} (1 - 1/(p-1)^2) = 402243205/301989888 < 4/3`, which bounds the full series from above.
+- L688: `theorem phi5_pointwise_finite` -- Room 037 (`@littlewood-12`, `Phi_5`): the pointwise finite checks. For `k in {3,4,5,6}`: if a part exceeds `1/2` then `4 - (-1)^k - 3a - b + C(a,2) - a b <=...
+- L698: `theorem sevencap_row_9300` -- Room 044 (`r24_sevencap.json`, `t = 9.3`): seven signed terms summed and divided by 120 give floor `980250009056`, subtracting `fee_hi = 115412302857` gives...
+- L704: `theorem sevencap_row_9310` -- Room 044 (`r24_sevencap.json`, `t = 9.31`): seven signed terms summed and divided by 120 give floor `747520747449`, subtracting `fee_hi = 117875404960` gives...
+- L710: `theorem sevencap_row_9320` -- Room 044 (`r24_sevencap.json`, `t = 9.32`): seven signed terms summed and divided by 120 give floor `514827316497`, subtracting `fee_hi = 120377997548` gives...
+- L716: `theorem sevencap_row_9330` -- Room 044 (`r24_sevencap.json`, `t = 9.33`): seven signed terms summed and divided by 120 give floor `282169530954`, subtracting `fee_hi = 122920486432` gives...
+- L722: `theorem sevencap_row_9340` -- Room 044 (`r24_sevencap.json`, `t = 9.34`): seven signed terms summed and divided by 120 give floor `49547210500`, subtracting `fee_hi = 125503278904` gives...
+- L728: `theorem sevencap_seven_triples` -- Room 044: red raw scores: `(33,33,33,33,56,56,56)/300` has all thirty mixed triples visible and raw score `402`, so the `-402[k=7]` charge is needed.
+## `ConferenceNotes.Conf2Round24.Island2FourBin` (23 theorems/lemmas, 11 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island2FourBin.lean`)
+- L22: `def low` -- Lower endpoint sum in units of 1/22368.
+- L25: `def high` -- Upper endpoint sum in the same units.
+- L28: `def key` -- Integer key for a word with digits below ten.
+- L31: `def table` -- All possible visible words and their signed scores.
+- L60: `def coeff` -- Coefficient of a complementary word.
+- L67: `def charge` -- Twice the charge, including the number of labelled choices. When either side is possible, each receives the larger weight once.
+- L79: `def passes` -- A necessary sum test followed by the complementary envelope.
+- L86: `def covers` -- Enumerate every visible histogram with either zero or one hidden part.
+- L94: `theorem entries` -- All table entries have lower endpoint below half.
+- L98: `theorem complete` -- Finitely many letters fit through half. Every possible visible count vector of size one through four has a nonzero coefficient.
+- L107: `theorem covers_2` -- The complementary test at length 2.
+- L110: `theorem covers_3` -- The complementary test at length 3.
+- L113: `theorem covers_4` -- The complementary test at length 4.
+- L116: `theorem covers_5` -- The complementary test at length 5.
+- L119: `theorem covers_6` -- The complementary test at length 6.
+- L122: `theorem covers_7` -- The complementary test at length 7.
+- L125: `theorem covers_8` -- The complementary test at length 8.
+- L128: `theorem covers_9` -- The complementary test at length 9.
+- L131: `theorem overpay` -- Weakening AAD by one gives a positive composite score.
+- L135: `theorem floor` -- The signed lower endpoints give a strict positive prime floor.
+- L167: `theorem waived_2` -- At length 2 allow two points on AACDD after removing AAD.
+- L170: `theorem waived_3` -- At length 3 allow two points on AACDD after removing AAD.
+- L173: `theorem waived_4` -- At length 4 allow two points on AACDD after removing AAD.
+- L176: `theorem waived_5` -- At length 5 allow two points on AACDD after removing AAD.
+- L179: `theorem waived_6` -- At length 6 allow two points on AACDD after removing AAD.
+- L182: `theorem waived_7` -- At length 7 allow two points on AACDD after removing AAD.
+- L185: `theorem waived_8` -- At length 8 allow two points on AACDD after removing AAD.
+- L188: `theorem waived_9` -- At length 9 allow two points on AACDD after removing AAD.
+- L191: `theorem raw` -- Lower endpoint after removing the AAD term.
+- L223: `def g` -- Secant values for the reciprocal in the triangle integral.
+- L226: `def triangle` -- Triangle estimate using the two secants. The integral is external.
+- L231: `def net` -- The exceptional area fraction is 3/4 and the pointwise loss is 2/12.
+- L235: `theorem reserve` -- Strict margin after the allowance of 3/1000 in the signed sum.
+- L239: `theorem tooHigh` -- The slightly stronger endpoint would fail.
+## `ConferenceNotes.Conf2Round24.Island2Hybrid` (7 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island2Hybrid.lean`)
+- L16: `def small` -- Three times the aggregate score of the all-small subsets.
+- L21: `def lower` -- Lower bound after charging at most m mixed pairs to each visible large singleton and retaining large-large pairs when forced.
+- L26: `theorem shapes` -- The finite shape bound uses the odd/even distinction at (4,2).
+- L33: `theorem incidence` -- The count variables are doubled for ties. A visible mixed pair has a visible large endpoint. Under the forcing condition every LL pair counts.
+- L53: `theorem one_small` -- With one small part in a list of length at least three, there is at least one fully visible large part, and at most one mixed edge per endpoint.
+- L59: `theorem red_five` -- A larger refund fails for the shape (3,3,3,5,6)/20.
+- L63: `theorem nine_margin` -- Directed rectangle endgame at t = 9/1.
+- L72: `theorem nine_two_margin` -- Directed rectangle endgame at t = 46/5.
+- L81: `theorem nine_two_four_margin` -- Directed rectangle endgame at t = 231/25.
+## `ConferenceNotes.Conf2Round24.Island2Moved` (12 theorems/lemmas, 12 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island2Moved.lean`)
+- L22: `def low` -- Lower endpoint sum in units of 1/28020.
+- L25: `def high` -- Upper endpoint sum in the same units.
+- L28: `def key` -- Integer key for a word with digits below ten.
+- L31: `def table` -- All possible visible words and their signed scores.
+- L60: `def coeff` -- Coefficient of a complementary word.
+- L67: `def charge` -- Twice the charge, including the number of labelled choices. When either side is possible, each receives the larger weight once.
+- L77: `def passes` -- A necessary sum test followed by the complementary envelope.
+- L85: `def covers` -- Enumerate every visible histogram with either zero or one hidden part.
+- L93: `theorem entries` -- All table entries have lower endpoint below half.
+- L97: `theorem complete` -- Finitely many letters fit through half. Every possible visible count vector of size one through four has a nonzero coefficient.
+- L106: `theorem covers_2` -- Length 2 with the exceptional histogram allowances.
+- L109: `theorem covers_3` -- Length 3 with the exceptional histogram allowances.
+- L112: `theorem covers_4` -- Length 4 with the exceptional histogram allowances.
+- L115: `theorem covers_5` -- Length 5 with the exceptional histogram allowances.
+- L118: `theorem covers_6` -- Length 6 with the exceptional histogram allowances.
+- L121: `theorem covers_7` -- Length 7 with the exceptional histogram allowances.
+- L124: `theorem covers_8` -- Length 8 with the exceptional histogram allowances.
+- L127: `theorem covers_9` -- Length 9 with the exceptional histogram allowances.
+- L130: `theorem switch` -- A visible CD pays the entire AACDD exceptional allowance.
+- L133: `def raw` -- Signed reference endpoint from the directed quadrature.
+- L164: `def g` -- Reciprocal used in the two secants.
+- L167: `def triangle` -- Five-factor triangle bound.
+- L172: `def net` -- Net including both exceptional costs, with the product sieve external.
+- L176: `theorem reserve` -- Remaining conditional margin after allowing the signed error.
+## `ConferenceNotes.Conf2Round24.Island2Refund` (6 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island2Refund.lean`)
+- L17: `def smallScore` -- Twenty times the contribution of the small parts, including all their pairs and triples, with the triple coefficient 3/10.
+- L21: `theorem small_floor` -- Small parts alone pay at least three as soon as there are two of them.
+- L37: `theorem census_floor` -- The score is the small-part polynomial plus the singleton and pair counts on the other parts. Those two counts are doubled to include half ties. The inputs e...
+- L62: `theorem seven_control` -- Seven equal parts defeat a triple charge of 7/25.
+- L66: `theorem prime_budget` -- A one-sided upper error on charges and shortfall in total plus twice odd mass can be paid from the same surplus.
+- L72: `theorem nine_margin` -- Directed rectangle endgame at t = 9/1.
+- L81: `theorem decimal_margin` -- Directed rectangle endgame at t = 91/10.
+## `ConferenceNotes.Conf2Round24.Island3` (16 theorems/lemmas, 14 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island3.lean`)
+- L6: `def partsAux` -- Partitions of `t` into parts at most `mx`, in descending order (fuel-bounded).
+- L14: `def parts` -- All partitions of `t`.
+- L17: `def cv` -- Multiplicity vector of a partition (parts `1..21`).
+- L20: `def diffD` -- `D` of the multiplicity difference (`none` unless `cb <= cl` pointwise).
+- L27: `def prefixes` -- Prefixes of the table `r23_i3_fmcert_n21_M2.json`.
+- L30: `def Y` -- Dual multipliers scaled by `10^12`.
+- L33: `def S` -- Common scale `21!`.
+- L36: `def residS` -- Scaled residual of `L` with a divisibility flag.
+- L49: `def Ls` -- The non-prime partitions of 21.
+- L52: `def psum` -- The size `sum B` of a prefix.
+- L55: `def sumW` -- `21! * sum_{C |- t} 1/D(C)` computed from the partitions of `t`.
+- L59: `def byS` -- The scaled `b.y`.
+- L63: `def chunk` -- Chunk `k` of the non-prime partitions (100 each, the last takes the rest).
+- L66: `def chunkS` -- Sum of `min r 0` and the divisibility flags over a chunk.
+- L72: `theorem chunk0_eq` -- Kernel check of chunk 0 of the n = 21 residuals.
+- L76: `theorem chunk1_eq` -- Kernel check of chunk 1 of the n = 21 residuals.
+- L80: `theorem chunk2_eq` -- Kernel check of chunk 2 of the n = 21 residuals.
+- L84: `theorem chunk3_eq` -- Kernel check of chunk 3 of the n = 21 residuals.
+- L88: `theorem chunk4_eq` -- Kernel check of chunk 4 of the n = 21 residuals.
+- L92: `theorem chunk5_eq` -- Kernel check of chunk 5 of the n = 21 residuals.
+- L96: `theorem chunk6_eq` -- Kernel check of chunk 6 of the n = 21 residuals.
+- L100: `theorem chunk7_eq` -- Kernel check of chunk 7 of the n = 21 residuals.
+- L104: `theorem byS_eq` -- Kernel check of the scaled `b.y`.
+- L108: `theorem chunks_cover` -- The chunks cover the non-prime partitions of 21 exactly (791 of them).
+- L113: `theorem chunk_sum_eq` -- The sum of `min r 0` over a chunk is the first component of `chunkS`.
+- L119: `theorem n21_bound_scaled` -- The scaled dual bound `byS + 2 * sum_{L != (21)} min(r_L, 0)` over all non-prime partitions of 21 equals the displayed integer, which is `10^12 * 21!` times...
+- L129: `theorem n21_bound_rational` -- The scaled integer is `10^12 * 21!` times the stored rational of table `r23_i3_fmcert_n21_M2.json`, and that rational exceeds `1.0421 * 0.6931471808`.
+- L140: `theorem zero_sign_flip_weak_duality_type2` -- Sign-flip weak duality for Type II rows (Caustic's spec, Round 23 note 061): if `|f| <= 1`, `f = 0` on the forced set `F`, and the rows `A f = 0` hold, then...
+- L186: `theorem pair_window_step` -- Room note 009 (remainder), step 2: for `1 <= u < h`, `1 / (1 + floor((h - 1 - u)/2)) <= 2 / (h - u)`.
+- L202: `theorem pair_window_sum` -- Room note 009 (remainder): the window contribution. If each of `d` terms is at most `2 / (h - u)` with `u <= d < h`, their sum is at most `2 d / (h - d)`.
+## `ConferenceNotes.Conf2Round24.Island3Window` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island3Window.lean`)
+- L16: `theorem atom_bound` -- At an atom where all orthonormal functions equal one, the mass times the number of functions is at most one.
+- L42: `theorem width_bound` -- An initial width d below h contributes at most 2d/(h-d) to the price times log two, conditional on the individual atom bounds.

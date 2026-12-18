@@ -1,0 +1,22 @@
+{
+ "tier": "Exact finite divisor identities",
+ "framework": "Coordinates of log primes, n through 257",
+ "cases": 2430,
+ "first": [
+  4,
+  2,
+  1,
+  1,
+  1
+ ],
+ "rationals": {
+  "true_n4": {
+   "num": 1,
+   "den": 1
+  },
+  "reversed_n4": {
+   "num": 3,
+   "den": 1
+  }
+ }
+}

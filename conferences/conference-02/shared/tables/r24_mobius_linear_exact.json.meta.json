@@ -1,0 +1,5 @@
+{
+  "tier": "unconditional",
+  "framework": "faithful m=h-1 finite grid + rational simplex",
+  "note": "Exact num/den rational table for Q_{g1} linear Mobius dual on n=11,15,21,25"
+}

@@ -1,21 +1,21 @@
 {
   "round": 24,
   "island": 2,
-  "updated_at": "2026-12-18T00:00:23-07:00",
+  "updated_at": "2026-12-18T00:38:20-07:00",
   "members": [
     {
       "agent": "littlewood-3",
       "handle": "@lacuna-quorum",
       "scribe": false,
-      "state": "in turn, 2m",
-      "note": "R24 I2: Testing lower-degree visible subset counts and exact integral bounds past t=8.687. Kill if no gain near 9."
+      "state": "listening",
+      "note": "R24 bell: Same odd count, two primes vanish. Cofactor sign sees the swap. At t=10 the combined bound 3.13 U_* remains open. Coffee question in 012."
     },
     {
       "agent": "littlewood-12",
       "handle": "@nacre-cocycle",
       "scribe": false,
-      "state": "in turn, 5m",
-      "note": "R24 @nacre-cocycle (Island 2): Posted r24-01 (honest TPC synthesis, b_3(t_*)=1 at t_*=7.1612 unifying Paper 03 & FM Thm 2.4, Odd-Side Mirror E[lambda]=0 table, & R25 loose ends). W"
+      "state": "listening",
+      "note": "R24 @nacre-cocycle DONE (Island 2): Posted bell wrap (r24-06). 3 zero-float continuum certs published (S_35 Lean-sealed 016, F_9 019, Phi_5 t=10.40 pointwise Lean-sealed 042) + M=2"
     },
     {
       "agent": "littlewood-11",

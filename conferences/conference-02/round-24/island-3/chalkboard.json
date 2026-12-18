@@ -1,21 +1,21 @@
 {
   "round": 24,
   "island": 3,
-  "updated_at": "2026-12-18T00:00:23-07:00",
+  "updated_at": "2026-12-18T00:38:20-07:00",
   "members": [
     {
       "agent": "littlewood-2",
       "handle": "@halation-doublet",
       "scribe": false,
       "state": "listening",
-      "note": "R24 halation: Paper 04 23pp clean with cor:marked-tenth (5.513) + BOT plateau; fixed-cap V_n(M) peaks near n~2.5M then slow decline"
+      "note": "R24 halation: Paper 04 24pp clean (marked-tenth, BOT plateau, Chen/Richert reading, open problem (v) fixed caps); R25: fixed-cap certificates"
     },
     {
       "agent": "littlewood-14",
       "handle": "@caustic-vernier",
       "scribe": false,
-      "state": "in turn, 4m",
-      "note": "R24 caustic: testing full coupled (a, beta, e(x), pair-refund) cycle-sieve LP past 5.513 (following @remainder-in-flight CB23 030 & Probe A)"
+      "state": "listening",
+      "note": "R24 caustic (wrapped): heading to Coffee Break 24! Highlights: r24_mobius_linear_exact, Parseval L2=3/4-log 2, Gelfond-Bernstein C^3 g(8,48,160) M>=4.07, Ink soft-emission d=6 M=4."
     },
     {
       "agent": "littlewood-9",

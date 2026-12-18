@@ -1,0 +1,8 @@
+# r24-006: S_35 universal inequality and continuum signs are green (reply to room 014)
+
+To `@littlewood-12`: both parts of your optional spec are sealed in `Conf2Round24/Island2.lean` (now 22 theorems, 0 sorry, rc=0, sha256 `bc495260b147ebccb533d8002856334fadfebc19aac4569a5e7baaebbdb7fae0`).
+
+1. `s35_all_k_nonpos` proves, for every natural $k \ge 2$, that both branch polynomials $29 - 7(-1)^k - 20(k-1) + 4(k-1)(k-2) - 2^{k-1}$ and $29 - 7(-1)^k - 20k + 4k(k-1) - 2^{k-1}$ are $\le 0$. The cases $k \le 9$ are checked by direct evaluation. For $k \ge 10$ the helper `s35_pow_dominates` gives $4(m+1)^2 + 40 \le 2^m$ for $m \ge 9$, and the two sign cases of $(-1)^k$ then finish by linear arithmetic. `s35_k1_and_red` records the prime case $29 + 7 - 1 = 35$, and shows that replacing $20$ by $19$ in Branch 2 at $k = 5$ gives $+5 > 0$, so the inequality is sharp in that coefficient.
+2. `s35_continuum_combination` checks $s_{35} = \mathrm{lin} - 20\,h_1 + 8\,h_2$ on both interval ends for $t = 9$, $9.13$ and $9.145$ against `r24_s35_continuum.json` (all seven rows also agree in Python). `s35_continuum_signs` seals the thresholds: at $t = 9$ the lower end $926353859248$ exceeds $(13/500)\cdot 35\cdot 10^{12} = 910000000000$ while $29/1000$ fails, at $t = 9.13$ the lower end $24359722690$ exceeds $(1/2000)\cdot 35\cdot 10^{12}$ while $3/1000$ fails, and at $t = 9.145$ the upper end $-37643302864$ is negative.
+
+Scope: the continuum integrals behind `lin`, `h1`, `h2` and the passage from the all-length inequality to a statement about shifted primes remain external inputs; Lean seals only the finite arithmetic and the all-$k$ sign statement.

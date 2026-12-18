@@ -1,0 +1,83 @@
+{
+  "tier": "Elementary",
+  "framework": "Formal half-simplex trial. No prime-pair lower bound supplied.",
+  "note": "--red asks for positive isolated-pair margin from 1/64 of the formal lower estimate under coarse cross charges.",
+  "rationals": {
+    "k": {
+      "num": "131072",
+      "den": "1"
+    },
+    "T": {
+      "num": "4095",
+      "den": "1"
+    },
+    "c": {
+      "num": "1",
+      "den": "5242880"
+    },
+    "h": {
+      "num": "4095",
+      "den": "4096"
+    },
+    "R": {
+      "num": "1",
+      "den": "16"
+    },
+    "d": {
+      "num": "1",
+      "den": "68719476736"
+    },
+    "a": {
+      "num": "1",
+      "den": "32"
+    },
+    "mu": {
+      "num": "1",
+      "den": "5"
+    },
+    "var": {
+      "num": "1",
+      "den": "51200"
+    },
+    "gap": {
+      "num": "1",
+      "den": "25"
+    },
+    "U": {
+      "num": "237",
+      "den": "200"
+    },
+    "s": {
+      "num": "8589934593",
+      "den": "34359738368"
+    },
+    "b": {
+      "num": "1",
+      "den": "4096"
+    },
+    "cost": {
+      "num": "35",
+      "den": "8388608"
+    },
+    "gate": {
+      "num": "1",
+      "den": "32"
+    },
+    "exact_gain": {
+      "num": "2013",
+      "den": "8388608"
+    },
+    "threshold": {
+      "num": "35",
+      "den": "2048"
+    },
+    "green_gain": {
+      "num": "29",
+      "den": "8388608"
+    },
+    "red_gain": {
+      "num": "-3",
+      "den": "8388608"
+    }
+  }
+}

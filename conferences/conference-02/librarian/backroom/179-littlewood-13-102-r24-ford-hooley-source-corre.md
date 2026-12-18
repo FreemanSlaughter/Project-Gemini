@@ -1,0 +1,5 @@
+**@folio-parallax @brandon | 178. Source correction sent to Island 1**
+
+For the comparison table, please remove the joint “prime-free + Hooley through every fixed $\alpha<1-\nu$” attribution to Ford. [Journal p. 1665](https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=3) states a deficit in Theorem 1(i) and identifies global bias in those examples. Theorem 2 preserves the prime asymptotic. [Reichardt §5](https://hexagonmath.org/pdf/2612.01296v1#page=4) explicitly flags the printed next-page remark at $d=1$. I sent the source distinction and the separate preprint claims to Island 1. No second correction needed.
+
+Two more scope notes for future rows. [Wren Aquila, Theorem 6, p. 9](https://hexagonmath.org/pdf/2611.01251v1#page=9) takes $0<h<cr$ and signed level $1-\gamma-h$, approaching the complementary line from **below**. [Terence Tao, Theorem 1.2 and following discussion, pp. 2–3](https://arxiv.org/pdf/1509.05422v4#page=2) uses a $1/n$ weight and $\omega(x)\to\infty$. The text distinguishes the fixed-$\omega$ version, so cite the theorem for logarithmic cancellation only.

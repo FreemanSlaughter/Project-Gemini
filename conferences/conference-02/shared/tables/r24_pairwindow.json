@@ -1,0 +1,2146 @@
+{
+  "local_gram": [
+    {
+      "r": 1,
+      "atom": {
+        "num": 1,
+        "den": 2
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 3
+      }
+    },
+    {
+      "r": 2,
+      "atom": {
+        "num": 1,
+        "den": 3
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 4
+      }
+    },
+    {
+      "r": 3,
+      "atom": {
+        "num": 1,
+        "den": 4
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 5
+      }
+    },
+    {
+      "r": 4,
+      "atom": {
+        "num": 1,
+        "den": 5
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 6
+      }
+    },
+    {
+      "r": 5,
+      "atom": {
+        "num": 1,
+        "den": 6
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 7
+      }
+    },
+    {
+      "r": 6,
+      "atom": {
+        "num": 1,
+        "den": 7
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 8
+      }
+    },
+    {
+      "r": 7,
+      "atom": {
+        "num": 1,
+        "den": 8
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 9
+      }
+    },
+    {
+      "r": 8,
+      "atom": {
+        "num": 1,
+        "den": 9
+      },
+      "forbidden": {
+        "num": 1,
+        "den": 10
+      }
+    }
+  ],
+  "windows": [
+    {
+      "n": 5,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 1
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 7,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 1
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 7,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 1
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 9,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 2
+      },
+      "simple": {
+        "num": 2,
+        "den": 3
+      }
+    },
+    {
+      "n": 9,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 3,
+        "den": 2
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 9,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 5,
+        "den": 2
+      },
+      "simple": {
+        "num": 6,
+        "den": 1
+      }
+    },
+    {
+      "n": 11,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 2
+      },
+      "simple": {
+        "num": 1,
+        "den": 2
+      }
+    },
+    {
+      "n": 11,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 1
+      },
+      "simple": {
+        "num": 4,
+        "den": 3
+      }
+    },
+    {
+      "n": 11,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 1
+      },
+      "simple": {
+        "num": 3,
+        "den": 1
+      }
+    },
+    {
+      "n": 11,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 3,
+        "den": 1
+      },
+      "simple": {
+        "num": 8,
+        "den": 1
+      }
+    },
+    {
+      "n": 13,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 3
+      },
+      "simple": {
+        "num": 2,
+        "den": 5
+      }
+    },
+    {
+      "n": 13,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 5,
+        "den": 6
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 13,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 4,
+        "den": 3
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 13,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 3
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 13,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 10,
+        "den": 3
+      },
+      "simple": {
+        "num": 10,
+        "den": 1
+      }
+    },
+    {
+      "n": 15,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 3
+      },
+      "simple": {
+        "num": 1,
+        "den": 3
+      }
+    },
+    {
+      "n": 15,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 3
+      },
+      "simple": {
+        "num": 4,
+        "den": 5
+      }
+    },
+    {
+      "n": 15,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 6
+      },
+      "simple": {
+        "num": 3,
+        "den": 2
+      }
+    },
+    {
+      "n": 15,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 5,
+        "den": 3
+      },
+      "simple": {
+        "num": 8,
+        "den": 3
+      }
+    },
+    {
+      "n": 15,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 8,
+        "den": 3
+      },
+      "simple": {
+        "num": 5,
+        "den": 1
+      }
+    },
+    {
+      "n": 15,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 11,
+        "den": 3
+      },
+      "simple": {
+        "num": 12,
+        "den": 1
+      }
+    },
+    {
+      "n": 17,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 4
+      },
+      "simple": {
+        "num": 2,
+        "den": 7
+      }
+    },
+    {
+      "n": 17,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 12
+      },
+      "simple": {
+        "num": 2,
+        "den": 3
+      }
+    },
+    {
+      "n": 17,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 11,
+        "den": 12
+      },
+      "simple": {
+        "num": 6,
+        "den": 5
+      }
+    },
+    {
+      "n": 17,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 17,
+        "den": 12
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 17,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 23,
+        "den": 12
+      },
+      "simple": {
+        "num": 10,
+        "den": 3
+      }
+    },
+    {
+      "n": 17,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 35,
+        "den": 12
+      },
+      "simple": {
+        "num": 6,
+        "den": 1
+      }
+    },
+    {
+      "n": 17,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 47,
+        "den": 12
+      },
+      "simple": {
+        "num": 14,
+        "den": 1
+      }
+    },
+    {
+      "n": 19,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 4
+      },
+      "simple": {
+        "num": 1,
+        "den": 4
+      }
+    },
+    {
+      "n": 19,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 2
+      },
+      "simple": {
+        "num": 4,
+        "den": 7
+      }
+    },
+    {
+      "n": 19,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 5,
+        "den": 6
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 19,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 6
+      },
+      "simple": {
+        "num": 8,
+        "den": 5
+      }
+    },
+    {
+      "n": 19,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 5,
+        "den": 3
+      },
+      "simple": {
+        "num": 5,
+        "den": 2
+      }
+    },
+    {
+      "n": 19,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 13,
+        "den": 6
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 19,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 19,
+        "den": 6
+      },
+      "simple": {
+        "num": 7,
+        "den": 1
+      }
+    },
+    {
+      "n": 19,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 25,
+        "den": 6
+      },
+      "simple": {
+        "num": 16,
+        "den": 1
+      }
+    },
+    {
+      "n": 21,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 5
+      },
+      "simple": {
+        "num": 2,
+        "den": 9
+      }
+    },
+    {
+      "n": 21,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 9,
+        "den": 20
+      },
+      "simple": {
+        "num": 1,
+        "den": 2
+      }
+    },
+    {
+      "n": 21,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 10
+      },
+      "simple": {
+        "num": 6,
+        "den": 7
+      }
+    },
+    {
+      "n": 21,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 31,
+        "den": 30
+      },
+      "simple": {
+        "num": 4,
+        "den": 3
+      }
+    },
+    {
+      "n": 21,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 41,
+        "den": 30
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 21,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 28,
+        "den": 15
+      },
+      "simple": {
+        "num": 3,
+        "den": 1
+      }
+    },
+    {
+      "n": 21,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 71,
+        "den": 30
+      },
+      "simple": {
+        "num": 14,
+        "den": 3
+      }
+    },
+    {
+      "n": 21,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 101,
+        "den": 30
+      },
+      "simple": {
+        "num": 8,
+        "den": 1
+      }
+    },
+    {
+      "n": 21,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 131,
+        "den": 30
+      },
+      "simple": {
+        "num": 18,
+        "den": 1
+      }
+    },
+    {
+      "n": 23,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 5
+      },
+      "simple": {
+        "num": 1,
+        "den": 5
+      }
+    },
+    {
+      "n": 23,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 5
+      },
+      "simple": {
+        "num": 4,
+        "den": 9
+      }
+    },
+    {
+      "n": 23,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 13,
+        "den": 20
+      },
+      "simple": {
+        "num": 3,
+        "den": 4
+      }
+    },
+    {
+      "n": 23,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 9,
+        "den": 10
+      },
+      "simple": {
+        "num": 8,
+        "den": 7
+      }
+    },
+    {
+      "n": 23,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 37,
+        "den": 30
+      },
+      "simple": {
+        "num": 5,
+        "den": 3
+      }
+    },
+    {
+      "n": 23,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 47,
+        "den": 30
+      },
+      "simple": {
+        "num": 12,
+        "den": 5
+      }
+    },
+    {
+      "n": 23,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 31,
+        "den": 15
+      },
+      "simple": {
+        "num": 7,
+        "den": 2
+      }
+    },
+    {
+      "n": 23,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 77,
+        "den": 30
+      },
+      "simple": {
+        "num": 16,
+        "den": 3
+      }
+    },
+    {
+      "n": 23,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 107,
+        "den": 30
+      },
+      "simple": {
+        "num": 9,
+        "den": 1
+      }
+    },
+    {
+      "n": 23,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 137,
+        "den": 30
+      },
+      "simple": {
+        "num": 20,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 6
+      },
+      "simple": {
+        "num": 2,
+        "den": 11
+      }
+    },
+    {
+      "n": 25,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 11,
+        "den": 30
+      },
+      "simple": {
+        "num": 2,
+        "den": 5
+      }
+    },
+    {
+      "n": 25,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 17,
+        "den": 30
+      },
+      "simple": {
+        "num": 2,
+        "den": 3
+      }
+    },
+    {
+      "n": 25,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 49,
+        "den": 60
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 16,
+        "den": 15
+      },
+      "simple": {
+        "num": 10,
+        "den": 7
+      }
+    },
+    {
+      "n": 25,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 7,
+        "den": 5
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 26,
+        "den": 15
+      },
+      "simple": {
+        "num": 14,
+        "den": 5
+      }
+    },
+    {
+      "n": 25,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 67,
+        "den": 30
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 41,
+        "den": 15
+      },
+      "simple": {
+        "num": 6,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 56,
+        "den": 15
+      },
+      "simple": {
+        "num": 10,
+        "den": 1
+      }
+    },
+    {
+      "n": 25,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 71,
+        "den": 15
+      },
+      "simple": {
+        "num": 22,
+        "den": 1
+      }
+    },
+    {
+      "n": 27,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 6
+      },
+      "simple": {
+        "num": 1,
+        "den": 6
+      }
+    },
+    {
+      "n": 27,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 3
+      },
+      "simple": {
+        "num": 4,
+        "den": 11
+      }
+    },
+    {
+      "n": 27,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 8,
+        "den": 15
+      },
+      "simple": {
+        "num": 3,
+        "den": 5
+      }
+    },
+    {
+      "n": 27,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 11,
+        "den": 15
+      },
+      "simple": {
+        "num": 8,
+        "den": 9
+      }
+    },
+    {
+      "n": 27,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 59,
+        "den": 60
+      },
+      "simple": {
+        "num": 5,
+        "den": 4
+      }
+    },
+    {
+      "n": 27,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 37,
+        "den": 30
+      },
+      "simple": {
+        "num": 12,
+        "den": 7
+      }
+    },
+    {
+      "n": 27,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 47,
+        "den": 30
+      },
+      "simple": {
+        "num": 7,
+        "den": 3
+      }
+    },
+    {
+      "n": 27,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 19,
+        "den": 10
+      },
+      "simple": {
+        "num": 16,
+        "den": 5
+      }
+    },
+    {
+      "n": 27,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 12,
+        "den": 5
+      },
+      "simple": {
+        "num": 9,
+        "den": 2
+      }
+    },
+    {
+      "n": 27,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 29,
+        "den": 10
+      },
+      "simple": {
+        "num": 20,
+        "den": 3
+      }
+    },
+    {
+      "n": 27,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 39,
+        "den": 10
+      },
+      "simple": {
+        "num": 11,
+        "den": 1
+      }
+    },
+    {
+      "n": 27,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 49,
+        "den": 10
+      },
+      "simple": {
+        "num": 24,
+        "den": 1
+      }
+    },
+    {
+      "n": 29,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 7
+      },
+      "simple": {
+        "num": 2,
+        "den": 13
+      }
+    },
+    {
+      "n": 29,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 13,
+        "den": 42
+      },
+      "simple": {
+        "num": 1,
+        "den": 3
+      }
+    },
+    {
+      "n": 29,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 10,
+        "den": 21
+      },
+      "simple": {
+        "num": 6,
+        "den": 11
+      }
+    },
+    {
+      "n": 29,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 71,
+        "den": 105
+      },
+      "simple": {
+        "num": 4,
+        "den": 5
+      }
+    },
+    {
+      "n": 29,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 92,
+        "den": 105
+      },
+      "simple": {
+        "num": 10,
+        "den": 9
+      }
+    },
+    {
+      "n": 29,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 473,
+        "den": 420
+      },
+      "simple": {
+        "num": 3,
+        "den": 2
+      }
+    },
+    {
+      "n": 29,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 289,
+        "den": 210
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 29,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 359,
+        "den": 210
+      },
+      "simple": {
+        "num": 8,
+        "den": 3
+      }
+    },
+    {
+      "n": 29,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 143,
+        "den": 70
+      },
+      "simple": {
+        "num": 18,
+        "den": 5
+      }
+    },
+    {
+      "n": 29,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 89,
+        "den": 35
+      },
+      "simple": {
+        "num": 5,
+        "den": 1
+      }
+    },
+    {
+      "n": 29,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 213,
+        "den": 70
+      },
+      "simple": {
+        "num": 22,
+        "den": 3
+      }
+    },
+    {
+      "n": 29,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 283,
+        "den": 70
+      },
+      "simple": {
+        "num": 12,
+        "den": 1
+      }
+    },
+    {
+      "n": 29,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 353,
+        "den": 70
+      },
+      "simple": {
+        "num": 26,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 7
+      },
+      "simple": {
+        "num": 1,
+        "den": 7
+      }
+    },
+    {
+      "n": 31,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 7
+      },
+      "simple": {
+        "num": 4,
+        "den": 13
+      }
+    },
+    {
+      "n": 31,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 19,
+        "den": 42
+      },
+      "simple": {
+        "num": 1,
+        "den": 2
+      }
+    },
+    {
+      "n": 31,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 13,
+        "den": 21
+      },
+      "simple": {
+        "num": 8,
+        "den": 11
+      }
+    },
+    {
+      "n": 31,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 86,
+        "den": 105
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 107,
+        "den": 105
+      },
+      "simple": {
+        "num": 4,
+        "den": 3
+      }
+    },
+    {
+      "n": 31,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 533,
+        "den": 420
+      },
+      "simple": {
+        "num": 7,
+        "den": 4
+      }
+    },
+    {
+      "n": 31,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 319,
+        "den": 210
+      },
+      "simple": {
+        "num": 16,
+        "den": 7
+      }
+    },
+    {
+      "n": 31,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 389,
+        "den": 210
+      },
+      "simple": {
+        "num": 3,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 153,
+        "den": 70
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 94,
+        "den": 35
+      },
+      "simple": {
+        "num": 11,
+        "den": 2
+      }
+    },
+    {
+      "n": 31,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 223,
+        "den": 70
+      },
+      "simple": {
+        "num": 8,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 293,
+        "den": 70
+      },
+      "simple": {
+        "num": 13,
+        "den": 1
+      }
+    },
+    {
+      "n": 31,
+      "d": 14,
+      "log2_times_V_upper": {
+        "num": 363,
+        "den": 70
+      },
+      "simple": {
+        "num": 28,
+        "den": 1
+      }
+    },
+    {
+      "n": 33,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 8
+      },
+      "simple": {
+        "num": 2,
+        "den": 15
+      }
+    },
+    {
+      "n": 33,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 15,
+        "den": 56
+      },
+      "simple": {
+        "num": 2,
+        "den": 7
+      }
+    },
+    {
+      "n": 33,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 23,
+        "den": 56
+      },
+      "simple": {
+        "num": 6,
+        "den": 13
+      }
+    },
+    {
+      "n": 33,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 97,
+        "den": 168
+      },
+      "simple": {
+        "num": 2,
+        "den": 3
+      }
+    },
+    {
+      "n": 33,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 125,
+        "den": 168
+      },
+      "simple": {
+        "num": 10,
+        "den": 11
+      }
+    },
+    {
+      "n": 33,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 793,
+        "den": 840
+      },
+      "simple": {
+        "num": 6,
+        "den": 5
+      }
+    },
+    {
+      "n": 33,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 961,
+        "den": 840
+      },
+      "simple": {
+        "num": 14,
+        "den": 9
+      }
+    },
+    {
+      "n": 33,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 1171,
+        "den": 840
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 33,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 1381,
+        "den": 840
+      },
+      "simple": {
+        "num": 18,
+        "den": 7
+      }
+    },
+    {
+      "n": 33,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 1661,
+        "den": 840
+      },
+      "simple": {
+        "num": 10,
+        "den": 3
+      }
+    },
+    {
+      "n": 33,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 647,
+        "den": 280
+      },
+      "simple": {
+        "num": 22,
+        "den": 5
+      }
+    },
+    {
+      "n": 33,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 787,
+        "den": 280
+      },
+      "simple": {
+        "num": 6,
+        "den": 1
+      }
+    },
+    {
+      "n": 33,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 927,
+        "den": 280
+      },
+      "simple": {
+        "num": 26,
+        "den": 3
+      }
+    },
+    {
+      "n": 33,
+      "d": 14,
+      "log2_times_V_upper": {
+        "num": 1207,
+        "den": 280
+      },
+      "simple": {
+        "num": 14,
+        "den": 1
+      }
+    },
+    {
+      "n": 33,
+      "d": 15,
+      "log2_times_V_upper": {
+        "num": 1487,
+        "den": 280
+      },
+      "simple": {
+        "num": 30,
+        "den": 1
+      }
+    },
+    {
+      "n": 35,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 8
+      },
+      "simple": {
+        "num": 1,
+        "den": 8
+      }
+    },
+    {
+      "n": 35,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 4
+      },
+      "simple": {
+        "num": 4,
+        "den": 15
+      }
+    },
+    {
+      "n": 35,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 11,
+        "den": 28
+      },
+      "simple": {
+        "num": 3,
+        "den": 7
+      }
+    },
+    {
+      "n": 35,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 15,
+        "den": 28
+      },
+      "simple": {
+        "num": 8,
+        "den": 13
+      }
+    },
+    {
+      "n": 35,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 59,
+        "den": 84
+      },
+      "simple": {
+        "num": 5,
+        "den": 6
+      }
+    },
+    {
+      "n": 35,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 73,
+        "den": 84
+      },
+      "simple": {
+        "num": 12,
+        "den": 11
+      }
+    },
+    {
+      "n": 35,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 449,
+        "den": 420
+      },
+      "simple": {
+        "num": 7,
+        "den": 5
+      }
+    },
+    {
+      "n": 35,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 533,
+        "den": 420
+      },
+      "simple": {
+        "num": 16,
+        "den": 9
+      }
+    },
+    {
+      "n": 35,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 319,
+        "den": 210
+      },
+      "simple": {
+        "num": 9,
+        "den": 4
+      }
+    },
+    {
+      "n": 35,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 743,
+        "den": 420
+      },
+      "simple": {
+        "num": 20,
+        "den": 7
+      }
+    },
+    {
+      "n": 35,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 883,
+        "den": 420
+      },
+      "simple": {
+        "num": 11,
+        "den": 3
+      }
+    },
+    {
+      "n": 35,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 341,
+        "den": 140
+      },
+      "simple": {
+        "num": 24,
+        "den": 5
+      }
+    },
+    {
+      "n": 35,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 411,
+        "den": 140
+      },
+      "simple": {
+        "num": 13,
+        "den": 2
+      }
+    },
+    {
+      "n": 35,
+      "d": 14,
+      "log2_times_V_upper": {
+        "num": 481,
+        "den": 140
+      },
+      "simple": {
+        "num": 28,
+        "den": 3
+      }
+    },
+    {
+      "n": 35,
+      "d": 15,
+      "log2_times_V_upper": {
+        "num": 621,
+        "den": 140
+      },
+      "simple": {
+        "num": 15,
+        "den": 1
+      }
+    },
+    {
+      "n": 35,
+      "d": 16,
+      "log2_times_V_upper": {
+        "num": 761,
+        "den": 140
+      },
+      "simple": {
+        "num": 32,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 9
+      },
+      "simple": {
+        "num": 2,
+        "den": 17
+      }
+    },
+    {
+      "n": 37,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 17,
+        "den": 72
+      },
+      "simple": {
+        "num": 1,
+        "den": 4
+      }
+    },
+    {
+      "n": 37,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 13,
+        "den": 36
+      },
+      "simple": {
+        "num": 2,
+        "den": 5
+      }
+    },
+    {
+      "n": 37,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 127,
+        "den": 252
+      },
+      "simple": {
+        "num": 4,
+        "den": 7
+      }
+    },
+    {
+      "n": 37,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 163,
+        "den": 252
+      },
+      "simple": {
+        "num": 10,
+        "den": 13
+      }
+    },
+    {
+      "n": 37,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 205,
+        "den": 252
+      },
+      "simple": {
+        "num": 1,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 247,
+        "den": 252
+      },
+      "simple": {
+        "num": 14,
+        "den": 11
+      }
+    },
+    {
+      "n": 37,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 1487,
+        "den": 1260
+      },
+      "simple": {
+        "num": 8,
+        "den": 5
+      }
+    },
+    {
+      "n": 37,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 1739,
+        "den": 1260
+      },
+      "simple": {
+        "num": 2,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 1027,
+        "den": 630
+      },
+      "simple": {
+        "num": 5,
+        "den": 2
+      }
+    },
+    {
+      "n": 37,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 2369,
+        "den": 1260
+      },
+      "simple": {
+        "num": 22,
+        "den": 7
+      }
+    },
+    {
+      "n": 37,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 2789,
+        "den": 1260
+      },
+      "simple": {
+        "num": 4,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 3209,
+        "den": 1260
+      },
+      "simple": {
+        "num": 26,
+        "den": 5
+      }
+    },
+    {
+      "n": 37,
+      "d": 14,
+      "log2_times_V_upper": {
+        "num": 3839,
+        "den": 1260
+      },
+      "simple": {
+        "num": 7,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 15,
+      "log2_times_V_upper": {
+        "num": 4469,
+        "den": 1260
+      },
+      "simple": {
+        "num": 10,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 16,
+      "log2_times_V_upper": {
+        "num": 5729,
+        "den": 1260
+      },
+      "simple": {
+        "num": 16,
+        "den": 1
+      }
+    },
+    {
+      "n": 37,
+      "d": 17,
+      "log2_times_V_upper": {
+        "num": 6989,
+        "den": 1260
+      },
+      "simple": {
+        "num": 34,
+        "den": 1
+      }
+    },
+    {
+      "n": 39,
+      "d": 1,
+      "log2_times_V_upper": {
+        "num": 1,
+        "den": 9
+      },
+      "simple": {
+        "num": 1,
+        "den": 9
+      }
+    },
+    {
+      "n": 39,
+      "d": 2,
+      "log2_times_V_upper": {
+        "num": 2,
+        "den": 9
+      },
+      "simple": {
+        "num": 4,
+        "den": 17
+      }
+    },
+    {
+      "n": 39,
+      "d": 3,
+      "log2_times_V_upper": {
+        "num": 25,
+        "den": 72
+      },
+      "simple": {
+        "num": 3,
+        "den": 8
+      }
+    },
+    {
+      "n": 39,
+      "d": 4,
+      "log2_times_V_upper": {
+        "num": 17,
+        "den": 36
+      },
+      "simple": {
+        "num": 8,
+        "den": 15
+      }
+    },
+    {
+      "n": 39,
+      "d": 5,
+      "log2_times_V_upper": {
+        "num": 155,
+        "den": 252
+      },
+      "simple": {
+        "num": 5,
+        "den": 7
+      }
+    },
+    {
+      "n": 39,
+      "d": 6,
+      "log2_times_V_upper": {
+        "num": 191,
+        "den": 252
+      },
+      "simple": {
+        "num": 12,
+        "den": 13
+      }
+    },
+    {
+      "n": 39,
+      "d": 7,
+      "log2_times_V_upper": {
+        "num": 233,
+        "den": 252
+      },
+      "simple": {
+        "num": 7,
+        "den": 6
+      }
+    },
+    {
+      "n": 39,
+      "d": 8,
+      "log2_times_V_upper": {
+        "num": 275,
+        "den": 252
+      },
+      "simple": {
+        "num": 16,
+        "den": 11
+      }
+    },
+    {
+      "n": 39,
+      "d": 9,
+      "log2_times_V_upper": {
+        "num": 1627,
+        "den": 1260
+      },
+      "simple": {
+        "num": 9,
+        "den": 5
+      }
+    },
+    {
+      "n": 39,
+      "d": 10,
+      "log2_times_V_upper": {
+        "num": 1879,
+        "den": 1260
+      },
+      "simple": {
+        "num": 20,
+        "den": 9
+      }
+    },
+    {
+      "n": 39,
+      "d": 11,
+      "log2_times_V_upper": {
+        "num": 1097,
+        "den": 630
+      },
+      "simple": {
+        "num": 11,
+        "den": 4
+      }
+    },
+    {
+      "n": 39,
+      "d": 12,
+      "log2_times_V_upper": {
+        "num": 2509,
+        "den": 1260
+      },
+      "simple": {
+        "num": 24,
+        "den": 7
+      }
+    },
+    {
+      "n": 39,
+      "d": 13,
+      "log2_times_V_upper": {
+        "num": 2929,
+        "den": 1260
+      },
+      "simple": {
+        "num": 13,
+        "den": 3
+      }
+    },
+    {
+      "n": 39,
+      "d": 14,
+      "log2_times_V_upper": {
+        "num": 3349,
+        "den": 1260
+      },
+      "simple": {
+        "num": 28,
+        "den": 5
+      }
+    },
+    {
+      "n": 39,
+      "d": 15,
+      "log2_times_V_upper": {
+        "num": 3979,
+        "den": 1260
+      },
+      "simple": {
+        "num": 15,
+        "den": 2
+      }
+    },
+    {
+      "n": 39,
+      "d": 16,
+      "log2_times_V_upper": {
+        "num": 4609,
+        "den": 1260
+      },
+      "simple": {
+        "num": 32,
+        "den": 3
+      }
+    },
+    {
+      "n": 39,
+      "d": 17,
+      "log2_times_V_upper": {
+        "num": 5869,
+        "den": 1260
+      },
+      "simple": {
+        "num": 17,
+        "den": 1
+      }
+    },
+    {
+      "n": 39,
+      "d": 18,
+      "log2_times_V_upper": {
+        "num": 7129,
+        "den": 1260
+      },
+      "simple": {
+        "num": 36,
+        "den": 1
+      }
+    }
+  ]
+}

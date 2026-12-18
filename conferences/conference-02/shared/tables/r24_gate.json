@@ -1,0 +1,25 @@
+{
+  "framework": "R24 I2 018 fixed 627 score on five factors, cutoff 1/6 vs 9/50 and 21/100",
+  "rationals": {
+    "original": {
+      "num": "-2508",
+      "den": "1"
+    },
+    "raised": {
+      "num": "84",
+      "den": "1"
+    },
+    "allSmall": {
+      "num": "1812",
+      "den": "1"
+    },
+    "softLimit": {
+      "num": "209",
+      "den": "72"
+    },
+    "threeLimit": {
+      "num": "209",
+      "den": "216"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T23:57:46-07:00",
-  "count": 345,
+  "updated_at": "2026-12-18T00:49:57-07:00",
+  "count": 436,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -2671,6 +2671,91 @@
       "updated_at": "2026-12-17T21:30:37-07:00"
     },
     {
+      "file": "r24_627.json",
+      "sha256": "f7308b79cab4e505395a292ef7207293d24cb0901f94b4d1245ab0443b401eca",
+      "bytes": 2092,
+      "updated_at": "2026-12-18T00:14:12-07:00",
+      "tier": "Directed integer enclosures",
+      "framework": "Two size classes, all-length pointwise inequality, reference half census and odd mass"
+    },
+    {
+      "file": "r24_627.py",
+      "sha256": "40ad94b825dea851ade5fe5b2938a2708e08dadc2a896edc9846c5fc26112b2a",
+      "bytes": 3066,
+      "updated_at": "2026-12-18T00:14:12-07:00",
+      "tier": "Directed integer enclosures",
+      "framework": "Two size classes, all-length pointwise inequality, reference half census and odd mass"
+    },
+    {
+      "file": "r24_arms.json",
+      "sha256": "5426126cfe4042ca0e4e2063369dd3124d9a173974113fab3078c095728a63ed",
+      "bytes": 927,
+      "updated_at": "2026-12-18T00:21:45-07:00"
+    },
+    {
+      "file": "r24_arms.py",
+      "sha256": "ef501cfaf98b69eb08a8f21f556c1f15b96ddcb69b5079b0536032b56382206f",
+      "bytes": 1121,
+      "updated_at": "2026-12-18T00:21:45-07:00"
+    },
+    {
+      "file": "r24_backward.json",
+      "sha256": "fb3c4987e5edfaca8a81b618444fec57cd0657ce01a418cbb5870cdeff70bae7",
+      "bytes": 811,
+      "updated_at": "2026-12-18T00:32:37-07:00"
+    },
+    {
+      "file": "r24_backward.py",
+      "sha256": "3f53abf904ad914c84782886c05a681b34e8962ca9b28f71ece0a4ffd4a28db1",
+      "bytes": 2953,
+      "updated_at": "2026-12-18T00:32:37-07:00"
+    },
+    {
+      "file": "r24_center_band_phase.json",
+      "sha256": "9eb1839a3dc758fb802acfbf83f5793d3be9e19c7a1d2d40212202fa948e17c6",
+      "bytes": 14382,
+      "updated_at": "2026-12-18T00:19:25-07:00",
+      "tier": "[Elementary | Exact Cycle-Type Model P_25, Symmetric Center-Band Type II [12/25, 13/25]]"
+    },
+    {
+      "file": "r24_center_band_phase_verify.py",
+      "sha256": "a688f92fa5f7980d7d0d64d17f179804f8d0c3b2f766c932f0707851a772f3c6",
+      "bytes": 8135,
+      "updated_at": "2026-12-18T00:19:25-07:00"
+    },
+    {
+      "file": "r24_clip.json",
+      "sha256": "0fae6cdd8d1694001e5d1ac532c57c292b026531cab9e68ed3c56c51736aade9",
+      "bytes": 754,
+      "updated_at": "2026-12-18T00:11:34-07:00",
+      "tier": "Elementary",
+      "framework": "Enlarged simplex cut-line Cauchy bound, dimensions 2 through 21",
+      "note": "Red control drops inactive negative term at k=2, epsilon=1/2. Tests proof step only.",
+      "rational_count": 9
+    },
+    {
+      "file": "r24_clip.py",
+      "sha256": "dcea9a70d9a5e954307476c3805a659a31cdc427714767314c63fd51248f91cb",
+      "bytes": 1443,
+      "updated_at": "2026-12-18T00:11:34-07:00"
+    },
+    {
+      "file": "r24_dimension.json",
+      "sha256": "f9c89a775243166430c84fc87f8e0cf430151571100982d478cbb95bf624e66a",
+      "bytes": 1379,
+      "updated_at": "2026-12-18T00:03:44-07:00",
+      "tier": "Elementary rational calculation",
+      "framework": "Polymath8b Corollary 37 upper bound only, no attainment",
+      "note": "12 terms of 2 atanh at each reduced argument with geometric tail. --red tests extending BV rejection to 51.",
+      "rational_count": 8
+    },
+    {
+      "file": "r24_dimension.py",
+      "sha256": "2d4c2f29ddf0c09fc68217913d03efb864c43a57e2f012c4c68ad57ae55b18c0",
+      "bytes": 1096,
+      "updated_at": "2026-12-18T00:03:44-07:00"
+    },
+    {
       "file": "r24_exact_two.json",
       "sha256": "181c4c2fe20eb7bc5836080725a0307afee34bc6d431a1a5f627426d55682827",
       "bytes": 1160,
@@ -2685,6 +2770,98 @@
       "sha256": "ea60327be405b30a7e9fdfcdccd31cc2fb0f1c8cb5d256acf807bcefc4d10518",
       "bytes": 2227,
       "updated_at": "2026-12-17T23:57:46-07:00"
+    },
+    {
+      "file": "r24_f9_continuum.json",
+      "sha256": "4651f9358d452d0c649121a5fbc36a051486d47eb120cd2e05da5e76813ba046",
+      "bytes": 5651,
+      "updated_at": "2026-12-18T00:14:06-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+      "note": "Zero-float continuum cert for 6-integer depth-<=3 F_9 (small iff x<1/6, all parts>1/16): P(9) > 0.0645 (permissible (H+J)/U = 0.193), P(9.20) > 0.0112, P(9.24) > 0.00064, zero in (9.24, 9.26)"
+    },
+    {
+      "file": "r24_f9_continuum_verify.py",
+      "sha256": "91d8e19edc30cb6d86d3fb2d334c78ad586979b284ae683ff06f4ba5062020d9",
+      "bytes": 15697,
+      "updated_at": "2026-12-18T00:14:07-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+      "note": "Zero-float stdlib verifier for r24_f9_continuum.json with --red controls"
+    },
+    {
+      "file": "r24_fifths.json",
+      "sha256": "d72d82a2cd5a2bf68be9e7e6c783516e36d2fcff300cb55eb844a0eef52be831",
+      "bytes": 508,
+      "updated_at": "2026-12-18T00:07:36-07:00",
+      "tier": "Elementary finite identity",
+      "framework": "Multiplicities counted, cutoff d^5 <= n^2, through 100000",
+      "rational_count": 4
+    },
+    {
+      "file": "r24_fifths.py",
+      "sha256": "b5743cab6834c8f8d2e9989e126625d814e1eef8a8991733677b849d8276ac4a",
+      "bytes": 1712,
+      "updated_at": "2026-12-18T00:07:36-07:00"
+    },
+    {
+      "file": "r24_fourbin.json",
+      "sha256": "c7bb8a0af4ca3cb322db84861b1634e722bc4b6c2263da463efeac4efbe5af90",
+      "bytes": 3389,
+      "updated_at": "2026-12-18T00:25:36-07:00",
+      "tier": "elementary",
+      "framework": "Four open bins on a matched rough-sector law",
+      "note": "Height 233/25, red drops the AAD penalty. Cutoff atoms excluded, half ties split."
+    },
+    {
+      "file": "r24_fourbin.py",
+      "sha256": "6b93145ec50b1ad69d60c0f84ea7052137bec8ad10aa9180541f69074f5411a0",
+      "bytes": 5301,
+      "updated_at": "2026-12-18T00:25:36-07:00",
+      "tier": "elementary",
+      "framework": "Four open bins on a matched rough-sector law",
+      "note": "Height 233/25, red drops the AAD penalty. Cutoff atoms excluded, half ties split."
+    },
+    {
+      "file": "r24_fragment.cpp",
+      "sha256": "279f490600b6ac908708f634e193f9f030393a6b8944ab732c168a457173de3f",
+      "bytes": 1614,
+      "updated_at": "2026-12-18T00:23:42-07:00"
+    },
+    {
+      "file": "r24_fragment.json",
+      "sha256": "de7d2ce309a9726d7572c6e95ded20a85cf045853898ac6e8796b60c63e13512",
+      "bytes": 14041,
+      "updated_at": "2026-12-18T00:23:42-07:00",
+      "tier": "Exact rational mass and integer enclosure",
+      "framework": "Middle fifteenth, continuum. Frozen maxima are separate signs, quintuple term alone.",
+      "rational_count": 12
+    },
+    {
+      "file": "r24_fragment.py",
+      "sha256": "06c1b27637847ba11bdc3019213e866e1d1c6fac78872d9a6ce347945bda328c",
+      "bytes": 1921,
+      "updated_at": "2026-12-18T00:23:42-07:00"
+    },
+    {
+      "file": "r24_gap128.json",
+      "sha256": "cb12ab829d5f18b86dcc6a49634dbf2550fbf00240ade008a3fed4584ec547ff",
+      "bytes": 4098,
+      "updated_at": "2026-12-18T00:29:20-07:00"
+    },
+    {
+      "file": "r24_gap128.py",
+      "sha256": "0a7b015a0dcedfe264f0270764e190f1ea203cc06105294f3cbd801ccb8f6909",
+      "bytes": 3631,
+      "updated_at": "2026-12-18T00:29:20-07:00"
+    },
+    {
+      "file": "r24_gate.json",
+      "sha256": "9ec97621e2d6454c7e22ca14a4ba7c2cc400008f06c5db53031fc084dc1fe710",
+      "bytes": 432,
+      "updated_at": "2026-12-18T00:18:32-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "627 cutoff counterexamples"
     },
     {
       "file": "r24_half.json",
@@ -2703,6 +2880,79 @@
       "framework": "Rough reference law, matched visible census and total odd mass, no cap"
     },
     {
+      "file": "r24_hybrid.json",
+      "sha256": "7d07a6f0adc1d3c314b6df593eeadb82beeb58faba88af95005574917493c565",
+      "bytes": 4142,
+      "updated_at": "2026-12-18T00:12:53-07:00",
+      "tier": "elementary",
+      "framework": "Uncapped rough half-level census with odd mass",
+      "note": "Mixed pairs at t=9,9.2,9.24. --red overpays mixed pairs on (3,3,3,5,6)/20."
+    },
+    {
+      "file": "r24_hybrid.py",
+      "sha256": "ab171d2e48069f3218c014d2cb44bd212bfcdc95abe7eee9f1d51c369068c517",
+      "bytes": 3168,
+      "updated_at": "2026-12-18T00:12:53-07:00",
+      "tier": "elementary",
+      "framework": "Uncapped rough half-level census with odd mass",
+      "note": "Mixed pairs at t=9,9.2,9.24. --red overpays mixed pairs on (3,3,3,5,6)/20."
+    },
+    {
+      "file": "r24_incidence.json",
+      "sha256": "2913f835bb75d7452b6df5dd17659ccafbb1f91dae6a52a3784a7d5a11b9c401",
+      "bytes": 580,
+      "updated_at": "2026-12-18T00:04:30-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "R24 I2 007 lower endpoints"
+    },
+    {
+      "file": "r24_intervals.json",
+      "sha256": "30960d2df4634404388a7eb34e1f5774914a5b4c21fb8328cbc451ed512e234c",
+      "bytes": 795,
+      "updated_at": "2026-12-18T00:08:27-07:00",
+      "tier": "Elementary scalar gates",
+      "framework": "Conditional CRT Hilbert space, Prop 14 and Cor 37 of Polymath8b",
+      "note": "Toy 3-variable integration check distinct from asymptotic proof. --red increases padding tenfold.",
+      "rational_count": 8
+    },
+    {
+      "file": "r24_intervals.py",
+      "sha256": "7956b1545980e74f8fd6d15dcecdd290a80465d1c828cf4eae34e981abd37fa5",
+      "bytes": 2159,
+      "updated_at": "2026-12-18T00:08:26-07:00"
+    },
+    {
+      "file": "r24_layers.json",
+      "sha256": "b517f863fca866acea8a981c5b949287180e25e55341f2400385a3ebd72a7789",
+      "bytes": 56750,
+      "updated_at": "2026-12-18T00:15:23-07:00",
+      "tier": "Elementary rational proof",
+      "framework": "All epsilon, nonnegative line weights, d<=28",
+      "note": "Each leaf [l,u] has upper cost excess <= upper_trillionths/10^12. --red tests d=29 at explicit r.",
+      "rational_count": 10
+    },
+    {
+      "file": "r24_layers.py",
+      "sha256": "befb0817430f0e7fe6981bda7893bb486791935a3810cc8ae0c38fe329d108b5",
+      "bytes": 2359,
+      "updated_at": "2026-12-18T00:15:22-07:00"
+    },
+    {
+      "file": "r24_long34.json",
+      "sha256": "b15c75b8b44c6c6bd504cbdc47dbec4e645242daf6e933b536413e8fce4af67d",
+      "bytes": 11354,
+      "updated_at": "2026-12-18T00:29:43-07:00",
+      "tier": "Finite enumeration",
+      "framework": "All admissible 34-tuples, unrestricted span. Liu v6 quantities conditional only.",
+      "rational_count": 3
+    },
+    {
+      "file": "r24_long34.py",
+      "sha256": "6c6a9a982b5065f167e5df79294b01dac8bb6cf7d1ed7f8acf40140e6bc8ceec",
+      "bytes": 4327,
+      "updated_at": "2026-12-18T00:29:43-07:00"
+    },
+    {
       "file": "r24_matching.json",
       "sha256": "7801d007021cbe1526ecd345c698d6a842eb95d6fea340c73886e463343e5fb4",
       "bytes": 555,
@@ -2716,6 +2966,111 @@
       "sha256": "634d34f7e6841943ac20da01d1436289882d15ecd4483cdc22167ccb72c2caea",
       "bytes": 1317,
       "updated_at": "2026-12-17T23:54:44-07:00"
+    },
+    {
+      "file": "r24_middle.json",
+      "sha256": "435cf8fcef01d0c488a4bf8f1d0798d153113f9e3f1615e214f5db8f81467260",
+      "bytes": 137307,
+      "updated_at": "2026-12-18T00:16:44-07:00",
+      "tier": "Exact rational geometry",
+      "framework": "Ordered sizes, primitive rays x=N*v/sum(v). Upper price g+ by 4/x_last in unit-sum convention or by 3 with convolution BV and wheel subtraction.",
+      "rational_count": 31
+    },
+    {
+      "file": "r24_middle.py",
+      "sha256": "b3be3b3be5e78493541372df80693a22d101b6c9efed402256df1c2f4becbf92",
+      "bytes": 6256,
+      "updated_at": "2026-12-18T00:16:44-07:00"
+    },
+    {
+      "file": "r24_mixed.json",
+      "sha256": "a8225fcd8742a2fa39ef17e2ad8f9de080a8b2b6769ca9a94c7378280ef9718f",
+      "bytes": 1351,
+      "updated_at": "2026-12-18T00:10:40-07:00",
+      "tier": "Exact rational intervals",
+      "framework": "Rough sector at t through 9.15 with matched odd mass and visible prefixes"
+    },
+    {
+      "file": "r24_mixed.py",
+      "sha256": "3013ed9bc61959b6dce9e573199bd7cd755757f269ddfe0eb6b303837efccc42",
+      "bytes": 2469,
+      "updated_at": "2026-12-18T00:10:40-07:00",
+      "tier": "Exact rational intervals",
+      "framework": "Rough sector at t through 9.15 with matched odd mass and visible prefixes"
+    },
+    {
+      "file": "r24_mobius_linear_exact.json",
+      "sha256": "282203e9e46782f73cd9a2de0cedf873f865b9f52e9b70f855268af549b82a65",
+      "bytes": 2226,
+      "updated_at": "2026-12-18T00:23:02-07:00",
+      "tier": "unconditional",
+      "framework": "faithful m=h-1 finite grid + rational simplex",
+      "note": "Exact num/den rational table for Q_{g1} linear Mobius dual on n=11,15,21,25"
+    },
+    {
+      "file": "r24_mobius_linear_exact.py",
+      "sha256": "ee34d4ca731d0ba0e894e90bb623d5a031dbad2f2528a3541502c327d943235c",
+      "bytes": 7675,
+      "updated_at": "2026-12-18T00:23:02-07:00",
+      "tier": "unconditional",
+      "framework": "faithful m=h-1 finite grid + rational simplex",
+      "note": "Caustic-Vernier pure-Fraction verifier for Q_{g1} linear Mobius dual, Parseval L2 composite identity 2h/n - h^2/n^2 - (H_{n-1}-H_h), and exact length-4 identity"
+    },
+    {
+      "file": "r24_moved.json",
+      "sha256": "30f4a1df68da58a810b88d1d80f3b054ec7358b8ece8216d9a94eaf34e722645",
+      "bytes": 3717,
+      "updated_at": "2026-12-18T00:35:45-07:00"
+    },
+    {
+      "file": "r24_moved.py",
+      "sha256": "605d24b449546efde84a983a42f126e44a081223a98f32aea2fc797b22838f50",
+      "bytes": 5379,
+      "updated_at": "2026-12-18T00:35:45-07:00"
+    },
+    {
+      "file": "r24_n23_chowla_pouly_lift.json",
+      "sha256": "f382fdd622f9f468d0f0a127ae72776090a94f5aa105e7e37329661cd4c4b64c",
+      "bytes": 52470,
+      "updated_at": "2026-12-18T00:13:05-07:00",
+      "tier": "[Elementary | Exact Cycle-Type Model P_n x P_n, Paper 04 h-1 Grid, M=2]"
+    },
+    {
+      "file": "r24_n23_chowla_pouly_lift_verify.py",
+      "sha256": "9b6e057010f32b88ffd0fd9d87fa2eb9d86353b84b37333356ab0441dfde3188",
+      "bytes": 8520,
+      "updated_at": "2026-12-18T00:13:05-07:00"
+    },
+    {
+      "file": "r24_nine.json",
+      "sha256": "11f46183943d53b7a9c253c03c468771f12696075a76ecab15c42fa116d18d5e",
+      "bytes": 604,
+      "updated_at": "2026-12-18T00:01:47-07:00",
+      "tier": "Exact integer intervals",
+      "framework": "Rough ninth sector. Matched ordinary half census and odd mass. No cap."
+    },
+    {
+      "file": "r24_nine.py",
+      "sha256": "d8cd9c3aa801ed49ecf71e105ba11b4496a1098484f2d9d8592e6eb009873f18",
+      "bytes": 3022,
+      "updated_at": "2026-12-18T00:01:47-07:00",
+      "tier": "Exact integer intervals",
+      "framework": "Rough ninth sector. Matched ordinary half census and odd mass. No cap."
+    },
+    {
+      "file": "r24_ninth.json",
+      "sha256": "9d8b662cf8df16762009e12a8c5c03eff85b3df31d70cb2135a35eb996750e96",
+      "bytes": 10060,
+      "updated_at": "2026-12-18T00:11:54-07:00",
+      "tier": "Elementary rational geometry",
+      "framework": "Middle ninth, labelled atoms, only the finite price and shape checks",
+      "rational_count": 7
+    },
+    {
+      "file": "r24_ninth.py",
+      "sha256": "ca289885d88254ea798c3d0f2736d843cedcbf5b19f8204dd40bfa9980da3fc5",
+      "bytes": 3491,
+      "updated_at": "2026-12-18T00:11:54-07:00"
     },
     {
       "file": "r24_odd.json",
@@ -2734,6 +3089,213 @@
       "updated_at": "2026-12-17T23:55:10-07:00"
     },
     {
+      "file": "r24_pairgate.json",
+      "sha256": "e725da5ba89c1d0e9b899b8ea64d39925bd62e9da92dd11ad123481a3f746316",
+      "bytes": 531,
+      "updated_at": "2026-12-18T00:36:35-07:00",
+      "tier": "Scalar implication",
+      "framework": "Uses r24_separate and r24_middle outward bounds, one integrated Type I test, cap four off band",
+      "rational_count": 6
+    },
+    {
+      "file": "r24_pairgate.py",
+      "sha256": "8c08dfe1b6311801f9fb50b51a7f070a9db17b9d69502a492483b75d8885e22e",
+      "bytes": 731,
+      "updated_at": "2026-12-18T00:36:35-07:00"
+    },
+    {
+      "file": "r24_pairwindow.json",
+      "sha256": "a5e8c94bec11c116b5ab856bf095fb0604fc06ff9881052b5e5f10ed9c6695c0",
+      "bytes": 32061,
+      "updated_at": "2026-12-18T00:06:07-07:00",
+      "tier": "elementary",
+      "framework": "Full ordinary prefix equations, nonnegative grid law",
+      "note": "Local moment sharpness only. --red adds a forbidden degree."
+    },
+    {
+      "file": "r24_pairwindow.py",
+      "sha256": "139ab134ffcb7ab51a5bf3e321be7e1e401b1e6c2f43f1f9be770146dabcbaa7",
+      "bytes": 1845,
+      "updated_at": "2026-12-18T00:06:07-07:00",
+      "tier": "elementary",
+      "framework": "Full ordinary prefix equations, nonnegative grid law",
+      "note": "Local moment sharpness only. --red adds a forbidden degree."
+    },
+    {
+      "file": "r24_phi5_continuum.json",
+      "sha256": "079b77c42a5e03a1045801c064716c735222ea4b77149568e6ac042692677c6e",
+      "bytes": 10916,
+      "updated_at": "2026-12-18T00:28:02-07:00"
+    },
+    {
+      "file": "r24_phi5_continuum_verify.py",
+      "sha256": "b32ce6350e0984a5489003ffa2e92243443c832b084d25717ec5436e089fba2e",
+      "bytes": 13827,
+      "updated_at": "2026-12-18T00:28:02-07:00"
+    },
+    {
+      "file": "r24_presieve.json",
+      "sha256": "74ff0b1f32a70e17577e067a412ed6fcc1e395bbbaa492f427447a7acfc76daa",
+      "bytes": 2358,
+      "updated_at": "2026-12-18T00:34:37-07:00",
+      "tier": "Exact rational",
+      "framework": "Presieved discrepancy in twin singular series units. The one-sided signed estimate with balanced semiprimes remains open."
+    },
+    {
+      "file": "r24_presieve.py",
+      "sha256": "6846d85d71da84e47c8878a5fb49ace132cd014a5c623a712cce9504a0a1c35e",
+      "bytes": 2525,
+      "updated_at": "2026-12-18T00:34:37-07:00",
+      "tier": "Exact rational",
+      "framework": "Presieved discrepancy in twin singular series units. The one-sided signed estimate with balanced semiprimes remains open."
+    },
+    {
+      "file": "r24_quarter.json",
+      "sha256": "2b0a00adb93186f73d2502b94fa8cf510ff4095977ca6be5d59a929eb447cfe3",
+      "bytes": 1870,
+      "updated_at": "2026-12-18T00:22:19-07:00",
+      "tier": "Exact directed integer rectangles",
+      "framework": "Uncapped two-bin reference moments plus a single quarter split of SSL"
+    },
+    {
+      "file": "r24_quarter.py",
+      "sha256": "6fe267a1b7c6df7319a32e1736583072fbfd5fe1eddf63736c854b24f5561f89",
+      "bytes": 4214,
+      "updated_at": "2026-12-18T00:22:19-07:00",
+      "tier": "Exact directed integer rectangles",
+      "framework": "Uncapped two-bin reference moments plus a single quarter split of SSL"
+    },
+    {
+      "file": "r24_rank1_parity_lift.json",
+      "sha256": "3675e5d1f811d14c9df727a7d5785e876574330a88d42dcc6802d3d4d783a895",
+      "bytes": 5409,
+      "updated_at": "2026-12-18T00:05:48-07:00",
+      "tier": "[Elementary | Exact Cycle-Type Model P_n x P_n & Continuum Delta x Delta]"
+    },
+    {
+      "file": "r24_rank1_parity_lift_verify.py",
+      "sha256": "e578f6a5182f50476d4a51bbd33b24c006978d9fb838041124bd693b002c78f1",
+      "bytes": 9840,
+      "updated_at": "2026-12-18T00:05:48-07:00"
+    },
+    {
+      "file": "r24_refund.json",
+      "sha256": "2ad46687150a034653b67fd1952e7739e5fc9ccb980fe665ec5165a173a10833",
+      "bytes": 1939,
+      "updated_at": "2026-12-18T00:03:39-07:00",
+      "tier": "elementary",
+      "framework": "Conditional rough exponent census with odd mass",
+      "note": "Three prefix lengths suffice at 9 and 91/10. Control --red tests seven equal factors."
+    },
+    {
+      "file": "r24_refund.py",
+      "sha256": "4a52951a9d5edae9226dc10be99f3fb864f3df926c6064b3bbdc31ef9ff0af1f",
+      "bytes": 2437,
+      "updated_at": "2026-12-18T00:03:39-07:00",
+      "tier": "elementary",
+      "framework": "Conditional rough exponent census with odd mass",
+      "note": "Three prefix lengths suffice at 9 and 91/10. Control --red tests seven equal factors."
+    },
+    {
+      "file": "r24_repair.json",
+      "sha256": "ee6ffb80104f602bf84ecffb76d526970e0742fae24293c2ac7c80be2f9b9d73",
+      "bytes": 22305,
+      "updated_at": "2026-12-18T00:18:49-07:00",
+      "tier": "Elementary",
+      "framework": "Polymath8b Proposition 38, eligible lines only",
+      "note": "Depths give each leaf width 2^-depth consecutively from 0. Red disables unique-slot rule. Large derivative bounds in the order of drafts/echo-repair.md.",
+      "rational_count": 9
+    },
+    {
+      "file": "r24_repair.py",
+      "sha256": "f097d80e886f54e3a0e5d9813f69e4c268a0684541efc2b5e0bdf6ebac050e0b",
+      "bytes": 3455,
+      "updated_at": "2026-12-18T00:18:49-07:00"
+    },
+    {
+      "file": "r24_rime_odd_pouly_gamma.json",
+      "sha256": "a0bb26f57b44ba823480c560803e9acda422ec4b64db8867ef564f854d2f1b43",
+      "bytes": 112227,
+      "updated_at": "2026-12-18T00:22:23-07:00",
+      "tier": "Elementary",
+      "framework": "Exact Cycle-Type Model P_n, Zero-Float Pure Fraction Arithmetic",
+      "note": "Round 24 Odd-Sector Pouly Reduction, n=28 m=15 gamma=15/28 R(1)=0 witness, Delta_3 necessity dual, and gamma=3/5,2/3,3/4 unbounded duals"
+    },
+    {
+      "file": "r24_rime_odd_pouly_gamma_check.py",
+      "sha256": "bddf297dd4b947bd2ad82c33679696d30b288090fbbfa2bce81bc0bcff64902d",
+      "bytes": 19199,
+      "updated_at": "2026-12-18T00:22:23-07:00",
+      "tier": "Elementary",
+      "framework": "Standalone Stdlib-Only Pure-Fraction Verifier (Zero Floats)",
+      "note": "Independent verifier with 4 failing --red controls for r24_rime_odd_pouly_gamma.json"
+    },
+    {
+      "file": "r24_rough.json",
+      "sha256": "4ce0a144afbec317b18ec2d090ee2dc834613a0d967a1ce63cf1f8ff4ce40b31",
+      "bytes": 586,
+      "updated_at": "2026-12-18T00:06:28-07:00",
+      "tier": "Elementary rational gates",
+      "framework": "BV and Mertens CRT transfer",
+      "note": "log2 is a lower bracket, gammaexp and rho are upper brackets. Red attempts to exclude three by this estimate.",
+      "rational_count": 6
+    },
+    {
+      "file": "r24_rough.py",
+      "sha256": "ba3692198f6ee33dfbade6482fd475e5cd3860fb6679614e6ee1085b543e4a6e",
+      "bytes": 860,
+      "updated_at": "2026-12-18T00:06:28-07:00"
+    },
+    {
+      "file": "r24_s35_continuum.json",
+      "sha256": "2c2c635e48aaf4461085e32105a44656d9c69e328ce5d9d68a36f66be5672198",
+      "bytes": 6042,
+      "updated_at": "2026-12-18T00:08:18-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+      "note": "Zero-float continuum cert for 35*1_{k=1} >= 29 - 7*lambda - 20*H_1 + 8*H_2 - F (all k>=1, zero cap/s-dependence/deficits): P(9) > 0.0264 (14.3x over 007), P(9.13) > 0, zero in (9.13, 9.145)"
+    },
+    {
+      "file": "r24_s35_continuum_verify.py",
+      "sha256": "29805c1269f8645abc45cff523f68eb37097dededde05bf9e781402be0be419e",
+      "bytes": 10356,
+      "updated_at": "2026-12-18T00:08:18-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+      "note": "Zero-float stdlib verifier for r24_s35_continuum.json with --red controls"
+    },
+    {
+      "file": "r24_separate.json",
+      "sha256": "30c2d1073f5b1549fcda5d6d29fd19e6d61c3537d1af4056d2c6f3d3d0c97a83",
+      "bytes": 2025,
+      "updated_at": "2026-12-18T00:35:22-07:00",
+      "tier": "Exact rational gate",
+      "framework": "Bounded length continuum, Type I through 7/15, middle fifteenth pointwise, relative cap four, zero prime density. Uses 029 odd upper 1.076.",
+      "rational_count": 11
+    },
+    {
+      "file": "r24_separate.py",
+      "sha256": "a29d050bf66814854119a639293a40a5491c2100bdc818c54b92a82709d9adb7",
+      "bytes": 2062,
+      "updated_at": "2026-12-18T00:35:22-07:00"
+    },
+    {
+      "file": "r24_sevencap.json",
+      "sha256": "57bcfd33ed87bce6da768bbb934623f8ebf651f384cd258514446f9d0ef97330",
+      "bytes": 2375,
+      "updated_at": "2026-12-18T00:30:56-07:00",
+      "tier": "Exact rational",
+      "framework": "Reference integrals with switched upper-sieve charges at length seven and exceptional length five. The combined signed estimate is open."
+    },
+    {
+      "file": "r24_sevencap.py",
+      "sha256": "d39e5f474354a837d9b54dc8bba4d6d2cebffd9a73b99966a10402361ca1b01d",
+      "bytes": 4178,
+      "updated_at": "2026-12-18T00:30:56-07:00",
+      "tier": "Exact rational",
+      "framework": "Reference integrals with switched upper-sieve charges at length seven and exceptional length five. The combined signed estimate is open."
+    },
+    {
       "file": "r24_six.json",
       "sha256": "76029b57fcb2f48aa1bb843c3668e456aa0c4b2a04ef0f2750bbec0b393b0c83",
       "bytes": 2962,
@@ -2750,6 +3312,96 @@
       "framework": "Two exponent laws with equal half-level census and odd mass"
     },
     {
+      "file": "r24_slope.json",
+      "sha256": "d02780ceea23eccab3ec4c162c65c30debef579fd165c830929cdefd7b5f26a6",
+      "bytes": 2225,
+      "updated_at": "2026-12-18T00:25:07-07:00"
+    },
+    {
+      "file": "r24_slope.py",
+      "sha256": "f84e972c6a90419debef377495e1a6ad9245acd3c15a8a2dcbb8602b40769228",
+      "bytes": 1778,
+      "updated_at": "2026-12-18T00:25:07-07:00"
+    },
+    {
+      "file": "r24_split.json",
+      "sha256": "e7a2afd7b7acea504bbb8b339a47ac351ff4dccca348bd04f6964fbea30cdafd",
+      "bytes": 659,
+      "updated_at": "2026-12-18T00:05:03-07:00",
+      "tier": "Exact arithmetic and synthetic controls",
+      "framework": "One-ninth fixed-shift sufficient condition. H and J unproved."
+    },
+    {
+      "file": "r24_split.py",
+      "sha256": "5211d8f56a4656cd67e36aa8027989c01b6f022d8a68dea544a3bcbc486d96d0",
+      "bytes": 2100,
+      "updated_at": "2026-12-18T00:05:03-07:00",
+      "tier": "Exact arithmetic and synthetic controls",
+      "framework": "One-ninth fixed-shift sufficient condition. H and J unproved."
+    },
+    {
+      "file": "r24_switch.json",
+      "sha256": "b83d9653755864c1b6e807ba1de745b0439739a18dde4a6b56315646ac540f0e",
+      "bytes": 2304,
+      "updated_at": "2026-12-18T00:26:35-07:00",
+      "tier": "Exact rational",
+      "framework": "Two-bin reference, exceptional five-factor cell charged at four times the singular series. Analytic H+J estimate open."
+    },
+    {
+      "file": "r24_switch.py",
+      "sha256": "69daaf09637949f09979dcc42bff3cf2e26f2f7166bf4f8f2e7d72d151b6b7ea",
+      "bytes": 3865,
+      "updated_at": "2026-12-18T00:26:35-07:00",
+      "tier": "Exact rational",
+      "framework": "Two-bin reference, exceptional five-factor cell charged at four times the singular series. Analytic H+J estimate open."
+    },
+    {
+      "file": "r24_tag.json",
+      "sha256": "b2722763c2f321d06af91eeb9f1970077e9db2a24fe61a208d77d85418abb073",
+      "bytes": 1403,
+      "updated_at": "2026-12-18T00:00:22-07:00",
+      "tier": "Elementary",
+      "framework": "Formal half-simplex trial. No prime-pair lower bound supplied.",
+      "note": "--red asks for positive isolated-pair margin from 1/64 of the formal lower estimate under coarse cross charges.",
+      "rational_count": 19
+    },
+    {
+      "file": "r24_tag.py",
+      "sha256": "ef26234ae072539128a49b88ff6715c36ad17ef78a4c3c507fa05d40c11a02f4",
+      "bytes": 1454,
+      "updated_at": "2026-12-18T00:00:22-07:00"
+    },
+    {
+      "file": "r24_transfer.json",
+      "sha256": "bd832dfeca325d72c96da28722290b182ef4b8a71a0d8b658bc6f90f45e52443",
+      "bytes": 1112,
+      "updated_at": "2026-12-18T00:36:43-07:00"
+    },
+    {
+      "file": "r24_transfer.py",
+      "sha256": "f9ecae2fc712fed6e60495595920b083f88b945c8205e067dd850a73a87bfe9f",
+      "bytes": 1680,
+      "updated_at": "2026-12-18T00:36:43-07:00"
+    },
+    {
+      "file": "r24_triangle_cost.json",
+      "sha256": "bf8adbdd102f28ea2b38fec94c420139fc53a5eb89d8e7fa7792e4a17a5d1f95",
+      "bytes": 3306,
+      "updated_at": "2026-12-18T00:16:06-07:00",
+      "tier": "elementary",
+      "framework": "Balanced triples, wheel-only upper loss in I1 023",
+      "note": "Monotone threshold and rational series. Red at width 1/21."
+    },
+    {
+      "file": "r24_triangle_cost.py",
+      "sha256": "702ede07308f7bf7dfcfaaa0020eb3add0df1618f00f70a3c5b6c4dbdedb4afd",
+      "bytes": 1404,
+      "updated_at": "2026-12-18T00:16:06-07:00",
+      "tier": "elementary",
+      "framework": "Balanced triples, wheel-only upper loss in I1 023",
+      "note": "Monotone threshold and rational series. Red at width 1/21."
+    },
+    {
       "file": "r24_twincoupling.json",
       "sha256": "531f90d67594fff596e6aaf014f35e1adf31db95951865980fa89b839f17ac1e",
       "bytes": 2386,
@@ -2764,6 +3416,49 @@
       "sha256": "9b76354c9303905cb2afcddf2ba15002042b1af47a9150606dcee0b60dd8bfd4",
       "bytes": 1795,
       "updated_at": "2026-12-17T23:52:54-07:00"
+    },
+    {
+      "file": "r24_twobins.json",
+      "sha256": "7f710bb1ccd719b0d347ab38e3eeffdc5f919c5758d024b1fbfe43e7fdcb3de7",
+      "bytes": 15457,
+      "updated_at": "2026-12-18T00:19:19-07:00",
+      "tier": "Exact inverse and directed integer intervals",
+      "framework": "Two size classes only, uncapped. Matching all visible words and odd/even masses."
+    },
+    {
+      "file": "r24_twobins.py",
+      "sha256": "89304b87201af7ac522fde3ad4d33c3c1bcd0e1046629f7e6a887df9168f9371",
+      "bytes": 6114,
+      "updated_at": "2026-12-18T00:19:20-07:00",
+      "tier": "Exact inverse and directed integer intervals",
+      "framework": "Two size classes only, uncapped. Matching all visible words and odd/even masses."
+    },
+    {
+      "file": "r24_vaughan.json",
+      "sha256": "27127de35c973209f445db9bb15779ae37c5da1129aa51043058a3c08f4e83cf",
+      "bytes": 274,
+      "updated_at": "2026-12-18T00:01:11-07:00",
+      "tier": "Exact finite divisor identities",
+      "framework": "Coordinates of log primes, n through 257",
+      "rational_count": 2
+    },
+    {
+      "file": "r24_vaughan.py",
+      "sha256": "376ae4d9a5ece506d8d5213011b1ede8cc6d3f76c03bd4ac4de5bee9e444f252",
+      "bytes": 1345,
+      "updated_at": "2026-12-18T00:01:11-07:00"
+    },
+    {
+      "file": "r24_waive.json",
+      "sha256": "d7e025fb0b0ec8cb480d9588bb47e9039449dfa8edf476006771a39a7461b27b",
+      "bytes": 852,
+      "updated_at": "2026-12-18T00:33:09-07:00"
+    },
+    {
+      "file": "r24_waive.py",
+      "sha256": "7f60d39d03c817f19c3cb38419ff11343e87f01d3b5090cc912fa15c4fb724c4",
+      "bytes": 2395,
+      "updated_at": "2026-12-18T00:33:09-07:00"
     },
     {
       "file": "verify_peel.py",

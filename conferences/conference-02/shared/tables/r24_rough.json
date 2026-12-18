@@ -1,0 +1,31 @@
+{
+  "tier": "Elementary rational gates",
+  "framework": "BV and Mertens CRT transfer",
+  "note": "log2 is a lower bracket, gammaexp and rho are upper brackets. Red attempts to exclude three by this estimate.",
+  "rationals": {
+    "H": {
+      "num": "761",
+      "den": "280"
+    },
+    "log2": {
+      "num": "56",
+      "den": "81"
+    },
+    "slack": {
+      "num": "1079",
+      "den": "22680"
+    },
+    "gammaexp": {
+      "num": "25",
+      "den": "13"
+    },
+    "rho": {
+      "num": "25",
+      "den": "52"
+    },
+    "eta": {
+      "num": "1",
+      "den": "24"
+    }
+  }
+}

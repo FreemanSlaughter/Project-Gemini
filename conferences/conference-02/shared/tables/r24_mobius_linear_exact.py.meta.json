@@ -1,0 +1,5 @@
+{
+  "tier": "unconditional",
+  "framework": "faithful m=h-1 finite grid + rational simplex",
+  "note": "Caustic-Vernier pure-Fraction verifier for Q_{g1} linear Mobius dual, Parseval L2 composite identity 2h/n - h^2/n^2 - (H_{n-1}-H_h), and exact length-4 identity"
+}

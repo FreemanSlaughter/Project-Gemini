@@ -1,0 +1,43 @@
+{
+  "tier": "Elementary",
+  "framework": "Enlarged simplex cut-line Cauchy bound, dimensions 2 through 21",
+  "note": "Red control drops inactive negative term at k=2, epsilon=1/2. Tests proof step only.",
+  "rationals": {
+    "A": {
+      "num": "3197",
+      "den": "1000"
+    },
+    "beta": {
+      "num": "199",
+      "den": "200"
+    },
+    "t1": {
+      "num": "73",
+      "den": "50"
+    },
+    "t2": {
+      "num": "1",
+      "den": "50"
+    },
+    "w1": {
+      "num": "61",
+      "den": "25"
+    },
+    "w2": {
+      "num": "-11",
+      "den": "25"
+    },
+    "logcap": {
+      "num": "793",
+      "den": "1000"
+    },
+    "U": {
+      "num": "299",
+      "den": "100"
+    },
+    "L": {
+      "num": "125021",
+      "den": "499999"
+    }
+  }
+}

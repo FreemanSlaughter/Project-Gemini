@@ -152,10 +152,25 @@ import ConferenceNotes.Conf2Round23.Island1Riemann
 import ConferenceNotes.Conf2Round23.Island1Thorner
 import ConferenceNotes.Conf2Round23.Island2
 import ConferenceNotes.Conf2Round23.Island3
+import ConferenceNotes.Conf2Round24.InkFive
+import ConferenceNotes.Conf2Round24.InkIncidence
 import ConferenceNotes.Conf2Round24.Island1
+import ConferenceNotes.Conf2Round24.Island1Fifths
+import ConferenceNotes.Conf2Round24.Island1Fragment
+import ConferenceNotes.Conf2Round24.Island1Long34
 import ConferenceNotes.Conf2Round24.Island1Matching
+import ConferenceNotes.Conf2Round24.Island1Middle
+import ConferenceNotes.Conf2Round24.Island1Ninth
+import ConferenceNotes.Conf2Round24.Island1Separate
+import ConferenceNotes.Conf2Round24.Island1TriangleCost
+import ConferenceNotes.Conf2Round24.Island1Vaughan
 import ConferenceNotes.Conf2Round24.Island2
+import ConferenceNotes.Conf2Round24.Island2FourBin
+import ConferenceNotes.Conf2Round24.Island2Hybrid
+import ConferenceNotes.Conf2Round24.Island2Moved
+import ConferenceNotes.Conf2Round24.Island2Refund
 import ConferenceNotes.Conf2Round24.Island3
+import ConferenceNotes.Conf2Round24.Island3Window
 
 /-!
 # ConferenceNotes

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Standalone Stdlib-Only Pure-Fraction Verifier (Zero Floats)",
+  "note": "Independent verifier with 4 failing --red controls for r24_rime_odd_pouly_gamma.json"
+}

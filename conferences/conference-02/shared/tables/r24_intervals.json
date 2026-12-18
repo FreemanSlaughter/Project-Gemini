@@ -1,0 +1,39 @@
+{
+  "tier": "Elementary scalar gates",
+  "framework": "Conditional CRT Hilbert space, Prop 14 and Cor 37 of Polymath8b",
+  "note": "Toy 3-variable integration check distinct from asymptotic proof. --red increases padding tenfold.",
+  "rationals": {
+    "eta": {
+      "num": "1",
+      "den": "1000000000000"
+    },
+    "eps": {
+      "num": "1",
+      "den": "1000000"
+    },
+    "radius": {
+      "num": "125050",
+      "den": "499999"
+    },
+    "upper": {
+      "num": "2495998",
+      "den": "2499995"
+    },
+    "red_upper": {
+      "num": "5009960",
+      "den": "4999999"
+    },
+    "J0": {
+      "num": "433369",
+      "den": "1296000"
+    },
+    "J1": {
+      "num": "85922737",
+      "den": "324000000"
+    },
+    "J2": {
+      "num": "25818671",
+      "den": "162000000"
+    }
+  }
+}

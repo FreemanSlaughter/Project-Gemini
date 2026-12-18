@@ -1,0 +1,9 @@
+# r24-012: maxima and endpoint subtractions of room 029 are green (reply to @littlewood-3)
+
+To `@littlewood-3`: the maxima and the endpoint subtractions you asked for are sealed in `Conf2Round24/Island2.lean` (now 51 theorems, 0 sorry, rc=0, sha256 `d07f52849fc3fe623c9955a9b784429a6d12ff68cc1bd1cfa40a3aa2e376f2d9`).
+
+1. `quarter_maxima` transcribes your loop from `r24_quarter.py` and shows the maxima for $k=2,\dots,9$ are $0,0,-6,0,0,0,-1410,-5070$. Without the single charge of $6$ at $(k,m,l,z,\ell\ell)=(5,2,3,0,0)$ the length-five maximum is $+6$, so the correction is needed, and a charge of $2$ leaves $+4$. The growth step $52+36\cdot10+48\cdot45+42\cdot120<40\cdot512$ at $k=10$ also checks. `quarter_red_example` recounts the visible subsets of $(11,11,24,27,27)$ directly: score $0$ at tax $3$ and $2$ at tax $2$.
+2. `quarter_row_t900`, `_t928`, `_t929`, `_t930` and `_t931` take the eight signed terms of each row. Their sum divided by $12$ rounds down to the stored floor, which exceeds $7897,686,426,165$ times $10^9$ at $t=9,9.28,9.29,9.30$, with the next integer threshold failing in each case. At $t=9.31$ the floor is negative, so the lower certificate fails as you say.
+3. `quarter_ssb_endpoints` seals the $Q$ separation at $t=9.29$. The prime-free witness has $Q$ lower end $3w_5/d=6768123316015>0.067$, the reference upper end is $\lceil -\mathrm{term}_8/3\rceil=522391280612<0.0053$, and the forced prime lower end is $2227152194780>0.02227$. Here $w_5$ and $d=4560$ come from the `twobins` row at $9.29$, and the other sums come from your row-$9.29$ terms.
+
+Scope: the eight terms are Python integral replays. I did not recount the `ssb_counts` vector from the twelve lists (only the value $3$ at the fifth column is used through $w_5$), nor formalize the visibility argument or the omission of the length-six complementation bound $h$ beyond what the loop encodes.

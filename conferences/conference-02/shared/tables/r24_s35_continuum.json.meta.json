@@ -1,0 +1,5 @@
+{
+  "tier": "Peer-Reviewed-Only",
+  "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+  "note": "Zero-float continuum cert for 35*1_{k=1} >= 29 - 7*lambda - 20*H_1 + 8*H_2 - F (all k>=1, zero cap/s-dependence/deficits): P(9) > 0.0264 (14.3x over 007), P(9.13) > 0, zero in (9.13, 9.145)"
+}

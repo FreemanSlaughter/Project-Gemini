@@ -1,0 +1,31 @@
+{
+ "tier": "Elementary finite identity",
+ "framework": "Multiplicities counted, cutoff d^5 <= n^2, through 100000",
+ "cases": {
+  "dominant": 55891,
+  "middle": 32275,
+  "three": 753,
+  "four": 232,
+  "prefix": 10848
+ },
+ "first_distinct_missed": 715,
+ "red": "--red suppresses correction, must fail",
+ "rationals": {
+  "area": {
+   "num": 1,
+   "den": 50
+  },
+  "min_product": {
+   "num": 4,
+   "den": 125
+  },
+  "loss": {
+   "num": 5,
+   "den": 24
+  },
+  "threshold": {
+   "num": 19,
+   "den": 24
+  }
+ }
+}

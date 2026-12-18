@@ -1,0 +1,29 @@
+{
+  "framework": "I2 007 rough ninth conditional census, r24_nine lower endpoints, red fails the enclosure only",
+  "rationals": {
+    "baseline": {
+      "num": "-1209918319953",
+      "den": "50000000000000"
+    },
+    "correction": {
+      "num": "2974914859009",
+      "den": "100000000000000"
+    },
+    "margin": {
+      "num": "6608928398531",
+      "den": "2500000000000000"
+    },
+    "green": {
+      "num": "33",
+      "den": "12500"
+    },
+    "red": {
+      "num": "53",
+      "den": "20000"
+    },
+    "multiplier": {
+      "num": "486",
+      "den": "5"
+    }
+  }
+}

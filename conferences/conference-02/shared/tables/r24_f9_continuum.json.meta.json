@@ -1,0 +1,5 @@
+{
+  "tier": "Peer-Reviewed-Only",
+  "framework": "Ford-Maynard-6.2-Continuum-Uncapped",
+  "note": "Zero-float continuum cert for 6-integer depth-<=3 F_9 (small iff x<1/6, all parts>1/16): P(9) > 0.0645 (permissible (H+J)/U = 0.193), P(9.20) > 0.0112, P(9.24) > 0.00064, zero in (9.24, 9.26)"
+}

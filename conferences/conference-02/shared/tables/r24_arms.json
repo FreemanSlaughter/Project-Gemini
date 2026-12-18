@@ -1,0 +1,62 @@
+{
+  "d": 2,
+  "trial": "union of two transposed rectangles",
+  "values": {
+    "e": {
+      "num": "7",
+      "den": "8"
+    },
+    "a": {
+      "num": "4",
+      "den": "1"
+    },
+    "short": {
+      "num": "1",
+      "den": "8"
+    },
+    "long": {
+      "num": "13",
+      "den": "8"
+    },
+    "I": {
+      "num": "13",
+      "den": "32"
+    },
+    "J1": {
+      "num": "169",
+      "den": "512"
+    },
+    "J2": {
+      "num": "169",
+      "den": "512"
+    },
+    "ratio": {
+      "num": "13",
+      "den": "8"
+    },
+    "log_arg": {
+      "num": "15",
+      "den": "1"
+    },
+    "log_coeff": {
+      "num": "1",
+      "den": "2"
+    },
+    "exp3_lower_4": {
+      "num": "131",
+      "den": "8"
+    },
+    "remark_upper_strict": {
+      "num": "3",
+      "den": "2"
+    },
+    "margin_lower_strict": {
+      "num": "1",
+      "den": "8"
+    },
+    "red_exp3_lower_3": {
+      "num": "13",
+      "den": "1"
+    }
+  }
+}

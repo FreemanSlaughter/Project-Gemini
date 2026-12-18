@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `154` clean sorry-free Lean 4 modules (`4357` theorems/lemmas, `690` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `173` clean sorry-free Lean 4 modules (`4583` theorems/lemmas, `761` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -55,6 +55,14 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb22_reprice.py` | 5438 | Exact arithmetic on preprint inputs | Gzip data and archive instructions in docstring |
 | `cb22_variance.json` | 42171 | Exact rational | Ordinary strict prefix tests, second moment at most 2, prime row zero. Verify with cb22_variance_check.py. |
 | `cb22_variance_check.py` | 1902 | Exact rational | Standalone checker for cb22_variance.json. |
+| `cb23_overlap.json` | 3065 | Elementary finite inequalities | Paper 03 translated-pair extension and twelve-tuple hitting property |
+| `cb23_overlap.py` | 1528 |  |  |
+| `cb23_palette21.json` | 244779 | Exact integer | Conductor 21, admissible 50-point palette minima, Paper 02 |
+| `cb23_palette21.py` | 3868 | Exact integer | Conductor 21, admissible 50-point palette minima, Paper 02 |
+| `cb23_tail.json` | 23586 | Exact finite inequalities and Weil character bound | CB23 009 fixed-conductor isolation with an admissible pool and one varying prime |
+| `cb23_tail.py` | 1625 |  |  |
+| `cb23_tensor_tail.json` | 51853 | Exact integer with Weil bound external | CRT products for character sign counts, CB23 notes 009 and 014 |
+| `cb23_tensor_tail.py` | 2784 | Exact integer with Weil bound external | CRT products for character sign counts, CB23 notes 009 and 014 |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -372,6 +380,109 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r23_windows_trace.json` | 4813 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
 | `r23_y.json` | 1892 | Exact finite calculation / gap implications conditional on preprint estimates | Paper 02, Y and the two numerator endpoints of r23_means.json |
 | `r23_y_check.py` | 2070 |  |  |
+| `r24_627.json` | 2092 | Directed integer enclosures | Two size classes, all-length pointwise inequality, reference half census and odd mass |
+| `r24_627.py` | 3066 | Directed integer enclosures | Two size classes, all-length pointwise inequality, reference half census and odd mass |
+| `r24_arms.json` | 927 |  |  |
+| `r24_arms.py` | 1121 |  |  |
+| `r24_backward.json` | 811 |  |  |
+| `r24_backward.py` | 2953 |  |  |
+| `r24_center_band_phase.json` | 14382 | [Elementary / Exact Cycle-Type Model P_25, Symmetric Center-Band Type II [12/... |  |
+| `r24_center_band_phase_verify.py` | 8135 |  |  |
+| `r24_clip.json` | 754 | Elementary | Red control drops inactive negative term at k=2, epsilon=1/2. Tests proof step only. |
+| `r24_clip.py` | 1443 |  |  |
+| `r24_dimension.json` | 1379 | Elementary rational calculation | 12 terms of 2 atanh at each reduced argument with geometric tail. --red tests extending BV rejection to 51. |
+| `r24_dimension.py` | 1096 |  |  |
+| `r24_exact_two.json` | 1160 | Elementary | Formal activation laws only. Red test N=4,R=1/4 is a box example, no simplex asserted. |
+| `r24_exact_two.py` | 2227 |  |  |
+| `r24_f9_continuum.json` | 5651 | Peer-Reviewed-Only | Zero-float continuum cert for 6-integer depth-<=3 F_9 (small iff x<1/6, all parts>1/16): P(9) > 0.0645 (per... |
+| `r24_f9_continuum_verify.py` | 15697 | Peer-Reviewed-Only | Zero-float stdlib verifier for r24_f9_continuum.json with --red controls |
+| `r24_fifths.json` | 508 | Elementary finite identity | Multiplicities counted, cutoff d^5 <= n^2, through 100000 |
+| `r24_fifths.py` | 1712 |  |  |
+| `r24_fourbin.json` | 3389 | elementary | Height 233/25, red drops the AAD penalty. Cutoff atoms excluded, half ties split. |
+| `r24_fourbin.py` | 5301 | elementary | Height 233/25, red drops the AAD penalty. Cutoff atoms excluded, half ties split. |
+| `r24_fragment.cpp` | 1614 |  |  |
+| `r24_fragment.json` | 14041 | Exact rational mass and integer enclosure | Middle fifteenth, continuum. Frozen maxima are separate signs, quintuple term alone. |
+| `r24_fragment.py` | 1921 |  |  |
+| `r24_gap128.json` | 4098 |  |  |
+| `r24_gap128.py` | 3631 |  |  |
+| `r24_gate.json` | 432 | Exact finite arithmetic | 627 cutoff counterexamples |
+| `r24_half.json` | 6900 | Exact rational enclosures | Rough reference law, matched visible census and total odd mass, no cap |
+| `r24_half.py` | 2785 | Exact rational enclosures | Rough reference law, matched visible census and total odd mass, no cap |
+| `r24_hybrid.json` | 4142 | elementary | Mixed pairs at t=9,9.2,9.24. --red overpays mixed pairs on (3,3,3,5,6)/20. |
+| `r24_hybrid.py` | 3168 | elementary | Mixed pairs at t=9,9.2,9.24. --red overpays mixed pairs on (3,3,3,5,6)/20. |
+| `r24_incidence.json` | 580 | Exact rational arithmetic | R24 I2 007 lower endpoints |
+| `r24_intervals.json` | 795 | Elementary scalar gates | Toy 3-variable integration check distinct from asymptotic proof. --red increases padding tenfold. |
+| `r24_intervals.py` | 2159 |  |  |
+| `r24_layers.json` | 56750 | Elementary rational proof | Each leaf [l,u] has upper cost excess <= upper_trillionths/10^12. --red tests d=29 at explicit r. |
+| `r24_layers.py` | 2359 |  |  |
+| `r24_long34.json` | 11354 | Finite enumeration | All admissible 34-tuples, unrestricted span. Liu v6 quantities conditional only. |
+| `r24_long34.py` | 4327 |  |  |
+| `r24_matching.json` | 555 | Exact rational finite model | Three independent gap-two edges |
+| `r24_matching.py` | 1317 |  |  |
+| `r24_middle.json` | 137307 | Exact rational geometry | Ordered sizes, primitive rays x=N*v/sum(v). Upper price g+ by 4/x_last in unit-sum convention or by 3 with... |
+| `r24_middle.py` | 6256 |  |  |
+| `r24_mixed.json` | 1351 | Exact rational intervals | Rough sector at t through 9.15 with matched odd mass and visible prefixes |
+| `r24_mixed.py` | 2469 | Exact rational intervals | Rough sector at t through 9.15 with matched odd mass and visible prefixes |
+| `r24_mobius_linear_exact.json` | 2226 | unconditional | Exact num/den rational table for Q_{g1} linear Mobius dual on n=11,15,21,25 |
+| `r24_mobius_linear_exact.py` | 7675 | unconditional | Caustic-Vernier pure-Fraction verifier for Q_{g1} linear Mobius dual, Parseval L2 composite identity 2h/n -... |
+| `r24_moved.json` | 3717 |  |  |
+| `r24_moved.py` | 5379 |  |  |
+| `r24_n23_chowla_pouly_lift.json` | 52470 | [Elementary / Exact Cycle-Type Model P_n x P_n, Paper 04 h-1 Grid, M=2] |  |
+| `r24_n23_chowla_pouly_lift_verify.py` | 8520 |  |  |
+| `r24_nine.json` | 604 | Exact integer intervals | Rough ninth sector. Matched ordinary half census and odd mass. No cap. |
+| `r24_nine.py` | 3022 | Exact integer intervals | Rough ninth sector. Matched ordinary half census and odd mass. No cap. |
+| `r24_ninth.json` | 10060 | Elementary rational geometry | Middle ninth, labelled atoms, only the finite price and shape checks |
+| `r24_ninth.py` | 3491 |  |  |
+| `r24_odd.json` | 14607 | Elementary | Probability of containing a specified j-subset of active coordinates. Red cap 249/1000 fails at n=3. |
+| `r24_odd.py` | 1481 |  |  |
+| `r24_pairgate.json` | 531 | Scalar implication | Uses r24_separate and r24_middle outward bounds, one integrated Type I test, cap four off band |
+| `r24_pairgate.py` | 731 |  |  |
+| `r24_pairwindow.json` | 32061 | elementary | Local moment sharpness only. --red adds a forbidden degree. |
+| `r24_pairwindow.py` | 1845 | elementary | Local moment sharpness only. --red adds a forbidden degree. |
+| `r24_phi5_continuum.json` | 10916 |  |  |
+| `r24_phi5_continuum_verify.py` | 13827 |  |  |
+| `r24_presieve.json` | 2358 | Exact rational | Presieved discrepancy in twin singular series units. The one-sided signed estimate with balanced semiprimes... |
+| `r24_presieve.py` | 2525 | Exact rational | Presieved discrepancy in twin singular series units. The one-sided signed estimate with balanced semiprimes... |
+| `r24_quarter.json` | 1870 | Exact directed integer rectangles | Uncapped two-bin reference moments plus a single quarter split of SSL |
+| `r24_quarter.py` | 4214 | Exact directed integer rectangles | Uncapped two-bin reference moments plus a single quarter split of SSL |
+| `r24_rank1_parity_lift.json` | 5409 | [Elementary / Exact Cycle-Type Model P_n x P_n & Continuum Delta x Delta] |  |
+| `r24_rank1_parity_lift_verify.py` | 9840 |  |  |
+| `r24_refund.json` | 1939 | elementary | Three prefix lengths suffice at 9 and 91/10. Control --red tests seven equal factors. |
+| `r24_refund.py` | 2437 | elementary | Three prefix lengths suffice at 9 and 91/10. Control --red tests seven equal factors. |
+| `r24_repair.json` | 22305 | Elementary | Depths give each leaf width 2^-depth consecutively from 0. Red disables unique-slot rule. Large derivative... |
+| `r24_repair.py` | 3455 |  |  |
+| `r24_rime_odd_pouly_gamma.json` | 112227 | Elementary | Round 24 Odd-Sector Pouly Reduction, n=28 m=15 gamma=15/28 R(1)=0 witness, Delta_3 necessity dual, and gamm... |
+| `r24_rime_odd_pouly_gamma_check.py` | 19199 | Elementary | Independent verifier with 4 failing --red controls for r24_rime_odd_pouly_gamma.json |
+| `r24_rough.json` | 586 | Elementary rational gates | log2 is a lower bracket, gammaexp and rho are upper brackets. Red attempts to exclude three by this estimate. |
+| `r24_rough.py` | 860 |  |  |
+| `r24_s35_continuum.json` | 6042 | Peer-Reviewed-Only | Zero-float continuum cert for 35*1_{k=1} >= 29 - 7*lambda - 20*H_1 + 8*H_2 - F (all k>=1, zero cap/s-depend... |
+| `r24_s35_continuum_verify.py` | 10356 | Peer-Reviewed-Only | Zero-float stdlib verifier for r24_s35_continuum.json with --red controls |
+| `r24_separate.json` | 2025 | Exact rational gate | Bounded length continuum, Type I through 7/15, middle fifteenth pointwise, relative cap four, zero prime de... |
+| `r24_separate.py` | 2062 |  |  |
+| `r24_sevencap.json` | 2375 | Exact rational | Reference integrals with switched upper-sieve charges at length seven and exceptional length five. The comb... |
+| `r24_sevencap.py` | 4178 | Exact rational | Reference integrals with switched upper-sieve charges at length seven and exceptional length five. The comb... |
+| `r24_six.json` | 2962 | Exact finite combinatorics | Two exponent laws with equal half-level census and odd mass |
+| `r24_six.py` | 2068 | Exact finite combinatorics | Two exponent laws with equal half-level census and odd mass |
+| `r24_slope.json` | 2225 |  |  |
+| `r24_slope.py` | 1778 |  |  |
+| `r24_split.json` | 659 | Exact arithmetic and synthetic controls | One-ninth fixed-shift sufficient condition. H and J unproved. |
+| `r24_split.py` | 2100 | Exact arithmetic and synthetic controls | One-ninth fixed-shift sufficient condition. H and J unproved. |
+| `r24_switch.json` | 2304 | Exact rational | Two-bin reference, exceptional five-factor cell charged at four times the singular series. Analytic H+J est... |
+| `r24_switch.py` | 3865 | Exact rational | Two-bin reference, exceptional five-factor cell charged at four times the singular series. Analytic H+J est... |
+| `r24_tag.json` | 1403 | Elementary | --red asks for positive isolated-pair margin from 1/64 of the formal lower estimate under coarse cross char... |
+| `r24_tag.py` | 1454 |  |  |
+| `r24_transfer.json` | 1112 |  |  |
+| `r24_transfer.py` | 1680 |  |  |
+| `r24_triangle_cost.json` | 3306 | elementary | Monotone threshold and rational series. Red at width 1/21. |
+| `r24_triangle_cost.py` | 1404 | elementary | Monotone threshold and rational series. Red at width 1/21. |
+| `r24_twincoupling.json` | 2386 | Elementary | Bit i labels slot i. Full active atom moments. Red gate 2*(49/100)<1. |
+| `r24_twincoupling.py` | 1795 |  |  |
+| `r24_twobins.json` | 15457 | Exact inverse and directed integer intervals | Two size classes only, uncapped. Matching all visible words and odd/even masses. |
+| `r24_twobins.py` | 6114 | Exact inverse and directed integer intervals | Two size classes only, uncapped. Matching all visible words and odd/even masses. |
+| `r24_vaughan.json` | 274 | Exact finite divisor identities | Coordinates of log primes, n through 257 |
+| `r24_vaughan.py` | 1345 |  |  |
+| `r24_waive.json` | 852 |  |  |
+| `r24_waive.py` | 2395 |  |  |
 | `verify_peel.py` | 2977 |  |  |
 | `verify_rotate.py` | 6005 |  |  |
 
@@ -386,6 +497,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `benjamini-gurel-gurevich-peled-k-wise`: Itai Benjamini, Ori Gurel-Gurevich, Ron Peled | On K-wise Independent Distributions and Boolean Functions | arXiv submission 2012-01-16 | Selected...
 - `bettin-chandee-trilinear`: Sandro Bettin and Vorrapan Chandee | Trilinear forms with Kloosterman fractions | arXiv: 1502.00769v1
 - `brady-2021-semidefinite-sieve`: Zarathustra Brady | A Semidefinite Framework for the Sieve | arXiv:2112.02722v1, December 6, 2021 | https://arxiv.org/pdf/2112.02722
+- `broadhurst-ohlmeyer-2023-buchstab`: David Broadhurst and Stephan Ohlmeyer, Dickman multiple polylogarithms and the Lindemann-Furry letters | Preprint, 30 April 2023. https://arxiv.org...
 - `cantarella-shonkwiler-2016-random-walks`: Jason Cantarella and Clayton Shonkwiler | The symplectic geometry of closed equilateral random walks in 3-space
 - `dvoretzky-wald-wolfowitz-1951-vector-measures`: A. Dvoretzky, A. Wald and J. Wolfowitz | Relations among certain ranges of vector measures
 - `ebadi-2026-twin-reduction`: Hamed Ebadi, On the Proof of the Twin Prime Conjecture, arXiv:2612.25640v1, submitted 15 December 2026 | https://arxiv.org/pdf/2612.25640 | Fetched...
@@ -394,6 +506,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `ford-asymptotic-sieve`: Kevin Ford | On Bombieri's asymptotic sieve | arXiv:math/0401215v1
 - `ford-maynard-prime-producing`: Kevin Ford and James Maynard | On the theory of prime-producing sieves | arXiv: 2407.14368v1
 - `fouvry-radziwill-2022`: Etienne Fouvry and Maksym Radziwill | Level of distribution of unbalanced convolutions | arXiv: 1811.08672v1
+- `franze-2017-dickman-integrals`: C. S. Franze, A family of multiple integrals connected with relatives of the Dickman function | Journal of Number Theory 179 (2017), 33-49. https:/...
 - `friedlander-iwaniec-asymptotic-sieve`: John Friedlander and Henryk Iwaniec | Asymptotic sieve for primes | arXiv:math/9811186v1
 - `friedlander-iwaniec-twin-exceptional`: John B. Friedlander and Henryk Iwaniec | Twin primes via exceptional characters | arXiv:1607.03261v1
 - `giraudin-2026-asymptotic-gaps`: David Niedbala Giraudin | A sharper Type I/II estimate for primes in arithmetic progressions to smooth moduli, and H_m << e^{3.8043 m}
@@ -418,6 +531,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `kapila-2026-pair-penalties-h2`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
 - `korman-mccann-2013-capacity`: Jonathan Korman and Robert J. McCann | Insights into capacity-constrained optimal transport
 - `koukoulopoulos-divisors-shifted-primes`: Dimitris Koukoulopoulos | Divisors of shifted primes | arXiv:0905.0163v3, 15 May 2010 | https://arxiv.org/abs/0905.0163v3
+- `lau-2026-residue-patterns`: Cheuk Fung (Joshua) Lau | Residue class patterns of consecutive primes | Acta Arithmetica 225 (2026), 199-226 | https://doi.org/10.4064/aa240925-22-9
 - `lewulis-2023-almost-prime-tuples`: Pawe Lewulis | Variants of the Selberg sieve, and almost prime k-tuples
 - `lewulis-2026-clusters`: Pawe Lewulis | Clusters of primes revisited | arXiv:2610.41113v1 posted 2026-10-30 | https://arxiv.org/abs/2610.41113v1
 - `li-2026-cofactor-projections`: Yong Li, Cofactor projections for correlations of primes with almost primes, Hexagon 2612.02050v1, 14 December 2026 | https://hexagonmath.org/pdf/2...
@@ -482,6 +596,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `tao-teravainen-siegel-zero`: Terence Tao and Joni Teravainen | The Hardy-Littlewood-Chowla conjecture in the presence of a Siegel zero | arXiv:2109.06291v2
 - `thorner-2014-chebotarev`: Jesse Thorner | Bounded gaps between primes in Chebotarev sets | Res. Math. Sci. 1 (2014), Art. 4 | https://arxiv.org/pdf/1401.6677
 - `vatwani-wong-2017-chebotarev`: Akshaa Vatwani and Peng-Jie Wong, Patterns of primes in Chebotarev sets, IJNT 13 (2017) 1651-1677, DOI 10.1142/S1793042117500956 | https://www-math...
+- `wang-dilation-2026`: Liang Wang, Why expansion methods for Chowla do not reach twin primes: a method-limitation theorem and an explicit parity compiler | Zenodo preprin...
 - `wang-wang-2011-mixability`: Bin Wang and Ruodu Wang | The Complete Mixability and Convex Minimization Problems with Monotone Marginal Densities | Journal of Multivariate Analy...
 - `wu-double-sieve-1`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem | arXiv: 0705.1652v1
 - `wu-double-sieve-2`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem, 2 | arXiv: 0709.3764v1

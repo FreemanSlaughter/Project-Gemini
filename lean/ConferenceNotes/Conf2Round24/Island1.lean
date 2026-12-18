@@ -283,4 +283,384 @@ theorem exact_two_box_example :
     3 * (1 / 16 : ℚ) = 3 / 8 * (1 - 2 * (1 / 4)) := by
   norm_num [Nat.choose]
 
+/-- Echo note 009: the rational gates of the labelled-versus-unlabelled example with
+`k = 2^17`, `R = 1/16`, `d = 2^(-36)`, `b = 1/4096`. -/
+theorem tag_example_gates :
+    (237 / 200 : ℚ) > 1 + 2 * (1 / 16) ∧
+    (1 / 4096 : ℚ) - 35 * 2 ^ 17 * (1 / 16) * (1 / 2 ^ 36) > 1 / 4200 ∧
+    (1 / 4096 : ℚ) / 32 - 35 * 2 ^ 17 * (1 / 16) * (1 / 2 ^ 36) = 29 / 8388608 ∧
+    (1 / 4096 : ℚ) / 64 - 35 * 2 ^ 17 * (1 / 16) * (1 / 2 ^ 36) = -3 / 8388608 := by
+  norm_num
+
+/-- Complement involution on subsets: for a finite weighted set `L` and a function `g` symmetric
+under `s -> total - s`, the signed subset sum `sum_{B subset L} (-1)^|B| g (sum B)` vanishes when
+`|L|` is odd.  This is the odd/even partition mechanism behind the odd-sector Pouly reduction. -/
+theorem signed_subset_sum_odd_zero {ι : Type*} [DecidableEq ι] (L : Finset ι) (w : ι → ℝ)
+    (g : ℝ → ℝ) (hsym : ∀ B ∈ L.powerset, g (∑ i ∈ B, w i) = g (∑ i ∈ L, w i - ∑ i ∈ B, w i))
+    (hodd : Odd L.card) :
+    ∑ B ∈ L.powerset, (-1 : ℝ) ^ B.card * g (∑ i ∈ B, w i) = 0 := by
+  have hbij : ∑ B ∈ L.powerset, (-1 : ℝ) ^ B.card * g (∑ i ∈ B, w i) =
+      ∑ B ∈ L.powerset, (-1 : ℝ) ^ (L \ B).card * g (∑ i ∈ L \ B, w i) := by
+    apply Finset.sum_nbij' (fun B => L \ B) (fun B => L \ B)
+    · intro B hB; simp
+    · intro B hB; simp
+    · intro B hB
+      have := Finset.mem_powerset.mp hB
+      simp [Finset.sdiff_sdiff_eq_self this]
+    · intro B hB
+      have := Finset.mem_powerset.mp hB
+      simp [Finset.sdiff_sdiff_eq_self this]
+    · intro B hB
+      have := Finset.mem_powerset.mp hB
+      rw [Finset.sdiff_sdiff_eq_self this]
+  have hterm : ∀ B ∈ L.powerset, (-1 : ℝ) ^ (L \ B).card * g (∑ i ∈ L \ B, w i) =
+      -((-1 : ℝ) ^ B.card * g (∑ i ∈ B, w i)) := by
+    intro B hB
+    have hsub := Finset.mem_powerset.mp hB
+    have hc : (L \ B).card = L.card - B.card := Finset.card_sdiff_of_subset hsub
+    have hcle : B.card ≤ L.card := Finset.card_le_card hsub
+    have hs : ∑ i ∈ L \ B, w i = ∑ i ∈ L, w i - ∑ i ∈ B, w i := by
+      rw [Finset.sum_sdiff_eq_sub hsub]
+    rw [hs, ← hsym B hB, hc]
+    have hpow : (-1 : ℝ) ^ (L.card - B.card) = -((-1 : ℝ) ^ B.card) := by
+      have h1 : (-1 : ℝ) ^ L.card = -1 := hodd.neg_one_pow
+      have h2 : (-1 : ℝ) ^ L.card = (-1 : ℝ) ^ (L.card - B.card) * (-1) ^ B.card := by
+        rw [← pow_add]; congr 1; omega
+      have h3 : ((-1 : ℝ) ^ B.card) ^ 2 = 1 := by rw [← pow_mul, mul_comm, pow_mul]; simp
+      calc (-1 : ℝ) ^ (L.card - B.card) = (-1 : ℝ) ^ (L.card - B.card) * ((-1) ^ B.card) ^ 2 := by rw [h3]; ring
+        _ = ((-1 : ℝ) ^ (L.card - B.card) * (-1) ^ B.card) * (-1) ^ B.card := by ring
+        _ = -((-1 : ℝ) ^ B.card) := by rw [← h2, h1]; ring
+    rw [hpow]; ring
+  rw [Finset.sum_congr rfl hterm, Finset.sum_neg_distrib] at hbij
+  linarith
+
+/-- The cosine instance: for weights summing to `1`, `g s = cos (v * (1/2 - s))` is symmetric
+under `s -> 1 - s`, so the signed subset sum vanishes on every odd-size set. -/
+theorem signed_cos_subset_sum_odd_zero {ι : Type*} [DecidableEq ι] (L : Finset ι) (w : ι → ℝ)
+    (v : ℝ) (htot : ∑ i ∈ L, w i = 1) (hodd : Odd L.card) :
+    ∑ B ∈ L.powerset, (-1 : ℝ) ^ B.card * Real.cos (v * (1 / 2 - ∑ i ∈ B, w i)) = 0 := by
+  apply signed_subset_sum_odd_zero L w (fun s => Real.cos (v * (1 / 2 - s))) _ hodd
+  intro B _
+  simp only [htot]
+  rw [← Real.cos_neg]
+  congr 1
+  ring
+
+/-- Artanh upper bound for the logarithm (L1, upper side): the partial sum plus the geometric tail bounds `log u`
+from above. -/
+theorem log_bracket_upper (u : ℝ) (hu : 1 < u) (n : ℕ) :
+    Real.log u ≤ 2 * ∑ j ∈ range n, ((u - 1) / (u + 1)) ^ (2 * j + 1) / ((2 * j + 1 : ℕ) : ℝ) +
+      2 * ((u - 1) / (u + 1)) ^ (2 * n + 1) /
+        (((2 * n + 1 : ℕ) : ℝ) * (1 - ((u - 1) / (u + 1)) ^ 2)) := by
+  set w : ℝ := (u - 1) / (u + 1) with hw
+  have hw0 : 0 < w := div_pos (by linarith) (by linarith)
+  have hw1 : w < 1 := by rw [hw, div_lt_one (by linarith)]; linarith
+  have habs : |w| < 1 := by rw [abs_of_pos hw0]; exact hw1
+  have hs := Real.hasSum_log_sub_log_of_abs_lt_one habs
+  have hlog : Real.log (1 + w) - Real.log (1 - w) = Real.log u := by
+    rw [← Real.log_div (by linarith) (by linarith)]
+    congr 1
+    rw [hw]; field_simp; ring
+  rw [hlog] at hs
+  set f : ℕ → ℝ := fun k => (2 : ℝ) * (1 / (2 * k + 1)) * w ^ (2 * k + 1) with hf
+  have htail := (hasSum_nat_add_iff' n).mpr hs
+  have hw2 : w ^ 2 < 1 := by nlinarith
+  have hgeo : HasSum (fun k : ℕ => 2 / (2 * (n : ℝ) + 1) * w ^ (2 * n + 1) * (w ^ 2) ^ k)
+      (2 / (2 * (n : ℝ) + 1) * w ^ (2 * n + 1) * (1 - w ^ 2)⁻¹) :=
+    (hasSum_geometric_of_lt_one (by positivity) hw2).mul_left _
+  have hle : ∀ k : ℕ, f (k + n) ≤ 2 / (2 * (n : ℝ) + 1) * w ^ (2 * n + 1) * (w ^ 2) ^ k := by
+    intro k
+    simp only [hf]
+    have h1 : (1 : ℝ) / (2 * ((k + n : ℕ) : ℝ) + 1) ≤ 1 / (2 * (n : ℝ) + 1) := by
+      apply one_div_le_one_div_of_le (by positivity)
+      push_cast; linarith [(Nat.cast_nonneg k : (0 : ℝ) ≤ k)]
+    have h2 : w ^ (2 * (k + n) + 1) = w ^ (2 * n + 1) * (w ^ 2) ^ k := by
+      rw [← pow_mul, ← pow_add]; congr 1; ring
+    rw [h2]
+    have h3 : (0 : ℝ) ≤ w ^ (2 * n + 1) * (w ^ 2) ^ k := by positivity
+    calc (2 : ℝ) * (1 / (2 * ((k + n : ℕ) : ℝ) + 1)) * (w ^ (2 * n + 1) * (w ^ 2) ^ k)
+        ≤ 2 * (1 / (2 * (n : ℝ) + 1)) * (w ^ (2 * n + 1) * (w ^ 2) ^ k) := by
+          gcongr
+      _ = 2 / (2 * (n : ℝ) + 1) * w ^ (2 * n + 1) * (w ^ 2) ^ k := by ring
+  have hcmp := hasSum_le hle htail hgeo
+  have hsum : 2 * ∑ j ∈ range n, w ^ (2 * j + 1) / ((2 * j + 1 : ℕ) : ℝ) =
+      ∑ k ∈ range n, f k := by
+    rw [mul_sum]; apply sum_congr rfl; intro k _; simp only [hf]; push_cast; ring
+  have hfin : 2 * w ^ (2 * n + 1) / (((2 * n + 1 : ℕ) : ℝ) * (1 - w ^ 2)) =
+      2 / (2 * (n : ℝ) + 1) * w ^ (2 * n + 1) * (1 - w ^ 2)⁻¹ := by
+    push_cast; field_simp
+  rw [hsum, hfin]
+  linarith
+
+/-- Echo note 014: the dimension gates `50 log 50 / 49 < 3.992 < 4 < 51 log 51 / 50` and
+`4 log 4 / 3 < 1.85 < 2 < 5 log 5 / 4`, from `log 2` bounds and the artanh brackets. -/
+theorem dimension_log_gates :
+    50 * Real.log 50 / 49 < 3.992 ∧ (3.992 : ℝ) < 4 ∧ (4 : ℝ) < 51 * Real.log 51 / 50 ∧
+    4 * Real.log 4 / 3 < 1.85 ∧ (1.85 : ℝ) < 2 ∧ (2 : ℝ) < 5 * Real.log 5 / 4 := by
+  have l2lo := Real.log_two_gt_d9
+  have l2hi := Real.log_two_lt_d9
+  have h64 : Real.log 64 = 6 * Real.log 2 := by
+    rw [show (64 : ℝ) = 2 ^ 6 by norm_num, Real.log_pow]; norm_num
+  have h4 : Real.log 4 = 2 * Real.log 2 := by
+    rw [show (4 : ℝ) = 2 ^ 2 by norm_num, Real.log_pow]; norm_num
+  have h50 : Real.log 50 + Real.log (32 / 25) = 6 * Real.log 2 := by
+    rw [← Real.log_mul (by norm_num) (by norm_num), ← h64]; norm_num
+  have h51 : Real.log 51 + Real.log (64 / 51) = 6 * Real.log 2 := by
+    rw [← Real.log_mul (by norm_num) (by norm_num), ← h64]; norm_num
+  have h5 : Real.log 5 = Real.log 4 + Real.log (5 / 4) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have a1 := log_bracket_lower (32 / 25) (by norm_num) 3
+  have a2 := log_bracket_upper (64 / 51) (by norm_num) 3
+  have a3 := log_bracket_lower (5 / 4) (by norm_num) 3
+  norm_num [Finset.sum_range_succ] at a1 a2 a3
+  refine ⟨?_, by norm_num, ?_, ?_, by norm_num, ?_⟩
+  · linarith
+  · linarith
+  · rw [h4]; linarith
+  · rw [h5, h4]; linarith
+
+/-- Stratum note 015, target 1: for `|x|, |y| <= 1`, `0 <= 1 - x y <= 2`. -/
+theorem rank1_parity_lift_bounds (x y : ℝ) (hx : |x| ≤ 1) (hy : |y| ≤ 1) :
+    0 ≤ 1 - x * y ∧ 1 - x * y ≤ 2 := by
+  have h1 := abs_le.mp hx
+  have h2 := abs_le.mp hy
+  constructor <;> nlinarith [h1.1, h1.2, h2.1, h2.2]
+
+/-- Red witness for target 1: outside the unit box the bound fails. -/
+theorem rank1_parity_lift_red_witness : 1 - (3 / 2 : ℚ) * (3 / 2) = -5 / 4 ∧
+    1 - (3 / 2 : ℚ) * (3 / 2) < 0 := by norm_num
+
+/-- Target 2: on the prime slice `f p = -1`, the self term vanishes and the cross term is `1 + f j`. -/
+theorem rank1_parity_lift_prime_slice {ι : Type*} (f : ι → ℝ) (p : ι) (hp : f p = -1) (j : ι) :
+    1 - f p * f p = 0 ∧ 1 - f p * f j = 1 + f j := by
+  rw [hp]; constructor <;> ring
+
+/-- Target 3a: the joint type-one product vanishes when either factor sum vanishes. -/
+theorem rank1_parity_lift_joint_type1 {ι : Type*} [Fintype ι] (w m1 m2 f : ι → ℝ)
+    (h : (∑ i, w i * m1 i * f i = 0) ∨ (∑ j, w j * m2 j * f j = 0)) :
+    ∑ i, ∑ j, w i * w j * m1 i * m2 j * (-(f i * f j)) = 0 := by
+  have e : ∑ i, ∑ j, w i * w j * m1 i * m2 j * (-(f i * f j)) =
+      -((∑ i, w i * m1 i * f i) * (∑ j, w j * m2 j * f j)) := by
+    rw [Finset.sum_mul_sum, ← Finset.sum_neg_distrib]
+    apply Finset.sum_congr rfl; intro i _
+    rw [← Finset.sum_neg_distrib]
+    apply Finset.sum_congr rfl; intro j _
+    ring
+  rw [e]
+  rcases h with h | h <;> simp [h]
+
+/-- Target 3b: if two sums total at most twice `g`, one of them is at most `g`. -/
+theorem half_level_double_boost (s1 s2 g : ℝ) (h : s1 + s2 ≤ 2 * g) : s1 ≤ g ∨ s2 ≤ g := by
+  by_contra hc
+  push_neg at hc
+  linarith [hc.1, hc.2]
+
+/-- Target 4: the two-point spectral identity and its nonpositivity. -/
+theorem rank1_parity_lift_two_point_spectral {ι : Type*} [Fintype ι] (w f psi : ι → ℝ)
+    (h0 : ∑ i, w i * psi i = 0) :
+    ∑ i, ∑ j, w i * w j * psi i * psi j * (1 - f i * f j) = -(∑ i, w i * f i * psi i) ^ 2 ∧
+    ∑ i, ∑ j, w i * w j * psi i * psi j * (1 - f i * f j) ≤ 0 := by
+  have e : ∑ i, ∑ j, w i * w j * psi i * psi j * (1 - f i * f j) =
+      (∑ i, w i * psi i) * (∑ j, w j * psi j) -
+        (∑ i, w i * f i * psi i) * (∑ j, w j * f j * psi j) := by
+    rw [Finset.sum_mul_sum, Finset.sum_mul_sum, ← Finset.sum_sub_distrib]
+    apply Finset.sum_congr rfl; intro i _
+    rw [← Finset.sum_sub_distrib]
+    apply Finset.sum_congr rfl; intro j _
+    ring
+  rw [e, h0]
+  constructor
+  · ring
+  · nlinarith [sq_nonneg (∑ i, w i * f i * psi i)]
+
+/-- Target 5a: the `k = 3` hypercube lift breaks down: zero on the prime slice, `-4` at all ones. -/
+theorem k3_hypercube_lift_breakdown (z : ℝ) :
+    (1 - ((-1) * (-1) + (-1) * z + (-1) * z) - 2 * (-1) * (-1) * z = 0) ∧
+    (1 - ((1 : ℝ) * 1 + 1 * 1 + 1 * 1) - 2 * 1 * 1 * 1 = -4) := by
+  constructor <;> ring
+
+/-- Target 5b: the `k >= 3` pigeonhole `1 < k / 2`. -/
+theorem k3_parity_pigeonhole (k : ℕ) (hk : 3 ≤ k) : (1 : ℚ) < (k : ℚ) / 2 := by
+  have : (3 : ℚ) ≤ k := by exact_mod_cast hk
+  linarith
+
+/-- Echo note 016: arithmetic gates `4(56/81) - 761/280 > 1/25`, `2(25/52) < 1 < 3(25/52)`,
+`2(1/4 + 3/24) = 3/4`. -/
+theorem rough_exponent_gates :
+    4 * (56 / 81 : ℚ) - 761 / 280 > 1 / 25 ∧ 2 * (25 / 52 : ℚ) < 1 ∧ 1 < 3 * (25 / 52 : ℚ) ∧
+    2 * (1 / 4 + 3 / 24 : ℚ) = 3 / 4 := by
+  norm_num
+
+/-- Echo note 019: the scalar gate `3.992 (1/4 + 100 e) / (1 - 2 eta / e) < 0.999` for
+`eta = 10^-12`, `e = 10^-6`, and its failure at tenfold `e`. -/
+theorem intervals_scalar_gate :
+    (3.992 : ℚ) * (1 / 4 + 100 * (1 / 10 ^ 6)) / (1 - 2 * (1 / 10 ^ 12) / (1 / 10 ^ 6)) < 0.999 ∧
+    ¬ ((3.992 : ℚ) * (1 / 4 + 100 * (10 / 10 ^ 6)) / (1 - 2 * (1 / 10 ^ 12) / (10 / 10 ^ 6)) <
+      0.999) := by
+  norm_num
+
+/-- Echo note 022: the clipped-weight gates `21 log 21 / 20 < 3.197`,
+`log (2197 / 995) < 0.793`, the scalar `3.990 (1/4 + 42e-6)/(1 - 2e-6) < 0.999`, and the sign
+example `2 log 3 < 2.44 log (2 + 0.5/0.98)` together with the weights `2.44, -0.44` summing to `2`. -/
+theorem clip_gates :
+    21 * Real.log 21 / 20 < 3.197 ∧ Real.log (2197 / 995) < 0.793 ∧
+    (3.990 : ℚ) * (1 / 4 + 42 * (1 / 10 ^ 6)) / (1 - 2 * (1 / 10 ^ 6)) < 0.999 ∧
+    (1 - 1.48 + 2 * 1.46 : ℚ) = 2.44 ∧ (1 - 1.48 + 2 * 0.02 : ℚ) = -0.44 ∧
+    (2.44 : ℚ) + (-0.44) = 2 ∧
+    2 * Real.log 3 < 2.44 * Real.log (2 + 0.5 / 0.98) := by
+  have l2lo := Real.log_two_gt_d9
+  have l2hi := Real.log_two_lt_d9
+  have h16 : Real.log 16 = 4 * Real.log 2 := by
+    rw [show (16 : ℝ) = 2 ^ 4 by norm_num, Real.log_pow]; norm_num
+  have h21 : Real.log 21 = Real.log 16 + Real.log (21 / 16) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have h2197 : Real.log (2197 / 995) = Real.log 2 + Real.log (2197 / 1990) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have h3 : Real.log 3 = Real.log 2 + Real.log (3 / 2) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have h123 : Real.log (2 + 0.5 / 0.98) = Real.log 2 + Real.log (123 / 98) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have a1 := log_bracket_upper (21 / 16) (by norm_num) 3
+  have a2 := log_bracket_upper (2197 / 1990) (by norm_num) 3
+  have a3 := log_bracket_upper (3 / 2) (by norm_num) 3
+  have a4 := log_bracket_lower (123 / 98) (by norm_num) 3
+  norm_num [Finset.sum_range_succ] at a1 a2 a3 a4
+  refine ⟨?_, ?_, by norm_num, by norm_num, by norm_num, by norm_num, ?_⟩
+  · rw [h21, h16]; linarith
+  · rw [h2197]; linarith
+  · rw [h3, h123]; linarith
+
+/-- Stratum note 024, target 1: the convex zero crossing between a positive and a negative value. -/
+theorem convex_zero_crossing_bounds (rp rn x y : ℝ) (hrp : 0 < rp) (hrn : rn < 0)
+    (hx : |x| ≤ 1) (hy : |y| ≤ 1) :
+    0 < rp / (rp - rn) ∧ rp / (rp - rn) < 1 ∧
+    (1 - rp / (rp - rn)) * rp + rp / (rp - rn) * rn = 0 ∧
+    |(1 - rp / (rp - rn)) * x + rp / (rp - rn) * y| ≤ 1 ∧
+    (1 - rp / (rp - rn)) * (-1) + rp / (rp - rn) * (-1) = (-1 : ℝ) := by
+  have hd : 0 < rp - rn := by linarith
+  have ht0 : 0 < rp / (rp - rn) := div_pos hrp hd
+  have ht1 : rp / (rp - rn) < 1 := by rw [div_lt_one hd]; linarith
+  refine ⟨ht0, ht1, ?_, ?_, by ring⟩
+  · field_simp; ring
+  · set t := rp / (rp - rn)
+    have h1 := abs_le.mp hx
+    have h2 := abs_le.mp hy
+    rw [abs_le]
+    constructor <;> nlinarith [h1.1, h1.2, h2.1, h2.2]
+
+/-- Target 2: composite-composite conservation, removing the prime row and column. -/
+theorem composite_composite_conservation {ι : Type*} [Fintype ι] [DecidableEq ι] (w : ι → ℝ)
+    (g : ι → ι → ℝ) (p : ι) (htot : ∑ i, ∑ j, w i * w j * g i j = 0)
+    (hrow : ∑ j, w j * g p j = 0) (hcol : ∑ i, w i * g i p = 0) :
+    ∑ i ∈ Finset.univ.erase p, ∑ j ∈ Finset.univ.erase p, w i * w j * g i j =
+      w p ^ 2 * g p p := by
+  have h1 : ∀ i, ∑ j, w i * w j * g i j =
+      ∑ j ∈ Finset.univ.erase p, w i * w j * g i j + w i * w p * g i p := by
+    intro i; rw [← Finset.sum_erase_add _ _ (Finset.mem_univ p)]
+  have h2 : ∑ i, (∑ j ∈ Finset.univ.erase p, w i * w j * g i j + w i * w p * g i p) = 0 := by
+    rw [← htot]; apply Finset.sum_congr rfl; intro i _; exact (h1 i).symm
+  rw [Finset.sum_add_distrib, ← Finset.sum_erase_add _ _ (Finset.mem_univ p)] at h2
+  have hp : ∑ j ∈ Finset.univ.erase p, w p * w j * g p j = w p * (∑ j, w j * g p j) - w p * w p * g p p := by
+    have : ∑ j, w p * (w j * g p j) = w p * ∑ j, w j * g p j := by rw [Finset.mul_sum]
+    rw [← this, ← Finset.sum_erase_add _ _ (Finset.mem_univ p)]
+    have e : ∀ j ∈ Finset.univ.erase p, w p * w j * g p j = w p * (w j * g p j) := by
+      intro j _; ring
+    rw [Finset.sum_congr rfl e]; ring
+  have hq : ∑ i, w i * w p * g i p = w p * (∑ i, w i * g i p) := by
+    rw [Finset.mul_sum]; apply Finset.sum_congr rfl; intro i _; ring
+  rw [hq, hcol] at h2
+  have e2 : ∑ i ∈ Finset.univ.erase p, (∑ j ∈ Finset.univ.erase p, w i * w j * g i j + w i * w p * g i p)
+      = ∑ i ∈ Finset.univ.erase p, ∑ j ∈ Finset.univ.erase p, w i * w j * g i j +
+        ∑ i ∈ Finset.univ.erase p, w i * w p * g i p := by rw [Finset.sum_add_distrib]
+  have hrest : ∑ i ∈ Finset.univ.erase p, w i * w p * g i p = - w p * w p * g p p := by
+    have hc : ∑ i, w i * w p * g i p = 0 := by rw [hq, hcol]; ring
+    rw [← Finset.sum_erase_add _ _ (Finset.mem_univ p)] at hc
+    linarith
+  have hpp : ∑ j ∈ Finset.univ.erase p, w p * w j * g p j = - w p * w p * g p p := by
+    rw [hp, hrow]; ring
+  rw [hpp] at h2
+  nlinarith [h2]
+
+/-- Target 3: weak duality for the zero-sign-flip dual with the prime slice `f p = -1`. -/
+theorem zero_sign_flip_weak_duality_max_f {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι]
+    (A : κ → ι → ℝ) (y : κ → ℝ) (c f : ι → ℝ) (p : ι) (hfp : f p = -1) (hcp : c p = 0)
+    (hf : ∀ i, |f i| ≤ 1) (hA : ∀ b, ∑ i, A b i * f i = 0) :
+    ∑ i, c i * f i ≤ (∑ b, y b * A b p) +
+      ∑ i ∈ Finset.univ.erase p, |c i - ∑ b, y b * A b i| := by
+  have hz : ∑ i, (∑ b, y b * A b i) * f i = 0 := by
+    have : ∑ i, (∑ b, y b * A b i) * f i = ∑ b, y b * ∑ i, A b i * f i := by
+      simp_rw [Finset.sum_mul, Finset.mul_sum]
+      rw [Finset.sum_comm]
+      apply Finset.sum_congr rfl; intro b _; apply Finset.sum_congr rfl; intro i _; ring
+    rw [this]; simp [hA]
+  have hsplit : ∑ i, c i * f i = ∑ i, (c i - ∑ b, y b * A b i) * f i := by
+    have : ∑ i, (c i - ∑ b, y b * A b i) * f i =
+        ∑ i, c i * f i - ∑ i, (∑ b, y b * A b i) * f i := by
+      rw [← Finset.sum_sub_distrib]; apply Finset.sum_congr rfl; intro i _; ring
+    rw [this, hz]; ring
+  rw [hsplit, ← Finset.sum_erase_add _ _ (Finset.mem_univ p), hfp, hcp]
+  have hle : ∑ i ∈ Finset.univ.erase p, (c i - ∑ b, y b * A b i) * f i ≤
+      ∑ i ∈ Finset.univ.erase p, |c i - ∑ b, y b * A b i| := by
+    apply Finset.sum_le_sum; intro i _
+    calc (c i - ∑ b, y b * A b i) * f i ≤ |(c i - ∑ b, y b * A b i) * f i| := le_abs_self _
+      _ = |c i - ∑ b, y b * A b i| * |f i| := abs_mul _ _
+      _ ≤ |c i - ∑ b, y b * A b i| * 1 := by
+          exact mul_le_mul_of_nonneg_left (hf i) (abs_nonneg _)
+      _ = |c i - ∑ b, y b * A b i| := by ring
+  linarith
+
+/-- Echo note 026: `3.998 (1/4 + 56e-6)/(1 - 2e-6) < 1` and `24 log 47 / 23 > 4`. -/
+theorem layers_scalar_gates :
+    (3.998 : ℚ) * (1 / 4 + 56 * (1 / 10 ^ 6)) / (1 - 2 * (1 / 10 ^ 6)) < 1 ∧
+    (4 : ℝ) < 24 * Real.log 47 / 23 := by
+  have l2lo := Real.log_two_gt_d9
+  have h32 : Real.log 32 = 5 * Real.log 2 := by
+    rw [show (32 : ℝ) = 2 ^ 5 by norm_num, Real.log_pow]; norm_num
+  have h47 : Real.log 47 = Real.log 32 + Real.log (47 / 32) := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  have a1 := log_bracket_lower (47 / 32) (by norm_num) 4
+  norm_num [Finset.sum_range_succ] at a1
+  refine ⟨by norm_num, ?_⟩
+  rw [h47, h32]; linarith
+
+/-- Echo note 030: the endgame of the Proposition 38 repair.  For `A >= 4.6` and
+`0.693 <= g < A`, `2 g (A - 1) / (A - g) > 1.27`; and the scalar
+`2/3 - 1.09 + 0.048 (2 - 1.09) + 0.307 / (1 - 0.307 / 3.6) < -0.04`. -/
+theorem repair_endgame_gates :
+    (∀ A g : ℝ, 4.6 ≤ A → 0.693 ≤ g → g < A → 1.27 < 2 * g * (A - 1) / (A - g)) ∧
+    (2 / 3 - 1.09 + 0.048 * (2 - 1.09) + 0.307 / (1 - 0.307 / 3.6) : ℚ) < -0.04 := by
+  refine ⟨?_, by norm_num⟩
+  intro A g hA hg hgA
+  have hpos : 0 < A - g := by linarith
+  rw [lt_div_iff₀ hpos]
+  nlinarith [mul_nonneg (sub_nonneg.mpr hg) (sub_nonneg.mpr hA)]
+
+/-- Stratum note 031: unbounded weak duality for the prime-slice problem `f p = -1`, `f >= -1`. -/
+theorem unbounded_weak_duality_max_f {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι]
+    (A : κ → ι → ℝ) (y : κ → ℝ) (c f : ι → ℝ) (p : ι)
+    (hfp : f p = -1) (hf : ∀ i, -1 ≤ f i)
+    (hA : ∀ b, ∑ i, A b i * f i = 0)
+    (hfeas : ∀ i, i ≠ p → c i ≤ ∑ b, y b * A b i) :
+    ∑ i, c i * f i ≤ ∑ i, ((∑ b, y b * A b i) - c i) := by
+  have hz : ∑ i, (∑ b, y b * A b i) * f i = 0 := by
+    have : ∑ i, (∑ b, y b * A b i) * f i = ∑ b, y b * ∑ i, A b i * f i := by
+      simp_rw [Finset.sum_mul, Finset.mul_sum]
+      rw [Finset.sum_comm]
+      apply Finset.sum_congr rfl; intro b _; apply Finset.sum_congr rfl; intro i _; ring
+    rw [this]; simp [hA]
+  have hid : ∑ i, c i * f i =
+      ∑ i, (c i - ∑ b, y b * A b i) * (f i + 1) + ∑ i, ((∑ b, y b * A b i) - c i) := by
+    rw [← Finset.sum_add_distrib]
+    have : ∑ i, c i * f i = ∑ i, c i * f i - ∑ i, (∑ b, y b * A b i) * f i := by rw [hz]; ring
+    rw [this, ← Finset.sum_sub_distrib]
+    apply Finset.sum_congr rfl; intro i _; ring
+  have hle : ∑ i, (c i - ∑ b, y b * A b i) * (f i + 1) ≤ 0 := by
+    apply Finset.sum_nonpos; intro i _
+    by_cases hi : i = p
+    · subst hi; rw [hfp]; simp
+    · have h1 : c i - ∑ b, y b * A b i ≤ 0 := by linarith [hfeas i hi]
+      have h2 : 0 ≤ f i + 1 := by linarith [hf i]
+      exact mul_nonpos_of_nonpos_of_nonneg h1 h2
+  linarith
+
 end Conf2Round24Island1Quorum

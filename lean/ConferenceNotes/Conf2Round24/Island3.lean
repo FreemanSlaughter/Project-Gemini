@@ -133,4 +133,85 @@ theorem n21_bound_rational :
         > (10421 / 10000) * (6931471808 / 10 ^ 10) := by
   constructor <;> norm_num [Nat.factorial]
 
+/-- Sign-flip weak duality for Type II rows (Caustic's spec, Round 23 note 061): if `|f| <= 1`,
+`f = 0` on the forced set `F`, and the rows `A f = 0` hold, then for every `y`,
+`1 + f p >= 1 - sum_{L not in F} |delta_p L - sum_B y B * A B L|`, where `delta_p L = 1` if
+`L = p` and `0` otherwise. -/
+theorem zero_sign_flip_weak_duality_type2 {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι]
+    (A : κ → ι → ℝ) (y : κ → ℝ) (f : ι → ℝ) (F : Finset ι) (p : ι)
+    (hf1 : ∀ L, -1 ≤ f L ∧ f L ≤ 1) (hF : ∀ L ∈ F, f L = 0)
+    (hA : ∀ B, ∑ L, A B L * f L = 0) :
+    1 - ∑ L ∈ Finset.univ.filter (fun L => L ∉ F),
+        |(if L = p then (1 : ℝ) else 0) - ∑ B, y B * A B L| ≤ 1 + f p := by
+  set g : ι → ℝ := fun L => ∑ B, y B * A B L with hg
+  have hgf : ∑ L, g L * f L = 0 := by
+    have : ∑ L, g L * f L = ∑ B, y B * ∑ L, A B L * f L := by
+      simp only [hg]
+      simp_rw [Finset.sum_mul, Finset.mul_sum]
+      rw [Finset.sum_comm]
+      refine Finset.sum_congr rfl fun B _ => Finset.sum_congr rfl fun L _ => by ring
+    rw [this]; simp [hA]
+  have hdel : ∑ L, (if L = p then (1 : ℝ) else 0) * f L = f p := by
+    simp [Finset.sum_ite_eq']
+  have hfp : f p = ∑ L, ((if L = p then (1 : ℝ) else 0) - g L) * f L := by
+    have : ∑ L, ((if L = p then (1 : ℝ) else 0) - g L) * f L
+        = ∑ L, (if L = p then (1 : ℝ) else 0) * f L - ∑ L, g L * f L := by
+      rw [← Finset.sum_sub_distrib]
+      exact Finset.sum_congr rfl fun L _ => by ring
+    rw [this, hdel, hgf, sub_zero]
+  have hterm : ∀ L, -(if L ∈ F then (0 : ℝ) else |(if L = p then (1 : ℝ) else 0) - g L|)
+      ≤ ((if L = p then (1 : ℝ) else 0) - g L) * f L := by
+    intro L
+    by_cases hL : L ∈ F
+    · simp [hL, hF L hL]
+    · simp only [hL, if_false]
+      have := hf1 L
+      have h3 : |f L| ≤ 1 := abs_le.mpr this
+      have : |((if L = p then (1 : ℝ) else 0) - g L) * f L| ≤ |(if L = p then (1 : ℝ) else 0) - g L| := by
+        rw [abs_mul]; nlinarith [abs_nonneg ((if L = p then (1 : ℝ) else 0) - g L), abs_nonneg (f L)]
+      linarith [neg_abs_le (((if L = p then (1 : ℝ) else 0) - g L) * f L)]
+  have hsum : -∑ L, (if L ∈ F then (0 : ℝ) else |(if L = p then (1 : ℝ) else 0) - g L|)
+      ≤ f p := by
+    rw [hfp, ← Finset.sum_neg_distrib]
+    exact Finset.sum_le_sum fun L _ => hterm L
+  have hfilter : ∑ L ∈ Finset.univ.filter (fun L => L ∉ F),
+        |(if L = p then (1 : ℝ) else 0) - ∑ B, y B * A B L|
+      = ∑ L, (if L ∈ F then (0 : ℝ) else |(if L = p then (1 : ℝ) else 0) - g L|) := by
+    rw [Finset.sum_filter]
+    exact Finset.sum_congr rfl fun L _ => by by_cases hL : L ∈ F <;> simp [hL, hg]
+  rw [hfilter]
+  linarith
+
+/-- Room note 009 (remainder), step 2: for `1 <= u < h`, `1 / (1 + floor((h - 1 - u)/2)) <= 2 / (h - u)`. -/
+theorem pair_window_step (h u : ℕ) (hu : u < h) :
+    (1 : ℝ) / (1 + (((h - 1 - u) / 2 : ℕ) : ℝ)) ≤ 2 / ((h : ℝ) - u) := by
+  have hpos : (0 : ℝ) < (h : ℝ) - u := by
+    have : (u : ℝ) < h := by exact_mod_cast hu
+    linarith
+  have hk : (h - u : ℕ) ≤ 2 * (1 + (h - 1 - u) / 2) := by omega
+  have hk' : ((h : ℝ) - u) ≤ 2 * (1 + (((h - 1 - u) / 2 : ℕ) : ℝ)) := by
+    have := (by exact_mod_cast hk : ((h - u : ℕ) : ℝ) ≤ ((2 * (1 + (h - 1 - u) / 2) : ℕ) : ℝ))
+    rw [Nat.cast_sub hu.le] at this
+    push_cast at this
+    linarith
+  rw [div_le_div_iff₀ (by positivity) hpos]
+  linarith
+
+/-- Room note 009 (remainder): the window contribution. If each of `d` terms is at most
+`2 / (h - u)` with `u <= d < h`, their sum is at most `2 d / (h - d)`. -/
+theorem pair_window_sum (h d : ℕ) (hd : d < h) (t : ℕ → ℝ)
+    (ht : ∀ u, 1 ≤ u → u ≤ d → t u ≤ 2 / ((h : ℝ) - u)) :
+    ∑ u ∈ Finset.Icc 1 d, t u ≤ 2 * d / ((h : ℝ) - d) := by
+  have hpos : (0 : ℝ) < (h : ℝ) - d := by
+    have : (d : ℝ) < h := by exact_mod_cast hd
+    linarith
+  calc ∑ u ∈ Finset.Icc 1 d, t u ≤ ∑ _u ∈ Finset.Icc 1 d, 2 / ((h : ℝ) - d) := by
+        refine Finset.sum_le_sum fun u hu => ?_
+        rw [Finset.mem_Icc] at hu
+        refine (ht u hu.1 hu.2).trans ?_
+        have hu' : (u : ℝ) ≤ d := by exact_mod_cast hu.2
+        exact div_le_div_of_nonneg_left (by norm_num) hpos (by linarith)
+    _ = 2 * d / ((h : ℝ) - d) := by
+        simp [Finset.sum_const]; ring
+
 end Conf2Round24Island3

@@ -1,0 +1,31 @@
+{
+ "tier": "Scalar implication",
+ "framework": "Uses r24_separate and r24_middle outward bounds, one integrated Type I test, cap four off band",
+ "red": "--red asks the rounded gate for 1/50",
+ "rationals": {
+  "odd_cap": {
+   "num": 269,
+   "den": 250
+  },
+  "even_loss": {
+   "num": 3837,
+   "den": 20000
+  },
+  "coefficient": {
+   "num": 5,
+   "den": 4
+  },
+  "gap": {
+   "num": 103321,
+   "den": 300000
+  },
+  "allowed_deficit": {
+   "num": 8,
+   "den": 25
+  },
+  "singleton_floor": {
+   "num": 7321,
+   "den": 375000
+  }
+ }
+}
