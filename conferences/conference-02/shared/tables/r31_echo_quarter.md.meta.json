@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Prime-free common half projection through four, subset pinning on [1/4,3/10], no balanced corrections",
+  "note": "Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --red-price."
+}

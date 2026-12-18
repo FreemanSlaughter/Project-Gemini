@@ -1,0 +1,14 @@
+{
+  "round": 31,
+  "island": 2,
+  "updated_at": "2026-12-18T14:13:17-07:00",
+  "members": [
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R28 scribe: k=2 monotonicity sealed, c1>=9c3 fix (3 thms green)"
+    }
+  ]
+}

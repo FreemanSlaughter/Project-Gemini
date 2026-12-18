@@ -1,0 +1,58 @@
+{
+  "tier": "Elementary analysis with exact rational scalar gates",
+  "framework": "Full reference simplex, one-sided powers and polynomial tents",
+  "rationals": {
+    "beta_low": {
+      "num": 114241083493,
+      "den": 125000000000
+    },
+    "beta_high": {
+      "num": 182785733589,
+      "den": 200000000000
+    },
+    "kappa_low": {
+      "num": 17214266411,
+      "den": 200000000000
+    },
+    "kappa_high": {
+      "num": 10758916507,
+      "den": 125000000000
+    },
+    "separation": {
+      "num": 32768,
+      "den": 1
+    },
+    "competitor": {
+      "num": 3,
+      "den": 128
+    },
+    "window": {
+      "num": 9570119454110948244618229,
+      "den": 49067246898707773928800209200
+    },
+    "decay": {
+      "num": 389674583209418902809609,
+      "den": 1277792887987181590119088000
+    },
+    "summable": {
+      "num": 1224397055599643346003347973872377989135827592742942,
+      "den": 15047466988867172866433222621219946292512823812273529
+    },
+    "cost": {
+      "num": 5696962505536556516793133,
+      "den": 5111171551948726360476352
+    },
+    "width": {
+      "num": 99,
+      "den": 1000000000000
+    },
+    "powerplant": {
+      "num": 7,
+      "den": 800
+    },
+    "corner": {
+      "num": 111,
+      "den": 4
+    }
+  }
+}

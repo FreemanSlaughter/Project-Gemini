@@ -1,0 +1,42 @@
+{
+  "p1_second_derivative": {
+    "num": 5,
+    "den": 1
+  },
+  "p1_first_function": {
+    "num": 29,
+    "den": 1
+  },
+  "p1_integrals": {
+    "num": 19,
+    "den": 1
+  },
+  "p2_weighted_atom": {
+    "num": 0,
+    "den": 1
+  },
+  "linear": {
+    "num": 524288,
+    "den": 1
+  },
+  "quadratic": {
+    "num": 51904512,
+    "den": 1
+  },
+  "disk": {
+    "num": 1,
+    "den": 144
+  },
+  "cap": {
+    "num": 0,
+    "den": 1
+  },
+  "linear_constant": {
+    "num": 8388608,
+    "den": 1
+  },
+  "remainder_constant": {
+    "num": 134217728,
+    "den": 1
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full simplex, conditional odd deviation from ordinary and even tests",
+  "note": "One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11."
+}

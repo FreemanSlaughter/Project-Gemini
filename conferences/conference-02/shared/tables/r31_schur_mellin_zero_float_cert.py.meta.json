@@ -1,0 +1,4 @@
+{
+  "tier": "Elementary / 100% Zero-Float Pure-Int (python3 -I)",
+  "note": "Euler-Schur-Mellin W^(3) (M>=5000/947=5.2798, P_3>=9053/2500=3.6212) & W^(5) (M>=431250/811=531.7509, gap<=0.753%) zero-float pure-int certifier"
+}

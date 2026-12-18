@@ -1,0 +1,42 @@
+{
+  "tier": "Elementary integration and rational inequalities",
+  "framework": "Half-level sublist marks and [1/4,1/3] pinning",
+  "rationals": {
+    "cut": {
+      "num": 159,
+      "den": 5000
+    },
+    "log_lower": {
+      "num": 1277,
+      "den": 2500
+    },
+    "artanh": {
+      "num": 439391,
+      "den": 860160
+    },
+    "left": {
+      "num": 42894511587592,
+      "den": 127631469736125
+    },
+    "right": {
+      "num": 673478,
+      "den": 4100625
+    },
+    "mass_lower": {
+      "num": 232756705381169278,
+      "den": 465216707188175625
+    },
+    "ratio": {
+      "num": 2977,
+      "den": 318
+    },
+    "exp_lower": {
+      "num": 286029150917,
+      "den": 30517578125
+    },
+    "cap": {
+      "num": 81,
+      "den": 25
+    }
+  }
+}

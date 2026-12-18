@@ -1,0 +1,85 @@
+{
+  "tier": "Rational box sums and elementary combinatorics",
+  "framework": "Full marked sublists below 1/2 with finite total deviation and pinning [1/4,1/3]",
+  "mesh": 360,
+  "scale": 1000000000000000,
+  "cells": 57977,
+  "bins": [
+    {
+      "regular": 3,
+      "big": 1,
+      "cells": 11070,
+      "units": 63171984417163
+    },
+    {
+      "regular": 3,
+      "big": 2,
+      "cells": 165,
+      "units": 0
+    },
+    {
+      "regular": 4,
+      "big": 1,
+      "cells": 4347,
+      "units": 4713155415584
+    },
+    {
+      "regular": 5,
+      "big": 0,
+      "cells": 41280,
+      "units": 9978771817433
+    },
+    {
+      "regular": 5,
+      "big": 1,
+      "cells": 1046,
+      "units": 49316625644
+    },
+    {
+      "regular": 6,
+      "big": 0,
+      "cells": 44,
+      "units": 32027512
+    },
+    {
+      "regular": 6,
+      "big": 1,
+      "cells": 5,
+      "units": 1227160
+    },
+    {
+      "regular": 7,
+      "big": 0,
+      "cells": 8,
+      "units": 46021
+    },
+    {
+      "regular": 8,
+      "big": 0,
+      "cells": 7,
+      "units": 111
+    },
+    {
+      "regular": 9,
+      "big": 0,
+      "cells": 5,
+      "units": 5
+    }
+  ],
+  "tail": {
+    "num": 77913261576633,
+    "den": 1000000000000000
+  },
+  "log2_upper": {
+    "num": 1910051,
+    "den": 2755620
+  },
+  "price": {
+    "num": 482,
+    "den": 625
+  },
+  "floor229": {
+    "num": 161,
+    "den": 31250
+  }
+}

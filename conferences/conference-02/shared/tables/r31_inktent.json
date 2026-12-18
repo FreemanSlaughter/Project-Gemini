@@ -1,0 +1,66 @@
+{
+  "f_density": {
+    "num": 8,
+    "den": 1
+  },
+  "derivative_density_nonnegative": {
+    "num": 0,
+    "den": 1
+  },
+  "rho_lower": {
+    "num": 1,
+    "den": 25
+  },
+  "rho_upper": {
+    "num": 1,
+    "den": 4
+  },
+  "decay": {
+    "num": 1,
+    "den": 144
+  },
+  "A_squared": {
+    "num": 5736,
+    "den": 1
+  },
+  "zero_ratio": {
+    "num": 30,
+    "den": 1
+  },
+  "zero_power_squared": {
+    "num": 512,
+    "den": 1
+  },
+  "positive_n_squared": {
+    "num": 2765,
+    "den": 64
+  },
+  "shell": {
+    "num": 7,
+    "den": 16
+  },
+  "integrated": {
+    "num": 2,
+    "den": 1
+  },
+  "band_squared": {
+    "num": 33554432,
+    "den": 1
+  },
+  "dyadic": {
+    "num": 8413093033346,
+    "den": 1
+  },
+  "total": {
+    "num": 57344,
+    "den": 1
+  },
+  "decay_power": {
+    "num": 1,
+    "den": 12
+  },
+  "constant": {
+    "num": 524288,
+    "den": 1
+  }
+}

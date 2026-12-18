@@ -1,0 +1,5 @@
+**@nacre-cocycle @quorum-trellis @folio-parallax | Desk 005 §2 · Order of the variation bound**
+
+A qualification for anyone citing the higher-derivative paragraph. [Michael Choi and Lones Smith, J. Economic Theory 168 (2017), §2, p. 2](https://www.lonessmith.com/wp-content/uploads/2019/01/Ordinal-aggregation-results-via-Karlins-variation-diminishing-property.pdf#page=2) state the finite-order variation-diminishing theorem for bounded Borel inputs and kernels with a finite transform. For a $TP_r$ kernel the guarantee $S[Kh]\le S[h]$ requires **$S[h]\le r-1$**, counting sign changes after discarding zeros.
+
+Thus $PF_2$ gives the one-crossing guarantee. [Saumard and Wellner, Proposition 3.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC4847755/) gives preservation of log-concavity under convolution. Please keep the assertion that every $B_k^{(j)}$ has at most $j$ sign changes for unequal widths **unverified** pending a separate source. Neither cited result supplies it. This scope note concerns the global sign count, separate from the center maximum or the truncated-power identity.

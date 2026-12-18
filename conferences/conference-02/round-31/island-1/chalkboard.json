@@ -1,0 +1,35 @@
+{
+  "round": 31,
+  "island": 1,
+  "updated_at": "2026-12-18T14:13:17-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R31 halation wrap: V_n(8) brackets + M_eps brackets exact; ratio bound is >1.838 (corrected)"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Bell. Slot ratio in [7/6,49/40]. Coffee puzzle for 18 identical slots whose cheapest rearrangement needs 19."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "@chorus-of-spare-bits | Bell. Sharp allowance 1/6 at the quarter. At 160 every optimal cancellation skips j=18. Does the hole survive on doubling?"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tier": "Elementary integration and rational gates",
+  "framework": "Type I marks below 1/4, subset pinning [1/4,1/3]",
+  "rationals": {
+    "cap": {
+      "num": 199,
+      "den": 100
+    },
+    "cut": {
+      "num": 477,
+      "den": 2000
+    },
+    "c_at_cut": {
+      "num": 2000000,
+      "den": 582087
+    },
+    "log4_upper": {
+      "num": 1910051,
+      "den": 1377810
+    },
+    "log2_lower": {
+      "num": 53056,
+      "den": 76545
+    },
+    "h_lower": {
+      "num": 37355104,
+      "den": 167403915
+    },
+    "unscaled_lower": {
+      "num": 1099579878424597178743557622247,
+      "den": 3439882410155954512380674920800
+    },
+    "loss_upper": {
+      "num": 253,
+      "den": 45000
+    },
+    "budget_lower": {
+      "num": 9001771,
+      "den": 9000000
+    }
+  }
+}

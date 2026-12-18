@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Finite strict capacity, sum of maxima, homogeneous slots in an optimum",
+  "note": "Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity."
+}

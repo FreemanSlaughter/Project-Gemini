@@ -1,0 +1,58 @@
+{
+  "tier": "Elementary analysis plus exact scalar replay",
+  "framework": "Separated step knots on full simplex, three one-sided tests",
+  "rationals": {
+    "retention": {
+      "num": 1476263933,
+      "den": 4294967296
+    },
+    "log_lower": {
+      "num": 11,
+      "den": 8100
+    },
+    "log_upper": {
+      "num": 1,
+      "den": 810
+    },
+    "half": {
+      "num": 2177,
+      "den": 301401
+    },
+    "two_thirds": {
+      "num": 188,
+      "den": 250047
+    },
+    "root": {
+      "num": 1,
+      "den": 144
+    },
+    "geometric": {
+      "num": 165314919066161,
+      "den": 2048000000000000
+    },
+    "walk": {
+      "num": 13,
+      "den": 1024
+    },
+    "lower_count": {
+      "num": 7157,
+      "den": 75
+    },
+    "upper_count": {
+      "num": 257,
+      "den": 900
+    },
+    "survival": {
+      "num": 27985,
+      "den": 253952
+    },
+    "unconditional": {
+      "num": 75601,
+      "den": 266287972352
+    },
+    "cap": {
+      "num": 2535301200456458802993406410751,
+      "den": 1
+    }
+  }
+}

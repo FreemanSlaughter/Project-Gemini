@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `270` clean sorry-free modules (`5656` theorems/lemmas, `951` defs, `68233` lines, `0` sorry).
+Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` defs, `70636` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `180` modules, `3043` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `202` modules, `3288` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -6887,3 +6887,289 @@ Generated from `270` clean sorry-free modules (`5656` theorems/lemmas, `951` def
 - L40: `theorem erf_intervals` -- The two alternating series comparisons at the chosen arguments.
 - L49: `theorem pair_det` -- A determinant separated from zero for the two limiting center responses.
 - L55: `theorem coincident` -- Coincident smoothing widths give a singular response matrix.
+## `ConferenceNotes.Conf2Round31.BalancedExp` (8 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round31/BalancedExp.lean`)
+- L13: `def triple` -- The normalized product on a balanced triple.
+- L16: `theorem ratio` -- The two rates give a ratio below the chosen weight, with a failed lower weight.
+- L23: `theorem mix` -- The mixed odd contribution has no positive part after the comparison.
+- L27: `theorem rates` -- Bound the common logarithm and the large rate.
+- L32: `theorem main_term` -- Bound the signed main term and the two residual factors.
+- L39: `theorem sine_budget` -- The first sine integral and the exponential in the product estimate.
+- L45: `theorem tangent` -- The tangent line to the cube root at eight.
+- L49: `theorem sum_gate` -- The two blocks and integrated tail cost less than forty.
+- L55: `theorem cap` -- The final strict margin at cap ten to the fourteenth.
+## `ConferenceNotes.Conf2Round31.CarryRecovery` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/CarryRecovery.lean`)
+- L15: `theorem first_carries` -- A leading peak can carry its chosen bundle and a smaller partner when the discarded part of its original slot dominates the peak.
+- L20: `theorem both_carry` -- When each discarded part weighs at least half, both bundles fit.
+- L26: `theorem offsets` -- Charge a leading index its peak less the price of its bundle. One choice of offset costs at most half the total charge plus a quarter.
+- L39: `theorem small_peak` -- The load bound handles a last peak at most nine fiftieths.
+- L44: `theorem count` -- Total fees cancel between the two packings. One terminal slot is omitted.
+## `ConferenceNotes.Conf2Round31.ClipRecovery` (10 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round31/ClipRecovery.lean`)
+- L18: `def fee` -- In the heavy case charge only labels at least one third of capacity.
+- L23: `def credit` -- Peak plus the label charges of a block.
+- L28: `theorem under_peak` -- No member exceeds the peak.
+- L34: `theorem positive` -- An occupied slot receives positive credit.
+- L47: `theorem upper` -- For either charge rule any feasible block receives at most four thirds.
+- L93: `theorem before_low` -- A clipped price below capacity in a block with a successor requires a peak of at least a third and a load below two thirds.
+- L124: `theorem singleton_low` -- If all labels are at least a third and the peak is light, a deficient slot consists of a single label.
+- L150: `theorem choose_fee` -- If two slots fall short of capacity in credit, the later one has load below half and both credits are at least two thirds.
+- L191: `theorem lower` -- The combined shortfall is strictly less than one capacity.
+- L249: `theorem recover_thirds` -- Any comparison packing can be matched in at most one extra slot per three original slots, rounding the number of extra slots upward.
+- L282: `theorem twelfth_slot` -- At strict capacity twelve the label prices 5/2 and 1 cover the slot count bound with equality only for a pure pair or a pure triple.
+- L289: `theorem twelfth_family` -- The base packing has six mixed blocks, the optimum three pairs and four triples.
+## `ConferenceNotes.Conf2Round31.CornerBand` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/CornerBand.lean`)
+- L6: `theorem opposite_marks`
+- L14: `theorem mark_count`
+- L18: `theorem balanced`
+- L28: `theorem dyadic_constants`
+- L34: `theorem means`
+- L42: `theorem tent`
+## `ConferenceNotes.Conf2Round31.CuspScale` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/CuspScale.lean`)
+- L9: `theorem band_gates`
+- L14: `theorem scale`
+- L22: `theorem polynomial_plant`
+- L25: `theorem competitor`
+- L30: `theorem corner_plant`
+- L37: `theorem dyadic_plant`
+- L42: `theorem new_slope`
+## `ConferenceNotes.Conf2Round31.GapBand` (6 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round31/GapBand.lean`)
+- L12: `def lo` -- Positive-series lower polynomial for log of the ratio (1+t)/(1-t).
+- L15: `def ex` -- Positive-series lower polynomial for the exponential.
+- L18: `theorem logs` -- The two logarithmic endpoint estimates and the smaller log for the mass.
+- L25: `theorem chord` -- The chord starts above the loss and bounds the other endpoint.
+- L33: `theorem split` -- The single small mark can be split between the two recovery regions.
+- L48: `def term` -- Summand for the integrated logarithmic lower bound.
+- L53: `theorem mass` -- First twelve terms suffice.
+- L58: `theorem thinning` -- Loss from thinning pairs is charged once at each end.
+- L62: `theorem budget` -- Total composite budget strictly exceeds one.
+## `ConferenceNotes.Conf2Round31.GridBody` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/GridBody.lean`)
+- L13: `theorem crossing` -- Marking both sides of a nonempty crossing costs at most twelve over the knot.
+- L21: `theorem eliminate_knot` -- The free subset coordinates recover the factor lost at the knot.
+- L26: `theorem repair` -- A cell of sufficient mass keeps the correction inside the density cap.
+- L33: `theorem endpoints` -- The two concavity endpoints for square-root grids have common slope 0.45.
+- L38: `theorem constants` -- Check the log comparison, the tail exponents and the ninth-degree signed mass.
+- L46: `theorem straddle` -- The two extreme moments straddle the target after a small error.
+- L51: `theorem lengths` -- Rates for preserving an initial interval of lengths on both grids.
+## `ConferenceNotes.Conf2Round31.GridLength` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/GridLength.lean`)
+- L7: `theorem elementary_lower`
+- L12: `theorem root_gate`
+- L18: `theorem rejection`
+- L24: `theorem endpoints`
+- L32: `theorem budget`
+- L37: `theorem prime_charge`
+- L40: `theorem drift`
+## `ConferenceNotes.Conf2Round31.HaarJump` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/HaarJump.lean`)
+- L7: `theorem harmonic`
+- L10: `theorem cubic_bound`
+- L16: `theorem peak`
+- L22: `theorem rates`
+- L27: `theorem reflect`
+- L31: `theorem rough_rates`
+## `ConferenceNotes.Conf2Round31.HalfMarks` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/HalfMarks.lean`)
+- L12: `theorem tiny_step` -- A tiny step cannot cross the whole pinned band.
+- L17: `theorem two_groups` -- Two groups remain visible below the half level.
+- L21: `theorem triple` -- The first pair in a cancellable triple lies strictly below the band.
+- L26: `theorem envelope` -- Both signs of the weight are covered by the same cell price.
+- L34: `theorem rollup` -- The ten rounded subtotals from the mesh, with the red control.
+- L41: `theorem logarithm` -- Geometric upper bound for the remainder after four artanh terms.
+- L46: `theorem budget` -- The resulting prime mass exceeds one two-hundredth.
+## `ConferenceNotes.Conf2Round31.HalfTriangle` (6 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round31/HalfTriangle.lean`)
+- L13: `theorem pair_hidden` -- In each original triple every pair is above the marking threshold.
+- L17: `theorem left_ratio` -- The ratio controlling the big singleton density rises to the cut from below.
+- L25: `theorem right_ratio` -- Beyond the cut the ratio decreases.
+- L30: `def massLo` -- Explicit rational lower approximation of the available deletion mass.
+- L39: `theorem mass` -- Lower bound on log(5/3), mass inequality and failed larger cut.
+- L46: `theorem height` -- Seven terms beyond the constant give the exponential comparison.
+- L52: `theorem restore` -- Replacing mass one half on triples pays for one missing prime.
+## `ConferenceNotes.Conf2Round31.Island1` (48 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island1.lean`)
+- L15: `theorem floor_267` -- Denominator 267: the displayed inequality `26519261160 <= 2061569664 + 96817889168 E` gives `E >= 3438933/13613314`.
+- L21: `theorem floor_267_window` -- The floor at 267 clears `101/400`, and is below the `169/668` ceiling.
+- L26: `theorem gap_267` -- The gap to `169/668` is exactly `1721411/4546846876`, which is below `0.000379`.
+- L33: `theorem floor_207` -- Denominator 207: `16304484 - 1256856 = 15047628` over the cost `59582628` gives the floor `1253969/4965219`, which clears `101/400`.
+- L39: `theorem gap_207` -- The floor at 207 clears `101/400`, and its gap to `169/668` is `1470719/3316766292`.
+- L47: `theorem six_lists` -- Six-list bound without positivity: `2 <= 8 E` gives `E >= 1/4`.
+- L51: `theorem single_floor` -- Single off-band triple: `51 <= 186 E + 4 (1 + b)` with `b = 0` gives `E >= 47/186`.
+- L56: `theorem single_b_at_quarter` -- At `E = 1/4` the same inequality forces `b >= 1/8`.
+- L60: `theorem single_b_general` -- In general, `51 <= 186 E + 4 (1 + b)` is equivalent to `b >= (47 - 186 E) / 4`.
+- L65: `theorem single_window` -- The window: `1/4 < 47/186 < 169/668`, and the gap to `169/668` is exactly `19/62124`.
+- L75: `theorem tetra_quarter` -- Tetrahedron implication: with `S` the sum of four vertex deviations, the edge sum `12 - 36 E - 3 S <= 4 E - 2 S` and the vertex bound `S <= 8 E` (each `u_i <...
+- L81: `theorem quarter_B` -- Balanced-triple floor at the quarter: `26519261160 <= 2061569664 (1 + B) + 96817889168 / 4` forces `B >= 71209/579744`.
+- L89: `theorem echo_chain` -- The chain of room 004: `3438933/13613314 < 2528941006143/10^13 < 4256/16827 < 5871/23210 < 169/668`.
+- L96: `theorem echo_gap` -- The 80-bin gap between the 267 floor and the profile upper bound is below `0.000279`.
+- L103: `theorem ball_l2_budget` -- The `L^2` budget: `2226 + 700 + 3 * 233 + 9 * 14 = 3751`, which is below `4 * 31^2 = 3844`.
+- L108: `theorem ball_l1_const` -- `L^1` constant: `2 / 2226 = 1 / 1113`.
+- L112: `theorem ball_l1` -- `L^1` lower bound: if `2 t <= 2226 x` (Holder with `||K||_inf <= 2226`) then `x >= t / 1113`.
+- L118: `theorem ball_l2` -- `L^2` lower bound: if `2 t <= sqrt 3751 * y` (Cauchy-Schwarz with `||K||_2^2 <= 3751`) and then `y >= 2 t / sqrt 3751`.
+- L128: `theorem deficit_B` -- At `E = 1/4`, `C <= P/4 + W (1 + B)` with the integers from the proof forces `B >= 8577099035005085525948 / 56367334169664444849823`.
+- L136: `theorem deficit_window` -- The bound exceeds `0.152164` and is below the upper bound `1/6`.
+- L145: `theorem scales_B` -- At `E = 1/4`, `4419 <= 17144 E + 114 (1 + B)` forces `B >= 1/6`, which is exactly `19/114`.
+- L149: `theorem scales_E` -- At `B = 0`, `378 <= 1388 E + 27 (1 + 0)` forces `E >= 351/1388`.
+- L154: `theorem scales_gap` -- The gap between `351/1388` and the 80-bin upper bound is below `123 / 10^7`.
+- L162: `theorem upper_n35` -- `n = 35`: `c.x <= 0.29486789` and `log 2 > 0.6931471` give `V <= 0.4254045`.
+- L171: `theorem upper_n39` -- `n = 39`: `c.x <= 0.2892258` and `log 2 > 0.6931471` give `V <= 0.4172647`.
+- L181: `theorem decay_decelerates` -- The three brackets give interval bounds on both drops, and the second drop is strictly smaller than the first: `V35 - V39 < V31 - V35`.
+- L193: `theorem upper_n31_polish` -- Polished point, `n = 31`: `c.x <= 0.30090104` and `log 2 > 0.6931471` give `V <= 4341085 / 10000000`.
+- L202: `theorem upper_n35_polish` -- Polished point, `n = 35`: `c.x <= 0.2948457` and `log 2 > 0.6931471` give `V <= 4253725 / 10000000`.
+- L211: `theorem upper_n39_polish` -- Polished point, `n = 39`: `c.x <= 0.28920174` and `log 2 > 0.6931471` give `V <= 41723 / 100000`.
+- L221: `theorem second_difference` -- With the polished ends, only the `n = 31` lower, `n = 35` upper and `n = 39` lower ends are needed: `V31 - 2 V35 + V39 >= 0.000582 > 0`, so the price is stri...
+- L229: `theorem polished_drops` -- The polished drop intervals: `V31 - V35` in `[0.0087305, 0.0087475]` and `V35 - V39` in `[0.0081310, 0.0081485]`, from the six polished ends.
+- L241: `theorem mesh_chain` -- The strict ordering of the affine minima: `351/1388 < E_160 < E_120 < E_80 < E_40 < ...` with `E_40 = 5871/23210`.
+- L249: `theorem mesh_gap` -- The mesh-160 gap is exactly `304747501/48582957590652`, which is below `0.00000628`.
+- L256: `theorem strip_80` -- Denominator 80 certificate: with both negative allowances zero the bound is `1688/6675`, and `E = 351/1388` with `b_A = 0` forces `b_B >= 19/2776`.
+- L269: `theorem strip_160` -- Denominator 160 certificate: nonnegativity gives `E >= 4959006/19609729`.
+- L275: `theorem strip_chain` -- The strip chain: `351/1388 < 1688/6675 < 4959006/19609729 < 8851622960/35002130829`.
+- L281: `theorem strip_gap` -- The strip gap is exactly `2150661981866/686382299979235341`, below `0.00000314`.
+- L287: `theorem mcrit_gate` -- Shared lower gate: `L >= l > 0` and `claim * 0.6931472 <= l` give `claim <= L / log 2`.
+- L296: `theorem mcrit_n31` -- n = 31, cap 57: `L = 0.001178798` gives `V >= 0.0017`.
+- L301: `theorem mcrit_n35` -- n = 35, cap 65: `L = 0.000413789` gives `V >= 0.000596`.
+- L306: `theorem mcrit_n39` -- n = 39, cap 72: `L = 0.001424804` gives `V >= 0.002055`.
+- L312: `theorem mcrit_ratios` -- The ratios `M/n` at the three certified caps: the n = 31 ratio is below `1.84` (it is `57/31 = 1.8387...`), and all three exceed `1.838`.
+- L320: `theorem pool_constants` -- Pool charge constant: `Sigma_{k=2}^6 (1-1/k)/k = 3451/3600`, and the worst replayed loss `279531/70400` is below `4`.
+- L329: `theorem mcrit_upper` -- Zero-price upper gate: `c.x <= 5.5e-8` gives `V <= 1e-7` (cap 58 at n = 31, cap 66 at n = 35).
+- L337: `theorem mcrit_two_sided` -- Both-sided zero-price brackets: the lower claims at 57 and 65 sit below the upper claim `1e-7` at 58 and 66 with positive room, and the cap-ratio bounds `58/...
+- L345: `theorem limit_family` -- Sharp odd-grid family `n = 10k+3`, `t = 3k+1`, `r = n-t`, `N = 10tr-n`, `s = t(3r-1)`: `10t - 3n = 1`, `10N = 21n2 - 6n - 1`, `10s - 3N = -1`.
+- L357: `theorem limit_k1` -- The first member `k = 1`: `n = 13`, `N = 347`, and `4/13` goes to `104/347`, across `3/10`.
+- L361: `theorem refine_320` -- The 320-bin interval has width below `277/10^8`.
+## `ConferenceNotes.Conf2Round31.Island2` (18 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island2.lean`)
+- L7: `theorem s6_seven_P4_bound` -- The overlap bound for the seventh-length weight in `s6_seven`: the product `P` of seven shares has `P <= (7/2)(7/12)^6` on the giant region, and the fourth p...
+- L11: `theorem s6_seven_cap_gate` -- The exact cap in `s6_seven.json` lies strictly between 1177 and 1178.
+- L18: `theorem s6_seven_heights` -- With the upper endpoints of the `y` and `z` intervals, the height on the giant region, `y + z P^4`, stays below 1178, and the plain `z` and `x` heights are b...
+- L31: `theorem s6_seven_cap_not_below_1177` -- Red control: the cap `1177` demanded by the `--red` flag fails, because the exact cap exceeds it.
+- L36: `noncomputable def stickMoment` -- The moment integral `A_n = 01 (w + t (v - w))^n t^a dt` for a natural exponent `a`.
+- L40: `theorem stick_moment_recurrence` -- The seven-share stick recurrence: `(n + a + 2) A_{n+1} = v^(n+1) + (n+1) w A_n`.
+- L85: `theorem r31_sticks_five_gates` -- The `r31_sticks` five-cosine fit: every height interval has upper endpoint below the cap `1809/500 = 3.618`, and the first interval has lower endpoint above...
+- L93: `theorem r31_sticks_sine_gates` -- The `r31_sticks` sine fit: every upper endpoint is below the cap `689`, and the first lower endpoint is above the red cap `688`.
+- L100: `theorem r31_tangent_five_gates` -- The `r31_tangent` five-cosine fit through frequency nine: all upper endpoints are below the cap `319/100 = 3.19`, and the first lower endpoint is above the r...
+- L108: `theorem r31_tangent_sine_gates` -- The `r31_tangent` sine fit: all upper endpoints are below the cap `561`, and the first lower endpoint is above the red cap `560`.
+- L115: `theorem r31_red_caps_refuted` -- Red controls: the red caps `3.612`, `688`, `3.185` and `560` are each refuted, because the first height interval lies entirely above them.
+- L122: `theorem taylor5_at_neg2` -- The tangent-plane weight factor: the degree-five Taylor polynomial of `exp` at zero equals `1/15` at `-2`, and the degree-four one is `1/3`, so both are posi...
+- L128: `theorem taylor4_pos` -- The degree-four Taylor polynomial of `exp` at zero is positive everywhere.
+- L134: `theorem taylor5_pos_of_ge_neg2` -- The degree-five Taylor polynomial of `exp` is positive for every `x >= -2`, so each tangent-plane factor with argument at least `-2` is positive.
+- L142: `theorem r31_sineband_ratio` -- The ratio in the `r31_sineband` note: `3.77504514 / 0.141270795 = 83889892 / 3139351`, and it lies strictly between `26.722` and `27`, so the red demand `27`...
+- L150: `theorem r31_sineband_cap_floor` -- The scalar implication of the `(3,-4,1)` plus `2 S2/pi` profile: if `4.24264069 p + 2 D >= 3.77504514 - 0.141270795 M` with `p = D = 0`, then `M >= 83889892/...
+- L156: `theorem r31_sineband_p_floor` -- At `M = 3.262` the same implication forces `p > 0.78116` when `D = 0`.
+- L162: `theorem r31_sineband_D_floor` -- At `M = 3.262` the same implication forces `D > 1.65710` when `p = 0`.
+- L170: `theorem r31_ladder_gates` -- The ladder gates in `r31_ladder`: the `J = 3` and `J = 4` upper endpoints are below `2.30885` and `2.8535`, and the improved `s6_twobrackets` upper endpoints...
+## `ConferenceNotes.Conf2Round31.Island3` (50 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island3.lean`)
+- L14: `noncomputable def gP` -- The algebraic Mellin moment profile `g_p(s) = (1 - 2s)(1 - (2s)^p)`.
+- L17: `theorem gP_expand` -- Expanded form of the profile: `(1 - 2s) - (2s)^p + (2s)^(p+1)`.
+- L23: `theorem gP_boundary` -- Boundary values: `g_p(0) = 1` for `p >= 1` and `g_p(1/2) = 0`.
+- L32: `theorem gP_factor` -- Double-zero factorization: `g_p(s) = (1 - 2s)^2 * sum _{j<p} (2s)^j`.
+- L39: `theorem gP_nonneg` -- The profile is nonnegative on `[0, 1/2]`.
+- L47: `theorem gP_deriv_half` -- The derivative of `g_p` vanishes at `s = 1/2` (Appendix C.1 safe: a double zero).
+- L64: `theorem q_g2_giant_triangle` -- On the giant triangle `x1 >= 1/2` of the three-share simplex, with the box-spline value `B3(1/2) = x2 x3` given as input, `Q_{g_2} = 16 B3 - 24 x1x2x3` equal...
+- L76: `theorem g2_fourier_numerator` -- The closed-form Fourier coefficient numerator of `g_2` takes the values `12` for even `n` and `-4` for odd `n`.
+- L84: `theorem g2_cubic_form` -- The cubic form of `g_2`: `1 - 2s - 4s2 + 8s3 = (1 - 2s)2(1 + 2s)`, whose third derivative coefficient is `48 = 6 * 8`.
+- L92: `theorem sqrt_two_exponent_gap` -- Ink's scalar steps: `sqrt2 < 17/12`, so `sqrt2 - 3/2 < -1/12`.
+- L99: `theorem tent_scalar_gates` -- Rational and natural scalar gates: `(18/17)^12 < 2` and `3 * 19 * 8192 < 2^19`.
+- L104: `theorem tent_rpow_bound` -- For `p > 1`, the exponent gap turns `p^(sqrt2 - 3/2)` into the bound `p^(-1/12)`.
+- L111: `theorem tent_threshold` -- The threshold: with cap `M >= 1` and `p > (2^20 M)^12`, the lower bound `1 - M 2^19 p^(-1/12)` exceeds `1/2`.
+- L134: `theorem box_spline_B3_giant_triangle` -- The truncated-power value of `B_3(1/2, x)` on the giant triangle, where only the four subsets of `{2, 3}` contribute, equals `x2 x3`. This removes the extern...
+- L141: `theorem q_g2_giant_triangle_derived` -- Combined: with the truncated-power value in place of `B`, the giant-triangle value of `Q_{g_2}` is `8 (2 - 3 x1) x2 x3`, with no external input.
+- L148: `noncomputable def uF` -- Reflection variable `u = 1 - 2s` for a share `s = log d / log n`.
+- L151: `noncomputable def hP` -- The odd companion polynomial `H_j(u) = u - u^j`.
+- L155: `noncomputable def zOne` -- The finite-order observable `Z` on one prime factor (a prime): the Mobius-signed divisor sum over `d = 1, p`.
+- L160: `noncomputable def zTwo` -- `Z` on two prime factors with shares `x1, x2` (divisors `1, p, q, pq`).
+- L166: `noncomputable def zThree` -- `Z` on three prime factors with shares `x1, x2, x3` (the eight squarefree divisors).
+- L176: `theorem z_vanishes_on_primes` -- `Z` vanishes on primes, for every order and every coefficient.
+- L187: `theorem z3_two_primes` -- Degree-3 jewel on two prime factors: `Z^(3) = 4 x1 x2` (with `b3 = 3/4`).
+- L194: `theorem z3_three_primes` -- Degree-3 jewel on three prime factors: `Z^(3) = 18 x1 x2 x3` (with `b3 = 3/4`).
+- L203: `theorem z5_two_primes` -- Degree-5 titan on two prime factors: `Z^(5) = 8 x1 x2 (1 - 2 x1 x2)` (with `b3 = 3/8`, `b5 = 16/25`).
+- L212: `theorem z5_three_primes` -- Degree-5 titan on three prime factors: `Z^(5) = x1 x2 x3 (9 + (256/5)(x12 + x22 + x32))`.
+- L221: `theorem z_values_nonneg` -- Nonnegativity of the four displayed `Z` values on nonnegative shares.
+- L234: `theorem schur_three_shares` -- Schur's inequality on the three-share simplex: `1 - 4 e2 + 9 e3 >= 0`.
+- L253: `theorem z5_budget_and_ball_scalar` -- Scalar gates for the degree-5 observable: the prime budget `4 - 4 (16/25) - 2 (3/8)` is `69/100`, and `2/5 < (16/25)^2` (so `sqrt(2/5) < 16/25`).
+- L260: `theorem schur_mellin_q3_giant` -- Schur-Mellin `Q_3` on the giant region `x1 >= 1/2`: `x2x3(2 - (9/2)x1) <= -(1/4) x2 x3 <= 0`.
+- L267: `theorem schur_mellin_q3_balanced` -- Schur-Mellin `Q_3` on the balanced region (shares summing to one): `2 e2 - 1/2 - (9/2) e3 = -(1/2)(1 - 4 e2 + 9 e3) <= 0`, by Schur's inequality.
+- L278: `theorem q5_case1` -- Case 1 of the `Q_5` proof (`x1` the largest share): `sum xi2 - 1/4 <= x1 - 1/4`.
+- L291: `theorem q5_case2` -- Case 2 (`x1 + x2 <= 1/2`): `sum xi2 - 1/4 <= (2x1 - 1)(4x1 - 1)/4`, nonpositive for `1/4 < x1 < 1/2`.
+- L308: `theorem q5_case3` -- Case 3 (`x1 + x2 > 1/2 >= x1 + x3`): one active pair, and the bound `(x1 - x2)(2x1 - 1)/2 <= 0`.
+- L327: `theorem q5_case4` -- Case 4 (`x1 + x3 > 1/2 >= x1 + x4`, `x2 + x3 <= 1/2`): two active pairs, and the bound `(1 - 2x1)(2x2 + 2x3 - 1)/4 <= 0`.
+- L346: `theorem q5_case5` -- Case 5 (three active pairs): the exact identity `sum xi2 - 1/4 - sum (xi + xj - 1/2)2 = -2 x4 x5` for the pairs among `x1, x2, x3`.
+- L355: `theorem q5_case6` -- Case 6 (pairs `(1,2), (1,3), (1,4)` active, `x1 + x5 <= 1/2`): the exact identity `LHS = -(1/2 - x1) x5 - x5 (1 - 2x1 - 2x5)/2`, hence the bound `-(1/2 - x1)...
+- L377: `theorem q5_case7` -- Case 7 (all four pairs with `x1` active): the exact identity `sum xi2 - 1/4 - sum _{j=2}^5 (x1 + xj - 1/2)2 = -(1/2 - x1)2`.
+- L388: `theorem widder_arm_ratio_gates` -- Exact rational ratio gates for the four Widder exponential-tent arms, and the Selberg-gap bounds `4 / ratio` for arms 3 and 4.
+- L398: `theorem inkjet_multiplier_gates` -- Ink's first-variation multipliers: `2^19 (3 + 12) < 2^23` and `2^19 (1 + 12 + 144) < 2^27`.
+- L404: `theorem inkjet_choice_of_b` -- With the choice `b = 2^(-24) / M`, the first-variation bound `2^23 b` charged at cap `M` equals exactly `1/2`.
+- L411: `theorem bilinear_gap_free_step` -- Bilinear no-jump step: a prefix sum below `alpha` plus a part `x <= beta` that crosses `beta` forces the crossing part itself to lie in `(alpha, beta]`.
+- L416: `theorem bilinear_three_part_impossible` -- Three-part impossibility: if `beta >= 1/3`, three parts all above `beta` cannot sum to one.
+- L422: `theorem bilinear_rational_threshold_gates` -- Rational phase-crossing gates from the certified `log` brackets.
+- L428: `def ewensAlt` -- The alternating Ewens coefficients: `e_0 = 1` and `e_r = -(sum _{j<r} e_j) / r`.
+- L434: `theorem ewensAlt_rec` -- The defining recurrence in plain `Finset.range` form.
+- L439: `theorem ewensAlt_zero_one` -- The first two values: `e_0 = 1` and `e_1 = -1`.
+- L446: `theorem ewensAlt_partial_sum_zero` -- For `r >= 1` the partial sum `e_0 + ... + e_r` vanishes.
+- L458: `theorem ewensAlt_eq_zero_of_ge_two` -- Ewens parity annihilation: `e_r = 0` for every `r >= 2`.
+- L466: `theorem polynomial_certificate_rollups` -- Exact rollups for the three certificates: `B_tot = B_L2 + B_cmp + B_far`, `C_odd = C3 + C5 + (B_tot + S7)/2`, with the stated `M_crit` and prime-floor gates.
+- L489: `noncomputable def p13` -- The degree-13 all-positive Mellin polynomial `P_13^*`.
+- L496: `theorem p13_nonneg_and_boundary` -- `P_13^*` is nonnegative on `[0, 1/2]`, with `P_13^*(0) = 9/10` and a triple zero factor at `1/2`, so `P_13^*(1/2) = 0`.
+- L513: `noncomputable def hFam` -- The three-term triple-zero family `h_p(s) = (1 - 2s)(1 - (2s)^p)^2`.
+- L516: `theorem hFam_factor` -- Triple-zero factorization `h_p = (1 - 2s)^3 (sum _{j<p} (2s)^j)^2`.
+- L526: `theorem hFam_nonneg_and_values` -- `h_p >= 0` on `[0, 1/2]`, `h_p(0) = 1` for `p >= 1`, and `h_p(1/2) = 0`.
+- L539: `theorem schur_mellin_w3_rollup` -- Rollup for the degree-3 Euler-Schur-Mellin certificate.
+- L548: `theorem von_mangoldt_w5_rollup` -- Rollup for the degree-5 von Mangoldt certificate, including the Selberg-gap bound.
+- L557: `theorem inkzero_scalar_gate` -- Ink's scalar gate for the interpolation certificate with `N = 136`.
+- L564: `theorem hybrid_tent_inequality` -- Bonus gate (i): for `0 <= x <= 1/2`, `2x - 4x(1-x) <= 0`.
+- L570: `theorem four_factor_product_floor` -- Bonus gate (ii): for four nonnegative `yi` summing to `1/3`, `prod (1/6 + yi) >= 1/432`.
+## `ConferenceNotes.Conf2Round31.MovingHaar` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/MovingHaar.lean`)
+- L9: `theorem pair_cancel`
+- L11: `theorem jump_and_competitor`
+- L16: `theorem derivative_window`
+- L20: `theorem marked`
+- L23: `theorem aggregate`
+- L27: `theorem measure_constants`
+- L33: `theorem replacement`
+## `ConferenceNotes.Conf2Round31.PeakCopies` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/PeakCopies.lean`)
+- L16: `theorem rank_bound` -- The new peak of row i is bounded by the old peak of row i. An excess would inject the prefix and one more position into the prefix.
+- L43: `theorem sorted_fits` -- When each peak can fill its row, sorting into rows preserves strict capacity.
+- L54: `theorem no_drop` -- On an optimal family of rows the ranked peaks must all be preserved.
+- L60: `theorem copy_embedding` -- Map all but the first row of copies into disjoint positions in the old list.
+- L75: `theorem image_load` -- A sublist of the new copies costs no more mass than its image.
+- L82: `theorem count` -- Discard one row for each of sizes two through six, keeping all singletons.
+## `ConferenceNotes.Conf2Round31.PoolRecovery` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/PoolRecovery.lean`)
+- L16: `theorem row_drop` -- A row with k entries pays for its peak up to the drop to the next peak. For the final partial row take the next peak to be zero.
+- L22: `theorem class_loss` -- Sum the row drops in one class. The terminal value of p is zero.
+- L32: `theorem five_errors` -- The five errors for classes two through six sum to less than one.
+- L39: `theorem gaps` -- The running maximum of the gaps pays every excess over a slot minimum.
+- L53: `theorem count` -- Total fees cancel between the two packings. One terminal slot is omitted.
+## `ConferenceNotes.Conf2Round31.PureRecovery` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/PureRecovery.lean`)
+- L15: `theorem exception` -- The two integer budgets isolate the exceptional pattern. The first is in units of 1/420 and the second in units of 1/60.
+- L31: `theorem space` -- Every five-block mass in the exceptional pattern fits twice beside three copies of its four-block mass.
+- L39: `theorem counts` -- Twenty-four exceptional slots supply six distinct four-blocks at the low end and three distinct five-blocks at the high end.
+- L43: `theorem saving` -- Three five-blocks eliminated pay for both new four-block peaks.
+- L48: `theorem aggregate` -- Sum the retained charges, allowing six excluded source slots.
+## `ConferenceNotes.Conf2Round31.RoughHaar` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/RoughHaar.lean`)
+- L7: `theorem isolated`
+- L12: `theorem jump`
+- L15: `theorem reflected`
+- L19: `theorem terminal_power`
+- L22: `theorem retention`
+- L27: `theorem volume`
+- L32: `theorem repair`
+## `ConferenceNotes.Conf2Round31.ThirdRate` (8 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round31/ThirdRate.lean`)
+- L12: `def need` -- Minimum coefficient for doubling the smaller index at the balanced triple.
+- L15: `theorem balanced` -- Two adjacent trial coefficients straddle the threshold.
+- L22: `theorem twice` -- Algebra behind the doubled-index threshold.
+- L28: `def lower` -- Lower bracket for the natural logarithm of three halves.
+- L32: `theorem start` -- The cap-independent main term and initial error.
+- L38: `theorem rescale` -- The harmonic loss grows by at most the square of the rate ratio.
+- L46: `theorem step` -- Two steps of the index absorb doubling the permitted cap.
+- L53: `theorem limit_gate` -- The two-index obstruction lies strictly between the indicated decimals.
+- L60: `theorem corner` -- The two large shares in the seven-share corner give a positive quadratic term.
+- L63: `theorem interpolation` -- Interpolating a baseline deficit and a positive surplus matches the target.
+## `ConferenceNotes.Conf2Round31.TwoExp` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/TwoExp.lean`)
+- L12: `theorem residual` -- Factoring the normalized cosh minus the normalized sinh on the lower half.
+- L21: `theorem factor_le` -- The coefficient of the residual decays at least as fast as eight times p.
+- L29: `theorem small_coeff` -- After clearing factorials in the small parameter estimate the excess is nonnegative.
+- L33: `theorem variation` -- Variation constants for the even periodic reflection and the integral bound.
+- L38: `theorem guarantee` -- The scalar deviation bound with a combined one-sided error allowance.
+- L43: `theorem converse` -- Conversely a missing prime forces a large deviation of the same composite test.
+- L50: `theorem ratio` -- The residual to target ratio contracts from one integer scale to the next.
+- L55: `theorem start` -- The initial exponents suffice, while a shorter exponent misses this bound.
+## `ConferenceNotes.Conf2Round31.WalshGrid` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/WalshGrid.lean`)
+- L6: `theorem jump_budget`
+- L11: `theorem paid_jump`
+- L18: `theorem log_bounds`
+- L22: `theorem thinning`
+- L27: `theorem frac_moment`
+- L32: `theorem poisson_window`
+- L36: `theorem poisson_survival`
+- L40: `theorem sum_payout`

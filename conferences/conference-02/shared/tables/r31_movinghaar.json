@@ -1,0 +1,58 @@
+{
+  "tier": "Elementary analysis, exact scalar replay",
+  "framework": "Full simplex, three one-sided tests and endpoint-compatible steps",
+  "rationals": {
+    "alpha_times_L": {
+      "num": 1,
+      "den": 1024
+    },
+    "R": {
+      "num": 131072,
+      "den": 1
+    },
+    "jumps": {
+      "num": 4097,
+      "den": 65536
+    },
+    "competitors": {
+      "num": 1,
+      "den": 32
+    },
+    "volume": {
+      "num": 1,
+      "den": 128
+    },
+    "marked_bound": {
+      "num": 1024,
+      "den": 25
+    },
+    "retention": {
+      "num": 26623,
+      "den": 65536
+    },
+    "slope": {
+      "num": 7,
+      "den": 96
+    },
+    "center": {
+      "num": 5,
+      "den": 192
+    },
+    "marked": {
+      "num": 1,
+      "den": 25
+    },
+    "net": {
+      "num": 284549,
+      "den": 12582912
+    },
+    "width": {
+      "num": 21,
+      "den": 500
+    },
+    "cap": {
+      "num": 75557863725914323419135,
+      "den": 1
+    }
+  }
+}

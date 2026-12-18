@@ -1,0 +1,126 @@
+{
+  "certificate_id": "r31_mellin_p13_pos_cert",
+  "scope": "100% zero-float pure-int/Fraction full-continuum (t = inf, ZERO Fourier cosines, ZERO S_{2m}, ZERO Type II, ZERO rough cut) parity-breaking certificate for the C^2 algebraic Mellin polynomial P_13^*(s) = (1/100)(1-2s)^3 sum c_j (2s)^j. Respects Appendix C.1-C.2 O((1/2-s)^3) vanishing; conditional on the single prime-free even-Omega projection inequality E[R_{P_13^*}^{even}] <= E_ref[R_{P_13^*}^{even}] (open at fixed shift +2).",
+  "c_int": [
+    90,
+    170,
+    240,
+    298,
+    376,
+    324,
+    436,
+    551,
+    349,
+    166,
+    1486
+  ],
+  "E_den": 100,
+  "g0": {
+    "num": 9,
+    "den": 10
+  },
+  "E_odd": {
+    "num": 1,
+    "den": 1
+  },
+  "N_tri": 96,
+  "N_c5": 26,
+  "N_L2": 100,
+  "U_cmp": 300,
+  "components_hi_1e8": {
+    "S3_lo": {
+      "num": 16298009,
+      "den": 100000000
+    },
+    "S5_lo": {
+      "num": -1969343,
+      "den": 25000000
+    },
+    "S7_hi": {
+      "num": 789681,
+      "den": 50000000
+    },
+    "C3_hi": {
+      "num": 4096983,
+      "den": 25000000
+    },
+    "C5_hi": {
+      "num": 9865729,
+      "den": 100000000
+    },
+    "B_L2_hi": {
+      "num": 5941473,
+      "den": 20000000
+    },
+    "B_L2_by_k": {
+      "7": {
+        "num": 3594457,
+        "den": 20000000
+      },
+      "9": {
+        "num": 1890489,
+        "den": 20000000
+      },
+      "11": {
+        "num": 60959,
+        "den": 3125000
+      },
+      "13": {
+        "num": 73737,
+        "den": 25000000
+      },
+      "15": {
+        "num": 36999,
+        "den": 100000000
+      }
+    },
+    "B_cmp_hi": {
+      "num": 192601,
+      "den": 100000000
+    },
+    "B_far_hi": {
+      "num": 8179,
+      "den": 50000000
+    },
+    "B_tot_hi": {
+      "num": 7479081,
+      "den": 25000000
+    },
+    "C_odd_hi": {
+      "num": 1312547,
+      "den": 3125000
+    },
+    "M_crit_lo": {
+      "num": 3125000,
+      "den": 1312547
+    },
+    "prime_floor_at_2_lo": {
+      "num": 249953,
+      "den": 1406250
+    }
+  },
+  "free_half_ext_coeffs_a_b_c_d": [
+    {
+      "num": 2527,
+      "den": 400
+    },
+    {
+      "num": -3331,
+      "den": 100
+    },
+    {
+      "num": 2001,
+      "den": 25
+    },
+    {
+      "num": -1908,
+      "den": 25
+    }
+  ],
+  "red_controls": [
+    "bad_E_odd",
+    "bad_positivity",
+    "bad_c5_halve",
+    "overshoot_M"
+  ]
+}

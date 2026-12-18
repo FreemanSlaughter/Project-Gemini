@@ -1,0 +1,50 @@
+{
+  "tier": "Elementary integration and scalar checks",
+  "framework": "Odd sector only, reference even density, step deviations at t",
+  "rationals": {
+    "outside": {
+      "num": 1,
+      "den": 6
+    },
+    "cost": {
+      "num": 13,
+      "den": 1
+    },
+    "log_margin": {
+      "num": 4948737870538999964857826607869218793694179264278904024199295130866270897328261291545261746851130831061201,
+      "den": 90949470177292823791503906250000000000000000000000000000000000000000000000000000000000000000000000
+    },
+    "half_slack": {
+      "num": 13,
+      "den": 5
+    },
+    "high_slack": {
+      "num": 7,
+      "den": 10000000
+    },
+    "rate": {
+      "num": 11,
+      "den": 300
+    },
+    "p9_signed": {
+      "num": 2,
+      "den": 25
+    },
+    "length_slack_16": {
+      "num": 1,
+      "den": 80
+    },
+    "length_slack_10000000": {
+      "num": 3,
+      "den": 5000000
+    },
+    "budget": {
+      "num": 104,
+      "den": 1
+    },
+    "height": {
+      "num": 1,
+      "den": 1
+    }
+  }
+}

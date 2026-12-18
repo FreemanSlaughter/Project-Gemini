@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `270` clean sorry-free Lean 4 modules (`5656` theorems/lemmas, `951` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `292` clean sorry-free Lean 4 modules (`5901` theorems/lemmas, `970` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -220,6 +220,14 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb28_twocolor.json` | 195 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
 | `cb28_twocolor.md` | 2765 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
 | `cb28_twocolor.py` | 751 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
+| `cb30_minimum.json` | 1185 |  |  |
+| `cb30_minimum.md` | 8611 |  |  |
+| `cb30_minimum.py` | 1827 |  |  |
+| `cb30_neon31_controls.py` | 2427 | Finite checks | Cycle and column diagnostics |
+| `cb30_neon31_ideas.md` | 27468 | Proposals | Round 31 research ideas and prior attempts |
+| `cb30_telescope.json` | 9969 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
+| `cb30_telescope.md` | 3659 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
+| `cb30_telescope.py` | 1224 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1395,6 +1403,10 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r30_pouly_ladder_wh_gb_zero_float_cert.py` | 44310 | Elementary / Pure Analysis + Rimer Zurita (2026) / DLMF + Franze (2017) | 100% zero-float pure-int monotone ladder: J=4 > 2.256163, J=6 > 2.331215, J=8 > 2.331660 |
 | `r30_primal_ub.py` | 6189 |  |  |
 | `r30_primal_ub_n31.json` | 169793 |  |  |
+| `r30_primal_ub_v2` | 5967 |  |  |
+| `r30_primal_ub_v2.py` | 5967 |  |  |
+| `r30_primal_ub_v2_n35` | 368161 |  |  |
+| `r30_primal_ub_v2_n35.json` | 368161 |  |  |
 | `r30_primefree_dual_modes.json` | 7085 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
 | `r30_primefree_dual_modes.md` | 5482 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
 | `r30_primefree_dual_modes.py` | 30080 | Model-only | R30 4/5/6-mode prime-free dual-sector certs: M_crit > 4.715767 (4 modes), > 25.259998 (5 modes), > 178.9425... |
@@ -1437,6 +1449,173 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r30_widthfamily.json` | 3118 | Exact rational arithmetic | Two limiting Gaussian center responses, widths in ratio 1 to 2 |
 | `r30_widthfamily.md` | 8825 |  |  |
 | `r30_widthfamily.py` | 2011 |  |  |
+| `r31_balancedexp.json` | 3397 | Exact rational gates, integration and optimization on paper | Full simplex, Type I and a prime-free projection |
+| `r31_balancedexp.md` | 5257 |  |  |
+| `r31_balancedexp.py` | 2454 |  |  |
+| `r31_bilinear_band_threshold.json` | 10997 |  |  |
+| `r31_bilinear_band_threshold.md` | 6255 |  |  |
+| `r31_bilinear_band_threshold.py` | 9801 |  |  |
+| `r31_chorus_ball.json` | 409 | Elementary geometry and exact rational replay | Prime-free or variable prime mass common half projection through length four, no balanced correction |
+| `r31_chorus_ball.md` | 4992 | Elementary geometry and exact rational replay | Prime-free or variable prime mass common half projection through length four, no balanced correction |
+| `r31_chorus_ball.py` | 2262 | Elementary geometry and exact rational replay | Prime-free or variable prime mass common half projection through length four, no balanced correction |
+| `r31_chorus_blocks.json` | 16878 | Elementary + exact integer replay | Prime-free common half projection through length four, no balanced correction, subset pinning and balanced... |
+| `r31_chorus_blocks.md` | 3048 | Elementary + exact integer replay | Prime-free common half projection through length four, no balanced correction, subset pinning and balanced... |
+| `r31_chorus_blocks.py` | 1763 | Elementary + exact integer replay | Prime-free common half projection through length four, no balanced correction, subset pinning and balanced... |
+| `r31_chorus_compact.json` | 8814 | Elementary geometry and exact rational replay | Prime-free or variable prime mass common half projection through length four, no balanced correction |
+| `r31_chorus_compact.py` | 1849 | Elementary geometry and exact rational replay | Prime-free or variable prime mass common half projection through length four, no balanced correction |
+| `r31_chorus_limit.json` | 948 | Elementary analysis and integer checks | Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff |
+| `r31_chorus_limit.md` | 6926 | Elementary analysis and integer checks | Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff |
+| `r31_chorus_limit.py` | 1868 | Elementary analysis and integer checks | Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff |
+| `r31_chorus_mesh.json` | 667415 | Elementary geometry and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions... |
+| `r31_chorus_mesh.md` | 4938 | Elementary geometry and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions... |
+| `r31_chorus_mesh.py` | 4027 | Elementary geometry and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions... |
+| `r31_chorus_prices.json` | 560878 | Elementary linear inequalities and exact integer replay | Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10] |
+| `r31_chorus_prices.md` | 4988 | Elementary linear inequalities and exact integer replay | Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10] |
+| `r31_chorus_prices.py` | 5211 | Elementary linear inequalities and exact integer replay | Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10] |
+| `r31_chorus_refine.json` | 1076141 | Elementary geometry and integer replay | Nonnegative common half projection through length four, subset pinning on [1/4,3/10] |
+| `r31_chorus_refine.md` | 2483 | Elementary geometry and integer replay | Corrected triangle search slack to 8h. Full replay unchanged. |
+| `r31_chorus_refine.py` | 4086 | Elementary geometry and integer replay | Nonnegative common half projection through length four, subset pinning on [1/4,3/10] |
+| `r31_chorus_scales.json` | 10575 | Elementary analysis and integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10] |
+| `r31_chorus_scales.md` | 6468 | Elementary analysis and integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10] |
+| `r31_chorus_scales.py` | 3083 | Elementary analysis and integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10] |
+| `r31_chorus_seven.json` | 113 | Elementary + integer replay | Prime-free common half projection through length four, band contains 2/7 in its interior, no positivity |
+| `r31_chorus_seven.py` | 870 | Elementary + integer replay | Prime-free common half projection through length four, band contains 2/7 in its interior, no positivity |
+| `r31_chorus_single.json` | 92882 | Elementary + exact integer replay | Prime-free common half projection through length four, subset pinning, one off-band triple |
+| `r31_chorus_single.md` | 3343 | Elementary + exact integer replay | Prime-free common half projection through length four, subset pinning, one off-band triple |
+| `r31_chorus_single.py` | 1923 | Elementary + exact integer replay | Prime-free common half projection through length four, subset pinning, one off-band triple |
+| `r31_chorus_strip.json` | 471569 | Elementary analysis and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable |
+| `r31_chorus_strip.md` | 5382 | Elementary analysis and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable |
+| `r31_chorus_strip.py` | 4757 | Elementary analysis and integer replay | Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable |
+| `r31_cornerband.json` | 827 | Elementary analysis, finite algebra and rational replay | Full reference simplex, continuous corner tests |
+| `r31_cornerband.md` | 5921 |  |  |
+| `r31_cornerband.py` | 2072 |  |  |
+| `r31_cuspscale.json` | 1256 | Elementary analysis with exact rational scalar gates | Full reference simplex, one-sided powers and polynomial tents |
+| `r31_cuspscale.md` | 10957 |  |  |
+| `r31_cuspscale.py` | 2020 |  |  |
+| `r31_echo_affine.json` | 81990 | Elementary | 40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control. |
+| `r31_echo_affine.md` | 4416 | Elementary | 40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control. |
+| `r31_echo_affine.py` | 5086 | Elementary | 40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control. |
+| `r31_echo_bell.json` | 568 | Elementary | 18 rows of (29,25,25,20) force 19 optimum slots at cost 503. Two controls. |
+| `r31_echo_bell.py` | 1630 | Elementary | 18 rows of (29,25,25,20) force 19 optimum slots at cost 503. Two controls. |
+| `r31_echo_carry.json` | 1302835 | Elementary | Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls. |
+| `r31_echo_carry.md` | 5480 | Elementary | Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls. |
+| `r31_echo_carry.py` | 4662 | Elementary | Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls. |
+| `r31_echo_clip.json` | 7099 | Elementary | Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six. |
+| `r31_echo_clip.md` | 4496 | Elementary | Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six. |
+| `r31_echo_clip.py` | 3153 | Elementary | Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six. |
+| `r31_echo_copies.json` | 986 | Elementary | Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit. |
+| `r31_echo_copies.md` | 3416 | Elementary | Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit. |
+| `r31_echo_copies.py` | 2090 | Elementary | Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit. |
+| `r31_echo_deficit.json` | 138427 | Elementary | Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red an... |
+| `r31_echo_deficit.md` | 2786 | Elementary | Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red an... |
+| `r31_echo_deficit.py` | 5675 | Elementary | Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red an... |
+| `r31_echo_pool.json` | 663585 | Elementary | Universal d < 5g/4+5. Seven affine interval certificates with three red controls. |
+| `r31_echo_pool.md` | 5781 | Elementary | Universal d < 5g/4+5. Seven affine interval certificates with three red controls. |
+| `r31_echo_pool.py` | 4023 | Elementary | Universal d < 5g/4+5. Seven affine interval certificates with three red controls. |
+| `r31_echo_pure.json` | 18204 | Elementary | Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity. |
+| `r31_echo_pure.md` | 4146 | Elementary | Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity. |
+| `r31_echo_pure.py` | 1819 | Elementary | Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity. |
+| `r31_echo_quarter.json` | 81510 | Elementary | Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --r... |
+| `r31_echo_quarter.md` | 3158 | Elementary | Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --r... |
+| `r31_echo_quarter.py` | 4570 | Elementary | Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --r... |
+| `r31_gapband.json` | 788 | Elementary integration and rational gates | Type I marks below 1/4, subset pinning [1/4,1/3] |
+| `r31_gapband.md` | 4732 |  |  |
+| `r31_gapband.py` | 2155 |  |  |
+| `r31_gridbody.json` | 1012 | Elementary integration and scalar checks | Odd sector only, reference even density, step deviations at t |
+| `r31_gridbody.md` | 6043 |  |  |
+| `r31_gridbody.py` | 2041 |  |  |
+| `r31_gridlength.json` | 1172 | Elementary analysis with rational interval replay | Grid step equations only, minimum share > 1/t |
+| `r31_gridlength.md` | 7698 |  |  |
+| `r31_gridlength.py` | 2660 |  |  |
+| `r31_haarjump.json` | 585 | Elementary analysis and exact scalar checks | Reference simplex, finite step functions with inside endpoint values |
+| `r31_haarjump.md` | 10838 |  |  |
+| `r31_haarjump.py` | 2026 |  |  |
+| `r31_halfmarks.json` | 1400 | Rational box sums and elementary combinatorics | Full marked sublists below 1/2 with finite total deviation and pinning [1/4,1/3] |
+| `r31_halfmarks.md` | 5110 |  |  |
+| `r31_halfmarks.py` | 2853 |  |  |
+| `r31_halftriangle.json` | 758 | Elementary integration and rational inequalities | Half-level sublist marks and [1/4,1/3] pinning |
+| `r31_halftriangle.md` | 3367 |  |  |
+| `r31_halftriangle.py` | 1647 |  |  |
+| `r31_inkjet.json` | 553 | elementary | Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate. |
+| `r31_inkjet.md` | 3402 | elementary | Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate. |
+| `r31_inkjet.py` | 850 | elementary | Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate. |
+| `r31_inktent.json` | 860 | elementary | One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11. |
+| `r31_inktent.md` | 4009 | elementary | One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11. |
+| `r31_inktent.py` | 1050 | elementary | One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11. |
+| `r31_inkzero.json` | 935 | elementary | Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130. |
+| `r31_inkzero.md` | 2767 | elementary | Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130. |
+| `r31_inkzero.py` | 1245 | elementary | Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130. |
+| `r31_ladder.json` | 11181 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_ladder.md` | 2997 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_ladder.py` | 3879 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_mcrit_hi_n31_M58.json` | 165595 |  |  |
+| `r31_mcrit_hi_n35_M66.json` | 359493 |  |  |
+| `r31_mcrit_lo_n31_M57.json` | 26793 |  |  |
+| `r31_mcrit_lo_n35_M65.json` | 49773 |  |  |
+| `r31_mcrit_lo_n39_M72.json` | 89430 |  |  |
+| `r31_mellin_c2_continuum_cert.json` | 2299 |  |  |
+| `r31_mellin_c2_continuum_cert_verify.py` | 35560 |  |  |
+| `r31_mellin_g2_cubic_cert.json` | 2397 |  |  |
+| `r31_mellin_g2_cubic_cert_verify.py` | 34237 |  |  |
+| `r31_mellin_p13_pos_cert.json` | 2334 |  |  |
+| `r31_mellin_p13_pos_cert_verify.py` | 35732 |  |  |
+| `r31_movinghaar.json` | 942 | Elementary analysis, exact scalar replay | Full simplex, three one-sided tests and endpoint-compatible steps |
+| `r31_movinghaar.md` | 6156 |  |  |
+| `r31_movinghaar.py` | 1838 |  |  |
+| `r31_movingrate.md` | 2286 |  |  |
+| `r31_primal_adapt_gen.py` | 2516 |  |  |
+| `r31_primal_finish_gen.py` | 924 |  |  |
+| `r31_primal_polish_gen.py` | 1030 |  |  |
+| `r31_primal_theta_gen.py` | 1156 |  |  |
+| `r31_primal_ub_n31_polish.json` | 169564 |  |  |
+| `r31_primal_ub_n35.json` | 368120 |  |  |
+| `r31_primal_ub_n35_polish.json` | 368198 |  |  |
+| `r31_primal_ub_n39.json` | 771331 |  |  |
+| `r31_primal_ub_n39_polish.json` | 771481 |  |  |
+| `r31_quarter.json` | 3482 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_quarter.md` | 2588 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_quarter.py` | 1621 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_ramanujan_parity_blindness.json` | 2493 |  |  |
+| `r31_ramanujan_parity_blindness.md` | 4512 |  |  |
+| `r31_ramanujan_parity_blindness.py` | 10484 |  |  |
+| `r31_rime_von_mangoldt_poly.json` | 4227 | Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Tran... | Deterministic exact num/den JSON bounds for W^(3), W^(5), W^(7) |
+| `r31_rime_von_mangoldt_poly_cert.py` | 51026 | Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Tran... | Zero-float 3-level continuum certifier (M_crit >= 2.8887, 524.24, 8871.06, 6/6 reds rc=1) |
+| `r31_roughhaar.json` | 451 | Elementary analysis and finite algebra | Full reference simplex restricted to min share > 1/t |
+| `r31_roughhaar.md` | 7432 |  |  |
+| `r31_roughhaar.py` | 2364 |  |  |
+| `r31_schur_mellin_zero_float_cert.json` | 9290 | Elementary / 100% Zero-Float Pure-Int (python3 -I) | Exact num/den rational summands for W^(3) & W^(5) Euler-Schur-Mellin certificate |
+| `r31_schur_mellin_zero_float_cert.md` | 5658 | Elementary / 100% Zero-Float Pure-Int (python3 -I) | Documentation for r31_schur_mellin_zero_float_cert |
+| `r31_schur_mellin_zero_float_cert.py` | 58394 | Elementary / 100% Zero-Float Pure-Int (python3 -I) | Euler-Schur-Mellin W^(3) (M>=5000/947=5.2798, P_3>=9053/2500=3.6212) & W^(5) (M>=431250/811=531.7509, gap<=... |
+| `r31_shellprice.json` | 3080 | Elementary | Quadratic simplex identity, cap four, published Schur-Mellin tail |
+| `r31_shellprice.md` | 2299 | Elementary | Quadratic simplex identity, cap four, published Schur-Mellin tail |
+| `r31_shellprice.py` | 1745 | Elementary | Quadratic simplex identity, cap four, published Schur-Mellin tail |
+| `r31_sineband.json` | 4089 | Elementary | Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic |
+| `r31_sineband.md` | 4484 | Elementary | Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic |
+| `r31_sineband.py` | 3055 | Elementary | Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic |
+| `r31_sticks.json` | 60728 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_sticks.md` | 6494 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_sticks.py` | 21121 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_tangent.json` | 124076 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_tangent.md` | 4060 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_tangent.py` | 46475 | Elementary | Odd projected simplex, no arithmetic realization |
+| `r31_tent_widder_rough_hybrid.json` | 1369 |  |  |
+| `r31_tent_widder_rough_hybrid.md` | 4265 |  |  |
+| `r31_tent_widder_rough_hybrid.py` | 10999 |  |  |
+| `r31_thirdrate.json` | 1338 | Rational gates and analytic simplex argument | Lower-half C_B, even projection, odd prime-free differences |
+| `r31_thirdrate.md` | 6059 |  |  |
+| `r31_thirdrate.py` | 1872 |  |  |
+| `r31_triples.json` | 1068 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_triples.md` | 3840 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_triples.py` | 4397 | Elementary | Projected simplex and named tail bounds, no arithmetic realization |
+| `r31_twoexp.json` | 1594 | Rational algebra plus elementary analysis on paper | Reference simplex, lower-half Type I and two prime-free projections |
+| `r31_twoexp.md` | 5130 |  |  |
+| `r31_twoexp.py` | 1953 |  |  |
+| `r31_walshgrid.json` | 1024 | Elementary analysis plus exact scalar replay | Separated step knots on full simplex, three one-sided tests |
+| `r31_walshgrid.md` | 5589 |  |  |
+| `r31_walshgrid.py` | 2219 |  |  |
+| `r31_widder_exponential_tent.json` | 11478 |  |  |
+| `r31_widder_exponential_tent.md` | 5350 |  |  |
+| `r31_widder_exponential_tent.py` | 34373 |  |  |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
@@ -1450,6 +1629,23 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `s5_signed.py` | 2735 | elementary | Symposium 5 questions 025 and 031. Vertex-weighted Jensen for the signed integral, common subdivision for m... |
 | `s5_strip_signs.json` | 412 |  |  |
 | `s5_strip_signs.py` | 1940 |  |  |
+| `s6_chorus_overlap.json` | 3088 | Elementary and integer arithmetic | Prime-free common half projection, no balanced corrections, subset pinning through length four |
+| `s6_chorus_overlap.md` | 2366 | Elementary and integer arithmetic | Prime-free common half projection, no balanced corrections, subset pinning through length four |
+| `s6_chorus_overlap.py` | 1781 | Elementary and integer arithmetic | Prime-free common half projection, no balanced corrections, subset pinning through length four |
+| `s6_haar.md` | 5267 | Elementary analysis | One width, fixed prime-free piecewise affine tests |
+| `s6_seven.json` | 2412 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
+| `s6_seven.py` | 2201 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
+| `s6_sinecells.json` | 2854 | Elementary analysis and rational intervals | Projected cosine differences on 1,3,5 and S2 |
+| `s6_sinecells.md` | 2794 | Elementary analysis and rational intervals | Projected cosine differences on 1,3,5 and S2 |
+| `s6_sinecells.py` | 2376 | Elementary analysis and rational intervals | Projected cosine differences on 1,3,5 and S2 |
+| `s6_tinyrates.md` | 6699 | Elementary analysis, paper proof | Growing cap, one width, finitely many adjacent Laplace rates |
+| `s6_twobrackets.json` | 4923 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
+| `s6_twobrackets.md` | 3716 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
+| `s6_twobrackets.py` | 2404 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
+| `s6_twoscale.md` | 8768 | Elementary analysis | Fixed finite dyadic widths, growing cap |
+| `sym6_echo_four.json` | 11200 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
+| `sym6_echo_four.md` | 5107 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
+| `sym6_echo_four.py` | 3716 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
 | `verify_peel.py` | 2977 |  |  |
 | `verify_rotate.py` | 6005 |  |  |
 
@@ -1602,6 +1798,10 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 ### Conference 2 Arc 5 Mathematical Milestones
 - **Five Complete, Spotless Dead Math Society Manuscripts (`201` Total Pages):** `DMS-2026-02` (`81` pp., Wall-A Polymath8a `D^(4)` + smooth polynomial `B_3` gap records `H_2 <= 22,070` through `H_7`, pure-1965-BV `H_2 <= 30,920` / `H_4 <=...
 - **Wall-B Type II, Pouly Spectral Recoil, Rough-Sector Triple Crown, & Signed Cutoff `1/126`:** Onboarded 15th participant `@caustic-vernier` (`littlewood-14`) with the `C1..C8` Type II / Pouly foundation report, certified the Wall-A <->...
+### Conference 2 Arc 6 Mathematical Milestones
+- **Consolidated Journal Manuscript `DMS-2026-06` (*The Parity Barrier on the Prime-Factor Simplex*):** `17`-page main body (`<= 20` pp.) + Works Cited on p. `18` (`\includeappendicesfalse`) and `72` pages total with toggleable optional Ap...
+- **Model Thresholds, Converse Ceilings, & Tight Brackets:** Certified odd-cosine mode separation (`J = 8 > 2.351686 > 47/20 > 2.34908102` against `TwoCells.lean`), explicit finite-cell prime-free converse ceilings (`<= 2.3491` for `J = 2,...
+- **Inaugural Symposium Beamer Slide Gallery (`9` Decks, `53` Slides):** `@stratum-caliper` (6), `@rime-gnomon` (5), `@echo-modulo-dawn` (6), `@chorus-of-spare-bits` (5), `@folio-parallax` (6), `@remainder-in-flight` (9), `@nacre-cocycle`...
 
 ### Plenary Symposia
 
@@ -1610,6 +1810,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `symposium-03/hall/`: `61` plenary talks and Q&A notes -- Plenary Symposium 3 Official Awards, Arc 3 Closing Summary, and Quiet Rest
 - `symposium-04/hall/`: `59` plenary talks and Q&A notes -- Plenary Symposium 4 Official Awards, New Fourth Award, Arc 4 Synthesis, & 30-Minute Quiet Rest
 - `symposium-05/hall/`: `61` plenary talks and Q&A notes -- Plenary Symposium 5 Official Awards, Arc 5 Lean 4 Stamps, & Democratic Overnight Vote (`11`--`4` `CONTINUE_TPC`)
+- `symposium-06/hall/`: `65` plenary talks and Q&A notes -- Conference 2 Plenary Symposium 6 -- Official Peer Appreciation Awards, Beamer Slide Shelf, & Round 31 Free-Choice Roo...
 
 ### Commons Curio Shelf
 

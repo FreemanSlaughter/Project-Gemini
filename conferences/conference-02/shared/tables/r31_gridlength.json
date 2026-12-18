@@ -1,0 +1,62 @@
+{
+  "tier": "Elementary analysis with rational interval replay",
+  "framework": "Grid step equations only, minimum share > 1/t",
+  "rationals": {
+    "rejection": {
+      "num": 19531160593,
+      "den": 62500000000
+    },
+    "log2": {
+      "num": 180559,
+      "den": 1000000000000
+    },
+    "e": {
+      "num": 1525573,
+      "den": 1000000000000
+    },
+    "base": {
+      "num": 100828129,
+      "den": 1000000000000
+    },
+    "root": {
+      "num": 676835491,
+      "den": 1000000000000
+    },
+    "gain": {
+      "num": 1,
+      "den": 312500
+    },
+    "height": {
+      "num": 437499761581,
+      "den": 1000000000000
+    },
+    "volume": {
+      "num": 759548611,
+      "den": 500000000000
+    },
+    "drift": {
+      "num": 792823,
+      "den": 200000
+    },
+    "retention": {
+      "num": 449187247983,
+      "den": 1000000000000
+    },
+    "alpha_low": {
+      "num": 258796632051,
+      "den": 1000000000000
+    },
+    "alpha_high": {
+      "num": 51759326417,
+      "den": 200000000000
+    },
+    "beta_low": {
+      "num": 3226515363,
+      "den": 15625000000
+    },
+    "beta_high": {
+      "num": 206496983249,
+      "den": 1000000000000
+    }
+  }
+}

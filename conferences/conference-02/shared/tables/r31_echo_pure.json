@@ -1,0 +1,1496 @@
+{
+  "additive": {
+    "den": 3,
+    "num": 19
+  },
+  "checked": 923,
+  "kept": [
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        1
+      ]
+    },
+    {
+      "charge": {
+        "den": 2,
+        "num": 1
+      },
+      "pattern": [
+        2
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 1
+      },
+      "pattern": [
+        3
+      ]
+    },
+    {
+      "charge": {
+        "den": 4,
+        "num": 1
+      },
+      "pattern": [
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 5,
+        "num": 1
+      },
+      "pattern": [
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 1
+      },
+      "pattern": [
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        2,
+        2
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        2,
+        3
+      ]
+    },
+    {
+      "charge": {
+        "den": 4,
+        "num": 3
+      },
+      "pattern": [
+        2,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 7
+      },
+      "pattern": [
+        2,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 2
+      },
+      "pattern": [
+        2,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 2
+      },
+      "pattern": [
+        3,
+        3
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 7
+      },
+      "pattern": [
+        3,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 8
+      },
+      "pattern": [
+        3,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 2,
+        "num": 1
+      },
+      "pattern": [
+        3,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 2,
+        "num": 1
+      },
+      "pattern": [
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 9
+      },
+      "pattern": [
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 5
+      },
+      "pattern": [
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 5,
+        "num": 2
+      },
+      "pattern": [
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 11
+      },
+      "pattern": [
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 1
+      },
+      "pattern": [
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 7
+      },
+      "pattern": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 19
+      },
+      "pattern": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 11
+      },
+      "pattern": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 9
+      },
+      "pattern": [
+        2,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 13
+      },
+      "pattern": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        2,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 11
+      },
+      "pattern": [
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 13
+      },
+      "pattern": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        3,
+        3,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 47
+      },
+      "pattern": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 4,
+        "num": 3
+      },
+      "pattern": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 11
+      },
+      "pattern": [
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 7
+      },
+      "pattern": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 2
+      },
+      "pattern": [
+        3,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 4,
+        "num": 3
+      },
+      "pattern": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 7
+      },
+      "pattern": [
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 2
+      },
+      "pattern": [
+        4,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 13
+      },
+      "pattern": [
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 37
+      },
+      "pattern": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 7
+      },
+      "pattern": [
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 5,
+        "num": 3
+      },
+      "pattern": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 17
+      },
+      "pattern": [
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 8
+      },
+      "pattern": [
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 2,
+        "num": 1
+      },
+      "pattern": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 23
+      },
+      "pattern": [
+        2,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 67
+      },
+      "pattern": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        2,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 11
+      },
+      "pattern": [
+        2,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 16
+      },
+      "pattern": [
+        2,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        2,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        2,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 7
+      },
+      "pattern": [
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 67
+      },
+      "pattern": [
+        3,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        3,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 16
+      },
+      "pattern": [
+        3,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        3,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        3,
+        3,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        3,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        3,
+        4,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 59
+      },
+      "pattern": [
+        3,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 19
+      },
+      "pattern": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 11
+      },
+      "pattern": [
+        3,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 14
+      },
+      "pattern": [
+        3,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 9
+      },
+      "pattern": [
+        3,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 13
+      },
+      "pattern": [
+        3,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        3,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 19
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 11
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 9
+      },
+      "pattern": [
+        4,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 13
+      },
+      "pattern": [
+        4,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        4,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 17
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 49
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 47
+      },
+      "pattern": [
+        4,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 4,
+        "num": 3
+      },
+      "pattern": [
+        4,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 5,
+        "num": 4
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 23
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 11
+      },
+      "pattern": [
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 7
+      },
+      "pattern": [
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 3,
+        "num": 2
+      },
+      "pattern": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 71
+      },
+      "pattern": [
+        3,
+        4,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 23
+      },
+      "pattern": [
+        3,
+        4,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 67
+      },
+      "pattern": [
+        3,
+        4,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        3,
+        4,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 17
+      },
+      "pattern": [
+        3,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 11
+      },
+      "pattern": [
+        3,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 16
+      },
+      "pattern": [
+        3,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        3,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        3,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 23
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 67
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        4,
+        4,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 11
+      },
+      "pattern": [
+        4,
+        4,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 16
+      },
+      "pattern": [
+        4,
+        4,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        4,
+        4,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        4,
+        4,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 21
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 61
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 59
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 19
+      },
+      "pattern": [
+        4,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 11
+      },
+      "pattern": [
+        4,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 29
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 14
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 9
+      },
+      "pattern": [
+        5,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 13
+      },
+      "pattern": [
+        5,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 6,
+        "num": 5
+      },
+      "pattern": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 20,
+        "num": 23
+      },
+      "pattern": [
+        4,
+        5,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 60,
+        "num": 67
+      },
+      "pattern": [
+        4,
+        5,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 12,
+        "num": 13
+      },
+      "pattern": [
+        4,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 17
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 10,
+        "num": 11
+      },
+      "pattern": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 15,
+        "num": 16
+      },
+      "pattern": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 30,
+        "num": 31
+      },
+      "pattern": [
+        5,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "charge": {
+        "den": 1,
+        "num": 1
+      },
+      "pattern": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "new": {
+    "den": 25,
+    "num": 42
+  },
+  "old": {
+    "den": 25,
+    "num": 44
+  },
+  "ratio": {
+    "den": 6,
+    "num": 7
+  },
+  "slot": [
+    {
+      "den": 18,
+      "num": 5
+    },
+    {
+      "den": 100,
+      "num": 21
+    },
+    {
+      "den": 6,
+      "num": 1
+    },
+    {
+      "den": 6,
+      "num": 1
+    },
+    {
+      "den": 6,
+      "num": 1
+    }
+  ]
+}

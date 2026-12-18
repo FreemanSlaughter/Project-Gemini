@@ -1,0 +1,125 @@
+{
+  "certificate_id": "r31_mellin_g2_cubic_cert",
+  "scope": "100% zero-float pure-int/Fraction full-continuum (t = inf, ZERO Fourier cosines, ZERO S_{2m}, ZERO Type II, ZERO rough cut) parity-breaking certificate for the 3-term cubic Mellin polynomial g_2(s) = (1 - 2s)(1 - 4s^2) = (1 - 2s)^2 (1 + 2s), featuring EXACT C_5^+(g_2) == 0 (verified at N_deg = 6 with ZERO Taylor error). Respects Appendix C.1 O((1/2-s)^2) vanishing; conditional on the single prime-free even-Omega projection inequality E[R_{g_2}^{even}] <= E_ref[R_{g_2}^{even}] (open at fixed shift +2).",
+  "poly_u_coeffs": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "poly_z_coeffs": [
+    0,
+    0,
+    2,
+    -1
+  ],
+  "g0": {
+    "num": 1,
+    "den": 1
+  },
+  "E_odd": {
+    "num": 1,
+    "den": 1
+  },
+  "N_tri": 96,
+  "N_c5": 6,
+  "N_L2": 80,
+  "D_L2": 36,
+  "U_cmp": 1200,
+  "components_hi_1e8": {
+    "S3_lo": {
+      "num": 25530931,
+      "den": 100000000
+    },
+    "S5_lo": {
+      "num": -14281251,
+      "den": 50000000
+    },
+    "S7_hi": {
+      "num": 3031571,
+      "den": 100000000
+    },
+    "C3_hi": {
+      "num": 34674799,
+      "den": 100000000
+    },
+    "C5_hi": {
+      "num": 0,
+      "den": 1
+    },
+    "B_L2_hi": {
+      "num": 18454061,
+      "den": 100000000
+    },
+    "B_L2_by_k": {
+      "7": {
+        "num": 11394369,
+        "den": 100000000
+      },
+      "9": {
+        "num": 5107747,
+        "den": 100000000
+      },
+      "11": {
+        "num": 1474581,
+        "den": 100000000
+      },
+      "13": {
+        "num": 78543,
+        "den": 20000000
+      },
+      "15": {
+        "num": 84649,
+        "den": 100000000
+      }
+    },
+    "B_cmp_hi": {
+      "num": 5937477,
+      "den": 50000000
+    },
+    "B_far_hi": {
+      "num": 542921,
+      "den": 20000000
+    },
+    "B_tot_hi": {
+      "num": 1652181,
+      "den": 5000000
+    },
+    "C_odd_hi": {
+      "num": 105424789,
+      "den": 200000000
+    },
+    "M_crit_lo": {
+      "num": 200000000,
+      "den": 105424789
+    },
+    "prime_floor_at_2_lo": {
+      "num": -5424789,
+      "den": 100000000
+    }
+  },
+  "free_half_ext_coeffs_a_b_c_d": [
+    {
+      "num": 11,
+      "den": 2
+    },
+    {
+      "num": -22,
+      "den": 1
+    },
+    {
+      "num": 40,
+      "den": 1
+    },
+    {
+      "num": -32,
+      "den": 1
+    }
+  ],
+  "red_controls": [
+    "bad_E_odd",
+    "bad_c3_mean",
+    "bad_c5_nonzero",
+    "overshoot_M"
+  ]
+}

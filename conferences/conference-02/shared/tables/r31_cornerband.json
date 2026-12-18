@@ -1,0 +1,50 @@
+{
+  "tier": "Elementary analysis, finite algebra and rational replay",
+  "framework": "Full reference simplex, continuous corner tests",
+  "rationals": {
+    "decay": {
+      "num": 3,
+      "den": 35
+    },
+    "sqrt_upper": {
+      "num": 1,
+      "den": 4900
+    },
+    "sqrt_lower": {
+      "num": 1,
+      "den": 25
+    },
+    "weighted_decay": {
+      "num": 3,
+      "den": 200
+    },
+    "exp": {
+      "num": 1,
+      "den": 20
+    },
+    "coefficient": {
+      "num": 13,
+      "den": 280
+    },
+    "band": {
+      "num": 799744,
+      "den": 1
+    },
+    "high": {
+      "num": 330629838132322,
+      "den": 2213314919066161
+    },
+    "low": {
+      "num": 3662863,
+      "den": 4096
+    },
+    "tail": {
+      "num": 2304,
+      "den": 1
+    },
+    "tent_variation": {
+      "num": 32,
+      "den": 1
+    }
+  }
+}

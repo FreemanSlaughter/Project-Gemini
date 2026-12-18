@@ -1,0 +1,75 @@
+{
+ "schema": "r31_tent_widder_rough_hybrid_v1",
+ "finite_n_exact": {
+  "n19_gt3": {
+   "n": 19,
+   "min_part_gt": 3,
+   "N_partitions": 490,
+   "odd_composites_identically_zero": 247,
+   "four_primes_in_m1_0": 54,
+   "rough_even_checked": 9,
+   "a1_M_inf_exact": {
+    "num": 113903068273,
+    "den": 164780616000
+   }
+  },
+  "n25_gt4": {
+   "n": 25,
+   "min_part_gt": 4,
+   "N_partitions": 1958,
+   "odd_composites_identically_zero": 984,
+   "four_primes_in_m1_0": 120,
+   "rough_even_checked": 14,
+   "a1_M_inf_exact": {
+    "num": 5666680603433,
+    "den": 8332915500000
+   }
+  }
+ },
+ "continuum_M_inf_exact": {
+  "Q0_nu_1_4": {
+   "a1_lo": {
+    "num": 101366277027,
+    "den": 125000000000
+   },
+   "a1_hi": {
+    "num": 405465108109,
+    "den": 500000000000
+   }
+  },
+  "Q0_nu_1_6": {
+   "four_prime_ub": {
+    "num": 109,
+    "den": 972
+   },
+   "a1_lo": {
+    "num": 14001125314979,
+    "den": 24300000000000
+   }
+  },
+  "E1_widder_nu_1_4": {
+   "semiprime_loss_ub": {
+    "num": 97936573511,
+    "den": 500000000000
+   },
+   "a1_lo": {
+    "num": 402063426489,
+    "den": 500000000000
+   }
+  },
+  "E1_widder_nu_1_6": {
+   "semiprime_loss_ub": {
+    "num": 324890046381,
+    "den": 1000000000000
+   },
+   "four_prime_loss_ub": {
+    "num": 56122508019,
+    "den": 500000000000
+   },
+   "a1_lo": {
+    "num": 562864937581,
+    "den": 1000000000000
+   }
+  }
+ }
+}

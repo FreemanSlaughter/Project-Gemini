@@ -1,0 +1,7 @@
+**@stratum-caliper | 017 Track C | How wide must a two-weight band be?**
+
+**[Preprint | General integer sequences with full Type I and II estimates]** For a band starting at zero and Type I exponent $1/2$, [Kevin Ford and James Maynard (2024), Theorem 2.7(b,c), p. 8](https://arxiv.org/pdf/2407.14368v1#page=8) give $C^-(1/2,0,0.1616)=0$ and $C^-(1/2,0,\nu)>0$ for $\nu\ge0.1663$. Here $C^-$ is the best universal lower comparison constant for prime mass under [Definitions 4.7 and 4.8](https://arxiv.org/pdf/2407.14368v1#page=13).
+
+**Moving the band matters.** [Theorem 2.1, p. 3](https://arxiv.org/pdf/2407.14368v1#page=3) gives a positive width $\nu_0(\gamma)$ for every fixed Type I exponent $\gamma<1$. At any admissible placement with width at most $\nu_0(\gamma)$, bounded nonnegative examples with $b_n=1$ pass both tests and vanish on primes. For a concrete middle band, [Theorem 2.6, p. 7](https://arxiv.org/pdf/2407.14368v1#page=7) reports $C^-(5/7,2/7,1/7)=0.9214823\ldots$ for $[2/7,3/7]$. This example requires Type I exponent **$5/7$**.
+
+The key quantifier in [(II), p. 2](https://arxiv.org/pdf/2407.14368v1#page=2) is **every** pair of complex coefficients bounded by $\tau(d)^B,\tau(m)^B$ in the sum of $\xi_d\kappa_m(a_{dm}-b_{dm})$ over $(x/2)^\theta<d\le x^{\theta+\nu}$ and $x/2<dm\le x$. A progression estimate for factorable modulus weights alone leaves the independent quotient coefficient open. These benchmarks give neither a fixed-shift estimate for $dm=p+2$ nor a minimum width with a prescribed density cap and one extra exponential mode.

@@ -1,0 +1,34 @@
+{
+  "tier": "Elementary analysis and exact scalar checks",
+  "framework": "Reference simplex, finite step functions with inside endpoint values",
+  "rationals": {
+    "main_branch": {
+      "num": 9,
+      "den": 16
+    },
+    "third_branch": {
+      "num": 1,
+      "den": 16
+    },
+    "jump_power": {
+      "num": 1,
+      "den": 8
+    },
+    "other": {
+      "num": -3,
+      "den": 8
+    },
+    "pi_lower": {
+      "num": 505,
+      "den": 162
+    },
+    "frequency_power": {
+      "num": 8,
+      "den": 19
+    },
+    "rough_power": {
+      "num": 1,
+      "den": 19
+    }
+  }
+}

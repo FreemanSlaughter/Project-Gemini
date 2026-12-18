@@ -1,0 +1,56 @@
+{
+  "strict_capacity": 100,
+  "masses": [
+    29,
+    25,
+    20
+  ],
+  "demand": [
+    18,
+    36,
+    18
+  ],
+  "fees": [
+    {
+      "num": 29,
+      "den": 3
+    },
+    {
+      "num": 121,
+      "den": 18
+    },
+    {
+      "num": 29,
+      "den": 6
+    }
+  ],
+  "types_checked": 27,
+  "tight": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      3,
+      0,
+      0
+    ]
+  ],
+  "multiplicities": [
+    12,
+    3,
+    4
+  ],
+  "initial_peak_sum": 522,
+  "optimum": 503,
+  "slot_ratio": {
+    "num": 19,
+    "den": 18
+  }
+}

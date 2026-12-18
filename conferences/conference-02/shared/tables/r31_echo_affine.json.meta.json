@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning",
+  "note": "40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control."
+}

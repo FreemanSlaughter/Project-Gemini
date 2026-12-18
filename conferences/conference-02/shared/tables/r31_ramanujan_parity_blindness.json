@@ -1,0 +1,128 @@
+{
+ "schema": "r31_ramanujan_parity_blindness_v1",
+ "coppola_murty_bijection": {
+  "rational_ramp": {
+   "Q": 30,
+   "N_checked": 180,
+   "exact_bijection": true
+  },
+  "mobius_over_phi_like": {
+   "Q": 30,
+   "N_checked": 180,
+   "exact_bijection": true
+  },
+  "smooth_5_only": {
+   "Q": 30,
+   "N_checked": 180,
+   "exact_bijection": true
+  },
+  "odd_only": {
+   "Q": 30,
+   "N_checked": 180,
+   "exact_bijection": true
+  }
+ },
+ "quadratic_selberg_expansion": {
+  "R": 6,
+  "Q": 36,
+  "N_checked": 180,
+  "exact_three_way_match": true
+ },
+ "ewens_parity_generating_fn_0_to_25": {
+  "0": 1,
+  "1": -1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "25": 0
+ },
+ "finite_n_level_n_minus_2_blindness": {
+  "7": {
+   "max_blind_sum": 5,
+   "level_fraction": "5/7",
+   "rows_verified_identically_1": 19,
+   "break_at_n_minus_1_val": 2,
+   "cap_M": 2,
+   "prime_weight": 0
+  },
+  "11": {
+   "max_blind_sum": 9,
+   "level_fraction": "9/11",
+   "rows_verified_identically_1": 97,
+   "break_at_n_minus_1_val": 2,
+   "cap_M": 2,
+   "prime_weight": 0
+  },
+  "15": {
+   "max_blind_sum": 13,
+   "level_fraction": "13/15",
+   "rows_verified_identically_1": 373,
+   "break_at_n_minus_1_val": 2,
+   "cap_M": 2,
+   "prime_weight": 0
+  },
+  "21": {
+   "max_blind_sum": 19,
+   "level_fraction": "19/21",
+   "rows_verified_identically_1": 2087,
+   "break_at_n_minus_1_val": 2,
+   "cap_M": 2,
+   "prime_weight": 0
+  },
+  "25": {
+   "max_blind_sum": 23,
+   "level_fraction": "23/25",
+   "rows_verified_identically_1": 5763,
+   "break_at_n_minus_1_val": 2,
+   "cap_M": 2,
+   "prime_weight": 0
+  }
+ },
+ "arithmetic_level_ledger": {
+  "Bombieri_Vinogradov_1965": {
+   "level": "1/2",
+   "implied_cap_2_over_theta": "4",
+   "breaks_1_plus_lambda": false
+  },
+  "Polymath_2014_Thm1_1_smooth": {
+   "level": "157/300",
+   "implied_cap_2_over_theta": "600/157",
+   "breaks_1_plus_lambda": false
+  },
+  "Maynard_2025_MemAMS306_1543_ThmA_wf": {
+   "level": "4/7",
+   "implied_cap_2_over_theta": "7/2",
+   "breaks_1_plus_lambda": false
+  },
+  "Maynard_2025_MemAMS306_1543_Thm1_1_3wf": {
+   "level": "3/5",
+   "implied_cap_2_over_theta": "10/3",
+   "breaks_1_plus_lambda": false
+  },
+  "Elliott_Halberstam_conjectural": {
+   "level": "1-eps",
+   "implied_cap_2_over_theta": "2+eps",
+   "breaks_1_plus_lambda": false
+  }
+ }
+}

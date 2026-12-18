@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full reference simplex, ordinary power and one even projection",
+  "note": "Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate."
+}

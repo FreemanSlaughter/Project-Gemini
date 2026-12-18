@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning on [1/4,3/10] at E=1/4",
+  "note": "Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red and --red-floor."
+}

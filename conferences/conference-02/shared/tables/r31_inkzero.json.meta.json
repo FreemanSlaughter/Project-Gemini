@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full simplex, ordinary and combined prime-free projection of r31_thirdrate with six-rate extrapolation",
+  "note": "Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130."
+}

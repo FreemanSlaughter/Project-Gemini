@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Strict-capacity finite packing, peak sum, full slot permutations for cycle interpretation",
+  "note": "Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six."
+}

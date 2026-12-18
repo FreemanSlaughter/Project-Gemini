@@ -1,0 +1,419 @@
+{
+  "classes": [
+    {
+      "blocks": 3,
+      "capacity": 3,
+      "deficient": 1,
+      "heavy": false,
+      "max_credit": {
+        "den": 1,
+        "num": 1
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 3,
+      "capacity": 3,
+      "deficient": 0,
+      "heavy": true,
+      "max_credit": {
+        "den": 1,
+        "num": 1
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 6,
+      "capacity": 4,
+      "deficient": 2,
+      "heavy": false,
+      "max_credit": {
+        "den": 12,
+        "num": 13
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 6,
+      "capacity": 4,
+      "deficient": 0,
+      "heavy": true,
+      "max_credit": {
+        "den": 1,
+        "num": 1
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 11,
+      "capacity": 5,
+      "deficient": 5,
+      "heavy": false,
+      "max_credit": {
+        "den": 15,
+        "num": 17
+      },
+      "ordered_deficient_pairs": 1
+    },
+    {
+      "blocks": 11,
+      "capacity": 5,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 15,
+        "num": 16
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 18,
+      "capacity": 6,
+      "deficient": 6,
+      "heavy": false,
+      "max_credit": {
+        "den": 6,
+        "num": 7
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 18,
+      "capacity": 6,
+      "deficient": 0,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 29,
+      "capacity": 7,
+      "deficient": 11,
+      "heavy": false,
+      "max_credit": {
+        "den": 21,
+        "num": 25
+      },
+      "ordered_deficient_pairs": 1
+    },
+    {
+      "blocks": 29,
+      "capacity": 7,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 21,
+        "num": 23
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 44,
+      "capacity": 8,
+      "deficient": 16,
+      "heavy": false,
+      "max_credit": {
+        "den": 24,
+        "num": 29
+      },
+      "ordered_deficient_pairs": 2
+    },
+    {
+      "blocks": 44,
+      "capacity": 8,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 66,
+      "capacity": 9,
+      "deficient": 22,
+      "heavy": false,
+      "max_credit": {
+        "den": 9,
+        "num": 11
+      },
+      "ordered_deficient_pairs": 1
+    },
+    {
+      "blocks": 66,
+      "capacity": 9,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 96,
+      "capacity": 10,
+      "deficient": 31,
+      "heavy": false,
+      "max_credit": {
+        "den": 30,
+        "num": 37
+      },
+      "ordered_deficient_pairs": 2
+    },
+    {
+      "blocks": 96,
+      "capacity": 10,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 138,
+      "capacity": 11,
+      "deficient": 47,
+      "heavy": false,
+      "max_credit": {
+        "den": 33,
+        "num": 41
+      },
+      "ordered_deficient_pairs": 8
+    },
+    {
+      "blocks": 138,
+      "capacity": 11,
+      "deficient": 2,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 194,
+      "capacity": 12,
+      "deficient": 57,
+      "heavy": false,
+      "max_credit": {
+        "den": 4,
+        "num": 5
+      },
+      "ordered_deficient_pairs": 2
+    },
+    {
+      "blocks": 194,
+      "capacity": 12,
+      "deficient": 1,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 271,
+      "capacity": 13,
+      "deficient": 82,
+      "heavy": false,
+      "max_credit": {
+        "den": 39,
+        "num": 49
+      },
+      "ordered_deficient_pairs": 8
+    },
+    {
+      "blocks": 271,
+      "capacity": 13,
+      "deficient": 2,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 372,
+      "capacity": 14,
+      "deficient": 110,
+      "heavy": false,
+      "max_credit": {
+        "den": 42,
+        "num": 53
+      },
+      "ordered_deficient_pairs": 13
+    },
+    {
+      "blocks": 372,
+      "capacity": 14,
+      "deficient": 2,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 507,
+      "capacity": 15,
+      "deficient": 140,
+      "heavy": false,
+      "max_credit": {
+        "den": 15,
+        "num": 19
+      },
+      "ordered_deficient_pairs": 8
+    },
+    {
+      "blocks": 507,
+      "capacity": 15,
+      "deficient": 2,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    },
+    {
+      "blocks": 683,
+      "capacity": 16,
+      "deficient": 185,
+      "heavy": false,
+      "max_credit": {
+        "den": 48,
+        "num": 61
+      },
+      "ordered_deficient_pairs": 13
+    },
+    {
+      "blocks": 683,
+      "capacity": 16,
+      "deficient": 2,
+      "heavy": true,
+      "max_credit": {
+        "den": 3,
+        "num": 4
+      },
+      "ordered_deficient_pairs": 0
+    }
+  ],
+  "lower_ratio": {
+    "den": 6,
+    "num": 7
+  },
+  "lower_slots": [
+    {
+      "fives": 0,
+      "peak": 3,
+      "price": {
+        "den": 1,
+        "num": 1
+      },
+      "threes": 1
+    },
+    {
+      "fives": 0,
+      "peak": 3,
+      "price": {
+        "den": 1,
+        "num": 2
+      },
+      "threes": 2
+    },
+    {
+      "fives": 0,
+      "peak": 3,
+      "price": {
+        "den": 1,
+        "num": 3
+      },
+      "threes": 3
+    },
+    {
+      "fives": 1,
+      "peak": 5,
+      "price": {
+        "den": 2,
+        "num": 5
+      },
+      "threes": 0
+    },
+    {
+      "fives": 1,
+      "peak": 5,
+      "price": {
+        "den": 2,
+        "num": 7
+      },
+      "threes": 1
+    },
+    {
+      "fives": 1,
+      "peak": 5,
+      "price": {
+        "den": 2,
+        "num": 9
+      },
+      "threes": 2
+    },
+    {
+      "fives": 2,
+      "peak": 5,
+      "price": {
+        "den": 1,
+        "num": 5
+      },
+      "threes": 0
+    }
+  ],
+  "optimum": [
+    {
+      "cost": {
+        "den": 1,
+        "num": 27
+      },
+      "k": 1,
+      "slots": 7
+    },
+    {
+      "cost": {
+        "den": 1,
+        "num": 54
+      },
+      "k": 2,
+      "slots": 14
+    },
+    {
+      "cost": {
+        "den": 1,
+        "num": 81
+      },
+      "k": 3,
+      "slots": 21
+    },
+    {
+      "cost": {
+        "den": 1,
+        "num": 108
+      },
+      "k": 4,
+      "slots": 28
+    }
+  ],
+  "upper_ratio": {
+    "den": 3,
+    "num": 4
+  }
+}

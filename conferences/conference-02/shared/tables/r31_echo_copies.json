@@ -1,0 +1,72 @@
+{
+  "families": [
+    {
+      "k": 2,
+      "cases": 220,
+      "equal_price": 101,
+      "all_mixed_equal": 1
+    },
+    {
+      "k": 3,
+      "cases": 1540,
+      "equal_price": 421,
+      "all_mixed_equal": 53
+    },
+    {
+      "k": 4,
+      "cases": 7770,
+      "equal_price": 1328,
+      "all_mixed_equal": 346
+    },
+    {
+      "k": 5,
+      "cases": 30856,
+      "equal_price": 3645,
+      "all_mixed_equal": 1393
+    },
+    {
+      "k": 6,
+      "cases": 102340,
+      "equal_price": 8744,
+      "all_mixed_equal": 4208
+    }
+  ],
+  "ratio": {
+    "num": 7,
+    "den": 6
+  },
+  "additive": {
+    "num": 34,
+    "den": 3
+  },
+  "strict_capacity": {
+    "num": 10,
+    "den": 1
+  },
+  "source": [
+    [
+      {
+        "num": 4,
+        "den": 1
+      },
+      {
+        "num": 4,
+        "den": 1
+      }
+    ],
+    [
+      {
+        "num": 4,
+        "den": 1
+      },
+      {
+        "num": 1,
+        "den": 1
+      }
+    ]
+  ],
+  "cost": {
+    "num": 8,
+    "den": 1
+  }
+}

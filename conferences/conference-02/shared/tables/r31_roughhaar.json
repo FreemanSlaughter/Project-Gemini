@@ -1,0 +1,27 @@
+{
+  "tier": "Elementary analysis and finite algebra",
+  "framework": "Full reference simplex restricted to min share > 1/t",
+  "subset_tests": 108,
+  "rationals": {
+    "retention": {
+      "num": 1,
+      "den": 8
+    },
+    "large": {
+      "num": 3,
+      "den": 8
+    },
+    "loglength": {
+      "num": 1,
+      "den": 24
+    },
+    "volume": {
+      "num": 1,
+      "den": 96
+    },
+    "stirling": {
+      "num": 1,
+      "den": 384
+    }
+  }
+}

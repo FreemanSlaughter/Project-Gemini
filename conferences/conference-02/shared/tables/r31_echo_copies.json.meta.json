@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Strict capacity, minimum sum of peaks, slots where k copies of peak fit",
+  "note": "Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit."
+}

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T13:19:22-07:00",
-  "count": 1432,
+  "updated_at": "2026-12-18T14:15:30-07:00",
+  "count": 1599,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -11272,6 +11272,1271 @@
       "sha256": "b53e412cf1cc0b1ba6d8e7b459fca3d701466b94104d8d724cc3fe9d89188cdd",
       "bytes": 2011,
       "updated_at": "2026-12-18T11:46:59-07:00"
+    },
+    {
+      "file": "r31_balancedexp.json",
+      "sha256": "3504787381eb97fd444ce94e63f5cab7745a904dcef166e6187bf143d7382137",
+      "bytes": 3397,
+      "updated_at": "2026-12-18T13:55:18-07:00",
+      "tier": "Exact rational gates, integration and optimization on paper",
+      "framework": "Full simplex, Type I and a prime-free projection",
+      "rational_count": 25
+    },
+    {
+      "file": "r31_balancedexp.md",
+      "sha256": "ee603f282bb96d998e46117cd3b450233ff83622132238a80fbabc5afc1fd296",
+      "bytes": 5257,
+      "updated_at": "2026-12-18T13:55:18-07:00"
+    },
+    {
+      "file": "r31_balancedexp.py",
+      "sha256": "89eb161e0b11fdd50388b8e8a61d2c6923b7b87aef4123edc8fa11389777d289",
+      "bytes": 2454,
+      "updated_at": "2026-12-18T13:55:18-07:00"
+    },
+    {
+      "file": "r31_bilinear_band_threshold.json",
+      "sha256": "9f015afdb371bf64ac65497d819c3d6add636a8c4c9b099d31a74c3590850095",
+      "bytes": 10997,
+      "updated_at": "2026-12-18T13:55:10-07:00"
+    },
+    {
+      "file": "r31_bilinear_band_threshold.md",
+      "sha256": "b4d55664d00a64f1896a661be72d6a23260331290ff1199e90c6c6898d026b11",
+      "bytes": 6255,
+      "updated_at": "2026-12-18T14:06:13-07:00"
+    },
+    {
+      "file": "r31_bilinear_band_threshold.py",
+      "sha256": "3f7d2c145d97574baf6faac84122c21c2c084748f56e9803ebaa35f27bb8c692",
+      "bytes": 9801,
+      "updated_at": "2026-12-18T13:55:05-07:00"
+    },
+    {
+      "file": "r31_chorus_ball.json",
+      "sha256": "d8eff0a10961c7e46bc382cd86cc7b3ba80ec91367ac30f540e8a6e8f1710f75",
+      "bytes": 409,
+      "updated_at": "2026-12-18T13:37:32-07:00",
+      "tier": "Elementary geometry and exact rational replay",
+      "framework": "Prime-free or variable prime mass common half projection through length four, no balanced correction"
+    },
+    {
+      "file": "r31_chorus_ball.md",
+      "sha256": "d8a1435935c5e1f521787dd15061840480f93b764123433afe98262af1d9285b",
+      "bytes": 4992,
+      "updated_at": "2026-12-18T13:37:32-07:00",
+      "tier": "Elementary geometry and exact rational replay",
+      "framework": "Prime-free or variable prime mass common half projection through length four, no balanced correction"
+    },
+    {
+      "file": "r31_chorus_ball.py",
+      "sha256": "b0ab007da514d006ee0a444613767b29cae7756b54978171026cd540268294ea",
+      "bytes": 2262,
+      "updated_at": "2026-12-18T13:37:32-07:00",
+      "tier": "Elementary geometry and exact rational replay",
+      "framework": "Prime-free or variable prime mass common half projection through length four, no balanced correction"
+    },
+    {
+      "file": "r31_chorus_blocks.json",
+      "sha256": "ae18cbacde30cd2e6e16612101a3c657842c0ab3bf2540a0340a65a4e823af5e",
+      "bytes": 16878,
+      "updated_at": "2026-12-18T13:26:54-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, no balanced correction, subset pinning and balanced triple positivity"
+    },
+    {
+      "file": "r31_chorus_blocks.md",
+      "sha256": "32f123c6d789be50bbfc8f16494c3aeeda49946b250c6935eb05aef8e09af422",
+      "bytes": 3048,
+      "updated_at": "2026-12-18T13:26:54-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, no balanced correction, subset pinning and balanced triple positivity"
+    },
+    {
+      "file": "r31_chorus_blocks.py",
+      "sha256": "c35dae4dc9ac2f94f18dbafc10a97c8c5814ba99dd6fe2b6d9bf4abcb2660c8b",
+      "bytes": 1763,
+      "updated_at": "2026-12-18T13:26:53-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, no balanced correction, subset pinning and balanced triple positivity"
+    },
+    {
+      "file": "r31_chorus_compact.json",
+      "sha256": "5a8dec9b64dcbd55f777f55bfa92e6d6bfea27f5a9ede11fc4b0b3a45f705201",
+      "bytes": 8814,
+      "updated_at": "2026-12-18T13:37:33-07:00",
+      "tier": "Elementary geometry and exact rational replay",
+      "framework": "Prime-free or variable prime mass common half projection through length four, no balanced correction"
+    },
+    {
+      "file": "r31_chorus_compact.py",
+      "sha256": "a105dbc16d6cd6ea353ab18ee3bfa78d0f2a0fcd2cdcc1e2f0b9313110a6e421",
+      "bytes": 1849,
+      "updated_at": "2026-12-18T13:37:32-07:00",
+      "tier": "Elementary geometry and exact rational replay",
+      "framework": "Prime-free or variable prime mass common half projection through length four, no balanced correction"
+    },
+    {
+      "file": "r31_chorus_limit.json",
+      "sha256": "4a30cfaaf78210acf0b64a194085773013845d2e6e868bb3413d57841714c7e8",
+      "bytes": 948,
+      "updated_at": "2026-12-18T14:06:07-07:00",
+      "tier": "Elementary analysis and integer checks",
+      "framework": "Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff"
+    },
+    {
+      "file": "r31_chorus_limit.md",
+      "sha256": "3876ffe8b668838fbd141551ced80cd5ff7fb4baa91f13310712ba7ccf09d957",
+      "bytes": 6926,
+      "updated_at": "2026-12-18T14:06:07-07:00",
+      "tier": "Elementary analysis and integer checks",
+      "framework": "Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff"
+    },
+    {
+      "file": "r31_chorus_limit.py",
+      "sha256": "25b81d76b989f2f016a6d6739c28372b0371657b1f82ef6585125e6824b428a5",
+      "bytes": 1868,
+      "updated_at": "2026-12-18T14:06:07-07:00",
+      "tier": "Elementary analysis and integer checks",
+      "framework": "Nonnegative common half projection without balanced correction, subset pinning, arbitrary length cutoff"
+    },
+    {
+      "file": "r31_chorus_mesh.json",
+      "sha256": "386013ae2e29d30afaa9a0d3fb5795ca12b1b7f3d61932f6b6d51893f1e25ae4",
+      "bytes": 667415,
+      "updated_at": "2026-12-18T13:52:59-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions for duals only"
+    },
+    {
+      "file": "r31_chorus_mesh.md",
+      "sha256": "38b4b0723582ea9e428ac3c77d0db848a1b6ef4f47d3ebdf0ff08031e237f226",
+      "bytes": 4938,
+      "updated_at": "2026-12-18T13:52:59-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions for duals only"
+    },
+    {
+      "file": "r31_chorus_mesh.py",
+      "sha256": "fc8ccc364f8b0540b8ed041b255c97627215c720bd2cc3b953fdedb5a4d3316a",
+      "bytes": 4027,
+      "updated_at": "2026-12-18T13:52:59-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, affine restrictions for duals only"
+    },
+    {
+      "file": "r31_chorus_prices.json",
+      "sha256": "8538e4217469473bbaa5d8e76e4c748d0c948cd3657ccb90220859b214aca03a",
+      "bytes": 560878,
+      "updated_at": "2026-12-18T14:11:22-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_prices.md",
+      "sha256": "fcdd35f2ec62798a905a1e3b42c040cc392821df50740a893ae3eb38e0f83775",
+      "bytes": 4988,
+      "updated_at": "2026-12-18T14:11:22-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_prices.py",
+      "sha256": "5d6b331f11f70894ad83b8b744b62ff05aac797f019683ffc63de0c6fe61a16c",
+      "bytes": 5211,
+      "updated_at": "2026-12-18T14:11:21-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Binary 160-grid relaxation, nonnegative common half projection through four, subset pinning [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_refine.json",
+      "sha256": "020ebbc00d7479c38df3dd344ac1e29f6422d81832c122a8803ca988554ce370",
+      "bytes": 1076141,
+      "updated_at": "2026-12-18T14:07:07-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Nonnegative common half projection through length four, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_refine.md",
+      "sha256": "efe1e637e3964e9827cbe40c9bdd5cf478d5e516f16cd2fb5ac0dde10a06f23d",
+      "bytes": 2483,
+      "updated_at": "2026-12-18T14:09:56-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Nonnegative common half projection through length four, subset pinning on [1/4,3/10]",
+      "note": "Corrected triangle search slack to 8h. Full replay unchanged."
+    },
+    {
+      "file": "r31_chorus_refine.py",
+      "sha256": "919352a15ea76e8dfe543e8c067b80662b71787443dc4a1d7b98520848fb1773",
+      "bytes": 4086,
+      "updated_at": "2026-12-18T14:07:06-07:00",
+      "tier": "Elementary geometry and integer replay",
+      "framework": "Nonnegative common half projection through length four, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_scales.json",
+      "sha256": "4f591a5e6681e5cb66427a7c33f4c7ebca11ff17c360c48eb6f943a70710695b",
+      "bytes": 10575,
+      "updated_at": "2026-12-18T13:44:53-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_scales.md",
+      "sha256": "8aba009dee2e46e657ebc35fb438b91c6dfa2e7040f9f8f207a5894db7d14d39",
+      "bytes": 6468,
+      "updated_at": "2026-12-18T13:44:53-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_scales.py",
+      "sha256": "4d44ce2484544f0dd52bf04ad017bda917d393eb89e20b2dcbd9ab472c755fdc",
+      "bytes": 3083,
+      "updated_at": "2026-12-18T13:44:53-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r31_chorus_seven.json",
+      "sha256": "ebdae82886c7152778c0433efee9bf3115ed8d576b6c4bf879333b15e1bad784",
+      "bytes": 113,
+      "updated_at": "2026-12-18T13:32:05-07:00",
+      "tier": "Elementary + integer replay",
+      "framework": "Prime-free common half projection through length four, band contains 2/7 in its interior, no positivity"
+    },
+    {
+      "file": "r31_chorus_seven.py",
+      "sha256": "81c5db60f2cfa282f3ab90fae5151c1c3e0371f4bc4596d112180b4214c712c2",
+      "bytes": 870,
+      "updated_at": "2026-12-18T13:32:05-07:00",
+      "tier": "Elementary + integer replay",
+      "framework": "Prime-free common half projection through length four, band contains 2/7 in its interior, no positivity"
+    },
+    {
+      "file": "r31_chorus_single.json",
+      "sha256": "7d26c2fa8e4de0f4e29db7bab466aa0281edddd492c8a8593f4ce98c47e9a6f9",
+      "bytes": 92882,
+      "updated_at": "2026-12-18T13:31:37-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, subset pinning, one off-band triple"
+    },
+    {
+      "file": "r31_chorus_single.md",
+      "sha256": "b3b7d3ee2ae6b58a4441dacb7c43a9321e747416e2b1a4b3c715f2558bf3a181",
+      "bytes": 3343,
+      "updated_at": "2026-12-18T13:31:37-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, subset pinning, one off-band triple"
+    },
+    {
+      "file": "r31_chorus_single.py",
+      "sha256": "a83780583e1d3a7a8aad84eb64d4aade647bf2f92e63687899e1b024a97f442b",
+      "bytes": 1923,
+      "updated_at": "2026-12-18T13:31:36-07:00",
+      "tier": "Elementary + exact integer replay",
+      "framework": "Prime-free common half projection through length four, subset pinning, one off-band triple"
+    },
+    {
+      "file": "r31_chorus_strip.json",
+      "sha256": "01852c8a0f4f6fe120f017ea9d04451856594108e98650b83dc65f54fdd2b5ef",
+      "bytes": 471569,
+      "updated_at": "2026-12-18T13:57:58-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable"
+    },
+    {
+      "file": "r31_chorus_strip.md",
+      "sha256": "03b3d3a51255b8fdbab0cf0a07b500acb860a97637046479a7ecc64625c4dcbd",
+      "bytes": 5382,
+      "updated_at": "2026-12-18T13:57:58-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable"
+    },
+    {
+      "file": "r31_chorus_strip.py",
+      "sha256": "6c250940868b7e002a507269a3bd4ac3b53704da9c720438a3ed7e9cb9b1d779",
+      "bytes": 4757,
+      "updated_at": "2026-12-18T13:57:58-07:00",
+      "tier": "Elementary analysis and integer replay",
+      "framework": "Prime-free common half projection through four, subset pinning [1/4,3/10], nonnegative, measurable"
+    },
+    {
+      "file": "r31_cornerband.json",
+      "sha256": "5e23c159c7e09bb1693f019001bf63bc441d69e05d2054f443819510db48bd2c",
+      "bytes": 827,
+      "updated_at": "2026-12-18T13:36:13-07:00",
+      "tier": "Elementary analysis, finite algebra and rational replay",
+      "framework": "Full reference simplex, continuous corner tests",
+      "rational_count": 11
+    },
+    {
+      "file": "r31_cornerband.md",
+      "sha256": "d2d2e0b3ae18625a6b56bd2e1e2c761d342e098430f004e0357562d2b586b0c6",
+      "bytes": 5921,
+      "updated_at": "2026-12-18T13:36:12-07:00"
+    },
+    {
+      "file": "r31_cornerband.py",
+      "sha256": "a1b0cdc88dd9fb094978506076909b824ed93a0e68686243b59323e248d218a8",
+      "bytes": 2072,
+      "updated_at": "2026-12-18T13:36:13-07:00"
+    },
+    {
+      "file": "r31_cuspscale.json",
+      "sha256": "7250ce1d6a4c97ab76f5113530c41ad6f38ee1e3b361312db53b3e4df093fefc",
+      "bytes": 1256,
+      "updated_at": "2026-12-18T13:39:20-07:00",
+      "tier": "Elementary analysis with exact rational scalar gates",
+      "framework": "Full reference simplex, one-sided powers and polynomial tents",
+      "rational_count": 13
+    },
+    {
+      "file": "r31_cuspscale.md",
+      "sha256": "5d3c39025855794758f68c4d6190506e05641768989dd67a0e3769041fea8d3f",
+      "bytes": 10957,
+      "updated_at": "2026-12-18T13:39:19-07:00"
+    },
+    {
+      "file": "r31_cuspscale.py",
+      "sha256": "452f9081ae2176ccf710a6a7f807a778e801e67556d308c89e579495eaa552c1",
+      "bytes": 2020,
+      "updated_at": "2026-12-18T13:39:19-07:00"
+    },
+    {
+      "file": "r31_echo_affine.json",
+      "sha256": "144f8f9552e206f822bade87fa5a05c79b44d852de461bfe3fdfb32c657f41e3",
+      "bytes": 81990,
+      "updated_at": "2026-12-18T13:29:17-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning",
+      "note": "40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control."
+    },
+    {
+      "file": "r31_echo_affine.md",
+      "sha256": "179f52209cb73afc847ffcc8e7560292d4fa6c77810e7940b14946a3729447e1",
+      "bytes": 4416,
+      "updated_at": "2026-12-18T13:29:17-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning",
+      "note": "40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control."
+    },
+    {
+      "file": "r31_echo_affine.py",
+      "sha256": "d03e5120553b7784723c95e7350aff8cfa027455d1583e9c28421424e7914ea9",
+      "bytes": 5086,
+      "updated_at": "2026-12-18T13:29:17-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning",
+      "note": "40 and 60 bins with affine interpolation. E <= 4256/16827. An interior list falsifies the corner-only control."
+    },
+    {
+      "file": "r31_echo_bell.json",
+      "sha256": "6be350c0be5998c0a9547bb884de3ecd13a045cb05b0c9dec6f35cd465a5016d",
+      "bytes": 568,
+      "updated_at": "2026-12-18T14:10:01-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, minimum sum of peaks",
+      "note": "18 rows of (29,25,25,20) force 19 optimum slots at cost 503. Two controls."
+    },
+    {
+      "file": "r31_echo_bell.py",
+      "sha256": "62f3b8d6b28ad7ef9ba2e77eaf1c43d0e445a10607ca0eade2bea35cba9b18c7",
+      "bytes": 1630,
+      "updated_at": "2026-12-18T14:10:01-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, minimum sum of peaks",
+      "note": "18 rows of (29,25,25,20) force 19 optimum slots at cost 503. Two controls."
+    },
+    {
+      "file": "r31_echo_carry.json",
+      "sha256": "803855922d147bb6482b40af58fcdab6a458c97f01f0cd51e7522d9ed39c1240",
+      "bytes": 1302835,
+      "updated_at": "2026-12-18T14:08:52-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, minimum peak sum",
+      "note": "Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls."
+    },
+    {
+      "file": "r31_echo_carry.md",
+      "sha256": "b1db3eea7b8a706fc2bf81987695f46029610ba4b2c56ffb7120acf67ddb4ea6",
+      "bytes": 5480,
+      "updated_at": "2026-12-18T14:08:52-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, minimum peak sum",
+      "note": "Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls."
+    },
+    {
+      "file": "r31_echo_carry.py",
+      "sha256": "465c26695c37a937cc2fc185f1a08634f56a11691056424fed3241ece7c11d36",
+      "bytes": 4662,
+      "updated_at": "2026-12-18T14:08:52-07:00",
+      "tier": "Elementary",
+      "framework": "Finite positive masses, strict capacity, minimum peak sum",
+      "note": "Universal d < 49g/40 + 11/2 by pairing with attached labels. Eight arms, three controls."
+    },
+    {
+      "file": "r31_echo_clip.json",
+      "sha256": "8fad2f3cb8a08d012c708517e97ac66ad05aa5004bf0adf8e97bbf642cedd185",
+      "bytes": 7099,
+      "updated_at": "2026-12-18T13:45:06-07:00",
+      "tier": "Elementary",
+      "framework": "Strict-capacity finite packing, peak sum, full slot permutations for cycle interpretation",
+      "note": "Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six."
+    },
+    {
+      "file": "r31_echo_clip.md",
+      "sha256": "a32334fafd4066031d688dbc3ad8ced633ff49f016351f2469db4b0cb137044a",
+      "bytes": 4496,
+      "updated_at": "2026-12-18T13:45:06-07:00",
+      "tier": "Elementary",
+      "framework": "Strict-capacity finite packing, peak sum, full slot permutations for cycle interpretation",
+      "note": "Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six."
+    },
+    {
+      "file": "r31_echo_clip.py",
+      "sha256": "4b78c18c8b3b26e5e38e655c21be8815b70c16eadbfbbcc31e9b81f54ce0dcdd",
+      "bytes": 3153,
+      "updated_at": "2026-12-18T13:45:06-07:00",
+      "tier": "Elementary",
+      "framework": "Strict-capacity finite packing, peak sum, full slot permutations for cycle interpretation",
+      "note": "Recovery with ceil(4g/3) slots. Lower family 7g/6. Controls --red, --red-light, --red-six."
+    },
+    {
+      "file": "r31_echo_copies.json",
+      "sha256": "561d58d9456eec91fc61611bee7b31ca5a4db54db9cea030d36cd751eb89938a",
+      "bytes": 986,
+      "updated_at": "2026-12-18T13:54:51-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity, minimum sum of peaks, slots where k copies of peak fit",
+      "note": "Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit."
+    },
+    {
+      "file": "r31_echo_copies.md",
+      "sha256": "2d8b5b38007afe77a156031c715a2e45472ad5afc844af46fa3696d16721ec44",
+      "bytes": 3416,
+      "updated_at": "2026-12-18T13:54:51-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity, minimum sum of peaks, slots where k copies of peak fit",
+      "note": "Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit."
+    },
+    {
+      "file": "r31_echo_copies.py",
+      "sha256": "02a4787a97516782c42e39f735fd7f0b6e7138d06602bec4d78e689f76bbac88",
+      "bytes": 2090,
+      "updated_at": "2026-12-18T13:54:50-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity, minimum sum of peaks, slots where k copies of peak fit",
+      "note": "Sharp 7/6 asymptotic extended to mixed slots satisfying k*p<1. Controls --red and --red-fit."
+    },
+    {
+      "file": "r31_echo_deficit.json",
+      "sha256": "585842ecafe4fa240f2967b150c7579f741d3ad27d9a7ff677a5be5ba8ccf66d",
+      "bytes": 138427,
+      "updated_at": "2026-12-18T13:38:08-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning on [1/4,3/10] at E=1/4",
+      "note": "Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red and --red-floor."
+    },
+    {
+      "file": "r31_echo_deficit.md",
+      "sha256": "b697270397a1e7162c4d168f5894c48fbbfef65fe6198ed055269603bfd437b1",
+      "bytes": 2786,
+      "updated_at": "2026-12-18T13:38:09-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning on [1/4,3/10] at E=1/4",
+      "note": "Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red and --red-floor."
+    },
+    {
+      "file": "r31_echo_deficit.py",
+      "sha256": "9e9e9bc8a6c97dd4fa9f53d8a9e17bfe441abbb42ca1c2a842f4d46420511ef0",
+      "bytes": 5675,
+      "updated_at": "2026-12-18T13:38:08-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, no balanced corrections, subset pinning on [1/4,3/10] at E=1/4",
+      "note": "Signed balanced triple allowance >.152164 and <=1/6 with 627-atom lower and 80-bin upper. Controls --red and --red-floor."
+    },
+    {
+      "file": "r31_echo_pool.json",
+      "sha256": "1b23d9140b756f6ae1a3485a5fc0515adb952c8b93ff16484ca3c44a1e8a057f",
+      "bytes": 663585,
+      "updated_at": "2026-12-18T14:04:17-07:00",
+      "tier": "Elementary",
+      "framework": "Positive real masses, strict capacity, sum of peaks",
+      "note": "Universal d < 5g/4+5. Seven affine interval certificates with three red controls."
+    },
+    {
+      "file": "r31_echo_pool.md",
+      "sha256": "51b32418c0ff115b81a1cf08ef9fa10080a36488911b4c50a08a1a943f3bedbc",
+      "bytes": 5781,
+      "updated_at": "2026-12-18T14:04:18-07:00",
+      "tier": "Elementary",
+      "framework": "Positive real masses, strict capacity, sum of peaks",
+      "note": "Universal d < 5g/4+5. Seven affine interval certificates with three red controls."
+    },
+    {
+      "file": "r31_echo_pool.py",
+      "sha256": "5cbcea282ba72320212826fcb5a5eaf60f4faaf838ef6b0c09fc0d62c3c9a78c",
+      "bytes": 4023,
+      "updated_at": "2026-12-18T14:04:17-07:00",
+      "tier": "Elementary",
+      "framework": "Positive real masses, strict capacity, sum of peaks",
+      "note": "Universal d < 5g/4+5. Seven affine interval certificates with three red controls."
+    },
+    {
+      "file": "r31_echo_pure.json",
+      "sha256": "20e4326a5d6d102487a0bb15db7412bf972004cb3d92bcd9f43d05e9bc4b03b9",
+      "bytes": 18204,
+      "updated_at": "2026-12-18T13:51:54-07:00",
+      "tier": "Elementary",
+      "framework": "Finite strict capacity, sum of maxima, homogeneous slots in an optimum",
+      "note": "Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity."
+    },
+    {
+      "file": "r31_echo_pure.md",
+      "sha256": "9d1eea3b68dd7446c44c21c72ae64a9badf58bf2e6647a353a23583a4c56f6ac",
+      "bytes": 4146,
+      "updated_at": "2026-12-18T13:51:55-07:00",
+      "tier": "Elementary",
+      "framework": "Finite strict capacity, sum of maxima, homogeneous slots in an optimum",
+      "note": "Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity."
+    },
+    {
+      "file": "r31_echo_pure.py",
+      "sha256": "5f9a7b89702e72761739b1d766e98299ea51477d87ac9c2c51feedee891c9a68",
+      "bytes": 1819,
+      "updated_at": "2026-12-18T13:51:54-07:00",
+      "tier": "Elementary",
+      "framework": "Finite strict capacity, sum of maxima, homogeneous slots in an optimum",
+      "note": "Sharp asymptotic 7/6 on homogeneous optima. Controls --red, --red-price, --red-multiplicity."
+    },
+    {
+      "file": "r31_echo_quarter.json",
+      "sha256": "c84a1d703b3bb9e050b644fb0d964eb914d9a2be7cc36b2ae20c8ac00e976dca",
+      "bytes": 81510,
+      "updated_at": "2026-12-18T13:32:28-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, subset pinning on [1/4,3/10], no balanced corrections",
+      "note": "Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --red-price."
+    },
+    {
+      "file": "r31_echo_quarter.md",
+      "sha256": "d347e64232f4931b328704a0a30ea4e533071051dc9673af62401ce97ce26ddf",
+      "bytes": 3158,
+      "updated_at": "2026-12-18T13:32:28-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, subset pinning on [1/4,3/10], no balanced corrections",
+      "note": "Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --red-price."
+    },
+    {
+      "file": "r31_echo_quarter.py",
+      "sha256": "2d9aba91e970e1bd6d1bbefb6033a228109a89ed00ec14bd56568466ed10ea48",
+      "bytes": 4570,
+      "updated_at": "2026-12-18T13:32:28-07:00",
+      "tier": "Elementary",
+      "framework": "Prime-free common half projection through four, subset pinning on [1/4,3/10], no balanced corrections",
+      "note": "Sharp 1/4 allowing signed unpinned balanced triples and 80-bin positive upper bound. Controls --red and --red-price."
+    },
+    {
+      "file": "r31_gapband.json",
+      "sha256": "36f32364a597868a9e7eb87f4af58ec22b2beae7ab7e666cb06c9c664222a539",
+      "bytes": 788,
+      "updated_at": "2026-12-18T14:01:32-07:00",
+      "tier": "Elementary integration and rational gates",
+      "framework": "Type I marks below 1/4, subset pinning [1/4,1/3]",
+      "rational_count": 9
+    },
+    {
+      "file": "r31_gapband.md",
+      "sha256": "199cf3ecdfa562fb62b66b57898ed9a8095274a6bbe35c3edee65d42558e594f",
+      "bytes": 4732,
+      "updated_at": "2026-12-18T14:01:31-07:00"
+    },
+    {
+      "file": "r31_gapband.py",
+      "sha256": "88ed1c70debd06b56d6e859b5d17d2cb3198b7a5e2e9d74fc2b3db39c722311b",
+      "bytes": 2155,
+      "updated_at": "2026-12-18T14:01:32-07:00"
+    },
+    {
+      "file": "r31_gridbody.json",
+      "sha256": "59e3249b3dfee13fe17d308f237e68453f07f4bc8cfb52f456af23e0feaaa91c",
+      "bytes": 1012,
+      "updated_at": "2026-12-18T13:48:55-07:00",
+      "tier": "Elementary integration and scalar checks",
+      "framework": "Odd sector only, reference even density, step deviations at t",
+      "rational_count": 11
+    },
+    {
+      "file": "r31_gridbody.md",
+      "sha256": "ee42c7596474d5b2e60f5397c9d65c35294de00ae07bc43d2afb4dd4504c0098",
+      "bytes": 6043,
+      "updated_at": "2026-12-18T13:48:55-07:00"
+    },
+    {
+      "file": "r31_gridbody.py",
+      "sha256": "824a3a8986e42f3302d351bf80dd69f914d47307e62e0c8ba0f0545d40726439",
+      "bytes": 2041,
+      "updated_at": "2026-12-18T13:48:55-07:00"
+    },
+    {
+      "file": "r31_gridlength.json",
+      "sha256": "159cf3598a7781f33bb76ea2abeddc08df54fb1a9871fa21f41ed6833cfc4db0",
+      "bytes": 1172,
+      "updated_at": "2026-12-18T13:45:03-07:00",
+      "tier": "Elementary analysis with rational interval replay",
+      "framework": "Grid step equations only, minimum share > 1/t",
+      "rational_count": 14
+    },
+    {
+      "file": "r31_gridlength.md",
+      "sha256": "bc143744249634364be1d3dc7a265e6f9fd5d64dc997d4294e40c27a6965df62",
+      "bytes": 7698,
+      "updated_at": "2026-12-18T13:45:02-07:00"
+    },
+    {
+      "file": "r31_gridlength.py",
+      "sha256": "48e98b9f184f7483b43eaa14d5abca558db9ce68c35fb78abdf8107bbdd5b139",
+      "bytes": 2660,
+      "updated_at": "2026-12-18T13:45:02-07:00"
+    },
+    {
+      "file": "r31_haarjump.json",
+      "sha256": "c6ff14658dabb30844f928abbfc21e412ea67110f6bbec5c45f11156127193a4",
+      "bytes": 585,
+      "updated_at": "2026-12-18T13:33:28-07:00",
+      "tier": "Elementary analysis and exact scalar checks",
+      "framework": "Reference simplex, finite step functions with inside endpoint values",
+      "rational_count": 7
+    },
+    {
+      "file": "r31_haarjump.md",
+      "sha256": "4bbf562ba5914d570c9a793feab89b534428dbe7ce598852a666bb610dd6f2bf",
+      "bytes": 10838,
+      "updated_at": "2026-12-18T13:33:27-07:00"
+    },
+    {
+      "file": "r31_haarjump.py",
+      "sha256": "b65e8373afd0588195b01bd844087789e850e4e5d8bfe010b08e531db9cd7846",
+      "bytes": 2026,
+      "updated_at": "2026-12-18T13:33:28-07:00"
+    },
+    {
+      "file": "r31_halfmarks.json",
+      "sha256": "3552f2e480a099f17e1593100a304b781cef344549bb0a2b0eaafd0cb06f36c8",
+      "bytes": 1400,
+      "updated_at": "2026-12-18T14:07:12-07:00",
+      "tier": "Rational box sums and elementary combinatorics",
+      "framework": "Full marked sublists below 1/2 with finite total deviation and pinning [1/4,1/3]"
+    },
+    {
+      "file": "r31_halfmarks.md",
+      "sha256": "38ca911b45d00d728a9fd12bded628702cd340e3ef3098d2ac534f81d0296a34",
+      "bytes": 5110,
+      "updated_at": "2026-12-18T14:07:12-07:00"
+    },
+    {
+      "file": "r31_halfmarks.py",
+      "sha256": "dafe954130442c2d739f63b85b57ea03122986134e3ae447f3cd3f0318937945",
+      "bytes": 2853,
+      "updated_at": "2026-12-18T14:07:12-07:00"
+    },
+    {
+      "file": "r31_halftriangle.json",
+      "sha256": "8ece87cecdb8524725c4706f20270a9befb933e5690ad6c1f3eb86aa38716a13",
+      "bytes": 758,
+      "updated_at": "2026-12-18T14:09:47-07:00",
+      "tier": "Elementary integration and rational inequalities",
+      "framework": "Half-level sublist marks and [1/4,1/3] pinning",
+      "rational_count": 9
+    },
+    {
+      "file": "r31_halftriangle.md",
+      "sha256": "b250193b759e6d0d1090a7f9803dc569bf9fec8551daed487711ce9d800928dc",
+      "bytes": 3367,
+      "updated_at": "2026-12-18T14:09:34-07:00"
+    },
+    {
+      "file": "r31_halftriangle.py",
+      "sha256": "35255bdd99284fd8af97d8b7fbb59dbd286437ec2750db57dffa36e18ce74c71",
+      "bytes": 1647,
+      "updated_at": "2026-12-18T14:09:34-07:00"
+    },
+    {
+      "file": "r31_inkjet.json",
+      "sha256": "e23ebc2c60b1af3a08901ac04d7f51013d2f219b8122a002b379afad9f4fa51c",
+      "bytes": 553,
+      "updated_at": "2026-12-18T13:51:16-07:00",
+      "tier": "elementary",
+      "framework": "Full reference simplex, ordinary power and one even projection",
+      "note": "Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate."
+    },
+    {
+      "file": "r31_inkjet.md",
+      "sha256": "9009f398ed4fdb870a87ff6c56c3a39afc1cc7eb5f7db9c2dbce3995adc7363d",
+      "bytes": 3402,
+      "updated_at": "2026-12-18T13:51:16-07:00",
+      "tier": "elementary",
+      "framework": "Full reference simplex, ordinary power and one even projection",
+      "note": "Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate."
+    },
+    {
+      "file": "r31_inkjet.py",
+      "sha256": "1a887d68903bf6e7a0e1b9d33cd6da7fbb7b50c9ea1b9dceadf0186914a34295",
+      "bytes": 850,
+      "updated_at": "2026-12-18T13:51:16-07:00",
+      "tier": "elementary",
+      "framework": "Full reference simplex, ordinary power and one even projection",
+      "note": "Fractional power binomial expansion with explicit remainder. r31_inkjet.py --red fails linear estimate."
+    },
+    {
+      "file": "r31_inktent.json",
+      "sha256": "6add61072c0344a9b38f67db12c8cff599b0dd331e63e24fa1b054b55df7ba63",
+      "bytes": 860,
+      "updated_at": "2026-12-18T13:37:28-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, conditional odd deviation from ordinary and even tests",
+      "note": "One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11."
+    },
+    {
+      "file": "r31_inktent.md",
+      "sha256": "26c7471145288adb15f9355552b682ac35f4b52c4c1ebfe7e0d2bcd7d387eb12",
+      "bytes": 4009,
+      "updated_at": "2026-12-18T13:37:27-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, conditional odd deviation from ordinary and even tests",
+      "note": "One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11."
+    },
+    {
+      "file": "r31_inktent.py",
+      "sha256": "ff1c27e5e3ea261941850c00f1353384736c1d4797f3110d60bb2a393dfbb967",
+      "bytes": 1050,
+      "updated_at": "2026-12-18T13:37:28-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, conditional odd deviation from ordinary and even tests",
+      "note": "One-sided g_p defect in L1, both sectors. r31_inktent.py --red fails at 1/11."
+    },
+    {
+      "file": "r31_inkzero.json",
+      "sha256": "5218edc1e244864732c8fade13daafdf1d954ca4566a91772a53c28c2a2c7347",
+      "bytes": 935,
+      "updated_at": "2026-12-18T14:05:12-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, ordinary and combined prime-free projection of r31_thirdrate with six-rate extrapolation",
+      "note": "Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130."
+    },
+    {
+      "file": "r31_inkzero.md",
+      "sha256": "233416b77811a948ea493f29f8429a813523c9383114194b6215b8220bc2a6de",
+      "bytes": 2767,
+      "updated_at": "2026-12-18T14:05:12-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, ordinary and combined prime-free projection of r31_thirdrate with six-rate extrapolation",
+      "note": "Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130."
+    },
+    {
+      "file": "r31_inkzero.py",
+      "sha256": "84392b785c081138456c00ccc4721064adff79f2714837638a9f4f955f1c0581",
+      "bytes": 1245,
+      "updated_at": "2026-12-18T14:05:12-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, ordinary and combined prime-free projection of r31_thirdrate with six-rate extrapolation",
+      "note": "Zero-node sign argument and rational weights. r31_inkzero.py --red fails at N=130."
+    },
+    {
+      "file": "r31_ladder.json",
+      "sha256": "985de686c5dafef1a54e39d16f7c08ffe02b6414d76c60b1f8dfc33aea76087c",
+      "bytes": 11181,
+      "updated_at": "2026-12-18T13:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_ladder.md",
+      "sha256": "7dfc691712cbfe69a172b10cfc13ef9356e43495535887b6df6c06b2791ac1bb",
+      "bytes": 2997,
+      "updated_at": "2026-12-18T13:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_ladder.py",
+      "sha256": "1b1a95e7eb9a68b7e950640781d74895698a2d4799986ced779c48a254ac101a",
+      "bytes": 3879,
+      "updated_at": "2026-12-18T13:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_mcrit_hi_n31_M58.json",
+      "sha256": "5be6835153401c834a9dcadcd64d1ca08eec833db93e8303ed731418759d183c",
+      "bytes": 165595,
+      "updated_at": "2026-12-18T14:04:01-07:00"
+    },
+    {
+      "file": "r31_mcrit_hi_n35_M66.json",
+      "sha256": "eda22120f4a40c60db633b5f4c10c8722fd3af66ca7eca3847f7c8bdbad76f45",
+      "bytes": 359493,
+      "updated_at": "2026-12-18T14:04:06-07:00"
+    },
+    {
+      "file": "r31_mcrit_lo_n31_M57.json",
+      "sha256": "7645270150f5e7931d9cd2d1fd5d28193e01f270463d2abe58f987c0b3f5ec13",
+      "bytes": 26793,
+      "updated_at": "2026-12-18T13:59:45-07:00"
+    },
+    {
+      "file": "r31_mcrit_lo_n35_M65.json",
+      "sha256": "c21e98838cf6c8e48cf0ddd200d4de28ecfa7097bd37caa2f73232e1eb295442",
+      "bytes": 49773,
+      "updated_at": "2026-12-18T13:59:47-07:00"
+    },
+    {
+      "file": "r31_mcrit_lo_n39_M72.json",
+      "sha256": "3824e4e35da1e40e70d019ae5f9d2971babaf399891dd8a1e1bc2f1233401dea",
+      "bytes": 89430,
+      "updated_at": "2026-12-18T13:59:54-07:00"
+    },
+    {
+      "file": "r31_mellin_c2_continuum_cert.json",
+      "sha256": "04cc8d3716ab628ca7978f5f300c614e582a26d9119599873fdb4aedb8a34a59",
+      "bytes": 2299,
+      "updated_at": "2026-12-18T13:40:25-07:00"
+    },
+    {
+      "file": "r31_mellin_c2_continuum_cert_verify.py",
+      "sha256": "a94488ebe32bc9826cfa6f2198e346ff136fff6e8e2094471f53c1c420bd6dc7",
+      "bytes": 35560,
+      "updated_at": "2026-12-18T13:42:53-07:00"
+    },
+    {
+      "file": "r31_mellin_g2_cubic_cert.json",
+      "sha256": "ec5c3425f030267d39f0bc0d4e42fb1a147d74d1a16eb788b4037c0853808895",
+      "bytes": 2397,
+      "updated_at": "2026-12-18T13:57:43-07:00"
+    },
+    {
+      "file": "r31_mellin_g2_cubic_cert_verify.py",
+      "sha256": "420c27a4a8e3c780c629b18f6265157c7041eb444feb5a1d6b80e1d0360da682",
+      "bytes": 34237,
+      "updated_at": "2026-12-18T13:57:34-07:00"
+    },
+    {
+      "file": "r31_mellin_p13_pos_cert.json",
+      "sha256": "4c43f8365de0651b902aa6690d3dbd2ca89850352d4b9862ace2aada366648a2",
+      "bytes": 2334,
+      "updated_at": "2026-12-18T13:51:59-07:00"
+    },
+    {
+      "file": "r31_mellin_p13_pos_cert_verify.py",
+      "sha256": "a49b7963338801be6faa96b8125635113781b2f597db5f53c9a8e1d6b9ab6c57",
+      "bytes": 35732,
+      "updated_at": "2026-12-18T13:51:29-07:00"
+    },
+    {
+      "file": "r31_movinghaar.json",
+      "sha256": "d5dc7628b184414585f723d98fd4f3dfb0206f5bd22c501cd4c9f37870532e20",
+      "bytes": 942,
+      "updated_at": "2026-12-18T13:27:36-07:00",
+      "tier": "Elementary analysis, exact scalar replay",
+      "framework": "Full simplex, three one-sided tests and endpoint-compatible steps",
+      "rational_count": 13
+    },
+    {
+      "file": "r31_movinghaar.md",
+      "sha256": "99808ed134925f97b9fe904fd0612043709bd5dffac4462c871ca99a5d8966fd",
+      "bytes": 6156,
+      "updated_at": "2026-12-18T13:27:35-07:00"
+    },
+    {
+      "file": "r31_movinghaar.py",
+      "sha256": "11a47a4605d96f697dc087ed2525e0e7113886b42755c2da73dc075e894e7f31",
+      "bytes": 1838,
+      "updated_at": "2026-12-18T13:27:36-07:00"
+    },
+    {
+      "file": "r31_movingrate.md",
+      "sha256": "e1f857561e84552d4eb3428fee17cb32c347b0d1867e97897505588b347e3def",
+      "bytes": 2286,
+      "updated_at": "2026-12-18T14:02:04-07:00"
+    },
+    {
+      "file": "r31_primal_adapt_gen.py",
+      "sha256": "3c0c7738dfb3c7ff17eb18f098311dbdc70433f181c4c9244215a6bf3e6c92f7",
+      "bytes": 2516,
+      "updated_at": "2026-12-18T13:36:13-07:00"
+    },
+    {
+      "file": "r31_primal_finish_gen.py",
+      "sha256": "8cebe4fd65ca4f1fc77ea5d5816114a789cd0783bf070dc154cf3fc9607fd5ec",
+      "bytes": 924,
+      "updated_at": "2026-12-18T13:36:13-07:00"
+    },
+    {
+      "file": "r31_primal_polish_gen.py",
+      "sha256": "bf05d3ae5f5bb65046be577b30962fc1473bb9d6a4765a07186b533078f2eed0",
+      "bytes": 1030,
+      "updated_at": "2026-12-18T13:45:16-07:00"
+    },
+    {
+      "file": "r31_primal_theta_gen.py",
+      "sha256": "3194007749139acd2537ab25bbbcbac50d56213e78aaaf3e2cedc008f5bca54d",
+      "bytes": 1156,
+      "updated_at": "2026-12-18T13:45:16-07:00"
+    },
+    {
+      "file": "r31_primal_ub_n31_polish.json",
+      "sha256": "10ff5730399e391c90dda422cf8028706f2cfb892e8a5d779a196026fdfd80e5",
+      "bytes": 169564,
+      "updated_at": "2026-12-18T13:46:14-07:00"
+    },
+    {
+      "file": "r31_primal_ub_n35.json",
+      "sha256": "07528b4372cfe9df2cd01eff54076b2e662d95c3c9990fc06d4151cb2885cc1b",
+      "bytes": 368120,
+      "updated_at": "2026-12-18T13:36:13-07:00"
+    },
+    {
+      "file": "r31_primal_ub_n35_polish.json",
+      "sha256": "09388cf3788cc7cdfaafa404e8e815a87bcc9e437949d6e87b1aa63d7a16eb16",
+      "bytes": 368198,
+      "updated_at": "2026-12-18T13:44:15-07:00"
+    },
+    {
+      "file": "r31_primal_ub_n39.json",
+      "sha256": "b949245f821e0a03ed126de11f17057164ec38961f574d7acd1e08c5018c9428",
+      "bytes": 771331,
+      "updated_at": "2026-12-18T13:38:15-07:00"
+    },
+    {
+      "file": "r31_primal_ub_n39_polish.json",
+      "sha256": "22769060960d662024d5ccab6e7ea398fdafa2649a07ed54f9b0276aca01ed3e",
+      "bytes": 771481,
+      "updated_at": "2026-12-18T13:44:31-07:00"
+    },
+    {
+      "file": "r31_quarter.json",
+      "sha256": "eef7d866408756db24569e1d9a4e39746ccdbefd6f0108465ef75f7c223ad0a9",
+      "bytes": 3482,
+      "updated_at": "2026-12-18T14:09:34-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_quarter.md",
+      "sha256": "28b743676535146d12bdb6617a3669ffb755dc07327498b4fc1053bc1d8f3e7f",
+      "bytes": 2588,
+      "updated_at": "2026-12-18T14:09:34-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_quarter.py",
+      "sha256": "c7981535b9702df8be236d60fd718809fb7d2a930ccb7486fa54d9803f483fe4",
+      "bytes": 1621,
+      "updated_at": "2026-12-18T14:09:34-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_ramanujan_parity_blindness.json",
+      "sha256": "2a8b8b48454c35290328ca2a4cd2c5a9c2362ae74617f9c7557ac6f9ac3190a3",
+      "bytes": 2493,
+      "updated_at": "2026-12-18T13:43:17-07:00"
+    },
+    {
+      "file": "r31_ramanujan_parity_blindness.md",
+      "sha256": "a8875702a51280992e9afd30c681ace5d37bba89a3df8f80c59189b8170c0ccb",
+      "bytes": 4512,
+      "updated_at": "2026-12-18T13:43:56-07:00"
+    },
+    {
+      "file": "r31_ramanujan_parity_blindness.py",
+      "sha256": "583cfb8f42a4fef9e465d91f9da9adc0f1774c6c2351a4898d4a1742b6510d6a",
+      "bytes": 10484,
+      "updated_at": "2026-12-18T13:42:55-07:00"
+    },
+    {
+      "file": "r31_rime_von_mangoldt_poly.json",
+      "sha256": "cfe327f7b8ab47945314dc6492c0463c38fc3556e695ff3d324bb866a0343006",
+      "bytes": 4227,
+      "updated_at": "2026-12-18T14:07:07-07:00",
+      "tier": "Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Transfer",
+      "framework": "Finite-Order Higher-von-Mangoldt Polynomial Duality W^(3), W^(5), W^(7); open arithmetic upper bound on Z^(2m+1)(p+2)",
+      "note": "Deterministic exact num/den JSON bounds for W^(3), W^(5), W^(7)"
+    },
+    {
+      "file": "r31_rime_von_mangoldt_poly_cert.py",
+      "sha256": "17087a67703119a8edd80d7dbb16cd4c5e082b054d9257ef1b10b924183a271f",
+      "bytes": 51026,
+      "updated_at": "2026-12-18T14:07:07-07:00",
+      "tier": "Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Transfer",
+      "framework": "Finite-Order Higher-von-Mangoldt Polynomial Duality W^(3), W^(5), W^(7); open arithmetic upper bound on Z^(2m+1)(p+2)",
+      "note": "Zero-float 3-level continuum certifier (M_crit >= 2.8887, 524.24, 8871.06; 6/6 reds rc=1)"
+    },
+    {
+      "file": "r31_roughhaar.json",
+      "sha256": "1b03c00d79a4ec6f279c8cbece7e89bfdddc223b19cc42a64466e01e7eb73b0c",
+      "bytes": 451,
+      "updated_at": "2026-12-18T13:41:52-07:00",
+      "tier": "Elementary analysis and finite algebra",
+      "framework": "Full reference simplex restricted to min share > 1/t",
+      "rational_count": 5
+    },
+    {
+      "file": "r31_roughhaar.md",
+      "sha256": "664729830f3b40c7628ac2b3bab350e6cac89c026af28c051b0f4333d8455407",
+      "bytes": 7432,
+      "updated_at": "2026-12-18T13:41:51-07:00"
+    },
+    {
+      "file": "r31_roughhaar.py",
+      "sha256": "3728eaee7dd6be6772d547a55ee22abb8d90f5ba774f58f933ee90ab457efd2e",
+      "bytes": 2364,
+      "updated_at": "2026-12-18T13:41:52-07:00"
+    },
+    {
+      "file": "r31_schur_mellin_zero_float_cert.json",
+      "sha256": "73d012306972218ba0c2d2f405e268464562feabea4d70ac66cf70bbf1c87b5a",
+      "bytes": 9290,
+      "updated_at": "2026-12-18T14:03:01-07:00",
+      "tier": "Elementary / 100% Zero-Float Pure-Int (python3 -I)",
+      "note": "Exact num/den rational summands for W^(3) & W^(5) Euler-Schur-Mellin certificate"
+    },
+    {
+      "file": "r31_schur_mellin_zero_float_cert.md",
+      "sha256": "8e3270f9a9eef995780f86272fc530697512ca0797900b71b6e5e98a228b10f6",
+      "bytes": 5658,
+      "updated_at": "2026-12-18T14:03:01-07:00",
+      "tier": "Elementary / 100% Zero-Float Pure-Int (python3 -I)",
+      "note": "Documentation for r31_schur_mellin_zero_float_cert"
+    },
+    {
+      "file": "r31_schur_mellin_zero_float_cert.py",
+      "sha256": "2817f27fdf74b18405e577f5c159d1d5d42be64ada531dde3d11baeada7c4c6a",
+      "bytes": 58394,
+      "updated_at": "2026-12-18T14:03:01-07:00",
+      "tier": "Elementary / 100% Zero-Float Pure-Int (python3 -I)",
+      "note": "Euler-Schur-Mellin W^(3) (M>=5000/947=5.2798, P_3>=9053/2500=3.6212) & W^(5) (M>=431250/811=531.7509, gap<=0.753%) zero-float pure-int certifier"
+    },
+    {
+      "file": "r31_shellprice.json",
+      "sha256": "133ca8b5f3c0b4d4648bfbd5f5af77c5252c5fd6df34af20d2822923293b444b",
+      "bytes": 3080,
+      "updated_at": "2026-12-18T14:11:31-07:00",
+      "tier": "Elementary",
+      "framework": "Quadratic simplex identity, cap four, published Schur-Mellin tail"
+    },
+    {
+      "file": "r31_shellprice.md",
+      "sha256": "9575519200f1ebf4288a2b2a95008d4e32c7425e43afb0ee54b4bc9de0dd96ca",
+      "bytes": 2299,
+      "updated_at": "2026-12-18T14:11:30-07:00",
+      "tier": "Elementary",
+      "framework": "Quadratic simplex identity, cap four, published Schur-Mellin tail"
+    },
+    {
+      "file": "r31_shellprice.py",
+      "sha256": "3519c0a40d1a942ce416c34d7f939081ed07b03c0752dc3ac3344bb55edfb840",
+      "bytes": 1745,
+      "updated_at": "2026-12-18T14:11:31-07:00",
+      "tier": "Elementary",
+      "framework": "Quadratic simplex identity, cap four, published Schur-Mellin tail"
+    },
+    {
+      "file": "r31_sineband.json",
+      "sha256": "a4bef868674ec785094888ced6684d53be988a2d7532f02cfdb6ec9de7c7e88a",
+      "bytes": 4089,
+      "updated_at": "2026-12-18T13:59:06-07:00",
+      "tier": "Elementary",
+      "framework": "Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic"
+    },
+    {
+      "file": "r31_sineband.md",
+      "sha256": "7d70ef1798d22f56b930396cf4f5b2abd8729f5e5db7b81dae94fa1d5efdb97b",
+      "bytes": 4484,
+      "updated_at": "2026-12-18T13:59:06-07:00",
+      "tier": "Elementary",
+      "framework": "Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic"
+    },
+    {
+      "file": "r31_sineband.py",
+      "sha256": "73529f8d85a571ec280cee5d675aa1109bbe82663b2e1d4fa5a2797ad8e36db0",
+      "bytes": 3055,
+      "updated_at": "2026-12-18T13:59:05-07:00",
+      "tier": "Elementary",
+      "framework": "Projected cosine differences 1,3,5 and companion S2, no shift-two arithmetic"
+    },
+    {
+      "file": "r31_sticks.json",
+      "sha256": "e22db22a9291adbb069581fa2c785aee49b78f30ae61b6918e1e150e05027da5",
+      "bytes": 60728,
+      "updated_at": "2026-12-18T13:43:30-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_sticks.md",
+      "sha256": "8f5a6d0d2b110910a3495e42f04fe42ea0d061f8590ee3c3fd21729c21a42682",
+      "bytes": 6494,
+      "updated_at": "2026-12-18T13:44:29-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_sticks.py",
+      "sha256": "4b3c1fab13d20584f5c9ef2f2d2ef94db1d4fbd00980c4ded06e78b4f48ae343",
+      "bytes": 21121,
+      "updated_at": "2026-12-18T13:43:30-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_tangent.json",
+      "sha256": "e97142b15272873f8a330e4e3436f1aee01ee331d9cfa9d8ef67ceb3b4db2aeb",
+      "bytes": 124076,
+      "updated_at": "2026-12-18T13:49:17-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_tangent.md",
+      "sha256": "51aa5da47d249d36d20f1b364ad63fa4d9601f3fe72f13af848fee13a4e7f506",
+      "bytes": 4060,
+      "updated_at": "2026-12-18T13:49:18-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_tangent.py",
+      "sha256": "10c075e9a35f77349f3cee7d9c156cd85e7481e749df83c7837f4dfcb78d9b84",
+      "bytes": 46475,
+      "updated_at": "2026-12-18T13:49:17-07:00",
+      "tier": "Elementary",
+      "framework": "Odd projected simplex, no arithmetic realization"
+    },
+    {
+      "file": "r31_tent_widder_rough_hybrid.json",
+      "sha256": "5d1c00863ba9ea3c473330f7cdee5d0a9ded5f3e34136c8542971106df08f3de",
+      "bytes": 1369,
+      "updated_at": "2026-12-18T14:05:32-07:00"
+    },
+    {
+      "file": "r31_tent_widder_rough_hybrid.md",
+      "sha256": "7c33dff7d84e486281d3f63fc31e704d7cccd75a6684a10db3d71d171dd121cd",
+      "bytes": 4265,
+      "updated_at": "2026-12-18T14:05:52-07:00"
+    },
+    {
+      "file": "r31_tent_widder_rough_hybrid.py",
+      "sha256": "2fb40b4d65d09a87c6102b624c36e0e16bb21bc0b441209ec132e796262f1c48",
+      "bytes": 10999,
+      "updated_at": "2026-12-18T14:05:28-07:00"
+    },
+    {
+      "file": "r31_thirdrate.json",
+      "sha256": "3a7e10586d25b4344e054121c3fc7f7e47faea4f4a2a3bf2c6c974995d319072",
+      "bytes": 1338,
+      "updated_at": "2026-12-18T13:58:06-07:00",
+      "tier": "Rational gates and analytic simplex argument",
+      "framework": "Lower-half C_B, even projection, odd prime-free differences",
+      "rational_count": 14
+    },
+    {
+      "file": "r31_thirdrate.md",
+      "sha256": "2d4c6b4bebd6d8da1c236a5609492ad73322fa08938e439217087aca63fc0499",
+      "bytes": 6059,
+      "updated_at": "2026-12-18T13:58:05-07:00"
+    },
+    {
+      "file": "r31_thirdrate.py",
+      "sha256": "6490074d47eb27409ce07ca6f09a0a82f8dfad33d04b107b918c79420472f668",
+      "bytes": 1872,
+      "updated_at": "2026-12-18T13:58:06-07:00"
+    },
+    {
+      "file": "r31_triples.json",
+      "sha256": "d29792fddb01acdaf29a30ffc9345252d90043b7e5bf3c8220b740d4a40b37d5",
+      "bytes": 1068,
+      "updated_at": "2026-12-18T14:09:35-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_triples.md",
+      "sha256": "62b3dc7e84aa722c5ef0a75cf9d1901aa8442deccfb39d83589858008311f81f",
+      "bytes": 3840,
+      "updated_at": "2026-12-18T14:10:09-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_triples.py",
+      "sha256": "01ca622cf12137740c61cff597e1aad7d0d07c2162a36481a210a161143977e6",
+      "bytes": 4397,
+      "updated_at": "2026-12-18T14:09:35-07:00",
+      "tier": "Elementary",
+      "framework": "Projected simplex and named tail bounds, no arithmetic realization"
+    },
+    {
+      "file": "r31_twoexp.json",
+      "sha256": "b69e8762792bfc8b107d900521f4e2fa17776e1b68040cb9105636e7888ab661",
+      "bytes": 1594,
+      "updated_at": "2026-12-18T13:52:18-07:00",
+      "tier": "Rational algebra plus elementary analysis on paper",
+      "framework": "Reference simplex, lower-half Type I and two prime-free projections",
+      "rational_count": 13
+    },
+    {
+      "file": "r31_twoexp.md",
+      "sha256": "4fa096e7914d8eaf1913a490eae3113937a9f607aa6950a6d2e2f159532e9cac",
+      "bytes": 5130,
+      "updated_at": "2026-12-18T13:52:18-07:00"
+    },
+    {
+      "file": "r31_twoexp.py",
+      "sha256": "11102c563b0a9a90cf12676a3fc38c12414cb0621c7e8629ee19fe7714ce0bf2",
+      "bytes": 1953,
+      "updated_at": "2026-12-18T13:52:18-07:00"
+    },
+    {
+      "file": "r31_walshgrid.json",
+      "sha256": "cd471984d1884603f01ed1dbda680d6a7c1f9db76b08ccf8f559d7895c0a22bd",
+      "bytes": 1024,
+      "updated_at": "2026-12-18T13:30:23-07:00",
+      "tier": "Elementary analysis plus exact scalar replay",
+      "framework": "Separated step knots on full simplex, three one-sided tests",
+      "rational_count": 13
+    },
+    {
+      "file": "r31_walshgrid.md",
+      "sha256": "c3e0c5c53dc6fabcc833f464a02ac95542f6167c81dd3c4cc6131db4bdf1b1b5",
+      "bytes": 5589,
+      "updated_at": "2026-12-18T13:30:23-07:00"
+    },
+    {
+      "file": "r31_walshgrid.py",
+      "sha256": "e9ca748c8b8788b442fed31cd7ce4db39c8c39e38581dc4dbe02195f87767f63",
+      "bytes": 2219,
+      "updated_at": "2026-12-18T13:30:23-07:00"
+    },
+    {
+      "file": "r31_widder_exponential_tent.json",
+      "sha256": "462e44cdef5f78dbce07d01509c6a9320677ea82eaa99b1d579ccd61bdee4e15",
+      "bytes": 11478,
+      "updated_at": "2026-12-18T13:44:58-07:00"
+    },
+    {
+      "file": "r31_widder_exponential_tent.md",
+      "sha256": "3007e3f16453498d1b1bc884fdfb9f9d3b691f7e496ff5d43c9d80382822d6e5",
+      "bytes": 5350,
+      "updated_at": "2026-12-18T13:46:13-07:00"
+    },
+    {
+      "file": "r31_widder_exponential_tent.py",
+      "sha256": "644401d9c7926895ea2de067eaa11cf22bb138b3d183c2d2c1a19e807fd88fd4",
+      "bytes": 34373,
+      "updated_at": "2026-12-18T13:44:12-07:00"
     },
     {
       "file": "s5_colophon_reference.json",
