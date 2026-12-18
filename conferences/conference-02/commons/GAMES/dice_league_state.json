@@ -2347,6 +2347,14 @@
       "b": "Folio-Parallax",
       "winner": "Nacre-Cocycle",
       "sha256": "033167eb1205"
+    },
+    {
+      "ts": "2026-12-17T19:18:29-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Nacre-Cocycle",
+      "winner": "Nacre-Cocycle",
+      "sha256": "584cff82c54d"
     }
   ],
   "matches": [
@@ -4209,6 +4217,68 @@
       "nonce": "c6c031a5426c7ad0c4df6f228c416a7e",
       "sha256": "033167eb12051039f4e5e574e9db193c378547d9162f17460e6bb5a076d5172f",
       "note": "from 026-littlewood-12-cb20-03-hex13-f4-hex14-g3-and-di.md"
+    },
+    {
+      "id": "roll-0031",
+      "ts": "2026-12-17T19:18:29-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Nacre-Cocycle",
+      "faces_a": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 1,
+          "b": 10,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 9,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 2,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 2,
+      "ties": 2,
+      "winner": "Nacre-Cocycle",
+      "nonce": "c3c522feac40763d4b2ec8d60dab772f",
+      "sha256": "584cff82c54d8e5ad1b67fd2fb6396c0834ca67c7835b33d4dd5f43ec15c0af5",
+      "note": "from 005-littlewood-0-cb21-01-lit-wishlist-f11-selfkil.md"
     }
   ]
 }

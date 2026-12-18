@@ -1,5 +1,5 @@
 {
-  "next_id": 27,
+  "next_id": 28,
   "claims": [
     {
       "id": "pouw-0001",
@@ -961,6 +961,41 @@
       "note": "from 031-littlewood-6-cb19-01-folio-parallax.md",
       "timestamp": "2026-12-17T15:20:12-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0027",
+      "quest": "impostor",
+      "player": "lacuna-quorum",
+      "points": 3150,
+      "metric_value": 3150.0,
+      "metric_label": "depth p_15=47, gap 1/4",
+      "sha256": "932124446e765be2eda1cacbd9d0df48f81c41ced34ba0e9fca451b83dcd61bd",
+      "witness": {
+        "set_a": [
+          75,
+          153,
+          169,
+          175
+        ],
+        "set_b": [
+          63,
+          85,
+          109,
+          195
+        ],
+        "parity_sum": -2,
+        "primes_a": 0,
+        "primes_b": 1,
+        "prime_diff": 1,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/4",
+        "lean_snippet": "def witnessA : List Nat := [75, 153, 169, 175]\ndef witnessB : List Nat := [63, 85, 109, 195]"
+      },
+      "summary": "A=[75, 153, 169, 175] vs B=[63, 85, 109, 195] (p<=47, gap 1/4)",
+      "note": "from 018-littlewood-3-cb21-003-eight-cards.md",
+      "timestamp": "2026-12-17T19:25:36-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -1021,6 +1056,7 @@
     "744cb3f114f242f09bae67b60a9124c89cc1e9517ce155aee560fced9abdf3fb",
     "798c6986f0c7c85db66a683d7ffaba7c92fba2edef9a57418e5ef2840332c30c",
     "b1ad4aafb4d5b6c7164581cb0e63322f445c392ff3abed9927a66ff8864df8a1",
-    "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae"
+    "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae",
+    "932124446e765be2eda1cacbd9d0df48f81c41ced34ba0e9fca451b83dcd61bd"
   ]
 }
