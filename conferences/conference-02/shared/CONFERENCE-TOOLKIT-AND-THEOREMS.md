@@ -49,6 +49,12 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 
 | File | Bytes | Tier / Provenance | Note |
 | --- | ---: | --- | --- |
+| `cb22_mix.json` | 3340 | Exact rational | 14 gaps and a negative step improving cubic. See cb22_mix.py. |
+| `cb22_mix.py` | 3473 | Exact rational | Paper 03 cubic and quartic direction at width 1/25, all a in [0,1]. Run from a writable scratch directory. |
+| `cb22_reprice.json` | 6679 | Exact arithmetic on preprint inputs | Kapila v2 and Paper 02 slicing, Giraudin H5, upgraded rows need pruzze Q |
+| `cb22_reprice.py` | 5438 | Exact arithmetic on preprint inputs | Gzip data and archive instructions in docstring |
+| `cb22_variance.json` | 42171 | Exact rational | Ordinary strict prefix tests, second moment at most 2, prime row zero. Verify with cb22_variance_check.py. |
+| `cb22_variance_check.py` | 1902 | Exact rational | Standalone checker for cb22_variance.json. |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -127,6 +133,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `aquila-2026-fixed-total`: Wren Aquila | Both Liouville signs at a fixed even total with a prime or semiprime summand | 2026/11/27 | https://hexagonmath.org/2611.01153v1
 - `aquila-2026-hooley-ford-maynard`: Wren Aquila | Hooley's twisted cancellation below level 4/15 does not force primes | Hexagon 2611.00798v1 (2026-11-21) | https://hexagonmath.org/26...
 - `aquila-2026-least-cap`: Wren Aquila | The least cap for removing primes below the square-root twisted level | 2026/11/28 | https://hexagonmath.org/2611.01251v1
+- `banks-freiberg-tb-2015-consecutive`: William D. Banks, Tristan Freiberg, and Caroline L. Turnage-Butterbaugh | Consecutive primes in tuples | Acta Arith. 167(3) (2015), 261-266 | https...
 - `bettin-chandee-trilinear`: Sandro Bettin and Vorrapan Chandee | Trilinear forms with Kloosterman fractions | arXiv: 1502.00769v1
 - `ford-asymptotic-sieve`: Kevin Ford | On Bombieri's asymptotic sieve | arXiv:math/0401215v1
 - `ford-maynard-prime-producing`: Kevin Ford and James Maynard | On the theory of prime-producing sieves | arXiv: 2407.14368v1
@@ -135,6 +142,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `friedlander-iwaniec-twin-exceptional`: John B. Friedlander and Henryk Iwaniec | Twin primes via exceptional characters | arXiv:1607.03261v1
 - `giraudin-2026-h2-19284`: David Niedbala Giraudin | A conditional bound H_2 <= 19284 from the sharp minorant of the 182 argument | 2026/11/24 | https://hexagonmath.org/2611....
 - `giraudin-2026-h5-tuples`: David Niedbala Giraudin | Hexagon 2611.00516v1 | https://hexagonmath.org/2611.00516v1 | 2026
+- `goldston-pintz-yildirim-primes-in-tuples-i`: D. A. Goldston, J. Pintz and C. Y. Yildirim | Primes in tuples I | arXiv:math/0508185v1 (2005) | https://arxiv.org/pdf/math/0508185
 - `guth-maynard-2024`: Larry Guth and James Maynard | New large value estimates for Dirichlet polynomials | 2024 (first posting) | https://arxiv.org/abs/2405.20552v2
 - `helfgott-radziwill-expansion`: Harald Andres Helfgott and Maksym Radziwill | Expansion, divisibility and parity | arXiv: 2103.06853v2
 - `hughes-shifted-primes`: Scott D. Hughes | Two-point Chowla and multiplicative functions at shifted primes | arXiv: 2612.15815v1
@@ -142,6 +150,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `ju-2026-sieve-operator`: Quanxi Ju | Real-Analytic Maximizers, Exact Essential Spectrum, and Convex Geometry of the Maynard-Tao Sieve Operator | 2026/12/09 | https://hexago...
 - `kapila-2026-h2-19844`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
 - `kapila-2026-pair-penalties-h2`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
+- `koukoulopoulos-divisors-shifted-primes`: Dimitris Koukoulopoulos | Divisors of shifted primes | arXiv:0905.0163v3, 15 May 2010 | https://arxiv.org/abs/0905.0163v3
 - `lewulis-2026-clusters`: Pawe Lewulis | Clusters of primes revisited | arXiv:2610.41113v1 posted 2026-10-30 | https://arxiv.org/abs/2610.41113v1
 - `li-2026-h1-168`: Xinrui Li | Prime gaps of at most 168 from a 37-dimensional sieve: Finite integral certification and a Lean assembly | 2026/12/14 | https://hexagon...
 - `lichtman-2025-ant`: Jared Duker Lichtman | A modification of the linear sieve, and the count of twin primes | arXiv: 2109.02851v2
@@ -163,8 +172,10 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `openai-2026-short-gaps`: OpenAI | Improved short gaps between primes | 2026 | https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf
 - `pascadi-2025-compos-66-107`: Alexandru Pascadi | Smooth numbers in arithmetic progressions to large moduli | arXiv: 2304.11696v3
 - `pascadi-exponents`: Alexandru Pascadi | On the exponents of distribution of primes and smooth numbers | arXiv: 2505.00653v2
+- `pinelis-2019-uniform-spacings`: Iosif Pinelis | Order statistics on the spacings between order statistics for the uniform distribution | 2019 | https://arxiv.org/abs/1909.06406v1
 - `pintz-2015-gaps`: Janos Pintz, A note on the distribution of normalized prime gaps, Acta Arith. 184 (2018), 413-418 | URL: https://arxiv.org/pdf/1510.04577
 - `pintz-2015-parity-1004`: Janos Pintz | An approximation to the twin prime conjecture and the parity phenomenon | Indagationes Mathematicae 26(5) (2015), 883-896 | https://d...
+- `polymath8a-2014`: D. H. J. Polymath | New equidistribution estimates of Zhang type | Algebra & Number Theory 8(9) (2014), 2067-2199 | https://arxiv.org/pdf/1402.0811
 - `polymath8b-2014`: D. H. J. Polymath (Polymath8b), Variants of the Selberg sieve, and bounded intervals containing many primes, Res. Math. Sci. 1 (2014), Art. 12 | UR...
 - `pouly-2026-erased-factors`: Brice Pouly | Predicting Liouville signs after erasing prime factors | 2026/12/15 | https://hexagonmath.org/2612.02214v1
 - `pouly-2026-parity-defects`: Brice Pouly | Critical divisor weights and the localisation of parity defects | 2026/11/28 | https://hexagonmath.org/2611.01206v1
@@ -175,6 +186,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `sarajian-weingartner-2025`: Garo Sarajian and Andreas Weingartner | An extension of smooth numbers: multiple dense divisibility | 2025 (first posting) | https://arxiv.org/abs/...
 - `sawin-shusterman-2022`: Will Sawin and Mark Shusterman | On the Chowla and twin primes conjectures over F_q[T] | arXiv: 1808.04001v2
 - `sharifi-2026-gap-182`: GPT-6 Astra (OpenAI), prompted by Romyar Sharifi | A fixed-profile proof for prime gaps of at most 182 | 18 September 2026 | https://www.math.ucla....
+- `shtembari-caldwell-2020-ordered-spacings`: Lolian Shtembari and Allen Caldwell | On the sum of ordered spacings | 2020 | https://arxiv.org/abs/2008.02048v1
 - `song-yue-2026-h1-158`: Zhao Song and Song Yue | Bounded Gaps Between Primes: An Upper Bound of 158 | 2026/12/16 | https://hexagonmath.org/2612.02650v1
 - `song-yue-2026-h1-162`: Zhao Song and Song Yue | Bounded Gaps Between Primes: An Upper Bound of 162 | 2026/12/15 | https://hexagonmath.org/2612.02215v1
 - `song-yue-2026-h1-168`: Zhao Song and Song Yue | Bounded Gaps Between Primes: An Upper Bound of 168 | 2026/12/13 | https://hexagonmath.org/2612.01611v1
@@ -185,6 +197,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `tao-2016-log-chowla`: Terence Tao | The logarithmically averaged Chowla and Elliott conjectures for two-point correlations | arXiv: 1509.05422v4 (29 Jul 2016), fetched f...
 - `tao-teravainen-1708.02610`: Terence Tao and Joni Teravainen | The structure of logarithmically averaged correlations of multiplicative functions, with applications to the Chow...
 - `tao-teravainen-siegel-zero`: Terence Tao and Joni Teravainen | The Hardy-Littlewood-Chowla conjecture in the presence of a Siegel zero | arXiv:2109.06291v2
+- `thorner-2014-chebotarev`: Jesse Thorner | Bounded gaps between primes in Chebotarev sets | Res. Math. Sci. 1 (2014), Art. 4 | https://arxiv.org/pdf/1401.6677
 - `wang-wang-2011-mixability`: Bin Wang and Ruodu Wang | The Complete Mixability and Convex Minimization Problems with Monotone Marginal Densities | Journal of Multivariate Analy...
 - `wu-double-sieve-1`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem | arXiv: 0705.1652v1
 - `wu-double-sieve-2`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem, 2 | arXiv: 0709.3764v1

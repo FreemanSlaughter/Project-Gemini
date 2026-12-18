@@ -1,0 +1,5 @@
+{
+  "tier": "Exact arithmetic on preprint inputs",
+  "framework": "Kapila v2 and Paper 02 slicing, Giraudin H5, upgraded rows need pruzze Q",
+  "note": "Gzip data and archive instructions in docstring"
+}

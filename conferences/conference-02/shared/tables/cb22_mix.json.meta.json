@@ -1,0 +1,4 @@
+{
+  "tier": "Exact rational",
+  "note": "14 gaps and a negative step improving cubic. See cb22_mix.py."
+}

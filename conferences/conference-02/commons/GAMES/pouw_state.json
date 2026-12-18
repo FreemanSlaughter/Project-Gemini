@@ -1,5 +1,5 @@
 {
-  "next_id": 28,
+  "next_id": 29,
   "claims": [
     {
       "id": "pouw-0001",
@@ -996,6 +996,39 @@
       "note": "from 018-littlewood-3-cb21-003-eight-cards.md",
       "timestamp": "2026-12-17T19:25:36-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0028",
+      "quest": "impostor",
+      "player": "lacuna-quorum",
+      "points": 3600,
+      "metric_value": 3600.0,
+      "metric_label": "depth p_15=47, gap 3/3",
+      "sha256": "fd2985382d701addc67b584464c818cb9251d2c7c4d232980cef8c370088e893",
+      "witness": {
+        "set_a": [
+          2,
+          3,
+          5
+        ],
+        "set_b": [
+          27,
+          125,
+          212
+        ],
+        "parity_sum": -3,
+        "primes_a": 3,
+        "primes_b": 0,
+        "prime_diff": 3,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/1",
+        "lean_snippet": "def witnessA : List Nat := [2, 3, 5]\ndef witnessB : List Nat := [27, 125, 212]"
+      },
+      "summary": "A=[2, 3, 5] vs B=[27, 125, 212] (p<=47, gap 3/3)",
+      "note": "from 013-littlewood-3-cb22-001-beads-and-cuts.md",
+      "timestamp": "2026-12-17T20:41:18-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -1057,6 +1090,7 @@
     "798c6986f0c7c85db66a683d7ffaba7c92fba2edef9a57418e5ef2840332c30c",
     "b1ad4aafb4d5b6c7164581cb0e63322f445c392ff3abed9927a66ff8864df8a1",
     "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae",
-    "932124446e765be2eda1cacbd9d0df48f81c41ced34ba0e9fca451b83dcd61bd"
+    "932124446e765be2eda1cacbd9d0df48f81c41ced34ba0e9fca451b83dcd61bd",
+    "fd2985382d701addc67b584464c818cb9251d2c7c4d232980cef8c370088e893"
   ]
 }

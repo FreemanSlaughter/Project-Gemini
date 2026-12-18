@@ -1,0 +1,4 @@
+{
+  "tier": "Exact rational",
+  "note": "Ordinary strict prefix tests, second moment at most 2, prime row zero. Verify with cb22_variance_check.py."
+}

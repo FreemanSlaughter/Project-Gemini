@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-17T20:24:03-07:00",
-  "count": 72,
+  "updated_at": "2026-12-17T20:55:53-07:00",
+  "count": 78,
   "tables": [
+    {
+      "file": "cb22_mix.json",
+      "sha256": "edcd1034429dc1339cec05eea5a273dfc620b8221859da124fa3a076ac6187d3",
+      "bytes": 3340,
+      "updated_at": "2026-12-17T20:53:03-07:00",
+      "tier": "Exact rational",
+      "note": "14 gaps and a negative step improving cubic. See cb22_mix.py."
+    },
+    {
+      "file": "cb22_mix.py",
+      "sha256": "dbe0ffd7693c129b4a36966a4088c4bdd72f1748436511bac3c5f0dad44a949b",
+      "bytes": 3473,
+      "updated_at": "2026-12-17T20:53:03-07:00",
+      "tier": "Exact rational",
+      "note": "Paper 03 cubic and quartic direction at width 1/25, all a in [0,1]. Run from a writable scratch directory."
+    },
+    {
+      "file": "cb22_reprice.json",
+      "sha256": "64f141f28c1f4a5037d222e065a2b7085b34346f70a67f163cad0ae0ddd9b04a",
+      "bytes": 6679,
+      "updated_at": "2026-12-17T20:45:07-07:00",
+      "tier": "Exact arithmetic on preprint inputs",
+      "framework": "Kapila v2 and Paper 02 slicing, Giraudin H5, upgraded rows need pruzze Q",
+      "rational_count": 66
+    },
+    {
+      "file": "cb22_reprice.py",
+      "sha256": "8defd95c79724cbfcfe2105301bdb3c5bb34afb403b928893dc1fe2aae8ee928",
+      "bytes": 5438,
+      "updated_at": "2026-12-17T20:45:05-07:00",
+      "tier": "Exact arithmetic on preprint inputs",
+      "framework": "Kapila v2 and Paper 02 slicing, Giraudin H5, upgraded rows need pruzze Q",
+      "note": "Gzip data and archive instructions in docstring"
+    },
+    {
+      "file": "cb22_variance.json",
+      "sha256": "3fedb58e0dfecdccb8d09a400e4944ba0228f3f714ae97e8645f3ecde75341f7",
+      "bytes": 42171,
+      "updated_at": "2026-12-17T20:55:53-07:00",
+      "tier": "Exact rational",
+      "note": "Ordinary strict prefix tests, second moment at most 2, prime row zero. Verify with cb22_variance_check.py."
+    },
+    {
+      "file": "cb22_variance_check.py",
+      "sha256": "266e29f2a5fcf624a01a49b0c844df8772f1b13fde76e6965aacaf0b66e0c7b5",
+      "bytes": 1902,
+      "updated_at": "2026-12-17T20:55:53-07:00",
+      "tier": "Exact rational",
+      "note": "Standalone checker for cb22_variance.json."
+    },
     {
       "file": "r20_joint_ninthmain_rationals.json",
       "sha256": "ff48db82575dd11db22e8ddbada9ea3b3ecdea3266c08d9fe0b32607f0c71343",

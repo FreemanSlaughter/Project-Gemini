@@ -1,0 +1,4 @@
+{
+  "tier": "Exact rational",
+  "note": "Paper 03 cubic and quartic direction at width 1/25, all a in [0,1]. Run from a writable scratch directory."
+}
