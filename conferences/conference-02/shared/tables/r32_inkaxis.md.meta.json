@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full continuum, normalized even rate noise, ordinary tent or cubic",
+  "note": "Expanding interval and full positive-axis counterexample. --red fails at 5N."
+}

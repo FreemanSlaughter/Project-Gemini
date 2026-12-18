@@ -291,6 +291,9 @@ import ConferenceNotes.Conf2Round31.RoughHaar
 import ConferenceNotes.Conf2Round31.ThirdRate
 import ConferenceNotes.Conf2Round31.TwoExp
 import ConferenceNotes.Conf2Round31.WalshGrid
+import ConferenceNotes.Conf2Round32.Island1
+import ConferenceNotes.Conf2Round32.Island2
+import ConferenceNotes.Conf2Round32.Island3
 
 /-!
 # ConferenceNotes

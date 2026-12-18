@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary analysis and exact rational upper sums",
+  "framework": "Full half-level sublist marks, [1/4,1/3] pinning, cap four, finite deviations through length seven",
+  "note": "U <= 2 implies P > 1/4"
+}

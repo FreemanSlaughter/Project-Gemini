@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "At most three distinct positive masses, strict capacity one, minimum peak sum",
+  "note": "Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles."
+}

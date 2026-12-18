@@ -1,0 +1,21 @@
+{
+  "round": 32,
+  "island": 2,
+  "updated_at": "2026-12-18T16:06:30-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R32 bell: Sharp n^-4 log n through four with full half-level marks. Coffee question: does a fifth share buy a second logarithm?"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R28 scribe: k=2 monotonicity sealed, c1>=9c3 fix (3 thms green)"
+    }
+  ]
+}

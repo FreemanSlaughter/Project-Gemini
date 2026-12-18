@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` defs, `70636` lines, `0` sorry).
+Generated from `295` clean sorry-free modules (`6064` theorems/lemmas, `974` defs, `72178` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `202` modules, `3288` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `205` modules, `3451` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -6980,7 +6980,7 @@ Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` def
 - L39: `theorem mass` -- Lower bound on log(5/3), mass inequality and failed larger cut.
 - L46: `theorem height` -- Seven terms beyond the constant give the exponential comparison.
 - L52: `theorem restore` -- Replacing mass one half on triples pays for one missing prime.
-## `ConferenceNotes.Conf2Round31.Island1` (48 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island1.lean`)
+## `ConferenceNotes.Conf2Round31.Island1` (51 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island1.lean`)
 - L15: `theorem floor_267` -- Denominator 267: the displayed inequality `26519261160 <= 2061569664 + 96817889168 E` gives `E >= 3438933/13613314`.
 - L21: `theorem floor_267_window` -- The floor at 267 clears `101/400`, and is below the `169/668` ceiling.
 - L26: `theorem gap_267` -- The gap to `169/668` is exactly `1721411/4546846876`, which is below `0.000379`.
@@ -7029,7 +7029,10 @@ Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` def
 - L345: `theorem limit_family` -- Sharp odd-grid family `n = 10k+3`, `t = 3k+1`, `r = n-t`, `N = 10tr-n`, `s = t(3r-1)`: `10t - 3n = 1`, `10N = 21n2 - 6n - 1`, `10s - 3N = -1`.
 - L357: `theorem limit_k1` -- The first member `k = 1`: `n = 13`, `N = 347`, and `4/13` goes to `104/347`, across `3/10`.
 - L361: `theorem refine_320` -- The 320-bin interval has width below `277/10^8`.
-## `ConferenceNotes.Conf2Round31.Island2` (18 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island2.lean`)
+- L366: `theorem mcrit_upper_n39` -- n = 39, cap 74: `c.x = 5.8e-8` (printed) is at most `6e-8`, so `V <= 1e-7`.
+- L373: `theorem mcrit_n39_m73` -- n = 39, cap 73: `L = 0.000009538` (printed, minus 1e-9) gives `V >= 1.3e-5`.
+- L378: `theorem mcrit_two_n_law` -- The three zero-price brackets are `(2n-5, 2n-4]`, the left and right ends as integers.
+## `ConferenceNotes.Conf2Round31.Island2` (22 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island2.lean`)
 - L7: `theorem s6_seven_P4_bound` -- The overlap bound for the seventh-length weight in `s6_seven`: the product `P` of seven shares has `P <= (7/2)(7/12)^6` on the giant region, and the fourth p...
 - L11: `theorem s6_seven_cap_gate` -- The exact cap in `s6_seven.json` lies strictly between 1177 and 1178.
 - L18: `theorem s6_seven_heights` -- With the upper endpoints of the `y` and `z` intervals, the height on the giant region, `y + z P^4`, stays below 1178, and the plain `z` and `x` heights are b...
@@ -7049,6 +7052,10 @@ Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` def
 - L156: `theorem r31_sineband_p_floor` -- At `M = 3.262` the same implication forces `p > 0.78116` when `D = 0`.
 - L162: `theorem r31_sineband_D_floor` -- At `M = 3.262` the same implication forces `D > 1.65710` when `p = 0`.
 - L170: `theorem r31_ladder_gates` -- The ladder gates in `r31_ladder`: the `J = 3` and `J = 4` upper endpoints are below `2.30885` and `2.8535`, and the improved `s6_twobrackets` upper endpoints...
+- L178: `theorem r31_triples_M4` -- The `r31_triples` rows: at `M = 4` the row `4.24264069 p + 6.35 T >= 7.77504514 - 4 * 0.316900541` gives `p > 0.0371` at `T = 1` and `p > 0` for `T <= 1.0247...
+- L187: `theorem r31_triples_M3262` -- The `r31_triples` rows at `M = 3.262`: `t = 6.05`, `C = 0.404166261`, `p > 0.0958` at `T = 1`, and `p > 0` for `T <= 1.0672`.
+- L196: `theorem r31_triples_red` -- Red control: at `M = 4` the triple bound `T = 1.025` makes the left side of the row too small to force `p > 0`: with `p = 0` the row fails.
+- L201: `theorem r31_quarter_p` -- The `r31_quarter` balanced-triple bound: at `U = 2`, `T = 1`, the inequality `p + U + (4/3) T >= 4 - 4 (0.0947 + 0.0217326)` forces `p > 0.200936`.
 ## `ConferenceNotes.Conf2Round31.Island3` (50 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Conf2Round31/Island3.lean`)
 - L14: `noncomputable def gP` -- The algebraic Mellin moment profile `g_p(s) = (1 - 2s)(1 - (2s)^p)`.
 - L17: `theorem gP_expand` -- Expanded form of the profile: `(1 - 2s) - (2s)^p + (2s)^(p+1)`.
@@ -7173,3 +7180,166 @@ Generated from `292` clean sorry-free modules (`5901` theorems/lemmas, `970` def
 - L32: `theorem poisson_window`
 - L36: `theorem poisson_survival`
 - L40: `theorem sum_payout`
+## `ConferenceNotes.Conf2Round32.Island1` (53 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round32/Island1.lean`)
+- L14: `theorem share_gate` -- Echo's scalar gate: `D <= F + aC + b(C-Z) + c`, `F + aY <= Mg`, `C <= Y+E`, `C <= Z+E`, `a,b,c >= 0`, `a+b+c <= 9/2`, `E >= 1` give `D <= Mg + 9E/2`.
+- L27: `theorem share_rate` -- The new rate `12231/10000` lies strictly between the lower family `7/6` and the old rate `49/40`.
+- L31: `theorem share_fees` -- The four dual fee numerators `174, 121, 121, 87` sum to `503`, which exceeds `502`.
+- L35: `theorem cap_lower_gate` -- Shared lower gate: `L >= l`, `claim * 0.6931472 <= l`, `claim >= 0` give `claim <= L / log 2`.
+- L44: `theorem cap_upper_gate` -- Shared upper gate: `c.x <= 6e-8` gives `V <= 1e-7`.
+- L51: `theorem lo_n23` -- n = 23, cap 42 = 2n - 4: `L = 0.000924453` gives `V >= 0.001333`.
+- L56: `theorem lo_n27` -- n = 27, cap 49: `L = 0.002678487` gives `V >= 0.003864`.
+- L61: `theorem lo_n22_uncapped` -- n = 22, uncapped (cap `10^30`): `L = 0.510857189` gives `V >= 0.737011`.
+- L68: `theorem cap_law_integers` -- The cap law `(2n-5, 2n-4]` fails at n = 23: `V_23(42) > 0` with `42 = 2n-4`, so `M_eps(23) > 2n - 4`, while the primal at cap `43 = 2n - 3` closes it. At n =...
+- L75: `theorem slope_192` -- The slope check: the n = 3 mod 4 steps `7.63, 7.75, 7.56, 7.65, 7.75` average `7.668`, so the per-unit slope `7.668/4` is between `1.91` and `1.92`.
+- L81: `theorem lo_n30_uncapped` -- n = 30, uncapped (cap `10^30`): `L = 0.438065433` gives `V >= 0.631994`.
+- L86: `theorem lo_n40_cap1e5` -- n = 40, cap `10^5`: `L = 0.380013478` gives `V >= 0.548243`.
+- L91: `theorem sqrt_anchors` -- The three exact anchors satisfy `n V2 >= 3.452`, i.e. `V sqrtn >= 3.45`, at `n = 22, 30, 40`.
+- L98: `theorem common_rate` -- The common-price rate `243/200 = 1.215` lies between `7/6` and `12231/10000`.
+- L102: `theorem halving_gate` -- Echo's halving gate: `2k <= W` and `W' <= k` give `2W' <= W`.
+- L106: `theorem block_cost` -- The block cost `sum _{h = 1, 2, 4, ..., 2^(m-1)} 4/h = 8 - 8/2^m`, which is below `8`.
+- L126: `theorem hole_zero_weight` -- Normalized slack implication: if the minimum slack `m` exceeds `10^-6`, the total weight `w` on the six floors is nonnegative, `m w <= e - q`, and the dual v...
+- L138: `theorem hole_min_slack` -- The exact minimum slack over the six floors at `(36,128,156)/320` exceeds `10^-6`.
+- L144: `theorem gap1_n23` -- Gap 1, n = 23, uncapped (`M = 10^30`): `L = 0.656160732` gives `V >= 0.946639`.
+- L149: `theorem gap4_lo_n22` -- Gap 4, n = 22, cap 10: `L = 0.007663624` gives `V >= 0.011056`.
+- L155: `theorem gap4_cap_ratio` -- Gap 4, n = 22: the escape cap lies in `(10, 12]`, i.e. between `0.45 n` and `0.55 n`. The upper side `V(12) <= 1e-7` is an instance of `cap_upper_gate` with...
+- L161: `theorem pair_gate` -- Pair gate: `y < h <= x < 1 - h`, `D_y > u` and `D_x + D_y <= x` give `x + y < 1` and `D_x < x - u`.
+- L167: `theorem pairs_sum_gate` -- Summation gate: `d - 1 <= F + aZ + c`, `F <= Mg`, `Z <= E`, `E >= 1`, `a, c >= 0`, `a + c <= K` give `d <= 1 + Mg + KE`.
+- L177: `theorem pairs_rates` -- The two universal rates `1.21` and `1.20` lie between `7/6` and the common-price rate `243/200`.
+- L183: `theorem sides_sum` -- Joint side inequality: `7x + 6y >= 11040` and `22x + 27y >= 39636` give `19 (x + y) >= 31612`, via the multipliers `5/3` and `1/3`.
+- L189: `theorem sides_vertex` -- The vertex `(20088, 11524)/19` makes both of those inequalities tight and achieves `x + y = 31612/19`, it also satisfies `14x + 9y >= 19224` and lies in the...
+- L199: `theorem sides_j40` -- The splits at `j = 40`: `3322 + 12062 = 15384`.
+- L202: `theorem gap4_lo_n30` -- Gap 4, n = 30, cap 12: `L = 0.018710060` gives `V >= 0.026992`.
+- L207: `theorem gap5_lo_n27` -- Gap 5, n = 27, cap 6: `L = 0.040503864` gives `V >= 0.058434`.
+- L213: `theorem gap_ladder_ratios` -- Escape-cap ratios at gap 4: the bracket `(12, 14]` at `n = 30` gives `0.4 <= 12/30` and `14/30 < 0.47`, at gap 5 the bracket `(6, 8]` at `n = 27` is below `0...
+- L219: `theorem repeat_gate` -- Repetition gate for positive real `k`: `w < h`, `u < v`, `j x + k h <= 1` and `j D + k v <= x` give `j x + k w < 1` and `j D + k u < x`.
+- L225: `theorem six_fifths_rate` -- The new rate `6/5` sits `1/30` above `7/6`, and the old rate `1.21` sits between.
+- L231: `theorem six_thresholds` -- The split interval `(1/6, 11/50)` and the threshold pair `(11/50, 9/200)` are consistent: `1/6 < 11/50` and `9/200 < 1/20`.
+- L235: `theorem transport_bound` -- Transport bound: `s + w <= 17480` and `w <= 5 s - 2728` give `w <= 14112`.
+- L241: `theorem transport_equality` -- Equality conditions: if also `w = 14112` then `s = 3368`, and the third inequality `w <= 5 s - x - 2712` forces `x <= 16`.
+- L248: `theorem transport_edge` -- The whole edge `(t, 8740 - t, 3368 - t, 5372 + t)` has `s = 3368`, `w = 14112`, and both budgets `x + u = y + v = 8740`.
+- L255: `theorem two_compress` -- Compression gate: `d + (x-1) t <= D + (x-1) m`, `x > 1` and `t >= m` give `d <= D`.
+- L260: `theorem two_stability` -- Stability gate: `h <= d` and `d <= 17g/15 + 4/3` give `d + h/34 <= 7g/6 + 3/2`.
+- L265: `theorem two_stability_constants` -- The constants: `(35/34)(17/15) = 7/6` and `(35/34)(4/3) = 70/51 <= 3/2`.
+- L274: `theorem two_sharp_example` -- The sharp `4` example: masses `9, 4` at strict capacity `22`. A single `(9,4,4,4)` slot fits (`21 < 22`), `9 + 9 < 22` but `9 + 9 + 4 = 22` does not fit, `5*...
+- L282: `theorem local_cost_pos` -- Local price of raising both `(-+-)` floors at 34 and 38 to `t`: the cost `14112 max(t,0)/58829187` vanishes for `t <= 0` and is linear for `t >= 0`.
+- L285: `theorem local_cost_neg`
+- L290: `theorem local_subadditive` -- Subadditivity of the price maximum: if every `p` has `f p <= F` and `g p <= G`, then `f p + g p <= F + G`, so tightening together costs at most the sum of th...
+- L296: `theorem local_scale` -- The slope `14112/58829187` is about `2.399e-4`, and the radius `1/(2*10^8)` is below the failing radius `1/(1.9*10^8)`.
+- L302: `theorem three_rounding` -- Integer rounding step: `30 d <= 35 g + 32` for natural `d, g` gives `6 d <= 7 g + 6`.
+- L308: `theorem three_family` -- The sharp-slope family at strict capacity 12: `(5,3,3)` fits (`11 < 12`), `5+5` fits, `5+5+5` does not, three threes fit and four do not, the charges `5/2` p...
+- L318: `theorem kink_crossing` -- The kink: the first line `E1(t) = 4959006/19609729 + 14112 t/58829187` and the new line `E2(t) = (9006854 + 8548 t)/35616405` agree at `u = 2716/21098593`, b...
+- L325: `theorem kink_slope_gap` -- The new line has the strictly larger slope: the first slope minus the second is `-84394372/698428050004245`, so the second exceeds the first by that positive...
+- L332: `theorem kink_win` -- At `t = 0.000129`, past the crossing `2716/21098593`, the new line wins by about `3.28e-14`.
+- L342: `theorem light_gate` -- Light-label gate: `d >= 2`, `0 < w <= 1/7` and `g > (d-1)(1-w) + w` give `7 g > 6 d - 5`.
+- L350: `theorem sharp3_example` -- The three-mass sharp example at strict capacity 22: masses `9, 9, 4, 4, 4, 4, 4, 9/2`. In a two-slot packing the nines separate (`9 + 9 + 4 = 22` is not stri...
+- L360: `theorem tiny_family` -- Threshold family in units of `1/7`: `A = 2-2t`, `B = 3-3t`, `C = 3-4t`, `D = 3-2t`, `W = 1+6t`. Each of `AAA`, `BB`, `CD` plus `W` reaches exactly `7` (rejec...
+- L372: `theorem tiny_exchange_count` -- The exchange count: `309 + 277 = 586`.
+## `ConferenceNotes.Conf2Round32.Island2` (42 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round32/Island2.lean`)
+- L6: `def tripleD` -- The triple-moment density difference `D(b, s, x)` from the `r32_cross` exchange.
+- L11: `theorem tripleD_mixed_difference` -- The mixed difference of `D` in `b` and `x` equals `-24 u h (s - 2x - h)`. Every term that depends on only one of `b` and `x` cancels.
+- L18: `theorem tripleD_mixed_difference_neg` -- The mixed difference is strictly negative for `u, h > 0` and `2x + h < s`.
+- L28: `theorem r32_cross_scalar_gates` -- The two scalar comparisons requested in `r32_cross`: `5/27 < 41509/156250` and `10/27 < 11137/15625`.
+- L34: `theorem r32_touch_budget_gates` -- The scalar targets of `r32_touch`: the auxiliary-density budget `3 (2/7) < 1`, the box mass `8 * 2 * 50000 * (2 w) / 27 = 8/27` for `w = 1/200000`, and `81/2...
+- L41: `theorem r32_touch_gain` -- The strict descent gain in `r32_touch`: with `d = 1/20000` and `w = d/10`, the quantity `1000 w^3 * 24 d * (2 d) * (3 d - 2 w)` equals `21 / 10^25`.
+- L49: `theorem r32_touch_five_bins_fail` -- Red control: with five dyadic bins instead of seven the bound becomes `t p(t) <= 2/5`, and `3 (2/5) >= 1`, so the removal budget fails, as the note says.
+- L53: `def upairW` -- The weight `w(x) = 4 x (1 - x)` used in the `r32_upair` price argument.
+- L56: `theorem upairW_identity` -- The star-triangle identity: `w x + w y + w z - w (1 - x - y - z) = 8 (x y + x z + y z)`.
+- L63: `theorem r32_upair_price_rollup` -- The price rollup of `r32_upair` in units of `10^-15`: the four prices sum to `695839189866835`, so the total is `0.695839189866835`, below `0.696`.
+- L70: `theorem r32_upair_floors` -- The floor implications: from `U + 4P/3 > 989/375`, `U <= 2` gives `P > 239/500`, and `P = 0` forces `U > 989/375 > 2.637`.
+- L78: `theorem r32_five_coefficient` -- The coefficient cancellation in `r32_five`: a share lying in `d` of the `r` pairs above half has coefficient `-1 + (4 - d) - (r - d) = 3 - r`, independent of...
+- L82: `theorem r32_five_price_sum` -- The six-price sum of `r32_five` is below `10471/10000`.
+- L88: `theorem r32_five_floor` -- The floor of `r32_five`: from `U - 2 - (61/50)(1 - P) > -10471/10000` it follows that `U + 61 P / 50 > 2.1729`, and `U <= 2` gives `P > 1729/12200`.
+- L96: `theorem r32_five_red_controls` -- Red controls for `r32_five`: the earlier red `140428766294621/125000000000000` exceeds `87/125`, and the `(24, 96)` red `63119120405262619/50000000000000000`...
+- L104: `theorem r32_bins_height_gates` -- The `r32_bins` height gates, in units of `10^-8`: the four upper endpoints of the height intervals are below `3`, so a prime-free density on the first five c...
+- L112: `theorem inkcross_cubic_signsum` -- The cubic sign-sum identity from `r32_inkcross`: the alternating sum over the signs of `e`, `u`, `h` of `(d +/- e +/- u +/- h)^3` equals `48 e u h`.
+- L120: `theorem r32_seven_price_sum` -- The seven-price sum of `r32_seven` is below `15/16`, and the width-`1/12` red value `1483391751080127/10^15` exceeds `15/16`.
+- L127: `theorem r32_seven_floor` -- The floor of `r32_seven`: from `U - 2 - 5 (1 - P) / 4 > -15/16` it follows that `U + 5 P / 4 > 37/16`, and `U <= 2` gives `P > 1/4`.
+- L135: `theorem r32_eleven_price_sums` -- The three price sums of `r32_eleven`, in millionths: `888382`, `1054589` and `1209825`, which lie below the budgets `889000`, `1055000` and `1210000`.
+- L143: `theorem r32_eleven_floors` -- The floors of `r32_eleven`: from `U - 2 - 5 (1 - P) / 4 > -D` and `U <= 2` it follows that `P > 1 - 4 D / 5`. For `D = 0.889`, `1.055`, `1.21` this gives `P...
+- L148: `theorem r32_eleven_floor_values` -- The three instances of the floor for the budgets `889/1000`, `1055/1000` and `121/100`.
+- L154: `theorem r32_eleven_variance` -- The two-bit variance identity: `(x^2 + y^2 - x y) / 4 - (x^2 + y^2) / 8 = (x - y)^2 / 8`.
+- L160: `theorem r32_thirteen_price_sums` -- The successive price sums of `r32_thirteen` in millionths: `808339`, `957172`, `1097629` and `1234385`, below the budgets `810000`, `960000`, `1100000` and `...
+- L169: `theorem r32_thirteen_floor_values` -- The four floor values of `r32_thirteen`: with budgets `0.81`, `0.96`, `1.1`, `1.24` the floor `1 - 4 D / 5` is `0.352`, `0.232`, `0.12`, `0.008`.
+- L176: `theorem r32_thirteen_red_controls` -- Red controls for `r32_thirteen`: the `015` red `2796004452497003873953342595437/(9 * 10^30)` exceeds `0.297`, and the new red margin is negative.
+- L183: `theorem r32_wave_j10_gates` -- The `r32_wave` ten-mode height gates, in units of `10^-8`: all nine upper endpoints are below `3.970864`, and the first lower endpoint `397086370` exceeds th...
+- L194: `theorem scalar_perturbation` -- The scalar perturbation implication: for real `n`, `b`, `h`, `r` with `n b < 1`, if `r <= b (1 + h + n r)` then `r <= b (1 + h) / (1 - n b)`.
+- L203: `theorem r32_wave_cap_ladder` -- The ladder of sufficient zero-prime caps in `r32_wave` for `J = 5, ..., 11` is strictly increasing, the first ten lie below cap `4`, and the `J = 11` value `...
+- L212: `theorem r32_oddspan_ladder` -- The `r32_oddspan` sufficient caps for `D = 7, 9, 11, 13, 15` are strictly increasing and all below `2.31`.
+- L220: `theorem r32_overlap_price_sums` -- The cumulative savings of `r32_overlap` applied to the `r32_thirteen` sums, in millionths: `806475`, `952611`, `1090366`, `1224551`, below `807000`, `954000`...
+- L228: `theorem r32_overlap_floor_values` -- The floor values of `r32_overlap`: with budgets `0.807`, `0.954`, `1.092`, `1.225` the floor `1 - 4 D / 5` is `0.3544`, `0.2368`, `0.1264`, `0.02`.
+- L235: `theorem r32_overlap_min_identity` -- The scalar min identity: for `L t = max t (-3 t)` and `p, q >= 0`, `L p + L (-q) - L (p - q) = 4 min p q`.
+- L247: `theorem r32_inkrates_budget` -- The `r32_inkrates` budget at `M = 4` and `N = 64`: `9 M N^(-3/2) = 9/128`, since `64^(3/2) = 512`.
+- L251: `theorem r32_inkband_example` -- At cap four and `N = 64`, `2 M N^(sqrt 2 - 7/2)` is below `1/720`.
+- L276: `theorem r32_inkband_scalar_gates` -- The tail and low-mode gates of `r32_inkband` and the sufficient comparison `512 * 1.414 > 720`.
+- L283: `theorem r32_noisyrates_scalar_gates` -- The scalar comparisons of `r32_noisyrates`: `8 / (1 - 5/144) < 9`, `77 < 12463/160 < 78`, and `450069975531/4040000000 + 1/16 < 112`.
+- L289: `theorem r32_quiet_budgets` -- The density budgets of `r32_quiet`: `4/7 < 1` and `27/56 < 1`.
+- L294: `theorem r32_quiet_partial_fraction` -- The partial-fraction identity of `r32_quiet`: for `m >= 7`, `(4 / (m^2 - 16) - 4 / (m^2 - 4)) / 8 = 6 / ((m^2 - 4) (m^2 - 16))`.
+- L304: `theorem r32_cellcs_rollup` -- The `r32_cellcs` rollup: the seven absolute integral bounds, in millionths, sum to `7439507922`, adding the signed integral `1434` (in whole units) and halvi...
+- L312: `theorem r32_cellcs_gates` -- The bracket gates of `r32_cellcs`: `2.253674 < 9999 / C < 2.26`, and `(9999 - 2 C) / 8565 > 0.131405` at cap two, for `C = 4436753961 / 10^6`.
+- L320: `theorem r32_sharpcube_scalar_gates` -- The scalar checks of `r32_sharpcube`: `19652/39375 < 1/2` and `1/6200 < 343/2097152 < 1/6000`.
+- L327: `theorem r32_inkaxis_decay_gate` -- The decay gate of `r32_inkaxis`: `3 (68/25)^12 (14.8/135)^6 < 0.9`, and the power-five variant exceeds `0.9`. Here `14.8/135 = 74/675`.
+- L334: `theorem r32_lastlog_scalar_gates` -- The scalar checks of `r32_lastlog`: the triple and quadruple density costs `33/64` and `1/8` sum to `41/64 < 1`, and the scaled matrix row bound satisfies `6...
+## `ConferenceNotes.Conf2Round32.Island3` (61 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round32/Island3.lean`)
+- L7: `theorem product_floor_step` -- One step of the product floor: if `P >= a^k + a^(k-1) S` with `S, y >= 0`, then `P (a+y) >= a^(k+1) + a^k (S+y)`.
+- L17: `theorem six_factor_product_floor` -- Six-factor product floor on the shifted simplex `x_i = 1/8 + y_i`, `y_i >= 0`, `Sigma y_i = 1/4`: `prod (1/8 + y_i) >= 3/262144`.
+- L34: `theorem six_factor_floor_value` -- Exact rational values behind the floor: `(1/8)^6 + (1/8)^5 (1/4) = 3/262144`, and the stated constant.
+- L38: `theorem u_hierarchy_scalar_gates` -- Rime's `U^(4)`, `U^(6)`, `U^(8)` budgets and Ball thresholds as exact rationals.
+- L46: `theorem u_q2_sos` -- `k = 2` sum-of-squares certificates for `U^(4)`, `U^(6)`, `U^(8)` with `u >= 0`.
+- L62: `theorem u6_k4_rational_square` -- `U^(6)` at `k = 4`: the `U1`-conditioning bound and the single negative square.
+- L72: `theorem u8_k4_exact_eight_ninths` -- `U^(8)` at `k = 4`: the exact `8/9` cancellation of the common quartic factor.
+- L79: `theorem u8_k6_khintchine_D_identity` -- `U^(8)` at `k = 6`: Heron-type identity for the Khintchine defect `D(a,b,c)`.
+- L87: `theorem schur_p_form` -- Schur's inequality in the form `9abc >= (a+b+c)(2(ab+ac+bc) - (a2+b2+c2))`.
+- L98: `theorem u8_k6_subcase_2a` -- Subcase 2a: for `s in [9/8, 3/2]` the defect `D >= (p/9)(-14 s2 + 48 s - 36) > 0`.
+- L108: `theorem u8_k6_subcase_2b_quadratic` -- Subcase 2b endpoint gates: `2c2 - (5/4)c + 9/64 <= -7/576` on `[1/6, 3/8]`.
+- L114: `theorem w7_scalar_seal` -- Scalar gates for `W^(7)` from Round 31 target 037: budget, Ball, AM-GM identity, Selberg gap and the `8,871.06` floor.
+- L124: `theorem w7_u1_negative_square` -- `W^(7)` at `k = 5`: `E >= 0`, `E2 <= (49/180) r2` imply `11520 E <= 13440 b7 r2 + 1920 b5`.
+- L132: `theorem w7_u1_t_gate` -- `W^(7)` `U1`-conditioning scalar: `(5t2-1)(4t2-5) <= 0` for `t in [1/2, 1]`.
+- L139: `theorem t6_triple_pair_ineq` -- Core lemma behind the global cap `T_6 <= 2`: three pair-positive parts are dominated by the triple part.
+- L147: `theorem t6_global_cap_and_rough_lower` -- The global cap step `2 + 2P - T <= 2` and the rough lower bound `2 - 10(1-6nu) = 60nu - 8`.
+- L152: `theorem t8_rough10_bracket` -- `T_8` bracket on the rough `1/10` simplex: `-5 <= -5 + S <= 2` when `0 <= S <= 35/5`.
+- L157: `def muUB` -- Normalised simplex measure upper bound `mu_ub(k, nu)`.
+- L162: `theorem simplex_mu_volume_normalizations` -- The six exact `mu_ub` rationals for the sub-`1/6` phase diagram.
+- L170: `theorem widder_e1_convexity_multipliers` -- Widder `E1+` convexity multipliers all lie below `4`.
+- L177: `theorem sub16_phase_rollup_gates` -- Rational rollups `1 + base/pos` and `base - 3 pos` for the sub-`1/6` phase table.
+- L201: `theorem p15_norm_and_value` -- `P_15` normalisation: `E_odd = 1` and `P_15(0) = 104/125`.
+- L208: `theorem p15_bernstein_identity` -- Degree-6 Bernstein form of `P_15 / (1-2s)^3` in `t = (1-2s)^2`.
+- L218: `theorem p15_lower_bound` -- Positivity of `P_15`: `P_15(s) >= (104/125)(1-2s)^3` for `u = 1 - 2s in [0,1]`.
+- L249: `theorem p15_sum_rule_and_rollup` -- Sum rule and rollup for the `P_15` zero-tail certificate.
+- L261: `theorem local_sqf_factor_lt_one` -- Local squarefree factor `(q-1)^2/(q^2-q-1) < 1` for `q >= 3`, with exact rational values.
+- L271: `theorem local_sqf_factor_values` -- Exact values of the local factor at `q = 3, 5, 7, 11, 13`.
+- L278: `theorem shifted_prime_sqf_euler_lt_three_quarters` -- The shifted-prime squarefree Euler product over `3 <= q <= 67` is below `3/4`.
+- L289: `def nearHalfJ` -- Near-half obstruction integral `J(m2, eta) = (1-2eta)^(m2+1) / (2(m2+1))`.
+- L292: `theorem near_half_obstruction_integrals` -- Exact values of `J` at `eta = 3/8` and `eta = 1/4`.
+- L299: `theorem t4_exact_min_case_one` -- Global `Delta4` identity, case `x2 + x3 < 1/2`: the signed sum is `-2(1-2x1)`, below `4x4`.
+- L310: `theorem t4_exact_min_case_two` -- Global `Delta4` identity, case `x1 + x4 <= 1/2`: the signed sum is `-4x4`, with `4x4 <= 2(1-2x1)`.
+- L321: `theorem ink_signed_cube_sum` -- Ink's rectangle gate: the alternating sum of cubes over the signs of `e, u, h` is `48 e u h`.
+- L328: `theorem u8_k6_subcase_2b_identity` -- Step 3 of Subcase 2b: the exact `ring` identity for the Khintchine defect.
+- L337: `theorem u8_k6_subcase_2b_steps12` -- Steps 1 and 2 of Subcase 2b: `c < 1/6` and `t <= (12/11) c2 + (6/11) d2`.
+- L361: `theorem u8_k6_subcase_2b_positivity` -- Step 4 of Subcase 2b: positivity with margins `115/99` on `c2` and `463/1056` on `d2`.
+- L403: `theorem u8_k6_negative_square` -- The `U^(8)` `k = 6` negative square `80640 r - 107520 r2 - 14490 = -107520 (r - 3/8)2`.
+- L408: `theorem u_hierarchy_cert_rollups` -- Ceiled rollups for `U^(4)`, `U^(6)`, `U^(8)` from the zero-float certificate.
+- L421: `theorem odd_power_annihilation_global` -- Odd-power annihilation: the odd-power kink difference is the plain odd power.
+- L437: `theorem max_zero_le_of_pair` -- Two-sided nonnegativity gives the global envelope `max 0 t <= Phi`.
+- L441: `theorem p15_phi3_sos` -- Quartic weighted-SOS envelope for `k = 3`.
+- L460: `theorem p15_phi5_sos` -- Quartic weighted-SOS envelope for `k = 5`.
+- L479: `theorem quad_sos_max_le` -- Generic quadratic envelope: `Phi2(s,t) = s/4 + t/2 + t2/(4s) = (t+s)2/(4s)` and `Phi2 - t = (t-s)2/(4s)`.
+- L493: `theorem p13_p15_p19_bernstein_and_norm` -- Bernstein identities, normalisations and `P(0)` for `P_13^SOS`, `P_15^quartic`, `P_19^record`.
+- L515: `theorem p13_p15_p19_norm_gates` -- Normalisations `E_odd = 1`, values `P(0)` and the sign of the top coefficient for the three tiers.
+- L530: `theorem r32_global_sos_four_tier_rollups` -- Four-tier rollups: exact sums, `M_crit` floors and `M = 2` prime floors.
+- L556: `theorem p15_cs_square_checks` -- Gate batch A: the six exact `P_15` Cauchy-Schwarz square checks `2 CS - S >= 0`, `(2 CS - S)2 >= L`.
+- L575: `theorem p9_star_glue` -- Gate batch B1: `C3` free-half glue for `P_9^*` (`y = 1 - 2x`): `F_L - F_R = y4 q(y)`.
+- L585: `theorem p13_star_glue` -- Gate batch B2: `C3` free-half glue for `P_13^*`.
+- L597: `theorem p15_star2_glue` -- Gate batch B3: `C3` free-half glue for `P_15^{**}`.
+- L610: `theorem p15_star2_norm_and_pos` -- Gate batch C1: normalisation `3*92 - 176 = 100` and termwise positivity of `P_15^{**}`: `Sigma c_j u^j / 100 >= 23/25` for `u >= 0`.
+- L623: `theorem arm1_p13_wh_rollup` -- Gate batch C2: dual-arm `w_h` rollup for `P_13^*`: `M_crit > 2.5622` and `P(M=2) > 0.2438`.
+- L635: `theorem arm2_p15_star2_wh_rollup` -- Gate batch C3: dual-arm `w_h` rollup for `P_15^{**}`: `M_crit > 2.5729` and `P(M=2) > 0.2420`.
+- L648: `theorem delta4_core` -- Core inequality for the `Delta4` floor from `E2 >= 0`, `E4 <= E22`, `E32 <= E2 E4`.
+- L659: `theorem delta6_core` -- Core inequality for the `Delta6` floor.
+- L669: `theorem delta4_simplex_floor` -- Delta-4 simplex floor: `40 S22 - 16 S4 - 9 S2 >= E2 + 8 E22 >= 0` on `x1+...+x4 = 1`.
+- L709: `theorem u8_plus_algebra_and_rollup` -- Scalar algebra and rollup for `U^(8)_+` with `(a8, a6) = (71/100, 327/1000)`.
+- L722: `theorem u10_algebra_and_rollup` -- Scalar algebra and rollup for `U^(10)` with `(a10, a8) = (63/100, 43/100)`.
+- L737: `theorem h8_plus_self_dual_rollup` -- Self-dual hybrid `H^(8)_+` rollup at `theta = 1/10`.
+- L748: `theorem g_cubic_expand_and_derivative_sign` -- Cubic profile `(1-2s)2(1+2s) = 2(1-2s)2 - (1-2s)3`, with a nonpositive derivative factor on `[0,1/2]`.
+- L757: `theorem g_cubic_q3_identities` -- Balanced and giant `Q_3` identities for the cubic profile on `x1 + x2 + x3 = 1`.
+- L768: `theorem g_cubic_q3_balanced_nonneg` -- Nonnegativity of the balanced `Q_3` when all `x_i <= 1/2`.
+- L778: `theorem sarnak_ubis_3_19_scalar_clearance` -- Sarnak-Ubis clearance scalar gate: `1/7 < 3/19 < 1616/10000`.

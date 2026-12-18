@@ -1,0 +1,628 @@
+{
+  "elapsed_s": 4,
+  "method": "100% stdlib-only ZERO-FLOAT, ZERO-ISQRT, ZERO-INTEGRATION, ZERO-GRID, ZERO-PI, ZERO-LOG2, ZERO-TAIL Pure-Rational Global-SOS (Magron-Safey El Din-Schweighofer 2019) + Exact Liouville (1839) Dirichlet Moments",
+  "provenance": "[100% Pure Rational Algebra (python3 -I, zero float, zero isqrt, zero pi, zero log 2, zero integration) + Liouville (1839) + Magron-Safey El Din-Schweighofer (2019) | Full reference even-Omega simplex (t = inf, ZERO cosines, ZERO S_(2m), ZERO Type II, ZERO rough cut), conditional on E[R_P^(even)] <= E_ref[R_P^(even)]; fixed-shift +2 evaluation remains open.]",
+  "schema": "r32_odd_power_global_sos_cert_v1",
+  "tiers": [
+    {
+      "C_odd_exact_ub": {
+        "den": 100000000,
+        "num": 49475777,
+        "str": "49475777/100000000"
+      },
+      "C_odd_ub_dec6": "0.494757",
+      "E_odd_unnormalized": "999",
+      "M_crit_lb": {
+        "den": 49475777,
+        "num": 100000000,
+        "str": "100000000/49475777"
+      },
+      "M_crit_lb_dec6": "2.021191",
+      "P0": {
+        "den": 999,
+        "num": 833,
+        "str": "833/999"
+      },
+      "a1_M2_lb": {
+        "den": 5950000000,
+        "num": 74814111,
+        "str": "74814111/5950000000"
+      },
+      "a1_M2_lb_dec6": "0.012573",
+      "c_top": {
+        "den": 999,
+        "num": -3872,
+        "str": "-3872/999"
+      },
+      "degree": 13,
+      "min_bernstein_coeff": {
+        "den": 999,
+        "num": 833,
+        "str": "833/999"
+      },
+      "name": "P13_SOS_ZERO_K13",
+      "per_k": {
+        "11": {
+          "S_k_exact": {
+            "den": 42482475,
+            "num": 7996,
+            "str": "7996/42482475"
+          },
+          "U_k_dec6": "0.000657",
+          "U_k_ub": {
+            "den": 400000,
+            "num": 263,
+            "str": "263/400000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "13": {
+          "U_k_ub": {
+            "den": 1,
+            "num": 0,
+            "str": "0/1"
+          },
+          "exact_constant": {
+            "den": 42482475,
+            "num": -1408,
+            "str": "-1408/42482475"
+          },
+          "note": "IDENTICALLY ZERO (c_D < 0)",
+          "sos_deg": 0
+        },
+        "3": {
+          "S_k_exact": {
+            "den": 4720275,
+            "num": 1426534,
+            "str": "1426534/4720275"
+          },
+          "U_k_dec6": "0.327532",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 32753253,
+            "str": "32753253/100000000"
+          },
+          "num_squares_pos": 4,
+          "num_squares_sub": 4,
+          "sos_deg": 6
+        },
+        "5": {
+          "S_k_exact": {
+            "den": 42482475,
+            "num": -7213978,
+            "str": "-7213978/42482475"
+          },
+          "U_k_dec6": "0.087835",
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 4391793,
+            "str": "4391793/50000000"
+          },
+          "num_squares_pos": 3,
+          "num_squares_sub": 3,
+          "sos_deg": 4
+        },
+        "7": {
+          "S_k_exact": {
+            "den": 42482475,
+            "num": 1577248,
+            "str": "1577248/42482475"
+          },
+          "U_k_dec6": "0.072565",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 7256529,
+            "str": "7256529/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "9": {
+          "S_k_exact": {
+            "den": 14160825,
+            "num": -49838,
+            "str": "-49838/14160825"
+          },
+          "U_k_dec6": "0.006166",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 616659,
+            "str": "616659/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        }
+      },
+      "zero_tail_from_k": 13
+    },
+    {
+      "C_odd_exact_ub": {
+        "den": 100000000,
+        "num": 48554773,
+        "str": "48554773/100000000"
+      },
+      "C_odd_ub_dec6": "0.485547",
+      "E_odd_unnormalized": "1002",
+      "M_crit_lb": {
+        "den": 48554773,
+        "num": 100000000,
+        "str": "100000000/48554773"
+      },
+      "M_crit_lb_dec6": "2.059529",
+      "P0": {
+        "den": 501,
+        "num": 415,
+        "str": "415/501"
+      },
+      "a1_M2_lb": {
+        "den": 20750000000,
+        "num": 724058727,
+        "str": "724058727/20750000000"
+      },
+      "a1_M2_lb_dec6": "0.034894",
+      "c_top": {
+        "den": 501,
+        "num": 4387,
+        "str": "4387/501"
+      },
+      "degree": 15,
+      "min_bernstein_coeff": {
+        "den": 501,
+        "num": 415,
+        "str": "415/501"
+      },
+      "name": "P15_QUARTIC_ONLY_SOS",
+      "per_k": {
+        "11": {
+          "S_k_exact": {
+            "den": 21305025,
+            "num": 6808,
+            "str": "6808/21305025"
+          },
+          "U_k_dec6": "0.001090",
+          "U_k_ub": {
+            "den": 6250000,
+            "num": 6813,
+            "str": "6813/6250000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "13": {
+          "S_k_exact": {
+            "den": 234355275,
+            "num": -388,
+            "str": "-388/234355275"
+          },
+          "U_k_dec6": "0.000041",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 4109,
+            "str": "4109/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "15": {
+          "U_k_ub": {
+            "den": 20000000,
+            "num": 33,
+            "str": "33/20000000"
+          },
+          "exact_constant": {
+            "den": 21326330025,
+            "num": 35096,
+            "str": "35096/21326330025"
+          },
+          "note": "exact constant on Delta_D",
+          "sos_deg": 0
+        },
+        "3": {
+          "S_k_exact": {
+            "den": 473918445,
+            "num": 132875488,
+            "str": "132875488/473918445"
+          },
+          "U_k_dec6": "0.299486",
+          "U_k_ub": {
+            "den": 12500000,
+            "num": 3743583,
+            "str": "3743583/12500000"
+          },
+          "num_squares_pos": 3,
+          "num_squares_sub": 3,
+          "sos_deg": 4
+        },
+        "5": {
+          "S_k_exact": {
+            "den": 234355275,
+            "num": -31653008,
+            "str": "-31653008/234355275"
+          },
+          "U_k_dec6": "0.102005",
+          "U_k_ub": {
+            "den": 390625,
+            "num": 39846,
+            "str": "39846/390625"
+          },
+          "num_squares_pos": 3,
+          "num_squares_sub": 3,
+          "sos_deg": 4
+        },
+        "7": {
+          "S_k_exact": {
+            "den": 21305025,
+            "num": 634136,
+            "str": "634136/21305025"
+          },
+          "U_k_dec6": "0.074623",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 7462353,
+            "str": "7462353/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "9": {
+          "S_k_exact": {
+            "den": 149135175,
+            "num": -557698,
+            "str": "-557698/149135175"
+          },
+          "U_k_dec6": "0.008298",
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 414949,
+            "str": "414949/50000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        }
+      },
+      "zero_tail_from_k": 17
+    },
+    {
+      "C_odd_exact_ub": {
+        "den": 25000000,
+        "num": 11916317,
+        "str": "11916317/25000000"
+      },
+      "C_odd_ub_dec6": "0.476652",
+      "E_odd_unnormalized": "1",
+      "M_crit_lb": {
+        "den": 11916317,
+        "num": 25000000,
+        "str": "25000000/11916317"
+      },
+      "M_crit_lb_dec6": "2.097963",
+      "P0": {
+        "den": 125,
+        "num": 104,
+        "str": "104/125"
+      },
+      "a1_M2_lb": {
+        "den": 10400000,
+        "num": 583683,
+        "str": "583683/10400000"
+      },
+      "a1_M2_lb_dec6": "0.056123",
+      "c_top": {
+        "den": 1000,
+        "num": 9657,
+        "str": "9657/1000"
+      },
+      "degree": 15,
+      "min_bernstein_coeff": {
+        "den": 125,
+        "num": 104,
+        "str": "104/125"
+      },
+      "name": "P15_NACRE_0D_UPGRADE",
+      "per_k": {
+        "11": {
+          "S_k_exact": {
+            "den": 5315625,
+            "num": 1574,
+            "str": "1574/5315625"
+          },
+          "U_k_dec6": "0.001172",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 117231,
+            "str": "117231/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "13": {
+          "S_k_exact": {
+            "den": 116943750,
+            "num": -431,
+            "str": "-431/116943750"
+          },
+          "U_k_dec6": "0.000044",
+          "U_k_ub": {
+            "den": 25000000,
+            "num": 1109,
+            "str": "1109/25000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "15": {
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 91,
+            "str": "91/50000000"
+          },
+          "exact_constant": {
+            "den": 591215625,
+            "num": 1073,
+            "str": "1073/591215625"
+          },
+          "note": "exact constant on Delta_D",
+          "sos_deg": 0
+        },
+        "3": {
+          "S_k_exact": {
+            "den": 2364862500,
+            "num": 621017083,
+            "str": "621017083/2364862500"
+          },
+          "U_k_dec6": "0.273047",
+          "U_k_ub": {
+            "den": 25000000,
+            "num": 6826189,
+            "str": "6826189/25000000"
+          },
+          "num_squares_pos": 5,
+          "num_squares_sub": 5,
+          "sos_deg": 8
+        },
+        "5": {
+          "S_k_exact": {
+            "den": 58471875,
+            "num": -7132198,
+            "str": "-7132198/58471875"
+          },
+          "U_k_dec6": "0.113625",
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 5681277,
+            "str": "5681277/50000000"
+          },
+          "num_squares_pos": 3,
+          "num_squares_sub": 3,
+          "sos_deg": 4
+        },
+        "7": {
+          "S_k_exact": {
+            "den": 5315625,
+            "num": 163601,
+            "str": "163601/5315625"
+          },
+          "U_k_dec6": "0.079463",
+          "U_k_ub": {
+            "den": 20000000,
+            "num": 1589261,
+            "str": "1589261/20000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "9": {
+          "S_k_exact": {
+            "den": 49612500,
+            "num": -183409,
+            "str": "-183409/49612500"
+          },
+          "U_k_dec6": "0.009298",
+          "U_k_ub": {
+            "den": 25000000,
+            "num": 232451,
+            "str": "232451/25000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        }
+      },
+      "zero_tail_from_k": 17
+    },
+    {
+      "C_odd_exact_ub": {
+        "den": 5000000,
+        "num": 2247257,
+        "str": "2247257/5000000"
+      },
+      "C_odd_ub_dec6": "0.449451",
+      "E_odd_unnormalized": "1000",
+      "M_crit_lb": {
+        "den": 2247257,
+        "num": 5000000,
+        "str": "5000000/2247257"
+      },
+      "M_crit_lb_dec6": "2.224934",
+      "P0": {
+        "den": 125,
+        "num": 107,
+        "str": "107/125"
+      },
+      "a1_M2_lb": {
+        "den": 2140000,
+        "num": 252743,
+        "str": "252743/2140000"
+      },
+      "a1_M2_lb_dec6": "0.118104",
+      "c_top": {
+        "den": 250,
+        "num": 11983,
+        "str": "11983/250"
+      },
+      "degree": 19,
+      "min_bernstein_coeff": {
+        "den": 125,
+        "num": 107,
+        "str": "107/125"
+      },
+      "name": "P19_SOS_RECORD",
+      "per_k": {
+        "11": {
+          "S_k_exact": {
+            "den": 1674421875,
+            "num": 389986,
+            "str": "389986/1674421875"
+          },
+          "U_k_dec6": "0.001783",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 178327,
+            "str": "178327/100000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "13": {
+          "S_k_exact": {
+            "den": 55255921875,
+            "num": -803984,
+            "str": "-803984/55255921875"
+          },
+          "U_k_dec6": "0.000112",
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 5649,
+            "str": "5649/50000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "15": {
+          "S_k_exact": {
+            "den": 239442328125,
+            "num": 271652,
+            "str": "271652/239442328125"
+          },
+          "U_k_dec6": "0.000005",
+          "U_k_ub": {
+            "den": 50000000,
+            "num": 267,
+            "str": "267/50000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "17": {
+          "S_k_exact": {
+            "den": 239442328125,
+            "num": 7963,
+            "str": "7963/239442328125"
+          },
+          "U_k_dec6": "0.000000",
+          "U_k_ub": {
+            "den": 25000000,
+            "num": 3,
+            "str": "3/25000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "19": {
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 1,
+            "str": "1/100000000"
+          },
+          "exact_constant": {
+            "den": 12211558734375,
+            "num": 23966,
+            "str": "23966/12211558734375"
+          },
+          "note": "exact constant on Delta_D",
+          "sos_deg": 0
+        },
+        "3": {
+          "S_k_exact": {
+            "den": 6030399375,
+            "num": 1446665951,
+            "str": "1446665951/6030399375"
+          },
+          "U_k_dec6": "0.244360",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 24436091,
+            "str": "24436091/100000000"
+          },
+          "num_squares_pos": 5,
+          "num_squares_sub": 5,
+          "sos_deg": 8
+        },
+        "5": {
+          "S_k_exact": {
+            "den": 79814109375,
+            "num": -9309846596,
+            "str": "-9309846596/79814109375"
+          },
+          "U_k_dec6": "0.109606",
+          "U_k_ub": {
+            "den": 100000000,
+            "num": 10960651,
+            "str": "10960651/100000000"
+          },
+          "num_squares_pos": 3,
+          "num_squares_sub": 3,
+          "sos_deg": 4
+        },
+        "7": {
+          "S_k_exact": {
+            "den": 718326984375,
+            "num": 17377879852,
+            "str": "17377879852/718326984375"
+          },
+          "U_k_dec6": "0.081535",
+          "U_k_ub": {
+            "den": 1562500,
+            "num": 127399,
+            "str": "127399/1562500"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        },
+        "9": {
+          "S_k_exact": {
+            "den": 18418640625,
+            "num": -67469522,
+            "str": "-67469522/18418640625"
+          },
+          "U_k_dec6": "0.012046",
+          "U_k_ub": {
+            "den": 10000000,
+            "num": 120469,
+            "str": "120469/10000000"
+          },
+          "num_squares_pos": 1,
+          "num_squares_sub": 1,
+          "sos_deg": 2
+        }
+      },
+      "zero_tail_from_k": 21
+    }
+  ]
+}

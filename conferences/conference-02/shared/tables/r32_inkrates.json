@@ -1,0 +1,50 @@
+{
+  "disk": {
+    "num": 247,
+    "den": 1
+  },
+  "decay": {
+    "num": 1937019605,
+    "den": 131072
+  },
+  "pi": {
+    "num": 6,
+    "den": 49
+  },
+  "root": {
+    "num": 2,
+    "den": 9
+  },
+  "tail": {
+    "num": 0,
+    "den": 1
+  },
+  "head": {
+    "num": 332557,
+    "den": 414720
+  },
+  "first": {
+    "num": 28672,
+    "den": 1
+  },
+  "induction": {
+    "num": 3279,
+    "den": 1
+  },
+  "total": {
+    "num": 4,
+    "den": 5
+  },
+  "N_min": {
+    "num": 16,
+    "den": 1
+  },
+  "rate_multiplier": {
+    "num": 5,
+    "den": 1
+  },
+  "bound": {
+    "num": 9,
+    "den": 1
+  }
+}

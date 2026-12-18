@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Positive masses, strict capacity one, minimum peak sum",
+  "note": "Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact checks."
+}

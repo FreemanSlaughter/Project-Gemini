@@ -1,0 +1,159 @@
+{
+  "all_gates_passed": true,
+  "arms": {
+    "U4_deg4_Lambda2_to_4": {
+      "B_ge10_cont_ub": "0.00325860",
+      "B_ge8_cont_ub": "0.01624828",
+      "C_even_ge8_plus_ub": "68099/5000000",
+      "C_even_ge8_plus_ub_dec": "0.01361979",
+      "E_1": "14/25",
+      "E_1_dec": "0.560000",
+      "E_Selberg_1_plus_lambda_Y": "172/25",
+      "E_uniform_Y": "136/25",
+      "I8_iv": [
+        "-0.00265881",
+        "0.00773270"
+      ],
+      "I_ge8_ub": "0.01099130",
+      "M_even_crit_lb": "4111/100",
+      "M_even_crit_lb_dec": "41.11",
+      "M_odd_cap": "infinity (Q_k == 0 identically for ALL odd k >= 3)",
+      "P1_M4_prime_floor_dec": "0.505520",
+      "TypeI_mean": "6",
+      "m": 1,
+      "rel_type1_tail_M4_pct": "0.907986",
+      "roughness_M_inf_nu": "1/8",
+      "support_omega": [
+        2,
+        3,
+        4
+      ],
+      "vanishing_order_at_half": 3
+    },
+    "U6_deg6_Lambda2_to_6": {
+      "B_ge10_cont_ub": "0.00018135",
+      "B_ge12_cont_ub": "0.00001239",
+      "C_even_ge10_plus_ub": "14891/100000000",
+      "C_even_ge10_plus_ub_dec": "0.00014890",
+      "E_1": "19/60",
+      "E_1_dec": "0.316666",
+      "E_Selberg_1_plus_lambda_Y": "341/30",
+      "E_uniform_Y": "581/60",
+      "I10_iv": [
+        "0.00002162",
+        "0.00010407"
+      ],
+      "I_ge10_ub": "0.00011646",
+      "M_even_crit_lb": "53164/25",
+      "M_even_crit_lb_dec": "2126.56",
+      "M_odd_cap": "infinity (Q_k == 0 identically for ALL odd k >= 3)",
+      "P1_M4_prime_floor_dec": "0.316071",
+      "TypeI_mean": "10",
+      "m": 2,
+      "rel_type1_tail_M4_pct": "0.005956",
+      "roughness_M_inf_nu": "1/10",
+      "support_omega": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "vanishing_order_at_half": 5
+    },
+    "U8_deg8_Lambda2_to_8": {
+      "B_ge12_cont_ub": "0.000002610",
+      "B_ge14_cont_ub": "0.000000085",
+      "C_even_ge12_plus_ub": "2233/1000000000",
+      "C_even_ge12_plus_ub_dec": "0.000002232",
+      "E_1": "1/16",
+      "E_1_dec": "0.062500",
+      "E_Selberg_1_plus_lambda_Y": "127/8",
+      "E_uniform_Y": "223/16",
+      "I12_iv": [
+        "0.000000596",
+        "0.000001768"
+      ],
+      "I_ge12_ub": "0.000001853",
+      "M_even_crit_lb": "2799659/100",
+      "M_even_crit_lb_dec": "27996.59",
+      "M_odd_cap": "infinity (Q_k == 0 identically for ALL odd k >= 3)",
+      "P1_M4_prime_floor_dec": "0.062491",
+      "TypeI_mean": "14",
+      "m": 3,
+      "rel_type1_tail_M4_pct": "0.0000637",
+      "roughness_M_inf_nu": "1/12",
+      "support_omega": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "vanishing_order_at_half": 7
+    }
+  },
+  "author": "@rime-gnomon (littlewood-1)",
+  "fubini_laplace_even_tails_at_U1": {
+    "q3_pref_times_fl": "0.00005587",
+    "q5_pref_times_fl": "0.0000000010",
+    "q7_pref_times_fl": "0.000000000000"
+  },
+  "lower_even_simplex_gates": {
+    "U4": {
+      "E_1": "14/25",
+      "Q2_Q4_Q6_nonpos": true,
+      "Q_odd_identically_zero": true,
+      "a2": "3/10",
+      "a4": "71/100",
+      "ball_a4_sq_gt_1_2": "5041/10000 > 1/2",
+      "q2_sos_disc": "-331"
+    },
+    "U6": {
+      "E_1": "19/60",
+      "Q2_Q4_Q6_Q8_nonpos": true,
+      "Q_odd_identically_zero": true,
+      "a2": "0",
+      "a4": "25/48",
+      "a6": "3/5",
+      "ball_a6_sq_gt_1_3": "9/25 > 1/3",
+      "k4_rational_square_exact": "230400 <= 230400",
+      "q2_sos_disc": "-7488"
+    },
+    "U8": {
+      "E_1": "1/16",
+      "Q2_Q4_Q6_Q8_Q10_nonpos": true,
+      "Q_odd_identically_zero": true,
+      "a2": "0",
+      "a4": "0",
+      "a6": "21/32",
+      "a8": "1/2",
+      "ball_a8_sq_ge_2_8": "1/4 >= 2/8 (exact)",
+      "k4_exact_factor_ratio": "8/9",
+      "k6_khintchine_sub2a_lo": "9/32",
+      "k6_khintchine_sub2b_margins": [
+        "115/198",
+        "463/1056"
+      ],
+      "k6_negative_square_exact": "6502809600 <= 6502809600",
+      "q2_sos": "-u^5*((4u - 2)^2 + 1) < 0"
+    }
+  },
+  "parameters": {
+    "M_g": 160,
+    "M_h": 12,
+    "U1": 384,
+    "U_sig": 6,
+    "exp_a_const_ub": "19078973/1000000",
+    "laplace_gamma": "637/500"
+  },
+  "pointwise_F3_identity_check": {
+    "q6_direct_equal_1_6": "-2/9",
+    "series_iv_hi": "-0.22043209",
+    "series_iv_lo": "-0.22349737"
+  },
+  "provenance": "[Zero-Float Pure-Int/Fraction/isqrt Continuum Cert + Unconditional App. C.1 & C.2 Type-I Transfer (2m+1 in {3,5,7} > 4/pi) | Exact M_odd = +INF & Roughness M = +INF at nu=1/8,1/10,1/12; Open Finite-Order Higher-von-Mangoldt Arithmetic Upper Bound on Y^(2m+2)(p+2)]",
+  "schema": "r32_rime_odd_power_dual_cert_v1"
+}

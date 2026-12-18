@@ -1,0 +1,40 @@
+{
+  "tier": "Rational cell bounds, elementary integrations on paper",
+  "framework": "Full marked sublists below half, pinning [1/4,1/3], finite deviations through length four only, nonnegative density",
+  "mesh": 288,
+  "scale": 1000000000000000,
+  "prices": {
+    "triple": {
+      "num": 35840733696753,
+      "den": 200000000000000
+    },
+    "star": {
+      "num": 100088263667797,
+      "den": 500000000000000
+    },
+    "triangle": {
+      "num": 1998122355791,
+      "den": 7812500000000
+    },
+    "one_big": {
+      "num": 15174833126557,
+      "den": 250000000000000
+    },
+    "sum": {
+      "num": 139167837973367,
+      "den": 200000000000000
+    },
+    "price": {
+      "num": 87,
+      "den": 125
+    },
+    "floorU": {
+      "num": 989,
+      "den": 375
+    },
+    "floorP": {
+      "num": 239,
+      "den": 500
+    }
+  }
+}

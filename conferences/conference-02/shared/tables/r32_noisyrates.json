@@ -1,0 +1,33 @@
+{
+  "tier": "Rational comparisons, complex and Fourier analysis on paper",
+  "framework": "Full simplex densities in [0,M], 5N distinct normalized even rates and the corresponding ordinary response",
+  "minimum_N": 16,
+  "head": {
+    "num": 1,
+    "den": 16
+  },
+  "tent_tail": {
+    "num": 450069975531,
+    "den": 4040000000
+  },
+  "cubic_tail": {
+    "num": 21103512309,
+    "den": 11312000000
+  },
+  "disk": {
+    "num": 128881,
+    "den": 12544
+  },
+  "base_test": {
+    "num": 12463,
+    "den": 160
+  },
+  "equispaced_base": 78,
+  "chebyshev_base": {
+    "num": 206,
+    "den": 5
+  },
+  "ratio_bound": 9,
+  "tent_constant": 112,
+  "cubic_constant": 2
+}

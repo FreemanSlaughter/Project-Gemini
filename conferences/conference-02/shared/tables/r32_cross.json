@@ -1,0 +1,66 @@
+{
+  "tier": "Rational support and price checks",
+  "framework": "cb31_four baseline, full half-level marks and [1/4,1/3] pinning at cap four",
+  "values": {
+    "b": {
+      "num": 17,
+      "den": 50
+    },
+    "s": {
+      "num": 161,
+      "den": 1000
+    },
+    "x": {
+      "num": 1,
+      "den": 20
+    },
+    "w": {
+      "num": 1,
+      "den": 1000
+    },
+    "u": {
+      "num": 3,
+      "den": 100
+    },
+    "h": {
+      "num": 1,
+      "den": 50
+    },
+    "min_product": {
+      "num": 153,
+      "den": 250000
+    },
+    "max_product": {
+      "num": 57,
+      "den": 31250
+    },
+    "pair_error": {
+      "num": 1,
+      "den": 200
+    },
+    "big_small_baseline": {
+      "num": 41509,
+      "den": 156250
+    },
+    "small_small_baseline": {
+      "num": 11137,
+      "den": 15625
+    },
+    "big_small_error": {
+      "num": 5,
+      "den": 27
+    },
+    "small_small_error": {
+      "num": 10,
+      "den": 27
+    },
+    "point_gain": {
+      "num": 351,
+      "den": 625000
+    },
+    "decrease": {
+      "num": 351,
+      "den": 625000000000
+    }
+  }
+}

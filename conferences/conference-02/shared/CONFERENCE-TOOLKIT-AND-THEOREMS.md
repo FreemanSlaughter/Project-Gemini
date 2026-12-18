@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `292` clean sorry-free Lean 4 modules (`5901` theorems/lemmas, `970` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `295` clean sorry-free Lean 4 modules (`6064` theorems/lemmas, `974` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -228,6 +228,31 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb30_telescope.json` | 9969 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
 | `cb30_telescope.md` | 3659 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
 | `cb30_telescope.py` | 1224 | Elementary | Common half projection, prime-free, nonnegative pairs and balanced triples only |
+| `cb31_chorus_edge.json` | 1076 | Elementary integration and rational endpoints | Echo layers assumptions, cap four and first combined projection |
+| `cb31_chorus_edge.py` | 1115 | Elementary integration and rational endpoints | Echo layers assumptions, cap four and first combined projection |
+| `cb31_chorus_mask.json` | 3292 | Elementary integration and rational endpoints | Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities |
+| `cb31_chorus_mask.md` | 2001 | Elementary integration and rational endpoints | Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities |
+| `cb31_chorus_mask.py` | 2018 | Elementary integration and rational endpoints | Balanced arm of cb31_echo_reflect, cap four, quadratic comparison, star and balanced identities |
+| `cb31_chorus_star.json` | 2313 | Elementary integration and rational enclosures | Quadratic identity and tail, cap four, common four-share star comparison |
+| `cb31_chorus_star.md` | 4003 | Elementary integration and rational enclosures | Quadratic identity and tail, cap four, common four-share star comparison |
+| `cb31_chorus_star.py` | 1992 | Elementary integration and rational enclosures | Quadratic identity and tail, cap four, common four-share star comparison |
+| `cb31_echo_layers.json` | 1935 | Elementary | Averaged triangle saving with two negative controls. |
+| `cb31_echo_layers.md` | 2664 | Elementary | Averaged triangle saving with two negative controls. |
+| `cb31_echo_layers.py` | 1513 | Elementary | Averaged triangle saving with two negative controls. |
+| `cb31_echo_rates.json` | 5609 | Elementary | Combined even and odd comparison at two real rates. Three rational checks and two failing controls. |
+| `cb31_echo_rates.md` | 3323 | Elementary | Combined even and odd comparison at two real rates. Three rational checks and two failing controls. |
+| `cb31_echo_rates.py` | 2195 | Elementary | Combined even and odd comparison at two real rates. Three rational checks and two failing controls. |
+| `cb31_echo_reflect.json` | 4922 | Elementary | Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls. |
+| `cb31_echo_reflect.md` | 4204 | Elementary | Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls. |
+| `cb31_echo_reflect.py` | 2343 | Elementary | Reflected shell and uniform balanced marginals. Separate 1.154075 and 1.154909 thresholds, two red controls. |
+| `cb31_four.json` | 1329 | Elementary integration + rational comparisons | r31_halftriangle full half-level marks, [1/4,1/3] subset pinning |
+| `cb31_four.md` | 3193 |  |  |
+| `cb31_four.py` | 1913 |  |  |
+| `cb31_onebig.json` | 444 | Rational box sums and elementary analysis | Full half-level sublist marks with finite deviation, pinning [1/4,1/3] |
+| `cb31_onebig.md` | 2618 |  |  |
+| `cb31_onebig.py` | 1763 |  |  |
+| `cb31_shrink.json` | 1175 | Elementary integration and exact fractions | CB31 024 and 029, cap four, quadratic and first combined projection |
+| `cb31_shrink.py` | 1507 | Elementary integration and exact fractions | CB31 024 and 029, cap four, quadratic and first combined projection |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1550,9 +1575,11 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r31_ladder.py` | 3879 | Elementary | Odd projected simplex, no arithmetic realization |
 | `r31_mcrit_hi_n31_M58.json` | 165595 |  |  |
 | `r31_mcrit_hi_n35_M66.json` | 359493 |  |  |
+| `r31_mcrit_hi_n39_M74.json` | 752471 |  |  |
 | `r31_mcrit_lo_n31_M57.json` | 26793 |  |  |
 | `r31_mcrit_lo_n35_M65.json` | 49773 |  |  |
 | `r31_mcrit_lo_n39_M72.json` | 89430 |  |  |
+| `r31_mcrit_lo_n39_M73.json` | 89435 |  |  |
 | `r31_mellin_c2_continuum_cert.json` | 2299 |  |  |
 | `r31_mellin_c2_continuum_cert_verify.py` | 35560 |  |  |
 | `r31_mellin_g2_cubic_cert.json` | 2397 |  |  |
@@ -1616,6 +1643,168 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r31_widder_exponential_tent.json` | 11478 |  |  |
 | `r31_widder_exponential_tent.md` | 5350 |  |  |
 | `r31_widder_exponential_tent.py` | 34373 |  |  |
+| `r32_alternate.json` | 5319 | Elementary interpolation and rational polynomial bounds | Independent worst-case normalized errors, no arithmetic transfer |
+| `r32_alternate.md` | 4007 | Elementary interpolation and rational polynomial bounds | Independent worst-case normalized errors, no arithmetic transfer |
+| `r32_alternate.py` | 2300 | Elementary interpolation and rational polynomial bounds | Independent worst-case normalized errors, no arithmetic transfer |
+| `r32_bins.json` | 5751 | Elementary analysis and exact rational enclosures | Projected odd cosine equations only. No arithmetic realization. |
+| `r32_bins.md` | 5698 | Elementary analysis and exact rational enclosures | Projected odd cosine equations only. No arithmetic realization. |
+| `r32_bins.py` | 8695 | Elementary analysis and exact rational enclosures | Projected odd cosine equations only. No arithmetic realization. |
+| `r32_cellcs.json` | 2986 | Elementary polynomial integration and rational enclosures | Projected odd simplex alone, no shift-two transfer |
+| `r32_cellcs.md` | 3697 | Elementary polynomial integration and rational enclosures | Projected odd simplex alone, no shift-two transfer |
+| `r32_cellcs.py` | 4376 | Elementary polynomial integration and rational enclosures | Projected odd simplex alone, no shift-two transfer |
+| `r32_chorus_edgehole.json` | 773433 | Elementary linear inequalities and integer replay | Endpoint profile at 320 binary corners through four, common half projection, no balanced correction, subset... |
+| `r32_chorus_edgehole.py` | 1271 | Elementary linear inequalities and integer replay | Endpoint profile at 320 binary corners through four, common half projection, no balanced correction, subset... |
+| `r32_chorus_hole.json` | 2170040 | Elementary linear inequalities and integer replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_chorus_hole.md` | 5036 | Elementary linear inequalities and integer replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_chorus_hole.py` | 7211 | Elementary linear inequalities and integer replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_chorus_kink.json` | 1111140 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_kink.md` | 4390 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_kink.py` | 2716 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_local.json` | 1358040 | Elementary linear inequalities and exact integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_local.md` | 6301 | Elementary linear inequalities and exact integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_local.py` | 4128 | Elementary linear inequalities and exact integer replay | 160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on... |
+| `r32_chorus_path.md` | 5670 | Elementary linear inequalities and exact integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binar... |
+| `r32_chorus_path.py` | 5336 | Elementary linear inequalities and exact integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binar... |
+| `r32_chorus_path160.json` | 2038288 | Elementary linear inequalities and exact integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binar... |
+| `r32_chorus_path320.json` | 6862889 | Elementary linear inequalities and exact integer replay | Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binar... |
+| `r32_chorus_sides.json` | 527604 | Elementary linear inequalities and rational replay | One-sided prices in the binary corner relaxation through four at denominator 320 |
+| `r32_chorus_sides.md` | 4508 | Elementary linear inequalities and rational replay | One-sided prices in the binary corner relaxation through four at denominator 320 |
+| `r32_chorus_sides.py` | 4492 | Elementary linear inequalities and rational replay | One-sided prices in the binary corner relaxation through four at denominator 320 |
+| `r32_chorus_transport.json` | 3072744 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on... |
+| `r32_chorus_transport.md` | 4856 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on... |
+| `r32_chorus_transport.py` | 5907 | Elementary linear inequalities and integer replay | 160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on... |
+| `r32_chorus_uncapped.json` | 5441 | Elementary weak duality, integer and rational replay | Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective |
+| `r32_chorus_uncapped.md` | 3440 | Elementary weak duality, integer and rational replay | Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective |
+| `r32_chorus_uncapped.py` | 3339 | Elementary weak duality, integer and rational replay | Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective |
+| `r32_chorus_weights.json` | 6065901 | Elementary linear inequalities and rational replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_chorus_weights.md` | 3194 | Elementary linear inequalities and rational replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_chorus_weights.py` | 5144 | Elementary linear inequalities and rational replay | Common half projection through four with subset pinning, binary corners only |
+| `r32_cross.json` | 1076 | Rational support and price checks | cb31_four baseline, full half-level marks and [1/4,1/3] pinning at cap four |
+| `r32_cross.md` | 6051 |  |  |
+| `r32_cross.py` | 2793 |  |  |
+| `r32_echo_common.json` | 3195141 | Elementary | Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks. |
+| `r32_echo_common.md` | 6761 | Elementary | Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks. |
+| `r32_echo_common.py` | 4679 | Elementary | Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks. |
+| `r32_echo_gap.json` | 222 | Elementary | Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4. |
+| `r32_echo_gap.md` | 6299 | Elementary | Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4. |
+| `r32_echo_gap.py` | 2065 | Elementary | Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4. |
+| `r32_echo_pairs.json` | 7102111 | Elementary | Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact ch... |
+| `r32_echo_pairs.md` | 4041 | Elementary | Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact ch... |
+| `r32_echo_pairs.py` | 5308 | Elementary | Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact ch... |
+| `r32_echo_share.json` | 2181974 | Elementary | Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests. |
+| `r32_echo_share.md` | 7453 | Elementary | Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests. |
+| `r32_echo_share.py` | 5394 | Elementary | Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests. |
+| `r32_echo_sharp3.json` | 161711 | Elementary | Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions. |
+| `r32_echo_sharp3.md` | 6069 | Elementary | Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions. |
+| `r32_echo_sharp3.py` | 7487 | Elementary | Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions. |
+| `r32_echo_six.json` | 7447630 | Elementary | Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_... |
+| `r32_echo_six.md` | 5202 | Elementary | Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_... |
+| `r32_echo_six.py` | 6660 | Elementary | Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_... |
+| `r32_echo_three.json` | 117596 | Elementary | Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles. |
+| `r32_echo_three.md` | 7979 | Elementary | Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles. |
+| `r32_echo_three.py` | 5083 | Elementary | Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles. |
+| `r32_echo_tiny.json` | 161763 | Elementary | Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion thres... |
+| `r32_echo_tiny.md` | 4872 | Elementary | Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion thres... |
+| `r32_echo_tiny.py` | 8772 | Elementary | Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion thres... |
+| `r32_echo_two.json` | 13900 | Elementary | Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles. |
+| `r32_echo_two.md` | 4994 | Elementary | Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles. |
+| `r32_echo_two.py` | 2637 | Elementary | Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles. |
+| `r32_eleven.json` | 2433 | Elementary analysis and rational upper sums | U <= 2 implies P > .032 |
+| `r32_eleven.md` | 6178 | Elementary analysis and rational upper sums | Corrected measure display. The radial integral and bounds are unchanged. |
+| `r32_eleven.py` | 4809 | Elementary analysis and rational upper sums | U <= 2 implies P > .032 |
+| `r32_five.json` | 944 | Rational upper sums plus elementary paper analysis | Half-level full marked sublists, [1/4,1/3] pinning, finite deviation through length five, cap four |
+| `r32_five.md` | 5595 |  |  |
+| `r32_five.py` | 3445 |  |  |
+| `r32_gap1_uncapped_n23.json` | 9828 |  |  |
+| `r32_gap4_escape_n22.json` | 24161 |  |  |
+| `r32_gap4_hi_n22_M12.json` | 24146 |  |  |
+| `r32_gap4_hi_n30_M14.json` | 134639 |  |  |
+| `r32_gap4_lo_n22_M10.json` | 4701 |  |  |
+| `r32_gap4_lo_n30_M12.json` | 19355 |  |  |
+| `r32_gap5_hi_n27_M8.json` | 72343 |  |  |
+| `r32_gap5_lo_n27_M6.json` | 9788 |  |  |
+| `r32_gap_cert.py` | 5082 |  |  |
+| `r32_gap_primal.py` | 6061 |  |  |
+| `r32_hybrid_sos_wh_mellin_262_cert.json` | 5580 |  |  |
+| `r32_hybrid_sos_wh_mellin_262_cert_verify.py` | 58358 |  |  |
+| `r32_inkaxis.json` | 602 | elementary | Expanding interval and full positive-axis counterexample. --red fails at 5N. |
+| `r32_inkaxis.md` | 3152 | elementary | Expanding interval and full positive-axis counterexample. --red fails at 5N. |
+| `r32_inkaxis.py` | 907 | elementary | Expanding interval and full positive-axis counterexample. --red fails at 5N. |
+| `r32_inkband.json` | 531 | Elementary Fourier and complex analysis with rational scalar checks | Opposite marks give 2 M N^(sqrt(2)-7/2) |
+| `r32_inkband.md` | 5421 | Elementary Fourier and complex analysis with rational scalar checks | Opposite marks give 2 M N^(sqrt(2)-7/2) |
+| `r32_inkband.py` | 2643 | Elementary Fourier and complex analysis with rational scalar checks | Opposite marks give 2 M N^(sqrt(2)-7/2) |
+| `r32_inkcross.json` | 3991 | elementary | Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison. |
+| `r32_inkcross.md` | 3994 | elementary | Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison. |
+| `r32_inkcross.py` | 1484 | elementary | Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison. |
+| `r32_inkrates.json` | 585 | elementary | Cubic stability with 5N real rates. --red loses disk estimate at 4N. |
+| `r32_inkrates.md` | 3600 | elementary | Cubic stability with 5N real rates. --red loses disk estimate at 4N. |
+| `r32_inkrates.py` | 822 | elementary | Cubic stability with 5N real rates. --red loses disk estimate at 4N. |
+| `r32_jacobi.json` | 3286 | Elementary analysis, path counting and exact rational checks | Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic. |
+| `r32_jacobi.md` | 7707 | Elementary analysis, path counting and exact rational checks | Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic. |
+| `r32_jacobi.py` | 3100 | Elementary analysis, path counting and exact rational checks | Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic. |
+| `r32_lastlog.json` | 498 | Elementary analysis and rational gates | Sharp cubic orders under exact matching and noise on two rate ranges |
+| `r32_lastlog.md` | 9035 | Elementary analysis and rational gates | Sharp cubic orders under exact matching and noise on two rate ranges |
+| `r32_lastlog.py` | 2103 | Elementary analysis and rational gates | Sharp cubic orders under exact matching and noise on two rate ranges |
+| `r32_mcrit_hi_n23_M43.json` | 30348 |  |  |
+| `r32_mcrit_hi_n27_M50.json` | 73567 |  |  |
+| `r32_mcrit_lo_n23_M42.json` | 6853 |  |  |
+| `r32_mcrit_lo_n27_M49.json` | 13879 |  |  |
+| `r32_mixed.json` | 145978 | Elementary polynomial integration and rational enclosures | Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic tra... |
+| `r32_mixed.md` | 5867 | Elementary polynomial integration and rational enclosures | Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic tra... |
+| `r32_mixed.py` | 54260 | Elementary polynomial integration and rational enclosures | Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic tra... |
+| `r32_mobius_ap_dispersion_bridge.json` | 19116 |  |  |
+| `r32_mobius_ap_dispersion_bridge.md` | 7317 |  |  |
+| `r32_mobius_ap_dispersion_bridge.py` | 13381 |  |  |
+| `r32_noisyrates.json` | 660 | Rational checks and elementary analysis | Noisy real rates recover prime and cubic moments |
+| `r32_noisyrates.md` | 7893 | Rational checks and elementary analysis | Noisy real rates recover prime and cubic moments |
+| `r32_noisyrates.py` | 2145 | Rational checks and elementary analysis | Noisy real rates recover prime and cubic moments |
+| `r32_odd_power_global_sos_cert.json` | 15953 |  |  |
+| `r32_odd_power_global_sos_cert.md` | 4512 |  |  |
+| `r32_odd_power_global_sos_cert.py` | 32861 |  |  |
+| `r32_odd_power_p31_separation_cert.json` | 4453 |  |  |
+| `r32_odd_power_p31_separation_cert.md` | 4615 |  |  |
+| `r32_odd_power_p31_separation_cert.py` | 20964 |  |  |
+| `r32_oddspan.json` | 22441 | Elementary polynomial integration and exact rational arithmetic | Odd projected simplex only. No shift-two inference. |
+| `r32_oddspan.md` | 3794 | Elementary polynomial integration and exact rational arithmetic | Odd projected simplex only. No shift-two inference. |
+| `r32_oddspan.py` | 10068 | Elementary polynomial integration and exact rational arithmetic | Odd projected simplex only. No shift-two inference. |
+| `r32_overlap.json` | 2213 | Elementary integration and rational bounds | Opposite translates give P>1/50 through thirteen at U<=2 |
+| `r32_overlap.md` | 4522 | Elementary integration and rational bounds | Opposite translates give P>1/50 through thirteen at U<=2 |
+| `r32_overlap.py` | 3265 | Elementary integration and rational bounds | Opposite translates give P>1/50 through thirteen at U<=2 |
+| `r32_quiet.json` | 2727 | Elementary integration, path counting and rational tests | Polynomial cubic descent with any finite set of positive real rates matched exactly |
+| `r32_quiet.md` | 7837 | Elementary integration, path counting and rational tests | Polynomial cubic descent with any finite set of positive real rates matched exactly |
+| `r32_quiet.py` | 4175 | Elementary integration, path counting and rational tests | Polynomial cubic descent with any finite set of positive real rates matched exactly |
+| `r32_rime_odd_power_dual.json` | 4564 | Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Tran... | Deterministic exact num/den JSON bounds for U^(4), U^(6), U^(8) |
+| `r32_rime_odd_power_dual_cert.py` | 43020 | Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Tran... | Zero-float 3-level odd-power dual certifier (6/6 reds rc=1, 14.5s) |
+| `r32_rime_u10_selfdual.json` | 4419 |  |  |
+| `r32_rime_u10_selfdual_cert.py` | 42404 |  |  |
+| `r32_seven.json` | 1294 | Elementary analysis and exact rational upper sums | U <= 2 implies P > 1/4 |
+| `r32_seven.md` | 6645 | Elementary analysis and exact rational upper sums | U <= 2 implies P > 1/4 |
+| `r32_seven.py` | 3006 | Elementary analysis and exact rational upper sums | U <= 2 implies P > 1/4 |
+| `r32_sharpcube.json` | 558 | Rational checks, complex analysis and polynomial interpolation | Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family |
+| `r32_sharpcube.md` | 7877 | Rational checks, complex analysis and polynomial interpolation | Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family |
+| `r32_sharpcube.py` | 1999 | Rational checks, complex analysis and polynomial interpolation | Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family |
+| `r32_sub16_tent_widder_phase.json` | 7568 |  |  |
+| `r32_sub16_tent_widder_phase.md` | 6051 |  |  |
+| `r32_sub16_tent_widder_phase.py` | 15230 |  |  |
+| `r32_thirteen.json` | 5238 | Elementary integration and rational enclosures | U <= 2 implies P > 1/125 |
+| `r32_thirteen.md` | 6786 | Elementary integration and rational enclosures | U <= 2 implies P > 1/125 |
+| `r32_thirteen.py` | 5878 | Elementary integration and rational enclosures | U <= 2 implies P > 1/125 |
+| `r32_touch.json` | 1236 | Exact rational support and budget checks | Half-level marked sublists and [1/4,1/3] pinning at cap four, r31_halftriangle baseline |
+| `r32_touch.md` | 5439 |  |  |
+| `r32_touch.py` | 2702 |  |  |
+| `r32_uncapped_lo_n22_M1e30.json` | 6880 |  |  |
+| `r32_uncapped_lo_n30_M1e30.json` | 26821 |  |  |
+| `r32_uncapped_lo_n40_M1e5.json` | 118497 |  |  |
+| `r32_upair.json` | 841 | Rational cell bounds, elementary integrations on paper | Full marked sublists below half, pinning [1/4,1/3], finite deviations through length four only, nonnegative... |
+| `r32_upair.md` | 5019 |  |  |
+| `r32_upair.py` | 2595 |  |  |
+| `r32_wave.json` | 54962 | Elementary integration and exact rational enclosures | Projected odd simplex only, no arithmetic input |
+| `r32_wave.md` | 3903 | Elementary integration and exact rational enclosures | Projected odd simplex only, no arithmetic input |
+| `r32_wave.py` | 24892 | Elementary integration and exact rational enclosures | Projected odd simplex only, no arithmetic input |
+| `r32_wh_mellin_p15_pos_cert.json` | 5209 |  |  |
+| `r32_wh_mellin_p15_pos_cert_verify.py` | 47973 |  |  |
+| `r32_zero_tail_p15_2d_only_cert.json` | 3137 |  |  |
+| `r32_zero_tail_p15_2d_only_cert_verify.py` | 14687 |  |  |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

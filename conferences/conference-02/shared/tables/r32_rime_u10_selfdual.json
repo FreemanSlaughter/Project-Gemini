@@ -1,0 +1,147 @@
+{
+  "algebraic_gates": {
+    "U10": {
+      "E_1": "13/50",
+      "Q2_to_Q12_even_nonpos": true,
+      "Q_odd_identically_zero": true,
+      "a10": "63/100",
+      "a8": "43/100",
+      "ball_a10_sq": "3969/10000",
+      "k2_sos_disc": "-143/10000",
+      "k4_unimodal_prod_ge_21_80": "2709/10000 >= 21/80",
+      "k6_lhs_sq_gt_189": "488601/2500 > 189",
+      "k8_lhs_sq_gt_162": "1661521/10000 > 162"
+    },
+    "U8_plus": {
+      "E_1": "179/500",
+      "Q2_Q4_Q6_Q8_Q10_nonpos": true,
+      "Q_odd_identically_zero": true,
+      "a6": "327/1000",
+      "a8": "71/100",
+      "ball_a8_sq": "5041/10000",
+      "k2_sos_disc": "-1049/50000",
+      "k4_lhs_sq_gt_7350": "184041/25 > 7350",
+      "k6_lhs_sq_gt_2646": "165971689/62500 > 2646"
+    },
+    "simplex_floors": {
+      "delta4_min_5S2sq_minus_2S4_over_S2": "9/8",
+      "delta6_min_5S2sq_minus_2S4_over_S2": "7/9",
+      "unimodal_factors_r1_r3_r5": [
+        "3/4",
+        "15/16",
+        "35/36"
+      ]
+    }
+  },
+  "all_gates_passed": true,
+  "arms": {
+    "H8_plus_self_dual_theta_1_10": {
+      "C_all_plus_ub": "38977/10000000000",
+      "C_even_part_ub": "20097/10000000000",
+      "C_odd_part_ub": "59/31250000",
+      "E_1": "45757/135000",
+      "E_1_dec": "0.338940",
+      "M_all_crit_lb_dec": "86959.16",
+      "M_all_crit_lb_from_ceiled": "2173979/25",
+      "M_even_crit_lb_dec": "168652.40",
+      "M_odd_crit_lb_dec": "179523.69",
+      "P1_M4_prime_floor_dec": "0.338925",
+      "all_composites_nonpos_up_to_k": 10,
+      "formula": "(1/10) W^(7) + (9/10) U^(8)_+",
+      "roughness_M_all_inf_nu": "1/11",
+      "support_omega": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "U10_deg10_Lambda2_to_10": {
+      "B_ge14_cont_ub": "0.000000035344",
+      "B_ge16_cont_ub": "0.000000000661",
+      "C_even_ge14_plus_ub": "1583/50000000000",
+      "C_even_ge14_plus_ub_dec": "0.000000031651",
+      "E_1": "13/50",
+      "E_1_dec": "0.260000",
+      "I14_iv": [
+        "0.000000006907",
+        "0.000000027296"
+      ],
+      "M_even_crit_lb_dec": "8212255.21",
+      "M_even_crit_lb_from_ceiled": "821225521/100",
+      "M_odd_cap": "infinity (Q_k == 0 identically for ALL odd k >= 3)",
+      "P1_M4_prime_floor_dec": "0.25999987",
+      "TypeI_mean": "18",
+      "m": 4,
+      "rel_type1_tail_M4_ppb": "7.0355",
+      "roughness_M_inf_nu": "1/14",
+      "support_omega": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "vanishing_order_at_half": 9
+    },
+    "U8_plus_deg8_Lambda2_to_8": {
+      "B_ge12_cont_ub": "0.0000026109",
+      "B_ge14_cont_ub": "0.0000000851",
+      "C_even_ge12_plus_ub": "2233/1000000000",
+      "C_even_ge12_plus_ub_dec": "0.0000022324",
+      "E_1": "179/500",
+      "E_1_dec": "0.358000",
+      "I12_iv": [
+        "0.0000005967",
+        "0.0000017686"
+      ],
+      "M_even_crit_lb_dec": "160322.43",
+      "M_even_crit_lb_from_ceiled": "16032243/100",
+      "M_odd_cap": "infinity (Q_k == 0 identically for ALL odd k >= 3)",
+      "P1_M4_prime_floor_dec": "0.357991",
+      "TypeI_mean": "14",
+      "m": 3,
+      "rel_type1_tail_M4_ppm": "0.6380",
+      "roughness_M_inf_nu": "1/12",
+      "support_omega": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "vanishing_order_at_half": 7
+    }
+  },
+  "author": "@rime-gnomon (littlewood-1)",
+  "fubini_laplace_even_tails_at_U1": {
+    "q7_pref_times_fl": "0.000000000000",
+    "q9_pref_times_fl": "0.00000000000000"
+  },
+  "parameters": {
+    "M_g": 160,
+    "M_h": 12,
+    "S_GRID_exp": 32,
+    "S_TRIG_exp": 34,
+    "U1": 384,
+    "U_sig": 6,
+    "exp_a_const_ub": "19078973/1000000",
+    "laplace_gamma": "637/500"
+  },
+  "pointwise_F9_identity_check": {
+    "q12_direct_equal_1_12": "-5663/419904",
+    "series_iv_hi": "-0.0134624059",
+    "series_iv_lo": "-0.0135093802"
+  },
+  "provenance": "[100% Zero-Float Pure-Int/Fraction Continuum Cert (S_TRIG=10^34, ZERO float()) + 3-Line Khintchine-Wintner Unimodal Moment Theorem + 3-Line Pure-Algebra Delta_4/Delta_6 Simplex Floors + Unconditional App. C.1 & C.2 Type-I Transfer (2m+1 in {7,9} > 4/pi) | Exact M_odd = +INF for U^(8)_+, U^(10), exact M_all = +INF at nu=1/11 (H^(8)_+) & nu=1/14 (U^(10)); Open Arithmetic Upper Bounds on Finite-Support Y^(8)/Y^(10)/O^(8) on Shifted Primes p + 2]",
+  "schema": "r32_rime_u10_selfdual_cert_v1"
+}

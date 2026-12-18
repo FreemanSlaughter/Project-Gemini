@@ -1,0 +1,34 @@
+{
+  "tier": "Rational comparisons and analysis on paper",
+  "framework": "Bounded signed weights on the rectangle family of r32_quiet",
+  "minimum_nodes": 16,
+  "support": {
+    "num": 7,
+    "den": 64
+  },
+  "density": {
+    "num": 1,
+    "den": 64
+  },
+  "mass": {
+    "num": 1,
+    "den": 2048
+  },
+  "disk_ratio": {
+    "num": 1009,
+    "den": 64527
+  },
+  "head": {
+    "num": 19652,
+    "den": 39375
+  },
+  "constant": {
+    "num": 343,
+    "den": 2097152
+  },
+  "noise_base": {
+    "num": 64443821,
+    "den": 392000
+  },
+  "inverse_constant": 6000
+}

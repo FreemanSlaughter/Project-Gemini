@@ -1,0 +1,281 @@
+{
+  "certificate_id": "r32_wh_mellin_p15_pos_cert",
+  "scope": "100% zero-float pure-int/Fraction full-continuum (t = inf, PURE single-row even-Omega sector, ZERO Fourier cosines, ZERO S_{2m}, ZERO E_a^-, ZERO Type II, ZERO rough cutoff, ZERO Taylor remainder on Delta_3, Delta_5, S_3, S_5) dual-arm resolvent-weighted w_h(1/5, 1/15) certificate on the ENTIRE simplex (both balanced and giant regions). Conditional on the single prime-free even-Omega projection inequality E[R_g^{even}] <= E_ref[R_g^{even}] (open at fixed shift +2).",
+  "params": {
+    "h_7": {
+      "num": 1,
+      "den": 5
+    },
+    "h_hi": {
+      "num": 1,
+      "den": 15
+    },
+    "M_cut": 90,
+    "N_pb": 220,
+    "a_int": 2,
+    "N_tri": 96,
+    "N_c5": 28,
+    "U_cmp": 300
+  },
+  "I_k_full_ub": {
+    "h_1_5_k7": {
+      "num": 37447589,
+      "den": 50000000000
+    },
+    "h_1_15_k9": {
+      "num": 741385713,
+      "den": 500000000000
+    },
+    "h_1_15_k11": {
+      "num": 18895227,
+      "den": 1000000000000
+    },
+    "h_1_15_k13": {
+      "num": 12724157,
+      "den": 100000000000000
+    },
+    "h_1_15_k15": {
+      "num": 495702271,
+      "den": 1000000000000000000
+    }
+  },
+  "arm1_P13_star": {
+    "c_int": [
+      90,
+      170,
+      240,
+      298,
+      376,
+      324,
+      436,
+      551,
+      349,
+      166,
+      1486
+    ],
+    "E_den": 100,
+    "g0": {
+      "num": 9,
+      "den": 10
+    },
+    "E_odd": {
+      "num": 1,
+      "den": 1
+    },
+    "N_c5": 28,
+    "free_half_ext_coeffs_a_b_c_d": [
+      {
+        "num": 2527,
+        "den": 400
+      },
+      {
+        "num": -3331,
+        "den": 100
+      },
+      {
+        "num": 2001,
+        "den": 25
+      },
+      {
+        "num": -1908,
+        "den": 25
+      }
+    ],
+    "components_hi_1e8": {
+      "S3_lo": {
+        "num": 16298009,
+        "den": 100000000
+      },
+      "S5_lo": {
+        "num": -1969343,
+        "den": 25000000
+      },
+      "S7_hi": {
+        "num": 789681,
+        "den": 50000000
+      },
+      "C3_hi": {
+        "num": 4096983,
+        "den": 25000000
+      },
+      "C5_hi": {
+        "num": 9674027,
+        "den": 100000000
+      },
+      "B_wh_hi": {
+        "num": 1505259,
+        "den": 6250000
+      },
+      "B_wh_by_k": {
+        "7": {
+          "num": 275101,
+          "den": 1562500
+        },
+        "9": {
+          "num": 5202331,
+          "den": 100000000
+        },
+        "11": {
+          "num": 259079,
+          "den": 25000000
+        },
+        "13": {
+          "num": 198737,
+          "den": 100000000
+        },
+        "15": {
+          "num": 5037,
+          "den": 12500000
+        }
+      },
+      "B_cmp_hi": {
+        "num": 125991,
+        "den": 50000000
+      },
+      "B_far_hi": {
+        "num": 8179,
+        "den": 50000000
+      },
+      "B_tot_hi": {
+        "num": 6088121,
+        "den": 25000000
+      },
+      "C_odd_hi": {
+        "num": 19513941,
+        "den": 50000000
+      },
+      "M_crit_lo": {
+        "num": 50000000,
+        "den": 19513941
+      },
+      "prime_floor_at_2_lo": {
+        "num": 5486059,
+        "den": 22500000
+      }
+    }
+  },
+  "arm2_P15_star2": {
+    "c_int": [
+      92,
+      176,
+      248,
+      322,
+      409,
+      355,
+      448,
+      562,
+      507,
+      487,
+      806,
+      836,
+      968
+    ],
+    "E_den": 100,
+    "g0": {
+      "num": 23,
+      "den": 25
+    },
+    "E_odd": {
+      "num": 1,
+      "den": 1
+    },
+    "N_c5": 28,
+    "free_half_ext_coeffs_a_b_c_d": [
+      {
+        "num": 253,
+        "den": 40
+      },
+      {
+        "num": -1639,
+        "den": 50
+      },
+      {
+        "num": 1942,
+        "den": 25
+      },
+      {
+        "num": -1832,
+        "den": 25
+      }
+    ],
+    "components_hi_1e8": {
+      "S3_lo": {
+        "num": 13543783,
+        "den": 100000000
+      },
+      "S5_lo": {
+        "num": -3410693,
+        "den": 50000000
+      },
+      "S7_hi": {
+        "num": 1277603,
+        "den": 100000000
+      },
+      "C3_hi": {
+        "num": 13763427,
+        "den": 100000000
+      },
+      "C5_hi": {
+        "num": 2523157,
+        "den": 25000000
+      },
+      "B_wh_hi": {
+        "num": 14155433,
+        "den": 50000000
+      },
+      "B_wh_by_k": {
+        "7": {
+          "num": 5006149,
+          "den": 25000000
+        },
+        "9": {
+          "num": 258407,
+          "den": 4000000
+        },
+        "11": {
+          "num": 58257,
+          "den": 4000000
+        },
+        "13": {
+          "num": 305613,
+          "den": 100000000
+        },
+        "15": {
+          "num": 64057,
+          "den": 100000000
+        }
+      },
+      "B_cmp_hi": {
+        "num": 203087,
+        "den": 50000000
+      },
+      "B_far_hi": {
+        "num": 1307,
+        "den": 5000000
+      },
+      "B_tot_hi": {
+        "num": 1437159,
+        "den": 5000000
+      },
+      "C_odd_hi": {
+        "num": 77732893,
+        "den": 200000000
+      },
+      "M_crit_lo": {
+        "num": 200000000,
+        "den": 77732893
+      },
+      "prime_floor_at_2_lo": {
+        "num": 22267107,
+        "den": 92000000
+      }
+    }
+  },
+  "red_controls": [
+    "bad_E_odd",
+    "bad_positivity",
+    "bad_c5_halve",
+    "bad_wh_ik",
+    "overshoot_M"
+  ]
+}

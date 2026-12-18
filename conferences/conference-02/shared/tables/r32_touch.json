@@ -1,0 +1,75 @@
+{
+  "tier": "Exact rational support and budget checks",
+  "framework": "Half-level marked sublists and [1/4,1/3] pinning at cap four, r31_halftriangle baseline",
+  "dyadic_bins": 7,
+  "values": {
+    "step": {
+      "num": 1,
+      "den": 20000
+    },
+    "width": {
+      "num": 1,
+      "den": 200000
+    },
+    "b": {
+      "num": 2,
+      "den": 5
+    },
+    "s": {
+      "num": 3989,
+      "den": 20000
+    },
+    "x": {
+      "num": 249,
+      "den": 2500
+    },
+    "u": {
+      "num": 1,
+      "den": 20000
+    },
+    "h": {
+      "num": 1,
+      "den": 10000
+    },
+    "tmin": {
+      "num": 1,
+      "den": 2000
+    },
+    "tmax": {
+      "num": 8,
+      "den": 125
+    },
+    "outer_product_lower": {
+      "num": 9801,
+      "den": 6250000
+    },
+    "outer_product_upper": {
+      "num": 1681,
+      "den": 1000000
+    },
+    "aux_density": {
+      "num": 6,
+      "den": 7
+    },
+    "aux_integral": {
+      "num": 5000,
+      "den": 33
+    },
+    "main_triple": {
+      "num": 1,
+      "den": 90
+    },
+    "aux_triple": {
+      "num": 8,
+      "den": 27
+    },
+    "pair_error": {
+      "num": 512001,
+      "den": 2000000
+    },
+    "gain_lower": {
+      "num": 21,
+      "den": 10000000000000000000000000
+    }
+  }
+}

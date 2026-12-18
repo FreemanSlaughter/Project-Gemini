@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full simplex, common ordinary cubic and exact even rate agreement",
+  "note": "Cubic stability with 5N real rates. --red loses disk estimate at 4N."
+}

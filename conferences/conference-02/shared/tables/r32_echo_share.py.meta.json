@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Positive masses, strict capacity, minimum peak sum",
+  "note": "Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests."
+}

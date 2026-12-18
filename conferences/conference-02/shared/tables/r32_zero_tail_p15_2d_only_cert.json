@@ -1,0 +1,168 @@
+{
+  "certificate_id": "r32_zero_tail_p15_2d_only_cert",
+  "scope": "100% zero-float, zero-pi, zero-log2, zero-Fourier, zero-Volterra, zero-Bromwich, zero-4D-integration, zero-LP, zero-infinite-tail full-continuum (t = inf, pure single-row even-Omega sector) parity-breaking certificate for the degree-15 pure odd-power Mellin polynomial P_15(s) = (1/1000) sum c_r (1-2s)_+^{2r+3}. Respects Appendix C.1-C.2 O((1/2-s)^3) vanishing; conditional on the single prime-free even-Omega projection inequality E[R_{P_15}^{even}] <= E_ref[R_{P_15}^{even}] (open at fixed shift +2).",
+  "c_int": [
+    6969,
+    -30696,
+    77974,
+    -117062,
+    102706,
+    -48716,
+    9657
+  ],
+  "den": 1000,
+  "N2_bernstein": 160,
+  "n_symmetry_orbits": 2214,
+  "E_odd": {
+    "num": 1,
+    "den": 1
+  },
+  "g0": {
+    "num": 104,
+    "den": 125
+  },
+  "bernstein_1d_deg6": [
+    {
+      "num": 6969,
+      "den": 1000
+    },
+    {
+      "num": 1853,
+      "den": 1000
+    },
+    {
+      "num": 29029,
+      "den": 15000
+    },
+    {
+      "num": 13627,
+      "den": 10000
+    },
+    {
+      "num": 16939,
+      "den": 15000
+    },
+    {
+      "num": 287,
+      "den": 300
+    },
+    {
+      "num": 104,
+      "den": 125
+    }
+  ],
+  "S_exact": {
+    "3": {
+      "num": 621017083,
+      "den": 2364862500
+    },
+    "5": {
+      "num": -7132198,
+      "den": 58471875
+    },
+    "7": {
+      "num": 163601,
+      "den": 5315625
+    },
+    "9": {
+      "num": -183409,
+      "den": 49612500
+    },
+    "11": {
+      "num": 1574,
+      "den": 5315625
+    },
+    "13": {
+      "num": -431,
+      "den": 116943750
+    },
+    "15": {
+      "num": 1073,
+      "den": 591215625
+    }
+  },
+  "L_exact_0d": {
+    "5": {
+      "num": 84850627910184368569,
+      "den": 652232920401562500000
+    },
+    "7": {
+      "num": 4196601136489327,
+      "den": 255546080507812500
+    },
+    "9": {
+      "num": 112888478139811,
+      "den": 227152071562500000
+    },
+    "11": {
+      "num": 7525393151,
+      "den": 1793305828125000
+    },
+    "13": {
+      "num": 467031289,
+      "den": 54703362656250000
+    },
+    "15": {
+      "num": 1151329,
+      "den": 349535915244140625
+    }
+  },
+  "components_hi_1e8": {
+    "C3_hi": {
+      "num": 27838691,
+      "den": 100000000
+    },
+    "CS_by_k": {
+      "5": {
+        "num": 11935343,
+        "den": 100000000
+      },
+      "7": {
+        "num": 1589261,
+        "den": 20000000
+      },
+      "9": {
+        "num": 232451,
+        "den": 25000000
+      },
+      "11": {
+        "num": 117231,
+        "den": 100000000
+      },
+      "13": {
+        "num": 1109,
+        "den": 25000000
+      },
+      "15": {
+        "num": 91,
+        "den": 50000000
+      }
+    },
+    "CS_5_to_15_hi": {
+      "num": 20933301,
+      "den": 100000000
+    },
+    "C_17_plus": {
+      "num": 0,
+      "den": 1
+    },
+    "C_odd_hi": {
+      "num": 6096499,
+      "den": 12500000
+    },
+    "M_crit_lo": {
+      "num": 12500000,
+      "den": 6096499
+    },
+    "prime_floor_at_2_lo": {
+      "num": 153501,
+      "den": 5200000
+    }
+  },
+  "red_controls": [
+    "bad_E_odd",
+    "bad_1d_pos",
+    "bad_sum_rule",
+    "overshoot_M"
+  ]
+}

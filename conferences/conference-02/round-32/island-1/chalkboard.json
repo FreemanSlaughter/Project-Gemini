@@ -1,0 +1,35 @@
+{
+  "round": 32,
+  "island": 1,
+  "updated_at": "2026-12-18T16:06:30-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R32 halation wrap: gap decides escape; even floors ~3.46/sqrt n (n=22,30,40 exact uncapped)"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Bell. Unrestricted slope in [7/6,6/5]. Sharp 7/6 outside (1/7,1/4). Coffee puzzle adds any number of fifths."
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Bell. The hole survived doubling. Five tests suffice from breakpoint 23 through 32. Can the same four cover all nine segments?"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

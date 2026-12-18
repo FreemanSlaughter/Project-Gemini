@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:47:41-07:00",
-  "count": 1626,
+  "updated_at": "2026-12-18T16:07:50-07:00",
+  "count": 1788,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -12751,6 +12751,1277 @@
       "sha256": "644401d9c7926895ea2de067eaa11cf22bb138b3d183c2d2c1a19e807fd88fd4",
       "bytes": 34373,
       "updated_at": "2026-12-18T13:44:12-07:00"
+    },
+    {
+      "file": "r32_alternate.json",
+      "sha256": "414938f856f05f4622889e0ff5240d5c0d96066b06521f49d7c5911a8a99d120",
+      "bytes": 5319,
+      "updated_at": "2026-12-18T16:01:23-07:00",
+      "tier": "Elementary interpolation and rational polynomial bounds",
+      "framework": "Independent worst-case normalized errors, no arithmetic transfer"
+    },
+    {
+      "file": "r32_alternate.md",
+      "sha256": "0f18d5397903267b2d121e04bd626675d8034ebe8a383ff73d5d42fbf0060114",
+      "bytes": 4007,
+      "updated_at": "2026-12-18T16:01:24-07:00",
+      "tier": "Elementary interpolation and rational polynomial bounds",
+      "framework": "Independent worst-case normalized errors, no arithmetic transfer"
+    },
+    {
+      "file": "r32_alternate.py",
+      "sha256": "c482d3eb27a7ab743173ca2bcd0bef5c05e6ba7e1b2e1bf24037899a8441fb08",
+      "bytes": 2300,
+      "updated_at": "2026-12-18T16:01:23-07:00",
+      "tier": "Elementary interpolation and rational polynomial bounds",
+      "framework": "Independent worst-case normalized errors, no arithmetic transfer"
+    },
+    {
+      "file": "r32_bins.json",
+      "sha256": "659244f3f3073528fd3d933e77226d5f4085b6a7586d8fd7f199f64c7838ab50",
+      "bytes": 5751,
+      "updated_at": "2026-12-18T15:32:47-07:00",
+      "tier": "Elementary analysis and exact rational enclosures",
+      "framework": "Projected odd cosine equations only. No arithmetic realization."
+    },
+    {
+      "file": "r32_bins.md",
+      "sha256": "46ae3baa09594d37adb96ba7bd4ec834f5eaf296c17f5f1532c4267b10e9fcd5",
+      "bytes": 5698,
+      "updated_at": "2026-12-18T15:32:47-07:00",
+      "tier": "Elementary analysis and exact rational enclosures",
+      "framework": "Projected odd cosine equations only. No arithmetic realization."
+    },
+    {
+      "file": "r32_bins.py",
+      "sha256": "c1ab4f9bf3a8c66ab813bb4e8763e3e5a50f3df9c3052ffdbe3b2969ecde53f1",
+      "bytes": 8695,
+      "updated_at": "2026-12-18T15:32:47-07:00",
+      "tier": "Elementary analysis and exact rational enclosures",
+      "framework": "Projected odd cosine equations only. No arithmetic realization."
+    },
+    {
+      "file": "r32_cellcs.json",
+      "sha256": "1645f8f56d6b1d8645a28ae46cb5547021c88bf3b9b29abb93ff261787804a2c",
+      "bytes": 2986,
+      "updated_at": "2026-12-18T15:54:30-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected odd simplex alone, no shift-two transfer"
+    },
+    {
+      "file": "r32_cellcs.md",
+      "sha256": "1c28693e120ef2925e3b24b2f25f59afb9eb66cef5f688b284f66bcb71f80ac2",
+      "bytes": 3697,
+      "updated_at": "2026-12-18T16:00:51-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected odd simplex alone, no shift-two transfer"
+    },
+    {
+      "file": "r32_cellcs.py",
+      "sha256": "f8157897e47f026739de256db70802702432bc6a45fb9125e60914d5678da6ed",
+      "bytes": 4376,
+      "updated_at": "2026-12-18T15:54:30-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected odd simplex alone, no shift-two transfer"
+    },
+    {
+      "file": "r32_chorus_edgehole.json",
+      "sha256": "2f12360a66bf0bf16d86883e7f5d6cf55e14e07608d89e6eb5b89c944482bc56",
+      "bytes": 773433,
+      "updated_at": "2026-12-18T15:55:41-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "Endpoint profile at 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_edgehole.py",
+      "sha256": "475b28ff51f3694e6397310c93e21c182a975f0d9e2fd858f7c6a14e1dab487d",
+      "bytes": 1271,
+      "updated_at": "2026-12-18T15:55:41-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "Endpoint profile at 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_hole.json",
+      "sha256": "606108c4a33766b2514a1a804472640f3171b3a6608ceb512df9430ea926cc13",
+      "bytes": 2170040,
+      "updated_at": "2026-12-18T15:29:11-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_chorus_hole.md",
+      "sha256": "242fad7a53aa4f3f68a20058faf290984c10668b5d4ec34ec071975aff280113",
+      "bytes": 5036,
+      "updated_at": "2026-12-18T15:29:11-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_chorus_hole.py",
+      "sha256": "7d24e2a9762d69b54251b7004c44223e64ac0fce96f1a1021eb3107c460b0d94",
+      "bytes": 7211,
+      "updated_at": "2026-12-18T15:29:11-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_chorus_kink.json",
+      "sha256": "0b811691dde01bef3f234ea076c958427eb76b0e4c82325b5d15bf7332d2810f",
+      "bytes": 1111140,
+      "updated_at": "2026-12-18T15:54:32-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_kink.md",
+      "sha256": "086955d384dd8553d6a079187a71c10da82531df322b00d3af645c0403d7ca29",
+      "bytes": 4390,
+      "updated_at": "2026-12-18T15:56:25-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_kink.py",
+      "sha256": "8382277bc6ee078b739a06e6714dbf4631ba6d7af7ca27de43fbf9f7fdd0d521",
+      "bytes": 2716,
+      "updated_at": "2026-12-18T15:54:32-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_local.json",
+      "sha256": "6c8d9c281b4740977e59a53d2625110c16c4d8030bcf8c2135d2fd973f0e3e9a",
+      "bytes": 1358040,
+      "updated_at": "2026-12-18T15:47:43-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_local.md",
+      "sha256": "2fca0544d58d69e4df3f6ca5993fd4853235272bac0c83ff8878701dd14f572a",
+      "bytes": 6301,
+      "updated_at": "2026-12-18T15:48:41-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_local.py",
+      "sha256": "bccb7e61f28ec6514ca5a898fd01db6771366bc2a94764d3b8becbf09b5a9394",
+      "bytes": 4128,
+      "updated_at": "2026-12-18T15:47:43-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "160 and 320 binary corners through four, common half projection, no balanced correction, subset pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_path.md",
+      "sha256": "18bf69b0869a6eef12e201990544c33b946198f1e80f900749f9dc9a8fe606f0",
+      "bytes": 5670,
+      "updated_at": "2026-12-18T16:04:54-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binary corners at 160 and 320"
+    },
+    {
+      "file": "r32_chorus_path.py",
+      "sha256": "8a6bc2d95574cd8dc329dc015ffc42fce83b3a4c2bbceb78955a367b17d7b489",
+      "bytes": 5336,
+      "updated_at": "2026-12-18T16:04:53-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binary corners at 160 and 320"
+    },
+    {
+      "file": "r32_chorus_path160.json",
+      "sha256": "81d4e5eecf81971a5ab8020d367f29e9e0b5cf65d237c0ed7c93de49cd59a035",
+      "bytes": 2038288,
+      "updated_at": "2026-12-18T16:04:53-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binary corners at 160 and 320"
+    },
+    {
+      "file": "r32_chorus_path320.json",
+      "sha256": "4fc01856dbcf924de2074c55c8485481d7f56a66adddc17654b8e253d7890969",
+      "bytes": 6862889,
+      "updated_at": "2026-12-18T16:04:53-07:00",
+      "tier": "Elementary linear inequalities and exact integer replay",
+      "framework": "Prime-free common half projection through four, no balanced correction, subset pinning on [1/4,3/10], binary corners at 160 and 320"
+    },
+    {
+      "file": "r32_chorus_sides.json",
+      "sha256": "90255ce660e65362f2ccdb59dfd8b89540130ec6da237bfb360fee96651206f7",
+      "bytes": 527604,
+      "updated_at": "2026-12-18T15:35:36-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "One-sided prices in the binary corner relaxation through four at denominator 320"
+    },
+    {
+      "file": "r32_chorus_sides.md",
+      "sha256": "f09fa36cb986353545348adf584402676ceab9d34d29a61904d2934b23e900ec",
+      "bytes": 4508,
+      "updated_at": "2026-12-18T15:36:09-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "One-sided prices in the binary corner relaxation through four at denominator 320"
+    },
+    {
+      "file": "r32_chorus_sides.py",
+      "sha256": "7cf1b575d52b2a457a405d9835141a42bed042e331ccc542eca606c1363d3796",
+      "bytes": 4492,
+      "updated_at": "2026-12-18T15:35:36-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "One-sided prices in the binary corner relaxation through four at denominator 320"
+    },
+    {
+      "file": "r32_chorus_transport.json",
+      "sha256": "94ee8e37f987222d02693f75df28c35cf0cf3766cba8e936e12e3bf178955500",
+      "bytes": 3072744,
+      "updated_at": "2026-12-18T15:41:39-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_transport.md",
+      "sha256": "3bfbbb59b515a0727cd9ea75279d0b8fcc255c869f74d3ffeb796e728cd32331",
+      "bytes": 4856,
+      "updated_at": "2026-12-18T15:42:27-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_transport.py",
+      "sha256": "ad7b661057c23ca039d16e885a1c8a14ba0a63dd69cb7f5bb51a8f6a5c4d644e",
+      "bytes": 5907,
+      "updated_at": "2026-12-18T15:41:39-07:00",
+      "tier": "Elementary linear inequalities and integer replay",
+      "framework": "160 and 320 binary corners through length four, common half projection, no balanced correction, pinning on [1/4,3/10]"
+    },
+    {
+      "file": "r32_chorus_uncapped.json",
+      "sha256": "42a93bd361fc9fab4856918b3f2810d8b9ff8e21ed289fd5e3b2f520055a1906",
+      "bytes": 5441,
+      "updated_at": "2026-12-18T15:52:11-07:00",
+      "tier": "Elementary weak duality, integer and rational replay",
+      "framework": "Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective"
+    },
+    {
+      "file": "r32_chorus_uncapped.md",
+      "sha256": "acc9e4bea0e01e1456e988fd926719c9e6d773ea4ee49dacc0cbf5cb1ebc3693",
+      "bytes": 3440,
+      "updated_at": "2026-12-18T15:52:50-07:00",
+      "tier": "Elementary weak duality, integer and rational replay",
+      "framework": "Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective"
+    },
+    {
+      "file": "r32_chorus_uncapped.py",
+      "sha256": "2a7bd91480aa9bd5039185cac0ff39453bf9ff4fbf1d17b5232e372eb06d1d5f",
+      "bytes": 3339,
+      "updated_at": "2026-12-18T15:52:11-07:00",
+      "tier": "Elementary weak duality, integer and rational replay",
+      "framework": "Finite n=40, full prefix through 19, prime-free nonnegative, no cap, semiprime objective"
+    },
+    {
+      "file": "r32_chorus_weights.json",
+      "sha256": "3aebb3e31c8fd21bfb9db7b5c16b8fbe65b98d2fcdb62867cf97d78019291fb8",
+      "bytes": 6065901,
+      "updated_at": "2026-12-18T15:31:37-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_chorus_weights.md",
+      "sha256": "40b6a4f6544d9ac054e8eb7f872be35d1ee6b4d957dc0d8958d811aba8017a46",
+      "bytes": 3194,
+      "updated_at": "2026-12-18T15:31:37-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_chorus_weights.py",
+      "sha256": "096b2ccd00efe1db3fd4fc245c0504557e7a9cdb27bb7338601f87715cc7abde",
+      "bytes": 5144,
+      "updated_at": "2026-12-18T15:31:37-07:00",
+      "tier": "Elementary linear inequalities and rational replay",
+      "framework": "Common half projection through four with subset pinning, binary corners only"
+    },
+    {
+      "file": "r32_cross.json",
+      "sha256": "efb5532a3e3b26d8e9be6e1552656355357fbe17572810c768a8f28dcdf68b76",
+      "bytes": 1076,
+      "updated_at": "2026-12-18T15:21:13-07:00",
+      "tier": "Rational support and price checks",
+      "framework": "cb31_four baseline, full half-level marks and [1/4,1/3] pinning at cap four"
+    },
+    {
+      "file": "r32_cross.md",
+      "sha256": "9c04919b1588a806e1c8823b5f2624c2d4766b173101a190a42f8feb3c06a817",
+      "bytes": 6051,
+      "updated_at": "2026-12-18T15:21:12-07:00"
+    },
+    {
+      "file": "r32_cross.py",
+      "sha256": "ae9003cb4ab22b87f02345ecd7ffc49e250b712adfbefb98fb6fe72ed24625a6",
+      "bytes": 2793,
+      "updated_at": "2026-12-18T15:21:13-07:00"
+    },
+    {
+      "file": "r32_echo_common.json",
+      "sha256": "42e5a26132b669457ea0b60d418522d2722bb5e6daf23fcfc20888bb805e09dd",
+      "bytes": 3195141,
+      "updated_at": "2026-12-18T15:29:03-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity one, finite positive masses, minimum peak sum",
+      "note": "Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks."
+    },
+    {
+      "file": "r32_echo_common.md",
+      "sha256": "fedc4a20f3e5fed15a59386972009ab5f7e8993176a9b48225adc8f66356eb35",
+      "bytes": 6761,
+      "updated_at": "2026-12-18T15:29:04-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity one, finite positive masses, minimum peak sum",
+      "note": "Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks."
+    },
+    {
+      "file": "r32_echo_common.py",
+      "sha256": "a57fcf010f43b1fc50be9604a4a21732251469f2a0fcd49c5bdeff5cfed09418",
+      "bytes": 4679,
+      "updated_at": "2026-12-18T15:29:03-07:00",
+      "tier": "Elementary",
+      "framework": "Strict capacity one, finite positive masses, minimum peak sum",
+      "note": "Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks."
+    },
+    {
+      "file": "r32_echo_gap.json",
+      "sha256": "fd9d21f59e372559eb8ed5c2ab1318e44682bdaff677d723ae47dbeb23848069",
+      "bytes": 222,
+      "updated_at": "2026-12-18T16:04:35-07:00",
+      "tier": "Elementary",
+      "framework": "No masses in (1/7,1/4), strict capacity one, minimum peak sum",
+      "note": "Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4."
+    },
+    {
+      "file": "r32_echo_gap.md",
+      "sha256": "ac40e37888bdcc80d7821011aa6d0371b995ac13f64bb20e99f7b40ce3945567",
+      "bytes": 6299,
+      "updated_at": "2026-12-18T16:04:35-07:00",
+      "tier": "Elementary",
+      "framework": "No masses in (1/7,1/4), strict capacity one, minimum peak sum",
+      "note": "Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4."
+    },
+    {
+      "file": "r32_echo_gap.py",
+      "sha256": "9a128abe4f8d4af0e377e194d2cfede303737fedc391e7faade6c597d3ff42ec",
+      "bytes": 2065,
+      "updated_at": "2026-12-18T16:04:34-07:00",
+      "tier": "Elementary",
+      "framework": "No masses in (1/7,1/4), strict capacity one, minimum peak sum",
+      "note": "Sharp slope 7/6 with arbitrarily many distinct masses outside the gap. Pair threshold, finite 6d <= 7g+4."
+    },
+    {
+      "file": "r32_echo_pairs.json",
+      "sha256": "b9bca614e46b41dd4cf67055368360e993f04f837238bd384331b6169cb75dab",
+      "bytes": 7102111,
+      "updated_at": "2026-12-18T15:34:50-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum peak sum",
+      "note": "Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact checks."
+    },
+    {
+      "file": "r32_echo_pairs.md",
+      "sha256": "4b7d19378f70edd617513f496900cbe8ea8b62ac4ad762031f6db014534cf1d3",
+      "bytes": 4041,
+      "updated_at": "2026-12-18T15:34:51-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum peak sum",
+      "note": "Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact checks."
+    },
+    {
+      "file": "r32_echo_pairs.py",
+      "sha256": "4b60f569a85804ad7774714ddb1fbab9413e3752ffa7bbdc6382925af198e5d9",
+      "bytes": 5308,
+      "updated_at": "2026-12-18T15:34:50-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum peak sum",
+      "note": "Two global price thresholds. Universal rate 1.21, rate 1.20 outside final peaks (1/6,11/50), 19143 exact checks."
+    },
+    {
+      "file": "r32_echo_share.json",
+      "sha256": "3c7ca53d506854a96a56e6e8fd15116bba3d651673b748ca7f2822940052d9af",
+      "bytes": 2181974,
+      "updated_at": "2026-12-18T15:24:39-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity, minimum peak sum",
+      "note": "Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests."
+    },
+    {
+      "file": "r32_echo_share.md",
+      "sha256": "37ce769473f3dd3c2b060a7ef19e0f7e067f808d7c0f7f20e8d7778ee8388225",
+      "bytes": 7453,
+      "updated_at": "2026-12-18T15:24:39-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity, minimum peak sum",
+      "note": "Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests."
+    },
+    {
+      "file": "r32_echo_share.py",
+      "sha256": "3898f7b4dba0c89f4340dc8c00af59276adf9ad7b00a3089c9124d686d057edf",
+      "bytes": 5394,
+      "updated_at": "2026-12-18T15:24:39-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity, minimum peak sum",
+      "note": "Shared small labels give asymptotic 1.2231. Fractional price, logarithmic rounding, 9997 exact tests."
+    },
+    {
+      "file": "r32_echo_sharp3.json",
+      "sha256": "0f13e09c870ec59c1d93736d723f8a50ec15671e42362625b575a8bb322adec0",
+      "bytes": 161711,
+      "updated_at": "2026-12-18T15:57:36-07:00",
+      "tier": "Elementary",
+      "framework": "Three masses or at most two above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions."
+    },
+    {
+      "file": "r32_echo_sharp3.md",
+      "sha256": "80a741d32c34415c740cf31cc42e09143a3275626a06115fe38c6cfe906de699",
+      "bytes": 6069,
+      "updated_at": "2026-12-18T15:57:36-07:00",
+      "tier": "Elementary",
+      "framework": "Three masses or at most two above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions."
+    },
+    {
+      "file": "r32_echo_sharp3.py",
+      "sha256": "6b91e147518db4a46951f1a3aeb8eed90c8153ffacbc00b3cf7949f3f7c4702b",
+      "bytes": 7487,
+      "updated_at": "2026-12-18T15:57:35-07:00",
+      "tier": "Elementary",
+      "framework": "Three masses or at most two above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4. 1216 refinements, 300 new exchanges and 1436 rational contradictions."
+    },
+    {
+      "file": "r32_echo_six.json",
+      "sha256": "86f3cd1bcb122c72cb29a94f3362a0b85a9e518faaa4b1839202405880a96ce1",
+      "bytes": 7447630,
+      "updated_at": "2026-12-18T15:41:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum sum of peaks",
+      "note": "Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_echo_pairs.json."
+    },
+    {
+      "file": "r32_echo_six.md",
+      "sha256": "a893c4e85a0075781ee9959e1c0903d81db9abcda6f962681a8cc1f7ab934923",
+      "bytes": 5202,
+      "updated_at": "2026-12-18T15:41:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum sum of peaks",
+      "note": "Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_echo_pairs.json."
+    },
+    {
+      "file": "r32_echo_six.py",
+      "sha256": "fdb7bc7b56bcfe2d9e406cd36521f69cec642923a7be34b552083c59b7e0f0d5",
+      "bytes": 6660,
+      "updated_at": "2026-12-18T15:41:14-07:00",
+      "tier": "Elementary",
+      "framework": "Positive masses, strict capacity one, minimum sum of peaks",
+      "note": "Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_echo_pairs.json."
+    },
+    {
+      "file": "r32_echo_three.json",
+      "sha256": "770e25e119786e46d0ae6c304134241ffe7b263226313c036c5d0f953084ba98",
+      "bytes": 117596,
+      "updated_at": "2026-12-18T15:52:38-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct positive masses, strict capacity one, minimum peak sum",
+      "note": "Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles."
+    },
+    {
+      "file": "r32_echo_three.md",
+      "sha256": "e588c02df705cf441fdb6232bd733ddeed074b61cddf67c9d5203ef87a0e69d1",
+      "bytes": 7979,
+      "updated_at": "2026-12-18T15:52:39-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct positive masses, strict capacity one, minimum peak sum",
+      "note": "Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles."
+    },
+    {
+      "file": "r32_echo_three.py",
+      "sha256": "40f18e9fdc47fea47e15b12a5e200d6d95aaab0dbfc975cf692b913aa186beca",
+      "bytes": 5083,
+      "updated_at": "2026-12-18T15:52:38-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct positive masses, strict capacity one, minimum peak sum",
+      "note": "Sharp asymptotic 7/6, finite 6d <= 7g+6. 1468 regions, 286 integer exchanges, 87 residual profiles."
+    },
+    {
+      "file": "r32_echo_tiny.json",
+      "sha256": "49576acf7304b7817f7729fc71d29bb673e2011f32c98943be1ce8109579007e",
+      "bytes": 161763,
+      "updated_at": "2026-12-18T16:00:20-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct masses above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion threshold."
+    },
+    {
+      "file": "r32_echo_tiny.md",
+      "sha256": "7eca431a531c9070148085ad97753c3ff109ff6e85cf82e69b2a729fbc8884e8",
+      "bytes": 4872,
+      "updated_at": "2026-12-18T16:00:20-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct masses above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion threshold."
+    },
+    {
+      "file": "r32_echo_tiny.py",
+      "sha256": "402d0e78cdec507c5ade0aa69c82e8d212c4e2f11cd78ca7b61532a211cb5d16",
+      "bytes": 8772,
+      "updated_at": "2026-12-18T16:00:19-07:00",
+      "tier": "Elementary",
+      "framework": "At most three distinct masses above 1/7, strict capacity one, minimum peak sum",
+      "note": "Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion threshold."
+    },
+    {
+      "file": "r32_echo_two.json",
+      "sha256": "332e834f2c1cde343ade0113afa7a9f27c1923cb84e0323419a6a0b66fa6c98f",
+      "bytes": 13900,
+      "updated_at": "2026-12-18T15:46:44-07:00",
+      "tier": "Elementary",
+      "framework": "At most two masses, strict capacity, minimum sum of slot maxima",
+      "note": "Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles."
+    },
+    {
+      "file": "r32_echo_two.md",
+      "sha256": "d1e7f20023943b5a3ea609645d6a703e11d5eb0898e4e638efec2a1fd281fa5c",
+      "bytes": 4994,
+      "updated_at": "2026-12-18T15:46:44-07:00",
+      "tier": "Elementary",
+      "framework": "At most two masses, strict capacity, minimum sum of slot maxima",
+      "note": "Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles."
+    },
+    {
+      "file": "r32_echo_two.py",
+      "sha256": "5536f38e7806db036971d5acdd8c2f18d36198d1e467fd3114012862ef1d8402",
+      "bytes": 2637,
+      "updated_at": "2026-12-18T15:46:44-07:00",
+      "tier": "Elementary",
+      "framework": "At most two masses, strict capacity, minimum sum of slot maxima",
+      "note": "Exact two-mass slope 7/6 and sharp additive 4/6, mixed stability, 81 relaxed profiles."
+    },
+    {
+      "file": "r32_eleven.json",
+      "sha256": "8ad70527cd00ccba442a871455945490fdaa58e22c02fbe7aa059f706fa99643",
+      "bytes": 2433,
+      "updated_at": "2026-12-18T15:38:33-07:00",
+      "tier": "Elementary analysis and rational upper sums",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], cap four, finite deviation through eleven",
+      "note": "U <= 2 implies P > .032"
+    },
+    {
+      "file": "r32_eleven.md",
+      "sha256": "bdcee6309b5b450c3e01e34c15ff31986affd55067c86ae7b9871273e5f09c96",
+      "bytes": 6178,
+      "updated_at": "2026-12-18T15:46:11-07:00",
+      "tier": "Elementary analysis and rational upper sums",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], finite deviations through eleven, cap four",
+      "note": "Corrected measure display. The radial integral and bounds are unchanged."
+    },
+    {
+      "file": "r32_eleven.py",
+      "sha256": "dc64d2acc3885f38f504126442b73ff07fb6a641b4a8cef1d6a5a1f75dc65420",
+      "bytes": 4809,
+      "updated_at": "2026-12-18T15:38:33-07:00",
+      "tier": "Elementary analysis and rational upper sums",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], cap four, finite deviation through eleven",
+      "note": "U <= 2 implies P > .032"
+    },
+    {
+      "file": "r32_five.json",
+      "sha256": "ff1a0006daccaa2ea87a3ad71add6825af75c7d0bb5ce0bfbd520f25144490c0",
+      "bytes": 944,
+      "updated_at": "2026-12-18T15:30:36-07:00",
+      "tier": "Rational upper sums plus elementary paper analysis",
+      "framework": "Half-level full marked sublists, [1/4,1/3] pinning, finite deviation through length five, cap four"
+    },
+    {
+      "file": "r32_five.md",
+      "sha256": "4b47f54a497b94665ea5981c657dffe6eb0feb80676e411254c2d952573673af",
+      "bytes": 5595,
+      "updated_at": "2026-12-18T15:30:36-07:00"
+    },
+    {
+      "file": "r32_five.py",
+      "sha256": "a6728973d45a7ab1aeac076a5f7c3ff054b8862e1c88d9a775d7e7f1cefc6ea3",
+      "bytes": 3445,
+      "updated_at": "2026-12-18T15:30:36-07:00"
+    },
+    {
+      "file": "r32_gap1_uncapped_n23.json",
+      "sha256": "7478f86a44fb2c73d7351507f069975c29279ae55aae03a34070a9b2f830c6dd",
+      "bytes": 9828,
+      "updated_at": "2026-12-18T15:33:03-07:00"
+    },
+    {
+      "file": "r32_gap4_escape_n22.json",
+      "sha256": "07555901b1a658717bb48c9e20aadea6d3ee6cdf69215ba76964f975671622e0",
+      "bytes": 24161,
+      "updated_at": "2026-12-18T15:33:04-07:00"
+    },
+    {
+      "file": "r32_gap4_hi_n22_M12.json",
+      "sha256": "0686c94e8daacd76d2f9cf6d5dbb5d77c13d6c886e1b2897f89929269ffe774e",
+      "bytes": 24146,
+      "updated_at": "2026-12-18T15:34:03-07:00"
+    },
+    {
+      "file": "r32_gap4_hi_n30_M14.json",
+      "sha256": "7419c30d1efb6f1183b5d157cacdeae75beb044307fd7eb83d52a621c178040f",
+      "bytes": 134639,
+      "updated_at": "2026-12-18T15:35:57-07:00"
+    },
+    {
+      "file": "r32_gap4_lo_n22_M10.json",
+      "sha256": "1b19aac6354b8fa01885eebba20236999277b62e2e262c2a354e6c5409a0be0c",
+      "bytes": 4701,
+      "updated_at": "2026-12-18T15:34:02-07:00"
+    },
+    {
+      "file": "r32_gap4_lo_n30_M12.json",
+      "sha256": "4d418f3b5b97ba75f9fae1c28f1520be275b1db0ef748691d1f51cbd06c42adb",
+      "bytes": 19355,
+      "updated_at": "2026-12-18T15:35:57-07:00"
+    },
+    {
+      "file": "r32_gap5_hi_n27_M8.json",
+      "sha256": "3acbfcd5da69450358ee6c8449735a3f435f11f9e21ce3273c24ec00d6f817a7",
+      "bytes": 72343,
+      "updated_at": "2026-12-18T15:35:57-07:00"
+    },
+    {
+      "file": "r32_gap5_lo_n27_M6.json",
+      "sha256": "41857495a19a890f2d423201f0f8fc4a92095e90c2fbf2cd97e24c83090585c1",
+      "bytes": 9788,
+      "updated_at": "2026-12-18T15:35:57-07:00"
+    },
+    {
+      "file": "r32_gap_cert.py",
+      "sha256": "314d06cd0038e4009481c7a20bcd19c01936930bb09a74e4668ba68747ba6d29",
+      "bytes": 5082,
+      "updated_at": "2026-12-18T15:59:59-07:00"
+    },
+    {
+      "file": "r32_gap_primal.py",
+      "sha256": "35c5348bea8fc7f00a1fcc0cd07d34eab5c45787151aedf71f96440d6048f210",
+      "bytes": 6061,
+      "updated_at": "2026-12-18T15:33:04-07:00"
+    },
+    {
+      "file": "r32_hybrid_sos_wh_mellin_262_cert.json",
+      "sha256": "ebf8d3a79e66f78cb9e9e25d1b158a689f9f37f347055af0597aeb4338092b6c",
+      "bytes": 5580,
+      "updated_at": "2026-12-18T16:03:01-07:00"
+    },
+    {
+      "file": "r32_hybrid_sos_wh_mellin_262_cert_verify.py",
+      "sha256": "8c2e42a8ed877c31ccac7c07c1f5e43ebc595b0fa7bfa6eb8cca2e596ecd93b1",
+      "bytes": 58358,
+      "updated_at": "2026-12-18T16:01:00-07:00"
+    },
+    {
+      "file": "r32_inkaxis.json",
+      "sha256": "6a985a1a8c7e4893177ae7082c5b5225959a57a6df1ce4681eb0acba443ae331",
+      "bytes": 602,
+      "updated_at": "2026-12-18T15:59:29-07:00",
+      "tier": "elementary",
+      "framework": "Full continuum, normalized even rate noise, ordinary tent or cubic",
+      "note": "Expanding interval and full positive-axis counterexample. --red fails at 5N."
+    },
+    {
+      "file": "r32_inkaxis.md",
+      "sha256": "a106de490dbd7071fcc47f57bfa1134ef8ee4444e1789dfcb30cb9551691578c",
+      "bytes": 3152,
+      "updated_at": "2026-12-18T15:59:28-07:00",
+      "tier": "elementary",
+      "framework": "Full continuum, normalized even rate noise, ordinary tent or cubic",
+      "note": "Expanding interval and full positive-axis counterexample. --red fails at 5N."
+    },
+    {
+      "file": "r32_inkaxis.py",
+      "sha256": "6985526ea38a6faf2ae343d5bbacee4c3be7af9c353bf202232a8f03d93c0596",
+      "bytes": 907,
+      "updated_at": "2026-12-18T15:59:29-07:00",
+      "tier": "elementary",
+      "framework": "Full continuum, normalized even rate noise, ordinary tent or cubic",
+      "note": "Expanding interval and full positive-axis counterexample. --red fails at 5N."
+    },
+    {
+      "file": "r32_inkband.json",
+      "sha256": "4814aec3a5fe88e7f5602eee1c804bc65e9a8e413b9ebe798c1ba8889ce387a0",
+      "bytes": 531,
+      "updated_at": "2026-12-18T15:49:17-07:00",
+      "tier": "Elementary Fourier and complex analysis with rational scalar checks",
+      "framework": "Common ordinary cubic, two capped laws and 5N common even rates in (0,1]",
+      "note": "Opposite marks give 2 M N^(sqrt(2)-7/2)"
+    },
+    {
+      "file": "r32_inkband.md",
+      "sha256": "a67578658a72497e34a8ef454665e234c2e905a6a20efadbcd68ae7b6c8fcebb",
+      "bytes": 5421,
+      "updated_at": "2026-12-18T15:49:16-07:00",
+      "tier": "Elementary Fourier and complex analysis with rational scalar checks",
+      "framework": "Common ordinary cubic, two capped laws and 5N common even rates in (0,1]",
+      "note": "Opposite marks give 2 M N^(sqrt(2)-7/2)"
+    },
+    {
+      "file": "r32_inkband.py",
+      "sha256": "bc96d49970611f7c116aae2c96eecf9e811c6d991b3e9b0cd1c39fe29f11974d",
+      "bytes": 2643,
+      "updated_at": "2026-12-18T15:49:16-07:00",
+      "tier": "Elementary Fourier and complex analysis with rational scalar checks",
+      "framework": "Common ordinary cubic, two capped laws and 5N common even rates in (0,1]",
+      "note": "Opposite marks give 2 M N^(sqrt(2)-7/2)"
+    },
+    {
+      "file": "r32_inkcross.json",
+      "sha256": "63175cb7430f67d9bee3037e243085077a393e27832852f5d6821c6c1372046e",
+      "bytes": 3991,
+      "updated_at": "2026-12-18T15:31:37-07:00",
+      "tier": "elementary",
+      "framework": "Half-level marked sublists, pinning [1/4,1/3], cap four, signed rectangles",
+      "note": "Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison."
+    },
+    {
+      "file": "r32_inkcross.md",
+      "sha256": "de78392fac0ade9210f74783ae29173075d66a020de96f5517cbd2a7a01750fd",
+      "bytes": 3994,
+      "updated_at": "2026-12-18T15:31:36-07:00",
+      "tier": "elementary",
+      "framework": "Half-level marked sublists, pinning [1/4,1/3], cap four, signed rectangles",
+      "note": "Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison."
+    },
+    {
+      "file": "r32_inkcross.py",
+      "sha256": "574260a043316912c847d9dbc20305930e0bb4265644db94fdba02f8c30af7d3",
+      "bytes": 1484,
+      "updated_at": "2026-12-18T15:31:37-07:00",
+      "tier": "elementary",
+      "framework": "Half-level marked sublists, pinning [1/4,1/3], cap four, signed rectangles",
+      "note": "Finite Laplace matching and absolute cubic rigidity. --red fails rate comparison."
+    },
+    {
+      "file": "r32_inkrates.json",
+      "sha256": "da2f5225ad56c859c0e735c5c84d3fbaa725e3e2bd66c71c004b80e30ca572ed",
+      "bytes": 585,
+      "updated_at": "2026-12-18T15:45:41-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, common ordinary cubic and exact even rate agreement",
+      "note": "Cubic stability with 5N real rates. --red loses disk estimate at 4N."
+    },
+    {
+      "file": "r32_inkrates.md",
+      "sha256": "6459db048f213262f7f7e6b479ff67bcffa70fe15da5ad0da07713f59fcf7dc6",
+      "bytes": 3600,
+      "updated_at": "2026-12-18T15:45:40-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, common ordinary cubic and exact even rate agreement",
+      "note": "Cubic stability with 5N real rates. --red loses disk estimate at 4N."
+    },
+    {
+      "file": "r32_inkrates.py",
+      "sha256": "1b127b59324d410e182e6b520c8d9e3c7ba7fae3be44aa4c3f80f6c65d70bef4",
+      "bytes": 822,
+      "updated_at": "2026-12-18T15:45:40-07:00",
+      "tier": "elementary",
+      "framework": "Full simplex, common ordinary cubic and exact even rate agreement",
+      "note": "Cubic stability with 5N real rates. --red loses disk estimate at 4N."
+    },
+    {
+      "file": "r32_jacobi.json",
+      "sha256": "bb93092fea9feebfb3460ebf491c19911835752ce0b97286927e70342dfba19e",
+      "bytes": 3286,
+      "updated_at": "2026-12-18T16:05:31-07:00",
+      "tier": "Elementary analysis, path counting and exact rational checks",
+      "framework": "Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic."
+    },
+    {
+      "file": "r32_jacobi.md",
+      "sha256": "527693444f6448a3edf462021e446f7fb969fb78d0d7a6c9bdaa69d22133fed3",
+      "bytes": 7707,
+      "updated_at": "2026-12-18T16:05:31-07:00",
+      "tier": "Elementary analysis, path counting and exact rational checks",
+      "framework": "Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic."
+    },
+    {
+      "file": "r32_jacobi.py",
+      "sha256": "2c80aa216a8b67c64b44e433d9af814e1854b713fdc9fd756e95f8ea134fc7e5",
+      "bytes": 3100,
+      "updated_at": "2026-12-18T16:05:31-07:00",
+      "tier": "Elementary analysis, path counting and exact rational checks",
+      "framework": "Full half-level marks, pinning, paired rectangles from r32_lastlog. No shifted-prime arithmetic."
+    },
+    {
+      "file": "r32_lastlog.json",
+      "sha256": "392fbd506e42ce4f7a835fc4073d964e9e58eaf45c30d5d49763ae7f7e59d2af",
+      "bytes": 498,
+      "updated_at": "2026-12-18T16:02:42-07:00",
+      "tier": "Elementary analysis and rational gates",
+      "framework": "Full half-level marks, bounded changes through four shares, pinned prime-free examples",
+      "note": "Sharp cubic orders under exact matching and noise on two rate ranges"
+    },
+    {
+      "file": "r32_lastlog.md",
+      "sha256": "b46a0a8dbff05def1f7daf99ca386023013b5a2334838c15fa85b54773f3dda4",
+      "bytes": 9035,
+      "updated_at": "2026-12-18T16:02:42-07:00",
+      "tier": "Elementary analysis and rational gates",
+      "framework": "Full half-level marks, bounded changes through four shares, pinned prime-free examples",
+      "note": "Sharp cubic orders under exact matching and noise on two rate ranges"
+    },
+    {
+      "file": "r32_lastlog.py",
+      "sha256": "c573f895b0480f005afae5ea8098ab4d4ce238a37d40d5ab208c0b6244a76e1f",
+      "bytes": 2103,
+      "updated_at": "2026-12-18T16:02:42-07:00",
+      "tier": "Elementary analysis and rational gates",
+      "framework": "Full half-level marks, bounded changes through four shares, pinned prime-free examples",
+      "note": "Sharp cubic orders under exact matching and noise on two rate ranges"
+    },
+    {
+      "file": "r32_mcrit_hi_n23_M43.json",
+      "sha256": "8bdde69756f7129a0de4261d415566d1ca4400b8f0ffb2004550ca07c9b74070",
+      "bytes": 30348,
+      "updated_at": "2026-12-18T15:21:57-07:00"
+    },
+    {
+      "file": "r32_mcrit_hi_n27_M50.json",
+      "sha256": "0645eb4d69b7474410af0cbfd937a754a210963c79028d426231fea956ff6fe1",
+      "bytes": 73567,
+      "updated_at": "2026-12-18T15:21:58-07:00"
+    },
+    {
+      "file": "r32_mcrit_lo_n23_M42.json",
+      "sha256": "23a6460e1f846df8c51a4691b9bec9ce46b62ecee5c85ac96825fdab3c6c4081",
+      "bytes": 6853,
+      "updated_at": "2026-12-18T15:21:57-07:00"
+    },
+    {
+      "file": "r32_mcrit_lo_n27_M49.json",
+      "sha256": "199996745202fac7d8b212cb74a46b76b7af97fde22569d01bd456ce1c6136cd",
+      "bytes": 13879,
+      "updated_at": "2026-12-18T15:21:58-07:00"
+    },
+    {
+      "file": "r32_mixed.json",
+      "sha256": "023b41bcc50d1a23f0dd2ed99ef06f3225e22b43b0a3171aaf5aaf39653571e2",
+      "bytes": 145978,
+      "updated_at": "2026-12-18T16:00:33-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic transfer."
+    },
+    {
+      "file": "r32_mixed.md",
+      "sha256": "b3074a9d7a39eaa3d6cbe129856a56748b9234877e17b0f2cca9b689c48c3a31",
+      "bytes": 5867,
+      "updated_at": "2026-12-18T16:00:33-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic transfer."
+    },
+    {
+      "file": "r32_mixed.py",
+      "sha256": "43c1b69628a404f31cf553c01bb945b67fc6e5b2d098822ff0829337d41e2a7a",
+      "bytes": 54260,
+      "updated_at": "2026-12-18T16:00:33-07:00",
+      "tier": "Elementary polynomial integration and rational enclosures",
+      "framework": "Projected simplex, equality for signed spans and domination for nonnegative coefficients. No arithmetic transfer."
+    },
+    {
+      "file": "r32_mobius_ap_dispersion_bridge.json",
+      "sha256": "812874c6abfc31d3ad40b82baadb5a503655014d691090129036fc2f1780925b",
+      "bytes": 19116,
+      "updated_at": "2026-12-18T15:34:57-07:00"
+    },
+    {
+      "file": "r32_mobius_ap_dispersion_bridge.md",
+      "sha256": "a66158a7e6fadec3d4e60c48c1b620fadedf6016cc74cf9426281c0e8606260b",
+      "bytes": 7317,
+      "updated_at": "2026-12-18T15:34:45-07:00"
+    },
+    {
+      "file": "r32_mobius_ap_dispersion_bridge.py",
+      "sha256": "78f8b1f0f3760d1a01aa78d31beb4443687b883e7b99df504e1a11893a703fe7",
+      "bytes": 13381,
+      "updated_at": "2026-12-18T15:34:20-07:00"
+    },
+    {
+      "file": "r32_noisyrates.json",
+      "sha256": "60add824dc842062c39579d741a3432a2e19357b430cdaaf3217627f53005277",
+      "bytes": 660,
+      "updated_at": "2026-12-18T15:53:39-07:00",
+      "tier": "Rational checks and elementary analysis",
+      "framework": "Two capped full simplex densities, 5N even rates and ordinary tent or cubic",
+      "note": "Noisy real rates recover prime and cubic moments"
+    },
+    {
+      "file": "r32_noisyrates.md",
+      "sha256": "b79f6691780482493b7a610f5413f8b04c85d7cf5b740be6a65c3dca0c002bac",
+      "bytes": 7893,
+      "updated_at": "2026-12-18T15:53:38-07:00",
+      "tier": "Rational checks and elementary analysis",
+      "framework": "Two capped full simplex densities, 5N even rates and ordinary tent or cubic",
+      "note": "Noisy real rates recover prime and cubic moments"
+    },
+    {
+      "file": "r32_noisyrates.py",
+      "sha256": "bc4d4ec137d8e128e88946dea5df174072e81526b918e2da3f07c174b4ea3ffc",
+      "bytes": 2145,
+      "updated_at": "2026-12-18T15:53:39-07:00",
+      "tier": "Rational checks and elementary analysis",
+      "framework": "Two capped full simplex densities, 5N even rates and ordinary tent or cubic",
+      "note": "Noisy real rates recover prime and cubic moments"
+    },
+    {
+      "file": "r32_odd_power_global_sos_cert.json",
+      "sha256": "6fc98871e5fdeb1c10930e1a354bd2fe34434c07e29f62585f62ebd86134a78c",
+      "bytes": 15953,
+      "updated_at": "2026-12-18T15:44:15-07:00"
+    },
+    {
+      "file": "r32_odd_power_global_sos_cert.md",
+      "sha256": "249faefb44480fbd5763ae9f43d023405e13339b934717c775c27e93c71ab3d1",
+      "bytes": 4512,
+      "updated_at": "2026-12-18T15:44:15-07:00"
+    },
+    {
+      "file": "r32_odd_power_global_sos_cert.py",
+      "sha256": "44fd6bbd9cfac770b4265f847fb1a1b638cd8a249c726fe78dc2c2c18bd67644",
+      "bytes": 32861,
+      "updated_at": "2026-12-18T15:44:15-07:00"
+    },
+    {
+      "file": "r32_odd_power_p31_separation_cert.json",
+      "sha256": "9b3c2cd66dab888b46ca409624d86947a5d3c3414cf18b55028bef768173b036",
+      "bytes": 4453,
+      "updated_at": "2026-12-18T16:00:07-07:00"
+    },
+    {
+      "file": "r32_odd_power_p31_separation_cert.md",
+      "sha256": "928c6568ae19a58811e6d16310c3daf9403844e316d2555d41219676d914c253",
+      "bytes": 4615,
+      "updated_at": "2026-12-18T16:00:07-07:00"
+    },
+    {
+      "file": "r32_odd_power_p31_separation_cert.py",
+      "sha256": "28f537bfd18f30a037f9e99515a76cbc76f9cb0eb190cd08af26f1cab46fbe6a",
+      "bytes": 20964,
+      "updated_at": "2026-12-18T16:00:07-07:00"
+    },
+    {
+      "file": "r32_oddspan.json",
+      "sha256": "623791482ae4a459d694169ed8e9e7fb73a0ab788074a4e7259d5971cea131f0",
+      "bytes": 22441,
+      "updated_at": "2026-12-18T15:41:32-07:00",
+      "tier": "Elementary polynomial integration and exact rational arithmetic",
+      "framework": "Odd projected simplex only. No shift-two inference."
+    },
+    {
+      "file": "r32_oddspan.md",
+      "sha256": "d3b25be3de666c389bc6521c1bc136bb6072f25005b661e5194580f4b55cff2f",
+      "bytes": 3794,
+      "updated_at": "2026-12-18T15:41:33-07:00",
+      "tier": "Elementary polynomial integration and exact rational arithmetic",
+      "framework": "Odd projected simplex only. No shift-two inference."
+    },
+    {
+      "file": "r32_oddspan.py",
+      "sha256": "5171748c5e7063cb9a91ab1d3db9b6e19bf6af583c24d9d6ad5f3a0b3a0f5079",
+      "bytes": 10068,
+      "updated_at": "2026-12-18T15:41:32-07:00",
+      "tier": "Elementary polynomial integration and exact rational arithmetic",
+      "framework": "Odd projected simplex only. No shift-two inference."
+    },
+    {
+      "file": "r32_overlap.json",
+      "sha256": "493d8e33c41a497a828008fa8b0ab8fbcc85220c0f9ff4f04ac0eb781b649c72",
+      "bytes": 2213,
+      "updated_at": "2026-12-18T15:46:11-07:00",
+      "tier": "Elementary integration and rational bounds",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], cap four, finite deviations through the stated length",
+      "note": "Opposite translates give P>1/50 through thirteen at U<=2"
+    },
+    {
+      "file": "r32_overlap.md",
+      "sha256": "60306cedae4c215f00ecb7ea44dc90bc4130e13397aaa17be6ad1fab64b23637",
+      "bytes": 4522,
+      "updated_at": "2026-12-18T15:46:11-07:00",
+      "tier": "Elementary integration and rational bounds",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], cap four, finite deviations through the stated length",
+      "note": "Opposite translates give P>1/50 through thirteen at U<=2"
+    },
+    {
+      "file": "r32_overlap.py",
+      "sha256": "418383b0b1a56be4e677a22ec590d243b214033def44a48b02ab147face25e8c",
+      "bytes": 3265,
+      "updated_at": "2026-12-18T15:46:11-07:00",
+      "tier": "Elementary integration and rational bounds",
+      "framework": "Full half-level sublist marks, pinning [1/4,1/3], cap four, finite deviations through the stated length",
+      "note": "Opposite translates give P>1/50 through thirteen at U<=2"
+    },
+    {
+      "file": "r32_quiet.json",
+      "sha256": "9fe9b55b783f01f44f23031cf42e69d7c4adb23b000cbbb99b3360a7a1b5e365",
+      "bytes": 2727,
+      "updated_at": "2026-12-18T15:56:53-07:00",
+      "tier": "Elementary integration, path counting and rational tests",
+      "framework": "Full half-level sublist marks, cap four, pinned [1/4,1/3]",
+      "note": "Polynomial cubic descent with any finite set of positive real rates matched exactly"
+    },
+    {
+      "file": "r32_quiet.md",
+      "sha256": "b14688a0b8deff964fa4cbe7fa1e8b8711dca35caeadc92189700ecd4055ce50",
+      "bytes": 7837,
+      "updated_at": "2026-12-18T15:56:53-07:00",
+      "tier": "Elementary integration, path counting and rational tests",
+      "framework": "Full half-level sublist marks, cap four, pinned [1/4,1/3]",
+      "note": "Polynomial cubic descent with any finite set of positive real rates matched exactly"
+    },
+    {
+      "file": "r32_quiet.py",
+      "sha256": "c98ef42daf86888ace9e4f3ab7e60d529d1627921cad2a061810e7a2e1f4a313",
+      "bytes": 4175,
+      "updated_at": "2026-12-18T15:56:53-07:00",
+      "tier": "Elementary integration, path counting and rational tests",
+      "framework": "Full half-level sublist marks, cap four, pinned [1/4,1/3]",
+      "note": "Polynomial cubic descent with any finite set of positive real rates matched exactly"
+    },
+    {
+      "file": "r32_rime_odd_power_dual.json",
+      "sha256": "6693a21374f6892bb2c38980b893d41fa9fee8c3b525de94275b0d443f556f82",
+      "bytes": 4564,
+      "updated_at": "2026-12-18T15:32:31-07:00",
+      "tier": "Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Transfer (2m+1 in {3,5,7} > 4/pi)",
+      "framework": "Parity-Dual Odd-Power Higher-von-Mangoldt U^(4), U^(6), U^(8) (M_odd=+INF, M_even>=41.11/2126.56/27996.59, exact M=+INF at nu=1/8,1/10,1/12); open arithmetic upper bound on Y^(2m+2)(p+2)",
+      "note": "Deterministic exact num/den JSON bounds for U^(4), U^(6), U^(8)"
+    },
+    {
+      "file": "r32_rime_odd_power_dual_cert.py",
+      "sha256": "29138a197d359216eaa8db7dd90a634eae0ac54db7b1d57b098d49ed119e38fc",
+      "bytes": 43020,
+      "updated_at": "2026-12-18T15:32:31-07:00",
+      "tier": "Zero-Float Pure-Int/Fraction/isqrt + Unconditional App. C.1 & C.2 Type-I Transfer (2m+1 in {3,5,7} > 4/pi)",
+      "framework": "Parity-Dual Odd-Power Higher-von-Mangoldt U^(4), U^(6), U^(8) (M_odd=+INF, M_even>=41.11/2126.56/27996.59, exact M=+INF at nu=1/8,1/10,1/12); open arithmetic upper bound on Y^(2m+2)(p+2)",
+      "note": "Zero-float 3-level odd-power dual certifier (6/6 reds rc=1, 14.5s)"
+    },
+    {
+      "file": "r32_rime_u10_selfdual.json",
+      "sha256": "4fdf00d6dd1ee8e9408265a5cd2da038e8fac342f3192095f335719e8a2b7d95",
+      "bytes": 4419,
+      "updated_at": "2026-12-18T15:51:16-07:00"
+    },
+    {
+      "file": "r32_rime_u10_selfdual_cert.py",
+      "sha256": "a7b07f1a513f08561b319e182b796da81cd350c1d78b2d751d700d719504db02",
+      "bytes": 42404,
+      "updated_at": "2026-12-18T15:51:16-07:00"
+    },
+    {
+      "file": "r32_seven.json",
+      "sha256": "af6161efe9e5a4544244aa8347f71a04d9d37aae94b206ab84dfc3f6c57f8b26",
+      "bytes": 1294,
+      "updated_at": "2026-12-18T15:35:35-07:00",
+      "tier": "Elementary analysis and exact rational upper sums",
+      "framework": "Full half-level sublist marks, [1/4,1/3] pinning, cap four, finite deviations through length seven",
+      "note": "U <= 2 implies P > 1/4"
+    },
+    {
+      "file": "r32_seven.md",
+      "sha256": "17ad9f0637bf467f952b29db3f2616a55f76815972b628613c0d3f8cbda6bf56",
+      "bytes": 6645,
+      "updated_at": "2026-12-18T15:35:35-07:00",
+      "tier": "Elementary analysis and exact rational upper sums",
+      "framework": "Full half-level sublist marks, [1/4,1/3] pinning, cap four, finite deviations through length seven",
+      "note": "U <= 2 implies P > 1/4"
+    },
+    {
+      "file": "r32_seven.py",
+      "sha256": "aa79c5aa3d6daa7b442bbad07078243cf5a633d6360f1d3d7ea642a8c9380f23",
+      "bytes": 3006,
+      "updated_at": "2026-12-18T15:35:35-07:00",
+      "tier": "Elementary analysis and exact rational upper sums",
+      "framework": "Full half-level sublist marks, [1/4,1/3] pinning, cap four, finite deviations through length seven",
+      "note": "U <= 2 implies P > 1/4"
+    },
+    {
+      "file": "r32_sharpcube.json",
+      "sha256": "4ccf38d0734ef1ec2fa166a8df255d421ee1c9355ae645e8e7588b5f0e3dd10b",
+      "bytes": 558,
+      "updated_at": "2026-12-18T15:59:48-07:00",
+      "tier": "Rational checks, complex analysis and polynomial interpolation",
+      "framework": "Bounded weights on shrinking rectangles, separate bounded-length estimate",
+      "note": "Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family"
+    },
+    {
+      "file": "r32_sharpcube.md",
+      "sha256": "c9a4275b6970c6af0bd6a5f2bdd494d6f626a2185f248ed39d2887c3ca9e6fac",
+      "bytes": 7877,
+      "updated_at": "2026-12-18T15:59:47-07:00",
+      "tier": "Rational checks, complex analysis and polynomial interpolation",
+      "framework": "Bounded weights on shrinking rectangles, separate bounded-length estimate",
+      "note": "Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family"
+    },
+    {
+      "file": "r32_sharpcube.py",
+      "sha256": "40bb4f60368c4accb2e5bf65dca78ac5b17c7f660ce710bb09962b9c5fd63be7",
+      "bytes": 1999,
+      "updated_at": "2026-12-18T15:59:48-07:00",
+      "tier": "Rational checks, complex analysis and polynomial interpolation",
+      "framework": "Bounded weights on shrinking rectangles, separate bounded-length estimate",
+      "note": "Sharp fourth power and uniform noise modulus for cubic recovery on the rectangle family"
+    },
+    {
+      "file": "r32_sub16_tent_widder_phase.json",
+      "sha256": "4960463ca620f833799f1d021f4fa2aa5ef557b01b9e172699d13a85c18a2d9e",
+      "bytes": 7568,
+      "updated_at": "2026-12-18T15:27:19-07:00"
+    },
+    {
+      "file": "r32_sub16_tent_widder_phase.md",
+      "sha256": "4ed0092a323bd3321083814628bd906e342a4d54031fa8fedb1aa286c69adbf0",
+      "bytes": 6051,
+      "updated_at": "2026-12-18T15:28:07-07:00"
+    },
+    {
+      "file": "r32_sub16_tent_widder_phase.py",
+      "sha256": "c85850697aea971a90fb490d44c0699c371ea1ddeb8bebe08ee3a50ca24819b5",
+      "bytes": 15230,
+      "updated_at": "2026-12-18T15:27:09-07:00"
+    },
+    {
+      "file": "r32_thirteen.json",
+      "sha256": "0368b24c2f695e7e5809380970086594f8f3ba4ce060d63659013428a365e8cf",
+      "bytes": 5238,
+      "updated_at": "2026-12-18T15:42:17-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Full sublist marks below half, [1/4,1/3] pinning, cap four, finite deviations through length thirteen",
+      "note": "U <= 2 implies P > 1/125"
+    },
+    {
+      "file": "r32_thirteen.md",
+      "sha256": "269c375c84d1a519a639da82b450d010e9c9601a9d6b581f875b24e6a36b651e",
+      "bytes": 6786,
+      "updated_at": "2026-12-18T15:42:16-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Full sublist marks below half, [1/4,1/3] pinning, cap four, finite deviations through length thirteen",
+      "note": "U <= 2 implies P > 1/125"
+    },
+    {
+      "file": "r32_thirteen.py",
+      "sha256": "1be92998df1584a62bb1a8db2a5faa63a5efc4598ad31afa240952096aaa1e8a",
+      "bytes": 5878,
+      "updated_at": "2026-12-18T15:42:16-07:00",
+      "tier": "Elementary integration and rational enclosures",
+      "framework": "Full sublist marks below half, [1/4,1/3] pinning, cap four, finite deviations through length thirteen",
+      "note": "U <= 2 implies P > 1/125"
+    },
+    {
+      "file": "r32_touch.json",
+      "sha256": "2e5ae2094356611cd903bdbdab36ef9dca3c66a3b107258e3367347112e3fdd6",
+      "bytes": 1236,
+      "updated_at": "2026-12-18T15:23:57-07:00",
+      "tier": "Exact rational support and budget checks",
+      "framework": "Half-level marked sublists and [1/4,1/3] pinning at cap four, r31_halftriangle baseline"
+    },
+    {
+      "file": "r32_touch.md",
+      "sha256": "ea7d9da78e6dca06728b8592970595c3208ccef5f0af72a9c1b8bb5a95fab1ad",
+      "bytes": 5439,
+      "updated_at": "2026-12-18T15:23:56-07:00"
+    },
+    {
+      "file": "r32_touch.py",
+      "sha256": "5fcbe05360e619170cc0af81f93b0da58a603ebbe98cb54e91b336cc3f9be0ba",
+      "bytes": 2702,
+      "updated_at": "2026-12-18T15:23:56-07:00"
+    },
+    {
+      "file": "r32_uncapped_lo_n22_M1e30.json",
+      "sha256": "8a038fc036b8ba72c3418b891f650680713b00785877404ee2f36a7644f1dbad",
+      "bytes": 6880,
+      "updated_at": "2026-12-18T15:23:04-07:00"
+    },
+    {
+      "file": "r32_uncapped_lo_n30_M1e30.json",
+      "sha256": "75a3ea63ce19f8064f25dbff9a701526ee5ddb82347952ebee0f74ab85fd350d",
+      "bytes": 26821,
+      "updated_at": "2026-12-18T15:30:38-07:00"
+    },
+    {
+      "file": "r32_uncapped_lo_n40_M1e5.json",
+      "sha256": "63cc554175d244c1291728725c11b338034bae5fb012050c67a864e78e74b6b7",
+      "bytes": 118497,
+      "updated_at": "2026-12-18T15:30:38-07:00"
+    },
+    {
+      "file": "r32_upair.json",
+      "sha256": "985996beed75b142686ee4a6c8d489a43acdaed6b3083d8f734f124d8e57781c",
+      "bytes": 841,
+      "updated_at": "2026-12-18T15:27:20-07:00",
+      "tier": "Rational cell bounds, elementary integrations on paper",
+      "framework": "Full marked sublists below half, pinning [1/4,1/3], finite deviations through length four only, nonnegative density"
+    },
+    {
+      "file": "r32_upair.md",
+      "sha256": "8ac6daf01051e3704a9e38fc8a35edd0b81e4dfb4ac01e92bd1df414225cadcf",
+      "bytes": 5019,
+      "updated_at": "2026-12-18T15:27:19-07:00"
+    },
+    {
+      "file": "r32_upair.py",
+      "sha256": "ba3c532abb60356dfb5d1307bc7dd6305a33dfce423db2f2e424f0daaf503e19",
+      "bytes": 2595,
+      "updated_at": "2026-12-18T15:27:20-07:00"
+    },
+    {
+      "file": "r32_wave.json",
+      "sha256": "d1056e6306d95f60d63783c9d2dbaefa230c70e19cddc4d0099fc81b7fe5c22a",
+      "bytes": 54962,
+      "updated_at": "2026-12-18T15:42:18-07:00",
+      "tier": "Elementary integration and exact rational enclosures",
+      "framework": "Projected odd simplex only, no arithmetic input"
+    },
+    {
+      "file": "r32_wave.md",
+      "sha256": "357b469d9cb1f6508e1fac7485efee26efcc0e8f73c246fe8223e12d9eb241a1",
+      "bytes": 3903,
+      "updated_at": "2026-12-18T15:42:18-07:00",
+      "tier": "Elementary integration and exact rational enclosures",
+      "framework": "Projected odd simplex only, no arithmetic input"
+    },
+    {
+      "file": "r32_wave.py",
+      "sha256": "db29d2b46dd1eb3b1d5e6755f3b102cebf3deb13946f4c41760ca6cc0379a4d5",
+      "bytes": 24892,
+      "updated_at": "2026-12-18T15:42:17-07:00",
+      "tier": "Elementary integration and exact rational enclosures",
+      "framework": "Projected odd simplex only, no arithmetic input"
+    },
+    {
+      "file": "r32_wh_mellin_p15_pos_cert.json",
+      "sha256": "8402bd8d58268c7b04a1c5b7efbd2329e4bcc396e7a96dc9382cd8d81c2fc958",
+      "bytes": 5209,
+      "updated_at": "2026-12-18T15:37:43-07:00"
+    },
+    {
+      "file": "r32_wh_mellin_p15_pos_cert_verify.py",
+      "sha256": "896d5e94eca077c8be295fd35b56262153f84bc50ada5ef760918ebc9eb71a1f",
+      "bytes": 47973,
+      "updated_at": "2026-12-18T15:36:26-07:00"
+    },
+    {
+      "file": "r32_zero_tail_p15_2d_only_cert.json",
+      "sha256": "15069b3f3c89e9aa26b31039a53bbdc11ec52d73d03f46880ef6a5b59b0c3e14",
+      "bytes": 3137,
+      "updated_at": "2026-12-18T15:25:12-07:00"
+    },
+    {
+      "file": "r32_zero_tail_p15_2d_only_cert_verify.py",
+      "sha256": "4a428ee1aac1c830e34a062a0eebcdfa70a5e1f2f9c80aa1650d605cdb1fd3eb",
+      "bytes": 14687,
+      "updated_at": "2026-12-18T15:25:11-07:00"
     },
     {
       "file": "s5_colophon_reference.json",

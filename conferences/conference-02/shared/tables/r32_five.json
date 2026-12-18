@@ -1,0 +1,45 @@
+{
+  "tier": "Rational upper sums plus elementary paper analysis",
+  "framework": "Half-level full marked sublists, [1/4,1/3] pinning, finite deviation through length five, cap four",
+  "n": 192,
+  "m": 960,
+  "scale": 1000000000000000,
+  "prices": {
+    "triple": {
+      "num": 7654991311017,
+      "den": 62500000000000
+    },
+    "four": {
+      "num": 51663552138307,
+      "den": 100000000000000
+    },
+    "r4": {
+      "num": 109715777565707,
+      "den": 1000000000000000
+    },
+    "r2": {
+      "num": 245560659060119,
+      "den": 1000000000000000
+    },
+    "r1": {
+      "num": 45311382568341,
+      "den": 1000000000000000
+    },
+    "other": {
+      "num": 368696570323419,
+      "den": 50000000000000000
+    },
+    "total": {
+      "num": 52353856647998869,
+      "den": 50000000000000000
+    },
+    "price": {
+      "num": 10471,
+      "den": 10000
+    },
+    "prime_floor": {
+      "num": 1729,
+      "den": 12200
+    }
+  }
+}

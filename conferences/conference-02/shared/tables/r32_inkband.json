@@ -1,0 +1,24 @@
+{
+  "tier": "Rational comparisons with elementary analysis on paper",
+  "framework": "Two [0,M] simplex laws with common ordinary cubic and 5N exact even rates in (0,1]",
+  "minimum_N": 16,
+  "rate_multiplier": 5,
+  "decay_test": {
+    "num": 15648110659389118250319639,
+    "den": 17622888554846834225913856
+  },
+  "E_shift_micro_upper": -565928,
+  "low": {
+    "num": 1,
+    "den": 25
+  },
+  "high": {
+    "num": 21103512309,
+    "den": 11312000000
+  },
+  "constant": {
+    "num": 2,
+    "den": 1
+  },
+  "power": "sqrt(2)-7/2"
+}

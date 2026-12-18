@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Strict capacity one, finite positive masses, minimum peak sum",
+  "note": "Common dual prices give rate 1.215 and mass rounding overhead 1+8 ceil(log2 g), 11470 checks."
+}

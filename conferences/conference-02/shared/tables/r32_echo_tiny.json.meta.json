@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "At most three distinct masses above 1/7, strict capacity one, minimum peak sum",
+  "note": "Sharp 6d <= 7g+4 with arbitrary small tail. 309 exchanges retain count, 277 drop one. Sharp insertion threshold."
+}

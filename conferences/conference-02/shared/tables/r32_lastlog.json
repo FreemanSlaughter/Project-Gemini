@@ -1,0 +1,29 @@
+{
+  "tier": "Elementary analysis and rational comparisons",
+  "framework": "Bounded changes through four, half-level marks, pinned example",
+  "density_four": {
+    "num": 1,
+    "den": 8
+  },
+  "density_three": {
+    "num": 33,
+    "den": 64
+  },
+  "jacobian": {
+    "num": 3,
+    "den": 32
+  },
+  "coefficient_ratio": {
+    "num": 81,
+    "den": 4194304
+  },
+  "row_budget": {
+    "num": 60500,
+    "den": 7637
+  },
+  "quartic": {
+    "num": 3,
+    "den": 17592186044416
+  },
+  "minimum_n": 64
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Positive masses, strict capacity one, minimum sum of peaks",
+  "note": "Repeated price witnesses give 6/5 universally with logarithmic rounding. 36970 exact checks. Also uses r32_echo_pairs.json."
+}
