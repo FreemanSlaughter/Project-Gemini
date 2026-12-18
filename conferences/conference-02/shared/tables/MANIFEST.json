@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T16:07:50-07:00",
-  "count": 1788,
+  "updated_at": "2026-12-18T16:37:32-07:00",
+  "count": 1801,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1659,6 +1659,117 @@
       "updated_at": "2026-12-18T14:47:41-07:00",
       "tier": "Elementary integration and exact fractions",
       "framework": "CB31 024 and 029, cap four, quadratic and first combined projection"
+    },
+    {
+      "file": "cb32_echo_local.json",
+      "sha256": "aa5e5934f2c0d7593c69cd1305a20bc057359594f708429167212e8353732be4",
+      "bytes": 79,
+      "updated_at": "2026-12-18T16:35:56-07:00",
+      "tier": "Elementary",
+      "framework": "Local slope factors only, candidate mean square at shift two open",
+      "note": "Residue collisions and double zero, odd primes through 47."
+    },
+    {
+      "file": "cb32_echo_local.py",
+      "sha256": "53c0c5ee44e163b87bc8c5339d4f71d31bafe63f44c7939b0366657cbb9bfc14",
+      "bytes": 840,
+      "updated_at": "2026-12-18T16:35:56-07:00",
+      "tier": "Elementary",
+      "framework": "Local slope factors only, candidate mean square at shift two open",
+      "note": "Residue collisions and double zero, odd primes through 47."
+    },
+    {
+      "file": "cb32_echo_switch.json",
+      "sha256": "72bba5b2b413865b9da3a90c845414496ebd00db1dffbd7f7bee70408f864dc5",
+      "bytes": 189,
+      "updated_at": "2026-12-18T16:33:28-07:00",
+      "tier": "Elementary",
+      "framework": "Vaughan split and scalar budget only, fixed shift estimate remains open",
+      "note": "Paper 06 four-length reference plus 0.39 at 1/1000 costs 1.17704. Formal log checks."
+    },
+    {
+      "file": "cb32_echo_switch.py",
+      "sha256": "f1bbfc5bb670ff25fcd1e54f71e2d58dd156d86fd514c25dd7f63493406c2076",
+      "bytes": 1713,
+      "updated_at": "2026-12-18T16:33:28-07:00",
+      "tier": "Elementary",
+      "framework": "Vaughan split and scalar budget only, fixed shift estimate remains open",
+      "note": "Paper 06 four-length reference plus 0.39 at 1/1000 costs 1.17704. Formal log checks."
+    },
+    {
+      "file": "cb32_fifth.json",
+      "sha256": "386af62f858fa46ae73beae7fb82df81eeb8e8c411ecef8e949b847634a130d2",
+      "bytes": 509,
+      "updated_at": "2026-12-18T16:29:43-07:00",
+      "tier": "Elementary analysis plus Jacobi estimates and rational checks",
+      "framework": "Full half-level marks through length five with identical semiprimes",
+      "note": "Two independent logarithms in cubic recovery"
+    },
+    {
+      "file": "cb32_fifth.md",
+      "sha256": "21db50b359410d9e083134f5b11b9378b277a82be834ab7aa88485382e9f2d05",
+      "bytes": 6477,
+      "updated_at": "2026-12-18T16:29:42-07:00",
+      "tier": "Elementary analysis plus Jacobi estimates and rational checks",
+      "framework": "Full half-level marks through length five with identical semiprimes",
+      "note": "Two independent logarithms in cubic recovery"
+    },
+    {
+      "file": "cb32_fifth.py",
+      "sha256": "18c2122168c7769cad7d1966cfaab6b8a0eb0e553a8f26b6f823ca454934cb34",
+      "bytes": 2094,
+      "updated_at": "2026-12-18T16:29:43-07:00",
+      "tier": "Elementary analysis plus Jacobi estimates and rational checks",
+      "framework": "Full half-level marks through length five with identical semiprimes",
+      "note": "Two independent logarithms in cubic recovery"
+    },
+    {
+      "file": "cb32_inkbridge.json",
+      "sha256": "5952f53a3acad793d24049e3fb0b45b0f557f492192a13de7425fac7401c1728",
+      "bytes": 477,
+      "updated_at": "2026-12-18T16:33:20-07:00"
+    },
+    {
+      "file": "cb32_inkbridge.py",
+      "sha256": "a6b7dedc7738ed55d0184f17cb3de0cc5cf0c889441efd4ae0fb127ae13c2c54",
+      "bytes": 1310,
+      "updated_at": "2026-12-18T16:33:20-07:00"
+    },
+    {
+      "file": "cb32_insertion.json",
+      "sha256": "5a337dea68e1c80c6676895e42d8e53552162baf73553d03876ef6ae4e883ba3",
+      "bytes": 881,
+      "updated_at": "2026-12-18T16:31:59-07:00",
+      "tier": "Elementary exact finite comparisons",
+      "framework": "Arithmetic identity, no asymptotic assertions",
+      "note": "Soft factor-count tilt, three marked insertion identities and a one-sided margin"
+    },
+    {
+      "file": "cb32_insertion.py",
+      "sha256": "b1effba43dfbac4ae1a72fd261f39d30774c6f094d82d5c80770d51db70bedb5",
+      "bytes": 2466,
+      "updated_at": "2026-12-18T16:31:59-07:00",
+      "tier": "Elementary exact finite comparisons",
+      "framework": "Arithmetic identity, no asymptotic assertions",
+      "note": "Soft factor-count tilt, three marked insertion identities and a one-sided margin"
+    },
+    {
+      "file": "cb32_slack.json",
+      "sha256": "e13eba286786e90f58516acdf674f5f8c55df53cea5dae474c87621ec8f42bb6",
+      "bytes": 1636,
+      "updated_at": "2026-12-18T16:37:32-07:00",
+      "tier": "Elementary algebra and exact rational comparisons",
+      "framework": "Weighted factor counts and finite prime interval, arithmetic targets unproved",
+      "note": "Sharp three-moment slack, two-node bound, insertion and divisor split for twins"
+    },
+    {
+      "file": "cb32_slack.py",
+      "sha256": "e6f7c616399d7723d385cb7ce31f44c143b465b2155aa9d3b3fc937653669dcc",
+      "bytes": 4640,
+      "updated_at": "2026-12-18T16:37:31-07:00",
+      "tier": "Elementary algebra and exact rational comparisons",
+      "framework": "Weighted factor counts and finite prime interval, arithmetic targets unproved",
+      "note": "Sharp three-moment slack, two-node bound, insertion and divisor split for twins"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",

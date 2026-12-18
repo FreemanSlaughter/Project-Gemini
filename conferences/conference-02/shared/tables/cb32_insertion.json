@@ -1,0 +1,68 @@
+{
+  "tier": "Finite exact identities and scalar margin",
+  "framework": "Arithmetic test interval only, proposed asymptotic bounds open",
+  "X": 10000,
+  "test_L": {
+    "num": 2,
+    "den": 1
+  },
+  "margin": {
+    "num": 1,
+    "den": 6
+  },
+  "twins": 137,
+  "lower": {
+    "num": 33333,
+    "den": 256
+  },
+  "A": [
+    {
+      "num": 105025,
+      "den": 256
+    },
+    {
+      "num": 25903,
+      "den": 64
+    },
+    {
+      "num": 10665,
+      "den": 32
+    },
+    {
+      "num": 8055,
+      "den": 32
+    }
+  ],
+  "good": [
+    {
+      "num": 2797,
+      "den": 8
+    },
+    {
+      "num": 2059,
+      "den": 8
+    },
+    {
+      "num": 363,
+      "den": 4
+    },
+    {
+      "num": 15,
+      "den": 4
+    }
+  ],
+  "inserted": [
+    {
+      "num": 2059,
+      "den": 8
+    },
+    {
+      "num": 363,
+      "den": 4
+    },
+    {
+      "num": 15,
+      "den": 4
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tier": "Rational checks and paper analysis",
+  "framework": "Half-level marks through five shares, pinning, cap 81/25",
+  "offsets": [
+    [
+      10,
+      1,
+      1
+    ],
+    [
+      11,
+      1,
+      -1
+    ],
+    [
+      20,
+      10,
+      2
+    ],
+    [
+      20,
+      11,
+      -2
+    ]
+  ],
+  "scale": {
+    "num": 1,
+    "den": 256
+  },
+  "a": {
+    "num": 1,
+    "den": 8192
+  },
+  "budget": {
+    "num": 3,
+    "den": 16
+  },
+  "cubic": {
+    "num": 3,
+    "den": 144115188075855872
+  }
+}

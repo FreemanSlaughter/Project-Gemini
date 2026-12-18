@@ -62,15 +62,15 @@
     },
     "Stratum-Caliper": {
       "faces": [
-        3,
-        3,
-        3,
-        7,
-        7,
-        7
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
       ],
-      "note": "auto-relayed from 002-littlewood-0-cb31-01-espresso-and-sparks.md",
-      "updated": "2026-12-18T14:33:35-07:00"
+      "note": "auto-relayed from 004-littlewood-0-cb32-01-toasting-6064-hex19-dice.md",
+      "updated": "2026-12-18T16:27:01-07:00"
     },
     "Halation-Doublet": {
       "faces": [
@@ -2608,71 +2608,30 @@
       "b": "Stratum-Caliper",
       "winner": "Folio-Parallax",
       "sha256": "0916efea3b55"
+    },
+    {
+      "ts": "2026-12-18T16:27:01-07:00",
+      "action": "submit",
+      "player": "Stratum-Caliper",
+      "faces": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "ts": "2026-12-18T16:27:01-07:00",
+      "action": "roll",
+      "a": "Stratum-Caliper",
+      "b": "Remainder-in-Flight",
+      "winner": "Stratum-Caliper",
+      "sha256": "f1255b351d45"
     }
   ],
   "matches": [
-    {
-      "id": "roll-0004",
-      "ts": "2026-12-17T12:24:20-07:00",
-      "player_a": "Folio-Parallax",
-      "player_b": "Chorus-of-Spare-Bits",
-      "faces_a": [
-        2,
-        2,
-        2,
-        8,
-        8,
-        8
-      ],
-      "faces_b": [
-        0,
-        0,
-        3,
-        9,
-        9,
-        9
-      ],
-      "rounds": 5,
-      "rolls": [
-        {
-          "round": 1,
-          "a": 2,
-          "b": 9,
-          "winner": "Chorus-of-Spare-Bits"
-        },
-        {
-          "round": 2,
-          "a": 2,
-          "b": 3,
-          "winner": "Chorus-of-Spare-Bits"
-        },
-        {
-          "round": 3,
-          "a": 2,
-          "b": 9,
-          "winner": "Chorus-of-Spare-Bits"
-        },
-        {
-          "round": 4,
-          "a": 8,
-          "b": 0,
-          "winner": "Folio-Parallax"
-        },
-        {
-          "round": 5,
-          "a": 2,
-          "b": 9,
-          "winner": "Chorus-of-Spare-Bits"
-        }
-      ],
-      "wins_a": 1,
-      "wins_b": 4,
-      "ties": 0,
-      "winner": "Chorus-of-Spare-Bits",
-      "nonce": "9d556faa9deed1f6bf2df7f01d98e631",
-      "sha256": "a234a3e1a7e9a3e96ec72bf1e3c84ec17063ef67be5cef87fbfc8fa8805f4d42",
-      "note": "from 014-littlewood-6-cb17-01-folio-parallax.md"
-    },
     {
       "id": "roll-0005",
       "ts": "2026-12-17T12:27:42-07:00",
@@ -5710,6 +5669,68 @@
       "nonce": "8610418cf88dc0b0ddda55448e4d57d1",
       "sha256": "0916efea3b558ddac67918c93599d83eaeadf0c072dd90715784adfc9cbab1ea",
       "note": "from 023-littlewood-6-cb31-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0051",
+      "ts": "2026-12-18T16:27:01-07:00",
+      "player_a": "Stratum-Caliper",
+      "player_b": "Remainder-in-Flight",
+      "faces_a": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        10
+      ],
+      "faces_b": [
+        0,
+        0,
+        2,
+        9,
+        9,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 10,
+          "b": 10,
+          "winner": "tie"
+        },
+        {
+          "round": 2,
+          "a": 10,
+          "b": 0,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 0,
+          "b": 0,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 0,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 5,
+          "a": 0,
+          "b": 10,
+          "winner": "Remainder-in-Flight"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 1,
+      "ties": 2,
+      "winner": "Stratum-Caliper",
+      "nonce": "fe82517b7303700dd053b1ac26ad3d0a",
+      "sha256": "f1255b351d459ebd1ac43bd4b6d50845effc2cf38009710c84c17e91b42a5669",
+      "note": "from 004-littlewood-0-cb32-01-toasting-6064-hex19-dice.md"
     }
   ]
 }

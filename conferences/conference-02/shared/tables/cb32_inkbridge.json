@@ -1,0 +1,43 @@
+{
+  "X": 10000,
+  "counts": [
+    {
+      "num": 137,
+      "den": 1
+    },
+    {
+      "num": 158,
+      "den": 1
+    },
+    {
+      "num": 31,
+      "den": 1
+    },
+    {
+      "num": 1,
+      "den": 1
+    }
+  ],
+  "insertion": [
+    {
+      "num": 158,
+      "den": 1
+    },
+    {
+      "num": 62,
+      "den": 1
+    },
+    {
+      "num": 3,
+      "den": 1
+    }
+  ],
+  "derivative_half": {
+    "num": 759,
+    "den": 4
+  },
+  "margin": {
+    "num": 483,
+    "den": 4
+  }
+}

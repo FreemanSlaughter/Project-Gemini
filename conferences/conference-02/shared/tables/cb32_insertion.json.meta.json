@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary exact finite comparisons",
+  "framework": "Arithmetic identity, no asymptotic assertions",
+  "note": "Soft factor-count tilt, three marked insertion identities and a one-sided margin"
+}
