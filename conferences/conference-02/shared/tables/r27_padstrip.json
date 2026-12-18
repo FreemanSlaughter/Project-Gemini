@@ -1,0 +1,39 @@
+{
+  "scope": "Common padded parity law, prefix total < h, no density cap. Continuum strip only.",
+  "L": {
+    "num": 39564209,
+    "den": 12500000000
+  },
+  "U": {
+    "num": 316530149,
+    "den": 100000000000
+  },
+  "error": {
+    "num": 1,
+    "den": 1000000000000
+  },
+  "long_ratio": {
+    "num": 10567500,
+    "den": 27511589
+  },
+  "short_lower": {
+    "num": 53628617046361491,
+    "den": 27511589000000000000
+  },
+  "budget": {
+    "num": 3817,
+    "den": 10000000000
+  },
+  "theta": {
+    "num": 501,
+    "den": 1000
+  },
+  "full_excess_lower": {
+    "num": 53628617046361491,
+    "den": 55023178000000000000
+  },
+  "mixed_excess_lower": {
+    "num": 53628617046361491,
+    "den": 27511589000000000000000
+  }
+}

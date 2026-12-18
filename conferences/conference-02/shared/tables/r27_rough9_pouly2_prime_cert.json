@@ -1,0 +1,148 @@
+{
+  "analytic_lemmas": {
+    "phi4_majorant_C": 29,
+    "two_pi_sq_lt_20": true,
+    "unb5_rough9_sin_ratio4_lb_gt_73": true
+  },
+  "dual": "F(x) = Q_g(x) - (1/2)*(R_1(x) - R_3(x)), g(s) = (cos((pi/4)*(1-2*s)) - cos((3*pi/4)*(1-2*s)))*1_{[0,1/2]}(s)",
+  "elapsed_s": 4,
+  "method": "100% stdlib-only pure-int directed-rounding certificate (ZERO float/numpy/scipy/mpmath)",
+  "params": {
+    "M3": 500,
+    "M5": 50,
+    "S": "10^24"
+  },
+  "rough_5": {
+    "C3_hi": {
+      "den": 62500,
+      "num": 11411,
+      "str": "11411/62500"
+    },
+    "C_comp_hi": {
+      "den": 62500,
+      "num": 11411,
+      "str": "11411/62500"
+    },
+    "E_lo": {
+      "den": 1000000,
+      "num": 1593801,
+      "str": "1593801/1000000"
+    },
+    "M_crit_lb": {
+      "den": 182576,
+      "num": 1593801,
+      "str": "1593801/182576"
+    },
+    "M_crit_lb_dec": "8.729520",
+    "S3_lo": {
+      "den": 250000,
+      "num": 44897,
+      "str": "44897/250000"
+    },
+    "k1_lo": {
+      "den": 1000000,
+      "num": 1414213,
+      "str": "1414213/1000000"
+    },
+    "sector": "min part > 1/5 (only k=1,3; k=2,4 vanish identically; k>=5 empty)"
+  },
+  "rough_7": {
+    "C3_hi": {
+      "den": 1000000,
+      "num": 282377,
+      "str": "282377/1000000"
+    },
+    "C5_exact": {
+      "den": 1,
+      "num": 0,
+      "str": "0/1"
+    },
+    "C_comp_hi": {
+      "den": 1000000,
+      "num": 282377,
+      "str": "282377/1000000"
+    },
+    "E_lo": {
+      "den": 1000000,
+      "num": 1675171,
+      "str": "1675171/1000000"
+    },
+    "M_crit_lb": {
+      "den": 282377,
+      "num": 1675171,
+      "str": "1675171/282377"
+    },
+    "M_crit_lb_dec": "5.932391",
+    "S3_lo": {
+      "den": 200000,
+      "num": 54687,
+      "str": "54687/200000"
+    },
+    "S5_lo_num_only": {
+      "den": 1000000,
+      "num": -12477,
+      "str": "-12477/1000000"
+    },
+    "k1_lo": {
+      "den": 1000000,
+      "num": 1414213,
+      "str": "1414213/1000000"
+    },
+    "k5_cells": 44559,
+    "sector": "min part > 1/7 (only k=1,3,5; k=2,4,6 vanish identically; C_{5,7}=0; k>=7 empty)"
+  },
+  "rough_9": {
+    "C3_hi": {
+      "den": 1000000,
+      "num": 325821,
+      "str": "325821/1000000"
+    },
+    "C5_exact": {
+      "den": 1,
+      "num": 0,
+      "str": "0/1"
+    },
+    "C_comp_hi": {
+      "den": 5103000000,
+      "num": 1668864563,
+      "str": "1668864563/5103000000"
+    },
+    "E_lo": {
+      "den": 5103000000,
+      "num": 8459835193,
+      "str": "8459835193/5103000000"
+    },
+    "M_crit_lb": {
+      "den": 1668864563,
+      "num": 8459835193,
+      "str": "8459835193/1668864563"
+    },
+    "M_crit_lb_dec": "5.069216",
+    "S3_lo": {
+      "den": 1000000,
+      "num": 299437,
+      "str": "299437/1000000"
+    },
+    "S5_lo_num_only": {
+      "den": 1000000,
+      "num": -54619,
+      "str": "-54619/1000000"
+    },
+    "beats_claim_5": true,
+    "beats_lichtman_33645": true,
+    "k1_lo": {
+      "den": 1000000,
+      "num": 1414213,
+      "str": "1414213/1000000"
+    },
+    "k5_cells": 630965,
+    "k7_abs_ub_exact": {
+      "den": 25515,
+      "num": 31,
+      "str": "31/25515"
+    },
+    "sector": "min part > 1/9 (only k=1,3,5,7; k=2,4,6,8 vanish identically; C_{5,9}=0; k>=9 empty)"
+  },
+  "schema": "r27_rough9_pouly2_prime_cert_v1",
+  "target_observable": "DIRECT primes a_1 > 0 (ZERO semiprime V, ZERO E[lambda]=0, ZERO 1/3-cut)"
+}

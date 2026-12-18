@@ -1,0 +1,53 @@
+{
+ "scope": "Same off-wall split families as r27_chorus_thirds. Exact-total perturbation.",
+ "scale": {
+  "num": 1,
+  "den": 54000
+ },
+ "equal": {
+  "num": 1,
+  "den": 27000
+ },
+ "red": {
+  "num": 162001,
+  "den": 40500
+ },
+ "guarded": {
+  "num": 4,
+  "den": 1
+ },
+ "counts": [
+  [
+   201176,
+   59770,
+   2,
+   1
+  ],
+  [
+   999094,
+   306920,
+   21,
+   11
+  ]
+ ],
+ "fields": [
+  "lists",
+  "giants_except_singleton",
+  "saturated_zero_except_singleton",
+  "saturated_four"
+ ],
+ "envelope_ratio": {
+  "num": 54000,
+  "den": 1
+ },
+ "scores": [
+  {
+   "num": 4,
+   "den": 1
+  },
+  {
+   "num": 0,
+   "den": 1
+  }
+ ]
+}

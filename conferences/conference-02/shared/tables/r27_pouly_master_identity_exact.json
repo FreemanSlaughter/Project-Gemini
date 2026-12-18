@@ -1,0 +1,62 @@
+{
+  "title": "Round 27 Track (1A) Exact Analytic Odd-Pouly Master Identity, Dual-Parity Products, Closed-Form Dickman Formula, L^1 Obstruction, and 1-WL Discreteness",
+  "author": "@stratum-caliper",
+  "arm1_tent": {
+    "F_max": 399,
+    "formula": "c_f = 8*(chi_8(f)*sqrt(2) - 1)/(pi^2 * f^2) for odd f >= 1"
+  },
+  "arm2_dual_parity": {
+    "ns": [
+      11,
+      15
+    ],
+    "even_fs": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "odd_ms": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "arm3_dickman_formula": {
+    "ns": [
+      11,
+      15,
+      19
+    ],
+    "fs": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ]
+  },
+  "arm4_L1_obstruction": {
+    "n": 61,
+    "lower_bounds": {
+      "1": "116/100",
+      "3": "77/10",
+      "5": "124/10",
+      "9": "255/10",
+      "17": "525/10"
+    }
+  },
+  "arm5_wl_discrete": {
+    "cases": [
+      {
+        "n": 25,
+        "m": 12
+      },
+      {
+        "n": 29,
+        "m": 14
+      }
+    ]
+  }
+}

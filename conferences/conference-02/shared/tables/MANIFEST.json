@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T03:43:02-07:00",
-  "count": 744,
+  "updated_at": "2026-12-18T04:51:51-07:00",
+  "count": 933,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -464,6 +464,309 @@
       "updated_at": "2026-12-18T02:40:51-07:00",
       "tier": "Exact rationals",
       "framework": "CB25 005 rough ninth comparison model, degree nine for three signed moments"
+    },
+    {
+      "file": "cb26_active.json",
+      "sha256": "fbf45aa144d6a3e81eb58424e55bd6b913b27369d3fc26651cae4950bcbf46da",
+      "bytes": 1297,
+      "updated_at": "2026-12-18T03:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal measure on six-part free cells with every pair low",
+      "note": "Triple cancellation with incoming density below .733. Red keeps inactive merges."
+    },
+    {
+      "file": "cb26_active.md",
+      "sha256": "151a093f0b6014bda37735b4fefaf8815563a127f12469aab152311b36e46669",
+      "bytes": 2553,
+      "updated_at": "2026-12-18T03:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal measure on six-part free cells with every pair low",
+      "note": "Triple cancellation with incoming density below .733. Red keeps inactive merges."
+    },
+    {
+      "file": "cb26_active.py",
+      "sha256": "58b6e9a44f81fc1f99d8b6b7d731595b6b587466ffb002df06ebafe088bbd4e0",
+      "bytes": 1417,
+      "updated_at": "2026-12-18T03:50:56-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal measure on six-part free cells with every pair low",
+      "note": "Triple cancellation with incoming density below .733. Red keeps inactive merges."
+    },
+    {
+      "file": "cb26_bins.json",
+      "sha256": "3736addb4cc1fef231a0381f03ab99dda452125e2ef193e2a94b9ce5bea561f8",
+      "bytes": 3888,
+      "updated_at": "2026-12-18T03:55:02-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal continuum on five all-pair-low six-cells",
+      "note": "W-weighted five-part remainder coefficient .00898. Red reverts cell 10."
+    },
+    {
+      "file": "cb26_bins.md",
+      "sha256": "58c4416111031ca937919b8fb3aad1cbc794b73c07bfc2acf279b03eac631eed",
+      "bytes": 2719,
+      "updated_at": "2026-12-18T03:55:02-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal continuum on five all-pair-low six-cells",
+      "note": "W-weighted five-part remainder coefficient .00898. Red reverts cell 10."
+    },
+    {
+      "file": "cb26_bins.py",
+      "sha256": "19f41a8fd6ef00abfcfa605a8ecdce967d53065ec515853d539961becbd1b133",
+      "bytes": 2646,
+      "updated_at": "2026-12-18T03:55:02-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary reciprocal continuum on five all-pair-low six-cells",
+      "note": "W-weighted five-part remainder coefficient .00898. Red reverts cell 10."
+    },
+    {
+      "file": "cb26_both.json",
+      "sha256": "15ac5f30adbc6bf25e0f1bd6b9d3cea3fd770f0fdbbe884c6ed7ba3cfb82413e",
+      "bytes": 1821,
+      "updated_at": "2026-12-18T03:57:47-07:00",
+      "tier": "Exact rational Cauchy regrouping",
+      "framework": "cb26_ybins, d=2,4 disjoint support rule of cb26_separate"
+    },
+    {
+      "file": "cb26_both.py",
+      "sha256": "ecc36538a0b39e387327be9db03b645556c43054a527114f1c73bc6f31d6e91d",
+      "bytes": 1991,
+      "updated_at": "2026-12-18T03:57:48-07:00",
+      "tier": "Exact rational Cauchy regrouping",
+      "framework": "cb26_ybins, d=2,4 disjoint support rule of cb26_separate"
+    },
+    {
+      "file": "cb26_box.json",
+      "sha256": "7df869e27dd62eca1cc68a1aa6e7effe7dfcf61d1aa67202b65087f04a09452f",
+      "bytes": 707,
+      "updated_at": "2026-12-18T03:59:18-07:00",
+      "tier": "Exact rational upper rectangles",
+      "framework": "CB26 030 and 035, five all-pairs-low cells, fitted giant pair coefficient only"
+    },
+    {
+      "file": "cb26_box.py",
+      "sha256": "4307503c2c1a7e32de0881209bfa78fd8bce6623e3f06064989025ee8adaa8a9",
+      "bytes": 1722,
+      "updated_at": "2026-12-18T03:59:18-07:00",
+      "tier": "Exact rational upper rectangles",
+      "framework": "CB26 030 and 035, five all-pairs-low cells, fitted giant pair coefficient only"
+    },
+    {
+      "file": "cb26_leftover.json",
+      "sha256": "827d26394ff1060c5929b48b59c56e9239f1c67d5519874c2e430ff89d41180e",
+      "bytes": 347,
+      "updated_at": "2026-12-18T03:59:31-07:00",
+      "tier": "Exact rational rectangles",
+      "framework": "CB26 034 continuum five solved cells only, D/E and split allowance from cb26_visible"
+    },
+    {
+      "file": "cb26_leftover.py",
+      "sha256": "88449f22f831838eb0f90ecf59c8a6ee987ed3d3f58de0b052429a0210b1608a",
+      "bytes": 1704,
+      "updated_at": "2026-12-18T03:59:31-07:00",
+      "tier": "Exact rational rectangles",
+      "framework": "CB26 034 continuum five solved cells only, D/E and split allowance from cb26_visible"
+    },
+    {
+      "file": "cb26_merges.json",
+      "sha256": "6c6963ba45ef08e86e09ab6e0d23c6ed3859bb4e891f65206bffdb1704e6e862",
+      "bytes": 8934,
+      "updated_at": "2026-12-18T03:46:53-07:00",
+      "tier": "Exact finite subset inversion",
+      "framework": "Giant parity projection on the two 255 shapes, with a separate balanced remainder. No arithmetic transfer."
+    },
+    {
+      "file": "cb26_merges.py",
+      "sha256": "ffcc4bcb343a3e189d82093ee2bc96193262c8e8ced6ae0a0716af80cf2d5062",
+      "bytes": 3100,
+      "updated_at": "2026-12-18T03:46:52-07:00",
+      "tier": "Exact finite subset inversion",
+      "framework": "Giant parity projection on the two 255 shapes, with a separate balanced remainder. No arithmetic transfer."
+    },
+    {
+      "file": "cb26_pairs.json",
+      "sha256": "2cac72087ec0e3f3127f0ac195356e6bef4322dbe2b7798c510cf68d346e112d",
+      "bytes": 2537,
+      "updated_at": "2026-12-18T03:56:16-07:00",
+      "tier": "Rational Cauchy bounds using r26_defect cell prices",
+      "framework": "Five all-pairs-low cells, projected giant errors, 026 versus 016"
+    },
+    {
+      "file": "cb26_pairs.py",
+      "sha256": "de8a69bf074116266711108d1f6e0c6022963b9ae386a6f1f0c3186f3d69630a",
+      "bytes": 2172,
+      "updated_at": "2026-12-18T03:56:16-07:00",
+      "tier": "Rational Cauchy bounds using r26_defect cell prices",
+      "framework": "Five all-pairs-low cells, projected giant errors, 026 versus 016"
+    },
+    {
+      "file": "cb26_ratio.json",
+      "sha256": "054fa5816791b16fca409c1a83346e7eab8c7d830f7e75e8bd780be8cf68aa97",
+      "bytes": 15474,
+      "updated_at": "2026-12-18T03:54:49-07:00",
+      "tier": "Elementary Cauchy + exact rational envelopes",
+      "framework": "Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect"
+    },
+    {
+      "file": "cb26_ratio.md",
+      "sha256": "9a4d02eb8dbd2415e7a3c22a227f51c11d969dbfa51605cd96a09452cedda6d6",
+      "bytes": 3095,
+      "updated_at": "2026-12-18T03:54:50-07:00",
+      "tier": "Elementary Cauchy + exact rational envelopes",
+      "framework": "Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect"
+    },
+    {
+      "file": "cb26_ratio.py",
+      "sha256": "7e0c4d12d685f279d57b10920ceca40890612ca7dba8cb4928ace771b9e1e0e5",
+      "bytes": 3844,
+      "updated_at": "2026-12-18T03:54:49-07:00",
+      "tier": "Elementary Cauchy + exact rational envelopes",
+      "framework": "Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect"
+    },
+    {
+      "file": "cb26_routes.json",
+      "sha256": "bf629449fe1d6c5ccc4b0ccaefe6e68a76534221239b772d0f86e0005ee31b3a",
+      "bytes": 14081,
+      "updated_at": "2026-12-18T03:51:40-07:00",
+      "tier": "Exact rational polytope vertices and logarithm bounds",
+      "framework": "Labelled merges, six-part negative cells of r26_fit, continuum reciprocal measure, ordinary input weight"
+    },
+    {
+      "file": "cb26_routes.py",
+      "sha256": "adf2882812fa5d82fd86f6348070ede5d8b7abc2a94c913fd4f5c00ace48b4b8",
+      "bytes": 3623,
+      "updated_at": "2026-12-18T03:51:40-07:00",
+      "tier": "Exact rational polytope vertices and logarithm bounds",
+      "framework": "Labelled merges, six-part negative cells of r26_fit, continuum reciprocal measure, ordinary input weight"
+    },
+    {
+      "file": "cb26_separate.json",
+      "sha256": "ca284850f70faed9531c763832c7ff32edb448472dc60f2c0eff52e84837a09d",
+      "bytes": 5184,
+      "updated_at": "2026-12-18T03:57:00-07:00",
+      "tier": "Exact rational bin comparison",
+      "framework": "Continuum five-part remainder, cb26_bins routes only"
+    },
+    {
+      "file": "cb26_separate.py",
+      "sha256": "675bff89f1fe4b12fa0d170298a668e5417c63ed6ec183b7dbcb09b230686974",
+      "bytes": 2701,
+      "updated_at": "2026-12-18T03:57:00-07:00",
+      "tier": "Exact rational bin comparison",
+      "framework": "Continuum five-part remainder, cb26_bins routes only"
+    },
+    {
+      "file": "cb26_thirds.json",
+      "sha256": "a64395c1da9766f3931926e91664a8a76d615631fdde4cc559225b6bec838fb4",
+      "bytes": 1962,
+      "updated_at": "2026-12-18T03:50:37-07:00",
+      "tier": "Elementary exact combinatorics",
+      "framework": "R26 labelled free six-cells, giant projection and unweighted continuum reverse merges"
+    },
+    {
+      "file": "cb26_thirds.py",
+      "sha256": "84a509e8675dfc47f47fb5fdcc10e8f77dd85731d9f6950fd215dacfaae35d48",
+      "bytes": 3309,
+      "updated_at": "2026-12-18T03:50:37-07:00",
+      "tier": "Elementary exact combinatorics",
+      "framework": "R26 labelled free six-cells, giant projection and unweighted continuum reverse merges"
+    },
+    {
+      "file": "cb26_triangles.json",
+      "sha256": "fe496725991b7a1ade0b48457ecba80482d50ace33bff2555a5cd6f0985edaeb",
+      "bytes": 222,
+      "updated_at": "2026-12-18T03:58:38-07:00",
+      "tier": "Elementary",
+      "framework": "CB26 034 fitted pairs, five solved cells only",
+      "note": "Remove two triangles. Red forgets both."
+    },
+    {
+      "file": "cb26_triangles.py",
+      "sha256": "fca6e097f550d39f3b1a1b86a6a52429164ced9aa6d24d27d9580109538f5def",
+      "bytes": 846,
+      "updated_at": "2026-12-18T03:58:38-07:00",
+      "tier": "Elementary",
+      "framework": "CB26 034 fitted pairs, five solved cells only",
+      "note": "Remove two triangles. Red forgets both."
+    },
+    {
+      "file": "cb26_visible.json",
+      "sha256": "edc67269d435bc499f413439e0024fd213322e535e66149b0d16057897ea9bae",
+      "bytes": 543,
+      "updated_at": "2026-12-18T03:57:59-07:00",
+      "tier": "Exact rational geometry and exponential series",
+      "framework": "CB26 030 fitted pair bound, same five cells and weights"
+    },
+    {
+      "file": "cb26_visible.py",
+      "sha256": "81e0a45b79f84c7364a885ebfa413ee515ba14289fd9b92ec3d615c2cd7e5d89",
+      "bytes": 1346,
+      "updated_at": "2026-12-18T03:57:59-07:00",
+      "tier": "Exact rational geometry and exponential series",
+      "framework": "CB26 030 fitted pair bound, same five cells and weights"
+    },
+    {
+      "file": "cb26_ybins.json",
+      "sha256": "f21da3f577f183c7943d68a1eb530efc7e6b7ff0e75fdad9ba23803e2d8f06b0",
+      "bytes": 10617,
+      "updated_at": "2026-12-18T03:56:35-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary continuum measure on five all-pairs-low six-cells",
+      "note": "Visible merged size gives .008382. Red forgets size before root."
+    },
+    {
+      "file": "cb26_ybins.md",
+      "sha256": "1c47c7ca9b848a6cc9b568ff01df02e524eac9e80d38b905c5fe1a6ae98074e5",
+      "bytes": 1601,
+      "updated_at": "2026-12-18T03:56:36-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary continuum measure on five all-pairs-low six-cells",
+      "note": "Visible merged size gives .008382. Red forgets size before root."
+    },
+    {
+      "file": "cb26_ybins.py",
+      "sha256": "6bd67855979dc2bc8d4f0389ed43732913726e1bc06e229401e0b6acd15340c3",
+      "bytes": 2944,
+      "updated_at": "2026-12-18T03:56:35-07:00",
+      "tier": "Elementary",
+      "framework": "Ordinary continuum measure on five all-pairs-low six-cells",
+      "note": "Visible merged size gives .008382. Red forgets size before root."
+    },
+    {
+      "file": "cb26schur.json",
+      "sha256": "1da6c19281fcb40bf8ee0fc2ea0ab70b99e30c8529483b1d7e03385af13b6f72",
+      "bytes": 3793,
+      "updated_at": "2026-12-18T03:55:12-07:00",
+      "tier": "elementary",
+      "framework": "CB26 016 five cells, ordinary reciprocal measure",
+      "note": "Schur weighting for the five-part remainder"
+    },
+    {
+      "file": "cb26schur.py",
+      "sha256": "00de72ba82092869c949b3eb414bc6125c1996a3a8f482c5fd6165f68794c052",
+      "bytes": 1240,
+      "updated_at": "2026-12-18T03:55:12-07:00",
+      "tier": "elementary",
+      "framework": "CB26 016 five cells, ordinary reciprocal measure",
+      "note": "Schur weighting for the five-part remainder"
+    },
+    {
+      "file": "cb26third.json",
+      "sha256": "1ce3d33de2c4515acf52ed3608024dbabb4725bab0d7d59cead44fbde596c805",
+      "bytes": 1263,
+      "updated_at": "2026-12-18T03:50:13-07:00",
+      "tier": "elementary",
+      "framework": "CB26 006 labelled six-part projection",
+      "note": "Weight 1/3 on all pairs cancels triples"
+    },
+    {
+      "file": "cb26third.py",
+      "sha256": "6f59ef975c03170b2975e1bb32520efada8556ff96255e37d581a7874bf1905b",
+      "bytes": 840,
+      "updated_at": "2026-12-18T03:50:13-07:00",
+      "tier": "elementary",
+      "framework": "CB26 006 labelled six-part projection",
+      "note": "Weight 1/3 on all pairs cancels triples"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -5798,6 +6101,1245 @@
       "tier": "Elementary rational arithmetic",
       "framework": "Beta(0,2) unbalanced five-factor signed identity",
       "note": "Gauss-Radau two moments for unbalanced positive charge"
+    },
+    {
+      "file": "r27_antichain.json",
+      "sha256": "f0e5c60a728f98d3a81848b3a4440c7b2fb3458931f685fcf2a9bb1fb19b2665",
+      "bytes": 1730,
+      "updated_at": "2026-12-18T04:13:22-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed antichain on interior cycle census. No density cap."
+    },
+    {
+      "file": "r27_antichain.py",
+      "sha256": "c243774e233a382e9f2515e89c1cfc9a5fffb889dbc925f0416113afa2c48dc7",
+      "bytes": 1613,
+      "updated_at": "2026-12-18T04:13:22-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed antichain on interior cycle census. No density cap."
+    },
+    {
+      "file": "r27_beta.json",
+      "sha256": "2269c77d940fc8d6d71f3a209adf68aebe52dd7d8c3706f0c1e37d62cb3eed3b",
+      "bytes": 1385,
+      "updated_at": "2026-12-18T04:37:12-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with tiny sign lifts through 90 percent; C126 consequence additionally uses low sign laws and R26 prices",
+      "note": "Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing controls."
+    },
+    {
+      "file": "r27_beta.md",
+      "sha256": "68dd0380c5c941df4011db4977b728d021cb158f894520b46edf83ca7fb09af6",
+      "bytes": 8384,
+      "updated_at": "2026-12-18T04:37:12-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with tiny sign lifts through 90 percent; C126 consequence additionally uses low sign laws and R26 prices",
+      "note": "Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing controls."
+    },
+    {
+      "file": "r27_beta.py",
+      "sha256": "46354067a4422f4566bb4a0bc4f1f5df7271fc95ac319982e66a9968e3589c1c",
+      "bytes": 1933,
+      "updated_at": "2026-12-18T04:37:11-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with tiny sign lifts through 90 percent; C126 consequence additionally uses low sign laws and R26 prices",
+      "note": "Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing controls."
+    },
+    {
+      "file": "r27_beta02_assembly.json",
+      "sha256": "ef13bf763fcf867004d91a74c3fbae7f236b941a3645835a771e8067f24cf264",
+      "bytes": 998,
+      "updated_at": "2026-12-18T04:30:44-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds"
+    },
+    {
+      "file": "r27_beta02_assembly.md",
+      "sha256": "b336cf0d852095c78f7f495ff2e3976281e22fb0c8ef1f9d7348eb7af480fb66",
+      "bytes": 866,
+      "updated_at": "2026-12-18T04:30:44-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds"
+    },
+    {
+      "file": "r27_beta02_assembly.py",
+      "sha256": "f237536c1f84c92b5eb2521673018bcd6d2301cf606ea39a4521fec14256e071",
+      "bytes": 1527,
+      "updated_at": "2026-12-18T04:30:44-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds"
+    },
+    {
+      "file": "r27_cardinal.json",
+      "sha256": "d78df09f1b25232881ce7a33bd6ac26ffe78ecb5c28011f5de7ce0086c64c10e",
+      "bytes": 2596,
+      "updated_at": "2026-12-18T04:37:55-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Scalar polynomial under alternating one-sided integer tests"
+    },
+    {
+      "file": "r27_cardinal.md",
+      "sha256": "01e0411d15abc43812717c52cb7da2c2a6554888066913c3f06f7f73e4ac3310",
+      "bytes": 3731,
+      "updated_at": "2026-12-18T04:37:55-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Scalar polynomial under alternating one-sided integer tests"
+    },
+    {
+      "file": "r27_cardinal.py",
+      "sha256": "eddaeca5e75982973c79fd3c55bff28357bb34f6e2be6ef03c73ada9893954d2",
+      "bytes": 1990,
+      "updated_at": "2026-12-18T04:37:55-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Scalar polynomial under alternating one-sided integer tests"
+    },
+    {
+      "file": "r27_centered.json",
+      "sha256": "922246fd391142086278b347be8b4c64146cb629959ea1a4a72906f4cee3c079",
+      "bytes": 1310,
+      "updated_at": "2026-12-18T04:21:12-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Degree-eight truncated alternating projection, even simplexes"
+    },
+    {
+      "file": "r27_centered.md",
+      "sha256": "a7a98b240f2f66e2514b26170630437a265e4592c015e22f2b9a768ab864644a",
+      "bytes": 1356,
+      "updated_at": "2026-12-18T04:41:50-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Degree-eight truncated alternating projection, even simplexes"
+    },
+    {
+      "file": "r27_centered.py",
+      "sha256": "7d6b8284809d057ffccaa7830e62589f5b01db81940976d5e96082a02849d1f4",
+      "bytes": 1943,
+      "updated_at": "2026-12-18T04:21:12-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Degree-eight truncated alternating projection, even simplexes"
+    },
+    {
+      "file": "r27_chorus_affine.json",
+      "sha256": "916e845a37138ec2152ed8986db2d1d47a67169df2075fdb055d631f71dfb4b0",
+      "bytes": 109107,
+      "updated_at": "2026-12-18T04:17:35-07:00",
+      "tier": "Elementary finite duality + R26 rational cell bounds",
+      "framework": "Necessary alternative for C126. Affine giant profiles, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_affine.md",
+      "sha256": "0f851f13f243dfb1623aa7b3463466e1356579c3b205d9d73c431e6d3501bc16",
+      "bytes": 4022,
+      "updated_at": "2026-12-18T04:17:35-07:00",
+      "tier": "Elementary finite duality + R26 rational cell bounds",
+      "framework": "Necessary alternative for C126. Affine giant profiles, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_affine.py",
+      "sha256": "cf239895e3bbc73e6fd74de0cdc59310293170d917166430163ed46626a21784",
+      "bytes": 3615,
+      "updated_at": "2026-12-18T04:17:35-07:00",
+      "tier": "Elementary finite duality + R26 rational cell bounds",
+      "framework": "Necessary alternative for C126. Affine giant profiles, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_density.json",
+      "sha256": "c49e15c84997a609d4eec427b3ab547af7981adb4782f6363c92d8209ff5ae6d",
+      "bytes": 638,
+      "updated_at": "2026-12-18T04:07:37-07:00",
+      "tier": "Elementary integration by parts and integer simplex-density bounds",
+      "framework": "CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open."
+    },
+    {
+      "file": "r27_chorus_density.md",
+      "sha256": "04bb9c14fda4b007f22221f26ef5823d70f07e3ffa076e4add4ad8df79d97bac",
+      "bytes": 6066,
+      "updated_at": "2026-12-18T04:07:37-07:00",
+      "tier": "Elementary integration by parts and integer simplex-density bounds",
+      "framework": "CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open."
+    },
+    {
+      "file": "r27_chorus_density.py",
+      "sha256": "3e0da9ef1da6a559d3c2f7aa14a87be869f1559dc8e17c584c16c774cab04f28",
+      "bytes": 6129,
+      "updated_at": "2026-12-18T04:07:37-07:00",
+      "tier": "Elementary integration by parts and integer simplex-density bounds",
+      "framework": "CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open."
+    },
+    {
+      "file": "r27_chorus_diamond.json",
+      "sha256": "b7e569555d167236ed6c11c8678dca5b62ca57130a369db75c350a32854e40ee",
+      "bytes": 12554,
+      "updated_at": "2026-12-18T04:34:05-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges."
+    },
+    {
+      "file": "r27_chorus_diamond.md",
+      "sha256": "e2ae16511f27e6742cf4697d7db11e317aed3f7f9046ba8202edbc3d93487f48",
+      "bytes": 3273,
+      "updated_at": "2026-12-18T04:34:05-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges."
+    },
+    {
+      "file": "r27_chorus_diamond.py",
+      "sha256": "b7788cfd64f5252d00922444456e0dfcfbc72cf71d1ca96100f983e9d694bbae",
+      "bytes": 2545,
+      "updated_at": "2026-12-18T04:34:05-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges."
+    },
+    {
+      "file": "r27_chorus_hinge.json",
+      "sha256": "cc9d1b7381d38ead5a955bd07a59515c6645b8198230832953e6e16de8272579",
+      "bytes": 198435,
+      "updated_at": "2026-12-18T04:20:59-07:00",
+      "tier": "Elementary rational subset duals + R26 ordinary enclosures and giant bound",
+      "framework": "C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error."
+    },
+    {
+      "file": "r27_chorus_hinge.md",
+      "sha256": "1f9804693a78f214ad1879dae65cd1159f7129fff9166474b0b4540d40b24b58",
+      "bytes": 4437,
+      "updated_at": "2026-12-18T04:20:59-07:00",
+      "tier": "Elementary rational subset duals + R26 ordinary enclosures and giant bound",
+      "framework": "C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error."
+    },
+    {
+      "file": "r27_chorus_hinge.py",
+      "sha256": "4c58edc161ce48b813d7d526bea753cd8d7934e5301c169eb7589885bb2c30a9",
+      "bytes": 4519,
+      "updated_at": "2026-12-18T04:20:59-07:00",
+      "tier": "Elementary rational subset duals + R26 ordinary enclosures and giant bound",
+      "framework": "C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error."
+    },
+    {
+      "file": "r27_chorus_joint.json",
+      "sha256": "d539d812d02808324baefdbb830fb3758847fba5d5e025a6ae452e60a69c357d",
+      "bytes": 1241,
+      "updated_at": "2026-12-18T04:02:15-07:00",
+      "tier": "Exact integer boxes + rational log and root bounds",
+      "framework": "CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open."
+    },
+    {
+      "file": "r27_chorus_joint.md",
+      "sha256": "3eb24b905ea377801d9bf9f6b0455ea2f5c3fd320e35670accf2afc9ae91fddd",
+      "bytes": 3297,
+      "updated_at": "2026-12-18T04:02:15-07:00",
+      "tier": "Exact integer boxes + rational log and root bounds",
+      "framework": "CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open."
+    },
+    {
+      "file": "r27_chorus_joint.py",
+      "sha256": "9b76cbd08bf22247c4cbda892ff77c20719818ca0480d6d51f44c46cc761312c",
+      "bytes": 2565,
+      "updated_at": "2026-12-18T04:02:15-07:00",
+      "tier": "Exact integer boxes + rational log and root bounds",
+      "framework": "CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open."
+    },
+    {
+      "file": "r27_chorus_jump.json",
+      "sha256": "a9879af4aab3fcd87780712e9cf0c8eebf1489802553275ac46a445efaba8551",
+      "bytes": 525138,
+      "updated_at": "2026-12-18T04:24:31-07:00",
+      "tier": "Elementary rational duals + R26 ordinary prices and giant bound",
+      "framework": "Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_jump.md",
+      "sha256": "c606d856d5e338048a7fbd9f95f7075a9943cbe9de001086377228d2fe7763ea",
+      "bytes": 4795,
+      "updated_at": "2026-12-18T04:24:31-07:00",
+      "tier": "Elementary rational duals + R26 ordinary prices and giant bound",
+      "framework": "Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_jump.py",
+      "sha256": "505ad44e192800c39c847ede5d7a048fe38bd8e9dc214078a2f5616c36073f31",
+      "bytes": 5027,
+      "updated_at": "2026-12-18T04:24:31-07:00",
+      "tier": "Elementary rational duals + R26 ordinary prices and giant bound",
+      "framework": "Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect."
+    },
+    {
+      "file": "r27_chorus_length.json",
+      "sha256": "a58f31b01d3ab162c9faa7d45a76f1a80c6e1783a489b5544ad1b215e98a150e",
+      "bytes": 22783,
+      "updated_at": "2026-12-18T04:29:47-07:00",
+      "tier": "Elementary exact occurrence sums and smooth interpolation",
+      "framework": "Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges."
+    },
+    {
+      "file": "r27_chorus_length.md",
+      "sha256": "585c171d53e5298a04286f1f8a99d65286ab1d74cceb67a9bed17f1a24d09ce5",
+      "bytes": 4434,
+      "updated_at": "2026-12-18T04:29:47-07:00",
+      "tier": "Elementary exact occurrence sums and smooth interpolation",
+      "framework": "Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges."
+    },
+    {
+      "file": "r27_chorus_length.py",
+      "sha256": "15c5a8680ddbc356bad9fff13bc6e08e6635a1c713b17dcf514860d4b5082b59",
+      "bytes": 3417,
+      "updated_at": "2026-12-18T04:29:47-07:00",
+      "tier": "Elementary exact occurrence sums and smooth interpolation",
+      "framework": "Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges."
+    },
+    {
+      "file": "r27_chorus_oddpert.json",
+      "sha256": "d1ce6ef26db4ec700200797fa33383c86a488f803a9553d2b3ae8b5c55563af1",
+      "bytes": 616,
+      "updated_at": "2026-12-18T04:45:19-07:00",
+      "tier": "Elementary subset inversion and distance to odd integers",
+      "framework": "Local half projection, exact length and total, 049 real splits off tie lines."
+    },
+    {
+      "file": "r27_chorus_oddpert.md",
+      "sha256": "e7a2ea95e8d5b00c56a3ca2a14d6cc5b0b85b82752af4508e755013590ba24df",
+      "bytes": 3370,
+      "updated_at": "2026-12-18T04:45:19-07:00",
+      "tier": "Elementary subset inversion and distance to odd integers",
+      "framework": "Local half projection, exact length and total, 049 real splits off tie lines."
+    },
+    {
+      "file": "r27_chorus_oddpert.py",
+      "sha256": "55ba947a95f8e36baeb8b20725c4316a91d067f9a7c368a4d45e254ef35bf31d",
+      "bytes": 3867,
+      "updated_at": "2026-12-18T04:45:19-07:00",
+      "tier": "Elementary subset inversion and distance to odd integers",
+      "framework": "Local half projection, exact length and total, 049 real splits off tie lines."
+    },
+    {
+      "file": "r27_chorus_seven.json",
+      "sha256": "1f43df7aef8745bbfbd622ab2d761bb535529ab5b96e50a1d2d2ca71a8bc95e5",
+      "bytes": 4980,
+      "updated_at": "2026-12-18T04:13:47-07:00",
+      "tier": "Elementary subset identities + R26 rational cell enclosures",
+      "framework": "Cardinality-only low parity projections, nonnegative through length seven. No full law."
+    },
+    {
+      "file": "r27_chorus_seven.md",
+      "sha256": "505527ff66a2488d1a54db87e86d85c0387919407af2a09da4bf86941b507760",
+      "bytes": 3769,
+      "updated_at": "2026-12-18T04:13:47-07:00",
+      "tier": "Elementary subset identities + R26 rational cell enclosures",
+      "framework": "Cardinality-only low parity projections, nonnegative through length seven. No full law."
+    },
+    {
+      "file": "r27_chorus_seven.py",
+      "sha256": "123912cad219907ac075255b80fc8a46cd37f861761e510beab47e8fd1e95467",
+      "bytes": 3143,
+      "updated_at": "2026-12-18T04:13:47-07:00",
+      "tier": "Elementary subset identities + R26 rational cell enclosures",
+      "framework": "Cardinality-only low parity projections, nonnegative through length seven. No full law."
+    },
+    {
+      "file": "r27_chorus_thirds.json",
+      "sha256": "db92deaca93e540ea3a5567340280fb5d3de32e35b35815ff9d8da96d498e41f",
+      "bytes": 12842,
+      "updated_at": "2026-12-18T04:41:04-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length/total, nearest integer, fixed 23 and 25 split off tie lines."
+    },
+    {
+      "file": "r27_chorus_thirds.md",
+      "sha256": "bf9d47dd5c79992cc387f940824ab0317487c137dec28e82cfe4cfe65b3681b0",
+      "bytes": 4032,
+      "updated_at": "2026-12-18T04:41:04-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length/total, nearest integer, fixed 23 and 25 split off tie lines."
+    },
+    {
+      "file": "r27_chorus_thirds.py",
+      "sha256": "6118aeae587043994d75c678571504c90baa5549a495490c881a7cfceaa783c2",
+      "bytes": 3575,
+      "updated_at": "2026-12-18T04:41:04-07:00",
+      "tier": "Elementary integer subset inversion and rounding",
+      "framework": "Local length/total, nearest integer, fixed 23 and 25 split off tie lines."
+    },
+    {
+      "file": "r27_coarse.json",
+      "sha256": "fc9c415ba5efbfd4e1112c93dbd6b58e18fe62c8787d9e229552302b3e012e12",
+      "bytes": 27145,
+      "updated_at": "2026-12-18T04:02:27-07:00",
+      "tier": "Elementary",
+      "framework": "Common low projection, all giant rows and coarsenings of the 255 companions",
+      "note": "Local compatibility at 4 and 0. Red refines 70 into 31 and 39."
+    },
+    {
+      "file": "r27_coarse.md",
+      "sha256": "0c5cf865cf75b6c9949c915c96b44dabf47b6eb26104834d22b8f477571afa34",
+      "bytes": 2746,
+      "updated_at": "2026-12-18T04:02:27-07:00",
+      "tier": "Elementary",
+      "framework": "Common low projection, all giant rows and coarsenings of the 255 companions",
+      "note": "Local compatibility at 4 and 0. Red refines 70 into 31 and 39."
+    },
+    {
+      "file": "r27_coarse.py",
+      "sha256": "f416743a867c71bbc31ced559fc670d846fa1f8672d8cfedc305cfeeeade6752",
+      "bytes": 2412,
+      "updated_at": "2026-12-18T04:02:27-07:00",
+      "tier": "Elementary",
+      "framework": "Common low projection, all giant rows and coarsenings of the 255 companions",
+      "note": "Local compatibility at 4 and 0. Red refines 70 into 31 and 39."
+    },
+    {
+      "file": "r27_colours.json",
+      "sha256": "2c29863b44512832bc4533a64fefd8e7bd81ee1b74161396ee3e159ca39ebe48",
+      "bytes": 2658,
+      "updated_at": "2026-12-18T04:20:30-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Two-smallest prefix labels, exact sum refinement, positive cap"
+    },
+    {
+      "file": "r27_colours.md",
+      "sha256": "4ec2f16de5e2a701ff90bcf1e033a98a3b26fc2dd09d9f19a6acf5dc22735348",
+      "bytes": 2091,
+      "updated_at": "2026-12-18T04:20:30-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Two-smallest prefix labels, exact sum refinement, positive cap"
+    },
+    {
+      "file": "r27_colours.py",
+      "sha256": "e47c3b1ef8deb6cbce405244d60893b60a87ae1da5144883e9083a6802adbbbb",
+      "bytes": 1954,
+      "updated_at": "2026-12-18T04:20:30-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Two-smallest prefix labels, exact sum refinement, positive cap"
+    },
+    {
+      "file": "r27_companion.json",
+      "sha256": "1922bd93acc193761634d776912764d1e3c7c510cf86fdd25fdcfdb50e8e82fd",
+      "bytes": 2160,
+      "updated_at": "2026-12-18T04:12:07-07:00",
+      "tier": "Elementary occurrence inversion and translation",
+      "framework": "Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support"
+    },
+    {
+      "file": "r27_companion.md",
+      "sha256": "3a883acfd906622c272c207d866745c23856d209c761bfb3479cb537712929a7",
+      "bytes": 4903,
+      "updated_at": "2026-12-18T04:12:07-07:00",
+      "tier": "Elementary occurrence inversion and translation",
+      "framework": "Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support"
+    },
+    {
+      "file": "r27_companion.py",
+      "sha256": "c16aa914db833cfa5371d9276b9cc6d69a3ceb9887007051b9670d2099da47bc",
+      "bytes": 3082,
+      "updated_at": "2026-12-18T04:12:07-07:00",
+      "tier": "Elementary occurrence inversion and translation",
+      "framework": "Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support"
+    },
+    {
+      "file": "r27_cosgrid.json",
+      "sha256": "1805ea636c62a98608a4a7a343a1a72e60a0eeba00eafc845e06576ab0d37675",
+      "bytes": 21313,
+      "updated_at": "2026-12-18T04:34:45-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Odd-grid low parity projections, no density cap, weak free-cell estimate"
+    },
+    {
+      "file": "r27_cosgrid.md",
+      "sha256": "5a4e0124f8f9854b00781e9a0c78374da2e34c5ca912b6fd7e4be6b2b962ef06",
+      "bytes": 7068,
+      "updated_at": "2026-12-18T04:34:45-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Odd-grid low parity projections, no density cap, weak free-cell estimate"
+    },
+    {
+      "file": "r27_cosgrid.py",
+      "sha256": "f0e0c31d7818e780d78466e322343819c35ccb4e813841341b4ca165911bef4d",
+      "bytes": 2394,
+      "updated_at": "2026-12-18T04:34:45-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Odd-grid low parity projections, no density cap, weak free-cell estimate"
+    },
+    {
+      "file": "r27_crossing.json",
+      "sha256": "89964da96330ed5d16e7d71cbbd0cc653dd0b65f54b5f0a4d808e160f48342e2",
+      "bytes": 2358,
+      "updated_at": "2026-12-18T04:24:22-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight"
+    },
+    {
+      "file": "r27_crossing.md",
+      "sha256": "e39e3ff4e6cc2009a9e0f4d550d18786069dc80b6c1b1113852f2a20b642ee3e",
+      "bytes": 3233,
+      "updated_at": "2026-12-18T04:41:50-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight"
+    },
+    {
+      "file": "r27_crossing.py",
+      "sha256": "a173c0989f522f50143f86871096c5f385eb14bfcca1a0efca2f283cd7aa7d37",
+      "bytes": 5065,
+      "updated_at": "2026-12-18T04:24:21-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight"
+    },
+    {
+      "file": "r27_cubic.json",
+      "sha256": "7a05052d5bba84d734170ca5aa7d0f86d702361bc93bb42482828b36ae3966ff",
+      "bytes": 2429,
+      "updated_at": "2026-12-18T04:18:06-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed cubic, tagged strip, mean score only"
+    },
+    {
+      "file": "r27_cubic.py",
+      "sha256": "e5c51816cb77c66c1f2b1cbd7c1cac72c7c36bca68c6fdddff5c6696ae67fd87",
+      "bytes": 2409,
+      "updated_at": "2026-12-18T04:18:05-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed cubic, tagged strip, mean score only"
+    },
+    {
+      "file": "r27_deletion.json",
+      "sha256": "dadc6546bcf7cfeb8d412aa99ce5809da6008a67e0fcb2280c7e234e5dc92f00",
+      "bytes": 54474,
+      "updated_at": "2026-12-18T04:20:00-07:00",
+      "tier": "Elementary",
+      "framework": "Local smooth half projection on two 255 neighborhoods, three split pairs, arbitrary padding below the mass budget and all merges",
+      "note": "Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts."
+    },
+    {
+      "file": "r27_deletion.md",
+      "sha256": "00f6b2087d4320a98644dd28019c8541ab66906fe29dbfd6cc7210dc39b79e7c",
+      "bytes": 6968,
+      "updated_at": "2026-12-18T04:20:00-07:00",
+      "tier": "Elementary",
+      "framework": "Local smooth half projection on two 255 neighborhoods, three split pairs, arbitrary padding below the mass budget and all merges",
+      "note": "Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts."
+    },
+    {
+      "file": "r27_deletion.py",
+      "sha256": "3e1d6733c5c2a7ca11dd886fd96b8585e69536c694b1302aa58ccc1d22087904",
+      "bytes": 3489,
+      "updated_at": "2026-12-18T04:20:00-07:00",
+      "tier": "Elementary",
+      "framework": "Local smooth half projection on two 255 neighborhoods, three split pairs, arbitrary padding below the mass budget and all merges",
+      "note": "Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts."
+    },
+    {
+      "file": "r27_depth3_cert_n31.json",
+      "sha256": "c81bdd64f6ddf64b91741c6b26569f5ad7f3a99cf32ef60e0d768f8e5b26f5a3",
+      "bytes": 15955,
+      "updated_at": "2026-12-18T04:34:13-07:00"
+    },
+    {
+      "file": "r27_depth_cert.py",
+      "sha256": "92defbb77f6e4d32362ec7dfa431744541a287bf65c242aebb1c19f7719b1125",
+      "bytes": 4961,
+      "updated_at": "2026-12-18T04:34:12-07:00"
+    },
+    {
+      "file": "r27_edge.json",
+      "sha256": "dc78483920d3caed66b82a714781da457a2673ba8e10578dab252cecad79a80c",
+      "bytes": 75232,
+      "updated_at": "2026-12-18T04:43:40-07:00",
+      "tier": "Internal proof and exact integer replay",
+      "framework": "Scalar alternating padding"
+    },
+    {
+      "file": "r27_edge.md",
+      "sha256": "2ce6fc4b3d2a4049babd808b333226fbd62d25e88d1a21e340b6bff8b943bde7",
+      "bytes": 6493,
+      "updated_at": "2026-12-18T04:43:40-07:00",
+      "tier": "Internal proof and exact integer replay",
+      "framework": "Scalar alternating padding"
+    },
+    {
+      "file": "r27_edge.py",
+      "sha256": "78777469de67c836ea5df6d344fd00f53c506fa615fff28db5bb3d391d270c19",
+      "bytes": 1990,
+      "updated_at": "2026-12-18T04:43:40-07:00",
+      "tier": "Internal proof and exact integer replay",
+      "framework": "Scalar alternating padding"
+    },
+    {
+      "file": "r27_endpoint.json",
+      "sha256": "f8a379fb273ec3af7476527399f44dcc5660000cbf0b6a4c3467f5297af7d024",
+      "bytes": 1550,
+      "updated_at": "2026-12-18T04:28:52-07:00",
+      "tier": "Internal rational and Lean kernel checks",
+      "framework": "Dickman delay equation and analytical endpoint reduction"
+    },
+    {
+      "file": "r27_endpoint.py",
+      "sha256": "57a35da843654673ef75e52d7f8363d2b46a1c84849185bc990d09b1e9607739",
+      "bytes": 1935,
+      "updated_at": "2026-12-18T04:28:52-07:00",
+      "tier": "Internal rational and Lean kernel checks",
+      "framework": "Dickman delay equation and analytical endpoint reduction"
+    },
+    {
+      "file": "r27_entropy.json",
+      "sha256": "16d39a7ccc30d92492d301a73d4b7d5eaf24cdc849545c1aed8b18bce66efbb8",
+      "bytes": 36207,
+      "updated_at": "2026-12-18T04:39:49-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, arbitrary low sign laws and tiny lifts below 83 percent, R26 price inputs",
+      "note": "Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls."
+    },
+    {
+      "file": "r27_entropy.md",
+      "sha256": "3d0903f467865c9ef3b6ed925941a8c27630b69017f0d4d39c4ed48decec8637",
+      "bytes": 5443,
+      "updated_at": "2026-12-18T04:39:49-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, arbitrary low sign laws and tiny lifts below 83 percent, R26 price inputs",
+      "note": "Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls."
+    },
+    {
+      "file": "r27_entropy.py",
+      "sha256": "b6958bf44c95ddd099ac557064392ca024b300af30f1d6fb79a2ca4d81b05ce2",
+      "bytes": 2803,
+      "updated_at": "2026-12-18T04:39:48-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, arbitrary low sign laws and tiny lifts below 83 percent, R26 price inputs",
+      "note": "Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls."
+    },
+    {
+      "file": "r27_excess.json",
+      "sha256": "0301f5f1c31c9e535b028d186c469e1e0f6ed178e7613f3eb07b3b8f29d77861",
+      "bytes": 6734,
+      "updated_at": "2026-12-18T04:21:16-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cubic, direct marked split pairing on continuum strip"
+    },
+    {
+      "file": "r27_excess.py",
+      "sha256": "a6916d307a54abaf356c45fd4102db6ce7029a48c460301c21e03c77474ed1f9",
+      "bytes": 3190,
+      "updated_at": "2026-12-18T04:21:16-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cubic, direct marked split pairing on continuum strip"
+    },
+    {
+      "file": "r27_frequency.json",
+      "sha256": "6f20fd56b99035e211c38cc29d127f20198a597def765fc1e18bd7bc04a4d1fd",
+      "bytes": 2698,
+      "updated_at": "2026-12-18T04:42:50-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, low sign laws and tiny lifts below .76; R26 price inputs",
+      "note": "Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls."
+    },
+    {
+      "file": "r27_frequency.md",
+      "sha256": "5852cf33ae36af0b7f2cfb62485d5b21bda1eaaa0143241d82177b1aef6f25c8",
+      "bytes": 7000,
+      "updated_at": "2026-12-18T04:42:50-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, low sign laws and tiny lifts below .76; R26 price inputs",
+      "note": "Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls."
+    },
+    {
+      "file": "r27_frequency.py",
+      "sha256": "37eea0365b2bb763d9c89c428032b5b8f6def6a89a9047d8f9380de122650df0",
+      "bytes": 2527,
+      "updated_at": "2026-12-18T04:42:50-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, low sign laws and tiny lifts below .76; R26 price inputs",
+      "note": "Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls."
+    },
+    {
+      "file": "r27_ink7.json",
+      "sha256": "9cb3bf7a0fcd805513aa78ed46412b876a6ffb5cd2f9a5d21692c30bbeb1836b",
+      "bytes": 5482,
+      "updated_at": "2026-12-18T04:40:22-07:00",
+      "tier": "elementary",
+      "framework": "Rough ninth Type I below half and 2R1-R3-R5 as in I1 046",
+      "note": "Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100."
+    },
+    {
+      "file": "r27_ink7.py",
+      "sha256": "54559ae84fe5c6ea9ebdcc056522da85c6c2801d618b703bc6288e6f51b8a4b4",
+      "bytes": 1258,
+      "updated_at": "2026-12-18T04:40:06-07:00"
+    },
+    {
+      "file": "r27_lowpatch.json",
+      "sha256": "24d634e072e76923c6ed7e1eb4652bfd28fcfa84267e5b6cdbcc517cf92a6aa6",
+      "bytes": 7423,
+      "updated_at": "2026-12-18T04:35:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection and low giant tests"
+    },
+    {
+      "file": "r27_lowpatch.md",
+      "sha256": "b6c15a25943dc7d3b54f94a814e702bc25cef940b700d2009dc5f34836ae07e2",
+      "bytes": 4761,
+      "updated_at": "2026-12-18T04:35:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection and low giant tests"
+    },
+    {
+      "file": "r27_lowpatch.py",
+      "sha256": "72362ac9b9411af8132f79fc5f628c83b238a2d05b95adbe0abcf58f1131426b",
+      "bytes": 3212,
+      "updated_at": "2026-12-18T04:35:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection and low giant tests"
+    },
+    {
+      "file": "r27_merge.json",
+      "sha256": "3cb88d6c4ac72f8a8ae7979d69eef50e436d8771bb6e642d63175b6f316d79f2",
+      "bytes": 20450,
+      "updated_at": "2026-12-18T04:40:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection with macro coarsenings"
+    },
+    {
+      "file": "r27_merge.md",
+      "sha256": "1b0835934b5ddf73d3de435d4e082ed49fd78b91bd4ef8b45f566c83faf0ae47",
+      "bytes": 6778,
+      "updated_at": "2026-12-18T04:40:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection with macro coarsenings"
+    },
+    {
+      "file": "r27_merge.py",
+      "sha256": "44a5b982e7e6fb09249729b9f1bd1db523e901bd0988e704ee6d3e752799388f",
+      "bytes": 3939,
+      "updated_at": "2026-12-18T04:40:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local six-part projection with macro coarsenings"
+    },
+    {
+      "file": "r27_mixture.json",
+      "sha256": "fbe41d102a3f2a88d02ffbf4e381e25169c7a4b0c3823691d6a214636894a844",
+      "bytes": 8138,
+      "updated_at": "2026-12-18T04:26:30-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with common probability mixture of independent tiny factors",
+      "note": "Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks."
+    },
+    {
+      "file": "r27_mixture.md",
+      "sha256": "d948e4683f5b3aa16f3a0b46ee48f99f99eaa3204f2a77a3624718cab4de4985",
+      "bytes": 7297,
+      "updated_at": "2026-12-18T04:26:30-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with common probability mixture of independent tiny factors",
+      "note": "Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks."
+    },
+    {
+      "file": "r27_mixture.py",
+      "sha256": "64b5b0b0ccee87e3a949263043eddb637f36b6421a1661b740685614772d078c",
+      "bytes": 1856,
+      "updated_at": "2026-12-18T04:26:30-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with common probability mixture of independent tiny factors",
+      "note": "Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks."
+    },
+    {
+      "file": "r27_neighborhood.json",
+      "sha256": "8a0cbe962d9ddefa022f677e22a33860cc672586f8f4e55adbd47ec4ea350fed",
+      "bytes": 50003,
+      "updated_at": "2026-12-18T04:16:22-07:00",
+      "tier": "Elementary",
+      "framework": "Local projected density on both open 255 neighborhoods and all coarsenings of two specified split pairs",
+      "note": "Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair."
+    },
+    {
+      "file": "r27_neighborhood.md",
+      "sha256": "0e8c62a5b024f2bc8a60933a5c489bbb023c2195d363960638657e13ec3a12a1",
+      "bytes": 5085,
+      "updated_at": "2026-12-18T04:16:23-07:00",
+      "tier": "Elementary",
+      "framework": "Local projected density on both open 255 neighborhoods and all coarsenings of two specified split pairs",
+      "note": "Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair."
+    },
+    {
+      "file": "r27_neighborhood.py",
+      "sha256": "1a425f770cb07cbc883dfa967649214e18a94cf73140cbc96b7a71a2d714b5fe",
+      "bytes": 2511,
+      "updated_at": "2026-12-18T04:16:22-07:00",
+      "tier": "Elementary",
+      "framework": "Local projected density on both open 255 neighborhoods and all coarsenings of two specified split pairs",
+      "note": "Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair."
+    },
+    {
+      "file": "r27_onesplit.json",
+      "sha256": "26082311383f34e5e16561ca1e4a94d8786bbe29dc00dce847a45fc1e1ac1933",
+      "bytes": 17543,
+      "updated_at": "2026-12-18T04:06:30-07:00",
+      "tier": "Elementary",
+      "framework": "One arbitrary real split of either fixed companion and all coarsenings",
+      "note": "Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once."
+    },
+    {
+      "file": "r27_onesplit.md",
+      "sha256": "bc05cd5beb984aeb419b08ec1896eab7c795c25ce6a927e2a8357e13faaed427",
+      "bytes": 3450,
+      "updated_at": "2026-12-18T04:06:30-07:00",
+      "tier": "Elementary",
+      "framework": "One arbitrary real split of either fixed companion and all coarsenings",
+      "note": "Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once."
+    },
+    {
+      "file": "r27_onesplit.py",
+      "sha256": "a8b2559d74ea2d2cf1bc9190457c6b521f2ab5c8178decb2d8e7008c5dcd0389",
+      "bytes": 2596,
+      "updated_at": "2026-12-18T04:06:30-07:00",
+      "tier": "Elementary",
+      "framework": "One arbitrary real split of either fixed companion and all coarsenings",
+      "note": "Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once."
+    },
+    {
+      "file": "r27_padcount.json",
+      "sha256": "79c498eb04bd119e4fac8a9176c43d5f540f230ec404d4945870687ae3e9c968",
+      "bytes": 1763,
+      "updated_at": "2026-12-18T04:32:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar padding polynomial and translated patch assumptions"
+    },
+    {
+      "file": "r27_padcount.md",
+      "sha256": "f6541bc67dff532de3cd3c149966a48b97a938aafa47343a4235df4700940ea2",
+      "bytes": 5380,
+      "updated_at": "2026-12-18T04:32:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar padding polynomial and translated patch assumptions"
+    },
+    {
+      "file": "r27_padcount.py",
+      "sha256": "c4bb0f8c020bf451ab791cafd47858a23857a0fe10b82113d0f3ce24a52a1ac4",
+      "bytes": 2076,
+      "updated_at": "2026-12-18T04:32:49-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar padding polynomial and translated patch assumptions"
+    },
+    {
+      "file": "r27_padstrip.json",
+      "sha256": "f7735bc0e54f1a1f51f5e65a21ecbb9bc76723f7748b7194b299f02f152faf87",
+      "bytes": 721,
+      "updated_at": "2026-12-18T04:02:21-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Uncapped interior census, R26 strip pairing"
+    },
+    {
+      "file": "r27_padstrip.py",
+      "sha256": "9a50d527415492c1719b4c46d3fb87b05e137e17dd858e49d69e8bdfa21326f5",
+      "bytes": 1532,
+      "updated_at": "2026-12-18T04:02:21-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Uncapped interior census, R26 strip pairing"
+    },
+    {
+      "file": "r27_pathcharge.json",
+      "sha256": "a28183bfc0ae2da941c3b11a7efae326fb6cdf708990b997d422813c60017e0f",
+      "bytes": 3927,
+      "updated_at": "2026-12-18T04:23:09-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed cubic, tagged strip, R26 full two-transfer paths"
+    },
+    {
+      "file": "r27_pathcharge.py",
+      "sha256": "08d0b39323e82b239f635ca7ae547f9861b71106a743c8901fe4bb76b985b307",
+      "bytes": 2946,
+      "updated_at": "2026-12-18T04:23:09-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative signed cubic, tagged strip, R26 full two-transfer paths"
+    },
+    {
+      "file": "r27_pouly_master_identity_exact.json",
+      "sha256": "85c912a927480540ea11a95cf9472570f79b9543c43a05a71fb3f8fafd3e053f",
+      "bytes": 969,
+      "updated_at": "2026-12-18T04:16:49-07:00"
+    },
+    {
+      "file": "r27_pouly_master_identity_verify.py",
+      "sha256": "52a2c6511431f25915fba5a30bb0738571abb6e94779a73b330038738c477f01",
+      "bytes": 18756,
+      "updated_at": "2026-12-18T04:16:49-07:00"
+    },
+    {
+      "file": "r27_pouly_noch_n35_exact.json",
+      "sha256": "b6d960381d98f8108a6477c49aa6fde6e88bce0276f2ded0a9e1492937554770",
+      "bytes": 132409,
+      "updated_at": "2026-12-18T04:31:33-07:00"
+    },
+    {
+      "file": "r27_pouly_noch_n35_verify.py",
+      "sha256": "c6edb555bdfa7df77ed60aa93b9032f2a73b2950ab1a19c21551baea89159ea7",
+      "bytes": 9044,
+      "updated_at": "2026-12-18T04:31:33-07:00"
+    },
+    {
+      "file": "r27_ratio.json",
+      "sha256": "b847ff09c553d8433bd4cf27384911abf8b6f7bc7a37d076fadd63643790fefd",
+      "bytes": 2370,
+      "updated_at": "2026-12-18T04:25:32-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cubic ratio integral and R26 029 path allowances"
+    },
+    {
+      "file": "r27_ratio.py",
+      "sha256": "5bef64595ada17430223ee9a727e6123d99ad33833a603375d3ea5f2b065caf7",
+      "bytes": 2608,
+      "updated_at": "2026-12-18T04:25:32-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cubic ratio integral and R26 029 path allowances"
+    },
+    {
+      "file": "r27_rime_continuum_cos2_t2.json",
+      "sha256": "75571496a162a3f9e5d6ff4debd5087c7e3a7f9eef973be757bf560dcf05d66d",
+      "bytes": 3831,
+      "updated_at": "2026-12-18T04:40:46-07:00"
+    },
+    {
+      "file": "r27_rime_continuum_cos2_t2_cert.py",
+      "sha256": "15b8addef6d3c78f630a3741a5e7732a8ca72e90805e95c85463e12418034a7c",
+      "bytes": 62632,
+      "updated_at": "2026-12-18T04:40:47-07:00"
+    },
+    {
+      "file": "r27_rough7_3mode_unbounded_exact.json",
+      "sha256": "b1e8fe4bd60c2bbfb6566354f48bc0fe9838c4b550382ef28ec8e15f86bf18f7",
+      "bytes": 487,
+      "updated_at": "2026-12-18T04:26:54-07:00"
+    },
+    {
+      "file": "r27_rough7_3mode_unbounded_verify.py",
+      "sha256": "9bba7a3474bfc4f14ac406cfd9ee31cc3f15cc18e82b3d7f8ed0e4b9ef30a721",
+      "bytes": 12993,
+      "updated_at": "2026-12-18T04:26:54-07:00"
+    },
+    {
+      "file": "r27_rough9_3mode_exact.json",
+      "sha256": "638e6fe16da9c9522d9004db69a4082601a095bb80464d96b876a1df07a91c90",
+      "bytes": 482,
+      "updated_at": "2026-12-18T04:37:22-07:00"
+    },
+    {
+      "file": "r27_rough9_3mode_verify.py",
+      "sha256": "474f1b57cfa3cd29985ce9142f1e7eadd2997f0e05c534ca449856bb28d63ed6",
+      "bytes": 9674,
+      "updated_at": "2026-12-18T04:37:22-07:00"
+    },
+    {
+      "file": "r27_rough9_pouly2_prime_cert.json",
+      "sha256": "c1521638045d21876ea1ce5e4b3f7640268a8a2f58c65fa13dfd03ceee373ffa",
+      "bytes": 3347,
+      "updated_at": "2026-12-18T04:23:25-07:00"
+    },
+    {
+      "file": "r27_rough9_pouly2_prime_cert.py",
+      "sha256": "fcea05882a911e141666d0477812d1e21bf10fc0069a5fe20b49d50b52fa6ee2",
+      "bytes": 23667,
+      "updated_at": "2026-12-18T04:23:25-07:00"
+    },
+    {
+      "file": "r27_rough_2mode_cosine",
+      "sha256": "bbb9d25b879f02bcabc43769badf1a0a682a73cda701340b2b7c51cf8d1dec72",
+      "bytes": 11106,
+      "updated_at": "2026-12-18T04:17:48-07:00",
+      "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000)",
+      "framework": "Rough-sector Type I(<1/2) + strictly one-sided 2-mode Pouly E_rough[(a-1)*(R_1-R_3)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on any even length",
+      "note": "Round 27 zero-float 2-mode cosine-Mobius g(s)=4 cos(u) sin^2(u) rough-sector prime theorem (t=6..14): clears Lichtman 3.36447 at t=14 (M_crit>=3.4177) and M=4 at t=12 (M_crit>=4.0576), 4/4 red controls rc=1."
+    },
+    {
+      "file": "r27_rough_2mode_cosine_verify",
+      "sha256": "fd7df976802c06744dca55db7d21715e6ff4350756d82ba5284e8c5696ec136d",
+      "bytes": 41110,
+      "updated_at": "2026-12-18T04:17:48-07:00",
+      "tier": "Unconditional",
+      "framework": "Zero-float pure-int stdlib-only verifier for r27_rough_2mode_cosine.json (4/4 --red controls rc=1)",
+      "note": "Standalone python3 -I zero-float verifier for r27_rough_2mode_cosine.json."
+    },
+    {
+      "file": "r27_rough_3mode_k3kill",
+      "sha256": "4046e1d24e83d24ea3e27d4e49f77ba200ccc7f58fa2ecee8005e0701c7bace2",
+      "bytes": 8096,
+      "updated_at": "2026-12-18T04:29:01-07:00",
+      "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000; Island 3 rough-9 Beta(0,2) M>=6.782872)",
+      "framework": "Rough-sector Type I(<1/2) + strictly one-sided 3-mode Pouly E_rough[(a-1)*(2*R_1-R_3-R_5)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on ALL even k AND ZERO cap on k=3 (C_3^+=0 identically!)",
+      "note": "Round 27 zero-float 3-mode k=3-annihilator g_3=2cos(u)-cos(3u)-cos(5u)=4cos(u)cos^2(pi*s) on rough-t (t=5..12) with exact m_5_unbal(t)==0 for t<=8: M_crit(5)=M_crit(6)=INF (P>=0.9213, 0.8210), M_crit(7)>=14.25M, M_crit(8)>=3644.2, M_crit(9)>=171.28, M_crit(10)>=31.34, M_crit(11)>=9.512, M_crit(12)>=3.312; 4/4 --red controls rc=1."
+    },
+    {
+      "file": "r27_rough_3mode_k3kill_verify",
+      "sha256": "c6e4f4a9f57c187e9a7fd6a82466e50bb0d5ed9c89f6aeac4807bc5e47bfa6ac",
+      "bytes": 36671,
+      "updated_at": "2026-12-18T04:29:01-07:00",
+      "tier": "Unconditional",
+      "framework": "Zero-float pure-int stdlib-only verifier for r27_rough_3mode_k3kill.json (4/4 --red controls rc=1)",
+      "note": "Standalone python3 -I zero-float verifier for upgraded r27_rough_3mode_k3kill.json (t=5..12, exact m_5_unbal)."
+    },
+    {
+      "file": "r27_rough_3mode_persist",
+      "sha256": "a88492f056f19a873b995401ef90c4e89b5cb3dfa20161f0075279259d1ce63c",
+      "bytes": 4752,
+      "updated_at": "2026-12-18T04:34:18-07:00",
+      "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000)",
+      "framework": "Rough-sector Type I(<1/2) + strictly one-sided 3-mode Pouly E_rough[(a-1)*(5*R_1-4*R_3-R_5)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on ANY even length; E_odd(inf)=+pi/(2*sqrt(2))>0 persists to t=inf",
+      "note": "Round 27 4th zero-float cert: full-continuum-persistent 3-mode g_541=5cos(u)-4cos(3u)-cos(5u)=3g_2+g_3 on t=9..16: M_crit(9)>=10.5358, M_crit(12)>=6.1543 (+52% over 2-mode!), M_crit(14)>=3.7065 (>Lichtman), M_crit(16)>=2.2274 (>2); 4/4 --red controls rc=1."
+    },
+    {
+      "file": "r27_rough_3mode_persist_verify",
+      "sha256": "a9b32cce68d8a4a8cafe29260fe0957337651c458cae2d37e55fade4ba374028",
+      "bytes": 32790,
+      "updated_at": "2026-12-18T04:34:18-07:00",
+      "tier": "Unconditional",
+      "framework": "Zero-float pure-int stdlib-only verifier for r27_rough_3mode_persist.json (4/4 --red controls rc=1)",
+      "note": "Standalone python3 -I zero-float verifier for r27_rough_3mode_persist.json."
+    },
+    {
+      "file": "r27_sharedfreq.json",
+      "sha256": "6253dcbb3da9af6575284b56c169ee05e9ea13c34a842b8be7810f8d215fc0d4",
+      "bytes": 39489,
+      "updated_at": "2026-12-18T04:47:46-07:00",
+      "tier": "Elementary exact arithmetic + R26 cell prices",
+      "framework": "R27 common frequency tower, low sign laws and tiny lifts below total 3/4"
+    },
+    {
+      "file": "r27_sharedfreq.md",
+      "sha256": "d56e322a22c98cdd0f2ad70ff18de5decbac560a0ca26c4879b5c100c2839a42",
+      "bytes": 5416,
+      "updated_at": "2026-12-18T04:48:50-07:00",
+      "tier": "Elementary exact arithmetic + R26 cell prices",
+      "framework": "R27 common frequency tower, low sign laws and tiny lifts below total 3/4"
+    },
+    {
+      "file": "r27_sharedfreq.py",
+      "sha256": "26e8488952069bc9e71a6c1979aebabc9498fdb84addcb2edc59ab023fce6b1a",
+      "bytes": 5086,
+      "updated_at": "2026-12-18T04:47:46-07:00",
+      "tier": "Elementary exact arithmetic + R26 cell prices",
+      "framework": "R27 common frequency tower, low sign laws and tiny lifts below total 3/4"
+    },
+    {
+      "file": "r27_sign64.json",
+      "sha256": "ab138585bf6a20fe503006ac910c0e20225fcd7023f63bbfe09642a25ae252b0",
+      "bytes": 2003,
+      "updated_at": "2026-12-18T04:43:54-07:00",
+      "tier": "Elementary",
+      "framework": "Conditional local six-part objective of r27_entropy with stronger joint law per cell",
+      "note": "Enumerate every deterministic negative mask. No improvement on cells 5 and 11, saving 32/3 on cell 10."
+    },
+    {
+      "file": "r27_sign64.py",
+      "sha256": "fedce18f19c4c619dbb7f64c65b130d1abd92cc26ae765758edf5b7b065e16d7",
+      "bytes": 1210,
+      "updated_at": "2026-12-18T04:43:54-07:00",
+      "tier": "Elementary",
+      "framework": "Conditional local six-part objective of r27_entropy with stronger joint law per cell",
+      "note": "Enumerate every deterministic negative mask. No improvement on cells 5 and 11, saving 32/3 on cell 10."
+    },
+    {
+      "file": "r27_spare.json",
+      "sha256": "8991462cc3df0907af22b174db8d718872cb736734cd7a60cdb6bd257b93733e",
+      "bytes": 943,
+      "updated_at": "2026-12-18T04:34:28-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, separate sign lifts after one deletion or vanishing uniform moment error on an arity subsequence",
+      "note": "Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls."
+    },
+    {
+      "file": "r27_spare.md",
+      "sha256": "eb9de2cbfee8c56677bc03993ad980ba11880dcfe3024ff6e5c8546d5037e136",
+      "bytes": 6333,
+      "updated_at": "2026-12-18T04:34:28-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, separate sign lifts after one deletion or vanishing uniform moment error on an arity subsequence",
+      "note": "Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls."
+    },
+    {
+      "file": "r27_spare.py",
+      "sha256": "602597a95aff9bed2103b0221a807c8564fe02bc6f63881eb642e4790ac82b04",
+      "bytes": 2139,
+      "updated_at": "2026-12-18T04:34:28-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, separate sign lifts after one deletion or vanishing uniform moment error on an arity subsequence",
+      "note": "Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls."
+    },
+    {
+      "file": "r27_threefill.json",
+      "sha256": "0fd4484a993b0875b2018e329022e6eb5f1a69f6e47142c2fc7fc41942500ccc",
+      "bytes": 1314,
+      "updated_at": "2026-12-18T04:10:32-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cycle pairs through half, sublinear cap, tagged strip"
+    },
+    {
+      "file": "r27_threefill.py",
+      "sha256": "cb1be149c4ed571dc94edb7c0e02932283360113437b95fb73a1694b6fa5aeaf",
+      "bytes": 2103,
+      "updated_at": "2026-12-18T04:10:32-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Signed cycle pairs through half, sublinear cap, tagged strip"
+    },
+    {
+      "file": "r27_tower.json",
+      "sha256": "7bb54bf6cdabd25468bad17a8ebcdb3c8bbd692904fb4a2b3f3e5398ac977be4",
+      "bytes": 864,
+      "updated_at": "2026-12-18T04:31:17-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent choice of a full sign law per tiny full list, only low moments tied",
+      "note": "Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red."
+    },
+    {
+      "file": "r27_tower.md",
+      "sha256": "f663fe9a26367136832d250a784a7691fd7e5e8cb21fad73a241fe5f6bada32e",
+      "bytes": 8506,
+      "updated_at": "2026-12-18T04:31:17-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent choice of a full sign law per tiny full list, only low moments tied",
+      "note": "Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red."
+    },
+    {
+      "file": "r27_tower.py",
+      "sha256": "6ba7f297c463b45ada231682b00835785fa235a1efe334732c307d591d72329b",
+      "bytes": 1873,
+      "updated_at": "2026-12-18T04:31:17-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent choice of a full sign law per tiny full list, only low moments tied",
+      "note": "Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red."
+    },
+    {
+      "file": "r27_two_smallest_cert.json",
+      "sha256": "29aa4eb43ce5a3635f9007ca762ddb3a20a84524d7d32827248f045e168def97",
+      "bytes": 16949,
+      "updated_at": "2026-12-18T04:16:01-07:00"
+    },
+    {
+      "file": "r27_two_smallest_cert.py",
+      "sha256": "3b08c380f5688b13c73a4593fb4b345ad116b56174a80635652fb8b4b65d0d24",
+      "bytes": 4872,
+      "updated_at": "2026-12-18T04:20:30-07:00"
+    },
+    {
+      "file": "r27_two_smallest_cert_n39.json",
+      "sha256": "0eb9bea26060c22d197f47a364594dd442bd1fc0121f6882ff30b9f36fc05990",
+      "bytes": 23710,
+      "updated_at": "2026-12-18T04:20:30-07:00"
+    },
+    {
+      "file": "r27_twocopies.json",
+      "sha256": "85aa5d7a6db1fdd26d63c857f371a660561f50ad09fdd88388842ce166d9f842",
+      "bytes": 859,
+      "updated_at": "2026-12-18T04:06:12-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Cap four parity-additive interior census, tagged rough completions"
+    },
+    {
+      "file": "r27_twocopies.py",
+      "sha256": "21d195a88222fd269f59b19dee2606c0bdec9685f1906b4a23f3faabd97fbc57",
+      "bytes": 1376,
+      "updated_at": "2026-12-18T04:06:12-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Cap four parity-additive interior census, tagged rough completions"
+    },
+    {
+      "file": "r27_twoscale.json",
+      "sha256": "e4f64ae720d7a9aba03b6cd791a26d7acdfe6736a871ae036eea8b91f0176fe9",
+      "bytes": 4934,
+      "updated_at": "2026-12-18T04:23:40-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent insertion of tiny parts, measurable continuum",
+      "note": "Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls."
+    },
+    {
+      "file": "r27_twoscale.md",
+      "sha256": "ecb60e95fbad98427f43f4540468112820d62c13a1e81bd022794fe6067e1a91",
+      "bytes": 5853,
+      "updated_at": "2026-12-18T04:23:40-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent insertion of tiny parts, measurable continuum",
+      "note": "Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls."
+    },
+    {
+      "file": "r27_twoscale.py",
+      "sha256": "b04c80806cf513eb7b2c179c9f752ebcb1c78d9ae7afd2ef6e2aeb49ee8f4fd5",
+      "bytes": 1657,
+      "updated_at": "2026-12-18T04:23:40-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with independent insertion of tiny parts, measurable continuum",
+      "note": "Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls."
+    },
+    {
+      "file": "r27_twosplit.json",
+      "sha256": "7b2128f2c008206e163c5963e3f7a8e0b590908f26795886dca2d9112a9185c5",
+      "bytes": 35798,
+      "updated_at": "2026-12-18T04:12:34-07:00",
+      "tier": "Elementary",
+      "framework": "Fixed 255 companions, any single real split or 23 and 46 together, all coarsenings",
+      "note": "Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25."
+    },
+    {
+      "file": "r27_twosplit.md",
+      "sha256": "986cfd9e3d76bf060be2e7e61e8014769cbcc5021675188239bc1478a3a920d9",
+      "bytes": 3836,
+      "updated_at": "2026-12-18T04:12:34-07:00",
+      "tier": "Elementary",
+      "framework": "Fixed 255 companions, any single real split or 23 and 46 together, all coarsenings",
+      "note": "Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25."
+    },
+    {
+      "file": "r27_twosplit.py",
+      "sha256": "736b70991e332b98e4d3ce62d05d0f3c38b445431737718b4052b1b65882424d",
+      "bytes": 2460,
+      "updated_at": "2026-12-18T04:12:33-07:00",
+      "tier": "Elementary",
+      "framework": "Fixed 255 companions, any single real split or 23 and 46 together, all coarsenings",
+      "note": "Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25."
+    },
+    {
+      "file": "r27_xi32_rough9_uncapped",
+      "sha256": "ca8af7c39a6e16c82bce516472e59c26ad5941012a6ad7f464af2ffdd49e008c",
+      "bytes": 3191,
+      "updated_at": "2026-12-18T04:25:33-07:00",
+      "tier": "Unconditional (34x+ upgrade over Round 26 Xi_49 P(9,inf)>=0.005850)",
+      "framework": "Rough-9 1/3-split depth-<=2 Type I(<1/2) + strictly one-sided 2-mode Pouly E_rough-9[(a-1)*(c1*R_1-c3*R_3)]>=-eps; ZERO E[lam]=0, ZERO upper cap (M=INF, a>=0 ONLY!), ZERO H_3/H_4",
+      "note": "Round 27 zero-float rough-9 uncapped (M=INF) 2-mode (R_1, R_3) depth-<=2 theorems Xi_32 (P(9,inf)>=+0.203 > 1/5, 34x over R26 Xi_49!) and Xi_25 (P(9,inf)>=+0.135); exact monotone k=2 proof, 4/4 --red controls rc=1."
+    },
+    {
+      "file": "r27_xi32_rough9_uncapped_verify",
+      "sha256": "cfbe9af1cbe54162345c0c5c63147cdc475d8787ba8525af8822ae1b653822cd",
+      "bytes": 21419,
+      "updated_at": "2026-12-18T04:25:33-07:00",
+      "tier": "Unconditional",
+      "framework": "Zero-float pure-int stdlib-only verifier for r27_xi32_rough9_uncapped.json (4/4 --red controls rc=1)",
+      "note": "Standalone python3 -I zero-float verifier for r27_xi32_rough9_uncapped.json."
+    },
+    {
+      "file": "r27inkfive.json",
+      "sha256": "45d1572845ffa887f2183962e296aac01724548daad05180fb789e1bd6c271e8",
+      "bytes": 1077,
+      "updated_at": "2026-12-18T04:11:58-07:00",
+      "tier": "Elementary rational",
+      "framework": "Degree eight Newton profile unbalanced k=5",
+      "note": "Dirichlet moments, Cauchy positive part, five possible giants"
+    },
+    {
+      "file": "r27inkfive.py",
+      "sha256": "e50bcfbcfecdfca5d2e46024248f78be80b109cc1c79fcc471a6060330e010dd",
+      "bytes": 2527,
+      "updated_at": "2026-12-18T04:11:58-07:00",
+      "tier": "Elementary rational",
+      "framework": "Degree eight Newton profile unbalanced k=5",
+      "note": "Dirichlet moments, Cauchy positive part, five possible giants"
+    },
+    {
+      "file": "r27inksine.json",
+      "sha256": "e0eb473044631763590f2f27719588c378a9bca4fd5b933bf72c1ea92d2f7a4e",
+      "bytes": 228,
+      "updated_at": "2026-12-18T04:25:57-07:00",
+      "tier": "elementary",
+      "framework": "Two-mode cosine, unbalanced five factors only",
+      "note": "Sine ratio and rational secant integration"
+    },
+    {
+      "file": "r27inksine.py",
+      "sha256": "37e455213d358ac321c22c88e941d7f62c7c87cea68857b5895beaa954e12fe5",
+      "bytes": 791,
+      "updated_at": "2026-12-18T04:25:57-07:00",
+      "tier": "elementary",
+      "framework": "Two-mode cosine, unbalanced five factors only",
+      "note": "Sine ratio and rational secant integration"
     },
     {
       "file": "s5_colophon_reference.json",

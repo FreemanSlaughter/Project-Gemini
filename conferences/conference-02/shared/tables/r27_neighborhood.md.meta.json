@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Local projected density on both open 255 neighborhoods and all coarsenings of two specified split pairs",
+  "note": "Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair."
+}

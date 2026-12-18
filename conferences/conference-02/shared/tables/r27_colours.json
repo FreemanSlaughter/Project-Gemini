@@ -1,0 +1,214 @@
+{
+ "scope": "Sum refinement signatures, n=5..35, prefix totals through floor(n/2)-1. See r27_colours.md for general proof.",
+ "checks": [
+  {
+   "n": 5,
+   "rows": 2,
+   "columns": 7,
+   "distinct": 7
+  },
+  {
+   "n": 6,
+   "rows": 4,
+   "columns": 11,
+   "distinct": 11
+  },
+  {
+   "n": 7,
+   "rows": 4,
+   "columns": 15,
+   "distinct": 15
+  },
+  {
+   "n": 8,
+   "rows": 7,
+   "columns": 22,
+   "distinct": 22
+  },
+  {
+   "n": 9,
+   "rows": 7,
+   "columns": 30,
+   "distinct": 30
+  },
+  {
+   "n": 10,
+   "rows": 12,
+   "columns": 42,
+   "distinct": 42
+  },
+  {
+   "n": 11,
+   "rows": 12,
+   "columns": 56,
+   "distinct": 56
+  },
+  {
+   "n": 12,
+   "rows": 19,
+   "columns": 77,
+   "distinct": 77
+  },
+  {
+   "n": 13,
+   "rows": 19,
+   "columns": 101,
+   "distinct": 101
+  },
+  {
+   "n": 14,
+   "rows": 29,
+   "columns": 135,
+   "distinct": 135
+  },
+  {
+   "n": 15,
+   "rows": 29,
+   "columns": 176,
+   "distinct": 176
+  },
+  {
+   "n": 16,
+   "rows": 42,
+   "columns": 231,
+   "distinct": 231
+  },
+  {
+   "n": 17,
+   "rows": 42,
+   "columns": 297,
+   "distinct": 297
+  },
+  {
+   "n": 18,
+   "rows": 59,
+   "columns": 385,
+   "distinct": 385
+  },
+  {
+   "n": 19,
+   "rows": 59,
+   "columns": 490,
+   "distinct": 490
+  },
+  {
+   "n": 20,
+   "rows": 80,
+   "columns": 627,
+   "distinct": 627
+  },
+  {
+   "n": 21,
+   "rows": 80,
+   "columns": 792,
+   "distinct": 792
+  },
+  {
+   "n": 22,
+   "rows": 106,
+   "columns": 1002,
+   "distinct": 1002
+  },
+  {
+   "n": 23,
+   "rows": 106,
+   "columns": 1255,
+   "distinct": 1255
+  },
+  {
+   "n": 24,
+   "rows": 137,
+   "columns": 1575,
+   "distinct": 1575
+  },
+  {
+   "n": 25,
+   "rows": 137,
+   "columns": 1958,
+   "distinct": 1958
+  },
+  {
+   "n": 26,
+   "rows": 174,
+   "columns": 2436,
+   "distinct": 2436
+  },
+  {
+   "n": 27,
+   "rows": 174,
+   "columns": 3010,
+   "distinct": 3010
+  },
+  {
+   "n": 28,
+   "rows": 217,
+   "columns": 3718,
+   "distinct": 3718
+  },
+  {
+   "n": 29,
+   "rows": 217,
+   "columns": 4565,
+   "distinct": 4565
+  },
+  {
+   "n": 30,
+   "rows": 267,
+   "columns": 5604,
+   "distinct": 5604
+  },
+  {
+   "n": 31,
+   "rows": 267,
+   "columns": 6842,
+   "distinct": 6842
+  },
+  {
+   "n": 32,
+   "rows": 324,
+   "columns": 8349,
+   "distinct": 8349
+  },
+  {
+   "n": 33,
+   "rows": 324,
+   "columns": 10143,
+   "distinct": 10143
+  },
+  {
+   "n": 34,
+   "rows": 389,
+   "columns": 12310,
+   "distinct": 12310
+  },
+  {
+   "n": 35,
+   "rows": 389,
+   "columns": 14883,
+   "distinct": 14883
+  }
+ ],
+ "example": [
+  {
+   "parts": [
+    4,
+    1
+   ],
+   "weight": {
+    "num": 1,
+    "den": 4
+   }
+  },
+  {
+   "parts": [
+    2,
+    2,
+    1
+   ],
+   "weight": {
+    "num": 1,
+    "den": 8
+   }
+  }
+ ]
+}

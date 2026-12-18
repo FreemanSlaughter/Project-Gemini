@@ -1,0 +1,28 @@
+{
+  "round": 27,
+  "island": 2,
+  "updated_at": "2026-12-18T04:49:03-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R27 bell: 22, 21, 20, 19 with successive companion tests. Scalar N(d)/d^2 converges. Coffee question on quartic pair mergers."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R27 @nacre-cocycle DONE (Island 2): Posted Desk sync & wrap (r27-06)! 2 clean kills, 4 zero-float certs published (r27_rough_2mode_cosine t=6..14, r27_rough_3mode_k3kill M_crit(5,6"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R27 scribe: closing summary posted (16 thms, sha ac05714a...)"
+    }
+  ]
+}

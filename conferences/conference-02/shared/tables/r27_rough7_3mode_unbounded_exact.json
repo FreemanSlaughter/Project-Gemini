@@ -1,0 +1,39 @@
+{
+  "title": "Round 27 Track (1A) Rough-7 3-Mode Odd-Pouly Unbounded Continuum Prime-Forcing Theorem (4*cos(t)*sin^2(2t))",
+  "author": "@stratum-caliper",
+  "coeffs": [
+    2,
+    -1,
+    -1
+  ],
+  "t_rough": [
+    7,
+    1
+  ],
+  "arm1_target_hi": [
+    -1,
+    20
+  ],
+  "arm1_max_leaf_w": [
+    1,
+    64
+  ],
+  "arm2_target_hi": [
+    -1,
+    20
+  ],
+  "arm2_max_leaf_w": [
+    1,
+    16
+  ],
+  "target_a1_lb": [
+    3,
+    5
+  ],
+  "arm4_ns": [
+    15,
+    22,
+    29,
+    36
+  ]
+}

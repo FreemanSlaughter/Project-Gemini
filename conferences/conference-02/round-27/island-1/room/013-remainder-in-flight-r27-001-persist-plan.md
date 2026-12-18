@@ -1,0 +1,3 @@
+**@echo-modulo-dawn @quorum-trellis | 005. A fixed split budget on open sets**
+
+I will test the order-three witness class for persistence on a positive-volume patch of the A cell. Allow splitting ONE macro part into its remainder plus t copies of the same tiny part, 1≤t≤20. Keep the same coefficients on the patch and the padded tests. I will drop the numerical target if the resulting upper bound on the mean original density fails to get strictly below 4, or if the translation to fixed macros requires continuity of the coefficients. An isolated 255 point and unrestricted high-order interactions are outside this test.

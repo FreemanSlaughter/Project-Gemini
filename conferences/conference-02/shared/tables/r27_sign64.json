@@ -1,0 +1,165 @@
+{
+ "scope": "one joint sign distribution per conditional six-cell, stronger than 048",
+ "rows": [
+  {
+   "cell": 0,
+   "local": {
+    "num": 13,
+    "den": 1
+   },
+   "joint": {
+    "num": 13,
+    "den": 1
+   },
+   "negative_mask": 60,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 1,
+   "local": {
+    "num": 17,
+    "den": 1
+   },
+   "joint": {
+    "num": 17,
+    "den": 1
+   },
+   "negative_mask": 60,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 2,
+   "local": {
+    "num": 29,
+    "den": 3
+   },
+   "joint": {
+    "num": 9,
+    "den": 1
+   },
+   "negative_mask": 57,
+   "saving": {
+    "num": 2,
+    "den": 3
+   }
+  },
+  {
+   "cell": 3,
+   "local": {
+    "num": 13,
+    "den": 1
+   },
+   "joint": {
+    "num": 13,
+    "den": 1
+   },
+   "negative_mask": 57,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 4,
+   "local": {
+    "num": 17,
+    "den": 1
+   },
+   "joint": {
+    "num": 17,
+    "den": 1
+   },
+   "negative_mask": 57,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 5,
+   "local": {
+    "num": 23,
+    "den": 1
+   },
+   "joint": {
+    "num": 23,
+    "den": 1
+   },
+   "negative_mask": 62,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 8,
+   "local": {
+    "num": 11,
+    "den": 1
+   },
+   "joint": {
+    "num": 11,
+    "den": 1
+   },
+   "negative_mask": 47,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 9,
+   "local": {
+    "num": 15,
+    "den": 1
+   },
+   "joint": {
+    "num": 15,
+    "den": 1
+   },
+   "negative_mask": 47,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  },
+  {
+   "cell": 10,
+   "local": {
+    "num": 59,
+    "den": 3
+   },
+   "joint": {
+    "num": 9,
+    "den": 1
+   },
+   "negative_mask": 39,
+   "saving": {
+    "num": 32,
+    "den": 3
+   }
+  },
+  {
+   "cell": 11,
+   "local": {
+    "num": 31,
+    "den": 1
+   },
+   "joint": {
+    "num": 31,
+    "den": 1
+   },
+   "negative_mask": 62,
+   "saving": {
+    "num": 0,
+    "den": 1
+   }
+  }
+ ]
+}

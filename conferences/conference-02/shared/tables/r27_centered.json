@@ -1,0 +1,83 @@
+{
+  "scope": "Unscaled degree-eight half projection on even simplexes. Positive integer partitions through 18.",
+  "six": 227,
+  "eight": 136,
+  "rows": [
+    {
+      "k": 6,
+      "minimum": {
+        "num": 0,
+        "den": 1
+      },
+      "second": {
+        "num": 2,
+        "den": 7
+      },
+      "signed": {
+        "num": 7,
+        "den": 720
+      },
+      "positive": {
+        "num": 7,
+        "den": 720
+      }
+    },
+    {
+      "k": 8,
+      "minimum": {
+        "num": 0,
+        "den": 1
+      },
+      "second": {
+        "num": 2,
+        "den": 9
+      },
+      "signed": {
+        "num": -1,
+        "den": 10080
+      },
+      "positive": {
+        "num": 0,
+        "den": 1
+      }
+    },
+    {
+      "k": 6,
+      "minimum": {
+        "num": 1,
+        "den": 9
+      },
+      "second": {
+        "num": 34,
+        "den": 189
+      },
+      "signed": {
+        "num": 209,
+        "den": 4723920
+      },
+      "positive": {
+        "num": 209,
+        "den": 4723920
+      }
+    },
+    {
+      "k": 8,
+      "minimum": {
+        "num": 1,
+        "den": 9
+      },
+      "second": {
+        "num": 92,
+        "den": 729
+      },
+      "signed": {
+        "num": -1,
+        "den": 48212327520
+      },
+      "positive": {
+        "num": 0,
+        "den": 1
+      }
+    }
+  ]
+}

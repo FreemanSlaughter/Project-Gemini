@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Conditional local six-part objective of r27_entropy with stronger joint law per cell",
+  "note": "Enumerate every deterministic negative mask. No improvement on cells 5 and 11, saving 32/3 on cell 10."
+}

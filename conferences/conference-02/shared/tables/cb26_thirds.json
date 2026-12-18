@@ -1,0 +1,128 @@
+{
+  "model": "R26 labelled free six-part shapes, no bound on integrated remainder asserted",
+  "weight": {
+    "num": 1,
+    "den": 3
+  },
+  "A": {
+    "low_quartets": 0,
+    "absolute_nonempty": {
+      "num": 58,
+      "den": 1
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "low_quartets": 1,
+      "absolute_nonempty": {
+        "num": 124,
+        "den": 3
+      }
+    },
+    {
+      "index": 1,
+      "low_quartets": 0,
+      "absolute_nonempty": {
+        "num": 58,
+        "den": 1
+      }
+    },
+    {
+      "index": 2,
+      "low_quartets": 2,
+      "absolute_nonempty": {
+        "num": 98,
+        "den": 3
+      }
+    },
+    {
+      "index": 3,
+      "low_quartets": 1,
+      "absolute_nonempty": {
+        "num": 124,
+        "den": 3
+      }
+    },
+    {
+      "index": 4,
+      "low_quartets": 0,
+      "absolute_nonempty": {
+        "num": 58,
+        "den": 1
+      }
+    },
+    {
+      "index": 5,
+      "low_quartets": 0,
+      "absolute_nonempty": {
+        "num": 170,
+        "den": 3
+      }
+    },
+    {
+      "index": 8,
+      "low_quartets": 2,
+      "absolute_nonempty": {
+        "num": 34,
+        "den": 1
+      }
+    },
+    {
+      "index": 9,
+      "low_quartets": 1,
+      "absolute_nonempty": {
+        "num": 128,
+        "den": 3
+      }
+    },
+    {
+      "index": 10,
+      "low_quartets": 0,
+      "absolute_nonempty": {
+        "num": 178,
+        "den": 3
+      }
+    },
+    {
+      "index": 11,
+      "low_quartets": 0,
+      "absolute_nonempty": {
+        "num": 56,
+        "den": 1
+      }
+    }
+  ],
+  "limiting_family": {
+    "y": [
+      {
+        "num": 7,
+        "den": 2
+      },
+      {
+        "num": -1,
+        "den": 1
+      }
+    ],
+    "small": [
+      {
+        "num": 1,
+        "den": 1
+      },
+      {
+        "num": 4,
+        "den": 1
+      }
+    ],
+    "split_infimum": [
+      {
+        "num": 1,
+        "den": 1
+      },
+      {
+        "num": 2,
+        "den": 1
+      }
+    ]
+  }
+}

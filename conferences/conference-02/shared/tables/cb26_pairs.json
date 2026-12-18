@@ -1,0 +1,185 @@
+{
+ "scope": "Continuum pair error coefficient, five rank-three cells, free scalar intercept fitted in W-mean. Uses r26_defect stored W squared bounds.",
+ "bins": {
+  "rows": [
+   {
+    "cell": 1,
+    "slope": {
+     "num": -149,
+     "den": 15
+    },
+    "original": {
+     "num": 11491,
+     "den": 1875
+    },
+    "fused": {
+     "num": 1666,
+     "den": 1125
+    }
+   },
+   {
+    "cell": 4,
+    "slope": {
+     "num": -15,
+     "den": 1
+    },
+    "original": {
+     "num": 7,
+     "den": 1
+    },
+    "fused": {
+     "num": 2,
+     "den": 1
+    }
+   },
+   {
+    "cell": 5,
+    "slope": {
+     "num": -15,
+     "den": 1
+    },
+    "original": {
+     "num": 8247,
+     "den": 625
+    },
+    "fused": {
+     "num": 3186,
+     "den": 625
+    }
+   },
+   {
+    "cell": 10,
+    "slope": {
+     "num": -75,
+     "den": 8
+    },
+    "original": {
+     "num": 645,
+     "den": 128
+    },
+    "fused": {
+     "num": 15,
+     "den": 32
+    }
+   },
+   {
+    "cell": 11,
+    "slope": {
+     "num": -25,
+     "den": 3
+    },
+    "original": {
+     "num": 5,
+     "den": 1
+    },
+    "fused": {
+     "num": 10,
+     "den": 9
+    }
+   }
+  ],
+  "original": {
+   "num": 11682942846271,
+   "den": 24000000000000000
+  },
+  "fused": {
+   "num": 896160690587,
+   "den": 10000000000000000
+  },
+  "cost": {
+   "num": 44613563591,
+   "den": 1000000000000
+  }
+ },
+ "routes": {
+  "rows": [
+   {
+    "cell": 1,
+    "slope": {
+     "num": -149,
+     "den": 15
+    },
+    "original": {
+     "num": 11491,
+     "den": 1875
+    },
+    "fused": {
+     "num": 1666,
+     "den": 1125
+    }
+   },
+   {
+    "cell": 4,
+    "slope": {
+     "num": -15,
+     "den": 1
+    },
+    "original": {
+     "num": 7,
+     "den": 1
+    },
+    "fused": {
+     "num": 2,
+     "den": 1
+    }
+   },
+   {
+    "cell": 5,
+    "slope": {
+     "num": -15,
+     "den": 1
+    },
+    "original": {
+     "num": 8247,
+     "den": 625
+    },
+    "fused": {
+     "num": 3186,
+     "den": 625
+    }
+   },
+   {
+    "cell": 10,
+    "slope": {
+     "num": -375,
+     "den": 16
+    },
+    "original": {
+     "num": 6765,
+     "den": 512
+    },
+    "fused": {
+     "num": 375,
+     "den": 128
+    }
+   },
+   {
+    "cell": 11,
+    "slope": {
+     "num": -25,
+     "den": 3
+    },
+    "original": {
+     "num": 5,
+     "den": 1
+    },
+    "fused": {
+     "num": 10,
+     "den": 9
+    }
+   }
+  ],
+  "original": {
+   "num": 84077028491959,
+   "den": 96000000000000000
+  },
+  "fused": {
+   "num": 8269531646723,
+   "den": 40000000000000000
+  },
+  "cost": {
+   "num": 12779971947,
+   "den": 200000000000
+  }
+ }
+}

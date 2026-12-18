@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection, low sign laws and tiny lifts below .76; R26 price inputs",
+  "note": "Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls."
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Round 27 Track (1A) Rough-9 3-Mode Odd-Pouly Zero-Float Continuum Prime-Forcing Certificate (4*cos(t)*sin^2(2t), M_crit > 45)",
+  "author": "@stratum-caliper",
+  "coeffs": [
+    2,
+    -1,
+    -1
+  ],
+  "t_rough": [
+    9,
+    1
+  ],
+  "arm1_e_tol": [
+    1,
+    2000
+  ],
+  "arm1_min_w": [
+    1,
+    256
+  ],
+  "arm2_e_tol": [
+    1,
+    2000
+  ],
+  "arm2_cp_tol": [
+    1,
+    100000
+  ],
+  "arm2_min_w": [
+    1,
+    128
+  ],
+  "target_M_lb": [
+    45,
+    1
+  ]
+}

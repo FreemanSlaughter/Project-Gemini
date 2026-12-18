@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `194` clean sorry-free Lean 4 modules (`4851` theorems/lemmas, `837` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `212` clean sorry-free Lean 4 modules (`5007` theorems/lemmas, `895` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -108,6 +108,42 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb25_sixdials.py` | 1192 | Rational scalar bounds | Six signed counts on fixed cap-two background |
 | `cb25_three_dials.json` | 645 | Exact rationals | CB25 005 rough ninth comparison model, degree nine for three signed moments |
 | `cb25_three_dials.py` | 1986 | Exact rationals | CB25 005 rough ninth comparison model, degree nine for three signed moments |
+| `cb26_active.json` | 1297 | Elementary | Triple cancellation with incoming density below .733. Red keeps inactive merges. |
+| `cb26_active.md` | 2553 | Elementary | Triple cancellation with incoming density below .733. Red keeps inactive merges. |
+| `cb26_active.py` | 1417 | Elementary | Triple cancellation with incoming density below .733. Red keeps inactive merges. |
+| `cb26_bins.json` | 3888 | Elementary | W-weighted five-part remainder coefficient .00898. Red reverts cell 10. |
+| `cb26_bins.md` | 2719 | Elementary | W-weighted five-part remainder coefficient .00898. Red reverts cell 10. |
+| `cb26_bins.py` | 2646 | Elementary | W-weighted five-part remainder coefficient .00898. Red reverts cell 10. |
+| `cb26_both.json` | 1821 | Exact rational Cauchy regrouping | cb26_ybins, d=2,4 disjoint support rule of cb26_separate |
+| `cb26_both.py` | 1991 | Exact rational Cauchy regrouping | cb26_ybins, d=2,4 disjoint support rule of cb26_separate |
+| `cb26_box.json` | 707 | Exact rational upper rectangles | CB26 030 and 035, five all-pairs-low cells, fitted giant pair coefficient only |
+| `cb26_box.py` | 1722 | Exact rational upper rectangles | CB26 030 and 035, five all-pairs-low cells, fitted giant pair coefficient only |
+| `cb26_leftover.json` | 347 | Exact rational rectangles | CB26 034 continuum five solved cells only, D/E and split allowance from cb26_visible |
+| `cb26_leftover.py` | 1704 | Exact rational rectangles | CB26 034 continuum five solved cells only, D/E and split allowance from cb26_visible |
+| `cb26_merges.json` | 8934 | Exact finite subset inversion | Giant parity projection on the two 255 shapes, with a separate balanced remainder. No arithmetic transfer. |
+| `cb26_merges.py` | 3100 | Exact finite subset inversion | Giant parity projection on the two 255 shapes, with a separate balanced remainder. No arithmetic transfer. |
+| `cb26_pairs.json` | 2537 | Rational Cauchy bounds using r26_defect cell prices | Five all-pairs-low cells, projected giant errors, 026 versus 016 |
+| `cb26_pairs.py` | 2172 | Rational Cauchy bounds using r26_defect cell prices | Five all-pairs-low cells, projected giant errors, 026 versus 016 |
+| `cb26_ratio.json` | 15474 | Elementary Cauchy + exact rational envelopes | Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect |
+| `cb26_ratio.md` | 3095 | Elementary Cauchy + exact rational envelopes | Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect |
+| `cb26_ratio.py` | 3844 | Elementary Cauchy + exact rational envelopes | Five solved six-cells, R26 continuum, weights cb26_routes, W squared from r26_defect |
+| `cb26_routes.json` | 14081 | Exact rational polytope vertices and logarithm bounds | Labelled merges, six-part negative cells of r26_fit, continuum reciprocal measure, ordinary input weight |
+| `cb26_routes.py` | 3623 | Exact rational polytope vertices and logarithm bounds | Labelled merges, six-part negative cells of r26_fit, continuum reciprocal measure, ordinary input weight |
+| `cb26_separate.json` | 5184 | Exact rational bin comparison | Continuum five-part remainder, cb26_bins routes only |
+| `cb26_separate.py` | 2701 | Exact rational bin comparison | Continuum five-part remainder, cb26_bins routes only |
+| `cb26_thirds.json` | 1962 | Elementary exact combinatorics | R26 labelled free six-cells, giant projection and unweighted continuum reverse merges |
+| `cb26_thirds.py` | 3309 | Elementary exact combinatorics | R26 labelled free six-cells, giant projection and unweighted continuum reverse merges |
+| `cb26_triangles.json` | 222 | Elementary | Remove two triangles. Red forgets both. |
+| `cb26_triangles.py` | 846 | Elementary | Remove two triangles. Red forgets both. |
+| `cb26_visible.json` | 543 | Exact rational geometry and exponential series | CB26 030 fitted pair bound, same five cells and weights |
+| `cb26_visible.py` | 1346 | Exact rational geometry and exponential series | CB26 030 fitted pair bound, same five cells and weights |
+| `cb26_ybins.json` | 10617 | Elementary | Visible merged size gives .008382. Red forgets size before root. |
+| `cb26_ybins.md` | 1601 | Elementary | Visible merged size gives .008382. Red forgets size before root. |
+| `cb26_ybins.py` | 2944 | Elementary | Visible merged size gives .008382. Red forgets size before root. |
+| `cb26schur.json` | 3793 | elementary | Schur weighting for the five-part remainder |
+| `cb26schur.py` | 1240 | elementary | Schur weighting for the five-part remainder |
+| `cb26third.json` | 1263 | elementary | Weight 1/3 on all pairs cancels triples |
+| `cb26third.py` | 840 | elementary | Weight 1/3 on all pairs cancels triples |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -778,6 +814,159 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r26menu.py` | 2448 | Exact rational with enclosed sines | Five length signs lower bound full bilinear discrepancy |
 | `r26radau.json` | 211 | Elementary rational arithmetic | Gauss-Radau two moments for unbalanced positive charge |
 | `r26radau.py` | 1211 | Elementary rational arithmetic | Gauss-Radau two moments for unbalanced positive charge |
+| `r27_antichain.json` | 1730 | Internal exact rational | Nonnegative signed antichain on interior cycle census. No density cap. |
+| `r27_antichain.py` | 1613 | Internal exact rational | Nonnegative signed antichain on interior cycle census. No density cap. |
+| `r27_beta.json` | 1385 | Elementary | Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing co... |
+| `r27_beta.md` | 8384 | Elementary | Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing co... |
+| `r27_beta.py` | 1933 | Elementary | Beta transfer for omitted mass c. Singleton deficit at most 4c^2 through .01 and .09 at .10. Two failing co... |
+| `r27_beta02_assembly.json` | 998 | Elementary exact arithmetic | R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds |
+| `r27_beta02_assembly.md` | 866 | Elementary exact arithmetic | R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds |
+| `r27_beta02_assembly.py` | 1527 | Elementary exact arithmetic | R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds |
+| `r27_cardinal.json` | 2596 | Elementary exact arithmetic | Scalar polynomial under alternating one-sided integer tests |
+| `r27_cardinal.md` | 3731 | Elementary exact arithmetic | Scalar polynomial under alternating one-sided integer tests |
+| `r27_cardinal.py` | 1990 | Elementary exact arithmetic | Scalar polynomial under alternating one-sided integer tests |
+| `r27_centered.json` | 1310 | Elementary exact arithmetic | Degree-eight truncated alternating projection, even simplexes |
+| `r27_centered.md` | 1356 | Elementary exact arithmetic | Degree-eight truncated alternating projection, even simplexes |
+| `r27_centered.py` | 1943 | Elementary exact arithmetic | Degree-eight truncated alternating projection, even simplexes |
+| `r27_chorus_affine.json` | 109107 | Elementary finite duality + R26 rational cell bounds | Necessary alternative for C126. Affine giant profiles, one-sided balanced defect. |
+| `r27_chorus_affine.md` | 4022 | Elementary finite duality + R26 rational cell bounds | Necessary alternative for C126. Affine giant profiles, one-sided balanced defect. |
+| `r27_chorus_affine.py` | 3615 | Elementary finite duality + R26 rational cell bounds | Necessary alternative for C126. Affine giant profiles, one-sided balanced defect. |
+| `r27_chorus_density.json` | 638 | Elementary integration by parts and integer simplex-density bounds | CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open. |
+| `r27_chorus_density.md` | 6066 | Elementary integration by parts and integer simplex-density bounds | CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open. |
+| `r27_chorus_density.py` | 6129 | Elementary integration by parts and integer simplex-density bounds | CB26 030 continuum fitted pair coefficient on five six-factor cells. Norm and residuals open. |
+| `r27_chorus_diamond.json` | 12554 | Elementary integer subset inversion and rounding | Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges. |
+| `r27_chorus_diamond.md` | 3273 | Elementary integer subset inversion and rounding | Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges. |
+| `r27_chorus_diamond.py` | 2545 | Elementary integer subset inversion and rounding | Local length and total on fixed companions, simultaneous 23 and 25 splits, all merges. |
+| `r27_chorus_hinge.json` | 198435 | Elementary rational subset duals + R26 ordinary enclosures and giant bound | C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error. |
+| `r27_chorus_hinge.md` | 4437 | Elementary rational subset duals + R26 ordinary enclosures and giant bound | C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error. |
+| `r27_chorus_hinge.py` | 4519 | Elementary rational subset duals + R26 ordinary enclosures and giant bound | C126 prime-free half-census. One continuous bend at 1/3, one-sided balanced mean error. |
+| `r27_chorus_joint.json` | 1241 | Exact integer boxes + rational log and root bounds | CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open. |
+| `r27_chorus_joint.md` | 3297 | Exact integer boxes + rational log and root bounds | CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open. |
+| `r27_chorus_joint.py` | 2565 | Exact integer boxes + rational log and root bounds | CB26 030 five-cell fitted pair contribution in ordinary giant measure. Norm open. |
+| `r27_chorus_jump.json` | 525138 | Elementary rational duals + R26 ordinary prices and giant bound | Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect. |
+| `r27_chorus_jump.md` | 4795 | Elementary rational duals + R26 ordinary prices and giant bound | Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect. |
+| `r27_chorus_jump.py` | 5027 | Elementary rational duals + R26 ordinary prices and giant bound | Prime-free half-census. Independent jumps and slopes at 1/3, one-sided balanced defect. |
+| `r27_chorus_length.json` | 22783 | Elementary exact occurrence sums and smooth interpolation | Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges. |
+| `r27_chorus_length.md` | 4434 | Elementary exact occurrence sums and smooth interpolation | Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges. |
+| `r27_chorus_length.py` | 3417 | Elementary exact occurrence sums and smooth interpolation | Local C126 companions. F depends only on length and total. One arbitrary binary split and all merges. |
+| `r27_chorus_oddpert.json` | 616 | Elementary subset inversion and distance to odd integers | Local half projection, exact length and total, 049 real splits off tie lines. |
+| `r27_chorus_oddpert.md` | 3370 | Elementary subset inversion and distance to odd integers | Local half projection, exact length and total, 049 real splits off tie lines. |
+| `r27_chorus_oddpert.py` | 3867 | Elementary subset inversion and distance to odd integers | Local half projection, exact length and total, 049 real splits off tie lines. |
+| `r27_chorus_seven.json` | 4980 | Elementary subset identities + R26 rational cell enclosures | Cardinality-only low parity projections, nonnegative through length seven. No full law. |
+| `r27_chorus_seven.md` | 3769 | Elementary subset identities + R26 rational cell enclosures | Cardinality-only low parity projections, nonnegative through length seven. No full law. |
+| `r27_chorus_seven.py` | 3143 | Elementary subset identities + R26 rational cell enclosures | Cardinality-only low parity projections, nonnegative through length seven. No full law. |
+| `r27_chorus_thirds.json` | 12842 | Elementary integer subset inversion and rounding | Local length/total, nearest integer, fixed 23 and 25 split off tie lines. |
+| `r27_chorus_thirds.md` | 4032 | Elementary integer subset inversion and rounding | Local length/total, nearest integer, fixed 23 and 25 split off tie lines. |
+| `r27_chorus_thirds.py` | 3575 | Elementary integer subset inversion and rounding | Local length/total, nearest integer, fixed 23 and 25 split off tie lines. |
+| `r27_coarse.json` | 27145 | Elementary | Local compatibility at 4 and 0. Red refines 70 into 31 and 39. |
+| `r27_coarse.md` | 2746 | Elementary | Local compatibility at 4 and 0. Red refines 70 into 31 and 39. |
+| `r27_coarse.py` | 2412 | Elementary | Local compatibility at 4 and 0. Red refines 70 into 31 and 39. |
+| `r27_colours.json` | 2658 | Elementary exact arithmetic | Two-smallest prefix labels, exact sum refinement, positive cap |
+| `r27_colours.md` | 2091 | Elementary exact arithmetic | Two-smallest prefix labels, exact sum refinement, positive cap |
+| `r27_colours.py` | 1954 | Elementary exact arithmetic | Two-smallest prefix labels, exact sum refinement, positive cap |
+| `r27_companion.json` | 2160 | Elementary occurrence inversion and translation | Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support |
+| `r27_companion.md` | 4903 | Elementary occurrence inversion and translation | Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support |
+| `r27_companion.py` | 3082 | Elementary occurrence inversion and translation | Local six-part projection on all-pairs-low patch, bounded giant data, restricted multiple-tiny support |
+| `r27_cosgrid.json` | 21313 | Elementary exact arithmetic | Odd-grid low parity projections, no density cap, weak free-cell estimate |
+| `r27_cosgrid.md` | 7068 | Elementary exact arithmetic | Odd-grid low parity projections, no density cap, weak free-cell estimate |
+| `r27_cosgrid.py` | 2394 | Elementary exact arithmetic | Odd-grid low parity projections, no density cap, weak free-cell estimate |
+| `r27_crossing.json` | 2358 | Elementary exact arithmetic | Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight |
+| `r27_crossing.md` | 3233 | Elementary exact arithmetic | Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight |
+| `r27_crossing.py` | 5065 | Elementary exact arithmetic | Five-part giant sector, positive charge, unscaled Beta(0,2) and degree eight |
+| `r27_cubic.json` | 2429 | Internal exact rational | Nonnegative signed cubic, tagged strip, mean score only |
+| `r27_cubic.py` | 2409 | Internal exact rational | Nonnegative signed cubic, tagged strip, mean score only |
+| `r27_deletion.json` | 54474 | Elementary | Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts. |
+| `r27_deletion.md` | 6968 | Elementary | Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts. |
+| `r27_deletion.py` | 3489 | Elementary | Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts. |
+| `r27_depth3_cert_n31.json` | 15955 |  |  |
+| `r27_depth_cert.py` | 4961 |  |  |
+| `r27_edge.json` | 75232 | Internal proof and exact integer replay | Scalar alternating padding |
+| `r27_edge.md` | 6493 | Internal proof and exact integer replay | Scalar alternating padding |
+| `r27_edge.py` | 1990 | Internal proof and exact integer replay | Scalar alternating padding |
+| `r27_endpoint.json` | 1550 | Internal rational and Lean kernel checks | Dickman delay equation and analytical endpoint reduction |
+| `r27_endpoint.py` | 1935 | Internal rational and Lean kernel checks | Dickman delay equation and analytical endpoint reduction |
+| `r27_entropy.json` | 36207 | Elementary | Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls. |
+| `r27_entropy.md` | 5443 | Elementary | Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls. |
+| `r27_entropy.py` | 2803 | Elementary | Binomial loss envelope and ten conditional sign duals with primal witnesses. Three failing controls. |
+| `r27_excess.json` | 6734 | Internal exact rational | Signed cubic, direct marked split pairing on continuum strip |
+| `r27_excess.py` | 3190 | Internal exact rational | Signed cubic, direct marked split pairing on continuum strip |
+| `r27_frequency.json` | 2698 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
+| `r27_frequency.md` | 7000 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
+| `r27_frequency.py` | 2527 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
+| `r27_ink7.json` | 5482 | elementary | Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100. |
+| `r27_ink7.py` | 1258 |  |  |
+| `r27_lowpatch.json` | 7423 | Internal exact rational | Local six-part projection and low giant tests |
+| `r27_lowpatch.md` | 4761 | Internal exact rational | Local six-part projection and low giant tests |
+| `r27_lowpatch.py` | 3212 | Internal exact rational | Local six-part projection and low giant tests |
+| `r27_merge.json` | 20450 | Internal exact rational | Local six-part projection with macro coarsenings |
+| `r27_merge.md` | 6778 | Internal exact rational | Local six-part projection with macro coarsenings |
+| `r27_merge.py` | 3939 | Internal exact rational | Local six-part projection with macro coarsenings |
+| `r27_mixture.json` | 8138 | Elementary | Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks. |
+| `r27_mixture.md` | 7297 | Elementary | Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks. |
+| `r27_mixture.py` | 1856 | Elementary | Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks. |
+| `r27_neighborhood.json` | 50003 | Elementary | Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair. |
+| `r27_neighborhood.md` | 5085 | Elementary | Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair. |
+| `r27_neighborhood.py` | 2511 | Elementary | Rounding with bias 2/5. Real split 23 and 25 or 23 and 46, plus every single split. Red changes pair. |
+| `r27_onesplit.json` | 17543 | Elementary | Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once. |
+| `r27_onesplit.md` | 3450 | Elementary | Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once. |
+| `r27_onesplit.py` | 2596 | Elementary | Opposite rounding lifts 28938 integer cases. Red splits 23 and 46 at once. |
+| `r27_padcount.json` | 1763 | Internal exact rational | Scalar padding polynomial and translated patch assumptions |
+| `r27_padcount.md` | 5380 | Internal exact rational | Scalar padding polynomial and translated patch assumptions |
+| `r27_padcount.py` | 2076 | Internal exact rational | Scalar padding polynomial and translated patch assumptions |
+| `r27_padstrip.json` | 721 | Internal exact rational | Uncapped interior census, R26 strip pairing |
+| `r27_padstrip.py` | 1532 | Internal exact rational | Uncapped interior census, R26 strip pairing |
+| `r27_pathcharge.json` | 3927 | Internal exact rational | Nonnegative signed cubic, tagged strip, R26 full two-transfer paths |
+| `r27_pathcharge.py` | 2946 | Internal exact rational | Nonnegative signed cubic, tagged strip, R26 full two-transfer paths |
+| `r27_pouly_master_identity_exact.json` | 969 |  |  |
+| `r27_pouly_master_identity_verify.py` | 18756 |  |  |
+| `r27_pouly_noch_n35_exact.json` | 132409 |  |  |
+| `r27_pouly_noch_n35_verify.py` | 9044 |  |  |
+| `r27_ratio.json` | 2370 | Internal exact rational | Signed cubic ratio integral and R26 029 path allowances |
+| `r27_ratio.py` | 2608 | Internal exact rational | Signed cubic ratio integral and R26 029 path allowances |
+| `r27_rime_continuum_cos2_t2.json` | 3831 |  |  |
+| `r27_rime_continuum_cos2_t2_cert.py` | 62632 |  |  |
+| `r27_rough7_3mode_unbounded_exact.json` | 487 |  |  |
+| `r27_rough7_3mode_unbounded_verify.py` | 12993 |  |  |
+| `r27_rough9_3mode_exact.json` | 482 |  |  |
+| `r27_rough9_3mode_verify.py` | 9674 |  |  |
+| `r27_rough9_pouly2_prime_cert.json` | 3347 |  |  |
+| `r27_rough9_pouly2_prime_cert.py` | 23667 |  |  |
+| `r27_rough_2mode_cosine` | 11106 | Unconditional (Lichtman 2025 benchmark M=336447/100000) | Round 27 zero-float 2-mode cosine-Mobius g(s)=4 cos(u) sin^2(u) rough-sector prime theorem (t=6..14): clear... |
+| `r27_rough_2mode_cosine_verify` | 41110 | Unconditional | Standalone python3 -I zero-float verifier for r27_rough_2mode_cosine.json. |
+| `r27_rough_3mode_k3kill` | 8096 | Unconditional (Lichtman 2025 benchmark M=336447/100000, Island 3 rough-9 Beta... | Round 27 zero-float 3-mode k=3-annihilator g_3=2cos(u)-cos(3u)-cos(5u)=4cos(u)cos^2(pi*s) on rough-t (t=5..... |
+| `r27_rough_3mode_k3kill_verify` | 36671 | Unconditional | Standalone python3 -I zero-float verifier for upgraded r27_rough_3mode_k3kill.json (t=5..12, exact m_5_unbal). |
+| `r27_rough_3mode_persist` | 4752 | Unconditional (Lichtman 2025 benchmark M=336447/100000) | Round 27 4th zero-float cert: full-continuum-persistent 3-mode g_541=5cos(u)-4cos(3u)-cos(5u)=3g_2+g_3 on t... |
+| `r27_rough_3mode_persist_verify` | 32790 | Unconditional | Standalone python3 -I zero-float verifier for r27_rough_3mode_persist.json. |
+| `r27_sharedfreq.json` | 39489 | Elementary exact arithmetic + R26 cell prices | R27 common frequency tower, low sign laws and tiny lifts below total 3/4 |
+| `r27_sharedfreq.md` | 5416 | Elementary exact arithmetic + R26 cell prices | R27 common frequency tower, low sign laws and tiny lifts below total 3/4 |
+| `r27_sharedfreq.py` | 5086 | Elementary exact arithmetic + R26 cell prices | R27 common frequency tower, low sign laws and tiny lifts below total 3/4 |
+| `r27_sign64.json` | 2003 | Elementary | Enumerate every deterministic negative mask. No improvement on cells 5 and 11, saving 32/3 on cell 10. |
+| `r27_sign64.py` | 1210 | Elementary | Enumerate every deterministic negative mask. No improvement on cells 5 and 11, saving 32/3 on cell 10. |
+| `r27_spare.json` | 943 | Elementary | Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls. |
+| `r27_spare.md` | 6333 | Elementary | Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls. |
+| `r27_spare.py` | 2139 | Elementary | Deleted-unit identity and proper sign lifts. 4097 finite cost 275 and three red controls. |
+| `r27_threefill.json` | 1314 | Internal exact rational | Signed cycle pairs through half, sublinear cap, tagged strip |
+| `r27_threefill.py` | 2103 | Internal exact rational | Signed cycle pairs through half, sublinear cap, tagged strip |
+| `r27_tower.json` | 864 | Elementary | Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red. |
+| `r27_tower.md` | 8506 | Elementary | Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red. |
+| `r27_tower.py` | 1873 | Elementary | Odd divisibility tower, iterated negative frequencies, finite 4097 gate and five-part low-only red. |
+| `r27_two_smallest_cert.json` | 16949 |  |  |
+| `r27_two_smallest_cert.py` | 4872 |  |  |
+| `r27_two_smallest_cert_n39.json` | 23710 |  |  |
+| `r27_twocopies.json` | 859 | Internal exact rational | Cap four parity-additive interior census, tagged rough completions |
+| `r27_twocopies.py` | 1376 | Internal exact rational | Cap four parity-additive interior census, tagged rough completions |
+| `r27_twoscale.json` | 4934 | Elementary | Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls. |
+| `r27_twoscale.md` | 5853 | Elementary | Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls. |
+| `r27_twoscale.py` | 1657 | Elementary | Two size classes force essential upper limit one. Exact 2049 witness and 97 interval checks, two controls. |
+| `r27_twosplit.json` | 35798 | Elementary | Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25. |
+| `r27_twosplit.md` | 3836 | Elementary | Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25. |
+| `r27_twosplit.py` | 2460 | Elementary | Nearest rounding cover, 1125467 local rows. Red replaces the second split by 25. |
+| `r27_xi32_rough9_uncapped` | 3191 | Unconditional (34x+ upgrade over Round 26 Xi_49 P(9,inf)>=0.005850) | Round 27 zero-float rough-9 uncapped (M=INF) 2-mode (R_1, R_3) depth-<=2 theorems Xi_32 (P(9,inf)>=+0.203 >... |
+| `r27_xi32_rough9_uncapped_verify` | 21419 | Unconditional | Standalone python3 -I zero-float verifier for r27_xi32_rough9_uncapped.json. |
+| `r27inkfive.json` | 1077 | Elementary rational | Dirichlet moments, Cauchy positive part, five possible giants |
+| `r27inkfive.py` | 2527 | Elementary rational | Dirichlet moments, Cauchy positive part, five possible giants |
+| `r27inksine.json` | 228 | elementary | Sine ratio and rational secant integration |
+| `r27inksine.py` | 791 | elementary | Sine ratio and rational secant integration |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

@@ -1,0 +1,5 @@
+{
+  "tier": "Unconditional",
+  "framework": "Zero-float pure-int stdlib-only verifier for r27_rough_2mode_cosine.json (4/4 --red controls rc=1)",
+  "note": "Standalone python3 -I zero-float verifier for r27_rough_2mode_cosine.json."
+}

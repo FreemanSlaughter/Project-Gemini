@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection with common probability mixture of independent tiny factors",
+  "note": "Odd shapes align signs. 4097 test with aligned vs disjoint states, 21090 vertex checks."
+}

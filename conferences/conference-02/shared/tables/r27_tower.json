@@ -1,0 +1,55 @@
+{
+  "minimum_based_upper": {
+    "num": 41,
+    "den": 595183074053709490585172902731648865320442333296066601
+  },
+  "total": 4097,
+  "unit_count": 2109,
+  "other_units": 497,
+  "other_count": 4,
+  "cutoffs": [
+    2048,
+    1551,
+    1054,
+    557,
+    60
+  ],
+  "vertex_minima": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "threshold": 120,
+  "gain": 9223372036854775808,
+  "coarse_probability_upper": {
+    "num": 41,
+    "den": 4611686018427387904
+  },
+  "minimum_on_event": 1190366148107418981170345805463297730640884666592133121,
+  "low_red": {
+    "negative_moments": [
+      {
+        "num": 1,
+        "den": 1
+      },
+      {
+        "num": 1,
+        "den": 2
+      },
+      {
+        "num": 0,
+        "den": 1
+      }
+    ],
+    "signed_value": {
+      "num": -4,
+      "den": 1
+    },
+    "density": {
+      "num": 5,
+      "den": 1
+    }
+  }
+}

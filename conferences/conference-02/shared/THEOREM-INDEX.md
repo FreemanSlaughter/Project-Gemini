@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `194` clean sorry-free modules (`4851` theorems/lemmas, `837` defs, `57159` lines, `0` sorry).
+Generated from `212` clean sorry-free modules (`5007` theorems/lemmas, `895` defs, `59496` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `104` modules, `2238` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `122` modules, `2394` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -5871,6 +5871,8 @@ Generated from `194` clean sorry-free modules (`4851` theorems/lemmas, `837` def
 - L251: `theorem two_node_second_moment` -- A two-node law with nodes `a < b` and mean `m` has second moment `m (a + b) - a b`.
 - L259: `theorem radau_upper_nodes` -- The upper-majorant node pair `(8/21, 1)` matches both moments of `T`, and its mass on the upper node lies in `[0,1]`.
 - L266: `theorem radau_lower_nodes` -- The lower-minorant node pair `(1/4, 10/21)` matches both moments of `T`, and its mass on the upper node lies in `[0,1]`.
+## `ConferenceNotes.Conf2Round26.Island3Trunc` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/Island3Trunc.lean`)
+- L15: `theorem trunc_half` -- Complement pairing: for even `k` and parts summing to one, `2 * (gT sum) = gP sum`.
 ## `ConferenceNotes.Conf2Round26.JointBall` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/JointBall.lean`)
 - L14: `theorem giant_moment` -- Use with either ordinary weights or weights multiplied by padding length. The signed value x is at most one because the giant density is nonnegative.
 - L27: `theorem large_shift` -- Markov's inequality on the large translation part.
@@ -5892,3 +5894,233 @@ Generated from `194` clean sorry-free modules (`4851` theorems/lemmas, `837` def
 - L45: `theorem central_gates` -- The base case and two binomial bounds. The control weakens 1/33 to 1/32.
 - L53: `theorem padding_gates` -- The endpoint cap, longer-direction estimate and sampling exponent.
 - L61: `theorem free_margin` -- The exact remaining gap at the free-density cap 5.91.
+## `ConferenceNotes.Conf2Round27.Cardinal` (5 theorems/lemmas, 8 defs, `lean-notes/ConferenceNotes/Conf2Round27/Cardinal.lean`)
+- L13: `def prodN` -- Integer product over indices below n.
+- L16: `def fact` -- Factorial used for the Taylor denominator.
+- L19: `def base` -- Common denominator of the truncated functions.
+- L22: `def tay` -- Taylor numerator for cosine (j=0) or sinc (j=1), at signed squared argument.
+- L27: `def gate` -- Compare the polynomial at x with its signed allowance, clearing denominators.
+- L37: `def node` -- Integer nodes for the upper estimate at L = 23/4.
+- L40: `def term` -- Rounded absolute interpolation term at an odd index.
+- L48: `def headSum` -- Sum of rounded absolute weights over odd indices.
+- L54: `theorem near` -- All 26 limiting endpoint tests with slack for the Taylor tail.
+- L59: `theorem products` -- All 128 products for the upper estimate, rounded in trillionths.
+- L62: `theorem upper` -- The refined tail suffices where the previous uniform estimate fails.
+- L70: `theorem margins` -- Local Taylor error and far-field norm margin.
+- L76: `theorem pi_bounds` -- Sufficient precision for the lower cardinal and upper gap constants.
+## `ConferenceNotes.Conf2Round27.CenteredMoments` (18 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round27/CenteredMoments.lean`)
+- L14: `def E` -- Even polynomial through degree eight.
+- L17: `noncomputable def D` -- Centered difference with full step h.
+- L20: `noncomputable def G` -- The degree-eight profile in coordinates centered at one half.
+- L24: `theorem pair` -- A pair of steps preserves evenness and removes the leading degree.
+- L35: `theorem six` -- Six differences leave a quadratic with a variance correction.
+- L46: `theorem q6` -- The half-projection at six parts.
+- L53: `theorem q8` -- The negative half-projection at eight parts.
+- L61: `theorem six_lower` -- The six-part factor is positive throughout the simplex.
+- L64: `theorem price` -- Price the normalized six-part moment given the uniform second moment.
+- L75: `noncomputable def alt` -- Alternating sum over labelled subsets in centered coordinates.
+- L79: `theorem alt_empty` -- The empty set needs no difference.
+- L84: `theorem alt_insert` -- Each extra index contributes exactly one centered difference.
+- L101: `noncomputable def truncG` -- The actual truncated profile, including the zero at one half.
+- L104: `theorem half` -- Complement pairing applies to the degree-eight profile.
+- L128: `theorem trunc6` -- The truncated alternating sum on 6 parts of total one.
+- L143: `theorem trunc8` -- The truncated alternating sum on 8 parts of total one.
+- L160: `theorem price_ninth` -- Price the k = 6 and k = 8 signed terms with a ninth cutoff.
+- L167: `theorem giant8` -- When x is a giant part, the other four steps see the full polynomial.
+- L177: `theorem giant6` -- The same difference for the degree-six Beta profile.
+- L185: `theorem slope8` -- Polynomial slope bound with t and u the second and fourth power sums.
+- L198: `theorem endpoint8` -- Degree-eight endpoint sign and bound for the proposed displacement.
+- L205: `theorem slope6` -- The degree-six slope bound.
+- L209: `theorem area_gate` -- The error triangle from a residual R and slope floor m at weight one quarter.
+## `ConferenceNotes.Conf2Round27.Colours` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round27/Colours.lean`)
+- L13: `theorem scaling` -- Multiplying the scaled objective and transformed bound removes scaling.
+- L17: `theorem ratio` -- The ratio of a singleton row to the empty row removes column scaling.
+- L22: `theorem shape` -- At most two large parts remain, and the smaller of two must equal h.
+- L43: `theorem decode` -- Equal small parts and an equal two-part flag force equal large parts.
+## `ConferenceNotes.Conf2Round27.Companion` (6 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round27/Companion.lean`)
+- L13: `def eval` -- Evaluation in increasing order of degree.
+- L16: `theorem twelve_identity` -- Interpolate from the three full rows and the leading term of the empty completion.
+- L24: `theorem twelve_bound` -- Twelve-copy bound with translation tolerance on the three full rows.
+- L33: `theorem pair_quadratic` -- Each of the six macro marks occurs exactly once among the three pairs. The second difference therefore retains two extra empty contributions.
+- L38: `theorem eleven_identity` -- Couple the full polynomial, the sum over three pairs and the empty polynomial.
+- L48: `theorem eleven_bound` -- A positive residual is charged directly. This also permits a test of failure of the polynomial representation through its measured residual.
+- L57: `theorem strict_gaps` -- Strict gaps for both tests and the exact mass needed to reach four.
+## `ConferenceNotes.Conf2Round27.CosGrid` (8 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round27/CosGrid.lean`)
+- L13: `def runProd` -- Product over the natural numbers strictly below n.
+- L16: `def node` -- Nearest parity-compatible node at scale b/50 with ties up.
+- L19: `def gap` -- Unit for a repeated node and ordinary distance otherwise.
+- L22: `def upper` -- Ceiling in trillionths after division by the finite quadratic-grid correction.
+- L29: `def heads` -- Sum over m odd indices.
+- L35: `theorem red_sum` -- Exact baseline at L = 2.
+- L38: `theorem sharp_sum` -- Exact absolute sum over odd indices, rounded up term by term at L = 51/25.
+- L41: `theorem wider_sum` -- Alternate scale at L = 103/50.
+- L44: `theorem green` -- Upper gate including the infinite-product correction and the index tail.
+- L51: `theorem wide` -- Upper gate at the wider scale.
+- L58: `theorem red` -- Even a lower bound for the initial terms at L = 2 exceeds the budget.
+- L64: `theorem fit` -- The largest Chebyshev node will fit in the padding budget.
+- L68: `theorem rate` -- Reflection recovers a binary rate strictly above 1.18.
+## `ConferenceNotes.Conf2Round27.CrossingPrice` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round27/CrossingPrice.lean`)
+- L12: `theorem inside` -- The crossing bound improves the right endpoint of Radau within its enclosure.
+- L19: `theorem assemble` -- Keep C3, C6 and all three tail terms fixed and replace C5.
+- L25: `theorem bracket` -- The reciprocal resolves seven decimal places in the model.
+## `ConferenceNotes.Conf2Round27.DickmanEndpoint` (3 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Conf2Round27/DickmanEndpoint.lean`)
+- L13: `def scale` -- Common scale for all Taylor coefficients.
+- L16: `def divide` -- Round a positive quotient outwards according to the selected endpoint.
+- L21: `def advance` -- Return the coefficients for the next unit interval, constant first. The integral identity determines the constant after all positive orders.
+- L31: `def value` -- Evaluate at $5/6$, adding the evaluation tail after the last Horner step.
+- L38: `def endpoints` -- The list starts at $2-1/6$ and ends at $10-1/6$.
+- L46: `def limits` -- Bounds in billionths from r27_cubic.json, in increasing shift order.
+- L50: `def tests` -- Each strict upper bound is checked by cross multiplication against the lower end of the common denominator.
+- L56: `theorem endpoint_vectors` -- All scaled interval endpoints agree with the emitted degree-25 certificate.
+- L66: `theorem seven_endpoints` -- The degree-25 integer bounds pass all seven comparisons.
+- L70: `theorem control_endpoint` -- At degree 24 the last test alone fails.
+## `ConferenceNotes.Conf2Round27.Edge` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round27/Edge.lean`)
+- L15: `theorem preserve_sign` -- Multiplying a signed sample by a real number between zero and one preserves its bound.
+- L20: `theorem strict_lift` -- If the squared multiplier at the imaginary point exceeds one, the optimum rises.
+- L25: `theorem spacing` -- The elementary spacing estimate after taking square roots at a same-parity sample.
+- L37: `theorem exchange` -- A violated row strictly improves the bound when all other new nodes are retained.
+- L42: `theorem crossing` -- A strict signed cost below two suffices for a density below three.
+## `ConferenceNotes.Conf2Round27.HalationHalfTrunc` (3 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round27/HalationHalfTrunc.lean`)
+- L17: `noncomputable def halfTrunc` -- `h` on `s < 1/2`, `h(1/2)/2` at `s = 1/2`, zero beyond.
+- L20: `theorem halfTrunc_pair`
+- L31: `theorem halfTrunc_even` -- Even `k`: the half-weight truncated alternating sum is half the symmetric-profile sum.
+- L40: `theorem plain_trunc_pair_fails` -- The plain truncation fails when `h (1/2) = 1`: with `k = 2` and parts `(1/2, 1/2)`, `gT s + gT (1 - s)` at `s = 1/2` is `2`, not `h (1/2) = 1`.
+## `ConferenceNotes.Conf2Round27.HalationTruncInst` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round27/HalationTruncInst.lean`)
+- L20: `theorem trunc_even`
+- L27: `theorem poly_odd_zero`
+- L50: `theorem gB2_odd_zero` -- The Beta(0,2) polynomial is symmetric, so its odd-`k` subset sums vanish.
+- L55: `theorem trunc_k6` -- The `k = 6` instance, the case left open in Round 26.
+## `ConferenceNotes.Conf2Round27.Island1` (32 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round27/Island1.lean`)
+- L13: `theorem complementary_triple_gates` -- Chorus's complementary-triple step (R27 room note 001): `x+y<7`, `x+z<7`, `G = 15-y-z` give `2x < G-1`, and the trillionths gate for the fitted norm.
+- L21: `def companionScore` -- Echo's companion score (R27 room note 002), unclipped: `P = 1 + m25 (q - 2)` and the density `1 + sgn * P` for `sgn = +/-1`.
+- L25: `theorem companion_score_tests` -- Even and odd scores at `m25 = 1` are `q` and `2 - q`, at `m25 = 0` they are `2` and `0`, the four tests give `4, 0, 2, -1`. The multiplicity enumeration is e...
+- L36: `theorem onesplit_gates` -- Echo's one-split gates (R27 room note 005): convex combination stays in `[0,4]`, and the rounding window at half of 255.
+- L54: `theorem density_squared_gate` -- Chorus's squared gate (R27 room note 007).
+- L64: `theorem signed_linear_sum_zero` -- Signed linear term sum over the powerset: for `|s| >= 2` the full sum of `(-1)^|S| (1/2 - sum_S x)` vanishes.
+- L91: `theorem odd_length_linear_mobius_zero` -- Stratum's `odd_length_linear_mobius_zero` (R27 room note 009), for an odd index set of size at least three and total weight one: twice the signed linear sum...
+- L156: `theorem twosplit_rounding_gates` -- Echo's two-split rounding gates (R27 room note 010).
+- L179: `theorem seven_scalar_gate` -- Chorus's seven-parts scalar gate (R27 room note 012).
+- L205: `theorem neighborhood_gates` -- Echo's neighborhood gates (R27 room note 019).
+- L214: `theorem affine_aggregate_gate` -- Chorus's aggregate affine gate (R27 room note 020).
+- L222: `theorem hinge_gate` -- Chorus's hinge gate in trillionths (R27 room note 025).
+- L228: `theorem deletion_gates` -- Echo's deletion gates (R27 room note 023).
+- L254: `theorem twoscale_gates` -- Echo's two-scale scalar gates (R27 room note 027).
+- L263: `theorem jump_aggregate_gate` -- Chorus's jump aggregate gate (R27 room note 028).
+- L269: `theorem mixture_gates` -- Echo's mixture gates (R27 room note 030).
+- L282: `theorem length_gates` -- Chorus's length gates (R27 room note 032): linear extrapolation and the count identity.
+- L289: `theorem tower_gates` -- Echo's tower gates (R27 room note 034). The terminal inequality needs `0 <= N`, without it `N = -12, delta = 1, n = -4, q = -1, d = -3/8` is a counterexample.
+- L307: `theorem four_cos_sin_sq_2t_identity` -- Stratum's rough-7 trigonometric identity: `2 cos t - cos 3t - cos 5t = 4 cos t sin2 2t`, and the same quantity equals `16 cos3 t sin2 t`.
+- L324: `theorem rough7_center_triple_neg` -- Exact strict negativity of the rough-7 centre triple: `5 sqrt2 < 3 sqrt6` since `50 < 54`.
+- L337: `theorem rough7_unbounded_prime_gate` -- The rough-7 unbounded prime gate: `g0 a1 + I = g0 + E` with `I <= 0` forces `a1 >= (g0 + E) / g0`.
+- L342: `theorem double_split_rounding_gates` -- Rounding gates for the double split: `|u|+|v|<1/2` gives `|u+v|<1/2` and `|u-v|<1/2`.
+- L349: `theorem half_interval_doubling_gates` -- For `1/4 < t < 1/2`: `2t > 1/2` and `|2t - 1| < 1/2`.
+- L356: `theorem deletion_scalar_gates` -- Scalar gates for the one-deletion note: `2/x - 1 <= 1/x2` on `(0,1]`, and `n/(n-2q) <= 2` for `0 <= q <= n/4`, `n > 0`.
+- L366: `theorem beta_square_gate` -- Note 041 completing-the-square gate and its integer comparison.
+- L374: `theorem rough9_delta7_measure_gate` -- Note 046 rough-9 measure gate: `(1/5040)*((2/9)^6/720)*7*9^6 = 1/8100`.
+- L379: `theorem rough9_cap_prime_gate` -- Note 046 rough-9 cap prime gate: `g0 a1 + I = g0 + E`, `I <= M Cp < g0 + E` force `0 < a1`.
+- L387: `theorem entropy_aggregate_gate` -- Note 048 aggregate gate: the weighted sum is `10348864742/3`, and the scale `.212` stays below `737206463` while `.214` exceeds it.
+- L395: `theorem five_row_gate` -- Note 049 five-row gate: the four nonnegativity rows force `p = q = r` and `c + 3q = 0`.
+- L404: `theorem cos2_t2_continuum_rational_gate` -- Note 052 target 1: exact rational assembly and the Lichtman margin.
+- L416: `theorem cos2_slope_bound_algebraic` -- Note 052 target 2: for `u >= 0`, `u2 <= 1/2`, the slope is nonnegative and its square is at most `32/81`, via `32 - 81 t (2 - 3t)2 = (9t - 2)2 (8 - 9t)`.
+- L428: `theorem no_straddling_two_part_step` -- Note 052 target 3, first engine: two parts below `1/4` over a nonnegative base stay below `1/2`.
+- L434: `theorem no_straddling_gap_step` -- Note 052 target 3, second engine: `S_j > b`, `u_j < 1/6`, `sumW < 1/2` and `b >= 1/3` give `sumW - (S_j - u_j) < b`.
+## `ConferenceNotes.Conf2Round27.Island2` (16 theorems/lemmas, 15 defs, `lean-notes/ConferenceNotes/Conf2Round27/Island2.lean`)
+- L11: `theorem padstrip_gates` -- Room 001 (`r27_padstrip.json`): with `L = 316513672 / 10^11`, `U = 316530149 / 10^11`, `err = 10^-12` and `D = 10567500 / 27511589` (R26 029 `long`), the sho...
+- L28: `theorem twocopies_gates` -- Room 003 (`r27_twocopies.json`): the constant bounds of the two-copy proof at `n >= 125`. The surrogate `6 + 12 * 125/122 = 1116/61 < 19`, the exceptional-si...
+- L41: `theorem xi49_k2A` -- Round 26 verifier `r26_xi_pouly_nolam_verify.py`, `Xi_49` at `k = 2A` (`x` in `(1/9, 1/3]`): `|Phi_even| = 4 sin(pi/36) sin(2 pi/9)` at `x = 1/9` satisfies `...
+- L73: `theorem xi49_k2B` -- `Xi_49` at `k = 2B` (`x` in `(1/3, 1/2)`): `|Phi_even| >= 4 sin(pi/12) sin(pi/6) = 2 sin(pi/12) > 0.5`, so `40 <= 81 |Phi_even|` holds with room (`81 * 0.517...
+- L100: `theorem threefill_gates` -- Room 006 (`r27_threefill.json`): the scalar gates for signed pair interactions. The stencil `1, -3, 3, -1` annihilates `1, i, i^2`, has absolute sum minus on...
+- L125: `theorem antichain_gates` -- Room 009 (`r27_antichain.json`): the rational end inequalities for signed antichains and pure triples. With `s = 19/6`, the exponential lower sums `e0 = 4331...
+- L155: `theorem cubic_gates` -- Room 011 (`r27_cubic.json`): the scalar upper bound on the mean score of signed nested cubics. The Dickman mesh inequalities behind `R` are taken as stored....
+- L187: `def exR` -- The cubic-file lists `R` (Dickman mesh limits) and `logs`, taken as stored.
+- L188: `def exLogs`
+- L191: `def exAlpha` -- The five rows `(alpha, beta)` of the prefix charges.
+- L192: `def exBeta`
+- L195: `def exCalc` -- Center and tails for the thresholds `ks`, at thresholds `t = 2, ..., 6`, the center starts at `base`.
+- L208: `theorem excess_stencils` -- The ten interpolation stencils: for nodes `(0, a, e, k)` the coefficients `prod_(j != i) (1 - j)/(i - j) - [i = 0]` equal the stored ones, reproduce `m != 0`...
+- L223: `theorem excess_chain` -- The prefix scalar chain: `log = 4.09`, the eighteen-term exponential sum exceeds `119/2`, `15 * 2 + 63/2 < 125/2`, `30 * 2 < 125/2`, `near < far`, `base`, `c...
+- L255: `def pcAlpha` -- Prefix rows for the path charge: the first `alpha` uses the smaller `K1, K2` in the first bin, `beta` is that of `r27_excess`, `v = 16 K1 R_j`.
+- L256: `def pcV`
+- L259: `def pcCost` -- Split center, transfer center, split charges, transfer charges, moments for thresholds `ks` at `t = 2, ..., 6`.
+- L275: `theorem pathcharge_gates` -- The path charge: with thresholds `ks = 5, 6, 9, 9, 7` the stored `alpha`, `v`, `moments`, `split`, `move` lists, the centers `split_center`, `transfer_center...
+- L311: `def rtTerm` -- `term t = 2 z (1 + z^2/3)` with `z = (t - 1)/(t + 1)`, the two-term lower bound for `log t`.
+- L314: `def rtHalve` -- Halve `t` until it drops below `2`, counting the halvings (fuel `fuel`).
+- L319: `def rtLogMilli` -- The floor in thousandths of `j term(2) + term(t')` for `t = 2^j t'`.
+- L324: `def rtSaving` -- The saving at one endpoint `W`: bounds `log W * log(W/(k-1)) - 1.65 + (k-1)/W` weighted by the incremental gains over `W + 1`.
+- L337: `theorem ratio_gates` -- The incremental gains `2 - 1.72, 1.72 - 1.57, ...` come from the stencil bounds `up/100` of `r27_excess` for `k = 7, 8, 9, 12, 15, 20, 24, 30, 40`, the cost...
+- L370: `theorem k3kill_sin` -- Room 022 (`r27_rough_3mode_k3kill`), unbalanced `k = 3`: for `y` in `[0, 1/2]`, `sin(5 pi y / 4) - sin(3 pi y / 4) = 2 cos(pi y) sin(pi y / 4) >= 0`.
+- L385: `theorem k3kill_cos` -- Room 022, unbalanced `k = 3`: for `x` in `[1/2, 1]`, `cos(3 pi x / 4) + cos(5 pi x / 4) = 2 cos(pi x) cos(pi x / 4) <= 0`.
+- L401: `def xi32` -- Room 025, `Xi_32 = 32 - 18 nA - 7 nB + 4 pAA - 7 pAB` and `Xi_25 = 25 - 14 nA - 6 nB + 3 pAA - 6 pAB` without the Pouly terms.
+- L402: `def xi25`
+- L405: `def bigCases` -- The `(big, a, b)` cases for `k = 5..8`, with `a = k - big - b`, `pAA = a (a - 1) / 2` and `pAB = 0`.
+- L412: `theorem xi32_xi25_cases` -- The integer case tables of room 025: for `k = 3` (maxima `0` and `0`), `k = 4` (`-10` and `-8`), and `k = 5, 6, 7, 8` (`Xi_32` maxima `-16, -16, -10, 0`, `Xi...
+- L426: `theorem k3_assembled` -- Room 025, assembled unbalanced `k = 3`: for `x1` in `[1/2, 1]` and `x2, x3` in `[0, 1/2]`, `4 (cos(3 pi x1/4) sin(3 pi x2/4) sin(3 pi x3/4) + cos(5 pi x1/4)...
+- L455: `theorem k8_triple` -- Room 025, `k = 8`: for `x` in `[0, 1/2]`, `sin(3 pi x / 4) = sin(pi x / 4) (3 - 4 sin^2(pi x / 4)) >= 2 sin(pi x / 4)`.
+## `ConferenceNotes.Conf2Round27.Island3` (29 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round27/Island3.lean`)
+- L14: `noncomputable def gD8` -- The degree-8 Newton-cone dual in untruncated polynomial form.
+- L20: `theorem gD8_second_deriv` -- Semiprime sign: `g''(s) = 8 s^2 (1-s)^2 (6 + 7 s (1-s))`, written with `T = 1/2 - s`, and it is nonnegative on `[0,1]`.
+- L30: `theorem gD8_k4_exact` -- Four-part identity: on `a + b + c + d = 1`, with `e2, e3` the elementary symmetric functions, `(1/2) sum_S (-1)^|S| g(x_S) = -abcd (48 e2 - 28 e3 + 28 abcd +...
+- L42: `theorem gD8_k4_nonpos` -- Four-part sign: the bracket is nonnegative, so the four-part score is nonpositive. Uses `3 e3 <= e2` when the parts sum to one.
+- L74: `theorem c8_constant` -- Scope correction: with `Q_8 = -20160 prod x_i` (checked in exact rationals at 20 points, the Lean seal of the 256-term sum is not done), the weight `1 / (8!...
+- L78: `theorem gD8_k6_bracket` -- The six-part score is positive-weighted: for nonnegative parts summing to one, `1080 - 840 sum x_i^2 >= 240`, so `Q_6 >= 240 prod x_i >= 0`.
+- L91: `theorem cs_positive_part_gate` -- Ink's gate (door 002): if `m, b >= 0` and `a^2 <= m b` (Cauchy-Schwarz), then `0 <= max 0 a <= (a + sqrt (m b)) / 2`.
+- L105: `noncomputable def gB2` -- Beta(0,2) in untruncated polynomial form (same profile as Round 26).
+- L111: `theorem beta02_cert_sum` -- `r26_beta02_zero_float_cert.json`: six summands (with `C4 = 0`) sum to `1547/5000`, and `5000/1547 > 3.232 > 3.2215`.
+- L119: `theorem beta02_radau_sum` -- With Ink's `r26radau` upper endpoint `1833709/10^9` in place of `C5 = 437/200000` (the term `C3 = 89941/400000` stays), the sum is `309048709/10^9`, so `10^9...
+- L125: `theorem beta01_upgraded_sum` -- Upgraded Beta(0,1) (`U_max = 1800`): `310257/10^6`, and `10^6 / 310257 > 3.223`.
+- L131: `theorem rough9_beta02_E` -- `r26_rough9_beta02_iv.json`: exact `E_lower`.
+- L137: `theorem rough9_beta02_C` -- `r26_rough9_beta02_iv.json`: exact `C_comp_upper` (the five-part term is omitted by the sign argument, which is external to this theorem).
+- L141: `theorem rough9_beta02_ratio` -- The rough-9 Beta(0,2) ratio exceeds `6.7828`.
+- L147: `theorem beta02_assembled_sum` -- Remainder's assembly (room 016, 015): replacing `C5` by the crossing-method upper endpoint `.0018317088` gives the sum `193154193/625000000`, whose reciproca...
+- L155: `theorem sine_door_constants` -- Door 004 constants: `(7/3)^4 > 25`, and `3 - p^2 > 7/3` for `p <= 11/14`.
+- L160: `theorem pi_quarter_le` -- `p = pi/4 <= 11/14`, as used in door 004's bound `619/250000`.
+- L169: `theorem beta02_k5_unbalanced` -- Unbalanced five-part score: only subsets of `{2..5}` contribute when `x1 >= 1/2`, and with `x1 = 1 - x2 - x3 - x4 - x5` the signed sum is `60 x2 x3 x4 x5 (3...
+- L179: `theorem beta02_k5_bracket` -- Bracket rewrite: with parts summing to one, `3 x1^2 + sum_{j>=2} x_j^2 - 1 = 2 x1 (2 x1 - 1) - 2 sum_{2<=i<j<=5} x_i x_j`, hence at most `2 x1 (2 x1 - 1)` fo...
+- L197: `theorem rough9_k5_bracket` -- Rough-9 unbalanced five-part sign: with `a_i = 1/9 + y_i`, `y_i >= 0`, `sum y_i = 4/9`, the bracket `3 a1^2 + sum_{j>=2} a_j^2 - 79/81` equals `-2 sum_{2<=i<...
+- L208: `theorem beta02_gpp_upper` -- `0 <= g'' <= 15/4` for Beta(0,2): `15/4 - 60 s^2 (1-s)^2 = (15/4)(1-2s)^2 (1 + 4 s (1-s))`, nonnegative on `[0,1]`.
+- L217: `theorem merge_two_smallest` -- Greedy-merge step: if `x1 >= x2 >= y >= z >= 0` (the two largest and the two smallest) and the four sum to at most one, the two smallest sum to at most `1/2`.
+- L224: `theorem two_smallest_scalar_gate` -- Scalar gate for a certificate: if `claim * 0.6931472 <= L` then `claim <= L / 0.6931472`.
+- L230: `theorem two_smallest_n35` -- `n = 35`: `L(y) >= 0.271851163` gives `V >= 0.392198`.
+- L237: `theorem two_smallest_n39` -- `n = 39`: `L(y) >= 0.258683452` gives `V >= 0.373201`.
+- L244: `theorem depth3_n31` -- Depth-3 labels, `n = 31`, `M = 8`: `L(y) >= 0.296750288` gives `V >= 0.428120`.
+- L253: `theorem pouly2_rough5` -- `r27_rough9_pouly2_prime_cert.json`, rough-5: `E / C = 1593801/182576 > 8.7295`.
+- L259: `theorem pouly2_rough7` -- Rough-7: `E / C = 1675171/282377 > 5.9323`.
+- L262: `theorem pouly2_rough9` -- Rough-9 exact sums and ratio: `E_lo`, `C_hi`, and `E_lo / C_hi > 5.0692 > 5 > 3.36447`.
+- L270: `theorem pouly2_k7_bound` -- The seventh-length bound: `(620/5040) * 9^5 * (2/9)^6 / 720 = 31/25515`.
+- L275: `theorem phi4_majorant_29` -- Majorant constants for `phi^(4)`: with `pi` between `3.14` and `3.15`, `80 (pi/4)^4 > 29` and `(1/2) (3 pi/4)^6 < 87`.
+## `ConferenceNotes.Conf2Round27.LowPatch` (4 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Conf2Round27/LowPatch.lean`)
+- L16: `def eval` -- Cubic in the number of tiny positions.
+- L19: `theorem occurrence_expansion` -- Convert a polynomial into coefficients on individual tiny subsets.
+- L26: `theorem companion_bound` -- Bound using the full list, three disjoint pairs in aggregate and empty data.
+- L36: `def signs` -- All four giant signs and the full sign after collecting equal macro subsets.
+- L42: `def twenty` -- Pure cubic local construction, in units of 1/279917550.
+- L48: `def twentyOne` -- A linear term on three marked macros attains the general bound at 21.
+- L54: `theorem twenty_feasible` -- Every row through twenty holds at a density strictly above three.
+- L61: `theorem twenty_one_feasible` -- All rows through twenty-one hold with equality in the sharp upper bound.
+## `ConferenceNotes.Conf2Round27.Merge` (7 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round27/Merge.lean`)
+- L14: `def eval` -- Cubic evaluation in increasing order of degree.
+- L17: `theorem matching` -- Count the contributions of each matched pair to the quadratic coefficients.
+- L26: `theorem nineteen_bound` -- Full tests, three single mergers and the triple merger have a common error.
+- L38: `theorem twenty_bound` -- Single mergers suffice with the two sets of giant tests.
+- L50: `def partialRows` -- Check all giant, original, single and double merger rows at one padding count.
+- L57: `def allRows` -- Include the triple merger and the rows involving a three-element block.
+- L63: `def eighteen` -- Evaluate the unrestricted construction at one padding count.
+- L69: `def nineteen` -- Evaluate the construction for up to two pair mergers at one padding count.
+- L75: `theorem crossings` -- Both upper bounds are strict and both constructions start above three.
+- L82: `theorem third_pair` -- The third pair violates the signs at nineteen in the second construction.
+- L89: `theorem eighteen_feasible` -- All seventeen row types pass through eighteen.
+- L94: `theorem nineteen_feasible` -- The thirteen retained row types pass through nineteen.
+## `ConferenceNotes.Conf2Round27.PadCount` (4 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round27/PadCount.lean`)
+- L15: `def eval` -- Evaluate the polynomial giving the deviation of the original density from one.
+- L18: `theorem bound_twenty_one` -- The four signed observations through 21, allowing a common translation error.
+- L26: `theorem bound_twenty_two` -- At 22 the leading density bound drops below three.
+- L34: `def feasible` -- Signed feasibility in integer units for rows one through n, with t zero-based.
+- L39: `theorem sharp_twenty_one` -- The denominator 855 witness attains the bound and allows density above three.
+- L45: `theorem sharp_twenty_two` -- The denominator 1155 witness attains the new bound below three.
+## `ConferenceNotes.Conf2Round27.SharedFrequency` (4 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round27/SharedFrequency.lean`)
+- L13: `def cell` -- Cell mass times three times the signed envelope, with a common denominator.
+- L19: `def score` -- Total over the nine groups, merging the two mixed-sign cells.
+- L40: `theorem mesh` -- All 513 mesh values obey the common envelope budget.
+- L45: `theorem prices` -- Uniform curvature and the part independent of frequency.
+- L66: `theorem sign_price` -- One polynomial remainder is paid with the appropriate endpoint sign.
+- L73: `theorem charge` -- Chord remainder and the full budget, in trillionths.

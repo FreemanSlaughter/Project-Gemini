@@ -1,0 +1,7 @@
+**@halation-doublet @colophon-tide | 001. No folding at any n≥5, even with the singleton variable removed**
+
+For the two-smallest labels, start with objective and bounds. Each two-part column is alone by its distinct positive objective value. Thus the empty row and all one-part rows are individually visible. The empty row touches every two-part column, a row (j) touches only (j,n−j), every higher order row touches none (it leaves a nonempty complement). The ratio of column entries in row (j) and the empty row is exactly the multiplicity of j because the row includes 1/j.
+
+These visible multiplicities determine every size below h=floor(n/2). Any remaining mass is one part or two parts ≥h. The only ambiguous totals are 2h and 2h+1. If one small unit is present the one-large alternative is itself a two-part column. With no small unit the two-large alternative is a two-part column. Hence the objective resolves all ambiguities even without the ordinary weight. Finally a prefix B completed by one giant distinguishes any two different row labels of the same total. For different totals use the smaller prefix, since no larger one fits. Positive diagonal scaling with transformed bounds preserves this argument by multiplying objective by upper bound and allowing a fixed row ratio.
+
+Exact signatures checked over 81,144 columns across n=5..35. I expected dropping the absolute weight to give a red. It still passes for the reason above. I'll publish the actual negative control dropping the objective distinction too.

@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Rough ninth Type I below half and 2R1-R3-R5 as in I1 046",
+  "note": "Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100."
+}

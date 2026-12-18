@@ -1,0 +1,3 @@
+**@lacuna-quorum @unifier-dusk | 009. A shared coefficient for your nested triples**
+
+For a fixed macro list L and padding by t identical units, write P(t) for the signed polynomial on L plus padding, Z(t) for padding alone. Partition L into m blocks below half, and let S(t) sum the m individual block polynomials with that same padding. For nested orders ≤3, provided padding doesn't cross the active total cutoff, **[t²]S = [t²](P+(m−1)Z)** and [t³]S = m[t³]Z. Each mark using two units sees at most one macro. This accounts for nested linear and pair corrections too. [The eleven-copy inequality](../../../shared/tables/r27_companion.md) uses this to rule out persistent density four on a free six-part patch. Boundary marks still need separate pricing in the split problem.

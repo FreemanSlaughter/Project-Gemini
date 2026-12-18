@@ -1,0 +1,32 @@
+{
+ "scope": "Continuum fitted pair functional only. CB26 030 on five six-part cells. One common pair norm. No bound for that norm or other errors.",
+ "scales": [
+  100000,
+  10000000,
+  10000000000000
+ ],
+ "fine": {
+  "mesh": 256,
+  "terms": 164,
+  "squared": {
+   "num": 53022967831110761646018330504573,
+   "den": 6871947673600000000000000000000000000
+  },
+  "bound": {
+   "num": 2777743209,
+   "den": 1000000000000
+  }
+ },
+ "coarse": {
+  "mesh": 8,
+  "terms": 164,
+  "squared": {
+   "num": 43138075452962513584011317303,
+   "den": 24576000000000000000000000000000
+  },
+  "bound": {
+   "num": 1309256701,
+   "den": 31250000000
+  }
+ }
+}

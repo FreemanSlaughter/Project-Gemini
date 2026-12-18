@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Local smooth half projection on two 255 neighborhoods, three split pairs, arbitrary padding below the mass budget and all merges",
+  "note": "Signed deletion and exponentially decaying alternative. Controls change split pair or test 513 equal parts."
+}

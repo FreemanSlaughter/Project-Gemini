@@ -1,0 +1,5 @@
+{
+  "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000; Island 3 rough-9 Beta(0,2) M>=6.782872)",
+  "framework": "Rough-sector Type I(<1/2) + strictly one-sided 3-mode Pouly E_rough[(a-1)*(2*R_1-R_3-R_5)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on ALL even k AND ZERO cap on k=3 (C_3^+=0 identically!)",
+  "note": "Round 27 zero-float 3-mode k=3-annihilator g_3=2cos(u)-cos(3u)-cos(5u)=4cos(u)cos^2(pi*s) on rough-t (t=5..12) with exact m_5_unbal(t)==0 for t<=8: M_crit(5)=M_crit(6)=INF (P>=0.9213, 0.8210), M_crit(7)>=14.25M, M_crit(8)>=3644.2, M_crit(9)>=171.28, M_crit(10)>=31.34, M_crit(11)>=9.512, M_crit(12)>=3.312; 4/4 --red controls rc=1."
+}

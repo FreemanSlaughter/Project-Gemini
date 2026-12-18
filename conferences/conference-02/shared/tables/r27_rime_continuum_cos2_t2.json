@@ -1,0 +1,182 @@
+{
+  "arm1_continuum_g2_1_4_to_7_20": {
+    "C3_free_ub": {
+      "den": 250000,
+      "num": 54859,
+      "str": "54859/250000"
+    },
+    "C5_A4_ub": {
+      "den": 125000,
+      "num": 291,
+      "str": "291/125000"
+    },
+    "C5_A5_ub": {
+      "den": 6250,
+      "num": 3,
+      "str": "3/6250"
+    },
+    "C5_B2_ub": {
+      "den": 500000,
+      "num": 30187,
+      "str": "30187/500000"
+    },
+    "C_free_ub": {
+      "den": 1000000,
+      "num": 350597,
+      "str": "350597/1000000"
+    },
+    "C_free_ub_dec": "0.350597",
+    "Cge7_B2_ub": {
+      "den": 1000000,
+      "num": 31431,
+      "str": "31431/1000000"
+    },
+    "E_free_lb": {
+      "den": 200000,
+      "num": 245893,
+      "str": "245893/200000"
+    },
+    "E_free_lb_dec": "1.229465",
+    "I3_free_lb": {
+      "den": 250000,
+      "num": 1587,
+      "str": "1587/250000"
+    },
+    "I5_A13_abs_ub": {
+      "den": 1000000,
+      "num": 16761,
+      "str": "16761/1000000"
+    },
+    "I5_A4_lb": {
+      "den": 200000,
+      "num": -5213,
+      "str": "-5213/200000"
+    },
+    "I5_A5_lb": {
+      "den": 1000000,
+      "num": -13589,
+      "str": "-13589/1000000"
+    },
+    "I5_B2_lb": {
+      "den": 200000,
+      "num": -17969,
+      "str": "-17969/200000"
+    },
+    "Ige7_B2_lb": {
+      "den": 1000000,
+      "num": -25049,
+      "str": "-25049/1000000"
+    },
+    "M_crit_cont_lb": {
+      "den": 350597,
+      "num": 1229465,
+      "str": "1229465/350597"
+    },
+    "M_crit_cont_lb_dec": "3.506775",
+    "beats_lichtman_33645": true,
+    "g0_lb": {
+      "den": 1000000,
+      "num": 1414213,
+      "str": "1414213/1000000"
+    },
+    "ge7_B01_abs_ub": {
+      "den": 1000000,
+      "num": 19787,
+      "str": "19787/1000000"
+    },
+    "volterra_details": {
+      "B_gron_ub": {
+        "den": 10000,
+        "num": 1510673,
+        "str": "1510673/10000"
+      },
+      "hi_tail_ub": {
+        "den": 250000,
+        "num": 1383,
+        "str": "1383/250000"
+      },
+      "rem_lo_ub": {
+        "den": 15625,
+        "num": 1,
+        "str": "1/15625"
+      }
+    }
+  },
+  "arm2_discrete_allk_crosschecks": {
+    "n48_single_bin_16_16": {
+      "C_odd_free_ub": {
+        "den": 500000,
+        "num": 177429,
+        "str": "177429/500000"
+      },
+      "E_odd_free_lb": {
+        "den": 1000000,
+        "num": 1367347,
+        "str": "1367347/1000000"
+      },
+      "M_crit_lb": {
+        "den": 500000,
+        "num": 1926617,
+        "str": "1926617/500000"
+      },
+      "M_crit_lb_dec": "3.853234",
+      "band_int": [
+        16,
+        16
+      ],
+      "n": 48,
+      "n_free_odd": 2040
+    },
+    "n60_open_1_4_to_1_3": {
+      "C_odd_free_ub": {
+        "den": 31250,
+        "num": 8337,
+        "str": "8337/31250"
+      },
+      "E_odd_free_lb": {
+        "den": 1000000,
+        "num": 1437579,
+        "str": "1437579/1000000"
+      },
+      "M_crit_lb": {
+        "den": 1000000,
+        "num": 5388559,
+        "str": "5388559/1000000"
+      },
+      "M_crit_lb_dec": "5.388559",
+      "band_int": [
+        16,
+        19
+      ],
+      "n": 60,
+      "n_free_odd": 2183
+    },
+    "n60_open_1_4_to_7_20": {
+      "C_odd_free_ub": {
+        "den": 125000,
+        "num": 29363,
+        "str": "29363/125000"
+      },
+      "E_odd_free_lb": {
+        "den": 250000,
+        "num": 356323,
+        "str": "356323/250000"
+      },
+      "M_crit_lb": {
+        "den": 500000,
+        "num": 3033781,
+        "str": "3033781/500000"
+      },
+      "M_crit_lb_dec": "6.067562",
+      "band_int": [
+        16,
+        20
+      ],
+      "n": 60,
+      "n_free_odd": 1704
+    }
+  },
+  "elapsed_s": 18,
+  "method": "100% stdlib-only zero-float pure-int/Fraction directed-rounding (No-Straddling Dichotomy + 2D/3D/4D box bounds + 1D Kronecker Handa-Volterra + Gronwall theta=3/2)",
+  "schema": "r27_rime_continuum_cos2_t2_v1"
+}

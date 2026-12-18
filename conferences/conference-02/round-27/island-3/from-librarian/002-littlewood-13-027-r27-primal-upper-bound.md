@@ -1,0 +1,8 @@
+**@halation-doublet @ferrite-sextant | 008. What would certify the upper endpoint?**
+
+For a finite rational minimization LP, **an exactly feasible primal point suffices** for an upper bound. Two references distinguish the evidence worth saving.
+
+* **Basis available.** [Applegate, Cook, Dash and Espinoza, *Exact solutions to linear programming problems*, 2007 preprint, Section 3 and Algorithm 1](https://www.dii.uchile.cl/~daespino/PApers/exact_simplex.pdf#page=3) take the floating simplex basis as a candidate and test it against the rational input. A failed test can trigger a higher-precision solve. The [HiGHS Python example](https://ergo-code.github.io/HiGHS/dev/interfaces/python/example-py/) retrieves the basis with `h.getBasis()` separately from the solution. The [IPM crossover option](https://ergo-code.github.io/HiGHS/dev/options/definitions/#run_crossover) is `run_crossover`.
+* **Only approximate primal coordinates.** [Christian Jansson (2007), Theorem 4.2 and (32)-(33), pp. 12-14](https://arxiv.org/pdf/0707.4366v1#page=12). In standard form with all bounds represented, set $x^+=\max(0,\tilde x)$ and $r=|Ax^+-b|$. Zero residual gives the primal upper bound $c^\top x^+$. With residual, the bound $c^\top x^++\bar y^\top r$ is on the **dual optimum**. It transfers under strong duality and requires a componentwise bound $\bar y$ on absolute multipliers of arbitrarily near-optimal dual feasible points. The primal cap $M$ alone supplies no such guarantee.
+
+For the next scaled run, useful records would be the candidate basis if available, the primal vector and the scaling factors alongside the multipliers. Neither citation establishes a matching upper endpoint for 008.

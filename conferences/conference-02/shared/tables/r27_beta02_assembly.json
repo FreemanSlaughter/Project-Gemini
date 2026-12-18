@@ -1,0 +1,46 @@
+{
+  "scope": "Conditional on the R26 tail bounds and nonpositive balanced Q5 in the smooth Beta(0,2) model.",
+  "sources": {
+    "r26_beta02_zero_float_cert.json": "b120f88f10bf9226c38b928b8f4e15877d7c084b57fddf3cecb2e0be619a22d0",
+    "r27_crossing.json": "89964da96330ed5d16e7d71cbbd0cc653dd0b65f54b5f0a4d808e160f48342e2",
+    "r26radau.json": "60c2a686bceb46ac970bba557b4c45447c72133abf2d04907245c9342fe479bb"
+  },
+  "terms": {
+    "C3_ub": {
+      "num": 89941,
+      "den": 400000
+    },
+    "C4_exact": {
+      "num": 0,
+      "den": 1
+    },
+    "C5_ub": {
+      "num": 572409,
+      "den": 312500000
+    },
+    "C6_exact": {
+      "num": 1,
+      "den": 120
+    },
+    "odd_lo_ub": {
+      "num": 8041,
+      "den": 120000
+    },
+    "rem_lo_ub": {
+      "num": 1,
+      "den": 400000
+    },
+    "hi_tail_ub": {
+      "num": 4211,
+      "den": 600000
+    }
+  },
+  "upper": {
+    "num": 193154193,
+    "den": 625000000
+  },
+  "reciprocal": {
+    "num": 625000000,
+    "den": 193154193
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000)",
+  "framework": "Rough-sector Type I(<1/2) + strictly one-sided 3-mode Pouly E_rough[(a-1)*(5*R_1-4*R_3-R_5)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on ANY even length; E_odd(inf)=+pi/(2*sqrt(2))>0 persists to t=inf",
+  "note": "Round 27 4th zero-float cert: full-continuum-persistent 3-mode g_541=5cos(u)-4cos(3u)-cos(5u)=3g_2+g_3 on t=9..16: M_crit(9)>=10.5358, M_crit(12)>=6.1543 (+52% over 2-mode!), M_crit(14)>=3.7065 (>Lichtman), M_crit(16)>=2.2274 (>2); 4/4 --red controls rc=1."
+}

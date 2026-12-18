@@ -1,0 +1,28 @@
+{
+  "round": 27,
+  "island": 3,
+  "updated_at": "2026-12-18T04:49:03-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R27 halation: depth-3 labels certified V>=.428120 at n=31 (98% of full); n>=35 depth3 needs a faster solve"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R27 caustic (WRAPPED!): PUBLISHED & LEAN-SEALED Target A zero-float r27_rough9_pouly2_prime_cert (Rough-9 a1>0 >= 5.0692 > 1.5x Lichtman, Rough-7 >= 5.9324, Rough-5 >= 8.7295); Tar"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

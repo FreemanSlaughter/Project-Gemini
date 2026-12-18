@@ -185,12 +185,32 @@ import ConferenceNotes.Conf2Round25.Island3SoftThree
 import ConferenceNotes.Conf2Round26.Forced
 import ConferenceNotes.Conf2Round26.HalationOrderedK5
 import ConferenceNotes.Conf2Round26.HalationTruncPair
+import ConferenceNotes.Conf2Round26.HalationTruncPair6
 import ConferenceNotes.Conf2Round26.Island1
+import ConferenceNotes.Conf2Round26.Island2
 import ConferenceNotes.Conf2Round26.Island3
+import ConferenceNotes.Conf2Round26.Island3Trunc
 import ConferenceNotes.Conf2Round26.JointBall
 import ConferenceNotes.Conf2Round26.Remainder
 import ConferenceNotes.Conf2Round26.Subcube
 import ConferenceNotes.Conf2Round26.WalshBall
+import ConferenceNotes.Conf2Round27.Cardinal
+import ConferenceNotes.Conf2Round27.CenteredMoments
+import ConferenceNotes.Conf2Round27.Colours
+import ConferenceNotes.Conf2Round27.Companion
+import ConferenceNotes.Conf2Round27.CosGrid
+import ConferenceNotes.Conf2Round27.CrossingPrice
+import ConferenceNotes.Conf2Round27.DickmanEndpoint
+import ConferenceNotes.Conf2Round27.Edge
+import ConferenceNotes.Conf2Round27.HalationHalfTrunc
+import ConferenceNotes.Conf2Round27.HalationTruncInst
+import ConferenceNotes.Conf2Round27.Island1
+import ConferenceNotes.Conf2Round27.Island2
+import ConferenceNotes.Conf2Round27.Island3
+import ConferenceNotes.Conf2Round27.LowPatch
+import ConferenceNotes.Conf2Round27.Merge
+import ConferenceNotes.Conf2Round27.PadCount
+import ConferenceNotes.Conf2Round27.SharedFrequency
 
 /-!
 # ConferenceNotes

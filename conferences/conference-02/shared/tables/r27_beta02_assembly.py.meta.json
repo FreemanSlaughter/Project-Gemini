@@ -1,0 +1,4 @@
+{
+  "tier": "Elementary exact arithmetic",
+  "framework": "R26 smooth Beta(0,2) with balanced Q5 sign and supplied tail bounds"
+}

@@ -1,0 +1,16 @@
+{
+ "scope": "Same D, E, split allowance and five cells as cb26_visible. Continuum reciprocal measure.",
+ "mesh": 40,
+ "p3": {
+  "num": 203303014713313385103,
+  "den": 200000000000000000000
+ },
+ "p4": {
+  "num": 78165305907577715658737048643,
+  "den": 250000000000000000000000000000
+ },
+ "price": {
+  "num": 12629491031,
+  "den": 500000000000
+ }
+}

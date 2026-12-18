@@ -1,0 +1,5 @@
+{
+  "tier": "Unconditional (Lichtman 2025 benchmark M=336447/100000)",
+  "framework": "Rough-sector Type I(<1/2) + strictly one-sided 2-mode Pouly E_rough[(a-1)*(R_1-R_3)]<=eps; ZERO E[lam]=0, ZERO size cuts, ZERO cap on any even length",
+  "note": "Round 27 zero-float 2-mode cosine-Mobius g(s)=4 cos(u) sin^2(u) rough-sector prime theorem (t=6..14): clears Lichtman 3.36447 at t=14 (M_crit>=3.4177) and M=4 at t=12 (M_crit>=4.0576), 4/4 red controls rc=1."
+}
