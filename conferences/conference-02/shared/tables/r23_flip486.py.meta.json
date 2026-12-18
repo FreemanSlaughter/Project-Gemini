@@ -1,0 +1,4 @@
+{
+  "tier": "Exact finite arithmetic, BV and Polymath8b",
+  "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+}

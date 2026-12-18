@@ -1,0 +1,208 @@
+\section{Eleven factors by nested prime projections}\label{sec:peel}
+
+\begin{theorem}\label{thm:peel}
+The conclusion of Theorem~\ref{thm:main} holds for $(t,b_0)=(210,11)$.
+\end{theorem}
+
+The prime in position $j$ removes one variable before the auxiliary
+sieve is applied. The resulting four-variable projection is small near
+its outer boundary. We keep its successive inner parts by applying
+different lower sieves to differences of squares. A separate divisor
+sum in position $j$ makes each difference nonnegative at a cost
+proportional to the squared norm of the remaining tail.
+
+\subsection{Profiles and a nonnegative sequence}
+Use the five positions and spare shift $r=16$ of Section~1, and put
+\[
+ \beta=0.24999999,\quad a=0.22,\quad
+ (s_1,s_2,s_3,s_4)=(15/2,6,9/2,13/4),\quad x_i=4s_i/t.
+\]
+Take the degree-ten polynomial $G$ of \texttt{r22orbit5\_10.json}
+on the unit simplex, normalised to have $I(G)=1$, with zero extension.
+Use the tensor amplitudes of Section~\ref{sec:spare} on the five prime
+positions only, with derivative profile
+$G_\beta(y)=\beta^{-5/2}G(y/\beta)$ in physical log coordinates.
+Denote the amplitude by $A$ and use $w=A^2$ on the fixed residue class.
+Write $\mathcal B=(\varphi(W)/W)\log N$ and $X=N/(W\mathcal B^5)$.
+Thus $\sum w\sim X$ in the approximation limit.
+
+For slot $j$, let $P_{j0}$ have derivative profile $\Pi_jG_\beta$,
+integrating out $y_j$. On the prime event $E_j=\{n+h_j\text{ prime}\}$
+we have $P_{j0}=A$ exactly, by evaluating the $j$th factor at zero.
+For $1\le i\le4$ let $P_{ji}$ have derivative profile
+\[
+  (\Pi_jG_\beta)(y_{\ne j})\,
+  \ind_{\sum_{\ell\ne j}y_\ell>\beta(1-x_i)} .
+\]
+Here $P_{ji}$ denotes a divisor amplitude, not the profile itself.
+To implement these choices, first approximate $G_\beta$ by smooth
+tensors on interior boxes, integrating each derivative factor from
+the right. Use their actual projection for $P_{j0}$.
+Independently approximate each successive difference of projected
+profiles on boxes of radius at most $\beta(1-x_i)$, and define
+$P_{ji}$ recursively by subtraction. Thus each difference has the
+required short support exactly and every tail has radius at most
+$\beta$. The profiles converge in $L^2$ by boundedness of projection.
+All arithmetic limits are taken before sending approximation errors
+to zero.
+
+Let $U_j=\lambda_u(n+h_j)$ in the notation of Section~\ref{sec:spare},
+with $u(v)=(1-v/a)_+$, using smooth approximants of support at most
+$a$, value one at zero and derivative energy tending to $1/a$.
+Define
+\[
+ D_{ji}=U_j^2P_{ji}^2,\qquad
+ C_{ji}=\ind_{E_j}(P_{j,i-1}^2-P_{ji}^2)+D_{ji}.
+\]
+On $E_j$, $C_{ji}=P_{j,i-1}^2$, and elsewhere $C_{ji}=D_{ji}$.
+In particular both sequences are nonnegative, and pointwise
+\[
+ T w=\sum_{j,i}(C_{ji}-D_{ji})+\sum_j\ind_{E_j}P_{j4}^2.
+\]
+
+\subsection{Levels and evaluation}
+Lower sieve $C_{ji}$ at depth $s_i$, and upper sieve $D_{ji}$ and $w$
+at depth 12, all on the spare shift. Expand the prime difference as
+$(P_{j,i-1}-P_{ji})(P_{j,i-1}+P_{ji})$. The two radii sum to at most
+$\beta(2-x_i)$. For both $t=209$ and $210$ we have
+\[
+ \beta(2-x_i)+s_i/t<1/2,\qquad
+ 2(\beta+a)+12/t<1,\qquad 2\beta<1/2.
+\]
+These give respectively Bombieri--Vinogradov for the prime difference,
+ordinary counting for all corrections and the distribution estimate
+of Section~\ref{sec:buch} for the spare factor counts with weight $w$.
+
+We detail the use of the earlier estimates for these amplitudes.
+The unsifted tensor main terms follow from \cite[Theorems 19(i)
+and 20(i), journal numbering]{poly}. For our larger $W$, take
+the extra coprime integer in Lemma~30 there to be $W/W_{\rm poly}$,
+where $W_{\rm poly}$ is the product at their smaller cutoff.
+In the divisor expansion the reduced residue class excludes these
+extra primes. The factor from Lemma~30 replaces the original
+normalisation by $\mathcal B$ in every variable. The progression
+errors allow $W=(\log N)^{1+o(1)}$ by the strict support inequalities.
+Prime logarithms may be removed by partial summation, or by the
+uniform relative error $O(1/\log N)$ on the dyadic interval applied
+to the separate squares at depth zero.
+
+The auxiliary estimates \eqref{eq:model}--\eqref{eq:moment} apply
+termwise. Each fixed smooth tensor has bounded divisor coefficients,
+and at most five positions are involved in either square. In the
+prime model the remaining four positions have hit probabilities
+$1/(\ell-1)$, with the prime slot excluded. Conditional on no hit,
+the probability at the spare slot is still $1/(\ell-5)$.
+At the small-prime truncation use the sum of the two ordinary
+squares to majorise the absolute product of the short and long
+amplitudes, also on integers after dropping the prime indicator.
+These ordinary errors fit since $2\beta+12/t<1$.
+In the prime model the same two squares have bounded normalised
+expectations by the depth-zero estimates. The exponential moment
+argument of Section~\ref{sec:shell} therefore removes the small primes
+in both directions, with the large-prime error controlled by the
+same fourth moment. This gives the aggregate remainders for $C_{ji}$
+by linearity. We apply the lower sieve to $C_{ji}$ as a whole.
+For the odd counts, the ordinary tensor square has the same
+multiplicity bound up to constants, and its nonnegativity permits
+the label comparison in \eqref{eq:good}.
+
+Put $v_0=J(G)$ and for $i\ge1$ write
+\[
+ v_i=\sum_j\int_{\sum_{\ell\ne j}y_\ell>1-x_i}
+                       |(\Pi_jG)(y_{\ne j})|^2\,dy_{\ne j}.
+\]
+In units of $X$, summing over $j$, the prime difference contributes
+$\beta(v_{i-1}-v_i)$, and $D_{ji}$ contributes in aggregate
+$\beta v_i/a$. Indeed the physical projection contributes a factor
+$\beta$ to the squared norm, and the extra ordinary coordinate has
+derivative energy $1/a$. With $\bar f=f/(2e^\gamma)$ and
+$\bar F=F/(2e^\gamma)$, the criterion of Section~\ref{sec:buch}
+in units $2e^\gamma XV$ becomes
+\[
+ \sum_{i=1}^4
+ \underbrace{\beta\left(\bar f(s_i)(v_{i-1}-v_i)
+        -(\bar F(12)-\bar f(s_i))v_i/a\right)}_{L_i}
+ +\frac{S_{11}(t)}{2t}-\bar F(12)>0.
+\]
+Only the final nonnegative prime squares were discarded.
+
+\subsection{Finite certificate}
+In the monomial formula of the degree-ten calculation, take exponent
+vectors $b,c$, $n=6+\sum_\ell(b_\ell+c_\ell)$ and $q=b_j+c_j+2$.
+After projection the slack variable has density proportional to
+$z^q(1-z)^{n-q-1}$ by simplex integration. The fraction of this
+term contributing to $v_i$ is therefore
+\[
+ \sum_{l=q+1}^n(-1)^{l-q-1}\binom nl\binom{l-1}q x_i^l,
+\]
+as follows by differentiation and the value at zero.
+The script \texttt{verify\_peel.py} uses this integer polynomial
+and the delay recurrences of Sections~\ref{sec:capped} and
+\ref{sec:buch}. In units of $10^{-10}$ the four $L_i$ and the
+odd count are rounded down, the cost up.
+\begin{center}
+\small
+\begin{tabular}{r|rrrr|rr|r}
+\hline
+$t$ & $L_1$ & $L_2$ & $L_3$ & $L_4$ & odd & cost & surplus\\
+\hline
+210 & 1390321405 & 8142532 & 5293825 & 1480839 & 1402072055 & 2807297654 & 13002\\
+209 & 1390090901 & 8243284 & 5360148 & 1499328 & 1402090565 & 2807297654 & $-13428$\\
+\hline
+\end{tabular}
+\end{center}
+The first row proves Theorem~\ref{thm:peel} by the strict margin
+and the finite choice of shifts and counts. The second fails this
+particular sufficient test.
+
+\subsection{A smaller ordinary correction}
+\begin{theorem}\label{thm:rotate}
+The conclusion of Theorem~\ref{thm:main} holds for $(t,b_0)=(189,11)$.
+\end{theorem}
+Keep $\beta$ unchanged, take $a=217/1000$ and use
+\[
+ (s_1,s_2,s_3,s_4)=(7,5,4,16/5),\qquad
+ (c_1,c_2,c_3,c_4)=(1,72/100,63/100,66/100).
+\]
+In this subsection the $c_i$ are scalar coefficients. For fixed $j,i$
+write $B=P_{j,i-1}-P_{ji}$, $H=P_{ji}$, $c=c_i$ and
+$d=(1-c^2)/(2c)$. Replace $D_{ji}$ in both occurrences by
+$U_j^2(cH-dB)^2$. On a prime the new lower sequence is still a square,
+since
+\[
+ (B+H)^2-H^2+(cH-dB)^2=((c+d)B+cH)^2 .
+\]
+Off the prime event it is the new correction itself. The difference
+$C_{ji}-D_{ji}$ is unchanged. Both $B$ and $H$ have radius at most
+$\beta$ and their limiting derivative profiles have disjoint supports.
+Hence the only change in $L_i$ is to replace the correction factor
+$v_i/a$ by
+\[
+   \bigl(c_i^2v_i+d_i^2(v_{i-1}-v_i)\bigr)/a,\qquad
+       d_i=(1-c_i^2)/(2c_i).
+\]
+The same support inequalities hold for $t\ge188$.
+
+For the original polynomial this gives $t=195$. To account for
+the losses in the choice of polynomial, we also used the quadratic
+form $\sum_i L_i$ before division by the ordinary norm to fit a
+second vector in the same 113-dimensional space. Only its integer
+coefficients, in the original basis order, are needed for the proof.
+The script \texttt{verify\_rotate.py} includes this vector and evaluates
+both trials by the same integer formula, dividing by the respective
+ordinary squared norms. The scale and rounding conventions are unchanged.
+\begin{center}
+\small
+\begin{tabular}{r|rrrr|rr|r}
+\hline
+$t$ & $L_1$ & $L_2$ & $L_3$ & $L_4$ & odd & cost & surplus\\
+\hline
+195 & 1390068386 & 10881118 & 3124063 & 917428 & 1402340281 & 2807297654 & 33622\\
+194 & 1389816705 & 11026486 & 3166409 & 929825 & 1402357426 & 2807297654 & $-803$\\
+189 & 1389110885 & 11577312 & 3236769 & 940860 & 1402441722 & 2807297654 & 9894\\
+188 & 1388832015 & 11741372 & 3284135 & 954765 & 1402458292 & 2807297654 & $-27075$\\
+\hline
+\end{tabular}
+\end{center}
+The third row proves Theorem~\ref{thm:rotate}. In each pair the
+smaller value of $t$ fails this particular lower certificate.

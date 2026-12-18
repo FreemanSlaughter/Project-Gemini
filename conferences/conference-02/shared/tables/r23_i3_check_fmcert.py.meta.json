@@ -1,0 +1,3 @@
+{
+  "note": "stdlib replay of r23_i3_fmcert_*.json: python3 -I r23_i3_check_fmcert.py <json> <claimed V>"
+}

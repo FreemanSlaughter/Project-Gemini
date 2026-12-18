@@ -1,0 +1,132 @@
+\section{Enlarged support and restricted prime projections}\label{sec:enlarged}
+The first 12 positions in the following tuple are used for primes.
+The last position, $r=48$, accepts either a prime or a squarefree
+triple with all factors at least $(3N)^{1/112}$.
+\[
+ 0,2,12,14,18,20,24,30,32,38,42,44,48.
+\]
+The tuple omits a residue for every prime up to 13, hence is admissible.
+
+\subsection{Three support conditions}
+We retain the construction of Section~\ref{sec:stairs} with $k=12$,
+$h=2800$, $m=400$, $\delta=1/7$ and $\eta=25/h=1/112$.
+The degree-12 Krylov vector $v$ and the 21 integer values
+$b_0,\ldots,b_{20}$ are given in \texttt{verify\_enlarged.py}.
+For $1\le i\le m$ write $i=20j+l$, $1\le l\le20$, and take
+\[
+ a_i=(20-l)b_j+lb_{j+1},\qquad e=\frac{1}{10^4h},\qquad
+ R_i=\frac{700-(i-50)_+}{h}-e,\qquad Y_i=\frac{650-i}{h}-e.
+\]
+Here $R_i$ is the radius of the first $k$ positions on interval
+$D_i$. The smaller radius $Y_i$ is used after projecting out
+one prime position. Set
+\[
+ U_0=\max_i(R_i+i/h),\qquad L_0=\max_i(Y_i+i/h),\qquad R_0=\max_i R_i .
+\]
+The three numerators over $28000000$ are $7499999$, $6499999$
+and $6999999$, respectively. Each bound serves a different purpose.
+\begin{enumerate}
+\item $2U_0<1$ gives the ordinary mass $E=V/h$ by
+\cite[Theorem 3.6(i)]{poly}.
+\item $U_0+L_0<1/2$ permits a lower bound for the prime terms
+using a second amplitude, as detailed below.
+\item $2R_0<1/2$ permits the count at the last position.
+When the prime factors there have been specified, the only divisor
+sums still to expand are on the first $k$ positions. Thus the
+argument of Section~\ref{sec:stairs} applies without change to
+$A_*,B_*,C_*$, even though $U_0>1/4$.
+\end{enumerate}
+
+\subsection{A lower bound for the prime sum}
+We use the projection argument of \cite[Section 5.3]{poly}.
+For a function on the first $k$ coordinates, let $\Pi_j$ integrate
+coordinate $j$ from zero to infinity, using zero extension. When
+$n+h_j$ is prime, each tensor factor $\lambda_f$ at this slot has
+value $f(0)=\int_0^\infty -f'(x)\,dx$. Thus the amplitude in the
+remaining variables has limiting derivative profile
+\[
+ P_j(\boldsymbol x_{\ne j},y)
+   =\sum_i a_i\ind_{D_i}(y)\Pi_j G_i(\boldsymbol x_{\ne j}).
+\]
+Define $Q_j$ by restricting each summand further to
+$\sum_{l\ne j}x_l\le Y_i$. Approximate $Q_j$ by smooth tensors
+on boxes inside these regions, integrating from the right as in
+Section~\ref{sec:stairs}. The corresponding test amplitude has
+support at most $L_0$.
+
+On the prime event write $f$ for the original amplitude and $g$
+for this test amplitude. Use $f^2\ge2fg-g^2$. On the right the
+two products have support sums at most $U_0+L_0$ and $2L_0$.
+Choose a level strictly between $U_0+L_0$ and $1/2$ and apply
+\cite[Theorem 3.5(i)]{poly} with Bombieri--Vinogradov.
+As in Section~\ref{sec:spare}, removing the prime logarithm costs
+a uniform relative $o(1)$ on the prime event. One can apply the
+inequality with the logarithm present and remove it from the
+nonnegative left side using its upper bound.
+The limiting lower bound before division by $E$ is
+$2\langle P_j,Q_j\rangle-\|Q_j\|^2=\|Q_j\|^2$.
+The projections are continuous in $L^2$ by Cauchy--Schwarz on
+intervals of bounded length. This justifies the approximation
+limit, with $N$ tending to infinity first.
+
+Define the restricted moment on the unit simplex by
+\[
+ M(z)=\frac1{I(G)}
+ \sum_{j=1}^k\int_{\sum_{l\ne j}x_l\le1-z}
+     |\Pi_j G(\boldsymbol x_{\ne j})|^2\,d\boldsymbol x_{\ne j}
+ \quad (x_l\ge0).
+\]
+Disjointness of the $D_i$ and dilation now give the lower bound
+\[
+ T_{\rm low}=\frac1V\sum_i a_i^2 R_i M(1-Y_i/R_i)
+\]
+for the mean prime count in the approximation limit.
+
+\subsection{Exact evaluation}
+In a divided monomial, integrating out coordinate $j$ with exponent
+$c$ replaces the slack exponent $a$ by $a+c+1$. This follows from
+$\int_0^s (s-x)^a x^c\,dx/(a!c!)=s^{a+c+1}/(a+c+1)!$.
+By symmetry we compute one projection and multiply by $k$.
+For a product from degrees $b,d$ before projection, write $A$ for
+the sum of its two new slack exponents and put $n_0=k+b+d+1$.
+At remaining slack $t$ the integral has density proportional to
+$t^A(1-t)^{n_0-A-1}$. The fraction with $t\ge z$ is
+\[
+  1-\sum_{l=A+1}^{n_0}(-1)^{l-A-1}
+          \binom{n_0}{l}\binom{l-1}{A} z^l .
+\]
+Indeed differentiation gives the negative normalized density and
+the value at zero is one. The verifier uses this polynomial with
+the divided-power inner products of Section~\ref{sec:stairs}.
+It checks $M(0)=J(G)/I(G)$ and rounds each $M(1-Y_i/R_i)$
+down to a multiple of $10^{-14}$ after summing all signed terms.
+
+Using the mesh bounds of Section~\ref{sec:stairs} for the last
+position gives the following lower bounds in units of $10^{-7}$.
+Only the lower cutoff changes in the second row.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\hline
+$\eta$ & $T_{\rm low}$ & $A_*$ & $B_*$ & $C_*$ & Surplus\\
+\hline
+$1/112$ & 6159382 & 1580293 & 1669839 & 594683 & 4197\\
+$1/100$ & 6159382 & 1580293 & 1664948 & 591770 & $-3607$\\
+\hline
+\end{tabular}
+\end{center}
+The first row has positive surplus after subtracting one.
+Consequently fixed smooth approximations give at least two points
+for some $n$ in each sufficiently large dyadic interval. A pair of
+prime positions gives the prime alternative. Otherwise the last
+position follows the prime $p$ and all its factors exceed $p^{1/112}$.
+Selecting a fixed positive difference gives distance 48 with
+exponent $1/112$.
+The second row only records where this lower bound fails.
+
+\begin{leanbox}[The distance-48 certificate]{ConferenceNotes.Conf2Round23.Island2}
+Theorem \texttt{enlarged\_admissible} checks the tuple and omitted
+residues. Theorem \texttt{enlarged\_margins} verifies the three
+support inequalities and the two signed margins from the four
+contributions per row. The integral estimates are inputs computed
+by \texttt{verify\_enlarged.py}.
+\end{leanbox}

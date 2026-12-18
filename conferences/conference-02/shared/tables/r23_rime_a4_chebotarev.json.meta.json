@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) A_4 Abelianization-Fiber Criterion",
+  "note": "r23-009: Non-nilpotent A_4 Chebotarev fiber records at k=227 (M_227^-=5.33841489>16/3): field-uniform <=5,934 (all A_4 fields), 4,122 (disc 163^2), 4,634 (disc 56^2), 4,916 (x^4+8x+12)"
+}

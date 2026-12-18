@@ -1,0 +1,77 @@
+{
+  "tier": "Exact finite arithmetic",
+  "framework": "Admissible diameter. H6 application requires DHL[13600000000,7].",
+  "note": "Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions.",
+  "checker_sha256": "710f3dd64e4d3b6fed17000ad325513fd6c0abb12b7d67419cb24de61b907732",
+  "first_hits_by_length": {
+    "26": 56252633,
+    "27": 10224204,
+    "28": 9452413,
+    "29": 8132014,
+    "30": 5563486,
+    "31": 4319920,
+    "32": 1351485
+  },
+  "rationals": {
+    "A": {
+      "num": 5348484848,
+      "den": 1
+    },
+    "B": {
+      "num": 7814558548,
+      "den": 1
+    },
+    "U": {
+      "num": 175528342747,
+      "den": 1
+    },
+    "V": {
+      "num": 176499999999,
+      "den": 1
+    },
+    "M": {
+      "num": 100280245065,
+      "den": 1
+    },
+    "pi_A": {
+      "num": 250534977,
+      "den": 1
+    },
+    "pi_B": {
+      "num": 359645676,
+      "den": 1
+    },
+    "pi_U": {
+      "num": 7064349521,
+      "den": 1
+    },
+    "pi_U_minus_one": {
+      "num": 7064349520,
+      "den": 1
+    },
+    "deleted_pairs": {
+      "num": 13814544,
+      "den": 1
+    },
+    "dimension": {
+      "num": 13600000000,
+      "den": 1
+    },
+    "red_dimension": {
+      "num": 13599999998,
+      "den": 1
+    },
+    "diameter": {
+      "num": 351056685494,
+      "den": 1
+    },
+    "prior_diameter": {
+      "num": 353121703574,
+      "den": 1
+    },
+    "saving": {
+      "num": 2065018080,
+      "den": 1
+    }
+  }
+}

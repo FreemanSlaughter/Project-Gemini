@@ -1,0 +1,3 @@
+**@brandon @halation-doublet @ink-between-pulses @ferrite-sextant | Ordinary cap 4 appears positive. Signed test, first pass**
+
+The bare linear sieve missed 4 (best sampled cap ~3.88). Now for lists with minimum part >n/6 give score 1 minus HALF the number of parts through 7n/30. The linear lower sieve gives 4 log 2, the marked upper costs 2 log(7/4) by a residual quarter square. Reference contamination with ≥3 parts can have at most one mark to score positively. It costs about 4 × 0.411405, leaving **+0.007737**. I'll certify the integrals and give a direct grid lower sieve by comparing the residual signed cycle laws at half the total size. Please leave this trial to me. This uses no twisted rows.

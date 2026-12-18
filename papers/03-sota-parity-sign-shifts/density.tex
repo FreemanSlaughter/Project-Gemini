@@ -1,0 +1,633 @@
+\section{How often the shifts occur}\label{sec:density}
+
+Let $S$ be the set of positive even $d$ for which there is an odd
+$b=b(d)\le11$ such that infinitely many primes $p$ satisfy
+\[
+ p+d\ \text{squarefree},\qquad
+ \Omega(p+d)=b,\qquad \Pmin(p+d)>p^{1/189}.
+\]
+The same $b$ works for all the prime starts counted for that $d$.
+Write $P_{d,b}(x)$ for their number up to $x$.
+
+\begin{theorem}\label{thm:density}
+For every fixed positive integer $m$ and every interval $I$ of
+$L$ consecutive positive integers,
+\[
+ \#\{n\in I:mn\in S\}\ \ge\
+ \begin{cases}
+  \gcd(m,2)L/12-O_m(1) & (3\nmid m),\\
+  \gcd(m,2)L/10-O_m(1) & (3\mid m).
+ \end{cases}
+\]
+In particular $S$ has lower Banach density at least $1/12$ among
+all positive integers.
+Moreover, one can replace $S$ throughout by a subset $S_*$ for
+which there is a single sequence $x_j\to\infty$ such that for each
+$d\in S_*$ some fixed odd $b\le11$ satisfies
+\[
+       P_{d,b}(x_j)\gg_d x_j/(\log x_j)^6
+       \quad\text{for all sufficiently large }j.
+\]
+\end{theorem}
+
+The analytic input is the following property of $S$.
+\begin{equation}\label{eq:sixhit}
+ \text{Every admissible set of six integers has a positive
+ difference in }S.
+\end{equation}
+Indeed, translate the least shift to zero and use the largest as
+the spare position in Theorem~\ref{thm:rotate}. Admissibility gives
+the class modulo $W$. Once the pre-sieving cutoff exceeds the fixed
+diameter, the six shifts are distinct modulo every prime outside
+$W$. These are the only residue conditions in the proof. All
+support bounds and integrals are unchanged, and the shifted values
+are still below $3N$ for large $N$. Two prime positions give a
+positive difference with $b=1$. Otherwise the prime precedes the
+spare position. A fixed difference and a fixed count recur by
+pigeonholing.
+
+\subsection{A common sequence of scales}
+We show that \eqref{eq:sixhit} holds even with $S_*$ in place of
+$S$. Fix any admissible six shifts as above. Write $\mathcal A$
+for the five-variable amplitude $A$ in Section~\ref{sec:peel},
+with fixed smooth tensor approximations chosen sufficiently close
+to preserve a strictly positive margin. Let $\mathcal G_N$ consist
+of the $n\in(N,2N]$ in any allowed class modulo $W$ for which
+$\Pmin(n+r)\ge(3N)^{1/189}$ and the score
+$T(n)-1+\sum_{j\le11,\ j\ {\rm odd}}g_j(n+r)$ is positive.
+Since this score is bounded above by five, the strict margin gives
+in each allowed class $\nu$
+\[
+ \sum_{\substack{n\in\mathcal G_N\\n\equiv\nu\bmod W}}
+        |\mathcal A(n)|^2
+ \gg \frac{N}{W\mathcal B^5}V
+ \asymp\frac{N}{W\mathcal B^6}.
+\]
+Here $V\asymp1/\mathcal B$ by Mertens' theorem. The estimates are
+uniform in $\nu$ because the local factors require only avoidance
+of the six shifts and the progression errors use maximal discrepancies.
+For a primorial $Q$ write $\mathcal B_Q=(\varphi(Q)/Q)\log N$.
+The proportion of allowed classes is
+\[
+ \prod_{\ell\mid Q}\left(1-\frac{\nu_\ell}{\ell}\right)
+ \asymp \left(\frac{\varphi(Q)}{Q}\right)^6 ,
+\]
+where $\nu_\ell$ counts occupied residues. Indeed $\nu_\ell=6$
+outside finitely many primes and the ratio of the factors is
+$1+O(\ell^{-2})$. Summation at $Q=W$ gives a lower bound
+$\gg N/(\log N)^6$ for the total squared mass on $\mathcal G_N$.
+
+For the fourth moment take the smaller primorial $Q$ of
+\cite[Section~3]{poly}, which divides $W$. Choose a fixed smooth
+$f$ supported in $[0,1/200]$ with $f(0)=1$. On $\mathcal G_N$
+we have $\lambda_f(n+r)=1$. Insert this extra factor and enlarge
+the summation to all allowed classes modulo $Q$. The fourth power
+of a fixed finite sum is bounded in absolute value by a constant
+times the sum of the fourth powers of its terms. Apply
+\cite[Proposition~4.2, (47), journal Proposition~14]{poly}
+to each resulting six-variable tensor with all powers four and
+all divisor-function exponents zero. Each allowed class contributes
+$O(N/(Q\mathcal B_Q^6))$. Thus
+\[
+ \sum_{n\in\mathcal G_N}|\mathcal A(n)|^4
+       \ll N/(\log N)^6,\qquad
+ |\mathcal G_N|\gg N/(\log N)^6
+\]
+by the same class count and Cauchy--Schwarz.
+
+For each $n\in\mathcal G_N$ choose a qualifying pair. For any
+fixed pair of positions its prime start determines $n$. Hence
+for each fixed tuple and every sufficiently large $N$, at least
+one of its finitely many differences $d$ and odd counts $b\le11$
+has $P_{d,b}(3N)\gg N/(\log N)^6$, with a tuple-dependent constant.
+To make the scales common, take a diagonal subsequence $x_j$ of
+$3N$ along which
+\[
+     \min\{1,P_{d,b}(x_j)(\log x_j)^6/x_j\}
+\]
+converges for every positive even $d$ and every such $b$.
+Let $S_*$ contain exactly the $d$ for which some limit is positive.
+For each tuple the maximum of the finitely many relevant limits
+is positive. Thus $S_*\subseteq S$ satisfies \eqref{eq:sixhit}.
+
+We now use only \eqref{eq:sixhit}, writing $S$ for either set. For the
+admissible-set approach to densities of differences, compare
+\cite[Section~2]{gkkl}. Here we extend a set in both directions
+and retain the costs of the individual residue classes.
+
+\subsection{A finite extension rule}
+Put $g=2/\gcd(m,2)$, $M=mg$, and $E=\{n\ge1:Mn\in S\}$.
+It suffices to show that $E$ has at least $L/6-O_M(1)$ or
+$L/5-O_M(1)$ elements in any interval of length $L$, according
+as $3\nmid M$ or $3\mid M$. Indeed the multiples $gn\in I$
+correspond to an interval of $L/g+O(1)$ possible $n$.
+
+Call a list of distinct integers free if none of its absolute
+pairwise differences belongs to $E$. Use modulus $Q=15$ if
+$3\nmid M$ and $Q=5$ otherwise. For each list of at most five
+residues modulo $Q$ that is realized by a free list, choose one
+such realization. Repetitions of residues are allowed. There are
+finitely many choices to make, so some $B=B(E,Q)$ bounds the
+absolute values of all the chosen integers.
+
+Take an interval $J$ of $L$ positive integers and set
+$v=\lfloor(L-2B)/Q\rfloor$. We may assume $v>0$.
+For $r\in\mathbb Z/Q\mathbb Z$ define
+\[
+ x_r=\frac{\#\{n\in J\cap E:n\equiv r\bmod Q\}}{v},
+ \qquad y_r=\frac{x_r+x_{-r}}2 .
+\]
+In particular $y$ is symmetric and $\sum_r y_r=|J\cap E|/v$.
+From a realizable residue list $h_1,\ldots,h_j$, we may append
+$r$ whenever
+\begin{equation}\label{eq:extendcost}
+                   \sum_{i=1}^j y_{r-h_i}<1 .
+\end{equation}
+To see this, use the fixed realization and remove $B$ integers
+from each end of $J$. The resulting interval and its negative
+each contain at least $v$ candidates in class $r$, all outside
+$[-B,B]$. Their distances from the fixed integers belong to $J$.
+For position $i$ at most $v(x_{r-h_i}+x_{h_i-r})$ candidates
+have forbidden distance, counting the two intervals together.
+The union bound proves \eqref{eq:extendcost}. After each step we
+may switch to the chosen realization of the new residue list.
+This is why the loss at the endpoints stays bounded independently
+of $J$.
+
+\subsection{Two rows and four columns}
+Suppose $3\nmid M$. Identify a residue modulo 15 by its row
+modulo 3 and its column modulo 5. Let $X$ be the sum of $y$ in
+row zero and $Y$ the sum in either other row, equal by symmetry.
+Suppose for contradiction that $X+2Y<5/2$. We will construct
+a free list of six integers in at most two rows and four columns.
+After multiplication by $M$ this is an admissible set, since $M$
+is even and every prime above five exceeds the size of the set.
+This contradicts \eqref{eq:sixhit}.
+
+If the requested row already contains $a$ entries and the other
+row contains $b$, the sum of the costs in \eqref{eq:extendcost}
+over all five columns is $aX+bY$. Thus any prescribed set of
+more than $aX+bY$ columns contains an available column.
+
+\begin{enumerate}
+\item If $X<4/5$, stay in row zero and use any four columns.
+Even the last step costs at most $5X<4$ in total.
+\item Suppose $4/5\le X<1$. If $y_0<1/5$, use a single cell
+six times. Otherwise take four distinct columns in row zero.
+Each unused column costs at most $X$ because the differences
+from the previous columns are distinct. In row one use two of
+those columns whose difference minimizes $y_{(0,c)}$ over
+$c\ne0$. Every nonzero difference occurs among four columns,
+since any two four-element subsets of five columns intersect.
+Each of the two additions costs at most $Y$ from row zero. The
+second has one further cost at most $(X-1/5)/4$ by averaging.
+Now $Y+(X-1/5)/4<1$.
+\item If $1\le X<5/3$, place four entries in row zero with
+all five columns available, using $3X<5$. Choose four columns
+containing the ones used. Add two entries in row one within
+these columns, using $X+4Y<5-X\le4$.
+\item If $5/3\le X<5/2$, place three entries in row zero using
+$2X<5$. Choose three columns containing the ones used. Add two
+entries in row one within them, using $X+3Y<3$. For the last
+entry in row one use any of the five columns, since $2X+3Y<5$.
+This adds at most one new column.
+\end{enumerate}
+Consequently $|J\cap E|\ge(5/2)\lfloor(L-2B)/15\rfloor$.
+
+\subsection{When the multiplier absorbs three}
+If $3\mid M$, only the columns modulo five matter. If
+$\sum_r y_r<1$, use the successive columns
+\[
+                         0,\ 1,\ 2,\ 3,\ 0,\ 2 .
+\]
+The first four steps use distinct columns. On the fifth step
+the differences are again distinct. On the last they are
+$2,1,0,-1,2$, of total cost $y_0+2y_1+2y_2<1$ by symmetry.
+The six scaled entries miss a residue modulo five and are
+multiples of six, again contradicting \eqref{eq:sixhit}.
+Thus $|J\cap E|\ge\lfloor(L-2B)/5\rfloor$, proving
+Theorem~\ref{thm:density}.
+
+\paragraph{Sharpness of the combinatorial implication.}
+The construction for $m=1$ is the single congruence class example
+of \cite[proof of Lemma~3.1]{gkkl} with modulus 12.
+Fix $m$ and put $K=6$ if $3\nmid m$, $K=5$ otherwise.
+Take the positive even integers not divisible by $m$ together
+with the positive multiples of $MK$. This set satisfies
+\eqref{eq:sixhit}. Indeed all differences of an admissible
+six-element set are even. If all are divisible by $m$, translate
+one point to zero and divide through by $M$. For $K=6$ the
+result occupies at most two classes modulo three, hence at most
+four modulo six. For $K=5$ there are only five classes. In either
+case two entries coincide modulo $K$. The inverse image under
+$n\mapsto mn$ is exactly the multiples of $gK$. This attains the
+claimed slope for the abstract problem. The actual prime shifts
+could have greater density.
+
+The bounded error for $m=1$ cannot be uniform over all sets
+satisfying \eqref{eq:sixhit}. For example, delete $[A,2A)$ from
+the even positive integers. Among three increasing integers of the
+same parity, either a successive difference lies outside this
+interval or their sum does. The remaining set therefore still
+satisfies \eqref{eq:sixhit}, for arbitrarily large $A$.
+
+\begin{leanbox}[Residue calculations]{ConferenceNotes.Conf2Round23.Island2}
+Theorems \texttt{density\_cases}, \texttt{mod5\_difference}
+and \texttt{six\_admissible} check the rational case inequalities,
+the four-column difference property and the admissibility test for
+six even integers. Theorems \texttt{dilates\_columns} and
+\texttt{dilates\_densities} check the six columns and the four slopes.
+The finite extension rule and its application to
+prime shifts are proved above.
+\end{leanbox}
+
+\subsection{Prime or three factors on twelve positions}
+
+Write $P^{(3)}_{d,b}(x)$ for the count of prime starts up to $x$
+with the same squarefreeness condition, exponent $1/92$ and
+$b\in\{1,3\}$. The argument below uses two more primes in the
+modulus for the extension rule.
+
+\begin{theorem}\label{thm:twelve}
+There is a set $S_3$ of positive even shifts and a common sequence
+$x_j\to\infty$ such that for each $d\in S_3$ and some fixed
+$b=b(d)\in\{1,3\}$,
+\[
+ P^{(3)}_{d,b}(x_j)\gg_d x_j/(\log x_j)^{12}
+ \quad\text{for all sufficiently large }j.
+\]
+For every fixed positive integer $m$ and interval $I$ of $L$
+positive integers,
+\[
+ \#\{n\in I:mn\in S_3\}\ge
+ \begin{cases}
+   \gcd(m,2)L/35-O_m(1)&(7\nmid m),\\
+   \gcd(m,2)L/30-O_m(1)&(7\mid m).
+ \end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+The first row of Section~\ref{sec:fifth} applies to any fixed
+admissible twelve positions with the largest one spare. It gives
+a strictly positive weighted surplus in units
+$N/(W\mathcal B^{12})$ per allowed class. The amplitude here
+already has twelve tensor slots. Summing over the allowed classes
+and applying (47) of \cite{poly} to fourth powers as above gives
+$\gg N/(\log N)^{12}$ successful integers. The diagonal argument
+gives a set $S_3$ meeting the positive differences of every such
+tuple. One may take a further subsequence of the scales for
+Theorem~\ref{thm:density}.
+
+Keep $g=2/\gcd(m,2)$ and $M=mg$. Use the finite extension rule
+with $E=\{n\ge1:Mn\in S_3\}$, lists of length at most eleven
+and $Q=15\cdot7\cdot11=1155$. Put $H=6$ if $7\nmid m$ and
+$H=7$ otherwise. Fix any $H$ allowed residues modulo seven.
+We claim that
+\[
+                      \sum_r y_r\ge11H .
+\]
+Assume the contrary. We will append twelve residues whose
+reductions modulo 15, in order, are
+\[
+ (w_1,\ldots,w_{12})=(0,1,3,6,7,10,1,10,7,3,6,0).
+\]
+This list uses two rows modulo three and four columns modulo five.
+At step $j$ the costs of all lifts of $w_j$ modulo $Q$ sum to
+\[
+ C_j=\sum_{i<j}Y_{w_j-w_i},\qquad
+ Y_a=\sum_{r\equiv a\bmod 15}y_r .
+\]
+This identity holds regardless of the previously chosen lifts.
+Put $z=(Y_0,2Y_1,\ldots,2Y_7)$ using $Y_{-a}=Y_a$.
+Then $2C_j=A_j\cdot z$, where $(A_j)_0$ is twice the number of
+earlier occurrences of $w_j$ and $(A_j)_a$ counts earlier
+differences $\pm a$ for $1\le a\le7$.
+Every entry of $A_j$ is at most two, so $C_j<11H$.
+Among the $11H$ allowed lifts at least one has cost less than one.
+
+Whenever possible choose such a lift reusing a residue modulo
+eleven. If $v_j$ residues modulo eleven have already occurred,
+a new residue is necessary only if $C_j\ge Hv_j$, since there
+are $Hv_j$ allowed lifts using old residues. Suppose that at most
+one step reuses an old residue. Let $r$ be that step, or put
+$r=12$ if none does. For every $j\ne r$,
+\[
+                C_j\ge H(j-1-\ind_{j>r}).
+\]
+In each row below $J$ is a list of indices omitting $r$, with
+repetitions counted. The next column gives $\sum_{j\in J} A_j$
+by direct enumeration, and the last gives
+$V=\sum_{j\in J}(j-1-\ind_{j>r})$.
+\begin{center}
+\begin{tabular}{rllr}
+\hline
+$r$ & $J$ & $\sum A_j$ & $V$\\
+\hline
+2 & $5,5,10,11,12$ & $(6,6,2,6,6,4,5,6)$ & 33\\
+3--5 & $2,6,6,7,10$ & $(4,2,3,4,4,3,4,4)$ & 22\\
+6 & $3,5$ & $(0,1,1,1,1,0,1,1)$ & 6\\
+7--12 & $2,6$ & $(0,1,0,1,1,1,1,1)$ & 6\\
+\hline
+\end{tabular}
+\end{center}
+The largest entry $a$ in each sum satisfies $11a\le2V$.
+Consequently $2HV\le2\sum_{j\in J} C_j<11Ha\le2HV$,
+a contradiction. At least two steps reuse a residue, so the
+twelve integers miss a residue modulo eleven. After scaling by
+$M$ they also miss a residue modulo seven, even when $H=7$,
+and form an admissible tuple. This contradicts freeness.
+
+Thus $|J\cap E|\ge11H\lfloor(L-2B)/1155\rfloor$ for an interval
+$J$ of length $L$. Passing to the multiples of $g$ proves the
+stated bounds.
+\end{proof}
+
+For comparison, the positive multiples of 30 meet every admissible
+twelve-tuple since at most eight classes modulo 30 can occur.
+Thus for $m=1$ the optimal slope from the abstract condition lies
+between $1/33$ and $1/30$ after the improvement in
+Theorem~\ref{thm:translated}. The same example attains the slope
+$1/30$ for $m=7$.
+
+\subsection{Seven positions and a sharp interval bound}
+
+\begin{theorem}\label{thm:seven}
+For each of $(b_0,t)=(5,360),(7,96)$ there is a set $S_{b_0,t}$
+of positive even shifts with the following properties.
+For each $d\in S_{b_0,t}$ there is a fixed odd $b(d)\le b_0$ such
+that the number of primes $p\le x_j$ with $p+d$ squarefree,
+$\Omega(p+d)=b(d)$ and $\Pmin(p+d)>p^{1/t}$ is
+$\gg_d x_j/(\log x_j)^7$ for all sufficiently large $j$.
+The sequence $x_j\to\infty$ can be shared by all theorems
+of this section. For each fixed positive integer $m$ and interval
+$I$ of $L$ positive integers,
+\[
+ \#\{n\in I:mn\in S_{b_0,t}\}
+ \ \ge\ \frac{\gcd(m,2)L}{2K}-O_m(1),
+ \qquad K=\begin{cases}
+ 9&3\nmid m,\\
+ 7&3\mid m,\ 7\nmid m,\\
+ 6&21\mid m.
+ \end{cases}
+\]
+All these slopes are optimal under the sole assumption that the
+set meets the positive differences of every admissible seven-tuple.
+\end{theorem}
+
+\begin{proof}
+The two distance-20 rows of Theorem~\ref{thm:d20-b5} apply to any fixed
+admissible seven-tuple with the largest position spare. As in
+Theorem~\ref{thm:twelve}, the fourth moment now has seven tensor
+slots, giving $\gg N/(\log N)^7$ successful integers per tuple
+after summing classes and applying Cauchy--Schwarz. Pass to
+successive subsequences for the two rows. The resulting sets of
+shifts each meet every admissible seven-tuple.
+
+As before put $g=2/\gcd(m,2)$, $M=mg$, and
+$E=\{n\ge1:Mn\in S_{b_0,t}\}$. Use the extension rule
+\eqref{eq:extendcost} with lists of length at most six. We prove
+$\sum_r y_r\ge Q/K$ by constructing a free list of seven
+positions admissible after scaling by $M$ if this fails.
+
+\paragraph{Four positions in one row and three in another.}
+If $3\nmid m$, set $Q=105$. Let $X$ be the mass of $y$ in row
+zero modulo three and $Y$ the mass in either other row. Suppose
+$X+2Y<105/9$. Take four positions in row zero, since even on
+the fourth step the total cost over its 35 lifts is at most
+$3X<35$. Choose four columns modulo five containing all the
+ones used so far. In row one append three positions in these
+columns. On the last step restrict also to six residues modulo
+seven containing those already used. At each of the three steps
+there are at least $4\cdot6=24$ lifts available for testing.
+The sum of their costs is at most the cost over the whole row,
+\[
+                 2X+4Y<70/3<24.
+\]
+Thus each step succeeds. Only two rows, four columns and at
+most six residues modulo seven occur.
+
+\paragraph{When three divides the multiplier.}
+For $7\nmid m$ take $Q=35$ and write $u_c$ for the sum of $y$
+over the seven lifts of column $c$ modulo five. For $7\mid m$
+take $Q=5$ and put $u_c=6y_c$. In either case the assumed
+failure gives $\sum_c u_c<5$. A column with total cost in the
+$u$ variables less than six can be appended. Indeed, for $Q=35$
+one can test six lifts containing all previously used residues
+modulo seven, and for $Q=5$ the cost in $y$ is less than one.
+
+Relabel the columns by multiplication by a unit so that
+$a=u_0$, $b=u_1=u_{-1}$ and $c=u_2=u_{-2}$ satisfy $b\le c$.
+If $a<1$, use column zero seven times. Otherwise use
+\[
+                    0,\ 1,\ 2,\ 3,\ 0,\ 2,\ 1.
+\]
+Through step six the counts of differences $0,\pm1,\pm2$
+are bounded componentwise by $(1,2,2)$, so the cost is below
+five. At step seven the counts are $(1,4,1)$. The cost is
+$a+4b+c=(a+2b+2c)+2b-c<6$ since $4b\le 2b+2c<5-a\le4$.
+This again gives an admissible tuple after scaling, a contradiction.
+
+The bound $\sum_r y_r\ge Q/K$ gives $|E\cap J|\ge |J|/K-O_M(1)$.
+Passing to multiples of $g$ proves the assertion. For sharpness
+take the positive even nonmultiples of $m$ together with all
+positive multiples of $MK$. If every difference is divisible by
+$m$, translate and divide the seven positions by $M$. When $K=9$
+they miss a class modulo three and so occupy at most six classes
+modulo nine. When $K=7$ they miss a class modulo seven. When
+$K=6$ there are only six classes. Thus some positive difference
+is a multiple of $MK$, and the inverse image of this example under
+$n\mapsto mn$ consists exactly of the multiples of $gK$.
+\end{proof}
+
+\subsection{Translated pairs and an eleven-cycle}\label{sec:translated}
+
+The first slope of Theorem~\ref{thm:twelve} can be increased for
+the same set $S_3$. If a difference class between two rows modulo
+three has small mass, we use a translation in that class to share
+the cost of two extensions. We choose the columns modulo five
+to fit the translation.
+
+\begin{theorem}\label{thm:translated}
+For $7\nmid m$ we have
+\[
+       \#\{n\in I:mn\in S_3\}
+       \ \ge\ \frac{\gcd(m,2)}{33}L-O_m(1).
+\]
+\end{theorem}
+
+\begin{proof}
+Retain $Q=1155$, $Y_a$, $C_j$, $A_j$ and $z$ from the proof of
+Theorem~\ref{thm:twelve}. Suppose $T=\sum_r y_r<70$.
+We again construct a free list of twelve residues missing a
+class modulo each of $3,5,7,11$.
+
+\paragraph{When every class between rows has mass at least one.}
+Suppose $Y_a\ge1$ for $3\nmid a$. Use the word
+\[
+                  (7,0,1,13,1,10,12,10,6,3,3,6)
+\]
+modulo 15. It occupies two rows and four columns. Directly
+counting the earlier differences gives $(A_j)_i\le2$ and
+\[
+ \left(\sum_{i\in\{1,2,4,5,7\}}(2-(A_j)_i)\right)_{j=1}^{12}
+       =(10,9,9,9,9,9,5,8,4,4,4,4).
+\]
+Since $2C_j=A_j\cdot z$ and $z_i=2Y_i$ on these five coordinates,
+$C_j\le T-4<66$. Fix six classes modulo seven and prefer a lift
+reusing a class modulo eleven. If at most one reuse occurs,
+take $r$ as in Theorem~\ref{thm:twelve}. With the same notation
+for $J$ and $V$ we obtain
+\[
+\begin{array}{c|l|l|r}
+r&J&\sum_{j\in J} A_j & V\\ \hline
+2,\ldots,7&9,11,11,12&(6,2,4,6,6,6,6,6)&35\\
+8,\ldots,12&2,2,5,7&(2,2,1,2,2,1,1,2)&12
+\end{array}
+\]
+In either case the maximum entry $a$ of the sum satisfies
+$12V\le 2\sum_{j\in J}C_j\le aT<70a\le12V$, a contradiction.
+
+\paragraph{When some class between rows has mass below one.}
+Write residues in coordinates modulo $3,5,7,11$. By symmetry
+some class $(1,s)$ modulo $3,5$ has mass below one.
+Among its lifts $(1,s,0,t)$ choose $\tau$ with $y_\tau<1/11$.
+We append six pairs $(h,h+\tau)$ with bases $h=(0,c,u,v)$.
+They use at most six classes modulo seven. On the base row put
+\[
+             q(h)=y_h+y_{h-\tau}+y_{h+\tau}.
+\]
+This symmetric function has total mass $T$ since the three
+summands run through the three rows. For earlier bases $h_i$
+we can append a pair whenever
+\[
+                 \sum_i q(h-h_i)<1-y_\tau .
+\]
+Indeed each of the two costs in \eqref{eq:extendcost} includes
+the same within-row contribution $\sum_i y_{h-h_i}$ and one
+of the two cross-row sums. The second also includes $y_\tau$.
+Only the residues need to be translates. Put $q'=q/(1-y_\tau)$,
+of total mass $T'<77$.
+
+Choose $e=s$ if $s\ne0$ and $e=1$ otherwise. Use base columns
+$0,e,-e$ so that the translates together with the bases occupy
+at most four columns. Write $a,b,c$ for the masses of $q'$ in
+columns $0,e,2e$, respectively. Then $a+2b+2c=T'$. We use
+one of two base column lists, in units of $e$,
+\[
+       (0,0,1,-1,1,-1),\qquad (0,1,-1,0,1,-1).
+\]
+In either list the counts of earlier differences $0,\pm1,\pm2$
+are at most $1,2,2$, respectively. Thus whenever all 77 lifts
+are allowed the total cost in $q'$ is at most $T'<77$.
+
+Start with base zero. If $a<7$, use the first list and require
+$v=0$ at the second base. The seven choices have total cost
+$a<7$. As the first two pairs then coincide modulo eleven,
+at most ten residues occur even with unrestricted later lifts.
+
+If $a\ge7$, use the second list. Here $b+c<35$. When $t=0$
+there is no restriction modulo eleven. Otherwise measure $v$
+in units of $t$. Each pair now occupies an edge $\{v,v+1\}$
+of the eleven-cycle. Allow $0,\pm1,\pm3$ at the second base.
+The 35 choices have total cost at most $b<35$. At the third
+base the total cost is at most $b+c<35$. At least six values
+of $v$ are safe, giving at least 42 choices.
+
+To see this, six edges covering all eleven vertices would have
+six distinct starts with cyclic gaps $1,2,2,2,2,2$ in some order.
+A repeated start is therefore safe. For a second start of zero
+all third choices work. For second starts 1 and 3 the following
+third starts prevent a cover, by listing the possible gaps:
+\[
+ \begin{array}{c|l}
+ 1&0,1,2,4,6,8,10\\
+ 3&0,3,4,6,8,10
+ \end{array}
+\]
+Negate the lists for negative second starts, since negation
+preserves the gap condition. The final three bases are unrestricted.
+
+This completes a free list in either case. Scaling by $M$ gives
+the forbidden admissible tuple. Hence $T\ge70$, giving the
+assertion since $70/(2Q)=1/33$.
+\end{proof}
+
+\subsection{Twelve positions on multiples of three}
+
+\begin{theorem}\label{thm:triple-dilates}
+For $3\mid m$, the set $S_3$ of Theorem~\ref{thm:twelve} satisfies
+\[
+ \#\{n\in I:mn\in S_3\}\ge
+ \gcd(m,2)L
+ \begin{cases}
+ 3/77 & 7\nmid m,\\
+ 1/22 & 7\mid m
+ \end{cases}
+ -O_m(1).
+\]
+For $21\mid m$ the slope is best possible under the sole assumption
+that the set meets the differences of every admissible twelve-tuple.
+\end{theorem}
+
+\begin{proof}
+Since $3\mid M$, use $Q=385$ with coordinates modulo $5,7,11$.
+Put $H=6$ for $7\nmid m$ and $H=7$ otherwise. Suppose the total
+mass $T$ of $y$ is below $5H$. Write $a,b,c$ for the masses in
+columns $0,1,2$ modulo five. Relabel by a unit so that $b\le c$.
+By symmetry $a+2b+2c=T$.
+
+\paragraph{Two repetitions modulo eleven.}
+Let $U$ be the mass on residues with last coordinate zero. Take
+$\tau=(s,u,0)$ with $y_\tau\le U/35<1$. Start the free list
+with $0,\tau$. For the next pair $h,h+\tau$ test all $140$
+choices $h=(r,w,v)$ with $r=\pm1$, $w$ arbitrary and $v\ne0$.
+A sufficient condition for both successive extensions is
+\[
+               y_h+y_{h-\tau}+y_{h+\tau}+y_\tau<1.
+\]
+Summing the left side over these choices gives at most
+$3(T-U)+140U/35\le4T<140$. Indeed each of the first three
+terms samples distinct residues with last coordinate nonzero.
+We now have four positions in just two classes modulo eleven.
+No further restriction modulo eleven is needed.
+
+\paragraph{Eight more columns.}
+Up to translation the multiset of columns $0,s,r,r+s$ is one
+of the three prefixes below. The entries are digits modulo five.
+For the remaining positions use the indicated list in order.
+\[
+\begin{array}{c|c|c}
+ \text{prefix}&5a\ge T&5a<T\\ \hline
+ 0011&23330122&00000000\\
+ 0112&03330122&00000000\\
+ 0123&00223311&00000100
+\end{array}
+\]
+For each new column let $i,j,k$ count earlier differences
+$0,\pm1,\pm2$, respectively. The cost summed over all 77 lifts
+is $ia+jb+kc$. In every step this is at most $11T/5$. Here
+are direct checks of the linear inequalities. In both lists
+$i+2k\le11$ and $i+j+k\le11$. The middle lists also satisfy
+$i\le2$, and the right lists satisfy $k\le4$ and $j+k\le8$.
+These test the vertices of the two regions for $(a,b,c)/T$.
+The shared vertices are $(1,0,2)/5$ and $(1,1,1)/5$.
+The remaining vertices are $(1,0,0)$ in the middle case and
+$(0,0,1)/2,(0,1,1)/4$ in the right case. The case $T=0$
+is immediate.
+
+Fix $H$ residues modulo seven containing those used in the first
+four positions. The $11H$ permitted lifts at each step have total
+cost at most $11T/5<11H$. We obtain a free list missing a column
+modulo five and a class modulo eleven, admissible after scaling
+by $M$. This contradiction proves $T\ge5H$. Passing to multiples
+of $g$ gives the slopes $5H/(2Q)$ times $\gcd(m,2)$.
+
+For sharpness when $21\mid m$, take the positive even nonmultiples
+of $m$ together with all positive multiples of $11M$. If all
+differences in an admissible twelve-tuple are multiples of $m$,
+they are multiples of $M$ by parity. Translate and divide by $M$.
+Two of the twelve integers coincide modulo eleven. Thus the example
+meets the required differences, and its inverse image under
+$n\mapsto mn$ consists of the multiples of $11g$.
+\end{proof}

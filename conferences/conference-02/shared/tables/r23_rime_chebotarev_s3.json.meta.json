@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Vatwani-Wong (IJNT 2017) Eq. (4.2) + Prop. 4.6 + Thorner (2014) + RS62",
+  "note": "Five genuinely non-abelian S_3 Chebotarev bounded prime-gap world records (disc +229, Ramanujan tau mod 23, x^2+xy+15y^2, x^2+xy+6y^2, X_0(11) rk=0 twists)"
+}

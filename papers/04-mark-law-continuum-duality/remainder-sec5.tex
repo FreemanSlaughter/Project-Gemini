@@ -1,0 +1,160 @@
+\subsection{Lower bound by moving partitions}
+For a light list $S$ append the part $1-\sum S$. This part exceeds
+half and is invisible to every mark. Boolean inversion over sublists
+of $S$ now gives $|\kappa(S)|\le2^{|S|}$ almost everywhere, since
+each of the finitely many subset projections preserves null sets
+under pullback. In particular $0\le Z\le2$.
+
+Take signed multipliers $y_L$ for grouped lists, write $c_q$ for
+the aggregate coefficient of each kernel type, and put
+$P=\sum_L(y_L)_+$. Each row gives $y_LJ(L)\le(y_L)_+$.
+On substituting $\kappa((u))=1-Z(u)/2$ this gives
+\[
+ \frac12\sum_{|q|=1}c_q\,\mathbb{E} Z(u_q)
+ \ \ge\ \sum_{|q|=1} c_q-P-
+          \sum_{|q|>1}2^{|q|}|c_q|.
+ \tag{*}
+\]
+Here a type includes the joint distribution of its arguments.
+Thus cancellation takes place before bounding the remaining terms.
+We describe how the certificate obtains densities for the singleton
+terms. All mesh coordinates below are in units of $1/800$.
+
+\paragraph{A distinguished remainder.}
+For $2\le m\le8$, take $t$ uniform in an interval with mesh endpoints
+inside $1/(2m+2)<t<1/(2m)$, allowing equality at endpoints.
+Start with $2m$ ordinary parts $t$ and the remaining part $1-2mt$.
+For a partition $p$ of $r\le2m$, group the ordinary parts into
+blocks of sizes $p_i$ and merge all unused parts into the remainder.
+The resulting list has entries $p_i t$ and $1-rt$.
+A subpartition $q$ of ordinary blocks contributes when $\sum q\le m$.
+With the remainder included the condition is $r-\sum q>m$.
+The latter type is encoded by prefixing $-r$ to $q$.
+Multiplicities are products of binomial coefficients. For singletons
+the resulting uniform intervals are the images under $t\mapsto jt$
+or $t\mapsto1-rt$.
+
+\paragraph{Other rows.}
+For an odd number $k$ of parts with integer centres summing to 800,
+add $(s,\ldots,s,-(k-1)s)$, with $s$ uniform on $(-1,1)$.
+Both endpoint tests ensure that a subset is light throughout the
+open path exactly when its cardinality is at most $(k-1)/2$.
+Group according to a partition of $k$ after a uniform permutation.
+In (*) a singleton block of size $r$ averages over all $\binom{k}{r}$
+choices. Its displacement is uniform with radius $r$, or $k-r$
+if the last slot occurs. The checker normalises each positive
+right side to one.
+
+Balanced triples satisfy $\sum_i Z(u_i)\ge4$ by $J\le1$.
+For triple centres add a random permutation of
+$(2s-1,2s,1-4s)$ with $s$ uniform on $(0,1/2)$, giving three
+uniform marginals of radius one. Finally,
+$Z(u)+Z(1/2-u)\ge2$ almost everywhere. Indeed let the third
+part approach $1/2$ from below in the triple inequality, bound
+its value by two and use translation continuity in $L^1$
+along a sequence of admissible slices. Average this pair over a
+mesh cell and its reflection.
+
+\paragraph{Why almost-everywhere constraints suffice.}
+Trim the ends of the paths first. Thicken the ordinary parts in
+the remainder construction by independent identically distributed
+small smooth perturbations, deducting the sum from the remainder.
+For the other interior paths use small smooth noise on the sum
+hyperplane. All strict subset comparisons persist. Each grouping
+maps onto its simplex with full relative rank. Exchangeability in
+the first construction and uniform permutation in the second
+preserve the common laws of types in (*). After applying (*), send
+the noise and then trimming to zero. The singleton marginal densities
+converge in $L^1$ by translation continuity and bounded discarded mass.
+
+Let $D$ be the resulting signed step density against $Z$ and $R$
+the total reward. Using the midpoint tangent $\ell$ to $1/(1-u)$
+on each mesh cell gives
+\[
+ (\log 2)\Phi(Z)\ge R-2\int_0^{1/2}(D-\ell)_+\,du.
+\]
+The 262 ordinary rows and 2628 distinguished rows give
+$R>0.84835101662$ after residual charges and the integral is
+below $0.00028206416$. The checker retains exact fractions and
+bounds $\log 2$ above using twenty terms of $2\operatorname{arctanh}(1/3)$
+with a geometric tail.
+
+\subsection{Upper bound by a polynomial switch}
+Scale all shares by 18. Let $T$ be the sum of those at most one.
+Ignore the part above nine, if present. Write the $n$ remaining
+parts as $p_i+f_i$ with $1\le p_i\le8$ integral and $0<f_i\le1$.
+Let $E$ count pairs of these parts whose actual sum is at most nine.
+With $B=10^{18}$ and $D_0=10^{25}+19B$ use
+\[
+ D_0 J=B(n+T)+c_E E+
+ \sum_{A,j}T^j\left(c_{p_A,j,0}+\sum_{i\in A}f_i c_{p_A,j,p_i}\right).
+\]
+Here $A$ runs over indexed subsets of the $n$ parts, $p_A$ is sorted,
+$1\le |A|+j\le7$ and $\sum_{i\in A}(p_i+1)+j\le9$.
+Use a second polynomial $J+\Delta$ with the tabulated coefficient
+increments and constant term. Every monomial of $\Delta$ uses at
+most eight units of marked mass and its pair-count increment is zero.
+For $t=\sum_{u_i\le1/234}u_i$ set
+\[
+ J_*=J+\tfrac12(1-T_{13}(1-2t))\Delta,
+\]
+where $T_{13}$ is the Chebyshev polynomial of the first kind.
+This interpolates pointwise between the two polynomials. Expanding
+powers of the sums and grouping repeated indices gives a kernel
+supported up to $8/18+13/234=1/2$ for the correction. The switch
+vanishes at zero, so the constant increment creates no empty mark.
+
+For completeness, fix the bin list with sum $s<18$. A pair with
+label sum at most seven always counts, and one with sum at least
+nine never counts. Two disjoint pairs above nine are impossible.
+An intersecting family of pairs is contained in a star or a
+triangle, giving the additional bound
+$E\ge\binom n2-\max(n-1,3)$. Check both endpoints of this enclosure.
+For each fixed $T$ the remaining expression is affine in the $f_i$.
+Their closed cube is cut by $\sum f_i=18-s-T$ without a giant,
+or by $\sum f_i\le9-s-T$ with one. At any vertex all but at most
+one coordinate are binary. For $T=l+r$ with $l$ integral and
+$0\le r\le1$, a fractional coordinate equals $1-r$.
+On each resulting interval the degree is at most eight.
+All Bernstein coefficients for both numerators lie in $[0,D_0]$
+(202416 comparisons per polynomial). This proves feasibility.
+
+On a semiprime the extra term occurs only for $u\le1/234$.
+Integrate the polynomials on each interval by rescaling to $[0,1]$
+and using 26 terms of the geometric expansion for $1/(m-r)$.
+For a monomial $r^j$ the omitted integral lies between zero and
+$m^{-26}/(m-1)$, with $m>1$. Taking the appropriate endpoint for
+each coefficient gives $\Phi<1.371985591$.
+
+\paragraph{Reproduction.}
+Run \texttt{python3 -I r23\_sec5.py} in \texttt{shared/tables/}
+with \texttt{r21\_i2\_remainder800.json} and \texttt{r23\_sec5.json}.
+The latter stores integer coefficients in the checker's key order.
+Moving either endpoint inwards by $10^{-9}$ fails the respective
+rational certificate. This finishes Theorem~\ref{thm:bracket}.
+
+\paragraph{Why a fixed kernel order restores the cap.}
+Suppose only $a\ge0$ and all kernels above order $d$ vanish.
+On any light list with its giant remainder, insert $j$ of $N$
+tiny slots chosen uniformly, adjusting the giant. Almost every
+choice works for every subset by Fubini. The mean mark sum $P(j)$
+has degree at most $d$, since a given set of $r$ slots occurs
+with probability $\binom jr/\binom Nr$. At even full length
+$P(j)\le1$ and at odd length $P(j)\ge0$. Interpolate at
+$1,2M,3M,\ldots,(d+1)M$ for odd $M$ and $N=(d+1)M$.
+The weights at zero alternate starting positive and tend to
+$1,0,\ldots,0$ by the Lagrange formula. This gives the missing
+inequality at zero in the limit, hence $0\le J\le1$ on light
+lists and $|\kappa(S)|\le2^{|S|}$ by inversion.
+
+For a balanced row average against a smooth probability density
+compactly supported away from all subset boundaries. Insert $j$
+independent slots uniform on $(0,\epsilon)$, deducting their sum
+from one old part. For fixed $N$ all old comparisons persist.
+In a marked term choose an unmarked old part as dependent
+coordinate, possible since the entire old list exceeds half.
+Translating the test density in the remaining coordinates removes
+the deduction at cost $o(1)$ by the kernel bound. Counting marked
+new slots then gives a polynomial as above with constant the
+original mean. Send $\epsilon$ to zero before $M$ tends to infinity
+and localise. This proves the cap almost everywhere.

@@ -1,0 +1,76 @@
+{
+  "slug": "r23_switch",
+  "tier": "Elementary finite counting",
+  "framework": "H4 class changes of original cost at most u+1 at primes 130000 to 650000 only. Compare against fine starred price.",
+  "note": "B lower bound exceeds the largest allowed budget. Relaxing the budget to the lower bound kills strict separation.",
+  "rationals": {
+    "D": {
+      "num": "82099816",
+      "den": "1"
+    },
+    "K": {
+      "num": "5089150",
+      "den": "1"
+    },
+    "retained": {
+      "num": "5087201",
+      "den": "1"
+    },
+    "moduli": {
+      "num": "40672",
+      "den": "1"
+    },
+    "movable": {
+      "num": "28010",
+      "den": "1"
+    },
+    "options": {
+      "num": "2001180",
+      "den": "1"
+    },
+    "paying": {
+      "num": "14911",
+      "den": "1"
+    },
+    "paid_choices": {
+      "num": "503694",
+      "den": "1"
+    },
+    "single": {
+      "num": "1029",
+      "den": "1"
+    },
+    "shared": {
+      "num": "2290",
+      "den": "1"
+    },
+    "cut": {
+      "num": "5268",
+      "den": "1"
+    },
+    "original": {
+      "num": "43129446",
+      "den": "1"
+    },
+    "best": {
+      "num": "7887505",
+      "den": "1"
+    },
+    "max_budget": {
+      "num": "7424986",
+      "den": "1"
+    },
+    "gap": {
+      "num": "462519",
+      "den": "1"
+    },
+    "red_budget": {
+      "num": "7887505",
+      "den": "1"
+    },
+    "red_gap": {
+      "num": "0",
+      "den": "1"
+    }
+  }
+}

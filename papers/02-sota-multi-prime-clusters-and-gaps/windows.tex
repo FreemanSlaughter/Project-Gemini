@@ -1,0 +1,88 @@
+\section{Shorter windows for the doubly divisible estimates}\label{sec:windows}
+
+\begin{proposition}\label{prop:windows}
+At the four dimensions of Theorem~\ref{thm:p8a-r2}, the following
+closed intervals each contain an admissible set of $k$ integers.
+\[
+\begin{array}{r|r|r|r|r}
+ m& k & \text{Left} & \text{Right} & \text{Diameter} \\ \hline
+ 2&2680&2446&26018&23572\\
+ 3&131000&-928474&715672&1644146\\
+ 4&6600000&-56581936&53514808&110096744\\
+ 5&320000000&-3420303629&3420303629&6840607258
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+We use the two constructions of Section~\ref{sec:shorter} at new
+parameters. For the first two rows, strike out the progressions
+listed in \texttt{r23\_d2\_tuples.json} inside the displayed
+intervals. There are $388$ and $12244$ exclusions respectively,
+one for each prime up to $k$. In both cases exactly $k$ integers
+remain, including the endpoints, as verified by
+\texttt{r23\_d2\_tuples.py}.
+
+For the third row take $u=28300000$ and the points $2(j-u)$ for
+$0\le j\le 2u$. Removing the multiples of odd primes through
+$300000$ leaves $6940774$ points. For each larger prime through
+$k$, delete the least occupied index class among $0,\ldots,8191$
+in increasing prime order, selecting the smallest index on ties.
+There are $46212$ nonempty deletions. Of the $6783175$ survivors,
+exactly $k$ lie in the indicated interval.
+
+For the last row begin with the $333332612$ signed primes
+$\pm p$ for $48000000<p\le3550000001$. At each of the $14387062$
+primes $q$ between the lower cutoff (exclusive) and $k$ (inclusive),
+test even classes $2$ through $1024$ on this original set.
+Removing $\pm q$ only if all tests hit costs $1524136$ points.
+The remaining set misses a class modulo every prime up to $k$.
+Trimming the $11808476$ points outside the displayed interval
+leaves exactly $k$. Run \texttt{r23\_large\_check.cpp} compiled
+with C++17 separately with arguments $4$ and $5$ to reproduce the
+last two rows. In each construction removing an endpoint from the
+selected window leaves too few points for that witness. This
+control makes no assertion of optimality over other lists.
+\end{proof}
+
+For each row, $\mathrm{DHL}[k,m+1]$ from the argument of
+Theorem~\ref{thm:p8a-r2} gives $H_m$ at most the displayed diameter.
+The finite proposition is independent of the equidistribution input.
+
+\subsection{Four further dimensions}\label{sec:four-further}
+
+\begin{proposition}\label{prop:four-further}
+The following intervals each contain an admissible set of the
+indicated size $k$ including both endpoints.
+\[
+\begin{array}{r|r|r|r}
+k & \text{Left} & \text{Right} & \text{Diameter}\\ \hline
+2580&1226&23866&22640\\
+122000&-872626&651086&1523712\\
+5950000&-49958602&48467956&98426558\\
+290000000&-3083200891&3083200891&6166401782
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+Repeat the constructions of Proposition~\ref{prop:windows}. The first
+two lists in \texttt{r23\_d4\_windows.json} have $376$ and $11475$
+residues. Striking the indicated progressions leaves precisely the
+required numbers, as verified by \texttt{r23\_d4\_windows.py}.
+
+For the third row take $u=25000000$ and use the odd primes through
+$225000$ in the first stage. Of the $6225444$ resulting points,
+the least-occupancy rule on indices $0,\ldots,8191$ leaves $6042603$
+after $45134$ nonempty deletions of residue classes. Exactly $5950000$
+lie in the stated interval.
+
+For the last row start with the $295706840$ signed primes of absolute
+value in $(42000000,3130000001]$. Testing the same $512$ even classes
+for each of $13192043$ primes costs $1425384$ points in total. Trimming
+another $4281456$ outside the stated interval leaves $290000000$.
+The verifier \texttt{r23\_d4\_large.cpp} takes argument $4$ or $5$
+for these last two computations. Each endpoint belongs to the
+corresponding list, so deleting it leaves fewer than $k$ points.
+\end{proof}
+
+In row $m-1$ of this table, $2\le m\le5$, a proof of
+$\mathrm{DHL}[k,m+1]$ suffices to bound $H_m$ by the stated diameter.

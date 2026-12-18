@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Standalone stdlib red-controlled verifier for r23_rime_d5_chebotarev.json",
+  "note": "r23-010: Replays M_27400 score, all 2,992 primes + QR47 for h(-47) D_5 forms, and all 3 field-uniform D_5 prime-sieve branches + failing red controls"
+}

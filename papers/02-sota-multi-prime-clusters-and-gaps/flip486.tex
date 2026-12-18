@@ -1,0 +1,78 @@
+\subsection{Two uses of the unit Gram matrix}
+
+\begin{theorem}\label{thm:flip486}
+Suppose a nonprincipal real character is odd or has even conductor
+$D$. For either prescribed sign there are infinitely many pairs of
+consecutive primes in the full sequence of that sign with gap at
+most $486$, except that we use $510$ at $D=3$ and $492$ at $D=4$.
+\end{theorem}
+\begin{proof}
+Proposition~\ref{prop:palettemin} gives the two exceptional
+diameters, sharp for the admissible $50$-point problem. In all
+other cases we can change the sign as in Theorem~\ref{thm:flip494}.
+Use the admissible $89$ shifts of span $486$ in
+\texttt{r23\_flip486.json}. Failure implies $|X|\le9+Z$.
+Call a prime factor of the primitive conductor large if it exceeds
+$97$. We freeze unvaried local components at translations making
+all shifts units.
+
+\paragraph{A large factor above $243$.}
+Varying a prime $q>243$ gives distinct residues, so with $V$
+the sum of the other fixed signs, the second moment implies
+\[
+ 89-V^2/q\le81+19\cdot89/q,\qquad 8q\le1691+V^2.
+\]
+For another large factor $p$, let $Y_p$ have one row for each
+translation at $p$ making all shifts units, with entries the
+translated Legendre symbols. Write $b_p$ for its number of rows
+and $G_p=Y_p^\top Y_p$. For $101\le p\le271$ we check that
+$525 b_p I-89G_p$ is positive definite. Consequently the mean
+of $V^2$ over these rows is strictly below $525$ for any fixed
+choice of the other signs. For $p>271$ the corresponding mean is
+at most $89p/(p-89)<525$ by summing the squares over all
+translations and retaining at least $p-89$ unit rows.
+Thus if there are at least two large factors, the largest
+cannot be at least $277$, since $8\cdot277=1691+525$.
+
+\paragraph{Several large factors through $271$.}
+For a subset $J$ of these factors, take the entrywise product
+$G_J$ of their Gram matrices and put $b_J=\prod_{p\in J} b_p$.
+Independent uniform choices of unit rows give
+$\mathbb E X^2=u^\top G_Ju/b_J$ with $\|u\|^2=89$ for the
+remaining fixed signs $u$. Thus we now seek positive definiteness
+of $89G_J-81 b_J I$. A successful subset settles every superset.
+The verifier uses the integer elimination of Theorem~\ref{thm:flip494}
+for both directions of the matrix comparison.
+\[
+\begin{array}{c|rrr}
+ |J| & \text{tested after subsets}&\text{matrix certificates}&
+       \text{direct cases}\\ \hline
+ 2&528&115&413\\
+ 3&3022&2992&30\\
+ 4&1&1&0
+\end{array}
+\]
+In particular every set of four large factors contains a successful
+subset. For each of the $443$ direct cases taken as the full set
+of large factors, enumerate all $2^{26}$ small masks as in
+Theorem~\ref{thm:quadratic}. Each mask has a product of unit rows
+giving at least $50$ signs alike. The computation encodes negatives
+as bits and multiplies signs by exclusive or. Thus the only counts
+requiring another translation are $40$ through $49$ inclusive.
+
+\paragraph{At most one large factor.}
+For a sole large factor $q>607$, the empty small mask is covered
+by Theorem~\ref{thm:cubic-sign}. Across the nonempty masks the
+largest $|V|$ at the first unit translations is $53$. This
+contradicts $8q\le1691+53^2$. For the $86$ primes from $101$
+through $607$ the single-factor test of Theorem~\ref{thm:flip494}
+succeeds in all $86\cdot7\cdot2^{23}$ cases.
+
+With no large factor, the same test on $63$ pools leaves $35$
+masks. The table supplies direct positive-sign tuples for all
+$33$ besides the two exceptional conductors. Apply
+Section~\ref{sec:palette}. The driver \texttt{r23\_flip486.py}
+uses Python 3, NumPy, little-endian GNU C++17, and the sources
+\texttt{r23\_flip494.cpp}, \texttt{r23\_flip486.cpp},
+\texttt{r23\_max486.cpp} and \texttt{r23\_many486.cpp}.
+\end{proof}

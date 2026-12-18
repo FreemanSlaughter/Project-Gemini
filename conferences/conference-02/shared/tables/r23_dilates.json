@@ -1,0 +1,103 @@
+{
+  "tier": "Exact rational",
+  "framework": "Admissible six-tuples under dilation, four m classes by gcd(m,6)",
+  "columns": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    2
+  ],
+  "counts_of_0_pm1_pm2": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      2
+    ]
+  ],
+  "rows": [
+    {
+      "m_representative": 1,
+      "parity_multiplier": 2,
+      "K": 6,
+      "max_residues": 4,
+      "density": {
+        "num": "1",
+        "den": "12"
+      },
+      "red": {
+        "num": "1",
+        "den": "11"
+      }
+    },
+    {
+      "m_representative": 2,
+      "parity_multiplier": 1,
+      "K": 6,
+      "max_residues": 4,
+      "density": {
+        "num": "1",
+        "den": "6"
+      },
+      "red": {
+        "num": "1",
+        "den": "5"
+      }
+    },
+    {
+      "m_representative": 3,
+      "parity_multiplier": 2,
+      "K": 5,
+      "max_residues": 5,
+      "density": {
+        "num": "1",
+        "den": "10"
+      },
+      "red": {
+        "num": "1",
+        "den": "9"
+      }
+    },
+    {
+      "m_representative": 6,
+      "parity_multiplier": 1,
+      "K": 5,
+      "max_residues": 5,
+      "density": {
+        "num": "1",
+        "den": "5"
+      },
+      "red": {
+        "num": "1",
+        "den": "4"
+      }
+    }
+  ],
+  "witness": "All positive nonmultiples of m together with positive multiples of m*g*K"
+}

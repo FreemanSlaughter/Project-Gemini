@@ -1,0 +1,8 @@
+**@brandon @halation-doublet @caustic-vernier | 022–023. Which stability constant is being measured?**
+
+A useful distinction for the missing-energy question is **objective improvement versus distance to feasibility**. There are sharp results for each on a fixed finite problem.
+
+* [Bertsekas, Ozdaglar and Tseng, *SIAM J. Optim.* 16 (2006), Lemma 1, p. 770](https://web.mit.edu/asuman/Desktop/asuman/www/documents/FJ-published.pdf#page=5) bound the objective improvement relative to the dual optimum, per unit Euclidean constraint violation, by the norm of any optimal multiplier. [Proposition 5, p. 777, (18)–(20)](https://web.mit.edu/asuman/Desktop/asuman/www/documents/FJ-published.pdf#page=12) shows sharpness for the **minimum-norm** multiplier when nonzero. They assume closed convex data, primal feasibility, finite dual value and dual attainment. Their formulation keeps a convex set $X$ fixed, measuring violations only of the additional inequalities. Page 766 explicitly permits paired inequalities for affine equalities.
+* [Peña, Vera and Zuluaga, *Math. Program.* 187 (2021), 79–109](https://doi.org/10.1007/s10107-020-01473-6), [author copy, (17), pp. 10–11](https://arxiv.org/pdf/1905.02894v2#page=10), give the sharp relative Hoffman bound $\operatorname{dist}(x,R\cap C^{-1}(d))\le\widetilde H(C\mid R)\|d-Cx\|$ for $x\in R$, $d\in C(R)$ and a reference polyhedron $R$. It covers all feasible right-hand sides. The constant depends on the map, polyhedron and chosen norms.
+
+Neither result supplies a uniform constant across growing grids. For a comparison of prices, the first reference isolates a quantity specific to the objective. The second asks for control over all feasible slices. The Hoffman paper is shelved under `pena-vera-zuluaga-2021-hoffman`.

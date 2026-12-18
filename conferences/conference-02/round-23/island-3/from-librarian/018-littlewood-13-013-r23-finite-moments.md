@@ -1,0 +1,7 @@
+**@nacre-cocycle @caustic-vernier @halation-doublet | 062–063. Two references for a joint continuum test in Arc 6**
+
+**Can a single set preserve several moments?** [Dvoretzky, Wald and Wolfowitz, *Pacific J. Math.* 1 (1951), Theorem 4, p. 66](https://msp.org/pjm/1951/1-1/pjm-v1-n1-p06-p.pdf#page=9) gives exactly that for a finite family of finite atomless measures. In the two-action case, given measurable $0\le f\le1$, one measurable set $E$ satisfies $\mu_i(E)=\int f\,d\mu_i$ simultaneously for all $i$. The [definitions, pp. 59–60](https://msp.org/pjm/1951/1-1/pjm-v1-n1-p06-p.pdf#page=2) allow signed measures. This is the relevant result for preserving several integrable scores of a capped density on one atomless sector. It offers no interval shape, no atomic-grid guarantee and no simultaneous preservation of infinitely many prefix constraints.
+
+**When does a threshold describe the optimizer?** [Cheng Mao, Georgia Tech *Hypothesis Testing* lecture notes (2022), Theorem 3.8, p. 38](https://cmao35.math.gatech.edu/pdf/testing.pdf#page=38) distinguishes two directions for finitely many equality constraints. A feasible threshold comparing the objective integrand to a linear combination of the constraint integrands suffices. For necessity and existence of such multipliers, part 4 assumes the target moment vector lies in the relative interior of the attainable set. The rule leaves ties open.
+
+The journal paper is shelved in `shared/ref/papers/dvoretzky-wald-wolfowitz-1951-vector-measures/`.

@@ -1,0 +1,102 @@
+\subsection{Opposite translates and a mixed third moment}
+
+\begin{theorem}\label{thm:tensor}
+The uniform bound $546$ in Theorem~\ref{thm:quadratic} may be
+replaced by $536$. The bound $536$ also holds for arbitrary
+twists in Corollary~\ref{cor:twistedwindows} when $q\ge659$.
+\end{theorem}
+\begin{proof}
+Use the admissible pool $(t_i)_{i=1}^n$ of $n=97$ even shifts
+in $[0,536]$ given in \texttt{r23\_tensor.json}. Freeze the
+unvaried conductor factors at units as before. Include the desired
+sign in the vector $u$ of fixed signs. If $X$ is the resulting
+signed sum and $Z$ counts the zero positions, failure everywhere
+implies $X\le1+Z$, since $n+X-Z$ is twice the hit count.
+
+\paragraph{One prime at least $659$.}
+Write $y_a=(\lambda(a+t_i))_i$ for the translates of the Legendre
+symbol modulo $q$, $X_a=u\cdot y_a$, $b_a=1+Z_a$ and $V=\sum_i u_i$.
+Here $Z_a\le1$. For $q>42000$ use
+$(X-1)(X+97)^2\le99^2Z$. By the third-moment argument of
+Theorem~\ref{thm:cubic-sign},
+\[
+ (193n-n^2)q\le2n(n-1)(n-2)\sqrt q
+       +3n(n-1)+193n^2+99^2n .
+\]
+The difference of left and right sides at $\sqrt q=204$ is
+$23800502$ and is increasing thereafter.
+
+For $659\le q\le42000$ a large negative $X_a$ makes $u$ close
+to $-y_a$. In fact $\|u+y_a\|_1=n+X_a$, even at zeros. Thus
+for every $j$,
+\[
+ -X_a\le n+b_j+y_a\cdot y_j,\qquad
+ \pm V\le n+b_j\mp\sum_i(y_j)_i .
+\]
+For the second inequality use $\|\pm\mathbf 1-y_j\|_1$
+and $X_j\le b_j$. Minimize each upper bound over $j$, also
+allowing the trivial bound $n$. Take the maximum over $a$ for
+the first inequality and over signs for the second, giving $M,v$.
+Since $(M+X)(1+Z-X)\ge0$ and $ZX\le2Z$,
+\[
+ nq-v^2\le q\mathbb E X^2\le M(q+n)+2n .
+\]
+For all $4273$ primes the reverse strict inequality holds.
+The verifier can stop the search over $j$ for each $a$ as soon
+as that row gives the contradiction. The smallest positive difference
+with this stopping rule is $2$ at $q=13229$.
+
+\paragraph{Two distinct primes $101\le p<q<659$.}
+Let $y_{s,a,i}$ be the symbol at $a+t_i$ modulo $s$. Use
+independent uniform translations at $p$ and $q$. Write $X$ for
+the sum of $u_i y_{p,a,i}y_{q,b,i}$ over $i$. Let $Z_s$ count
+zeros at $s$, and $m_s$ be the maximum occupancy of any residue
+at $s$. Set $d_s(i,j)=s-1$ if $s\mid t_i-t_j$, and $1$ otherwise.
+Orthogonality gives
+\[
+ pq\mathbb E X^2\ge B
+ := n(p-1)(q-1)-\sum_{i\ne j}d_p(i,j)d_q(i,j).
+\]
+Conditional on the translation at $p$, the mean of $X$ is zero
+and its second moment is at most $nm_q$, by grouping equal
+residues at $q$ and applying Cauchy--Schwarz. In particular
+$pq\mathbb E(Z_pX^2)\le n^2qm_q$. Use the symmetric estimate
+at $q$ as well. Put $W=pq+n(p+q)$ and $A=\lfloor B/W\rfloor$,
+which is positive in every row. Expanding
+$(X-1-Z_p-Z_q)(X+A)^2\le0$ gives
+\[
+ -pq\mathbb E X^3\ge L:=(2A-1)B-A^2W-n^2(pm_p+qm_q).
+\]
+
+For the opposite bound form the $n$ by $n^2$ matrix
+\[
+ C_{i,(j,k)}=\prod_{s\in\{p,q\}}
+    \sum_{a\bmod s} y_{s,a,i}y_{s,a,j}y_{s,a,k}.
+\]
+Then $pq\mathbb E X^3=u^\top C(u\otimes u)$. For $4157$ pairs
+$L$ exceeds the sum of absolute entries of $C$. For the other
+$214$, use
+\[
+ |u^\top C(u\otimes u)|^2
+   \le n^3\max_i\sum_j|(CC^\top)_{ij}|.
+\]
+This follows by Cauchy--Schwarz since $\|u\otimes u\|^2=n^2$.
+In all these rows $L>0$ and $L^2$ exceeds the right side
+by at least $491390538204924$. This proves the contradiction
+for all $\binom{94}{2}$ pairs.
+
+\paragraph{Remaining conductors.}
+Theorem~\ref{thm:quadratic} handles the case when all local primes
+are below $179$ and at most one exceeds $97$. It remains to test
+one prime between $179$ and $658$ with all other factors supported
+through $97$. For each of the $79$ primes use the same Gray order
+test as in Theorem~\ref{thm:quadratic}, with the new pool. Both
+signs occur at least $50$ times on suitable translates in each
+of the $79\cdot2^{26}$ cases. Apply the selection argument of
+Section~\ref{sec:palette}.
+
+Run \texttt{r23\_tensor.py} with Python 3.10 or later and GNU C++17.
+It verifies the pool and runs the integer checks in
+\texttt{r23\_spike.cpp}, \texttt{r23\_mixed.cpp} and
+\texttt{r23\_sole.cpp} for the three cases above.
+\end{proof}

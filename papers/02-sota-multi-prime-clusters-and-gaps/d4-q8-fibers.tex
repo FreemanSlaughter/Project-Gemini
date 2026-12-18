@@ -1,0 +1,433 @@
+\section{Non-abelian \texorpdfstring{$D_4, Q_8, A_4, D_5,$}{D4, Q8, A4, D5,} and \texorpdfstring{$F_{21}$}{F21} fibers}
+\label{sec:d4-q8-fibers}
+
+Section~\ref{sec:fibers} conditioned on the quadratic subfield of an $S_3$
+extension ($|[S_3,S_3]|=3$) to reduce the standard-simplex threshold to
+$|C|M_k>12m$. We now apply the same abelianization-fiber principle to
+non-abelian nilpotent groups of order $8$, namely $G\in\{D_4,Q_8\}$, where
+the commutator subgroup $[G,G]=Z(G)\cong C_2$ has order only $2$. Conditioning
+on the biquadratic genus subfield $K^{\mathrm{ab}}$ halves the threshold again
+to $M_k>8m$, bringing Gauss's $p=x^2+64y^2$, Cox's $p=x^2+32y^2$ and
+$p=x^2+14y^2$ \cite{Cox2013}, and every $D_4$ or $Q_8$ Galois extension
+uniformly down to dimension $k=3{,}560$ (further sharpened to $k=3{,}490$ and
+$164{,}658$ in Corollary~\ref{cor:fiber-trim}). Subsections~\ref{sec:a4-fibers}--\ref{sec:f21-fibers}
+then unify all finite groups having an abelian subgroup of index at most $3$
+and establish field-uniform records for non-nilpotent $A_4$ extensions
+($5{,}934$), order-$10$ $D_5$ extensions ($792{,}150$, with $663{,}044$ for
+the class-number-$5$ forms $2x^2+xy+6y^2$ and $3x^2+xy+4y^2$), and the
+smallest odd-order non-abelian group $F_{21}=C_7\rtimes C_3$ ($535{,}980$).
+
+\begin{theorem}\label{thm:d4-q8-fiber}
+Let $K/\mathbb{Q}$ be any Galois extension with
+$G=\mathrm{Gal}(K/\mathbb{Q})\in\{D_4,Q_8\}$, let $K^{\mathrm{ab}}$ be its
+biquadratic maximal abelian subfield of conductor $f$, and put
+$D=\operatorname{lcm}(f,\operatorname{rad}(d_K))$. Let
+$S_K\subseteq(\mathbb{Z}/D\mathbb{Z})^\times$ be the index-$4$ subgroup of
+reduced classes splitting completely in $K^{\mathrm{ab}}$, and let
+$C\subseteq Z(G)$ be either central conjugacy class ($\{1\}$ or $\{z\}$,
+genuinely non-abelian). If $\mathcal{H}=\{h_1<\dots<h_k\}$ is an admissible
+$k$-tuple with $h_i\bmod D\in S_K$ for every $1\le i\le k$, and standard-simplex
+$M_k>8m$, then infinitely many translates $\{n+h_i\}_{i=1}^k$ contain at least
+$m+1$ primes in $P(K,C)$.
+\end{theorem}
+
+\begin{proof}
+Put $L=K\mathbb{Q}(\zeta_D)$ and $d=\operatorname{rad}(d_K)$. Since
+$K\cap\mathbb{Q}(\zeta_D)=K^{\mathrm{ab}}$ has degree $4$, the compositum
+$L/\mathbb{Q}$ has Galois group
+\[
+  G_L = \bigl\{(g,a)\in G\times(\mathbb{Z}/D\mathbb{Z})^\times :
+        g|_{K^{\mathrm{ab}}} = \sigma_a|_{K^{\mathrm{ab}}}\bigr\}
+\]
+of order $|G_L|=2\varphi(D)$ and discriminant radical $d$. Because $G$ and
+$(\mathbb{Z}/D\mathbb{Z})^\times$ are nilpotent, $G_L$ is nilpotent; pulling
+back any cyclic index-$2$ subgroup of $G$ gives an abelian subgroup $H_L\le G_L$
+of index $2$ containing every central class $C_i=C\times\{h_i\bmod D\}$
+($h_i\in S_K$). By Arthur--Clozel and
+\cite[Theorems~4.1--4.2 and Eq.~(4.2)]{VatwaniWong2017}, each slot class $C_i$
+has unconditional level of distribution $\theta<1/2$ over moduli coprime to $d$
+and density $1/(2\varphi(D))$. Imposing $n\equiv 0\pmod{D}$ in the weights of
+\cite[Proposition~4.4]{VatwaniWong2017} multiplies $S_1$ by $d/D$ while leaving
+each prime sum $S_{2,i}(C_i)$ unchanged (membership in $C_i$ already forces
+$n+h_i\equiv h_i\pmod{D}$), giving main-term density ratio
+$\frac{1/(2\varphi(D))}{d/(D\varphi(d))} = 1/2$ since
+$\varphi(D)/D=\varphi(d)/d$. Hence the weighted count of primes in $P(K,C)$
+tends to $\frac{1}{2}(\frac{\theta}{2}-\delta)M_k$, which exceeds $m$ as soon
+as $M_k>8m$.
+\end{proof}
+
+Notice that when $\mathbb{Q}(\zeta_D)\subseteq K$ already, we have $L=K$ with
+zero cyclotomic adjunction: for Gauss's $p=x^2+64y^2$
+($K=\mathbb{Q}(i,2^{1/4})$) and Cox's $p=x^2+32y^2$
+($K=\mathrm{Spl}(x^4-2x^2-1)=\mathbb{Q}(i,\sqrt{1+\sqrt{2}})$), both satisfy
+$\mathbb{Q}(\zeta_8)\subset K$ with $D=8$ and $S_K=\{1\}$. Similarly, for
+Euler's cubic form $p=x^2+27y^2$ ($K=\mathbb{Q}(\zeta_3,2^{1/3})$, $G=S_3$),
+$\mathbb{Q}(\zeta_3)\subset K$ already gives density $1/3$ in $1\pmod{6}$ and
+threshold $M_k>12$.
+
+\begin{theorem}\label{thm:d4-euler-records}
+Using only peer-reviewed external theorems (\cite{VatwaniWong2017},
+\cite{Thorner2014}, \cite{Polymath8b}, and the standard-simplex lower bounds
+$M_{3560}>8.000908$, $M_{209000}>12.002745$, and $M_{12200000}>16.003118$ of
+Section~\ref{sec:bv-eh-records}), each non-abelian quadratic-form prime family
+in Table~\ref{tab:d4-euler} admits infinitely many $(m+1)$-tuples of primes
+within the certified span.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l|l|r|r|r}
+\textbf{Non-abelian prime set} & \textbf{Group, $S\bmod D_0$} & $k$ ($m$) & \textbf{Certified span} & \textbf{vs.\ \cite{Thorner2014}} \\ \hline
+Gauss $p=x^2+64y^2$ (and $x^2+16y^2$, $y$ odd) & $D_4$, $\{1\}\bmod 8$ & $3{,}560$ ($1$) & $\mathbf{132{,}600}$ & $5.05\cdot 10^{59}\times$ \\
+Cox $p=x^2+32y^2$ (and $x^2+8y^2$, $y$ odd) & $D_4$, $\{1\}\bmod 8$ & $3{,}560$ ($1$) & $\mathbf{132{,}600}$ & $5.05\cdot 10^{59}\times$ \\
+Cox $p=x^2+14y^2$ ($h(-56)=4$) & $D_4$, $S_{14}\bmod 56$ & $3{,}560$ ($1$) & $\mathbf{129{,}480}$ & $1.9\cdot 10^{68}\times$ \\
+Euler $p=x^2+27y^2$ (cubic reciprocity) & $S_3$, $\{1\}\bmod 6$ & $209\mathrm{k}$ ($1$) & $\mathbf{5{,}783{,}802}$ & $1.43\cdot 10^{48}\times$ \\
+$3$-prime clusters: $x^2+64y^2$ or $x^2+32y^2$ & $D_4$, $\{1\}\bmod 8$ & $12.2\mathrm{M}$ ($2$) & $\mathbf{968{,}733{,}608}$ & sub-$1\mathrm{B}$ ($m=2$)
+\end{tabular}
+\caption{Certified non-abelian $D_4$ and Euler $S_3$ quadratic-form prime-gap
+records stored in \texttt{r23\_rime\_d4\_euler\_chebotarev.json} (SHA-256
+prefix \texttt{630199bc}) and replayed against every prime $p\le k$ by
+\texttt{r23\_rime\_d4\_euler\_check.py}. Here $S_{14}=\{1,9,15,23,25,39\}$.
+Combining Euler's row with Proposition~\ref{prop:apblocks} (or
+Corollary~\ref{cor:fiber} at $q=3$) further tightens $x^2+27y^2$ to
+$5{,}606{,}142$ (or $5{,}566{,}272$).}
+\label{tab:d4-euler}
+\end{table}
+
+\begin{proof}
+At $\theta=9999/20000<1/2$, our Section~\ref{sec:bv-eh-records} enclosures
+satisfy $\frac{1}{2}\cdot\frac{\theta}{2}\cdot\frac{200022717}{25000000}>1$
+and $\frac{1}{2}\cdot\frac{\theta}{2}\cdot\frac{1600311873}{100000000}>2$,
+while at $\theta=4999/10000$, $\frac{1}{3}\cdot\frac{\theta}{2}\cdot\frac{600137293}{50000000}>1$.
+The verifier \texttt{r23\_rime\_d4\_euler\_check.py} checks explicit
+admissible $3{,}560$-tuples in $[-66{,}375,\,66{,}225]$ ($1\pmod{8}$, diameter
+$132{,}600$) and $[-73{,}975,\,55{,}505]$ ($S_{14}\pmod{56}$, diameter
+$129{,}480$) modulo every prime $p\le 3{,}560$, replays the $18{,}717$
+excluded odd primes $5\le p\le 209{,}000$ on $[-2{,}844{,}857,\,2{,}938{,}945]$
+($1\pmod{6}$, diameter $5{,}783{,}802$), and verifies the $3$-prime row via the
+invertible affine bijection $x\mapsto 4x-3$ mapping the odd Hensley--Richards
+$12{,}200{,}000$-tuple of Section~\ref{sec:bv-eh-records} into $1\pmod{8}$
+with diameter $4(121{,}091{,}701-(-121{,}091{,}701))=968{,}733{,}608$.
+\end{proof}
+
+\begin{corollary}\label{cor:d4-q8-uniform}
+For \emph{every} Galois extension $K/\mathbb{Q}$ with
+$\mathrm{Gal}(K/\mathbb{Q})\in\{D_4,Q_8\}$ (arbitrary discriminant $d_K$) and
+either central conjugacy class $C\subseteq Z(G)$ ($|C|=1$), there exist
+infinitely many pairs of distinct primes $p_1,p_2\in P(K,C)$ satisfying
+$|p_1-p_2|\le 316{,}378$ via a single admissible pool, and sharpened to
+\[
+  |p_1-p_2| \;\le\; 167{,}804
+\]
+via the two-prime-exempt pools of Corollary~\ref{cor:exempt3560}.
+\end{corollary}
+
+\begin{proof}
+The character map $\Phi:(\mathbb{Z}/D\mathbb{Z})^\times\to\mathbb{F}_2^2$
+attached to $K^{\mathrm{ab}}$ is surjective of quotient order $g=4$. For the
+standalone bound, take the admissible pool $T$ of $N=26{,}693$ even integers
+in $[14{,}866,\,331{,}244]$ verified across all $2{,}926$ odd primes
+$p\le 26{,}693$ in \texttt{r23\_rime\_d4\_q8\_uniform.json} (SHA-256 prefix
+\texttt{1cafabe4}). Either $8\mid D$ and $\Phi((\mathbb{Z}/8\mathbb{Z})^\times)=\mathbb{F}_2^2$
+(freezing odd $q\mid D$ on an omitted shift and averaging over $\{1,3,5,7\}\bmod 8$
+gives probability $1/4$), or two distinct prime powers $p_1^{e_1},p_2^{e_2}\parallel D$
+have linearly independent images in $\mathbb{F}_2^2$ (freezing all other $q\mid D$
+and varying $p_1,p_2$ gives probability at least $\frac{1}{3}\cdot\frac{2}{5}=\frac{2}{15}$).
+Since $2\cdot 26{,}693=53{,}386>53{,}385=15\cdot 3{,}559$, some translate $a+T$
+contains an admissible $3{,}560$-tuple in $S_K$ of diameter at most $316{,}378$.
+Applying Corollary~\ref{cor:exempt3560} directly to the quotient
+$\Phi:(\mathbb{Z}/D\mathbb{Z})^\times\to\mathbb{F}_2^2$ ($g=4$) supplies an
+admissible $3{,}560$-tuple in $S_K$ of diameter at most $167{,}804$, and
+Theorem~\ref{thm:d4-q8-fiber} with $M_{3560}>8.000908$ completes the proof.
+\end{proof}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+All three rational fiber score inequalities and the $3$-prime affine diameter
+identity of Theorem~\ref{thm:d4-euler-records} (\texttt{d4\_euler\_fiber\_scores},
+SHA-256 prefix \texttt{b0aa7cb4}), together with the pigeonhole inequality
+$2\cdot 26{,}693>15\cdot 3{,}559$ and diameter identity of
+Corollary~\ref{cor:d4-q8-uniform} (\texttt{d4\_q8\_and\_center\_gap}, SHA-256
+prefix \texttt{91092135}), are machine-checked with zero \texttt{sorry} in
+\texttt{Conf2Round23/Island1.lean} (including failing red controls at the
+lower $\theta$ endpoints and at $N-1$). The finite prime replays, the
+\texttt{mpmath.iv} enclosures for $M_k$, and the external theorems of
+\cite{VatwaniWong2017,Thorner2014} remain outside the Lean kernel.
+\end{leanbox}
+
+\subsection{Unified index-at-most-3 fibers and non-nilpotent \texorpdfstring{$A_4$}{A4} records}
+\label{sec:a4-fibers}
+
+The proof of Theorem~\ref{thm:d4-q8-fiber} does not require nilpotency of $G$:
+it uses only an abelian subgroup $A\le G$ of index $[G:A]\le 3$ meeting the
+conjugacy class $C$, so that the compositum $L=K\mathbb{Q}(\zeta_D)$ still
+satisfies $d^*\le 3<4$ and $\eta^*=2$ in \cite[Eq.~(4.2)]{VatwaniWong2017}.
+
+\begin{theorem}\label{thm:index3-fiber}
+Let $K/\mathbb{Q}$ be any Galois extension whose Galois group
+$G=\mathrm{Gal}(K/\mathbb{Q})$ possesses an abelian subgroup $A\le G$ of index
+$[G:A]\in\{2,3\}$. Let $K^{\mathrm{ab}}$ have conductor $f$, put
+$D=\operatorname{lcm}(f,\operatorname{rad}(d_K))$, and let
+$S_K\subseteq(\mathbb{Z}/D\mathbb{Z})^\times$ be the kernel of the Artin map
+to $\mathrm{Gal}(K^{\mathrm{ab}}/\mathbb{Q})$. For any conjugacy class
+$C\subseteq G$ intersecting $A$, let $u_0 S_K\subseteq(\mathbb{Z}/D\mathbb{Z})^\times$
+be the coset corresponding to the image of $C$ in $G^{\mathrm{ab}}$. If an
+admissible $k$-tuple $\mathcal{H}=\{h_1<\dots<h_k\}$ satisfies
+$h_i\bmod D\in u_0 S_K$ for every $1\le i\le k$ and standard-simplex
+\[
+  M_k \;>\; \frac{4m\,|[G,G]|}{|C|},
+\]
+then infinitely many translates $\{n+h_i\}_{i=1}^k$ contain at least $m+1$
+primes in $P(K,C)$.
+\end{theorem}
+
+\begin{proof}
+Since $K\cap\mathbb{Q}(\zeta_D)=K^{\mathrm{ab}}$, the Galois group
+$G_L=\mathrm{Gal}(K(\zeta_D)/\mathbb{Q})$ embeds into
+$G\times(\mathbb{Z}/D\mathbb{Z})^\times$ with $|G_L|=|[G,G]|\varphi(D)$, and
+the preimage $H_L=G_L\cap(A\times(\mathbb{Z}/D\mathbb{Z})^\times)$ is abelian
+of index $[G_L:H_L]=[G:A]\le 3<4$. For each $h_i\in u_0 S_K$, the slot class
+$C_i=C\times\{h_i\bmod D\}\subseteq G_L$ meets $H_L$ (since $C\cap A\neq\emptyset$)
+and has size $|C|$, hence density $|C|/(|[G,G]|\varphi(D))$. By
+\cite[Theorems~4.1--4.2 and Eq.~(4.2)]{VatwaniWong2017}, each $C_i$ has
+unconditional level $\theta<1/2$, and conditioning on $n\equiv 0\pmod{D}$
+cancels $\varphi(D)$ against $d/(D\varphi(d))$ as in
+Theorem~\ref{thm:d4-q8-fiber}, yielding conditional density $|C|/|[G,G]|$ and
+threshold $\frac{|C|}{|[G,G]|}\frac{\theta}{2}M_k>m$.
+\end{proof}
+
+Theorem~\ref{thm:index3-fiber} simultaneously covers $S_3$, $D_4$, $Q_8$, all
+dihedral groups $D_n$, all generalized quaternion groups $Q_{4m}$, the
+non-nilpotent alternating group $A_4$ ($A=[A_4,A_4]=V_4$, index $3$), and
+Frobenius groups $C_p\rtimes C_3$ ($p\equiv 1\pmod{3}$). For $G=A_4$ and the
+double-transposition class $C=C_{2,2}$ ($|C|=3$, factorization type $2+2$ mod
+$p$), the conditional density inside $S_K$ is $3/4$, lowering the sieve
+threshold to $M_k>16/3$.
+
+\begin{theorem}\label{thm:a4-records}
+Using only peer-reviewed external theorems (\cite{VatwaniWong2017},
+\cite{Thorner2014}, \cite{Polymath8b}) together with the $35$-digit
+\texttt{mpmath.iv} standard-simplex lower bound
+$M_{227}^-=533841489/10^8=5.33841489>16/3$ in
+\texttt{r23\_rime\_a4\_chebotarev.json} (SHA-256 prefix \texttt{4bfffb57},
+verified with red controls by \texttt{r23\_rime\_a4\_check.py}):
+\begin{enumerate}
+  \item For \emph{every} Galois extension $K/\mathbb{Q}$ with
+  $\mathrm{Gal}(K/\mathbb{Q})\cong A_4$ (arbitrary discriminant $d_K$), there
+  exist infinitely many pairs of distinct primes $p_1,p_2\in P(K,C_{2,2})$ with
+  \[
+    |p_1-p_2| \;\le\; 5{,}934,
+  \]
+  and infinitely many \emph{consecutive} primes in $\mathbb{P}$ both lying in
+  $P(K,C_{2,2})$ with gap at most $167{,}804$ (sharpened to $164{,}658$ via
+  Corollary~\ref{cor:fiber-trim}).
+  \item For the three explicit $A_4$ quartics in Table~\ref{tab:a4-records},
+  infinitely many prime pairs $p_1,p_2\in P(K,C_{2,2})$ satisfy the stated
+  sharper gap bounds.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l|l|r|r}
+\textbf{Non-nilpotent $A_4$ family ($C=C_{2,2}$, $k=227$)} & \textbf{Conductor / $D_0$} & \textbf{Certified gap} & \textbf{vs.\ \cite{Thorner2014}} \\ \hline
+Every $A_4$ extension of $\mathbb{Q}$ ($4$-branch uniform) & arbitrary $d_K$ & $\mathbf{5{,}934}$ & field-uniform \\
+$\mathrm{Spl}(x^4-x^3-7x^2+2x+9)$ ($\mathrm{disc}=163^2$) & $f=163$, $D_0=326$ & $\mathbf{4{,}122}$ & $2.13\cdot 10^{25}\times$ \\
+$\mathrm{Spl}(x^4-2x^3+2x^2+2)$ ($\mathrm{disc}=56^2$) & $f=7$, $D_0=14$ & $\mathbf{4{,}634}$ & $1.09\cdot 10^{54}\times$ \\
+Dummit--Foote $\mathrm{Spl}(x^4+8x+12)$ ($\mathrm{disc}=576^2$) & $f=9$, $D_0=18$ & $\mathbf{4{,}916}$ & $1.73\cdot 10^{68}\times$
+\end{tabular}
+\caption{Certified non-nilpotent $A_4$ Chebotarev fiber records stored in
+\texttt{r23\_rime\_a4\_chebotarev.json} (SHA-256 prefix \texttt{4bfffb57}) and
+independently replayed by \texttt{r23\_rime\_a4\_check.py} (SHA-256 prefix
+\texttt{ea374ff9}). Exact intervals are $[-1329,2793]$, $[813,5447]$, and
+$[503,5419]$.}
+\label{tab:a4-records}
+\end{table}
+
+\begin{proof}
+At $\theta=4999/10000<1/2$, $\frac{3}{4}\cdot\frac{\theta}{2}M_{227}^-=1.0007526\ldots>1$
+(failing the red control $>101/100$). Every nontrivial cyclic cubic conductor
+$f>1$ has prime-power factors in $\{9\}\cup\{q\equiv 1\pmod{3}\}$, yielding
+four exhaustive branches: (i)~$9\mid f$ (averaging mod $9$ gives probability
+$2/9$ and enforces $3\nmid h_i$, so we exempt $p=3$ and take $N_1=1{,}018$ even
+integers in $[-2284,3650]$, diameter $5{,}934$, $2N_1=2036>9\cdot 226$);
+(ii)~$9\nmid f,7\mid f$ (prob.\ $2/7$, exempt $p=7$, $N_2=792$ in $[-3244,2608]$,
+diameter $5{,}852$); (iii)~$9,7\nmid f,13\mid f$ (prob.\ $4/13$, exempt $p=13$,
+$N_3=735$ in $[-1228,4504]$, diameter $5{,}732$); and (iv)~$9,7,13\nmid f$, so
+some $q_0\ge 19$ divides $f$ (prob.\ $\ge 6/19$, all primes, $N_4=716$ in
+$[-3244,2644]$, diameter $5{,}888$). Taking the maximum yields $5{,}934$. For
+consecutive primes in $\mathbb{P}$, subtracting the remaining $V_4$ class
+$\{1\}$ of conditional density $1/4$ leaves net density $3/4-1/4=1/2$ inside
+$S_K$, so Corollary~\ref{cor:exempt3560} ($g=3\le 4$) with $M_{3560}>8$ yields
+$167{,}804$. Each specific $A_4$ quartic is irreducible with irreducible cubic
+resolvent of square discriminant and exact cubic character law verified against
+all unramified $p<2{,}000$; \texttt{r23\_rime\_a4\_check.py} replays every
+prime $p\le N$ or $p\le 227$ across all seven tuples.
+\end{proof}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+The $A_4$ sieve score $(3/4)(4999/20000)(533841489/10^8)\in(1,101/100)$, all
+four pigeonhole inequalities ($2\cdot 1018>9\cdot 226$, $2\cdot 792>7\cdot 226$,
+$4\cdot 735>13\cdot 226$, $6\cdot 716>19\cdot 226$) together with their failing
+$N-1$ red controls, and all seven diameter identities ($5934,5852,5732,5888,
+4122,4634,4916$) are machine-checked with zero \texttt{sorry} in
+\texttt{Conf2Round23/Island1.lean} (\texttt{cyclic\_a4\_c0\_gates}, $58$
+theorems, SHA-256 prefix \texttt{06b94864}). The \texttt{mpmath.iv} enclosure
+for $M_{227}^-$, the prime-admissibility replays, and the external theorems of
+\cite{VatwaniWong2017} remain outside the Lean kernel.
+\end{leanbox}
+
+\begin{corollary}\label{cor:a4-split-clusters}
+Applying Theorem~\ref{thm:index3-fiber} with the certified standard-simplex
+bounds $M_{201800}>12>32/3$ (Theorem~\ref{thm:poly-b3}, even tuple of
+diameter $2{,}661{,}900$) and $M_{12200000}>16.003118>16$
+(Section~\ref{sec:bv-eh-records}, odd tuple of diameter $242{,}183{,}402$) via
+the admissibility-preserving affine bijections $x\mapsto 7x+1$, $9x+1$ (on
+even inputs) and $x\mapsto 7x-6$, $9x-8$ (on odd inputs) into $\{1\}\bmod 14$
+and $\{1\}\bmod 18$ yields:
+\begin{enumerate}
+  \item For $K=\mathrm{Spl}(x^4-2x^3+2x^2+2)$ ($\mathrm{disc}=56^2$),
+  infinitely many $3$-prime clusters in $P(K,C_{2,2})$ of span
+  $p_3-p_1\le 18{,}633{,}300$, and infinitely many \emph{completely split}
+  ($1+1+1+1\bmod p$, $C=\{1\}$) prime pairs as well as $4$-prime clusters in
+  $P(K,C_{2,2})$ of span at most $1{,}695{,}283{,}814$.
+  \item For Dummit--Foote $K=\mathrm{Spl}(x^4+8x+12)$ ($\mathrm{disc}=576^2$),
+  infinitely many $3$-prime clusters in $P(K,C_{2,2})$ of span
+  $p_3-p_1\le 23{,}957{,}100$, and infinitely many completely split prime pairs
+  as well as $4$-prime clusters in $P(K,C_{2,2})$ of span at most
+  $2{,}179{,}650{,}618$.
+\end{enumerate}
+\end{corollary}
+
+\subsection{Order-10 dihedral (\texorpdfstring{$D_5$}{D5}) fibers and class-number-5 binary quadratic forms}
+\label{sec:d5-fibers}
+
+Applying Theorem~\ref{thm:index3-fiber} to $G=D_5$ ($A=[D_5,D_5]\cong C_5$,
+index $2$) gives conditional density $|C|/5=2/5$ for either conjugacy class of
+$5$-cycles inside the quadratic-subfield kernel $S_K$, hence threshold
+$M_k>10$. Reusing our already-certified standard-simplex bound
+$M_{27400}^-=1000355187/10^8>10$ from Section~\ref{sec:bv-eh-records}
+(\texttt{r22\_rime\_bv\_eh\_records.json}, entry \texttt{eh\_h5\_Q10}) yields
+explicit bounds for the first class-number-$5$ discriminant $\Delta=-47$ and
+uniformly across every $D_5$ extension.
+
+\begin{theorem}\label{thm:d5-records}
+Using only peer-reviewed external theorems (\cite{VatwaniWong2017},
+\cite{Polymath8b}, \cite{Cox2013}) and $M_{27400}^-=1000355187/10^8>10$, with
+compact prime-sieve witnesses stored in \texttt{r23\_rime\_d5\_chebotarev.json}
+(SHA-256 prefix \texttt{786c2ade}) and independently replayed by
+\texttt{r23\_rime\_d5\_check.py} (SHA-256 prefix \texttt{cfe1562b}):
+\begin{enumerate}
+  \item For the Hilbert class field of $\mathbb{Q}(\sqrt{-47})$ ($h(-47)=5$,
+  $\mathrm{Gal}(H/\mathbb{Q})\cong D_5$), \emph{both} non-principal binary
+  quadratic forms $p=2x^2+xy+6y^2$ and $p=3x^2+xy+4y^2$ admit infinitely many
+  prime pairs satisfying
+  \[
+    |p_1-p_2| \;\le\; 663{,}044
+  \]
+  (a $7.96\times 10^9$-fold reduction below \cite{Thorner2014}).
+  \item For \emph{every} Galois extension $K/\mathbb{Q}$ with
+  $\mathrm{Gal}(K/\mathbb{Q})\cong D_5$ (arbitrary discriminant $d_K$) and
+  either $5$-cycle conjugacy class $C$, there exist infinitely many prime pairs
+  $p_1,p_2\in P(K,C)$ satisfying
+  \[
+    |p_1-p_2| \;\le\; 792{,}150.
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+At $\theta=9999/20000<1/2$, $\frac{2}{5}\cdot\frac{\theta}{2}M_{27400}^-=1.00025515\ldots>1$
+(failing the red control $>1001/1000$). For $\Delta=-47$, quadratic
+reciprocity gives $\bigl(\frac{-47}{p}\bigr)=\bigl(\frac{p}{47}\bigr)$, the
+Hilbert class field $H$ is ramified only at $47$, and the two $5$-cycle
+conjugacy classes in $D_5$ correspond by \cite{Cox2013} to primes represented
+by $2x^2+xy+6y^2$ and $3x^2+xy+4y^2$ respectively; replaying all $2{,}992$ odd
+primes $p\le 27{,}400$ ($p\neq 47$) on odd quadratic residues modulo $47$ in
+$[-327{,}871,\,335{,}173]$ certifies $k=27{,}400$ survivors and diameter
+$663{,}044$. For an arbitrary $D_5$ extension, the quadratic conductor $f>1$
+falls into three exhaustive branches: (i)~$3\mid f$ (prob.\ $1/3$, exempt $3$,
+$N_1=82{,}198>3\cdot 27{,}399$ in $[133{,}366,\,842{,}224]$, diameter
+$708{,}858$); (ii)~$3\nmid f,5\mid f$ (prob.\ $2/5$, exempt $5$,
+$N_2=68{,}498$, $2N_2>5\cdot 27{,}399$ in $[98{,}060,\,799{,}264]$, diameter
+$701{,}204$); and (iii)~$3,5\nmid f$, where either $4\mid f$ (averaging over
+odd classes mod $4$ or $8$ on an even pool yields exact probability $1/2>3/7$)
+or some $q_0\ge 7$ divides $f$ (prob.\ $\ge 3/7$), so all-primes pool
+$N_3=63{,}932$ ($3N_3>7\cdot 27{,}399$) in $[51{,}586,\,843{,}736]$ gives
+diameter $792{,}150$. All four prime sieves and failing red controls are
+replayed by \texttt{r23\_rime\_d5\_check.py}.
+\end{proof}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+The $D_5$ sieve score $(2/5)(9999/40000)(1000355187/10^8)\in(1,1001/1000)$,
+all three pigeonhole inequalities ($82{,}198>3\cdot 27{,}399$,
+$2\cdot 68{,}498>5\cdot 27{,}399$, $3\cdot 63{,}932>7\cdot 27{,}399$) with
+their failing $N-1$ red controls, and all four diameter identities
+($663{,}044$, $708{,}858$, $701{,}204$, $792{,}150$) are machine-checked with
+zero \texttt{sorry} in \texttt{Conf2Round23/Island1.lean}
+(\texttt{mixed545\_d5\_gates}, $61$ theorems, SHA-256 prefix
+\texttt{a20c383d}). The prime-sieve replays, the \texttt{mpmath.iv} enclosure
+for $M_{27400}^-$, and the external theorems of
+\cite{VatwaniWong2017,Cox2013} remain outside the Lean kernel.
+\end{leanbox}
+
+\subsection{Order-21 Frobenius group (\texorpdfstring{$F_{21}=C_7\rtimes C_3$}{F21 = C7 rtimes C3}): smallest odd-order non-abelian group}
+\label{sec:f21-fibers}
+
+The Frobenius group $F_{21}=\langle r,s\mid r^7=s^3=1,\;srs^{-1}=r^2\rangle$
+of order $21$ is the smallest non-abelian group of odd order. Its derived
+subgroup $[F_{21},F_{21}]=\langle r\rangle\cong C_7$ is abelian of index
+$3<4$, and the nontrivial elements of $C_7$ split into two conjugacy classes
+of $7$-cycles of size $3$ each: $C_{7,a}=\{r,r^2,r^4\}$ and
+$C_{7,b}=\{r^3,r^5,r^6\}$. Applying Theorem~\ref{thm:index3-fiber} with
+$A=C_7$ gives conditional density $3/7$ inside the cyclic-cubic abelianization
+kernel $S_K$, hence threshold $M_k>28/3$.
+
+\begin{theorem}\label{thm:f21-records}
+Using only peer-reviewed external theorems (\cite{VatwaniWong2017},
+\cite{Polymath8b}) together with the $35$-digit \texttt{mpmath.iv}
+standard-simplex lower bound $M_{14000}^-=116750819/12500000=9.34006552>28/3$
+and compact prime-sieve witnesses in \texttt{r23\_rime\_f21\_chebotarev.json}
+(SHA-256 prefix \texttt{2960089a}, replayed by
+\texttt{r23\_rime\_f21\_check.py}, SHA-256 prefix \texttt{e0e9e880}): for
+\emph{every} Galois extension $K/\mathbb{Q}$ with
+$\mathrm{Gal}(K/\mathbb{Q})\cong F_{21}$ (arbitrary discriminant $d_K$) and
+either $7$-cycle conjugacy class $C\in\{C_{7,a},C_{7,b}\}$, there exist
+infinitely many pairs of distinct primes $p_1,p_2\in P(K,C)$ satisfying
+\[
+  |p_1-p_2| \;\le\; 535{,}980.
+\]
+\end{theorem}
+
+\begin{proof}
+At $\theta=9999/20000<1/2$, $\frac{3}{7}\cdot\frac{\theta}{2}M_{14000}^-=1.00062123\ldots>1$
+(failing the red control $>1005/1000$). Since $F_{21}^{\mathrm{ab}}\cong C_3$,
+the cyclic-cubic conductor $f>1$ falls into the identical four exhaustive
+branches as Theorem~\ref{thm:a4-records}: (i)~$9\mid f$ (prob.\ $2/9$, exempt
+$p=3$, $N_1=62{,}996$, $2N_1=125{,}992>9\cdot 13{,}999$ in
+$[76{,}652,\,611{,}276]$, diameter $534{,}624$); (ii)~$9\nmid f,7\mid f$
+(prob.\ $2/7$, exempt $p=7$, $N_2=48{,}997$, $2N_2=97{,}994>7\cdot 13{,}999$
+in $[64{,}712,\,591{,}094]$, diameter $526{,}382$); (iii)~$9,7\nmid f,13\mid f$
+(prob.\ $4/13$, exempt $p=13$, $N_3=45{,}497$, $4N_3=181{,}988>13\cdot 13{,}999$
+in $[-593{,}728,\,-70{,}622]$, diameter $523{,}106$); and (iv)~$9,7,13\nmid f$,
+so some $q_0\ge 19$ divides $f$ (prob.\ $\ge 6/19$, all primes, $N_4=44{,}331$,
+$6N_4=265{,}986>19\cdot 13{,}999$ in $[42{,}748,\,578{,}728]$, diameter
+$535{,}980$). Taking the maximum yields $535{,}980$. All four prime sieves
+($6{,}318$, $5{,}033$, $4{,}715$, and $4{,}611$ odd primes) and their failing
+red controls are replayed by \texttt{r23\_rime\_f21\_check.py}.
+\end{proof}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+The $F_{21}$ sieve score $(3/7)(9999/40000)(116750819/12500000)\in(1,1005/1000)$
+together with $28/3<116750819/12500000$, all four pigeonhole inequalities
+($2\cdot 62{,}996>9\cdot 13{,}999$, $2\cdot 48{,}997>7\cdot 13{,}999$,
+$4\cdot 45{,}497>13\cdot 13{,}999$, $6\cdot 44{,}331>19\cdot 13{,}999$) with
+their failing $N-1$ red controls, and all four diameter identities
+($534{,}624$, $526{,}382$, $523{,}106$, $535{,}980$) are machine-checked with
+zero \texttt{sorry} in \texttt{Conf2Round23/Island1.lean}
+(\texttt{uniform518\_f21\_gates}, $66$ theorems, SHA-256 prefix
+\texttt{24fc712d}). The $20{,}677$-prime sieve replays, the \texttt{mpmath.iv}
+enclosure for $M_{14000}^-$, and the external theorems of
+\cite{VatwaniWong2017,Polymath8b} remain outside the Lean kernel.
+\end{leanbox}

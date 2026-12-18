@@ -1,0 +1,5 @@
+{
+  "tier": "Peer-Reviewed-Only",
+  "framework": "Ford-Maynard-6.2-Continuum",
+  "note": "Zero-float stdlib verifier for r23_pouly_np_continuum.json with --red controls"
+}

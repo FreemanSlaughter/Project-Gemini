@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational",
+  "framework": "Paper 03 enlarged support and interval-specific symmetric polynomials",
+  "note": "Forward D42 prime or three. Green 1/140, red 1/112. Replay python3 -I r23_sym42.py r23_sym42.json"
+}

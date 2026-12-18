@@ -1,0 +1,251 @@
+\section{Conditioning on the quadratic subfield}\label{sec:fibers}
+
+The estimates of Table~\ref{tab:chebotarev-s3} can be sharpened
+by imposing a different cyclotomic condition in each prime sum.
+All these conditions impose the \emph{same} restriction on the
+translation variable. This reduces the mass of the ordinary sum.
+
+\begin{theorem}\label{thm:fiber}
+Let $K/\mathbb Q$ be a fixed Galois extension with group $S_3$.
+Let $\chi$ be the primitive quadratic character of its quadratic
+subfield, of conductor $f$, and put
+$D=\operatorname{lcm}(f,\operatorname{rad}(d_K))$.
+Suppose the admissible shifts $h_1,\ldots,h_k$ are units modulo
+$D$ and $\chi(h_i)=1$ for all $i$.
+For the conjugacy class $C$ of three-cycles or the identity class,
+infinitely many translates have at least $m+1$ primes of class $C$
+provided
+\[
+                 |C|M_k>12m .
+\]
+In addition, if $M_k>12$, infinitely many translates contain two
+three-cycle primes consecutive in the full sequence of primes.
+\end{theorem}
+
+\begin{proof}
+Put $L=K\mathbb Q(\zeta_D)$ and $d=\operatorname{rad}(d_K)$.
+The intersection of the two fields is precisely the quadratic
+subfield, since it is abelian and contains that subfield.
+Consequently
+\[
+ \operatorname{Gal}(L/\mathbb Q)=
+ \{(g,a)\in S_3\times(\mathbb Z/D\mathbb Z)^\times:
+                  \operatorname{sgn}(g)=\chi(a)\}.
+\]
+Its order is $3\varphi(D)$ and the radical of the discriminant
+of $L$ is $d$. For slot $i$ use the single conjugacy class
+$C_i=C\times\{h_i\bmod D\}$. This is a conjugacy class since
+projection onto $S_3$ is surjective.
+It lies in the abelian subgroup above $A_3$ of index two.
+Thus \cite[Eq.~(4.2), pp.~1659--1660]{VatwaniWong2017} gives every
+level $\theta<1/2$ for this class over moduli coprime to $d$.
+
+Use the weights of \cite[Proposition~4.4]{VatwaniWong2017} with
+$W=\prod_{p\le\log\log\log N}p$, $U=W/d$ and
+$R=N^{\theta/2-\delta}$ for small fixed $\delta>0$. Choose
+$n\equiv u_0\bmod U$ with all shifts coprime to $U$ after translation.
+We also require $n\equiv0\bmod D$. In the ordinary sum this costs
+exactly a factor $1/D$ in the main term. Indeed, the divisor
+variables are coprime to $W$, hence to $D$, and $(D,U)=1$.
+In the expansion on p.~1662 the progression modulus becomes
+$DU\prod_i[d_i,e_i]$, with the same $O(1)$ counting error per term.
+In the prime sum for slot $i$ the additional restriction is automatic:
+membership of $n+h_i$ in $C_i$ already implies $n\equiv0\bmod D$.
+Thus the moduli in the distribution estimate remain coprime to $d$.
+
+More explicitly, put $B=\varphi(W)^k N(\log R)^k/W^{k+1}$.
+For a fixed smooth standard-simplex trial $F$ the resulting sums are
+\[
+ \frac{S_1}{B}=\frac dD I_k(F)+o(1),\qquad
+ \frac{S_{2,i}(C_i)}{B}=
+ \frac{|C|\varphi(d)}{3\varphi(D)}
+ \frac{\log R}{\log N}J_k^{(i)}(F)+o(1).
+\]
+The second formula is the individual summand of Proposition~4.4:
+in the expansion of (4.5) on pp.~1662--1664 the density of the
+prime set in that slot is $|C|/(3\varphi(D))$. The error estimate
+uses the maximum over reduced classes in (4.1) at moduli
+$U\prod_j[d_j,e_j]\le UR^2<N^\theta$, separately for each
+of the finitely many slots. Since $\varphi(D)/D=\varphi(d)/d$,
+the limiting weighted mean of the number in $C$ is
+\[
+ \frac{|C|}{3}\left(\frac{\theta}{2}-\delta\right)
+ \frac{\sum_i J_k^{(i)}(F)}{I_k(F)} .
+\]
+Smooth approximation as in the proof of Proposition~4.6 and the
+strict hypothesis let us make this greater than $m$.
+
+For the last assertion, force all intermediate positions outside
+the tuple to be composite by distinct fixed auxiliary primes as
+in Lemma~\ref{lem:relativeBV}, choosing them larger than $D$ and
+the diameter. Eventually they divide $U$ and we can impose their
+conditions when choosing $u_0$. Every prime on the tuple has even
+Frobenius. Subtracting the identity count from the three-cycle
+count gives the same mean formula with $|C|$ replaced by $2-1=1$.
+It can exceed one when $M_k>12$. In a string with no two adjacent
+three-cycles this difference is at most one.
+\end{proof}
+
+\begin{corollary}\label{cor:fiber}
+For every such $K$ there are infinitely many pairs of three-cycle
+primes of gap at most $11360$. The bound $9005588$ holds for pairs
+of completely split primes, triples of three-cycle primes, and
+consecutive primes in the full sequence both of three-cycle type.
+For odd prime conductor $f=q$ the following smaller spans work.
+\[
+\begin{array}{c|rrrrr}
+q&3&11&23&59&229\\ \hline
+\text{three-cycle pair}&6672&6570&6348&6278&6152\\
+\text{other three conclusions}&5566272&5591376&5584482&5531502&5514516
+\end{array}
+\]
+\end{corollary}
+\begin{proof}
+Use the standard-simplex estimates in Section~\ref{sec:bv-eh-records}
+at $k=455,209000$ respectively. With $\theta=4999/10000$,
+\[
+ \frac{\theta}{3}\,6.00174659>1,\qquad
+ \frac{\theta}{6}\,12.00274586>1.
+\]
+These are inequalities on the trials themselves, independent of
+the distribution hypotheses used in their earlier applications.
+
+For the uniform bounds take an admissible pool of $3k-2$ shifts.
+Fix a translation at every prime power dividing $D$ except one
+on which the quadratic character is nontrivial, making every
+entry a unit at the fixed factors by admissibility. Averaging
+the remaining translation over that prime power gives probability
+$\varphi(p^a)/(2p^a)\ge1/3$ of being a unit of the desired sign
+if $p$ is odd. For $p=2$ restrict the translation to the parity
+making all entries odd. The probability is then $1/2$.
+Thus some translation gives at least $k$ suitable entries.
+The files \texttt{r23\_pools.json} and \texttt{r23\_pools.py}
+give the two pools of sizes $1363$ and $626998$.
+
+For the smaller bounds use \texttt{r23\_fibers.json} and
+\texttt{r23\_fibers.py}. Each row specifies an interval of indices
+$j$ and one omitted index class per odd prime through $k$ except
+$q$. Retain $h=2j+1$ with nonzero square residue modulo $q$ and
+strike the specified classes. The pool verifier uses $h=2j$ and
+all odd primes through the pool size. In each case both endpoints
+survive and reducing the upper endpoint by one leaves one too few.
+Any further primes dividing $D$ are handled by a common translation
+zero modulo $q$ and avoiding the forbidden residues at those primes.
+\end{proof}
+
+For Table~\ref{tab:chebotarev-s3}, the quadratic conductors in row
+order are $229,23,59,23,11$, from the square classes of the cubic
+discriminants. Thus the corresponding five bounds become
+$6152$, $6348$, $5531502$, $5584482$ and $6570$, respectively.
+
+\subsection{Leaving one prime out of the sieve}
+
+\begin{corollary}\label{cor:uniformfiber}
+For every fixed $S_3$ field in Theorem~\ref{thm:fiber}, the two
+uniform bounds of Corollary~\ref{cor:fiber} can be replaced by
+$7358$ and $5919888$, respectively.
+\end{corollary}
+\begin{proof}
+Again take $k=455$ or $209000$. If $p$ is an odd prime dividing
+the conductor $f$, put
+\[
+ n_p=\left\lfloor\frac{2p(k-1)}{p-1}\right\rfloor+1.
+\]
+It suffices to find $n_p$ shifts meeting the diameter bound and
+missing one residue at every prime \emph{except possibly $p$}.
+Indeed, translate at all other prime powers in $D$ to make every
+shift a unit there. Vary the translation at $p$ uniformly. Each
+entry now has probability $(p-1)/(2p)$ of being a unit of sign
+$+1$, whatever the signs at the fixed prime powers. The expected
+count exceeds $k-1$. Choose $k$ successes. These miss zero
+modulo $p$, which supplies the missing admissibility condition.
+
+For $29\le p<67$ we use the following computed spans. The last
+row is an ordinary admissible pool of size $n_{67}$, sufficient
+for all $p\ge67$ by monotonicity.
+\[
+\begin{array}{r|rr|rr}
+ &\multicolumn{2}{c|}{k=455}&\multicolumn{2}{c}{k=209000}\\
+p& n_p &\text{span}& n_p &\text{span}\\ \hline
+29&941&7358&432927&5919888\\
+31&939&7358&431932&5916414\\
+37&934&7316&429610&5911188\\
+41&931&7314&428448&5908280\\
+43&930&7290&427951&5908494\\
+47&928&7282&427085&5905918\\
+53&926&7274&426037&5899122\\
+59&924&7266&425205&5900718\\
+61&924&7274&424965&5899388\\
+67&922&7314&424332&5911080
+\end{array}
+\]
+The verifier \texttt{r23\_uniform.py} reads the intervals and
+excluded index classes in \texttt{r23\_uniform.json}, using shifts
+$2j$ and testing all required odd primes through the pool size.
+In each case removing the right endpoint leaves $n_p-1$ points.
+
+The last row also suffices if $f$ is even, by varying the
+translation at the power of two as above. If $\chi(-1)=-1$,
+translate this ordinary pool to units modulo $D$ and negate
+the whole pool if necessary. In both cases $n_{67}>2(k-1)$.
+
+It remains to treat nontrivial even quadratic characters of odd
+conductor supported on primes through 23. Their conductors are the
+127 nontrivial divisors $s\equiv1\bmod4$ of $111546435$, the
+product of the eight odd primes through 23. The character is the
+product of the Legendre symbols at primes dividing $s$.
+The C++17 verifier \texttt{r23\_smooth.cpp} tests all of them.
+For the two dimensions take $(L,z)=(3750,80)$ and
+$(3049000,18000)$ respectively. Start with
+$j=i-\lfloor L/2\rfloor$ for $0\le i<L$. Keep $2j$ of sign $+1$
+with $j$ coprime to every odd prime through $z$. For each successive
+prime $z<p\le k$, delete a least populated class of $i$ modulo $p$
+among $0,\ldots,\min(p,2048)-1$, breaking ties by the smaller index.
+Take a shortest run of $k$ survivors. The maximum spans of $2j$
+are $7272$ and $5649208$. Translate by a multiple of $s$ to ensure
+coprimality at the remaining primes of $D$.
+\end{proof}
+
+\subsection{Shorter windows from the three polynomial trials}
+
+\begin{corollary}\label{cor:fiber-trim}
+Using Theorem~\ref{thm:poly-b3}, the uniform bounds in
+Corollary~\ref{cor:uniformfiber} improve to $7230$ and $5712168$.
+The prime-conductor bounds in Corollary~\ref{cor:fiber} become
+\[
+\begin{array}{r|rrrrr}
+q&3&11&23&59&229\\ \hline
+\text{three-cycle pair}&6570&6452&6252&6162&6032\\
+\text{other three conclusions}&5369028&5394228&5383432&5331690&5316258
+\end{array}
+\]
+The uniform bound in Corollary~\ref{cor:d4-q8-uniform} improves to
+$164658$. The first four pair bounds in Table~\ref{tab:d4-euler}
+become $130096,130096,126806,5369028$, respectively.
+\end{corollary}
+\begin{proof}
+The standard-simplex rows of Table~\ref{tab:poly-b3} give
+$M_k>6,8,12$ at $k=447,3490,201800$ respectively. Take
+$\theta=49999/100000$ in Theorems~\ref{thm:fiber} and
+\ref{thm:d4-q8-fiber}. The three lower scores times $\theta$
+exceed $3,4,6$ respectively. All three comparisons reverse
+at $\theta=49970/100000$.
+
+For each residue sieve keep the original index interval and
+the specified exclusions through the new required pool size.
+Take a shortest run of the required number of survivors.
+The two maxima in the one-prime construction occur at $p=29$,
+with $924$ and $418013$ points. The 127 small conductors
+give a maximum of $7134$ on repeating the direct construction
+through $447$. For $201800$ the original $209000$-point
+bound $5649208$ already suffices by taking a subset.
+In Corollary~\ref{cor:exempt3560} replace $14236$ by $13956$.
+The largest span among the 37 pools is attained at $(3,5)$,
+with $26168$ points in $[204,164862]$.
+For the two explicit order-eight tuples take a shortest run
+of $3490$ consecutive entries. Euler's case uses $q=3$.
+The verifier \texttt{r23\_retrim.py} reads the earlier data
+tables and checks the counts, both endpoints and the loss of
+one entry on deleting the right endpoint against
+\texttt{r23\_retrim.json}.
+\end{proof}

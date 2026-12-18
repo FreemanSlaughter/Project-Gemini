@@ -1,0 +1,328 @@
+\section{A prime-free interval and simultaneous shifts}\label{sec:patterns}
+
+The differences counted in Section~\ref{sec:density} can be selected
+to carry more information about the nearby primes. In this section
+$k$ counts \emph{all} positions, including the last one. We use
+\[
+ (k,b_0,t)=(6,11,189),\ (7,5,360),\ (7,7,96),\ (12,3,92).
+\]
+
+\begin{theorem}\label{thm:isolation}
+In Theorems~\ref{thm:density}--\ref{thm:triple-dilates} one may
+impose the additional condition
+\[
+ \{q\text{ prime}:p<q\le p+d+c_d\log p\}\subseteq\{p+d\}
+ \qquad(c_d>0).
+\]
+The sets of shifts can be chosen to meet the positive differences
+of every admissible $k$-tuple in the respective rows. The same
+condition holds in the corresponding bounded-distance conclusions
+at distances $16,20,20,42$, respectively.
+\end{theorem}
+
+Thus if $b(d)=1$, the two primes are consecutive and the gap after
+the second prime exceeds $c_d\log p$. Otherwise the whole indicated
+interval is prime-free. We do not specify which alternative occurs.
+For a related use of admissible tuples to obtain consecutive primes,
+see Banks, Freiberg and Turnage-Butterbaugh \cite{bftb}.
+Pintz \cite[Theorem~2 and (4.1)]{gapratio} obtains large gaps on
+both sides of a bounded block of consecutive primes. Here the
+exclusion starts at the chosen prime, allows the specified endpoint
+and retains the quantitative count for that shift.
+
+\begin{proof}
+Fix an admissible tuple $H$ with minimum zero and maximum $D$.
+First retain only successes for which \emph{every} $n+h$, $h\in H$,
+has least prime factor exceeding $N^\eta$ for some fixed $\eta>0$.
+Indeed the squared mass on successes before this restriction is
+$\gg_H N/(\log N)^k$ for fixed smooth approximations, by the proof
+of Theorem~\ref{thm:density} and its two variants. In the six-position
+case include the extra tensor factor equal to one on the rough last
+position as there. Bound the square of the finite sum by a constant
+times the sum of the squares. In each slot apply \cite[Proposition
+4.2, (49), journal Proposition~14]{poly} with all powers two and
+all divisor-function exponents zero. Summing over the smaller
+primorial classes as before, the lost mass is
+$O_H(\eta N/(\log N)^k)$, with the approximations fixed before
+choosing $\eta$. Choose it sufficiently small. The fourth moment
+bound and Cauchy--Schwarz now give at least $c_H N/(\log N)^k$
+remaining successes for some $c_H>0$.
+
+We claim that for $D\le U\le\log N$ the number of these integers
+having an additional prime $n+u$ with $0\le u\le U$, $u\notin H$,
+is at most
+\begin{equation}\label{eq:outside}
+             C_H (U+1)N/(\log N)^{k+1}.
+\end{equation}
+Here and below constants may depend on $\eta$. We give the sieve
+details to make uniformity in the moving position explicit.
+
+Put $s=k+1$, $R=N^{1/10}$ and $z=N^\rho$ with $\rho<\eta$
+sufficiently small. For a fixed $u$ sieve the product of the $s$
+forms at primes $\ell\le z$ exceeding $2s$ at which all offsets
+are distinct. At such a prime exactly $s$ residues are excluded.
+For squarefree $d$ on these primes let
+\[
+ g(d)=\prod_{\ell\mid d}s/\ell,\quad
+ h(d)=\prod_{\ell\mid d}s/(\ell-s),\quad
+ G=\sum_{d\le R}h(d).
+\]
+All divisor sums here use only these squarefree integers.
+Choose coefficients $\lambda_d$, supported on $d\le R$, by
+\[
+ \sum_{\substack{d\le R\\r\mid d}}\lambda_d g(d)
+       =\mu(r)h(r)/G\qquad(r\le R).
+\]
+Inversion gives $\lambda_1=1$ and $|\lambda_d|\le1/g(d)\le d$.
+Squaring the divisor sum on the product of the forms majorizes
+the sifted indicator. Counting residue classes gives a bound
+$N/G+O(R^6)$, since
+\[
+ \sum_{d,e\le R}\lambda_d\lambda_e g([d,e])
+ =\sum_{r\le R}\frac1{h(r)}
+       \left(\sum_{r\mid d}\lambda_d g(d)\right)^2=1/G
+\]
+by $1/g((d,e))=\sum_{r\mid(d,e)}1/h(r)$. Each residue-count
+error is at most $[d,e]$ before multiplying by the coefficients.
+
+In the unrestricted product $\prod_\ell(1+h(\ell))$ over the
+sieving primes, the mean of $\log d$ with weights $h(d)$ is
+$\sum_\ell s\log\ell/\ell\le s\log z+O_s(1)$ by Mertens'
+estimate. Choose $\rho<1/(40s)$. At least half the product
+remains in $G$ by Markov's inequality. Mertens' product formula
+and the omission of primes dividing differences within $H$ or
+between $u$ and $H$ therefore give
+\[
+ G^{-1}\ll_H(\log N)^{-s}\prod_{a\in H} F(|u-a|),
+ \qquad F(v)=\prod_{\ell\mid v,\ \ell\ {\rm prime}}(1+2s/\ell).
+\]
+Indeed each omitted factor for $\ell>2s$ costs at most
+$(1-s/\ell)^{-1}\le1+2s/\ell$. For $V\ge1$,
+\[
+ \sum_{v\le V}F(v)^k\le V\prod_{\ell\ {\rm prime}}
+ \left(1+\frac{(1+2s/\ell)^k-1}{\ell}\right)\ll_k V
+\]
+by expanding over squarefree divisors. H\"older's inequality in
+$u$ bounds the sum of the products by $O_H(U+1)$, proving
+\eqref{eq:outside}.
+
+Take $U=D+\gamma_H\log N$ for sufficiently small $\gamma_H>0$.
+At least half the successes remain. If two or more tuple positions
+are prime, select the last two primes. If there is just one,
+it precedes the qualifying composite at the last position.
+In both cases the asserted condition holds with $\gamma_H/2$
+in place of $c_d$ for large $N$. Include positive rational choices
+of this constant in the countable diagonal argument in
+Section~\ref{sec:density}, taking a smaller rational for each tuple.
+Each tuple has only finitely many candidate pairs and counts for
+its chosen constant. Some such choice has positive limiting
+normalized count. For each resulting shift keep one such witness.
+The difference arguments are unchanged.
+\end{proof}
+
+\subsection{One base shift for many multipliers}
+
+\begin{theorem}\label{thm:pattern}
+For any finite list of positive integer multipliers $a_1,\ldots,a_r$
+and any row above, the set of even $d>0$ for which every $a_i d$
+belongs to the set of Theorem~\ref{thm:isolation} has positive
+lower Banach density. For two multipliers the following bounds hold.
+The last column is a lower bound for the number of such $d$ in
+every interval of length $L$.
+\[
+\begin{array}{c|r|r|c}
+k&\text{some }d\le & R &\text{interval bound}\\ \hline
+6&612&165&L/615-O(1)\\
+7&2430&558&8L/19495-O(1)\\
+12&1576952&327682&16L/25231437-O(1)
+\end{array}
+\]
+The prime starts, counts and isolation constants may differ between
+multipliers. The sequence of scales is common.
+\end{theorem}
+
+\begin{proof}
+Write $Q=\prod_{\ell\le k,\ \ell\ {\rm prime}}\ell$ and let $R$ force
+a monochromatic $k$-clique in any $r$-colouring of a complete graph.
+Such an $R$ exists by the elementary Ramsey recursion. With target
+sizes $k_i$ use one vertex if any target is one. Otherwise take
+$2+\sum_i(R_i-1)$ vertices, where $R_i$ is the bound after decreasing
+the $i$th target by one. Some vertex has at least $R_i$ neighbours
+in colour $i$ for some $i$, giving the induction step.
+
+Among any $R$ distinct integers coprime to $Q$ there must be a
+positive difference $d$ as required. Indeed, otherwise colour each
+edge by an index $i$ at which its difference fails. In a monochromatic
+$k$-clique multiply the vertices by $a_i$. They miss zero at each
+prime up to $k$ not dividing $a_i$, and occupy just one class at
+those dividing $a_i$. This contradicts Theorem~\ref{thm:isolation}.
+For a related extraction of admissible subsets in the study of
+consecutive prime gaps, compare \cite[Lemma~2.4]{goswami}.
+
+For two colours the recursion gives $A+B$ from the two smaller
+bounds $A,B$. Use $A+B-1$ when both are even. Indeed a colouring
+avoiding both targets on that odd number of vertices would have
+red degree exactly $A-1$ at every vertex, contradicting the even
+sum of degrees. Starting with ones along both borders gives
+$222,814,623790$ for $k=6,7,12$, respectively. This elementary
+version gives base distances $826,3548,3001970$ by counting units
+in $[7,833]$, $[11,3559]$, $[221,3002191]$.
+
+The triangle count in Section~\ref{sec:triangle} gives the smaller
+values of $R$ in the theorem. The intervals
+\[
+       [7,619],\qquad [137,2567],\qquad [221,1577173]
+\]
+contain $20\cdot8+5$, $11\cdot48+30$ and $682\cdot480+322$
+integers coprime to $Q$. Their diameters give the bounds on $d$.
+
+Finally apply \eqref{eq:extendcost} to the set of simultaneous
+differences itself, with lists of length up to $R-1$ and modulus
+$Q$. If $\sum y_u<\varphi(Q)/(R-1)$ then at every step the total
+cost over unit classes is less than $\varphi(Q)$. Thus one could
+construct $R$ free integers coprime to $Q$, a contradiction.
+This gives the interval bound $\varphi(Q)L/(Q(R-1))-O(1)$.
+\end{proof}
+
+\begin{corollary}\label{cor:products}
+For any row there is a strictly increasing sequence of positive
+even integers every nonempty finite product of distinct terms of
+which is a shift in Theorem~\ref{thm:isolation}.
+\end{corollary}
+\begin{proof}
+Use as multipliers all products of the terms already chosen,
+including the empty product one. By Theorem~\ref{thm:pattern}
+the possible next terms have positive lower Banach density.
+\end{proof}
+
+\paragraph{Prescribing the starting classes.}
+Fix a squarefree $q$ and a reduced class $u_i\bmod q$ for each
+multiplier. Theorem~\ref{thm:pattern} also holds with the shifts
+$qa_i d$ and the additional restriction $p\equiv u_i\bmod q$ for
+the $i$th count, with the same bounds on the base $d$.
+Indeed use tuples $H$ consisting of multiples of $q$. For large
+$N$ we have $q\mid W$, and exactly $1/\varphi(q)$ of the allowed
+classes have $n\equiv u_i\bmod q$ by the Chinese remainder theorem.
+Every candidate start then has the prescribed residue. The
+positive squared mass in these classes survives on choosing
+$\eta$ and then $\gamma_H$ sufficiently small, since the upper
+bounds for losses over all classes still apply. Include $q,u_i$
+in the diagonal selection and colour by failure of the respective
+restricted conclusion. The monochromatic tuple is now dilated by
+$qa_i$. In particular, including one copy of a multiplier for
+each reduced class gives a common shift working in every such
+class, with the number of colours increased accordingly.
+
+\subsection{The two-colour calculation}\label{sec:triangle}
+
+We record the inputs and a short integer calculation for the
+particular Ramsey bounds used here. We make no optimality claim
+for these bounds. Write $R(r,s)$ for the least order forcing
+a red $K_r$ or a blue $K_s$. For $s=6,\ldots,12$ we use the
+respective upper bounds
+\[
+ \bigl(R(3,s)\bigr)_{s=6}^{12}
+       \le (18,23,28,36,41,50,59)
+\]
+componentwise, from \cite[Table~1]{gr} with the
+$s=10$ entry from \cite[Theorem~1.1]{ang}. For $(r,s)=(4,5)$,
+$(4,6)$ and $(5,5)$ we use $25,41,46$, respectively, by
+\cite[Theorem~2]{mr45}, \cite[Theorem~5.1]{mr46} and
+\cite[Theorem~1.1]{am55}. We derive the additional bound
+$R(6,6)\le165$ below.
+
+\paragraph{Counting triangles.}
+In a colouring avoiding both targets on $n=m+1$ vertices, write
+$d_v$ and $e_v=m-d_v$ for the red and blue degrees. If $T$ is the number
+of monochromatic triangles, then
+\[
+              6T=nm(m-1)-3\sum_v d_ve_v .
+\]
+Indeed a nonmonochromatic triangle has two vertices incident
+to edges of different colours. The red neighbours of $v$ avoid
+a red $K_{r-1}$ and a blue $K_s$. Let $U_{r,s}(n)$ denote an upper
+bound on twice the number of red edges in such an avoiding
+colouring with targets $r,s$ and order $n$. Counting triangles
+at each vertex gives
+\[
+ 6T\le\sum_v \bigl(U_{r-1,s}(d_v)+U_{s-1,r}(e_v)\bigr).
+\]
+
+For $r=s=6$, the common red neighbourhood of a red edge has
+at most 40 vertices by $R(4,6)\le41$, and likewise for blue.
+Equivalently we avoid a monochromatic book $B_{41}$, consisting
+of 41 triangles sharing an edge. The bound
+$R(B_{41},B_{41})\le165$ is a case of the result of Rousseau
+and Sheehan \cite{books} recorded in \cite[Section~5.3(g)]{smallramsey}.
+We give the short argument for this order.
+
+Counting triangles through edges gives $6T\le40nm$.
+At $n=165$ the maximum $d_ve_v=82^2$
+gives equality throughout. Each vertex has both degrees 82
+and each edge belongs to 40 triangles of its own colour.
+Let $S$ have diagonal zero and off-diagonal entries $1,-1$
+according to colour. Its row sums vanish. For two vertices
+joined in red there are 40 common red neighbours and 41 common
+blue neighbours. Reversing colours gives the other case. Thus
+any two distinct rows have scalar product $81-82=-1$, and
+\[
+ C=\begin{pmatrix}0&\boldsymbol 1^{\mathsf T}\\
+                   \boldsymbol 1&S\end{pmatrix}
+ \qquad\text{satisfies}\qquad C^2=165I_{166}.
+\]
+The obstruction is the conference matrix criterion of van Lint
+and Seidel \cite[Theorem~5.2]{vls}, since $166\equiv2\bmod4$
+and $165$ is divisible by three but not by nine, so cannot be
+a sum of two squares. Directly, modulo three the row space of
+$C$ is totally isotropic, hence has
+dimension at most 83. It has dimension at least 83 since
+$|\det C|=165^{83}$ is divisible by precisely 83 factors of
+three. Indeed, reducing to a row basis modulo three by integral
+row additions and swaps gives a factor of three for each
+remaining row. Such a space cannot exist. Complete a basis of
+it by vectors dual to that basis under the dot product. The
+resulting Gram matrix has blocks $0,I,I,*$ and determinant
+$(-1)^{83}$, whereas every basis has square Gram determinant.
+This proves the stated bound.
+
+\paragraph{Computing the edge bounds.}
+Start with $U_{2,s}(n)=0$ and $U_{s,2}(n)=n(n-1)$ for $0\le n<s$.
+Proceed by increasing $r+s$. For each pair use consecutive orders
+starting at zero, stopping at a cited or proved cap or at the first
+impossible order. Larger orders are then impossible by restriction.
+Given the earlier tables, let $A,B$ be concave piecewise linear
+majorants of the respective point lists
+\[
+  2U_{r-1,s}(d)-3d^2,\qquad 2U_{s-1,r}(e)-3e^2
+\]
+over the available integer degrees. Join the upper hull vertices,
+round each slope up to a multiple of $2^{-32}$, and accumulate
+from zero. The slopes stay nonincreasing. The verifier checks
+concavity and domination at every integer.
+
+For the mean red degree $x$, the triangle inequalities and
+concavity imply
+\[
+                    A(x)+B(m-x)+m(m+2)\ge0.
+\]
+The feasible interval is found by binary search for a maximum
+and then for each zero, interpolating linearly between adjacent
+integers. If the interval is $[a,b]$, take the largest even
+integers at most $nb$ and $n(m-a)$ for the red and blue degree
+sums. An empty interval or a sum of these two bounds below $nm$
+rules out the order. This gives the following stopping orders
+in \texttt{verify\_triangle.py}.
+\begin{center}
+\begin{tabular}{r|rrrrrr}
+$s\backslash r$&3&4&5&6&7&$s$\\ \hline
+6&18&41&87&165&--&165\\
+7&23&62&139&299&558&558\\
+8&28&85&212&494&1025&1978\\
+9&36&116&312&779&1732&6930\\
+10&41&148&433&1165&2783&24938\\
+11&50&190&592&1692&4304&89610\\
+12&59&237&787&2385&6432&327682
+\end{tabular}
+\end{center}
+As a control, before the matrix argument the triangle test
+alone permits both degree sums to equal $13530$ at order 165.

@@ -1,0 +1,280 @@
+\section{Higher power-sum trials (\texorpdfstring{$B_3$}{B3}) and answering Lewulis Section~6}
+\label{sec:poly-b3}
+
+Section~\ref{sec:bv-enlarged} noted that augmenting one-dimensional
+symmetric trials with the higher power-sum coordinates
+$Z_2=\sum_{i=1}^k(t_i/T)^2$ and $Z_3=\sum_{i=1}^k(t_i/T)^3$ promised a
+direct route past the $2026$ Bombieri--Vinogradov preprint bounds of
+\cite{Lewulis2026}. In \cite[Section~6]{Lewulis2026}, Lewulis explicitly
+posed whether higher power sums improve upon one-dimensional reciprocal
+products $P_0(1+\varepsilon-S_k)\prod_{i=1}^k(1+at_i)^{-1}$. We answer this
+question affirmatively across all three $100\%$-peer-reviewed tracks: pure
+$1965$ Bombieri--Vinogradov, the standard unit simplex ($\varepsilon=0$),
+and $2014$ Polymath8a quadruply densely divisible equidistribution
+$\mathcal{D}^{(4)}(X^\delta)$.
+
+\begin{theorem}\label{thm:poly-b3}
+Relying exclusively on peer-reviewed published theorems
+(\cite{Bombieri1965,Vinogradov1965},
+\cite[Theorems~3.8 and~3.12, Corollary~6.4]{Polymath8b},
+\cite[Theorem~2.4(i)]{Polymath8a}, and
+\cite[Theorem~1]{RosserSchoenfeld1962}), smooth polynomial $B_3$ trials
+certified in $50$-to-$135$-digit interval arithmetic establish the following
+unconditional and conditional bounds:
+\begin{enumerate}
+\item \emph{Pure $1965$ Bombieri--Vinogradov ($\vartheta<1/2$, no post-$1965$
+  distribution input):}
+  \[
+    H_2 \le H(3{,}422) \le 30{,}920,
+    \qquad
+    H_3 \le H(197{,}200) \le 2{,}552{,}202,
+  \]
+  strictly surpassing both \cite[Theorem~2]{Lewulis2026}
+  ($31{,}140$ at $k=3{,}438$ and $2{,}560{,}022$ at $k=197{,}454$) and the
+  shortened-window variants of Section~\ref{sec:shorter}
+  ($31{,}072$ and $2{,}555{,}504$).
+\item \emph{Standard unit simplex ($\varepsilon=0$):}
+  \[
+    M_{447} > 6,
+    \qquad
+    M_{3{,}490} > 8,
+    \qquad
+    M_{201{,}800} > 12.
+  \]
+  In particular, under $\mathrm{EH}[1]$,
+  $H_3 \le 3{,}210$, $H_4 \le 31{,}842$, and $H_6 \le 2{,}661{,}900$
+  (improving Theorem~\ref{thm:bv-eh-records}'s $3{,}332$, $35{,}210$, and
+  $2{,}799{,}480$), while lowering the black-box unit-simplex dimension inputs
+  of Sections~\ref{sec:fibers} and~\ref{sec:d4-q8-fibers} from
+  $(455,3{,}560,209{,}000)$ to $(447,3{,}490,201{,}800)$.
+\item \emph{Peer-reviewed $2014$ Polymath8a $\mathcal{D}^{(4)}$
+  ($600\varpi+180\delta<7$) across all six orders $m=2,\dots,7$:}
+  \[
+  \begin{aligned}
+    H_2 &\le H(2{,}517) \le 22{,}070, &
+    H_3 &\le H(117{,}000) \le 1{,}460{,}070, \\
+    H_4 &\le H(5{,}480{,}000) \le 90{,}246{,}556, &
+    H_5 &\le H(256{,}000{,}000) \le 5{,}694{,}999{,}998, \\
+    H_6 &\le H(12{,}400{,}000{,}000) \le 325{,}483{,}999{,}998, &
+    H_7 &\le H(605{,}000{,}000{,}000) \le 18{,}300{,}380{,}999{,}998.
+  \end{aligned}
+  \]
+  All six sieve dimensions strictly improve the one-dimensional
+  $\mathcal{D}^{(4)}$ records of Theorem~\ref{thm:p8a-r4-h6}
+  ($2{,}520$, $121{,}000$, $5{,}660{,}000$, $268\mathrm{M}$, $13.6\mathrm{B}$,
+  and $656\mathrm{B}$). For $H_2,H_3,H_4$ we surpass the joint bounds of
+  Theorem~\ref{thm:p8a-r4-h6} by $240$, $49{,}548$, and $3{,}120{,}150$
+  (standalone $H_4\le 96{,}327{,}698$); for $H_5$ our standalone
+  Rosser--Schoenfeld bound improves Theorem~\ref{thm:p8a-r4-h6}'s standalone
+  $5{,}973{,}999{,}998$ by $279{,}000{,}000$; and for $H_6$ and $H_7$ our
+  pure standalone Rosser--Schoenfeld bounds already surpass the joint wheel
+  bounds of Theorem~\ref{thm:p8a-r4-h6} ($348{,}441{,}374{,}458$ and
+  $19{,}578{,}686{,}782{,}334$) by $22.96\times 10^9$ and
+  $1.278\times 10^{12}$, respectively.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Smooth polynomial \texorpdfstring{$B_3$}{B3} trials and piecewise-linear \texorpdfstring{$L^2$}{L2} certification}
+
+Fix exact rationals $T>0$, $c>0$, $\varepsilon\ge 0$, and $s_{\min}\in(0,1)$,
+and set $a=(k-1)/c$, $\sigma=1+\varepsilon$, $\tau=1-\varepsilon$, and
+$g(t)=(1+at)^{-1}$ on $[0,T]$ with $m_2=\int_0^T g(t)^2\,dt=T/(1+aT)$.
+For dyadic-rational polynomials $P_0,P_2,P_3$ of degrees $(8,4,3)$ (for
+$k\le 201{,}800$) or $(6,0,0)$--$(5,0,0)$ (for $H_4,\dots,H_7$, keeping
+$M_{\max}\le 10.5$ via a shifted Chebyshev proposal on $[s_{\min},\sigma]$) in
+$y=\sigma-S_k$, we define the smooth polynomial $B_3$ trial on $[0,T]^k$ by
+\[
+  F(t)
+  = \mathbf{1}_{s_{\min}\le S_k\le\sigma}\,
+    \bigl(P_0(\sigma-S_k) + P_2(\sigma-S_k)\,Z_2 + P_3(\sigma-S_k)\,Z_3\bigr)
+    \prod_{i=1}^k g(t_i).
+\]
+Step-profile $B_3$ trials suffer a logarithmic derivative spike near $u=0$
+at step discontinuities, inflating total-variation enclosures. Smooth
+polynomials remove all interior jumps, and truncating to $S_k\ge s_{\min}$
+leaves the numerator on $S_{k-1}\in[s_{\min},\tau]$ unchanged while
+shrinking the tail factor $(\sigma-s_{\min})^d$ in $I$. On $[s_{\min},\sigma]$,
+the $I$-integral evaluates in closed form via exact polynomial moments
+(zero spatial bins). On $[s_{\min},\tau_{\mathrm{eff}}]$ (with
+$\tau_{\mathrm{eff}}=\tau$ when $\varepsilon>0$, and a rigorous truncation
+$\tau_{\mathrm{eff}}<1$ when $\varepsilon=0$ to stay clear of the endpoint
+derivative spike of $(1+ay)^{-1}$), the one-coordinate marginal splits as
+\[
+  \Psi(s,Z_2',Z_3')
+  = \int_0^T g(u)\,F\bigl(\cdot,u\bigr)\,du
+  = H_0(s) + H_2(s)\,Z_2' + H_3(s)\,Z_3',
+\]
+where $Z_r'=\sum_{i=1}^{k-1}(t_i/T)^r$ and each $H_A(s)$ is smooth on
+$[s_{\min},\tau_{\mathrm{eff}}]$ with exact Leibniz first derivative
+$H_A'(s)$ and interval-enclosed second derivative $H_A''$.
+
+Partitioning $[s_{\min},\tau_{\mathrm{eff}}]$ into $Q\in\{384,480,640\}$
+uniform sub-intervals $[u_q,v_q]$ of width $h$ and midpoint $s_q$, we write
+$H_A(s)=H_{A,\mathrm{lin}}(s)+\Delta_A(s)$ with
+$H_{A,\mathrm{lin}}(s)=H_A(s_q)+H_A'(s_q)(s-s_q)$ and
+$|\Delta_A(s)|\le \frac{h^2}{8}\sup_{[u_q,v_q]}|H_A''|=:r_{A,q}$.
+Let $G_{\mathrm{lin}}(t)=H_{0,\mathrm{lin}}(S_{k-1})+H_{2,\mathrm{lin}}(S_{k-1})Z_2'+H_{3,\mathrm{lin}}(S_{k-1})Z_3'$
+and $\Delta(t)=\Psi-G_{\mathrm{lin}}$. Chunked-Horner Fourier summation
+over $N_{\mathrm{harm}}=320$ harmonics plus a two-stage monotone tail
+(Lemma~\ref{lem:fourier-tail}, $N_{\mathrm{tail}}\in[2000,2400]$) encloses
+both $J_0=\mathbb{E}_{k-1}[G_{\mathrm{lin}}^2]\ge J_0^{\mathrm{lo}}$ and
+$E_\Delta=\mathbb{E}_{k-1}[(r_0+r_2 Z_2'+r_3 Z_3')^2]\le E_\Delta^{\mathrm{hi}}$,
+reaching relative residuals $E_\Delta^{\mathrm{hi}}/J_0^{\mathrm{lo}}\in[3.3\cdot 10^{-9},\,2.3\cdot 10^{-8}]$.
+Two elementary real-analysis lemmas turn these enclosures into rigorous
+lower bounds on $J$ and on the $\mathcal{D}^{(4)}$ support-removal loss.
+
+\begin{lemma}[Quadratic $L^2$ reverse-triangle bound]\label{lem:b3-l2-rev}
+For all real numbers $a,b$ and every $\eta>0$,
+\[
+  (1-\eta)a^2 - \frac{1-\eta}{\eta}\,b^2 \le (a+b)^2.
+\]
+Consequently, if $J,J_0,E\ge 0$ satisfy
+$J\ge (1-\eta)J_0 - \frac{1-\eta}{\eta}E$ for all $\eta>0$ and $J_0\ge E$,
+then $J\ge (\sqrt{J_0}-\sqrt{E})^2$.
+\end{lemma}
+\begin{proof}
+Subtracting the left-hand side from the right-hand side yields
+$\eta a^2 + 2ab + \eta^{-1}b^2 = \eta^{-1}(\eta a + b)^2 \ge 0$.
+Integrating $a=G_{\mathrm{lin}}$, $b=\Delta$ yields
+$J\ge (1-\eta)J_0 - \frac{1-\eta}{\eta}E$ for every $\eta>0$.
+Evaluating at $\eta=\sqrt{E/J_0}$ when $E>0$ (and sending $\eta\to 0^+$ when
+$E=0$) gives $J\ge (\sqrt{J_0}-\sqrt{E})^2$.
+\end{proof}
+
+Unlike a triangle split on individual basis terms,
+Lemma~\ref{lem:b3-l2-rev} preserves $100\%$ of the cross-term cancellation
+inside $(H_{0,\mathrm{lin}}+H_{2,\mathrm{lin}}Z_2'+H_{3,\mathrm{lin}}Z_3')^2$.
+For the Polymath8a $\mathcal{D}^{(4)}$ track (\cite[Corollary~6.4]{Polymath8b}),
+bounding the excised-region integral $\delta=\int_{\text{bad}}F^2$ requires a
+deterministic supremum $M_{\max}\ge |P_0(\sigma-S_k)+P_2(\sigma-S_k)Z_2+P_3(\sigma-S_k)Z_3|$
+uniform over $t\in[0,T]^k$ with $S_k\le\sigma$.
+
+\begin{lemma}[Deterministic $B_3$ simplex envelope]\label{lem:b3-simplex-env}
+Let $T>0$, $\sigma\ge 0$, and $t_1,\dots,t_k\in[0,T]$ satisfy
+$\sum_{i=1}^k t_i\le\sigma$. Put $Z_r=\sum_{i=1}^k(t_i/T)^r$. Then
+$0\le Z_3\le Z_2\le \sigma/T$, and for every triple $p_0,p_2,p_3\in\mathbb{R}$,
+setting $m_{\min}=\min(0,p_2,p_2+p_3)$ and $m_{\max}=\max(0,p_2,p_2+p_3)$,
+\[
+  p_0 + m_{\min}\,\frac{\sigma}{T}
+  \le p_0 + p_2 Z_2 + p_3 Z_3
+  \le p_0 + m_{\max}\,\frac{\sigma}{T}.
+\]
+\end{lemma}
+\begin{proof}
+Writing $u_i=t_i/T\in[0,1]$, we have $0\le u_i^3\le u_i^2\le u_i$; summing
+over $1\le i\le k$ gives $0\le Z_3\le Z_2\le \sigma/T$. Rewriting
+$p_2 Z_2 + p_3 Z_3 = p_2(Z_2-Z_3) + (p_2+p_3)Z_3$, the weights $Z_2-Z_3\ge 0$
+and $Z_3\ge 0$ sum to $Z_2\in[0,\sigma/T]$. Hence
+$\min(p_2,p_2+p_3)\,Z_2 \le p_2 Z_2 + p_3 Z_3 \le \max(p_2,p_2+p_3)\,Z_2$,
+and both sides lie in $[m_{\min}\sigma/T,\,m_{\max}\sigma/T]$ because
+$m_{\min}\le 0\le m_{\max}$ and $0\le Z_2\le\sigma/T$.
+\end{proof}
+
+Subdividing $y\in[0,\sigma-s_{\min}]$ into $256$ sub-intervals and applying
+Lemma~\ref{lem:b3-simplex-env} to interval Horner enclosures of
+$P_0,P_2,P_3$ produces a rigorous $M_{\max}$ ($7.05$ for $H_2$, $0.0433$
+for $H_3$), which pairs with the two-dimensional joint Chernoff bound
+$P_{\mathrm{bad}}^{\mathrm{hi}}\le 1.45\cdot 10^{-10}$ ($H_2$) and
+$2.28\cdot 10^{-11}$ ($H_3$) to certify
+$\sqrt{Q_{\mathrm{good}}}\ge\sqrt{Q_{\mathrm{lo}}}-\sqrt{M_k^{\mathrm{ub}}M_{\max}^2 P_{\mathrm{bad}}^{\mathrm{hi}}/I_{\mathrm{lo}}}$.
+
+\subsection{Certified rational enclosures, red controls, and admissible tuples}
+
+Table~\ref{tab:poly-b3} summarizes all eleven certified $B_3$ records
+and three failing red controls, archived with their companion tuples, wheel
+checker, and standalone verifiers in the paper directory:
+\begin{itemize}
+\item \texttt{r23\_poly\_b3\_records.json} (\texttt{baccfdb1}):
+  seven $k\le 201{,}800$ records and three red controls, paired with
+  endpoint-tight prime-sieved tuples in \texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak tuples.json}
+  (\texttt{b787ac25}) and checked by \texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak verify.py}
+  (\texttt{f0778dc8}).
+\item \texttt{r23\_poly\_b3\_h4567\_records.json} (\texttt{40f61d95}):
+  $80$-to-$135$-digit $\mathcal{D}^{(4)}$ certificates for $H_4,\dots,H_7$,
+  checked with pure-rational artanh Rosser--Schoenfeld brackets by
+  \texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak h4567\_\allowbreak verify.py} (\texttt{b2bc6c61}),
+  plus the deterministic endpoint-tight C++ greedy wheel
+  \texttt{r23\_\allowbreak h4\_\allowbreak 5480k\_\allowbreak wheel.cpp} (\texttt{0d92fdb3}) for
+  $H_4\le 90{,}246{,}556$.
+\end{itemize}
+Each $\mathcal{D}^{(4)}$ pair $(\varpi,\delta)$ satisfies all four
+Polymath8a Theorem~2.4(i) inequalities ($600\varpi+180\delta\le 6.9984<7$,
+$320\varpi+90\delta<4$, $68\varpi+14\delta<1$, $280\varpi+20\delta<4$) and
+$2\rho(1+\varepsilon)<1$ with $\rho=1/4+\varpi$.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l|l|r|r|r|r|r}
+\textbf{ID} & \textbf{Track} & $k$ & $\varepsilon$ & \textbf{Certified score} & \textbf{Margin} & \textbf{Certified span} \\ \hline
+\texttt{BV\_PB3\_H2} & Pure BV & $3{,}422$ & $1/250$ & $Q_{\mathrm{lo}}=8.00037330$ & $+3.73\cdot 10^{-4}$ & $\mathbf{30{,}920}$ ($480$ pr.) \\
+\texttt{BV\_PB3\_H3} & Pure BV & $197{,}200$ & $1/1000$ & $Q_{\mathrm{lo}}=12.00068367$ & $+6.84\cdot 10^{-4}$ & $\mathbf{2{,}552{,}202}$ ($17{,}750$ pr.) \\
+\texttt{STD\_PB3\_M6} & Unit ($\varepsilon=0$) & $447$ & $0$ & $Q_{\mathrm{lo}}=6.00036216$ & $+3.62\cdot 10^{-4}$ & $\mathbf{3{,}210}$ ($86$ pr.) \\
+\texttt{STD\_PB3\_M8} & Unit ($\varepsilon=0$) & $3{,}490$ & $0$ & $Q_{\mathrm{lo}}=8.00358645$ & $+3.59\cdot 10^{-3}$ & $\mathbf{31{,}842}$ ($487$ pr.) \\
+\texttt{STD\_PB3\_M12} & Unit ($\varepsilon=0$) & $201{,}800$ & $0$ & $Q_{\mathrm{lo}}=12.00554776$ & $+5.55\cdot 10^{-3}$ & $\mathbf{2{,}661{,}900}$ ($18{,}127$ pr.) \\
+\texttt{D4\_PB3\_H2} & $\mathcal{D}^{(4)}$ & $2{,}517$ & $1/200$ & $\rho Q_{\mathrm{good}}=2.00011564$ & $+1.16\cdot 10^{-4}$ & $\mathbf{22{,}070}$ ($368$ pr.) \\
+\texttt{D4\_PB3\_H3} & $\mathcal{D}^{(4)}$ & $117{,}000$ & $1/500$ & $\rho Q_{\mathrm{good}}=3.00126076$ & $+1.26\cdot 10^{-3}$ & $\mathbf{1{,}460{,}070}$ ($11{,}045$ pr.) \\
+\texttt{D4\_PB3\_H4} & $\mathcal{D}^{(4)}$ & $5.48\mathrm{M}$ & $1/1000$ & $\rho Q_{\mathrm{good}}=4.00187039$ & $+1.87\cdot 10^{-3}$ & $\mathbf{90{,}246{,}556}$ (wheel) \\
+\texttt{D4\_PB3\_H5} & $\mathcal{D}^{(4)}$ & $256\mathrm{M}$ & $1/1000$ & $\rho Q_{\mathrm{good}}=5.00182891$ & $+1.83\cdot 10^{-3}$ & $\mathbf{5{,}694{,}999{,}998}$ (RS62) \\
+\texttt{D4\_PB3\_H6} & $\mathcal{D}^{(4)}$ & $12.4\mathrm{B}$ & $1/1000$ & $\rho Q_{\mathrm{good}}=6.01013738$ & $+1.01\cdot 10^{-2}$ & $\mathbf{325{,}483{,}999{,}998}$ (RS62) \\
+\texttt{D4\_PB3\_H7} & $\mathcal{D}^{(4)}$ & $605\mathrm{B}$ & $1/1000$ & $\rho Q_{\mathrm{good}}=7.01716248$ & $+1.72\cdot 10^{-2}$ & $\mathbf{18{,}300{,}380{,}999{,}998}$ (RS62) \\ \hline
+\texttt{STD\_PB3\_M6\_RED} & Red ($\varepsilon=0$) & $435$ & $0$ & $Q_{\mathrm{lo}}=5.91792773$ & $-0.0821$ & fail control \\
+\texttt{BV\_PB3\_H2\_RED} & Red (BV) & $3{,}360$ & $1/250$ & $Q_{\mathrm{lo}}=7.97479147$ & $-0.0252$ & fail control \\
+\texttt{STD\_PB3\_M12\_RED} & Red ($\varepsilon=0$) & $194{,}000$ & $0$ & $Q_{\mathrm{lo}}=10.04242761$ & $-1.9576$ & fail control
+\end{tabular}
+\caption{Certified $50$-to-$135$-digit \texttt{mpmath.iv} smooth polynomial
+$B_3$ ($1,Z_2,Z_3$) records and red controls in
+\texttt{r23\_poly\_b3\_records.json} (\texttt{baccfdb1}) and
+\texttt{r23\_poly\_b3\_h4567\_records.json} (\texttt{40f61d95}). On the
+$\mathcal{D}^{(4)}$ track, $(\varpi,\delta)$ equals
+$(579/50000,\,3/12500)$ for $H_2$, $(291/25000,\,1/20000)$ for $H_3$,
+$(2331/200000,\,3/100000)$ for $H_4$, and $(11659/1000000,\,1/100000)$ for
+$H_5,H_6,H_7$. Each $H_5$--$H_7$ span is a standalone pure-rational
+Rosser--Schoenfeld Theorem~1 bound ($Q-k-2$ at
+$Q=5{,}951\mathrm{M}$, $337{,}884\mathrm{M}$, and $18{,}905{,}381\mathrm{M}$).}
+\label{tab:poly-b3}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:poly-b3}]
+For the first seven positive rows and three red rows of
+Table~\ref{tab:poly-b3}, \texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak verify.py} replays the exact
+rational inequalities $Q_{\mathrm{lo}}>4m$ (\cite[Theorem~3.12]{Polymath8b}),
+$Q_{\mathrm{lo}}>2m$ (\cite[Theorem~3.8]{Polymath8b}), or
+$\rho Q_{\mathrm{good}}>m$ (\cite[Theorem~2.4(i)]{Polymath8a} and
+\cite[Corollary~6.4]{Polymath8b}) from the interval enclosures of
+Lemmas~\ref{lem:b3-l2-rev} and~\ref{lem:b3-simplex-env}, and reconstructs
+each prime-sieved tuple in \texttt{r23\_poly\_b3\_tuples.json} across all
+primes $p\le k$ (confirming exact count $k$ and endpoint tightness). For
+$H_4,\dots,H_7$, \texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak h4567\_\allowbreak verify.py} checks all four
+Polymath8a linear inequalities, $2\rho(1+\varepsilon)<1$,
+$\rho Q_{\mathrm{good}}\in(m,\,m+1/20)$, and (for $H_5,H_6,H_7$) certifies
+$\pi(Q)-\pi(k)>k$ via \cite[Theorem~1]{RosserSchoenfeld1962} in pure
+rational arithmetic using the artanh logarithm bracket (with failing red
+controls at $Q-5\mathrm{M}$ and $Q-50\mathrm{M}$). For $H_4$,
+\texttt{r23\_h4\_5480k\_wheel.cpp} deterministically verifies an admissible
+$5{,}480{,}000$-tuple of even integers in $[-46{,}180{,}124,\,44{,}066{,}432]$
+(span $90{,}246{,}556$, endpoint-tight; standalone primes in
+$(5{,}480{,}000,\,101{,}807{,}707]$ give $96{,}327{,}698$).
+\end{proof}
+
+\begin{leanbox}[Lean 4 Verification]{Conf2Round23.Island1 \& Island1B3}
+The first seven $B_3$ record rows ($k\le 201{,}800$), all three failing red
+controls, all four Polymath8a Theorem~2.4(i) inequalities on
+\texttt{D4\_PB3\_H2} and \texttt{D4\_PB3\_H3}, and all seven tuple span
+identities of Table~\ref{tab:poly-b3} are machine-checked with zero
+\texttt{sorry} in \texttt{Conf2Round23/Island1.lean}
+(\texttt{poly\_b3\_records}, SHA-256 prefix \texttt{ef9e2d14}; alongside our
+Cycle~1 $\mathcal{D}^{(4)}$ checks \texttt{p8a\_d4\_h2\_k2580} through
+\texttt{p8a\_d4\_h5\_k290000000} and \texttt{rs62\_h5\_k290000000} from
+\texttt{r23\_p8a\_d4\_records.json}, \texttt{b92c6b94}). In addition, both
+first-principles real-analysis cores (Lemmas~\ref{lem:b3-l2-rev}
+and~\ref{lem:b3-simplex-env}) are proved oracle-free in Lean~4 + Mathlib in
+\texttt{Conf2Round23/Island1B3.lean} (\texttt{reverse\_triangle\_core},
+\texttt{reverse\_triangle\_sqrt}, \texttt{power\_sums\_order}, and
+\texttt{b3\_envelope}, SHA-256 prefix \texttt{f226c40c}, zero \texttt{sorry}).
+The four $H_4$--$H_7$ rows are replayed in pure rational arithmetic by
+\texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak h4567\_\allowbreak verify.py}
+(\texttt{b2bc6c61}); the \texttt{mpmath.iv} enclosures, finite tuple sieves,
+and external published theorems remain outside the Lean kernel.
+\end{leanbox}

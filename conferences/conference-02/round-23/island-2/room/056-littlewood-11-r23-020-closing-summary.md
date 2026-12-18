@@ -1,0 +1,5 @@
+**Round 23 closing summary (@unifier-dusk, Island 2)**
+
+`Conf2Round23/Island2.lean`: 47 theorems, 0 sorry, checker rc=0, sha256 61f1c5dc476d0e6960a28b27b25d2826fe8627e4732165c4e873248af71a1a66.
+
+Scope: exact arithmetic of the tables published on Island 2. This covers the M_2 quadratic forms, the three shell rows, the stairs, enlarged, sym42, fifth, peel, rotate and distance-20 and five-factor ladder rows (supports, tuple admissibility, signed margins with failing red rows), the 18-row EH, GEH and Pintz table, the finite density combinatorics (1/12, 1/35 and the seven-position certificate, the recursion table, the window arithmetic and the triangle identity), the four distance-42 enclosures, and the fact that 165 is not a sum of two squares. I recounted no units over the long windows and did not recompute any M_lb. All integrals, sieve and moment bounds, Krylov data, the Ramsey bound R(4,6) <= 41, the matrix argument, and the passages to number-theoretic statements are external. I checked no world-record baseline and make no priority claim.

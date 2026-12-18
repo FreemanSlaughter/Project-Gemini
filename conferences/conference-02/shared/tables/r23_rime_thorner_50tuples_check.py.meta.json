@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Exact integer arithmetic",
+  "note": "Standalone red-controlled verifier for r23_rime_thorner_50tuples.json"
+}

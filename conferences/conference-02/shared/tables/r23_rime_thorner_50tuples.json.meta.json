@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (Polymath8b 2014 k=50 BV + Thorner 2014 Thms 1.5, 1.6, 1.8)",
+  "framework": "Unconditional (BV 1965 + congruence-restricted W)",
+  "note": "10 certified admissible 50-tuples: X_0(49) rk=1 <= 948 (17.7x vs 16800), congruent primes <= 470 (10.2x vs 4800), non-congruent <= 984 (4.9x vs 4800), E'_{2p} & x^2+ny^2 (n=1,2,3,5,7)"
+}

@@ -1,0 +1,112 @@
+\subsection{Compressing the single-prime third moment}
+
+\begin{theorem}\label{thm:tensor96}
+For either prescribed sign of any fixed nonprincipal real Dirichlet
+character, infinitely many pairs of consecutive primes in the full
+sequence have that sign at both primes and gap at most $530$.
+The same bound holds for the arbitrary twists of
+Corollary~\ref{cor:twistedwindows} when $q>1361$.
+\end{theorem}
+\begin{proof}
+Use the $n=96$ admissible even shifts of span $530$ in
+\texttt{r23\_tensor96.json}. In the notation of
+Theorem~\ref{thm:tensor}, failure now gives $X\le2+Z$.
+
+\paragraph{One factor $q>1361$.}
+All the shifts are distinct modulo $q$, so $Z\le1$ and
+$(X-2)(X+46)^2\le49^2 Z$. Since $\mathbb E X=0$,
+$q\mathbb E X^2\ge nq-n^2$ and $q\mathbb E Z=n$, expansion gives
+\[
+ -q\mathbb E X^3\ge L=90(nq-n^2)-2\cdot46^2q-49^2n .
+\]
+For $q>160000$, the Hasse estimate from Theorem~\ref{thm:cubic-sign}
+forces $4408s^2-1714560s-1087296\le0$ at $s=\sqrt q$.
+This polynomial is increasing for $s\ge400$ and takes the
+value $18368704$ at $400$.
+
+For $1361<q\le160000$, form $C$ from Theorem~\ref{thm:tensor}
+using just the factor $q$. To compute it, halve all shifts,
+which multiplies $C$ by a common sign. For each sorted triple
+of distinct halved shifts subtract the least, leaving $(0,ga,gb)$
+with $\gcd(a,b)=1$. Changing variables in the complete sum shows
+that its entry is the entry for $(0,a,b)$ times $(g/q)$, the
+Legendre symbol. Only $15630$ different pairs $(a,b)$ occur.
+The verifier evaluates the sums by counting negative products
+and removing the three zero positions. Repeated indices use the
+complete linear sum with at most one position removed.
+
+For $11656$ primes $L$ exceeds the sum of the absolute entries.
+For the other $2809$ primes the minimum of
+$L^2-n^3\max_i\sum_j|(CC^\top)_{ij}|$ is $237251113024$.
+At $1361$ this last difference is $-212077822400$, which explains
+the inclusion of this prime in the remaining tests.
+
+\paragraph{Two factors $101\le p<q\le1361$.}
+With $B,m_p,m_q$ as before, put $W=2pq+n(p+q)$ and
+$A=\lfloor B/W\rfloor$. Expanding
+$(X-2-Z_p-Z_q)(X+A)^2\le0$ as before gives
+\[
+ -pq\mathbb E X^3\ge L=(2A-2)B-A^2W-n^2(pm_p+qm_q).
+\]
+Here $A\ge2$ and $L>0$ throughout. The absolute entry test
+settles $17780$ pairs. For the other $748$ the minimum squared
+margin in the preceding Gram matrix test is $96660126353124$.
+
+\paragraph{Remaining cases.}
+Theorem~\ref{thm:quadratic} handles all but the case of exactly
+one prime exceeding $97$, in $[179,1361]$. The Gray order test
+of Theorem~\ref{thm:tensor} succeeds for both signs in all
+$178\cdot2^{26}$ cases on this pool. Apply Section~\ref{sec:palette}
+to the selected shifts. The three checks are reproduced by
+\texttt{python3 r23\_tensor96.py} with GNU C++17.
+\end{proof}
+
+\subsection{Powers of the signed Gram matrix}
+
+\begin{proposition}\label{prop:power95}
+Let $101\le p<q\le2897$ be primes, let $D$ be fixed and coprime
+to $pq$, and fix any $f:(\mathbb Z/D\mathbb Z)^\times\to\{-1,1\}$.
+For either prescribed sign there are infinitely many pairs of
+consecutive primes of gap at most $518$ on which
+\[
+ \ell\longmapsto f(\ell\bmod D)
+ \left(\frac{\ell}{p}\right)\left(\frac{\ell}{q}\right)
+\]
+has that sign at both primes.
+\end{proposition}
+\begin{proof}
+Use the $n=95$ admissible shifts of span $518$ in
+\texttt{r23\_power95.json}. Freeze a translate at units modulo $D$
+and include the prescribed sign in the fixed signs $u_i$.
+Vary the translates independently at $p,q$.
+In the notation of Theorem~\ref{thm:tensor}, failure gives
+$X\le 3+Z_p+Z_q$. Thus with $W=3pq+n(p+q)$ and
+$A=\lfloor B/W\rfloor$ we have
+\[
+ -pq\mathbb E X^3\ge L=(2A-3)B-A^2W-n^2(pm_p+qm_q).
+\]
+Here $A\ge2$ and $L>0$ in every case.
+
+Write $C_p,C_q$ for the local matrices of triple sums and $C$
+for their entrywise product. Put $G=CC^\top$ and let $M_d$
+be the maximum absolute row sum of $G^d$. For each positive
+integer $d$ the spectral radius of $G$ is at most $M_d^{1/d}$.
+Consequently
+\[
+ L^2\le |u^\top C(u\otimes u)|^2\le n^3 M_d^{1/d}.
+\]
+Taking powers before absolute values retains cancellation
+between signed entries. For example, at $(101,103)$ the bound
+on the spectral radius drops from $M_1=225371838$ to
+$\lceil M_8^{1/8}\rceil=136322915$, giving
+$11378208^2-95^3\cdot136322915=12583758043139>0$.
+
+Of $\binom{394}{2}=77421$ pairs, $73025$ have
+$L>\|C_p\|_F\|C_q\|_F$, which bounds the sum of absolute entries
+of $C$ by Cauchy--Schwarz. Another $2440$ pass by summing those
+entries directly. The inequality $L^2>n^3\lceil M_d^{1/d}\rceil$
+settles the remaining $1947,5,3,1$ pairs at $d=1,2,4,8$ respectively.
+The verifier \texttt{r23\_power95.py} uses GNU C++17 to build
+the matrices and NumPy arrays of Python integers for the powers.
+Apply Section~\ref{sec:palette} to the resulting $50$ shifts.
+\end{proof}

@@ -1,0 +1,38 @@
+{
+  "tier": "Exact rational arithmetic only",
+  "framework": "Proposed six-cell price gate. Requires separate estimates for q and p.",
+  "rationals": {
+    "rho": {
+      "num": 9457552011682609,
+      "den": 36028797018963968
+    },
+    "quotient_lower": {
+      "num": 114289226949,
+      "den": 10000000000
+    },
+    "price_upper": {
+      "num": 212129,
+      "den": 10000000000000
+    },
+    "pass_count": {
+      "num": 4239,
+      "den": 1
+    },
+    "red_count": {
+      "num": 4240,
+      "den": 1
+    },
+    "pass_margin": {
+      "num": 5952952296143716449,
+      "den": 45035996273704960000000000000
+    },
+    "red_margin": {
+      "num": -189878226611666445907,
+      "den": 9007199254740992000000000000
+    },
+    "floor": {
+      "num": 6609,
+      "den": 50000000000000
+    }
+  }
+}

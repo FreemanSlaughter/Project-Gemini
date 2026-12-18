@@ -16,13 +16,33 @@
 \maketitle
 \begin{dmsabstract}
 We give a quantitative variant of the rough shifted-prime problem of Pintz.
-Five prime positions carry a Maynard weight. A linear sieve at a sixth
-position and a decomposition of the weight by divisor size give a fixed
-positive even shift at most sixteen with at most 17 prime factors at
-cutoff $1/532$, or at most 13 at cutoff $1/700$.
-Allowing a forward shift at most 130 gives a prime or a product of
-three distinct primes, each exceeding the original prime to the power $1/140$.
-At distance 152 the exponent increases to $1/42$.
+For some fixed positive even $d\le16$ and fixed odd $b\le11$,
+infinitely many primes $p$ have $p+d$ squarefree with $b$ prime
+factors, all exceeding $p^{1/189}$. We apply a linear sieve at a
+sixth position to successive differences of prime projections
+from a five-variable Maynard weight. With no upper bound on $d$,
+every interval of $L$ positive integers contains at least
+$L/12-O(1)$ even shifts with this property, allowing $b$ to depend
+on the shift. For these shifts the number of prime starts up to $x$
+is $\gg_d x/(\log x)^6$ along a common unbounded sequence of $x$.
+At distance at most 20 we obtain a fixed odd count at most five
+with exponent $1/360$, or at most seven with exponent $1/96$.
+Each result holds for at least $L/18-O(1)$ shifts in every interval
+of $L$ positive integers when the distance restriction is removed.
+For some fixed positive even $d\le42$, infinitely many primes $p$
+have $p+d$ prime or a product of three distinct primes, each exceeding
+$p^{1/92}$. Both the support and the coefficients of the polynomial
+on the prime positions vary with the divisor size at the last position.
+Allowing $d\le48$ raises the exponent to $1/42$.
+At distance 130 the exponent increases to $1/13$.
+For the prime-or-three conclusion with exponent $1/92$ and
+unrestricted distance, every interval of $L$ positive integers
+contains at least $L/33-O(1)$ qualifying shifts.
+For these density results we may require that the only possible
+prime in $(p,p+d+c_d\log p]$ is $p+d$, with $c_d>0$.
+For any two positive multipliers $a,b$ some even $d\le2430$
+works at both $ad$ and $bd$ for the five-factor result, allowing
+different prime starts.
 We count each desired odd factor count directly using the generalized
 Bombieri--Vinogradov theorem. A separate argument pairs complementary
 sets of prime divisors.
@@ -48,6 +68,8 @@ such that infinitely many primes $p$ satisfy
 \end{theorem}
 Theorem~\ref{thm:shell} strengthens these bounds to
 $(t,b_0)=(532,17),(540,15),(700,13)$ at the same distance.
+Theorems~\ref{thm:peel} and~\ref{thm:rotate} give $(t,b_0)=(210,11)$
+and $(189,11)$ respectively.
 \begin{theorem}\label{thm:larger}
 The same conclusion holds with $0<d\le D$ for each of
 \[
@@ -56,11 +78,23 @@ The same conclusion holds with $0<d\le D$ for each of
 \]
 \end{theorem}
 \begin{theorem}\label{thm:spare}
-There is a fixed positive even $d\le130$ such that for infinitely many
-primes $p$ the number $p+d$ is prime or a product of three distinct
-primes each exceeding $p^{1/140}$.
+For each pair
+\[
+ (D,t)=(42,92),\ (48,42),\ (56,26),\ (76,18),\ (130,13)
+\]
+there is a fixed positive even $d\le D$ such that for infinitely
+many primes $p$ the number
+$p+d$ is prime or a product of three distinct primes each exceeding
+$p^{1/t}$.
 \end{theorem}
 Pintz \cite{pintz} developed the Liouville criterion underlying this problem.
+His Theorem~9 already gives a positive even shift at most 30, with
+an odd factor count and a positive roughness exponent left unspecified.
+It also gives a density of shifts and a count of prime starts.
+Theorems~\ref{thm:density}--\ref{thm:triple-dilates}
+give uniform interval bounds on the number of shifts with our
+explicit parameters. Here $b$ may vary
+between shifts and our count of prime starts holds along a subsequence.
 Reichardt \cite[Theorem B]{reich} states the absolute distance sixteen with
 unspecified positive roughness exponent and bounded odd factor count.
 Our contribution is the explicit tradeoff. Choosing an end position for the
@@ -85,8 +119,23 @@ We first illustrate the method with $t=3790$ and then obtain the sharper
 bounds by excluding large factor counts in Sections~\ref{sec:paired}
 and~\ref{sec:capped}. Section~\ref{sec:buch} counts the desired classes
 directly. Section~\ref{sec:shell} then splits the weight by divisor
-size to obtain the strongest rows at distance sixteen.
+size. Section~\ref{sec:peel} instead splits the projected weights
+into nested regions to reach eleven factors at distance sixteen.
 Infinitely many such $n$ suffice by the pigeonhole principle.
+
+For Theorem~\ref{thm:spare} the last position has its own Selberg
+weight. Section~\ref{sec:spare} explains the triple count with a
+fixed radius for the prime positions. Section~\ref{sec:stairs}
+varies this radius and gives distance 56 at exponent $1/140$.
+Section~\ref{sec:enlarged} gives distance 48 by using
+different support bounds for the ordinary, prime and triple sums.
+Section~\ref{sec:sym42} varies the polynomial as well to reach
+distance 42. Extending the last coordinate to $1/5$ then gives all
+five exponents of Theorem~\ref{thm:spare}. For a related use of
+varying projection domains in a bound on the factor count of an
+entire product of forms, see \cite[Theorem~13, arXiv version]{lewulis}.
+Theorem~\ref{thm:enlarged-b5-b7} gives the intermediate
+factor counts $(D,t,b_0)=(26,75,5),(30,48,5),(20,120,7)$.
 
 \section{Five prime positions}
 Set $L=\log N$, $u=\log L$, $W=\prod_{\ell\le u}\ell$ over primes,
@@ -133,6 +182,15 @@ The choice of $\nu$ only requires coprimality at the five shifts.
 \input{shell}
 \input{krylov}
 \input{spare}
+\input{stairs}
+\input{enlarged}
+\input{peel}
+\input{sym42}
+\input{nacre-enlarged-b5-b7}
+\input{nacre-d20-b5}
+\input{density}
+\input{spectrum}
+\input{patterns}
 \IfFileExists{conditional.tex}{\input{conditional}}{}
 
 \begin{leanbox}[Scope of the final inequalities]{ShiftMargins.lean}
@@ -142,13 +200,14 @@ check the scaled inequalities and support conditions for all nine
 direct-count rows. Theorems \texttt{shell\_polarization} and
 \texttt{shell\_margins} check the rational square identity and the
 three final integer subtractions. Theorem \texttt{spare\_margin}
-checks the level and the exact surplus at distance 130.
+checks the level and the exact surplus in the fixed-radius example
+at distance 130.
 All use the stated numerical enclosures as inputs. The accompanying
 Python scripts compute the moments and integral bounds. The analytic
 estimates and the infinitude arguments are proved in the text.
 \end{leanbox}
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{18}
 \bibitem{may} J. Maynard, Small gaps between primes,
 \emph{Ann. of Math.} \textbf{181} (2015), 383--413.
 \bibitem{pintz} J. Pintz, An approximation to the twin prime conjecture
@@ -158,7 +217,10 @@ and the count of twin primes, \emph{Algebra Number Theory}
 \textbf{19} (2025), 1--38.
 \bibitem{poly} D. H. J. Polymath, Variants of the Selberg sieve, and
 bounded intervals containing many primes, \emph{Res. Math. Sci.}
-\textbf{1} (2014), article 12.
+\textbf{1} (2014), article 12. We use the numbering of
+arXiv:1407.4897v4 unless indicated otherwise. Theorems 3.5, 3.6,
+3.8 and 3.12 correspond to journal Theorems 19, 20, 22 and 26.
+Corollary 6.4 is journal Corollary 37.
 \bibitem{reich} J. Reichardt, Pintz's parity theorem via Maynard's sieve,
 Hexagon 2612.01708v1 (2026), preprint.
 \bibitem{lww} G. L\"u, Z. Wang and J. Wu, On the Hardy--Littlewood--Chowla
@@ -168,5 +230,43 @@ at shifted primes, arXiv:2612.15815v1 (2026), preprint.
 \bibitem{roeling} M. P. Roeling, NeuralCert: certified computational
 discovery of extremal mathematical constructions, preprint, September
 2026, arXiv:2609.30296v1.
+\bibitem{lewulis} P. Lewulis, Variants of the Selberg sieve, and
+almost prime $k$-tuples, \emph{Q. J. Math.} \textbf{74} (2023),
+327--363. Author version arXiv:2203.09432v1.
+\bibitem{gkkl} A. Granville, D. M. Kane, D. Koukoulopoulos and
+R. J. Lemke Oliver, Best possible densities of Dickson $m$-tuples,
+as a consequence of Zhang--Maynard--Tao, in \emph{Analytic Number
+Theory} (2015), 133--144, doi:10.1007/978-3-319-22240-0\_10.
+Author version arXiv:1410.8198v2.
+\bibitem{bftb} W. D. Banks, T. Freiberg and C. L. Turnage-Butterbaugh,
+Consecutive primes in tuples, \emph{Acta Arith.} \textbf{167}
+(2015), 261--266.
+\bibitem{gr} J. Goedgebeur and S. P. Radziszowski, New computational
+upper bounds for Ramsey numbers $R(3,k)$, \emph{Electron. J. Combin.}
+\textbf{20}(1) (2013), P30, doi:10.37236/2824.
+\bibitem{ang} V. Angeltveit, $R(3,10)\le41$,
+\emph{Electron. J. Combin.} \textbf{32}(4) (2025), P4.30,
+doi:10.37236/12936.
+\bibitem{mr45} B. D. McKay and S. P. Radziszowski,
+$R(4,5)=25$, \emph{J. Graph Theory} \textbf{19} (1995), 309--322.
+\bibitem{mr46} B. D. McKay and S. P. Radziszowski, Subgraph counting
+identities and Ramsey numbers, \emph{J. Combin. Theory Ser. B}
+\textbf{69} (1997), 193--209.
+\bibitem{am55} V. Angeltveit and B. D. McKay, $R(5,5)\le46$,
+\emph{J. Graph Theory} \textbf{112} (2026), 198--208,
+doi:10.1002/jgt.70029.
+\bibitem{books} C. C. Rousseau and J. Sheehan, On Ramsey numbers
+for books, \emph{J. Graph Theory} \textbf{2} (1978), 77--87.
+\bibitem{smallramsey} S. P. Radziszowski, Small Ramsey numbers,
+\emph{Electron. J. Combin.} DS1, revision 18 (2026),
+doi:10.37236/21.
+\bibitem{vls} J. H. van Lint and J. J. Seidel, Equilateral point
+sets in elliptic geometry, \emph{Proc. Kon. Ned. Akad. Wetensch.
+Ser. A} \textbf{69} (1966), 335--348.
+\bibitem{gapratio} J. Pintz, On the ratio of consecutive gaps
+between primes, in \emph{Analytic Number Theory} (2015), 285--304,
+doi:10.1007/978-3-319-22240-0\_17. Author version arXiv:1406.2658v2.
+\bibitem{goswami} S. Goswami, An explicit Ramsey bound for
+de Polignac numbers, preprint, arXiv:2406.02243v3 (2026).
 \end{thebibliography}
 \end{document}

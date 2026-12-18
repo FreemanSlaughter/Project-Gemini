@@ -1,0 +1,107 @@
+{
+  "tier": "Exact integer products",
+  "framework": "Admissible k shifts within any coset of index h in units modulo D",
+  "note": "Floor of (y-1) times product p/(p-1) through y=h(k-1)+1. Red control lowers diameter by 1 in the strict expectation test.",
+  "rationals": {
+    "k50_h2": {
+      "num": 814,
+      "den": 1
+    },
+    "k50_h3": {
+      "num": 1319,
+      "den": 1
+    },
+    "k50_h4": {
+      "num": 1877,
+      "den": 1
+    },
+    "k50_h5": {
+      "num": 2431,
+      "den": 1
+    },
+    "k50_h6": {
+      "num": 3016,
+      "den": 1
+    },
+    "k50_h8": {
+      "num": 4200,
+      "den": 1
+    },
+    "k50_h12": {
+      "num": 6707,
+      "den": 1
+    },
+    "k50_h16": {
+      "num": 9350,
+      "den": 1
+    },
+    "k455_h2": {
+      "num": 11062,
+      "den": 1
+    },
+    "k455_h3": {
+      "num": 17561,
+      "den": 1
+    },
+    "k455_h4": {
+      "num": 24355,
+      "den": 1
+    },
+    "k455_h5": {
+      "num": 31308,
+      "den": 1
+    },
+    "k455_h6": {
+      "num": 38485,
+      "den": 1
+    },
+    "k455_h8": {
+      "num": 53145,
+      "den": 1
+    },
+    "k455_h12": {
+      "num": 83603,
+      "den": 1
+    },
+    "k455_h16": {
+      "num": 115189,
+      "den": 1
+    },
+    "k3560_h2": {
+      "num": 112608,
+      "den": 1
+    },
+    "k3560_h3": {
+      "num": 176607,
+      "den": 1
+    },
+    "k3560_h4": {
+      "num": 242629,
+      "den": 1
+    },
+    "k3560_h5": {
+      "num": 310415,
+      "den": 1
+    },
+    "k3560_h6": {
+      "num": 379336,
+      "den": 1
+    },
+    "k3560_h8": {
+      "num": 520333,
+      "den": 1
+    },
+    "k3560_h12": {
+      "num": 811553,
+      "den": 1
+    },
+    "k3560_h16": {
+      "num": 1111040,
+      "den": 1
+    },
+    "k209000_h2": {
+      "num": 9636801,
+      "den": 1
+    }
+  }
+}

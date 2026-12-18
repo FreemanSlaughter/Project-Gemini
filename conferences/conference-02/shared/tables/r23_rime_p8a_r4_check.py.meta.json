@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Exact Fraction arithmetic + m+1/20 red controls",
+  "note": "Standalone red-controlled verifier for r23_rime_p8a_r4_records.json"
+}

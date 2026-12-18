@@ -1,0 +1,18 @@
+{
+  "tier": "Exact rational",
+  "framework": "R23 beam box ordinary mass divided by uncut product mass",
+  "rationals": {
+    "p": {
+      "num": 1143140,
+      "den": 9744091
+    },
+    "green": {
+      "num": 1,
+      "den": 1000000000000000000000000000000000000000
+    },
+    "red": {
+      "num": 1,
+      "den": 100000000000000000000000000000000000000000
+    }
+  }
+}

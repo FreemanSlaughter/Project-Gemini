@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "100% oracle-free pure-Fraction certificate for Vatwani-Wong Remark 4.10 c_0 = 34",
+  "note": "r23-009: Zero mpmath.iv, zero floats; 64-bin Riemann sum + (L1)/(L2) log/exp bounds giving C_ex=2.877502, c_0=33.346438 < 34 (red < 33 fails)"
+}

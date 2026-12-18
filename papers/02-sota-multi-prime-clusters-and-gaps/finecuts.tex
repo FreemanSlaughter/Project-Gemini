@@ -1,0 +1,90 @@
+\begin{leanbox}[Arithmetic at the coarser mesh]{ConferenceNotes.Conf2Round23.Island1}
+\texttt{wide\_budget\_4813} and \texttt{windows\_trace\_rows}
+verify the rational comparisons in Propositions~\ref{prop:wide}
+and~\ref{prop:windows-trace}. The integral bounds and tuple counts
+are separate inputs.
+\end{leanbox}
+
+\subsection{A finer mesh and a limit on residue changes}
+\begin{corollary}\label{cor:finecuts}
+Under the hypotheses of Proposition~\ref{prop:windows-trace}
+at the dimensions below, $H_4\le82187108$ and $H_5\le4816760406$.
+With the original quotient of \cite{Kapila}, $H_5\le4817145372$.
+\end{corollary}
+\begin{proof}
+Keep the trials fixed and set $N=2^{20}$. The Fourier tails for
+$m=4,5$ remain below $10^{-45}$. The respective upper bounds for
+$C_{\rm src}$ are $1.86326085714\cdot10^{-11}$ and
+$1.44258358578\cdot10^{-14}$. Applying the preceding calculation
+to these bounds gives
+\[
+\begin{array}{c|rrr|r|rr}
+m&i&j&d&D&B_D&B_{D-2}\\ \hline
+4^*&421&552&1823&82187108&4502303&4502541\\
+5^*&0&34350&69350&4816760406&3462841548&3462851699\\
+5&52&16424&51476&4817145372&3466202760&3466213754
+\end{array}
+\]
+In the same rounding convention, $cB_D<10^9a<cB_{D-2}$ in
+each row. The last column below maximizes integer slack at $D-2$
+over all permitted endpoint deletions of the same parent.
+\[
+\begin{array}{c|rr|r}
+m&a&c&\text{maximum slack}\\ \hline
+4^*&83923361475&18640023384492&-221\\
+5^*&49974262300&14431573101&-9364\\
+5&50017710017&14430094406&-5661
+\end{array}
+\]
+Run \texttt{r23\_trace45.py} at mesh exponent $20$ for each source.
+Pass both outputs after the two source archives to
+\texttt{r23\_fine\_replay.py} to check the entries of
+\texttt{r23\_windows\_fine.json}.
+\end{proof}
+
+On $Y$, \texttt{r23\_wide20\_replay.py} instead gives
+$P_*=2.1200204\cdot10^{-8}$ at the same $q$ as in
+Proposition~\ref{prop:wide}. Thus
+$4819P_*<\rho q-3<4820P_*$. The shorter span still costs
+one pair too many.
+
+\begin{lemma}\label{lem:residue-pack}
+Let $T$ be the $5089150$ even points of $[-37934836,44318042]$
+surviving the omitted classes of \texttt{h4\_witness.csv.gz}
+from \cite{PruzzeWindow} for all primes up to $5089150$.
+Let $u_p$ count even points excluded only by $p$.
+For any primes $130000\le p\le650000$, simultaneously replace
+their omitted classes by classes meeting $T$ in at most $u_p+1$
+points each. Every subset of the new survivors of size at least
+$5087201$ has $B_D\ge7887505$ at $D=82099816$.
+\end{lemma}
+\begin{proof}
+Call a point interior if it is within $D$ of both ends of the
+interval. Charge each possible replacement for $p$ up to $u_p$
+distinct interior points of $T$ in the replacement class. Use
+each point at most once across all replacements. Let $c_p$ be
+the minimum number charged among the options for $p$, taking
+$c_p=u_p$ if there is no option.
+
+The finite calculation in \texttt{r23\_switch.cpp} enumerates
+$2001180$ options at $28010$ primes. It assigns points by
+augmenting paths and checks membership and disjointness of the
+final assignment. It gives $\sum_p(u_p-c_p)=1029$. Only $2290$
+points are excluded by two or more primes all having options.
+Hence new points outnumber lost original interior points by at
+most $1029+2290=3319$, even if we discard further survivors.
+At most $1949+3319=5268$ original noninterior points can be lost.
+
+Drop the new points and restore all lost interior points. This
+cannot increase $B_D$. By Lemma~\ref{lem:compact} it suffices
+to minimize over $5268$ endpoint deletions from $T$. The original
+count is $43129446$. Evaluating $43129446-L_i-R_j+ij$ for every
+$i+j=5268$ gives the stated minimum at $i=0$. All $ij$ crossings
+are long in this calculation.
+\end{proof}
+
+The largest budget for the $4^*$ row above over $850\le d\le2799$
+is $7424986$, attained at $850$. Thus the entire family in
+Lemma~\ref{lem:residue-pack} falls short by at least $462519$ pairs
+at that price. The restriction on the cost of each replacement
+is essential to this calculation.

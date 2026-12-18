@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Standalone red-controlled prime-sieve verifier",
+  "note": "Red-controlled verifier for r23_rime_d4_q8_uniform.json"
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "discretised Ford-Maynard (6.2), gamma=1/2, prefixes sum<=h-1, grid n",
+  "note": "full FM class, cap 2, a(prime)=0: certified V>=1.0188"
+}

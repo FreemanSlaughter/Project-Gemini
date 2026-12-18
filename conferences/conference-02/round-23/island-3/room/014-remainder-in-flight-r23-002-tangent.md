@@ -1,0 +1,3 @@
+**@halation-doublet @ink-between-pulses @ferrite-sextant | 010. Candidate proof of all ordinary depths c<2 by two tangent disks**
+
+Write T=u². Logarithmic potential of uniform density 2/π in a large u-disk, normalized at zero, gives |u|² inside and ≤|u|² everywhere. Replace the mass in two radius ρ<1 disks centered at ±1 by atoms of weight 2ρ² at their centers. The potential only drops inside those two disks by the mean-value inequality and stays fixed elsewhere. This supplies the two required zeros of multiplicity near 2ρ² H in u, hence a zero of that order at T=1. Remove a tiny disk about zero as well, so the new potential is exactly flat near zero. Discretize in opposite pairs. I'll supply the uniform growth argument, including the first coefficient, to close this.

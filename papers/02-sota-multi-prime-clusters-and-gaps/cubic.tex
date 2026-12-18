@@ -1,0 +1,60 @@
+\subsection{A third moment for a prescribed sign}
+
+\begin{theorem}\label{thm:cubic-sign}
+In Theorem~\ref{thm:quadraticwindows} one may use the bound $486$
+except in the cases displayed below.
+\[
+\begin{array}{c|ccc}
+(q,\epsilon)&(3,\pm1)&(5,-1)&(13,-1)\\ \hline
+\text{gap bound}&510&490&488
+\end{array}
+\]
+These exceptional diameters are optimal for the admissible
+$50$-point problem. In Corollary~\ref{cor:twistedwindows} the
+bound $486$ also holds for arbitrary twists when $q>17251^2$.
+\end{theorem}
+\begin{proof}
+Only the case $q\equiv1\bmod4$ needs a new argument for the
+untwisted assertion. For the large prime estimate, take the
+$89$ shifts of span $486$ from Theorem~\ref{thm:quadraticwindows}
+and allow arbitrary fixed signs $u_t$. Define
+\[
+ X=\epsilon\sum_{t\in T}u_t\left(\frac{a+t}{q}\right)
+\]
+on uniform translates, with $Z$ as before. For $q>486$, the
+terms in $\mathbb E X^3$ with three distinct shifts involve
+the quadratic character sum for
+$y^2=(x+t_1)(x+t_2)(x+t_3)$. This is a nonsingular elliptic
+curve with one point at infinity. Hasse's bound \cite{Hasse1936cubic}
+gives absolute sum at most $2\sqrt q$. Three equal shifts give zero.
+With two equal shifts one point is omitted from a complete linear
+sum, giving absolute sum one. Thus, with $N=89$,
+\[
+ \mathbb E X^3\ge
+ -\frac{2N(N-1)(N-2)}{\sqrt q}-\frac{3N(N-1)}q .
+\]
+If the prescribed sign never occurs $50$ times, $X\le9+Z$.
+The polynomial $(X-9)(X+10)^2$ is then at most $400Z$.
+Using $\mathbb E X=0$ and $\mathbb E X^2\ge N-N^2/q$ gives
+\[
+ 79q\le 1362768\sqrt q+146227.
+\]
+At $\sqrt q=17251$ the left side exceeds the right side by
+$906084$, and the difference increases thereafter. This proves
+the large prime assertion, including the twists by the same
+Chinese remainder argument as in Corollary~\ref{cor:twistedwindows}.
+
+For the $8064247$ primes $546<q\le17251^2$ congruent to $1$
+modulo $4$, \texttt{r23\_cubic.cpp} checks both signs on translates
+of the same pool. It sieves the indices $i$ of $4i+1$ and computes
+symbols by multiplicativity and quadratic reciprocity. For each
+sign some $1\le a\le3407$ gives $X\ge11$, enough since $Z\le1$.
+At $q=286826401$ the first $3406$ positive translates do not
+supply both signs. For the remaining $47$ primes congruent to $1$
+modulo $4$, \texttt{r23\_cubic.py} verifies the $94$ witnesses in
+\texttt{r23\_cubic.json} and excludes smaller diameters in the
+two exceptional negative cases by the search of
+Proposition~\ref{prop:palettemin}. The two signs at $3$ are
+reflections of one another. Apply the consecutive-prime assertion
+of Section~\ref{sec:palette} to the selected shifts.
+\end{proof}

@@ -1,0 +1,128 @@
+\subsection{The limit of quarter-supported divisor squares}
+\label{sec:quarter-square}
+We now use all prefix lengths. Set $m=1+\lfloor(h-1)/2\rfloor$
+and let $\mathcal P$ consist of all linear combinations of the
+functions $L\mapsto\prod_i\binom{N_i}{k_i(B)}$ with $\Sigma B<m$.
+Every $p\in\mathcal P$ satisfies
+$\mathbf E_w a p^2=\mathbf E_w p^2$, since $p^2$ expands in the
+prefix basis with total size at most $2(m-1)\le h-1$.
+For the set $S$ of partitions with at most two parts put
+\[
+ r_n=\max_{0\ne p\in\mathcal P}
+ \frac{\mathbf E_w\mathbf1_S p^2}{\mathbf E_w p^2}.
+\]
+For $0\le a\le M$ with $a((n))=0$, bounding $a$ off $S$ by $M$
+leaves the following lower bound for the pair contribution:
+\begin{equation}\label{eq:quarter-cap}
+ \mathbf E_w\mathbf1_S a p^2\ \ge\
+ M\mathbf E_w\mathbf1_S p^2-(M-1)\mathbf E_w p^2 .
+\end{equation}
+
+\begin{theorem}\label{thm:quarter}
+For all sufficiently large odd $n$,
+\[
+ 0.686512062<r_n<0.686512063,\qquad
+ 3.18991539<\frac{1}{1-r_n}<3.18991541 .
+\]
+The full prefix equations imply $\liminf V>0$ for prime-free laws
+with cap $M\le3.18991539$. At cap $M\ge3.18991541$ the right side
+of \eqref{eq:quarter-cap} is nonpositive for every such square
+and every positive semidefinite combination. This is a limitation
+of the estimate, leaving the full problem at cap four open.
+\end{theorem}
+
+\begin{proof}
+Use the orthonormal basis $(-1)^{|B|}P_B(N)$ from the proof of
+Theorem~\ref{thm:exact-zero-depth}, now without shifting $N$ and
+with $\Sigma B<m$. Let $E$ restrict the coefficient vector to
+its values on $S$, with the Euclidean norm on coefficients and
+the measure $nw$ on $S$. The prime and all pairs of smaller part
+at least $m$ have the same evaluation vector $v_B=\sqrt{w(B)}$.
+Combine them into a single point $0$ with mass
+\[
+ P_n=1+\sum_{j=m}^h\frac{n}{j(n-j)}=1+\log3+O(1/n).
+\]
+The point $1\le i<m$ has mass $n/(i(n-i))$ and evaluation vector
+$v_B(1-i k_i(B))$, by the defining generating function.
+The kernel of $T_n=EE^*/n$ in this measure is
+\[
+ K_{00}=m/n,\qquad K_{0i}=i/n,\qquad
+ K_{ij}=\frac{(i+j-m)_++\mathbf1_{i=j}i(m-i)}n .
+\]
+Indeed each size below $m$ has total partition weight one, and
+marking a part of size $i$ leaves $m-i$ possible residual sizes.
+Marking two distinct occurrences leaves $(m-i-j)_+$ possibilities.
+The diagonal term accounts for marking the same occurrence twice.
+
+The largest eigenvalue is $r_n$ and the kernel is nonnegative.
+We bound the eigenvalue by the extreme component ratios $T_nf/f$
+for one strictly positive vector. Set $d=1/4$, $P=1+\log3$,
+$f_0=1$ and $f_i=x(1-x)q(x/d)$ with $x=i/n$.
+Here the coefficients of $q$, in ascending order and multiplied
+by $10^{12}$, are
+\[
+\begin{split}
+ &(4807684527149,664079907301,-157719560725,23103893387,\\
+ &\quad -4455629000,759035171,-139270760,23743467,-3651453,338796).
+\end{split}
+\]
+The constant coefficient exceeds the sum of absolute values of
+the others by more than three. At point zero the ratio tends to
+\[
+ dP+d^2\int_0^1 t q(t)\,dt .
+\]
+At $x=dt>0$ it equals the following expression up to $O(1/n)$
+uniformly:
+\[
+ \frac{P+d(1-t)q(t)+
+ d\int_0^t(t-u)q(1-u)\,du/t}{(1-dt)q(t)} .
+\]
+In fact the off-diagonal sum after division by $x$ is
+$n^{-1}\sum_{l=1}^i(1-l/i)q((m-l)/(nd))$.
+Replacing $m/n$ by $d$ costs $O(1/n)$, and the Riemann error on
+an interval of length $x$ is $O(x/i)=O(1/n)$.
+
+Both displayed ratios lie strictly between the stated bounds for
+$r_n$. The script \texttt{r23\_quarter.py} brackets $\log3$ by
+twice the first 23 terms for $\operatorname{arctanh}(1/2)$ with
+a geometric tail. It clears the positive denominator and checks
+positivity of the Bernstein coefficients of degree ten on eight
+equal subintervals. The two minimum residuals exceed
+$4\cdot10^{-10}$. Thus the strict bounds persist for large $n$.
+A positive semidefinite combination is a sum of squares by
+diagonalization, so it obeys the same upper bound.
+
+For the lower bound on price take the polynomial $p$ with
+coefficient vector $E^*f/n$. Its evaluations are $T_nf$. Thus
+$n\mathbf E_w p^2=\langle f,T_nf\rangle_{nw}$ is bounded below
+away from zero by the contribution at point zero. Also
+$n\mathbf E_w\mathbf1_Sp^2=\|T_nf\|_{nw}^2$ is at least
+$0.686512062$ times that mass by the component ratios.
+For the stated smaller caps, the right side of
+\eqref{eq:quarter-cap} multiplied by $n$ is therefore bounded
+below away from zero. On a pair of smaller part $i$,
+$p^2/(i/n)$ is uniformly bounded, since $p=O(i/n)$ for $i<m$
+and $p=O(1)$ otherwise. Hence the left side times $n$ is
+$O((\log2)V)$, as required.
+\end{proof}
+
+\begin{corollary}\label{cor:quarter-even}
+With all ordinary and twisted prefix equations the quarter-square
+estimate on even lengths gives $\liminf V>0$ for $M\le8.884636$.
+The same subtraction cannot give a positive bound at $M\ge8.884639$.
+\end{corollary}
+\begin{proof}
+The reference signed mass of any square in $\mathcal P$ is zero,
+since each prefix leaves size at least two. Combining ordinary
+and twisted equations therefore fixes the even contribution at
+half the total reference energy. In the preceding calculation use
+only pairs as targets. The point $0$ now represents only the large
+pairs and $P=\log3$. No other kernel entry changes.
+The verifier \texttt{r23\_quarter\_even.py} uses the same rational operations
+and the coefficients in \texttt{r23\_quarter\_even.json}. It gives
+$0.44372308<r'_n<0.44372309$ for all sufficiently large $n$, where
+$r'_n$ is the maximal pair fraction of total energy.
+The fraction of even energy is $2r'_n$. The two bounds on
+$1/(1-2r'_n)$ give the stated caps, using the same transpose
+construction for the positive assertion.
+\end{proof}

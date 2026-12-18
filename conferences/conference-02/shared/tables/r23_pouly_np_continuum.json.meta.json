@@ -1,0 +1,5 @@
+{
+  "tier": "Peer-Reviewed-Only",
+  "framework": "Ford-Maynard-6.2-Continuum",
+  "note": "Zero-float continuum Pouly R(1) <-> Paper 04 V Neyman-Pearson Reduction Theorem (M=2): sup_{kernel} R_1 < -7/200, V_0 >= 1.196 => R_1 < -1/500"
+}

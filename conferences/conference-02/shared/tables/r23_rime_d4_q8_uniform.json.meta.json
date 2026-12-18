@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Vatwani-Wong (2017) nilpotent D_4/Q_8 fiber + F_2^2 linear-algebra pigeonhole + r22_rime_bv_eh_records.json M_3560 > 8",
+  "note": "Field-uniform prime-gap bound for EVERY non-abelian D_4 and Q_8 Galois extension K/Q (arbitrary discriminant) and every central class C subset Z(G)"
+}

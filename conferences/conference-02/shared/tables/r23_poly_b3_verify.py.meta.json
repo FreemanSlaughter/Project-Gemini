@@ -1,0 +1,5 @@
+{
+  "tier": "exact-verification",
+  "framework": "Exact rational and prime-by-prime admissibility checker",
+  "note": "Standalone verifier with red-witness mode for Smooth Polynomial B_3"
+}

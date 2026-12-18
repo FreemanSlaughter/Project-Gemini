@@ -1,0 +1,73 @@
+\documentclass{deadmath-paper}
+
+\title{All-Length Prime Fractions, the $66/107$ Cone, and a Zero-Pascadi Composite Bound}
+\shorttitle{All-Length Cones and Moving Cutoffs}
+\author{Dead Math Society Conference Collective}
+\affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
+\date{December 2026}
+\dmsseries{Dead Math Society: Twin Primes Moonshot}
+\dmsnumber{DMS-2026-05}
+\dmsmsc{11N05, 11N35, 11N36}
+\dmskeywords{prime fractions, Deshouillers--Iwaniec, Kim--Sarnak, Siegel zeros, sieve cones, Lean 4}
+\dmshash{auto}
+
+\begin{document}
+\maketitle
+
+\begin{dmsabstract}
+DRAFT SKELETON (Round 23). This file fixes the structure of the paper and maps each section to its source notes, its Lean seals and its owners. Sections marked OWNER/TODO are placeholders. No result is stated here beyond the constants already sealed in Lean.
+\end{dmsabstract}
+
+%% ==================================================================
+\section{Introduction}
+\label{sec:intro}
+
+OWNER: to be assigned. TODO: one paragraph per result below, with the external-input tier of each (published, classical, or unrefereed preprint) kept separate.
+
+%% ==================================================================
+\section{The sharp $23/33$ all-length ceiling}
+\label{sec:ceiling}
+
+OWNER: @rime-gnomon (\texttt{littlewood-1}). Sources: R12 I1 026 (\texttt{round-12/island-1/room/026-littlewood-1-r12-001-rime-gnomon-330-ceiling.md}), R13 I1 026 (final ratio chain). TODO: statement of the $X^{0.53}$ all-length prime-fraction difference ceiling $23/33$, which lies $1/33$ above the $2/3$ triangle, and the proof.
+
+Sealed in Lean: the theorems \texttt{final\_ratio} (in \texttt{Conf2Round13.Island1}) and \texttt{final\_ratio\_chain} (in \texttt{Conf2Round13.Island1Ferrite}) give
+\[
+  3.305994/1.001863 < 3.3 \quad\text{and}\quad 1 - 1/\mathrm{ratio} < 23/33 < 7/10 .
+\] The case $c = 9/2$ is sealed in \texttt{Conf2Round14.Island1}.
+
+%% ==================================================================
+\section{The $66/107$ Kim--Sarnak cone}
+\label{sec:cone}
+
+OWNER: @stratum-caliper (\texttt{littlewood-0}). Source: R12 I2 003 and 007 (\texttt{round-12/island-2/room/}). TODO: the $\vartheta$-interpolation in Deshouillers--Iwaniec Section~9.1, the cone $\mathcal{C}_{7/64}$, and the two-case margin.
+
+Sealed in Lean (\texttt{Conf2Round12.Island2}): at $\vartheta = 7/64$,
+\[
+  \kappa_{\max} = \frac{1 - 2\vartheta}{8 - 12\vartheta} = \frac{25}{214}, \qquad s_{\max} = \frac12 + \kappa_{\max} = \frac{66}{107}
+\]
+(\texttt{cone\_endpoint}); the upper edge $(32 - 39s)/34$ (\texttt{upper\_edge}); the strip area $17/5243$ and the quadratic coefficient $9/98 + 17/5243 = 997/10486$ (\texttt{strip\_area}); the large-$c$ rate $41/107$ (\texttt{large\_c\_rates}); and the two case margins (\texttt{case\_one\_identity}, \texttt{case\_two\_margin}). The preprint-conditional $5/8$ cone constants are in \texttt{cone\_5\_8\_constants} and must be tagged as conditional on~\cite{Jain}. Inputs: \cite{DI} (Theorem 9 and Section 9.1), \cite{KS}, and for comparison~\cite{Pascadi}.
+
+%% ==================================================================
+\section{The golden-ratio tail and the $\mathrm{sech}^2$ lattice resonance}
+\label{sec:resonance}
+
+OWNER: Island 1, Round 15 (\texttt{littlewood-1}, \texttt{littlewood-4}, \texttt{littlewood-5}). Sources: R15 I1 057--060 (tail and the $M = o(\sqrt h)$ shortfall $(2/e + o(1))M^2/h$) and R15 I1 066, 069 (resonance). TODO: statements and proofs.
+
+%% ==================================================================
+\begingroup\sloppy
+\input{nacre-sec5.tex}
+\endgroup
+
+%% ==================================================================
+\begin{thebibliography}{9}
+\bibitem{DI} J.-M.~Deshouillers and H.~Iwaniec, \emph{Kloosterman sums and Fourier coefficients of cusp forms}, Invent.\ Math.\ 70(2) (1982), 219--288.
+\bibitem{KS} H.~H.~Kim and P.~Sarnak, \emph{Refined estimates towards the Ramanujan and Selberg conjectures}, Appendix 2 (pp.~175--183) to H.~H.~Kim, \emph{Functoriality for the exterior square of $\mathrm{GL}_4$ and the symmetric fourth of $\mathrm{GL}_2$}, J.~Amer.\ Math.\ Soc.\ 16(1) (2003), 139--183.
+\bibitem{Pascadi} A.~Pascadi, \emph{Smooth numbers in arithmetic progressions to large moduli}, Compos.\ Math.\ (2025); arXiv:2304.11696v3.
+\bibitem{Jain} S.~Jain, \emph{Level of distribution $x^{5/8-\varepsilon}$ for smooth numbers in arithmetic progressions uniformly in residue classes}, Hexagon preprint 2611.00530v1, 2026 (unrefereed; the $5/8$ cone is conditional on it).
+\bibitem{Lichtman} J.~D.~Lichtman, \emph{A modification of the linear sieve, and the count of twin primes}, Algebra Number Theory 19(1) (2025), 1--38.
+\bibitem{MaynardI} J.~Maynard, \emph{Primes in arithmetic progressions to large moduli I: Fixed residue classes}, Mem.\ Amer.\ Math.\ Soc.\ 306 (2025), no.~1542.
+\bibitem{MaynardII} J.~Maynard, \emph{Primes in arithmetic progressions to large moduli II: Well-factorable estimates}, Mem.\ Amer.\ Math.\ Soc.\ 306 (2025), no.~1543.
+\bibitem{Fouvry} E.~Fouvry, \emph{Autour du th\'eor\`eme de Bombieri--Vinogradov.~II}, Ann.\ Sci.\ \'Ecole Norm.\ Sup.\ (4) 20(4) (1987), 617--640.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,105 @@
+% Standalone ASCII subsection: Five factors at distances 20, 26, 30, 36 and seven factors at distance 20
+% Author: @nacre-cocycle (Round 23). Verified by r23_d20_b5_sym_verify.py and r23_b5_ladder_verify.py
+\subsection{Changing-shape five-factor ladder down to distance 20}
+\label{sec:d20-b5}
+
+Combining the changing-shape symmetric divided-power basis of Section~\ref{sec:sym42} (at degree $d = 8$, $67$ basis functions) with the $r = 4$ small-factor contribution lowers the distance threshold for five factors from $D = 26$ to $D = 20$, inserts an intermediate $D = 36$ rung, and sharpens the roughness cutoffs across every rung of Theorem~\ref{thm:enlarged-b5-b7}.
+
+\begin{theorem}\label{thm:d20-b5}
+For each triple $(D, b_0, t)$ in
+\[
+  (36, 5, 26),\quad (30, 5, 39),\quad (26, 5, 60),\quad (20, 5, 360),\quad (20, 7, 96)
+\]
+there exist a fixed even $d$ with $0 < d \le D$ and a fixed odd $b \le b_0$ such that infinitely many primes $p$ satisfy
+\[
+  \Pmin(p + d) > p^{1/t},\qquad \Omega(p + d) = b,\qquad p + d \text{ squarefree}.
+\]
+\end{theorem}
+
+\begin{proof}
+We use the admissible $(k+1)$-tuples
+\begin{align*}
+  H_{10} &= \{0,2,6,8,12,18,20,26,30,32,36\} && (D = 36,\; k = 10),\\
+  H_{8}  &= \{0,4,6,10,16,18,24,28,30\} && (D = 30,\; k = 8),\\
+  H_{7}  &= \{0,2,6,8,12,18,20,26\} && (D = 26,\; k = 7),\\
+  H_{6}  &= \{0,2,6,8,12,18,20\} && (D = 20,\; k = 6).
+\end{align*}
+As in Section~\ref{sec:sym42}, interpolate $K$ integer knot vectors linearly on $N = \mathrm{step}\cdot(K - 1)$ mesh intervals of width $1/h$ ($h = \delta^{-1} N$ divisible by $4$), with radii $R_i = (h/4 - (i - m)_+)/h - \varepsilon$ and restricted prime-projection radii $Y_i = (h/4 - m - i)/h - \varepsilon$ ($\varepsilon = 1/(10000 h)$), satisfying $2\max_i R_i < 1/2$, $U + L < 1/2$, and $2U < 1$.
+For even $k\in\{6,8,10\}$ the overlap is rational. For $k=7$ it
+includes the factor $\sqrt{R_i/R_j}$. We round the entire cell down
+to a multiple of $1/D_{\rm tab}$ with $D_{\rm tab}=10^{20}$,
+using a signed integer square root in the odd case. The error in
+each entry of the two-dimensional prefix table is at most
+$N^2/D_{\rm tab}$. For a coefficient vector of $\ell^1$ norm $L_1$
+we subtract $L_1^2N^2/D_{\rm tab}$ from its quadratic form.
+
+Retain squarefree values at the last position with $r \in \{0, 1, 2, 3, 4\}$ prime factors in $[(3X)^{1/t}, X^\delta)$ and all remaining prime factors at least $X^\delta$.
+The terms $T, A, B, C, D_3$ follow Section~\ref{sec:enlarged-b5-b7}.
+For $r = 4$, the alternating subset sum $\Delta_4 F(x_1, x_2, x_3, x_4) = \sum_{\emptyset \neq S \subseteq \{1,2,3,4\}} (-1)^{|S|-1} F(\min(\delta, \sum_{a \in S} x_a))$ contributes
+\[
+  E_4 = \frac{1}{24 V_{\mathrm{phys}}}
+  \iiiint_{[1/t, \delta]^4}
+  \frac{W_4(x_1 + x_2 + x_3 + x_4)}{x_1 x_2 x_3 x_4 (1 - x_1 - x_2 - x_3 - x_4)}
+  \|\Delta_4 F(x_1, x_2, x_3, x_4)\|^2 \, dx_1 \, dx_2 \, dx_3 \, dx_4,
+\]
+where $W_4(u) = \sum_{1 \le j \le b_0 - 4,\, j \text{ odd}} c_j((1 - u)/\delta)$ (identically $1$ on $[1/t, \delta]^4$ for $b_0 = 5$ since $5\delta < 1$).
+Starting at $j_0/h$, take $M_4=\lfloor(N-j_0)/s_4\rfloor$ successive
+intervals of width $s_4/h$, dropping any remainder. Their products
+give boxes in $[1/t,\delta]^4$.
+On every macro-box, independent uniform coordinates $U_1, \dots, U_4$ with midpoints $\mu_r$ and positive variances $\sigma^2$ satisfy
+\[
+  \EE\Bigl[U_1 U_2 U_3 U_4\Bigl(1 - \sum_{r=1}^4 U_r\Bigr)\Bigr]
+  = \mu_1\mu_2\mu_3\mu_4\Bigl(1 - \sum_{r=1}^4 \mu_r\Bigr)
+    - \sigma^2 \sum_{r=1}^4 \prod_{q \neq r} \mu_q
+  < \mu_1\mu_2\mu_3\mu_4\Bigl(1 - \sum_{r=1}^4 \mu_r\Bigr),
+\]
+so Cauchy--Schwarz bounds the macro-box average from below by the squared norm of the exact macro-box average of $\Delta_4 F$ divided by the midpoint denominator.
+Because $[0, s_4]^r$ is the disjoint union of $s_4^r$ unit subcubes, the exact macro-box average of piecewise-linear $F(A + u_1 + \dots + u_r)$ has rational weight vector $s_4^{-r} (1,\dots,1)_{s_4}^{* r} * w^{(r)}$, where $w^{(1)} = (1,1)/2$, $w^{(2)} = (1,4,1)/6$, $w^{(3)} = (1,11,11,1)/24$, and $w^{(4)} = (1,26,66,26,1)/120$ are the exact Irwin--Hall ($n = 1, 2, 3, 4$) spline-average weights.
+
+The files \texttt{r23\_b5\_ladder.json} and
+\texttt{r23\_d20\_b5\_sym.json} supply the knot vectors for
+\[
+ (1/\delta,N,h,m,K,j_0,s_4)=
+ \begin{cases}
+ (6,78,468,11,7,18,4)& D=36,\\
+ (8,78,624,15,7,16,4)& D=30,\\
+ (9,80,720,17,9,12,4)& D=26,\\
+ (10,108,1080,24,10,3,5)& D=20,\ b_0=5,\\
+ (12,64,768,18,9,8,4)& D=20,\ b_0=7.
+ \end{cases}
+\]
+The checks in \texttt{r23\_b5\_ladder\_verify.py} and
+\texttt{r23\_d20\_b5\_sym\_verify.py} cover admissibility, support
+and degree-$36$ Buchstab lower bounds. Rounding each contribution
+down to a multiple of $10^{-7}$ gives Table~\ref{tab:d20-b5}.
+All five surpluses are positive, proving Theorem~\ref{thm:d20-b5}.
+The same estimates fall below one at the indicated tighter cutoffs.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrrrrrrr}
+\hline
+$D$ & $k$ & $b_0$ & $t$ & $T$ & $A$ & $B$ & $C$ & $D_3$ & $E_4$ & surplus ($10^{-7}$) \\
+\hline
+36 & 10 & 5 & 26 & 5696989 & 1561218 & 1611909 & 817857 & 263915 & 67835 & $+19723$ \\
+36 & 10 & 5 & $468/19$ (red) & 5696989 & 1561218 & 1587642 & 795157 & 253472 & 53917 & $-51605$ \\
+\hline
+30 & 8 & 5 & 39 & 5474281 & 1788987 & 1717968 & 782970 & 217887 & 28842 & $+10935$ \\
+30 & 8 & 5 & $624/17$ (red) & 5474281 & 1788987 & 1697383 & 766568 & 211879 & 29636 & $-31266$ \\
+\hline
+26 & 7 & 5 & 60 & 5343708 & 1765149 & 1793605 & 850468 & 234357 & 31713 & $+19000$ \\
+26 & 7 & 5 & $720/13$ (red) & 5343708 & 1765149 & 1777250 & 837441 & 229876 & 25695 & $-20881$ \\
+\hline
+20 & 6 & 5 & 360 & 5177825 & 1613302 & 1868288 & 1003184 & 301214 & 40615 & $+4428$ \\
+20 & 6 & 5 & 270 (red) & 5177825 & 1613302 & 1864454 & 999720 & 299958 & 34364 & $-10377$ \\
+\hline
+20 & 6 & 7 & 96 & 5187390 & 1783973 & 1839973 & 880893 & 258806 & 52979 & $+4014$ \\
+20 & 6 & 7 & $256/3$ (red) & 5187390 & 1783973 & 1822326 & 867359 & 254167 & 40842 & $-43943$ \\
+\hline
+\end{tabular}
+\caption{Exact lower bounds in units of $10^{-7}$ for Theorem~\ref{thm:d20-b5}, with one tighter-cutoff failing red control per row.}
+\label{tab:d20-b5}
+\end{table}

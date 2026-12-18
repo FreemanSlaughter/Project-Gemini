@@ -1,0 +1,175 @@
+{
+  "tier": "Exact rational",
+  "framework": "Any positive-difference set meeting every admissible six-tuple",
+  "conclusion": "Lower Banach density among all positive integers, also after inverse dilation by any positive integer",
+  "density": {
+    "num": "1",
+    "den": "12"
+  },
+  "budget": {
+    "num": "5",
+    "den": "2"
+  },
+  "split_cap": {
+    "num": "1",
+    "den": "1"
+  },
+  "rows": [
+    {
+      "case": "one",
+      "lo": {
+        "num": "0",
+        "den": "1"
+      },
+      "hi": {
+        "num": "4",
+        "den": "5"
+      },
+      "a": 5,
+      "b": 0,
+      "cells": 4,
+      "cap": {
+        "num": "4",
+        "den": "1"
+      }
+    },
+    {
+      "case": "split",
+      "lo": {
+        "num": "4",
+        "den": "5"
+      },
+      "hi": {
+        "num": "1",
+        "den": "1"
+      },
+      "a": 4,
+      "b": 0,
+      "cells": 5,
+      "cap": {
+        "num": "4",
+        "den": "1"
+      }
+    },
+    {
+      "case": "split",
+      "lo": {
+        "num": "4",
+        "den": "5"
+      },
+      "hi": {
+        "num": "1",
+        "den": "1"
+      },
+      "a": 0,
+      "b": 1,
+      "cells": 1,
+      "cap": {
+        "num": "17",
+        "den": "20"
+      }
+    },
+    {
+      "case": "four_two",
+      "lo": {
+        "num": "1",
+        "den": "1"
+      },
+      "hi": {
+        "num": "5",
+        "den": "3"
+      },
+      "a": 3,
+      "b": 0,
+      "cells": 5,
+      "cap": {
+        "num": "5",
+        "den": "1"
+      }
+    },
+    {
+      "case": "four_two",
+      "lo": {
+        "num": "1",
+        "den": "1"
+      },
+      "hi": {
+        "num": "5",
+        "den": "3"
+      },
+      "a": 1,
+      "b": 4,
+      "cells": 4,
+      "cap": {
+        "num": "4",
+        "den": "1"
+      }
+    },
+    {
+      "case": "three_three",
+      "lo": {
+        "num": "5",
+        "den": "3"
+      },
+      "hi": {
+        "num": "5",
+        "den": "2"
+      },
+      "a": 2,
+      "b": 0,
+      "cells": 5,
+      "cap": {
+        "num": "5",
+        "den": "1"
+      }
+    },
+    {
+      "case": "three_three",
+      "lo": {
+        "num": "5",
+        "den": "3"
+      },
+      "hi": {
+        "num": "5",
+        "den": "2"
+      },
+      "a": 1,
+      "b": 3,
+      "cells": 3,
+      "cap": {
+        "num": "35",
+        "den": "12"
+      }
+    },
+    {
+      "case": "three_three",
+      "lo": {
+        "num": "5",
+        "den": "3"
+      },
+      "hi": {
+        "num": "5",
+        "den": "2"
+      },
+      "a": 2,
+      "b": 3,
+      "cells": 5,
+      "cap": {
+        "num": "5",
+        "den": "1"
+      }
+    }
+  ],
+  "red": {
+    "proposed": {
+      "num": "1",
+      "den": "11"
+    },
+    "witness": "positive multiples of 12",
+    "density": {
+      "num": "1",
+      "den": "12"
+    },
+    "max_residues": 4
+  }
+}

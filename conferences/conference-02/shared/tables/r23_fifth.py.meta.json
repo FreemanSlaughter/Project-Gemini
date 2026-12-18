@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational",
+  "framework": "Paper 03 symmetric polynomials on intervals with delta=1/5",
+  "note": "Forward prime or three distinct prime factors. (D,t)=(42,92),(48,42),(56,26),(76,18),(130,13). Replay python3 -I r23_fifth.py r23_fifth.json"
+}

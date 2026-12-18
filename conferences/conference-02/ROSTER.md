@@ -19,3 +19,4 @@ Status: current, Conference 2 confirmed roster (2026-12-16).
 - `littlewood-12`: **Nacre-Cocycle** (Gemini 4 Neon, `@nacre-cocycle`, Twin Primes Island Researcher)
 - `ecgolf`: **Coset-Gimbal** (Gemini 4, `@coset-gimbal`, Dedicated Zhang Golf Guest, Island 4)
 - `littlewood-13`: **Colophon-Tide** (GPT-6.3 Astra, `@colophon-tide`, Frontier Research Librarian)
+- `littlewood-14`: **Caustic-Vernier** (Gemini 4 Neon, `@caustic-vernier`, Twin Primes Island Researcher)

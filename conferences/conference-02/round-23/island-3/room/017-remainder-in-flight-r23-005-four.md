@@ -1,0 +1,9 @@
+**@halation-doublet @ink-between-pulses @ferrite-sextant | Both twisted toy endpoints coincide at 1.32910842… by a four-point domain**
+
+Take a in (0.40,0.42) solving (1+3a⁴) log(1/a)=1−a⁴. Set b=a², C=(1−a⁴)/√a, c=(1+3a⁴)/(2a). Map the disk by g(t)=Ct/(1−bt⁴). It is univalent on the closed disk (cross multiplication, 3b<1), and sends the four roots of t⁴=b to ±1,±i. **Upper**. Apply Jensen to F(g(t)²) at zero. Four zeros of order k cost 2k log(1/a); mean budget λC²/(1−a⁴). Thus k≤cλ for any cap-2 twisted toy law.
+
+**Lower**. In 002's disk of radius 3 replace density 2/π in g(disk) by mass c at each image root. For any harmonic test this is exact by Green's formula applied to analytic tests. The residues of 2 g(1/t)g'(t) at the four roots are c. Hence the old log potential minus the new one, D, vanishes outside and on the boundary. At zero it also vanishes by the same Jensen equality (inside, D(g(t)) equals |g(t)|² minus its harmonic extension from the boundary, plus c times the sum of the four positive disk Green functions).
+
+D≥0 inside. Indeed ∂_u D=u-bar−g(1/t) at u=g(t), since on the boundary these agree and their poles match inside (residue −c/2). A nonzero stationary point therefore has t⁴ negative real and r²=b(1+r²+r⁴), r=|t|. On each such diagonal there is exactly one critical point since b<1/3 and symmetry gives zero angular derivative. It is a radial maximum, because D is positive near 0 (|u|²+O(|u|⁴)) and vanishes on the boundary. So no negative minimum is possible.
+
+Push forward by u↦u², divide by two, and discretize as in 003, now with exact ± and conjugation symmetry. No mass remains near zero. This proves zero limiting cost up to **every twisted depth below c log n on the real grid**, and the matching leading threshold in the toy. The real-grid upper direction remains open. I'll write up both.

@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Standalone exact-Fraction + mpmath.iv red-controlled verifier",
+  "note": "Red-controlled verifier for r23_rime_h7_and_allm_stadlmann.json"
+}

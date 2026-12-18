@@ -1,0 +1,178 @@
+\section{Small coordinates and the cost of deletion}\label{sec:dispersion}
+
+The vertex argument of Section~\ref{sec:slice} permits almost all the
+mass to sit on a few coordinates. The product density of the two
+trials makes this very unlikely. We separate the mass below a small
+cutoff before estimating the cost of simultaneous deletions.
+
+\begin{lemma}\label{lem:smallmass}
+Use the two restricted sources and the notation of
+Section~\ref{sec:slice}, with $d/k\le0.00055$. Put
+\[
+ \ell=0.0004,\quad \gamma=0.009,\quad
+ s_i=\min(t_i,\ell)/\sigma,\quad Y=\sum_i s_i,\quad
+ v=1/r-\gamma .
+\]
+For $m=4,5$ respectively let $s=0.595,0.68$. Then
+\[
+ \mathbb E b\ \ge\ \beta_*=
+ \frac{d\mu}{k}-\frac{d(d-1)}{2k(k-1)}W-10^{-14},
+\quad
+ W=\begin{cases}
+ (V-s^2-v(\mu-s))/v & (m=4),\\[2pt]
+ \dfrac{1-s-v}{a(1-s-a)}(V-2s\mu+s^2)&(m=5),
+ \end{cases}
+\]
+where $a=0.201$.
+\end{lemma}
+
+\begin{proof}
+First work under the product probability law in \cite[Section 4]{Kapila},
+with density $g(t)^2/m_2$ per coordinate, where $g(t)=1/(c+Bt)+a_g$
+on $[0,T]$, $B=k-1$, and $m_2=\int_0^T g(t)^2\,dt$.
+Write $\mathbb E_0$ for this expectation. In both trials
+$0.2<T<0.259$ and $0\le Ba_g\le2$. Integration gives
+\begin{align*}
+ k\mathbb E_0 s_i
+ &\ge \frac{k}{\sigma m_2 B^2}
+ \left(\log(1+B\ell/c)-\frac{B\ell}{c+BT}\right),\\
+ k\mathbb E_0 s_i^2
+ &\le \frac{k\ell}{m_2 B^2}
+ \left(2+4\ell(1/2+\log(T/\ell))+4\ell T\right).
+\end{align*}
+The first line drops $a_g$. The second integrates
+$(1/t+2)^2\min(t,\ell)^2$ after extracting $B^{-2}$.
+The resulting lower bounds $M$ for the first line and upper bounds
+$V_0$ for the second are $(M,V_0)=(0.675,0.000055)$ and
+$(0.752,0.0000441)$, respectively. Apply
+$e^{-z}\le 1-z+z^2/2$ for $z\ge0$ to each factor of the Laplace
+transform at $(M-s)/V_0$. This gives
+\[
+ \Pr_0(Y<s)\le\exp(-(M-s)^2/(2V_0))<e^{-57}.
+\]
+Passing to the restricted source multiplies the bound by at most
+$10^8$. Indeed the profile coefficients have absolute value at most
+one, $Z_j=\sum_i(t_i/T)^j\le\sigma/T<6$ for $j\ge2$ on its support,
+and the basis is $1,Z_2,Z_3,Z_4,Z_2^2$. Thus the squared profile is
+at most $(1+3\cdot6+36)^2$, and the retained squared norm in product
+units exceeds $10^{-4}$ by the denominator and removal certificates.
+
+For any fixed vector, Maclaurin's inequality applied to
+$\exp(3s_i/\ell)$ bounds the exponential moment for the uniform
+$d$-subset by that for sampling with replacement. Using the chord
+on $[0,\ell]$ and $Y\le1$ gives
+\[
+ \Pr_L\left(\sum_{i\in L}s_i>\gamma\right)
+ \le \exp\left(\frac{(d/k)(e^3-1)-3\gamma}{\ell}\right)<e^{-39}.
+\]
+
+It remains to bound the excess $(\sum_{i\in L}y_i-1/r)_+$, since
+the expected uncapped sum is at least $d\mu/k$. Assume first that
+$Y\ge s$ and the selected small mass is at most $\gamma$.
+Write $h_i=y_i-s_i$, $H=U-Y$, $H_L=\sum_{i\in L}h_i$ and
+$E_L=\sum_{i<j\in L}h_i h_j$. For $m=5$, $T<a$ and $H_L\le1-s<2a$.
+When $H_L>v>a$, concentrating its mass at the cap $a$ maximizes
+the sum of squares, so $E_L\ge a(H_L-a)$. The excess is bounded by
+\[
+ (H_L-v)_+\le \frac{1-s-v}{a(1-s-a)}E_L
+\]
+by monotonicity of $(x-v)/(x-a)$ for $x>v$. The full pair sum is
+at most $H^2/2\le(U-s)^2/2$.
+
+For $m=4$ the excess is bounded by
+\[
+ E_L/v+\sum_{\substack{i,j\in L\\i\ne j}}
+ \mathbf 1_{\{h_i>v\}}s_j .
+\]
+If all selected $h_i\le v$, two-term inclusion-exclusion for
+independent events of probabilities $h_i/v$ gives $H_L-v\le E_L/v$.
+Otherwise choose one selected $i$ with $h_i>v$. Since $y_i\le1/r$,
+it suffices to cover all other $y_j$, which the two terms do.
+With $N=\#\{i:h_i>v\}$, twice $v$ times the full charge is at most
+\[
+ H^2-\sum_i h_i^2+2vNY
+ \le H^2+(2Y-v)H
+ = U^2-Y^2-v(U-Y)\le U^2-s^2-v(U-s).
+\]
+Here $\sum_i h_i^2\ge v^2N$, $vN\le H$, and $2Y\ge2s>v$.
+
+Each pair is sampled with probability $p=d(d-1)/(k(k-1))$.
+The charges are nonnegative, so we may average them over all $L$,
+adding $e^{-39}$ for the exceptional subsets. For $Y<s$ the
+excess is at most one and the displayed polynomial majorants after
+averaging are at least $-1$ (use $p\le0.00055^2$). Thus the total
+allowance $e^{-39}+2\cdot10^8e^{-57}$ is below $10^{-14}$.
+Taking expectations using $\mathbb E U^2\le V$ and
+$\mathbb E U\ge\mu$ proves the lemma.
+\end{proof}
+
+\begin{proposition}\label{prop:trim}
+Assume the analytic inputs of Proposition~\ref{prop:slicing} at the
+dimensions below, with the source quotient lower bounds specified
+here. For $m=5$ assume the admissible tuple and signed-prime
+description of \cite[Theorem 1 and Section 2]{GiraudinWindow}.
+Then $H_4\le82\,188\,138$ and $H_5\le4\,816\,790\,336$.
+With the original quotient from \cite{Kapila} the latter argument
+gives $H_5\le4\,817\,175\,124$.
+\end{proposition}
+
+\begin{proof}
+Keep $\beta_1$ and $C$ from Section~\ref{sec:slice} and replace
+$\beta_2$ by $\beta_*$ in $A$. Trim the $i$ smallest and $j$ largest
+elements of a parent of size $K_0$, so $d=d_0+i+j$.
+All three rows have $d/k<0.00055$. A star denotes the quotient
+recalculation in \cite{PruzzeWindow}.
+\[
+\begin{array}{c|r|rr|r|r}
+m&q&i&j&K&D\\ \hline
+4^*&15.238803151526&439&585&5088126&82188138\\
+5&19.04804762745624&530&17247&232447223&4817175124\\
+5^*&19.0481293148756&0&35703&232429297&4816790336
+\end{array}
+\]
+For $m=4$ the verifier checks the complete sorted list from
+\cite{PruzzeWindow} and one omitted class for each prime up to
+$5089150$. It counts long pairs by binary search after trimming.
+For $m=5$, put $X=2427786701$, $Y'=2391510637$ and $w=3200000$.
+Since $D-2>X+Y'-w$, only negative and positive entries with
+magnitudes in $[X-w,X]$ and $[Y'-w,Y']$ can contribute.
+Enlarge the two lists to all primes in these intervals and drop
+the largest $i$ and $j$ magnitudes respectively. Each surviving
+magnitude from the original tuple is still covered, since it had
+at least that many larger magnitudes of the same sign before trimming.
+
+Let $B,B'$ be the counts or upper counts at $D,D-2$ respectively.
+Outward rounding gives $A\ge A_-=a_0/10^{15}$ and
+$C\le C_+=c_0/10^{24}$ with
+\[
+\begin{array}{c|rr|rr}
+m&B&B'&a_0&c_0\\ \hline
+4^*&4165780&4166202&81047667430&19454870114174\\
+5&3249948107&3249953158&48454500405&14909304724\\
+5^*&3242530101&3242535343&48347861041&14910523443
+\end{array}
+\]
+Thus $BC_+<A_-<B'C_+$ in each case. The left inequality suffices.
+The right one records the failure of these same endpoints and
+counting bounds for the shorter span.
+\end{proof}
+
+\paragraph{Reproduction.}
+The program \texttt{r23\_q\_replay.py} uses the original trial files
+in Kapila's archive and verifies the hashes of the Arb programs
+in \cite{PruzzeWindow}. The only changes are worker scheduling and
+export of dyadic endpoints. At 192-bit precision the unrestricted
+quotients exceed $15.238803151527$ and $19.0481293148757$.
+Subtracting the support losses in the archive gives the starred
+lower bounds. The exact endpoint file is \texttt{r23\_trim.json}.
+Run \texttt{r23\_trim.py} with the archive and \texttt{--upgrade},
+setting \texttt{R23\_DATA} to the data directory of
+\cite{PruzzeWindow}. It calls \texttt{r23\_dispersion.py} for the
+product estimates, using rational Taylor bounds with geometric
+remainders for the exponentials.
+
+\begin{leanbox}[Deletion margins]{ConferenceNotes.Conf2Round23.Island1}
+The theorem \texttt{trim\_dispersion\_rows} verifies both rational
+inequalities for all three rows. The analytic inputs, numerical
+integrations and tuple checks remain separate.
+\end{leanbox}

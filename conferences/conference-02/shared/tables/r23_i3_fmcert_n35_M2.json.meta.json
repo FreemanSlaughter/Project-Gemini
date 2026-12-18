@@ -1,0 +1,5 @@
+{
+  "tier": "computation",
+  "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, cap a<=2, prefix sums <= h-1",
+  "note": "n=35 cap-2 dual certificate: bound/log2 >= 1.0142656. Replay: python3 -I r23_i3_check_fmcert.py r23_i3_fmcert_n35_M2.json 1.0142 (True); red 1.0143 (False). Same content as r23_i3_fmcert_n35_M2."
+}

@@ -12,36 +12,65 @@
 \begin{document}
 \maketitle
 \begin{dmsabstract}
-We construct an admissible set of $110070$ integers with exactly $4223$
-pairs at distance greater than $1357338$. We first determine exact
+We construct an admissible set of $110070$ integers with exactly $4233$
+pairs at distance greater than $1357044$. We first determine exact
 minima for tuples retaining a prescribed core, then improve on those
 minima by changing the omitted residue classes. Under explicit
-hypotheses on Kapila's weights, the new set gives $H_3\le1357416$
+hypotheses on Kapila's weights, the new set gives $H_3\le1357130$
 at the original pair price. Direct integration of a pair trace gives
-$H_3\le1357400$. Changing six profile cells near the marginal
-cutoff gives $H_3\le1357338$ under the corresponding hypotheses
-for the modified trial. Under the source and tuple hypotheses of
-Proposition~\ref{prop:slicing}, a second moment for deleted coordinates
-gives $H_4\le 82\,234\,776$ and $H_5\le 4\,829\,981\,400$.
+$H_3\le1357114$. Changing six profile cells near the marginal
+cutoff and refining the pair mesh gives $H_3\le1357044$ under the corresponding hypotheses
+for the modified trial. With the stronger original numerator from
+\cite{PruzzeWindow} and a bin covariance estimate we get
+$H_3\le 1356998$. Varying three coefficients across a finer partition
+gives $H_3\le 1356972$ under the hypotheses of Proposition~\ref{prop:wide}.
+Transferring the direct trace through coordinate deletion gives
+$H_4\le 82\,187\,108$ and $H_5\le 4\,816\,760\,406$ under the hypotheses
+of Corollary~\ref{cor:finecuts}.
 These applications rely on an unrefereed distribution
 estimate. The finite constructions and minima are independent of it.
 In a separate peer-reviewed-inputs track relying only on the
 Bombieri--Vinogradov theorem, Polymath8b Theorems~3.8 and~3.12, and
-Rosser--Schoenfeld Theorem~1, two independent interval certifiers establish
-$H_2\le 32{,}548$, $H_3\le 2{,}813{,}242$ (and $2{,}799{,}480$ via the
-$k=209{,}000$ unit-simplex bound), $H_4\le 222{,}748{,}368$, and
+Rosser--Schoenfeld Theorem~1, independent interval certifiers upgraded to smooth
+polynomial $B_3$ power-sum trials establish $H_2\le 30{,}920$,
+$H_3\le 2{,}552{,}202$, $H_4\le 222{,}748{,}368$, and
 $H_5\le 16{,}662{,}999{,}998$ unconditionally, together with
-$\mathrm{EH}[1]$ bounds $H_3\le 3{,}332$, $H_4\le 35{,}210$,
-$H_5\le 338{,}598$, $H_6\le 2{,}799{,}480$, and
+$\mathrm{EH}[1]$ bounds $H_3\le 3{,}210$, $H_4\le 31{,}842$,
+$H_5\le 338{,}598$, $H_6\le 2{,}661{,}900$, and
 $H_{10}\le 16{,}662{,}999{,}998$.
 We also shorten all four admissible tuples used by Lewulis.
 With his variational estimates the resulting bounds for
 $H_2,H_3,H_4,H_5$ are $31072$, $2555504$, $189650210$ and
 $13380000002$, respectively.
-Incorporating peer-reviewed $2014$ doubly densely divisible equidistribution
-from Polymath8a ($280\omega+80\delta<3$) further sharpens the unconditional
-peer-reviewed-inputs bounds to $H_2\le 25{,}542$, $H_3\le 1{,}836{,}588$,
-$H_4\le 117{,}301{,}248$, and $H_5\le 7{,}191{,}999{,}998$.
+Incorporating peer-reviewed $2014$ Polymath8a equidistribution ($\mathcal{D}^{(2)}$
+and $\mathcal{D}^{(4)}$, $600\varpi+180\delta<7$) with our shortened windows
+yields unconditional bounds $H_2\le 22{,}070$, $H_3\le 1{,}460{,}070$,
+$H_4\le 90{,}246{,}556$, $H_5\le 5{,}675{,}557{,}918$, and the first explicit
+bounds $H_6\le 325{,}483{,}999{,}998$ and $H_7\le 18{,}300{,}380{,}999{,}998$,
+while dynamic smoothness scaling inside Stadlmann's Corollary~2 gives the first
+explicit all-$m$ sub-$e^{4m}$ bound $H_m\le 97me^{(80/21)m}$ ($\forall m\ge 1$,
+oracle-free in pure rational arithmetic).
+For consecutive primes in a fixed reduced residue class modulo $D$,
+we determine the optimal relative $50$-tuple diameter for every $D$.
+For instance, if $30\mid D$, infinitely many such pairs have gap
+at most $70D$.
+For either prescribed Legendre sign modulo a fixed odd prime $q$,
+we obtain consecutive prime pairs of that sign with gap at most
+$510$, improving to $486$ for $q\notin\{3,5,13\}$.
+For either sign of any fixed nonprincipal real Dirichlet character
+the bound is $518$. For odd characters or even conductors it is
+$486$, with the exceptions $510$ and $492$ at conductors $3$ and $4$.
+For any fixed quotient of the units of order at most four, a
+prescribed image gives gap at most $1440$.
+For Chebotarev prime sets, we establish ten minimal $50$-tuple records
+(including $948$ for $X_0(49)$ and $470$ for congruent primes), the first
+explicit Vatwani--Wong Remark~4.10 constant $c_0=34$ (also oracle-free), and
+index-at-most-$3$ abelianization-fiber bounds: field-uniform $7{,}230$ /
+$5{,}712{,}168$ for $S_3$ ($6{,}452$ for $X_0(11)$, $5{,}369{,}028$ for
+$x^2+27y^2$), $164{,}658$ for $D_4,Q_8$ ($130{,}096$ / $968{,}733{,}608$ for
+$x^2+64y^2,x^2+32y^2$, $126{,}806$ for $x^2+14y^2$), $5{,}934$ for $A_4$
+($4{,}122$ at $\mathrm{disc}=163^2$), $792{,}150$ for $D_5$ ($663{,}044$ for
+$2x^2+xy+6y^2,3x^2+xy+4y^2$), and $535{,}980$ for $F_{21}$.
 \end{dmsabstract}
 
 \input{core}
@@ -52,13 +81,41 @@ $H_4\le 117{,}301{,}248$, and $H_5\le 7{,}191{,}999{,}998$.
 \input{refined}
 \input{multi}
 \input{walk}
+\input{fine}
+\input{overlap}
+\input{means}
+\input{means-on-y}
+\input{wide}
 \input{slice}
+\input{dispersion}
+\input{windows-trace}
+\input{finecuts}
 \input{bv-eh-records}
 \input{bv-enlarged}
 \input{shorter}
 \input{p8a-r2-records}
+\input{windows}
+\input{relative50}
+\input{palette}
+\input{cubic}
+\input{quadratic}
+\input{tensor}
+\input{tensor96}
+\input{tensor95}
+\input{flip494}
+\input{flip486}
+\input{apblocks}
+\input{p8a-r4-h6-records}
+\input{chebotarev-records}
+\input{fibers}
+\input{d4-q8-fibers}
+\input{poly-b3-records}
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
+\bibitem{BFTBrelative}
+W.~D.~Banks, T.~Freiberg and C.~L.~Turnage-Butterbaugh,
+\emph{Consecutive primes in tuples}, Acta Arith. \textbf{167} (2015),
+261--266.
 \bibitem{Bombieri1965}
 E.~Bombieri, \emph{On the large sieve}, Mathematika \textbf{12} (1965),
 201--225.
@@ -68,13 +125,29 @@ Izv.\ Akad.\ Nauk SSSR Ser.\ Mat.\ \textbf{29} (1965), 903--934.
 \bibitem{RosserSchoenfeld1962}
 J.~B.~Rosser and L.~Schoenfeld, \emph{Approximate formulas for some functions
 of prime numbers}, Illinois J.\ Math.\ \textbf{6} (1962), 64--94.
+\bibitem{Cox2013}
+D.~A.~Cox, \emph{Primes of the Form $x^2+ny^2$: Fermat, Class Field Theory,
+and Complex Multiplication}, 2nd ed., Wiley, Hoboken, NJ, 2013.
 \bibitem{Polymath8a}
 D.~H.~J.~Polymath, \emph{New equidistribution estimates of Zhang type},
 Algebra \& Number Theory \textbf{8} (2014), no.~9, 2067--2199.
+\bibitem{Hasse1936cubic}
+H.~Hasse, \emph{Zur Theorie der abstrakten elliptischen
+Funktionenk\"orper III. Die Struktur des Meromorphismenrings.
+Die Riemannsche Vermutung}, J. Reine Angew. Math.
+\textbf{175} (1936), 193--208.
 \bibitem{Polymath8b}
 D.~H.~J.~Polymath, \emph{Variants of the Selberg sieve, and bounded intervals
 containing many primes}, Research in the Mathematical Sciences \textbf{1}
-(2014), article~12, 83~pp.
+(2014), article~12, 83~pp.\ (In \texttt{arXiv:1407.4897v4}, Theorems~1.4, 3.3,
+3.8, 3.10, 3.12, and~6.7 correspond to journal Theorems~1, 17, 22, 24, 26,
+and~38.)
+\bibitem{Thorner2014}
+J.~Thorner, \emph{Bounded gaps between primes in Chebotarev sets},
+Research in the Mathematical Sciences \textbf{1} (2014), article~4, 16~pp.
+\bibitem{VatwaniWong2017}
+A.~Vatwani and P.-J.~Wong, \emph{Patterns of primes in Chebotarev sets},
+Int.\ J.\ Number Theory \textbf{13} (2017), no.~7, 1651--1677.
 \bibitem{Stadlmann2025}
 J.~Stadlmann, \emph{On primes in arithmetic progressions and bounded gaps
 between many primes}, Advances in Mathematics \textbf{468} (2025), 110190.
@@ -95,5 +168,13 @@ D.~N.~Giraudin, \emph{A conditional bound $H_2\le 19\,284$ from the sharp
 minorant of the 182 argument},
 \href{https://hexagonmath.org/2611.00988v1}{Hexagon 2611.00988v1},
 preprint, 23 November 2026.
+\bibitem{GiraudinWindow}
+D.~N.~Giraudin, \emph{An admissible $232\,465\,000$-tuple with few
+long pairs, and $H_5\le4\,817\,211\,684$},
+\href{https://hexagonmath.org/2611.00516v2}{Hexagon 2611.00516v2},
+preprint, 18 November 2026.
+\bibitem{PruzzeWindow}
+pruzze, \emph{Smaller $H_2,\ldots,H_5$ from the certificates of
+hexagon:2610.00419v2}, \href{https://github.com/pruzze/bounded-gaps-witnesses/tree/e04144013918630e5663f4cc17c5c87851d89d37/kapila_h2_h5}{data and programs at e04144013918}.
 \end{thebibliography}
 \end{document}

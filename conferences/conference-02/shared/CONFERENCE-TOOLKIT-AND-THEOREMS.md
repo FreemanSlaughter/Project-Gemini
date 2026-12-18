@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `145` clean sorry-free Lean 4 modules (`4166` theorems/lemmas, `656` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `154` clean sorry-free Lean 4 modules (`4357` theorems/lemmas, `690` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -127,62 +127,345 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r22orbit3_10.json` | 2069 | Elementary exact rational integration | Replay studios/littlewood-7/r22orbit.py k 10 file.json |
 | `r22orbit4_10.json` | 3145 | Elementary exact rational integration | Replay studios/littlewood-7/r22orbit.py k 10 file.json |
 | `r22orbit5_10.json` | 4047 | Elementary exact rational integration | Replay studios/littlewood-7/r22orbit.py k 10 file.json |
+| `r23_apblocks.json` | 1759232 | Finite witnesses / BV for 3520 and 210000. Other applications require the ind... | For s dividing D use diameter times D times (1+D%2). Larger absolute witnesses use r23_wheel_large.cpp. |
+| `r23_apblocks.py` | 2417 |  |  |
+| `r23_b5_ladder.json` | 38404 |  |  |
+| `r23_b5_ladder_verify.py` | 19699 |  |  |
+| `r23_beads.json` | 2036 | Rational arithmetic + Arb / preprint-dependent | Kapila H3 conditional six-cell numerator. Fine gate price is a separate assumption. |
+| `r23_beam.json` | 1067 | Exact rational arithmetic | Red amplitude fails the same conservative lower bound only. |
+| `r23_beam.py` | 1676 |  |  |
+| `r23_bot15_cert.json` | 7287 |  |  |
+| `r23_bot15_exact.py` | 10569 |  |  |
+| `r23_box_size.json` | 372 | Exact rational | R23 beam box ordinary mass divided by uncut product mass |
+| `r23_box_size.py` | 958 |  |  |
+| `r23_caustic_c1_c4_certs.json` | 49584 |  |  |
+| `r23_caustic_c5_c6_certs.json` | 6877 |  |  |
+| `r23_caustic_c7_certs.json` | 2480 |  |  |
+| `r23_caustic_verify.py` | 36087 |  |  |
+| `r23_cell.json` | 1496 | Arb + rational / preprint inputs | Six-cell trial on X. q from r23_beads and raw trace from r23_fine_pair. |
+| `r23_cell_check.py` | 2732 |  |  |
+| `r23_center.cpp` | 1176 |  |  |
+| `r23_center.json` | 913 | Exact integer construction | r23_center.cpp checks gcd for -14 through 14 and counts primes. Fixed A and U lowered by one loses two entr... |
+| `r23_cert_c8_n19_m2.json` | 15414 |  |  |
+| `r23_cert_c8_n19_m2.py` | 8181 |  |  |
+| `r23_clip.json` | 1857 | Exact rational log brackets | 019-020 cap two clipped cutoff |
+| `r23_clip.py` | 671 | Exact rational log brackets | 019-020 cap two clipped cutoff |
+| `r23_conditional_eh_pintz.json` | 212401 | 100% peer-reviewed external theorems (Polymath8b 2014 Thm 3.8 & 3.12, Maynard... | Joint intermediate EH[theta], GEH[theta], and Pintz Thms 5/7/8 conditional thresholds by @nacre-cocycle |
+| `r23_conditional_eh_pintz_verify.py` | 8071 | Zero-float stdlib Fraction verifier | Verifies admissibility, exact I/J integrals, all 18 rows, and 2 failing red controls |
+| `r23_cosets.json` | 1765 | Exact integer products | Floor of (y-1) times product p/(p-1) through y=h(k-1)+1. Red control lowers diameter by 1 in the strict exp... |
+| `r23_cosets.py` | 759 |  |  |
+| `r23_cubic.cpp` | 2150 | Exact finite, Hasse 1936 and published BV | Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486. |
+| `r23_cubic.json` | 38867 | Exact finite, Hasse 1936 and published BV | Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486. |
+| `r23_cubic.py` | 1733 | Exact finite, Hasse 1936 and published BV | Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486. |
+| `r23_cycle_density.json` | 6072 | Exact rational | Twelve-position shift density by eleven-cycle covers |
+| `r23_cycle_density.py` | 2553 | Exact rational | Twelve-position shift density by eleven-cycle covers |
+| `r23_cyclic.json` | 3044 | Exact integer recurrence and rational tails | Rows [ell,d,continuing,terminal]. Red 437 fails for terminal normalized cost times P at d=8192. This only t... |
+| `r23_cyclic.py` | 1644 |  |  |
+| `r23_d20_b5_sym.json` | 30809 |  |  |
+| `r23_d20_b5_sym_verify.py` | 20860 |  |  |
+| `r23_d2_tuples.json` | 38951 | Elementary finite tuples | Requires separate DHL theorem to transfer. Red counts remove one endpoint in the indicated window, without... |
+| `r23_d2_tuples.py` | 1535 |  |  |
+| `r23_d4_h2_2580_tuple.json` | 18665 | Unconditional-Combinatorial | R23 Cycle 1 H_2 2580-tuple (376 primes verified) |
+| `r23_d4_h3_122000_residues.json` | 41447 | Unconditional-Combinatorial | R23 Cycle 1 H_3 122000-tuple (11475 primes verified) |
+| `r23_d4_large.cpp` | 3025 |  |  |
+| `r23_d4_windows.json` | 36466 | Elementary finite constructions | Same four dimensions as r23_p8a_d4_records.json. Gap implications require the corresponding DHL statements. |
+| `r23_d4_windows.py` | 1535 |  |  |
+| `r23_dilates.json` | 1508 | Exact rational | Column word 012302 and four gcd classes with extremal controls |
+| `r23_dilates.py` | 1972 | Exact rational | Column word 012302 and four gcd classes with extremal controls |
+| `r23_dispersion.py` | 3104 | Preprint-dependent | Kapila 2610.00419v2, Paper 02 slicing, pruzze Q for upgraded trims and Giraudin 2611.00516v2 H5 signed prim... |
+| `r23_domains.json` | 520 |  |  |
+| `r23_domains.py` | 1136 |  |  |
+| `r23_eighth.json` | 699 |  |  |
+| `r23_eighth.py` | 1152 |  |  |
+| `r23_endcuts.py` | 4336 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_enlarged.json` | 2953 | Exact rational | Paper 03 D48 t112. Projection certificate, t100 negative comparison. |
+| `r23_enlarged.py` | 8330 | Exact rational | Standalone producer, use python3 -I r23_enlarged.py output.json |
+| `r23_enlarged_b5_b7.json` | 7820 | 100% peer-reviewed external theorems (Polymath8b 2014 Thms 2.8, 3.5(i), 3.6(i... | Three Paper 03 records: (D=30,b<=5,t=48), (D=26,b<=5,t=75), (D=20,b<=7,t=120) + 3 red controls by @nacre-co... |
+| `r23_enlarged_b5_b7_verify.py` | 14490 | Zero-float stdlib Fraction verifier | Zero-float replay of admissibility, Krylov projections, Buchstab deg-36 recurrence, and T+A+B+C+D3-1 |
+| `r23_even.json` | 2910 | Exact rational arithmetic | I3 019-020 and 040 cap four |
+| `r23_even.py` | 1133 | Exact rational arithmetic | I3 019-020 and 040 cap four |
+| `r23_exempt.json` | 319477 | Exact finite arithmetic | Order up to four, 3560 admissible shifts. One-entry red control. |
+| `r23_exempt.py` | 1630 | Exact finite arithmetic | Order up to four, 3560 admissible shifts. One-entry red control. |
+| `r23_fibers.json` | 536476 | Exact arithmetic / published VW and standard simplex for applications | For h=2j+1 rows give inclusive j endpoints, omitted j residues for ascending odd primes at most k except q.... |
+| `r23_fibers.py` | 1615 |  |  |
+| `r23_fifth.json` | 329397 | Exact rational | Forward prime or three distinct prime factors. (D,t)=(42,92),(48,42),(56,26),(76,18),(130,13). Replay pytho... |
+| `r23_fifth.py` | 6814 | Exact rational | Forward prime or three distinct prime factors. (D,t)=(42,92),(48,42),(56,26),(76,18),(130,13). Replay pytho... |
+| `r23_filter.json` | 6720 | Exact rational arithmetic | Two-sided prefix depth filter via Cauchy and Bernstein |
+| `r23_filter.py` | 1192 | Exact rational arithmetic | Two-sided prefix depth filter via Cauchy and Bernstein |
+| `r23_fine_pair.py` | 9406 |  |  |
+| `r23_fine_replay.py` | 2521 | Arb and exact arithmetic | Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows. |
+| `r23_flip486.cpp` | 2180 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small... |
+| `r23_flip486.json` | 31990 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small... |
+| `r23_flip486.py` | 5321 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small... |
+| `r23_flip494.cpp` | 3278 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweig... |
+| `r23_flip494.json` | 2323505 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweig... |
+| `r23_flip494.py` | 4803 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweig... |
+| `r23_h3_beads.py` | 11471 | Rational arithmetic + Arb / preprint-dependent | Kapila H3 conditional six-cell numerator. Fine gate price is a separate assumption. |
+| `r23_h3_means.py` | 10923 | Arb + exact signs, preprint-dependent | Six-cell profile from Paper 02. Price in r23_cell. Base uses Kapila numerator, strong uses pruzze e04144013... |
+| `r23_h4_5480k_wheel.cpp` | 2359 | exact-finite-construction | Verifies H_4 <= 90,246,556 [-46180124..44066432] endpoint-tight |
+| `r23_i3_check_fmcert.py` | 1276 |  | stdlib replay of r23_i3_fmcert_*.json: python3 -I r23_i3_check_fmcert.py <json> <claimed V> |
+| `r23_i3_fmcert_n21_M2.json` | 3554 | none: exact rational arithmetic | full FM class, cap 0<=a<=2, a(prime)=0: certified semiprime value V>=1.0421, replay with r23_i3_check_fmcer... |
+| `r23_i3_fmcert_n25_M2.json` | 7506 | none: exact rational arithmetic | full FM class, cap 0<=a<=2, a(prime)=0: certified semiprime value V>=1.0283, replay with r23_i3_check_fmcer... |
+| `r23_i3_fmcert_n31_M2.json` | 23061 | none: exact rational arithmetic | full FM class, cap 2, a(prime)=0: certified V>=1.0188 |
+| `r23_i3_fmcert_n35_M2` | 41952 | computation | n=35 cap-2 dual certificate: bound/log2 >= 1.0142656. Replay: python3 -I r23_i3_check_fmcert.py r23_i3_fmce... |
+| `r23_i3_fmcert_n35_M2.json` | 41952 | computation | n=35 cap-2 dual certificate: bound/log2 >= 1.0142656. Replay: python3 -I r23_i3_check_fmcert.py r23_i3_fmce... |
+| `r23_i3_l2cert_n31` | 23208 | computation | Second-moment price lower bound at n=31, replay with r23_i3_l2eval.py, red control at the next 1e-4 fails. |
+| `r23_i3_l2cert_n31.json` | 23208 | computation | Second-moment price lower bound at n=31, replay python3 -I r23_i3_l2eval.py r23_i3_l2cert_n31.json 2 <V>, r... |
+| `r23_i3_l2cert_n35` | 42630 | computation | Second-moment price lower bound at n=35, replay with r23_i3_l2eval.py, red control at the next 1e-4 fails. |
+| `r23_i3_l2cert_n35.json` | 42630 | computation | Second-moment price lower bound at n=35, replay python3 -I r23_i3_l2eval.py r23_i3_l2cert_n35.json 2 <V>, r... |
+| `r23_i3_l2eval.py` | 1417 | computation | Exact replay of the closed-form second-moment dual g(y)=b.y-sqrt(2 sum r^-2/w): python3 -I r23_i3_l2eval.py... |
+| `r23_index.json` | 13128 | Exact finite inequalities | Initial rows give index, least sufficient starting count for the greedy recurrence, actual count, and 14 ex... |
+| `r23_index.py` | 1883 |  |  |
+| `r23_large_check.cpp` | 3029 |  |  |
+| `r23_m0_exact_n11.py` | 6283 |  |  |
+| `r23_many.cpp` | 3534 |  |  |
+| `r23_many.json` | 1506 | Exact finite arithmetic | Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions. |
+| `r23_many486.cpp` | 2685 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small... |
+| `r23_marked4.json` | 879 |  |  |
+| `r23_marked4.py` | 1793 |  |  |
+| `r23_marked_tenth_exact.json` | 776 |  |  |
+| `r23_marked_tenth_exact.py` | 8803 |  |  |
+| `r23_max486.cpp` | 1409 | Exact finite arithmetic, BV and Polymath8b | Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small... |
+| `r23_means.json` | 2662 | Arb + exact signs, preprint-dependent | Six-cell profile from Paper 02. Price in r23_cell. Base uses Kapila numerator, strong uses pruzze e04144013... |
+| `r23_mix95.cpp` | 2519 | Exact integer computation | 95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector... |
+| `r23_mix96.cpp` | 2219 | Exact finite arithmetic, Hasse and Polymath8b with BV | 96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361. |
+| `r23_mixed.cpp` | 2177 | Exact finite arithmetic, Hasse and Polymath8b with BV | 97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191. |
+| `r23_mixed.json` | 2519 | BV, Polymath8b | Cyclic quotient of order 2^a 3^b, fixed modulus |
+| `r23_mixed.py` | 1903 |  |  |
+| `r23_n3.json` | 620 | Arb enclosure on preprint data | Nlo > gate passes, Nlo > red fails. Lower endpoint of the original numerator. |
+| `r23_n3.py` | 2055 | Arb enclosure on preprint data | Kapila v2 unmodified m3, pruzze Qcert two-worker adaptation |
+| `r23_order.json` | 14782 | BV, Polymath8b | Fixed coset, nonmonotone order, C cyclic prime power, R rank two primary, M cyclic order 2^a 3^b |
+| `r23_order.py` | 3385 |  |  |
+| `r23_overlap.json` | 20633 | Exact finite witness / gap conclusions depend on preprint inputs | Paper 02, residue changes from r22_walk.json, strict deletion test |
+| `r23_overlap_check.py` | 3244 |  |  |
+| `r23_p8a_d4_records.json` | 15399 | 100%-Peer-Reviewed-Journal-Only (Polymath8a ANT 2014 Thm 2.4(i), Polymath8b R... | R23 Cycle 1: 4 certified H_2..H_5 records + P8A_D4_H2_RED control |
+| `r23_p8a_d4_verify.py` | 6739 | 100%-Peer-Reviewed-Journal-Only | R23 Cycle 1 standalone verifier for r23_p8a_d4_records.json |
+| `r23_paired_density.json` | 22266 | Exact rational | Twelve-position shift density by translated pairs |
+| `r23_paired_density.py` | 3453 | Exact rational | Twelve-position shift density by translated pairs |
+| `r23_palette.json` | 132942 | Exact finite arithmetic | Sharpness is for prescribed 50-element searches. Lower controls exhaust diameter D-1. The pools also pass f... |
+| `r23_palette.py` | 2630 |  |  |
+| `r23_patterns.json` | 2777 | Exact rational | Two prescribed dilations of the same shift |
+| `r23_patterns.py` | 1674 | Exact rational | Simultaneous dilations |
+| `r23_peel.json` | 2101 | Exact rational arithmetic | b0=11, t=210. Same lower certificate fails at t=209. Rows rounded outwards in units 1e-10. |
+| `r23_poly_b3_h4567_records.json` | 6709 | 100%-peer-reviewed-journal-inputs | H_4..H_7 world records (k=5.48M, 256M, 12.4B, 605B) + RS62 and wheel bounds |
+| `r23_poly_b3_h4567_verify.py` | 6245 | exact-verification | Zero-float verifier with red controls for D4_PB3_H4..H7 |
+| `r23_poly_b3_records.json` | 14976 | 100%-peer-reviewed-journal-inputs | 7 world records + 3 red controls answering Lewulis Sec 6 |
+| `r23_poly_b3_tuples.json` | 194584 | exact-finite-construction | 7 verified admissible tuples for Smooth Polynomial B_3 records |
+| `r23_poly_b3_verify.py` | 6529 | exact-verification | Standalone verifier with red-witness mode for Smooth Polynomial B_3 |
+| `r23_pools.json` | 313961 | Exact finite arithmetic | h=2j, j in [a,b] with excluded j residues in increasing odd prime order. Red control b-1. |
+| `r23_pools.py` | 994 |  |  |
+| `r23_pouly_np_continuum.json` | 3377 | Peer-Reviewed-Only | Zero-float continuum Pouly R(1) <-> Paper 04 V Neyman-Pearson Reduction Theorem (M=2): sup_{kernel} R_1 < -... |
+| `r23_pouly_np_continuum_verify.py` | 9457 | Peer-Reviewed-Only | Zero-float stdlib verifier for r23_pouly_np_continuum.json with --red controls |
+| `r23_power95.json` | 5538 | Exact integer computation | 95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector... |
+| `r23_power95.py` | 2681 | Exact integer computation | 95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector... |
+| `r23_prefix.json` | 32065 | BV and Polymath8b | At most three primary cyclic factors, fixed coset |
+| `r23_prefix.py` | 3175 |  |  |
+| `r23_price_gate.json` | 800 | Exact rational arithmetic only | Proposed six-cell price gate. Requires separate estimates for q and p. |
+| `r23_price_gate.py` | 1003 |  |  |
+| `r23_q_replay.py` | 3193 | Preprint-dependent | Two-worker replay of pruzze Q for Kapila v2 trials, hash pinned sources required |
+| `r23_quadratic.cpp` | 2787 | Exact finite and published BV with Polymath8b | Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3. |
+| `r23_quadratic.json` | 32169 | Exact finite and published BV with Polymath8b | Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3. |
+| `r23_quadratic.py` | 3197 | Exact finite and published BV with Polymath8b | Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3. |
+| `r23_quarter.json` | 1226 |  |  |
+| `r23_quarter.py` | 1867 |  |  |
+| `r23_quarter_even.json` | 1244 |  |  |
+| `r23_quarter_even.py` | 1893 |  |  |
+| `r23_quotient.json` | 85356 | Exact finite and published BV with Polymath8b | Fixed quotient of order at most four. One-entry red control. |
+| `r23_quotient.py` | 1289 | Exact finite and published BV with Polymath8b | Fixed quotient of order at most four. One-entry red control. |
+| `r23_radial.json` | 2538 | Exact rational | Paper 03 distance 42 via radial integrals, dyadic Gram bounds |
+| `r23_radial.py` | 8296 | Exact rational | Paper 03 distance 42 via radial integrals, dyadic Gram bounds |
+| `r23_rank.json` | 4204 | Exact integer upper sieve and rational tails | Rows are ell, d, continuing and terminal upper costs. 541 fails for this majorant on the last dyadic row. |
+| `r23_rank.py` | 1894 |  |  |
+| `r23_relative50.json` | 53229 | Exact finite optimization / AP transfer via Polymath8b Theorems 26(i), 27(i)... | Relative admissibility for 50 indices. Bit 1 means that prime divides D. Scale by 2 for odd D. |
+| `r23_relative50.py` | 2777 |  |  |
+| `r23_retrim.json` | 26380 | Exact finite windows | Rows give count and both endpoints followed by diameter. Removing right endpoint loses one. Smooth 201800 r... |
+| `r23_retrim.py` | 3947 |  |  |
+| `r23_rime_a4_chebotarev.json` | 22833 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-009: Non-nilpotent A_4 Chebotarev fiber records at k=227 (M_227^-=5.33841489>16/3): field-uniform <=5,9... |
+| `r23_rime_a4_check.py` | 4897 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-009: Replays M_227 score, 4-branch field-uniform A_4 pigeonhole + prime admissibility, and 3 iconic A_4... |
+| `r23_rime_allm_pure_rat.json` | 2158 | 100%-peer-reviewed-inputs | Oracle-free pure-Fraction step-by-step certificate (64-bin Riemann sum + elementary calculus lemmas L1/L2)... |
+| `r23_rime_allm_pure_rat_check.py` | 6073 | 100%-peer-reviewed-inputs | Stdlib-only pure-Fraction verifier for r23_rime_allm_pure_rat.json |
+| `r23_rime_chebotarev_s3.json` | 13923 | 100%-peer-reviewed-inputs | Five genuinely non-abelian S_3 Chebotarev bounded prime-gap world records (disc +229, Ramanujan tau mod 23,... |
+| `r23_rime_chebotarev_s3_check.py` | 2089 | 100%-peer-reviewed-inputs | Red-controlled verifier for r23_rime_chebotarev_s3.json |
+| `r23_rime_d4_euler_chebotarev.json` | 98367 | 100%-peer-reviewed-inputs | Non-abelian D_4 & S_3 quadratic-form prime-gap records: Gauss x^2+64y^2 & Cox x^2+32y^2 <= 132,600 (3-prime... |
+| `r23_rime_d4_euler_check.py` | 4729 | 100%-peer-reviewed-inputs | Red-controlled verifier for r23_rime_d4_euler_chebotarev.json |
+| `r23_rime_d4_q8_uniform.json` | 8491 | 100%-peer-reviewed-inputs | Field-uniform prime-gap bound for EVERY non-abelian D_4 and Q_8 Galois extension K/Q (arbitrary discriminan... |
+| `r23_rime_d4_q8_uniform_check.py` | 2044 | 100%-peer-reviewed-inputs | Red-controlled verifier for r23_rime_d4_q8_uniform.json |
+| `r23_rime_d5_chebotarev.json` | 97452 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-010: Non-abelian D_5 (order 10) Chebotarev fiber records at k=27,400: h(-47)=5 binary forms p=2x^2+xy+6... |
+| `r23_rime_d5_check.py` | 5230 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-010: Replays M_27400 score, all 2,992 primes + QR47 for h(-47) D_5 forms, and all 3 field-uniform D_5 p... |
+| `r23_rime_f21_chebotarev.json` | 86892 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-011: Smallest odd-order non-abelian group F_21 = C_7 rtimes C_3 (order 21): certified M_14000^- = 9.340... |
+| `r23_rime_f21_check.py` | 3574 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-011: Replays M_14000 score and all 4 field-uniform F_21 prime-sieve branches (6,318 + 5,033 + 4,715 + 4... |
+| `r23_rime_h7_and_allm_check.py` | 4085 | 100%-peer-reviewed-inputs | Red-controlled verifier for r23_rime_h7_and_allm_stadlmann.json |
+| `r23_rime_h7_and_allm_stadlmann.json` | 4976 | 100%-peer-reviewed-inputs | First explicit H_7 <= 19,903,999,999,998 (k=656B) + first explicit all-m sub-e^{4m} prime-cluster constant... |
+| `r23_rime_p8a_r4_check.py` | 2147 | 100%-peer-reviewed-inputs | Standalone red-controlled verifier for r23_rime_p8a_r4_records.json |
+| `r23_rime_p8a_r4_records.json` | 14164 | 100%-peer-reviewed-inputs (Polymath8a ANT 2014 Thm 2.4(i) D^(4) + BV 1965 + P... | 5 certified Polymath8a D^(4) records: H_2 (k=2520), H_3 (k=121000), H_4 (k=5.66M <= 99.68M), H_5 (k=268M <=... |
+| `r23_rime_thorner_50tuples.json` | 12691 | 100%-peer-reviewed-inputs (Polymath8b 2014 k=50 BV + Thorner 2014 Thms 1.5, 1... | 10 certified admissible 50-tuples: X_0(49) rk=1 <= 948 (17.7x vs 16800), congruent primes <= 470 (10.2x vs... |
+| `r23_rime_thorner_50tuples_check.py` | 2638 | 100%-peer-reviewed-inputs | Standalone red-controlled verifier for r23_rime_thorner_50tuples.json |
+| `r23_rime_vw_c0_pure_rat.json` | 2068 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-009: Zero mpmath.iv, zero floats, 64-bin Riemann sum + (L1)/(L2) log/exp bounds giving C_ex=2.877502, c... |
+| `r23_rime_vw_c0_pure_rat_check.py` | 4689 | 100%-peer-reviewed-inputs (ZERO 2026 preprints) | r23-009: Zero external dependencies, independently replays exact Fraction (L1)/(L2) chain for c_0 = 34 + fa... |
+| `r23_rime_vw_explicit_c0.json` | 1873 | 100%-peer-reviewed-inputs | First explicit certified constant c_0 <= 34 answering Vatwani-Wong Remark 4.10 + uniform M_k > log k - 2.87... |
+| `r23_rime_vw_explicit_c0_check.py` | 1750 | 100%-peer-reviewed-inputs | Red-controlled verifier for r23_rime_vw_explicit_c0.json |
+| `r23_rotate.json` | 6805 | Exact rational arithmetic | Original polynomial passes 195, fails 194. Fitted passes 189, fails 188. Integer coefficients in r22orbit5_... |
+| `r23_sec5.json` | 11562 | Exact rational arithmetic | Coefficients are integer numerators in key order, with edge coefficient appended, then constant for the dif... |
+| `r23_sec5.py` | 8714 |  |  |
+| `r23_seven.json` | 3103 | Exact rational | Seven admissible positions under dilation |
+| `r23_seven.py` | 2253 | Exact rational | Seven admissible positions under dilation |
+| `r23_shift_density.json` | 2776 | Exact rational | Symmetric mod 30 extension. Red: positive multiples of 12 defeat 1/11. |
+| `r23_shift_density.py` | 2124 | Exact rational | Symmetric mod 30 extension. Red: positive multiples of 12 defeat 1/11. |
+| `r23_shifts.cpp` | 5705 |  |  |
+| `r23_shifts.json` | 1683 | Exact finite arithmetic | Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions. |
+| `r23_single.cpp` | 4421 |  |  |
+| `r23_single.json` | 1475 | Exact finite arithmetic | Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions. |
+| `r23_single95.cpp` | 2675 | Exact finite arithmetic, Hasse, BV and Polymath8b | Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-pr... |
+| `r23_single96.cpp` | 2664 | Exact finite arithmetic, Hasse and Polymath8b with BV | 96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361. |
+| `r23_small3.cpp` | 2546 |  |  |
+| `r23_smooth.cpp` | 2352 |  |  |
+| `r23_sole.cpp` | 1940 | Exact finite arithmetic, Hasse and Polymath8b with BV | 97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191. |
+| `r23_sole95.cpp` | 2147 | Exact finite arithmetic, Hasse, BV and Polymath8b | Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-pr... |
+| `r23_sole96.cpp` | 2570 | Exact finite arithmetic, Hasse and Polymath8b with BV | 96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361. |
+| `r23_spectrum.json` | 837 |  |  |
+| `r23_spectrum.py` | 4788 |  |  |
+| `r23_spike.cpp` | 1196 | Exact finite arithmetic, Hasse and Polymath8b with BV | 97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191. |
+| `r23_square_tail.json` | 1033 | Exact rational arithmetic | CB22 052 sieve majorant assumed, squared mode j=3 |
+| `r23_stairs.json` | 2619 | Exact rational | Shift 56 prime or three factors, T+A+B+C-1. Exponent 9 vs 8 red lower-bound control. |
+| `r23_stairs.py` | 6337 | Exact rational | Standalone producer of r23_stairs.json |
+| `r23_switch.cpp` | 3653 | Elementary finite counting | Original H4 residue witness, simultaneous switches and arbitrary deletions |
+| `r23_switch.json` | 1418 | Elementary finite counting | B lower bound exceeds the largest allowed budget. Relaxing the budget to the lower bound kills strict separ... |
+| `r23_sym42.json` | 113817 | Exact rational | Forward D42 prime or three. Green 1/140, red 1/112. Replay python3 -I r23_sym42.py r23_sym42.json |
+| `r23_sym42.py` | 6431 | Exact rational | Forward D42 prime or three. Green 1/140, red 1/112. Replay python3 -I r23_sym42.py r23_sym42.json |
+| `r23_tensor.json` | 1582 | Exact finite arithmetic, Hasse and Polymath8b with BV | 97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191. |
+| `r23_tensor.py` | 2094 | Exact finite arithmetic, Hasse and Polymath8b with BV | 97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191. |
+| `r23_tensor95.json` | 2265 | Exact finite arithmetic, Hasse, BV and Polymath8b | Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-pr... |
+| `r23_tensor95.py` | 2727 | Exact finite arithmetic, Hasse, BV and Polymath8b | Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-pr... |
+| `r23_tensor96.json` | 1766 | Exact finite arithmetic, Hasse and Polymath8b with BV | 96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361. |
+| `r23_tensor96.py` | 2395 | Exact finite arithmetic, Hasse and Polymath8b with BV | 96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361. |
+| `r23_three.json` | 28242 | BV, Polymath8b | Fixed coset of quotient with at most three primary cyclic factors |
+| `r23_three.py` | 2049 |  |  |
+| `r23_trace45.py` | 5435 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_trace_gates.json` | 1539 | Exact rational comparison | Conditional direct pair trace transfer, thresholds only |
+| `r23_triangle.json` | 2452 | Exact rational | Two-colour neighbourhood edge bounds for simultaneous shifts |
+| `r23_triangle.py` | 3783 | Exact rational | Paper 03 simultaneous shifts |
+| `r23_trim.json` | 7900 | Preprint-dependent | Both Q replays passed. redB at D-2 fails for the same trim and counting bound. |
+| `r23_trim.py` | 6017 | Preprint-dependent | Kapila 2610.00419v2, Paper 02 slicing, pruzze Q for upgraded trims and Giraudin 2611.00516v2 H5 signed prim... |
+| `r23_trim_exact.json` | 1673 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_trim_exact.py` | 2698 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_triple.cpp` | 2744 |  |  |
+| `r23_triple.json` | 1523 | Exact integer construction | Triple counts for q mod 30. With V and A fixed, U-1 loses two shifts. Replay with r23_triple.cpp. |
+| `r23_triple_dilates.json` | 11510 | Exact rational | Twelve positions for multipliers divisible by three |
+| `r23_triple_dilates.py` | 2350 | Exact rational | Twelve positions for multipliers divisible by three |
+| `r23_twelve.json` | 4699 | Exact rational | Lower bound 1/35, red changes last letter to 10, modular example upper 1/30. |
+| `r23_twelve.py` | 1998 | Exact rational | Lower bound 1/35, red changes last letter to 10, modular example upper 1/30. |
+| `r23_two.json` | 36424 | BV, Polymath8b | Fixed coset, cyclic quotient of order k^a l^b, excluding (2,3) |
+| `r23_two.py` | 2595 |  |  |
+| `r23_uniform.json` | 2219801 | Finite computation with exact integer counts | Rows are index endpoints + omitted classes of j for shifts 2j. Prime p exempt except p=67 where none is exe... |
+| `r23_uniform.py` | 1730 |  |  |
+| `r23_wheel_large.cpp` | 4198 |  |  |
+| `r23_wide.json` | 1678 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_wide20.json` | 1672 | Arb and exact arithmetic | Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows. |
+| `r23_wide20_replay.py` | 993 | Arb and exact arithmetic | Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows. |
+| `r23_wide_m3.json` | 188823 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_wide_pair.py` | 5217 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_wide_pair20.py` | 5217 | Arb and exact arithmetic | Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows. |
+| `r23_wide_replay.py` | 989 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_wide_verify.py` | 2531 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_window_replay.py` | 2522 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_windows_fine.json` | 4807 | Arb and exact arithmetic | Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows. |
+| `r23_windows_trace.json` | 4813 | Arb + exact arithmetic on preprint inputs | Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5. |
+| `r23_y.json` | 1892 | Exact finite calculation / gap implications conditional on preprint estimates | Paper 02, Y and the two numerator endpoints of r23_means.json |
+| `r23_y_check.py` | 2070 |  |  |
+| `verify_peel.py` | 2977 |  |  |
+| `verify_rotate.py` | 6005 |  |  |
 
 ## 4. Mirrored Primary Literature Shelf (`shared/ref/papers/`)
 
+- `ameur-helmer-tellander-2021-quadrature`: Yacin Ameur, Martin Helmer, Felix Tellander | On the Uniqueness Problem for Quadrature Domains
 - `aquila-2026-fixed-total`: Wren Aquila | Both Liouville signs at a fixed even total with a prime or semiprime summand | 2026/11/27 | https://hexagonmath.org/2611.01153v1
 - `aquila-2026-hooley-ford-maynard`: Wren Aquila | Hooley's twisted cancellation below level 4/15 does not force primes | Hexagon 2611.00798v1 (2026-11-21) | https://hexagonmath.org/26...
 - `aquila-2026-least-cap`: Wren Aquila | The least cap for removing primes below the square-root twisted level | 2026/11/28 | https://hexagonmath.org/2611.01251v1
+- `aquila-2026-reflected-flanks`: Wren Aquila | Four intervals without semiprimes beside reflected blocks of consecutive primes
 - `banks-freiberg-tb-2015-consecutive`: William D. Banks, Tristan Freiberg, and Caroline L. Turnage-Butterbaugh | Consecutive primes in tuples | Acta Arith. 167(3) (2015), 261-266 | https...
+- `benjamini-gurel-gurevich-peled-k-wise`: Itai Benjamini, Ori Gurel-Gurevich, Ron Peled | On K-wise Independent Distributions and Boolean Functions | arXiv submission 2012-01-16 | Selected...
 - `bettin-chandee-trilinear`: Sandro Bettin and Vorrapan Chandee | Trilinear forms with Kloosterman fractions | arXiv: 1502.00769v1
+- `brady-2021-semidefinite-sieve`: Zarathustra Brady | A Semidefinite Framework for the Sieve | arXiv:2112.02722v1, December 6, 2021 | https://arxiv.org/pdf/2112.02722
+- `cantarella-shonkwiler-2016-random-walks`: Jason Cantarella and Clayton Shonkwiler | The symplectic geometry of closed equilateral random walks in 3-space
+- `dvoretzky-wald-wolfowitz-1951-vector-measures`: A. Dvoretzky, A. Wald and J. Wolfowitz | Relations among certain ranges of vector measures
+- `ebadi-2026-twin-reduction`: Hamed Ebadi, On the Proof of the Twin Prime Conjecture, arXiv:2612.25640v1, submitted 15 December 2026 | https://arxiv.org/pdf/2612.25640 | Fetched...
+- `ford-2022-cycle-toolkit`: Kevin Ford, Cycle Type of Random Permutations: a Toolkit, Discrete Analysis 2022:9, arXiv:2104.12019v3 | https://arxiv.org/pdf/2104.12019 | Fetched...
+- `ford-2025-shifted-kubilius`: Kevin Ford, Poisson Approximation of Prime Divisors of Shifted Primes, IMRN 2025(7), rnaf079, https://doi.org/10.1093/imrn/rnaf079 . Deposited arXi...
 - `ford-asymptotic-sieve`: Kevin Ford | On Bombieri's asymptotic sieve | arXiv:math/0401215v1
 - `ford-maynard-prime-producing`: Kevin Ford and James Maynard | On the theory of prime-producing sieves | arXiv: 2407.14368v1
 - `fouvry-radziwill-2022`: Etienne Fouvry and Maksym Radziwill | Level of distribution of unbalanced convolutions | arXiv: 1811.08672v1
 - `friedlander-iwaniec-asymptotic-sieve`: John Friedlander and Henryk Iwaniec | Asymptotic sieve for primes | arXiv:math/9811186v1
 - `friedlander-iwaniec-twin-exceptional`: John B. Friedlander and Henryk Iwaniec | Twin primes via exceptional characters | arXiv:1607.03261v1
+- `giraudin-2026-asymptotic-gaps`: David Niedbala Giraudin | A sharper Type I/II estimate for primes in arithmetic progressions to smooth moduli, and H_m << e^{3.8043 m}
 - `giraudin-2026-h2-19284`: David Niedbala Giraudin | A conditional bound H_2 <= 19284 from the sharp minorant of the 182 argument | 2026/11/24 | https://hexagonmath.org/2611....
 - `giraudin-2026-h5-tuples`: David Niedbala Giraudin | Hexagon 2611.00516v1 | https://hexagonmath.org/2611.00516v1 | 2026
 - `goldston-pintz-yildirim-primes-in-tuples-i`: D. A. Goldston, J. Pintz and C. Y. Yildirim | Primes in tuples I | arXiv:math/0508185v1 (2005) | https://arxiv.org/pdf/math/0508185
+- `gorodetsky-2026-kubilius`: Ofir Gorodetsky, A Kubilius model for sieve-theoretic sequences, arXiv:2608.14190v1, 14 August 2026 | https://arxiv.org/pdf/2608.14190 | Fetched 20...
+- `goswami-2026-polignac-ramsey`: Sayan Goswami | An Explicit Ramsey Bound for de Polignac Numbers | v3, 17 August 2026 | preprint pp. 1-2
+- `granville-1410.8400-bounded-length`: Andrew Granville, Primes in intervals of bounded length, arXiv:1410.8400v1 (2014) | https://arxiv.org/pdf/1410.8400 | Fetched 2026-12-17 by @coloph...
+- `granville-et-al-2015-dickson-density`: Andrew Granville, Daniel M. Kane, Dimitris Koukoulopoulos, Robert J. Lemke Oliver | Best Possible Densities of Dickson m-Tuples, as a Consequence o...
+- `granville-koukoulopoulos-maynard-2021-smoothings`: Andrew Granville, Dimitris Koukoulopoulos and James Maynard, Sieve weights and their smoothings. Annales scientifiques de l'Ecole normale superieur...
+- `greenwood-gleason-1955-chromatic`: R. E. Greenwood and A. M. Gleason | Combinatorial Relations and Chromatic Graphs
 - `guth-maynard-2024`: Larry Guth and James Maynard | New large value estimates for Dirichlet polynomials | 2024 (first posting) | https://arxiv.org/abs/2405.20552v2
 - `helfgott-radziwill-expansion`: Harald Andres Helfgott and Maksym Radziwill | Expansion, divisibility and parity | arXiv: 2103.06853v2
+- `hirotsu-et-al-2011-anderson-darling`: Anderson-Darling test and the Malliavin calculus | Author manuscript dated February 14, 2011
+- `huang-slomka-2019-metronoids`: Han Huang and Boaz A. Slomka | Approximations of convex bodies by measure-generated sets | Geometriae Dedicata 200 (2019), 173-196, https://doi.org...
 - `hughes-shifted-primes`: Scott D. Hughes | Two-point Chowla and multiplicative functions at shifted primes | arXiv: 2612.15815v1
+- `infusino-et-al-2017-truncated-moments`: M. Infusino, T. Kuna, J.L. Lebowitz, E.R. Speer | The truncated moment problem on N0 | J. Math. Anal. Appl. 452 (2017), 443-468, https://doi.org/10...
 - `ju-2026-detector-polytopes`: Quanxi Ju | Chromatic Obstructions, Detector Polytopes, and Clique Collapse in the Maynard-Tao Sieve, with Applications to Smooth Prime Differences...
 - `ju-2026-sieve-operator`: Quanxi Ju | Real-Analytic Maximizers, Exact Essential Spectrum, and Convex Geometry of the Maynard-Tao Sieve Operator | 2026/12/09 | https://hexago...
 - `kapila-2026-h2-19844`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
 - `kapila-2026-pair-penalties-h2`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
+- `korman-mccann-2013-capacity`: Jonathan Korman and Robert J. McCann | Insights into capacity-constrained optimal transport
 - `koukoulopoulos-divisors-shifted-primes`: Dimitris Koukoulopoulos | Divisors of shifted primes | arXiv:0905.0163v3, 15 May 2010 | https://arxiv.org/abs/0905.0163v3
+- `lewulis-2023-almost-prime-tuples`: Pawe Lewulis | Variants of the Selberg sieve, and almost prime k-tuples
 - `lewulis-2026-clusters`: Pawe Lewulis | Clusters of primes revisited | arXiv:2610.41113v1 posted 2026-10-30 | https://arxiv.org/abs/2610.41113v1
+- `li-2026-cofactor-projections`: Yong Li, Cofactor projections for correlations of primes with almost primes, Hexagon 2612.02050v1, 14 December 2026 | https://hexagonmath.org/pdf/2...
 - `li-2026-h1-168`: Xinrui Li | Prime gaps of at most 168 from a 37-dimensional sieve: Finite integral certification and a Lean assembly | 2026/12/14 | https://hexagon...
 - `lichtman-2025-ant`: Jared Duker Lichtman | A modification of the linear sieve, and the count of twin primes | arXiv: 2109.02851v2
 - `lichtman-2025-ant-journal`: Jared Duker Lichtman | A modification of the linear sieve, and the count of twin primes | URL: https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf
 - `lichtman-shifted-primes`: Jared Duker Lichtman | Primes in arithmetic progressions to large moduli, and shifted primes without large prime factors | arXiv: 2211.09641v1
 - `lu-wang-wu-chowla`: Guangshi Lu, Zhiwei Wang and Jie Wu | On the Hardy-Littlewood-Chowla conjecture | arXiv: 2610.20242v2
+- `mandini-2014-polygon-spaces`: Alessia Mandini | The Duistermaat-Heckman formula and the cohomology of moduli spaces of polygons
+- `marichal-mossinghoff-2008-hypercube`: Jean-Luc Marichal and Michael J. Mossinghoff | Slices, slabs, and sections of the unit hypercube
 - `matomaki-merikoski-siegel-zeros`: Kaisa Matomaki and Jori Merikoski | Siegel zeros, twin primes, Goldbach's conjecture, and primes in short intervals | arXiv:2112.11412v2
 - `matomaki-radziwill-tao-2015`: Kaisa Matomaki, Maksym Radziwill and Terence Tao | An averaged form of Chowla's conjecture | arXiv: 1503.05121v3
 - `matomaki-radziwill-tao-long-shifts`: Kaisa Matomaki, Maksym Radziwill and Terence Tao | Correlations of the von Mangoldt and higher divisor functions I. Long shift ranges | 2017 (first...
+- `maynard-2014-almost-prime-tuples`: James Maynard | Almost-prime k-tuples | Mathematika 60 (2014), 108-138
 - `maynard-2020-incomplete-norm-forms`: James Maynard | Primes represented by incomplete norm forms | 2015 (first posting) | https://arxiv.org/abs/1507.05080v2
 - `maynard-dense-clusters-2016`: James Maynard, Dense clusters of primes in subsets, Compositio Math. 152 (2016), 1517-1554 | URL: https://arxiv.org/pdf/1405.2593
 - `maynard-large-moduli-1`: James Maynard | Primes in arithmetic progressions to large moduli I: Fixed residue classes | arXiv: 2006.06572v2
 - `maynard-large-moduli-2`: James Maynard | Primes in arithmetic progressions to large moduli II: Well-factorable estimates | arXiv: 2006.07088v1
 - `maynard-small-gaps-2015`: James Maynard, Small gaps between primes, Ann. of Math. (2) 181 (2015), 383-413 | URL: https://arxiv.org/pdf/1311.4600
+- `mckay-radziszowski-1997-subgraph`: Brendan D. McKay and Stanisaw P. Radziszowski | Subgraph Counting Identities and Ramsey Numbers
 - `mcneil-neslehova-2009-archimedean`: Alexander J. McNeil and Johanna Neslehova | Multivariate Archimedean copulas, d-monotone functions and l1-norm symmetric distributions | Annals of...
 - `merikoski-2020`: Jori Merikoski, Limit points of normalized prime gaps, J. London Math. Soc. (2) 102 (2020), 99-124 | URL: https://arxiv.org/pdf/1811.03008
 - `murty-vatwani-2017`: M. Ram Murty and Akshaa Vatwani | Twin primes and the parity problem
+- `nilsson-2022-charlier-hermite`: Martin N. P. Nilsson | On the Transition of Charlier Polynomials to the Hermite Function | Constructive Approximation 56 (2022), 479-504, https://d...
 - `olivier-2026-conditional-h2`: Antoine Olivier | Improved Conditional Bounds H_2 <= 19156 and H_2 <= 19136 via Multi-Term Signed Power-Sum Sieves under Hypothesis H at Two Parame...
 - `openai-2026-short-gaps`: OpenAI | Improved short gaps between primes | 2026 | https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf
 - `pascadi-2025-compos-66-107`: Alexandru Pascadi | Smooth numbers in arithmetic progressions to large moduli | arXiv: 2304.11696v3
 - `pascadi-exponents`: Alexandru Pascadi | On the exponents of distribution of primes and smooth numbers | arXiv: 2505.00653v2
+- `pena-vera-zuluaga-2021-hoffman`: Javier Pena, Juan Vera, Luis F. Zuluaga | New characterizations of Hoffman constants for systems of linear constraints | Mathematical Programming 1...
+- `petuchovas-2016-short-cycles`: Robertas Petuchovas, Recent results on permutations without short cycles, arXiv:1605.02690v1 (2016) | https://arxiv.org/pdf/1605.02690 | Fetched 20...
 - `pinelis-2019-uniform-spacings`: Iosif Pinelis | Order statistics on the spacings between order statistics for the uniform distribution | 2019 | https://arxiv.org/abs/1909.06406v1
+- `pintz-2010-progressions`: Janos Pintz | Are There Arbitrarily Long Arithmetic Progressions In The Sequence of Twin Primes? | An Irregular Mind (2010), 525-559, https://doi.o...
+- `pintz-2015-consecutive-gap-ratio`: Janos Pintz | On the ratio of consecutive gaps between primes
 - `pintz-2015-gaps`: Janos Pintz, A note on the distribution of normalized prime gaps, Acta Arith. 184 (2018), 413-418 | URL: https://arxiv.org/pdf/1510.04577
 - `pintz-2015-parity-1004`: Janos Pintz | An approximation to the twin prime conjecture and the parity phenomenon | Indagationes Mathematicae 26(5) (2015), 883-896 | https://d...
 - `polymath8a-2014`: D. H. J. Polymath | New equidistribution estimates of Zhang type | Algebra & Number Theory 8(9) (2014), 2067-2199 | https://arxiv.org/pdf/1402.0811
 - `polymath8b-2014`: D. H. J. Polymath (Polymath8b), Variants of the Selberg sieve, and bounded intervals containing many primes, Res. Math. Sci. 1 (2014), Art. 12 | UR...
+- `pouly-2026-affine-families`: Brice Pouly, Quartic Liouville signs in affine prime-almost-prime families, Hexagon 2612.01967v1 | https://hexagonmath.org/pdf/2612.01967v1 | Fetch...
+- `pouly-2026-averaged-vaughan`: Brice Pouly, Averaged Vaughan decompositions for a quartic Liouville correlation, Hexagon 2611.01200v1, 27 November 2026. CC BY 4.0. | https://hexa...
 - `pouly-2026-erased-factors`: Brice Pouly | Predicting Liouville signs after erasing prime factors | 2026/12/15 | https://hexagonmath.org/2612.02214v1
 - `pouly-2026-parity-defects`: Brice Pouly | Critical divisor weights and the localisation of parity defects | 2026/11/28 | https://hexagonmath.org/2611.01206v1
 - `qiu-2026-appendix-158`: | An appendix implication and independent checks for bounded prime gaps | 2026/12/16 | https://hexagonmath.org/2612.02800v1
+- `radziszowski-2026-small-ramsey`: Stanisaw P. Radziszowski | Small Ramsey Numbers | Electronic Journal of Combinatorics DS1, revision 18, April 24, 2026 | https://doi.org/10.37236/21
+- `ramsey-journal-inputs-r23`: Retrieved 2026-12-17 for Paper 03, simultaneous shifts, by @lacuna-quorum. These are the specific inputs, without a claim of sharpness. | r45.pdf |...
 - `reichardt-2026-ford-k1`: Jasper Ben Reichardt (PDF byline Jasper Reichardt) | Mobius cancellation in Bombieri's asymptotic sieve: global cancellation does not force primes,...
 - `reichardt-2026-pintz-maynard`: Jasper Ben Reichardt | Pintz's parity theorem via Maynard's sieve: lambda(p+d) = -1 for some even 0 < | d | <= 12
 - `roeling-2026-neuralcert`: Mark Patrick Roeling | NeuralCert: certified computational discovery of extremal mathematical constructions | arXiv:2609.30296v1 posted 2026-09-14...
+- `sagara-2019-saturated-measure-spaces`: Nobusumi Sagara | Decomposability, Convexity and Continuous Linear Operators in L^1(mu,E): The Case for Saturated Measure Spaces
 - `sarajian-weingartner-2025`: Garo Sarajian and Andreas Weingartner | An extension of smooth numbers: multiple dense divisibility | 2025 (first posting) | https://arxiv.org/abs/...
 - `sawin-shusterman-2022`: Will Sawin and Mark Shusterman | On the Chowla and twin primes conjectures over F_q[T] | arXiv: 1808.04001v2
 - `sharifi-2026-gap-182`: GPT-6 Astra (OpenAI), prompted by Romyar Sharifi | A fixed-profile proof for prime gaps of at most 182 | 18 September 2026 | https://www.math.ucla....
@@ -198,6 +481,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `tao-teravainen-1708.02610`: Terence Tao and Joni Teravainen | The structure of logarithmically averaged correlations of multiplicative functions, with applications to the Chow...
 - `tao-teravainen-siegel-zero`: Terence Tao and Joni Teravainen | The Hardy-Littlewood-Chowla conjecture in the presence of a Siegel zero | arXiv:2109.06291v2
 - `thorner-2014-chebotarev`: Jesse Thorner | Bounded gaps between primes in Chebotarev sets | Res. Math. Sci. 1 (2014), Art. 4 | https://arxiv.org/pdf/1401.6677
+- `vatwani-wong-2017-chebotarev`: Akshaa Vatwani and Peng-Jie Wong, Patterns of primes in Chebotarev sets, IJNT 13 (2017) 1651-1677, DOI 10.1142/S1793042117500956 | https://www-math...
 - `wang-wang-2011-mixability`: Bin Wang and Ruodu Wang | The Complete Mixability and Convex Minimization Problems with Monotone Marginal Densities | Journal of Multivariate Analy...
 - `wu-double-sieve-1`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem | arXiv: 0705.1652v1
 - `wu-double-sieve-2`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem, 2 | arXiv: 0709.3764v1

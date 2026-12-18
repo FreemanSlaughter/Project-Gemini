@@ -1,0 +1,4 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "Two-sided prefix depth filter via Cauchy and Bernstein"
+}

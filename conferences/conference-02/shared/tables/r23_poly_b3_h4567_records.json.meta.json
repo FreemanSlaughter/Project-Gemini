@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-journal-inputs",
+  "framework": "Smooth Polynomial B_3 (1,Z_2,Z_3) 80-to-135-digit mpmath.iv Polymath8a D^(4)",
+  "note": "H_4..H_7 world records (k=5.48M, 256M, 12.4B, 605B) + RS62 and wheel bounds"
+}

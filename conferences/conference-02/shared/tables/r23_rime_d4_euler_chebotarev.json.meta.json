@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Vatwani-Wong (2017) Thms 4.1-4.2 nilpotent D_4 & S_3 + cyclotomic-inclusion W-trick + r22_rime_bv_eh_records.json standard simplex",
+  "note": "Non-abelian D_4 & S_3 quadratic-form prime-gap records: Gauss x^2+64y^2 & Cox x^2+32y^2 <= 132,600 (3-prime clusters <= 968,733,608), Cox x^2+14y^2 <= 129,480, Euler x^2+27y^2 <= 5,672,xxx"
+}

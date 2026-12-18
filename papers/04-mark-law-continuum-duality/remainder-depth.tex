@@ -1,0 +1,442 @@
+\subsection{Depth bounds from logarithmic potentials}\label{sec:potential}
+We sharpen the construction of Proposition~\ref{prop:depth}.
+Let $\alpha$ be the root in $(0.40,0.42)$ of
+\[
+ (1+3\alpha^4)\log(1/\alpha)=1-\alpha^4,\qquad
+ c_*=\frac{1+3\alpha^4}{2\alpha}.
+\]
+The difference of the two sides is strictly decreasing on the interval
+by differentiation. The endpoint signs and
+$1.3291084248<c_*<1.3291084249$ follow by bracketing $\alpha$
+between $0.407229653947$ and $0.407229653948$.
+The script \texttt{r23\_domains.py} uses the first twenty terms of
+$2\operatorname{arctanh}((1-\alpha)/(1+\alpha))$ with a geometric
+tail bound.
+
+\begin{theorem}\label{thm:depth-pot}
+Take $C=2$ for ordinary prefix relations and $C=c_*$ when the
+relations with an extra factor $(-1)^{|L|}$ multiplying the deviation
+$a(L)-1$ are also required. For every fixed $0<c<C$ and
+$D=\lfloor c\log n\rfloor$, the cap-$2$ grid with prefixes of
+fewer than $D$ parts admits a prime-free law of price
+$O_c((\log n)^{-2})$.
+
+In the part-count model with no restriction on the total size of a
+prefix, $C$ is the exact leading constant. Write $\pi(r)$ for the
+cycle-count law of a uniform permutation of $n$ letters and
+$\lambda=H_{n-1}$, or use $r-1$ Poisson of mean $\lambda$.
+Require $0\le g\le2$, $g(1)=0$ and
+\[
+ \sum_{r\ge1}\pi(r)(g(r)-1)\binom{r}{j}=0\qquad(0\le j<D),
+\]
+with the same choice of twists. Necessarily $D\le C\lambda$.
+For every $0<c<C$ and all sufficiently large $\lambda$ there
+is a solution at $D=\lfloor c\lambda\rfloor$ with $g(2)=0$ as well.
+\end{theorem}
+
+The upper bound on depth uses all the indicated binomial moments.
+The size restriction on actual prefixes prevents us from deducing
+that bound for the grid.
+
+\begin{proof}
+\emph{Two upper bounds in the part-count model.}
+Put $F(z)=\sum_{s\ge0}\pi(s+1)(1-g(s+1))z^s/\pi(1)$.
+Then $F(0)=1$ and $|F(z)|\le e^{\lambda|z|}$, since
+$\pi(s+1)/\pi(1)$ is either $\lambda^s/s!$ or the elementary
+symmetric sum of degree $s$ in $1,1/2,\ldots,1/(n-1)$.
+The latter identity follows by expanding
+$z(z+1)\cdots(z+n-1)/n!$.
+The moment conditions say that $F$ vanishes to order at least $D$
+at $1$ and, with twists, also at $-1$, since passing from $r$ to
+$r-1$ preserves the span of the test polynomials.
+
+For $R>1$, apply the disk maximum principle to
+$F((1+u)^2)(R/u)^D$ on $|u|\le R$. The harmonic majorant for
+the log modulus from the boundary is
+$\lambda(1+R^2+2\Re u)$. Evaluation at $-1$ gives
+$D\log R\le\lambda(R^2-1)$. Let $R$ decrease to one.
+
+For the twisted case set
+\[
+ b=\alpha^2,\qquad A=\frac{1-\alpha^4}{\sqrt\alpha},
+ \qquad G(t)=\frac{At}{1-bt^4}.
+\]
+The four roots of $t^4=b$ map to $1,i,-1,-i$.
+Jensen's formula at zero for $F(G(t)^2)$ on the unit disk gives
+\[
+ 2D\log(1/\alpha)\le
+ \lambda\int_0^{2\pi}|G(e^{i\theta})|^2\,\frac{d\theta}{2\pi}
+ =\lambda\frac{A^2}{1-b^2}.
+\]
+The equation defining $\alpha$ gives the claimed bound.
+
+\emph{The polynomial needed for the converse.}
+We will construct a fixed real polynomial $Q$, even in the twisted
+case, with
+\[
+ Q(0)=1,\quad Q'(0)=0,\quad |Q(z)|\le e^{B|z|},\quad
+ \ell=\operatorname{ord}_1Q>cB.
+\]
+Start with area density $2/\pi$ in $|v|\le3$. Its normalized potential
+$\int\log|1-u/v|\,d\nu(v)$ equals $|u|^2$ inside and is at most
+$|u|^2$ everywhere, by averaging on circles. We modify the density
+to leave a neighbourhood of zero empty and create atoms at the
+desired points without raising this potential.
+
+For ordinary relations take disjoint disks of radius $\rho<1$
+centered at $1,-1$ with $2\rho^2>c$. Move the mass of each disk
+to its center. The submean inequality shows that the potential can
+only decrease and stays fixed outside the disks. Remove also a
+centered disk of radius less than $1-\rho$. Its normalized potential
+is nonnegative and vanishes in that disk.
+
+For twisted relations put $\Omega=G(\{|t|<1\})$. The map is
+injective on the closed disk, since equality at distinct arguments
+would give $1\le3b$ by cross multiplication. Also
+$|G|\le A/(1-b)<3$. Replace the density on $\Omega$ by four atoms
+of mass $c_*$ at $1,i,-1,-i$. For any function $p$ analytic near
+$\overline\Omega$, Green's formula gives
+\[
+ \frac2\pi\int_\Omega p(u)\,d\mathrm{area}(u)
+ =\frac1{2\pi i}\int_{|t|=1}2p(G(t))G(1/t)G'(t)\,dt
+ =c_*\sum_{\xi^4=1}p(\xi).
+\]
+Indeed $G(1/t)=At^3/(t^4-b)$ and each residue of
+$2G(1/t)G'(t)$ is $A^2(1+3b^2)/(2(1-b^2)^2)=c_*$.
+
+Let $D_0(u)$ be the old minus the new potential with kernel
+$\log|u-v|$ before normalizing. It vanishes outside $\Omega$
+by the identity above applied to a branch of the logarithm, and
+vanishes on the boundary by continuity. In $\Omega$ it has Laplacian
+$4$ away from the atoms and singularities $-c_*\log|u-\xi|$.
+Thus $D_0(G(t))$ equals $|G(t)|^2$ minus the harmonic extension of
+its boundary values, plus $c_*$ times the sum of the four disk Green
+functions $\log|(1-\bar q t)/(t-q)|$ for $q^4=b$. At $t=0$ this
+gives $-A^2/(1-b^2)+2c_*\log(1/\alpha)=0$.
+
+To see that $D_0\ge0$, use $\partial_u=(\partial_x-i\partial_y)/2$
+for $u=x+iy$. In the interior,
+\[
+ \partial_u D_0(u)=\bar u-G(1/t),\qquad u=G(t).
+\]
+The difference is holomorphic since the residues at the atoms agree.
+It vanishes on the boundary since the gradient of the area potential
+is continuous there and $G(1/t)=\bar u$ there.
+Near zero this gives $D_0(u)=|u|^2+O(|u|^4)$.
+At any other stationary point, writing $r=|t|$, cross multiplication
+gives
+\[
+ t^4=-r^4,\qquad r^2=b(1+r^2+r^4).
+\]
+The second equation has exactly one solution in $(0,1)$ since
+$x/(1+x+x^2)$ increases from zero to $1/3$ there.
+On each of these four rays the angular derivative vanishes by
+symmetry. The unique stationary point along the ray is a maximum,
+since the function is positive near zero and zero at the boundary.
+A negative minimum is therefore impossible. Since $D_0(0)=0$,
+normalization preserves the comparison.
+
+In either construction push the modified measure forward under
+$v\mapsto v^2$ and divide it by two. Pairing $v,-v$ gives a positive
+measure $\mu$ on a compact annulus with
+\[
+ U(z)=\int\log|1-z/w|\,d\mu(w)\le |z|,
+ \qquad \mu(\{1\})>c .
+\]
+The measure is invariant under conjugation and, with twists,
+under negation. In both cases $\int w^{-1}\,d\mu=0$, by flatness
+near zero in the ordinary case and symmetry in the twisted case.
+
+Approximate $\mu$ weakly by finite atomic measures $\mu_N$ on this
+annulus with masses in $N^{-1}\mathbb Z$, preserving these symmetries
+and retaining $\lfloor N\mu(\{1\})\rfloor/N$ at $1$ and its images.
+For instance partition the remaining mass into $o(N)$ cells of
+vanishing diameter, rounding down on symmetry orbits.
+For each $\epsilon>0$ their potentials satisfy
+$U_N(z)\le(1+\epsilon)|z|$ uniformly for large $N$.
+At infinity this follows from logarithmic growth with bounded mass.
+On compact sets away from zero, along any $z_N\to z$, truncation of
+the kernel from below and then removal of the truncation gives
+$\limsup U_N(z_N)\le U(z)$. Near zero the linear coefficient tends
+to zero and the quadratic remainder is uniform.
+The product $\prod_w(1-z/w)^{N\mu_N(\{w\})}$ has derivative
+$d=o(N)$ at zero. Multiply by $1-dz$ to cancel this derivative
+at extra growth cost at most $e^{|d||z|}$. With twists $d=0$.
+Choosing $\epsilon$ small and then fixing $N$ large proves the
+polynomial claim with $B=(1+2\epsilon)N$.
+
+\emph{Applying the polynomial.}
+Let $H\to\infty$, $D/H\to c$, $m=\lceil D/\ell\rceil$ and
+$q_j=[z^j]Q(z)^m$. Then
+\[
+ \sup_{j\ge1}(j+1)j!|q_j|/H^j=o(1).
+\]
+Indeed $Bm/H\le\theta<1$ eventually. For growing $j$, Cauchy's
+estimate at radius $j/(Bm)$ and Stirling's formula give
+$O(j^{3/2}\theta^j)$. For every fixed $j\ge1$ the absence of a
+linear term gives $q_j=O_j(m^{\lfloor j/2\rfloor})$.
+
+On the grid take $K=\lfloor n/(\log n)^3\rfloor$, $H=H_K$,
+$M=h-mK\deg Q$, and use the variables of Proposition~\ref{prop:depth}.
+In place of its polynomial take
+\[
+ P=-Q(T)^m\left(\frac1n+\sum_{i\le M}\frac{z_i}{i(n-i)}\right).
+\]
+All monomials have total part size at most $h$. The required
+derivatives vanish at $\mathbf1$ and, with twists, at $-\mathbf1$.
+The constant and singleton coefficients kill the prime and the
+pairs with $i\le M$. For a multiset with $r\ge2$ small parts the
+absolute change in $a$ is bounded by
+$r!|q_r|/H^r+r!|q_{r-1}|/H^{r-1}=o(1)$ uniformly, by the same
+multinomial cancellation. Hence the cap holds and the remaining
+price is $O((h-M)/n)=O((\log n)^{-2})$.
+
+In the part-count model take $H=\lambda$ and
+$F(z)=Q(z)^m(1+\lambda z)$. The first two coefficients give
+$g(1)=g(2)=0$ and the same estimate gives the cap in the Poisson
+case. For permutations only indices $s=O(\lambda)$ occur in this
+polynomial. Uniformly for $s\le C_0\lambda$ the elementary symmetric
+sum above is at least a fixed positive multiple of $\lambda^s/s!$.
+Indeed the ratio is the probability of distinct outcomes in $s$
+independent draws of $i$ with probability $1/(i\lambda)$.
+Avoiding $i\le J$ costs a bounded factor for fixed $J$ and,
+conditionally, the collision probability is $O(C_0^2/J)$ by the
+union bound. Choose $J$ large. This proves the asserted converse.
+\end{proof}
+
+\subsection{A positive price above depth two}\label{sec:depth-positive}
+We now recover the positive side of the ordinary depth threshold
+on the actual grid. The point is to count selected parts with
+multiplicity one in a union, even when they occur in both copies
+of a divisor sum.
+
+\begin{theorem}\label{thm:positive-price}
+For every fixed $\varepsilon>0$ take ordinary prefix relations
+of depth $D\ge(2+\varepsilon)\log n$ with the original constraint
+$\Sigma B\le h-1$. For prime-free laws with $0\le a\le2$,
+\[
+ \liminf_{n\to\infty} V\ \ge\
+ \frac{16(\log(4/3)-1/4)+\log 3-1}{2\log 2}
+ >\frac12 .
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a real smooth compactly supported function $\chi$ on the line
+with $\chi(0)=1$ and support in $(-\infty,\rho]$ for $\rho<1/4$.
+For a set $A$ of labelled occurrences in $L$ write $s(A)$ for
+the sum of its parts and $|A|$ for their number. Put $f=a-1$ and
+\[
+ F(z)=n\sum_{L\vdash n} w(L) f(L)
+ \sum_{A,B\subseteq L}(-1)^{|A|+|B|}
+ \chi(s(A)/n)\chi(s(B)/n)(1-z)^{|A\cup B|}.
+\]
+For fixed union multiset $U$, summing the remaining coefficients
+over decompositions $A\cup B=U$ depends only on $U$. The choices
+of the union inside $L$ multiply $w(L)$ by
+$\prod_i\binom{k_i(L)}{k_i(U)}$, giving $w(U)w(L\setminus U)$.
+Since $s(U)\le2\rho n\le h-1$ for large $n$, the prefix equations
+give a zero of order at least $D$ at one.
+
+On each fixed disk $|z|\le M$ we claim that
+$|F(z)|\le C_{\chi,M}\exp(H_n|z|)$. Indeed expand both copies
+of $\chi$ by Fourier inversion. At frequencies $u,v$ the four
+choices for a part $j$ give the factor
+\[
+ z+(1-z)(1-e^{iuj/n})(1-e^{ivj/n}).
+\]
+Its modulus is at most $p_j=|z|+4(1+M)\min(1,|u|j/n)$.
+Using $|f|\le1$ and differentiating the exponential series with
+nonnegative coefficients gives
+\[
+ n[X^n]\exp\left(\sum_{j=1}^n p_j X^j/j\right)
+ \le \max_{j\le n}p_j\exp\left(\sum_{j=1}^n p_j/j\right).
+\]
+Here $\sum_{j\le n}\min(1,|u|j/n)/j\le 2+\log(1+|u|)$
+by splitting at $n/|u|$ for $u\ne0$. The remaining factor grows
+at most polynomially in $|u|$, so the Fourier integral proves the
+claim uniformly in the law.
+
+Apply the disk argument above to $F((1+u)^2)$ with
+$M=(1+R)^2$. This gives
+\[
+ |F(0)|\le C_{\chi,M}\exp\bigl(H_n(R^2-1)-D\log R\bigr)=o(1)
+\]
+for fixed $R>1$ sufficiently close to one.
+Thus the test $H_\chi(L)^2$, where
+$H_\chi(L)=\sum_{A\subseteq L}(-1)^{|A|}\chi(s(A)/n)$,
+has asymptotically zero discrepancy in the normalization $nw$.
+
+To evaluate its mass in the reference law, use the formal identity
+\[
+ \exp\left(\sum_{j\ge1}(1-Y^j)(1-Z^j)X^j/j\right)
+ =\frac{(1-XY)(1-XZ)}{(1-X)(1-XYZ)}.
+\]
+Take $[X^n]$ and send $Y^i Z^j$ linearly to
+$\chi(i/n)\chi(j/n)$. By the support condition, all terms at the
+upper endpoint vanish. Hence
+\[
+ n\sum_{L\vdash n} w(L)H_\chi(L)^2
+ =n\sum_{i\ge0}\bigl(\chi(i/n)-\chi((i+1)/n)\bigr)^2
+ \longrightarrow E_\chi=\int_0^1|\chi'(x)|^2\,dx.
+\]
+The prime contributes one, and the pairs contribute in the limit
+\[
+ B_\chi=\int_0^{1/2}\frac{(1-\chi(x))^2}{x(1-x)}\,dx .
+\]
+On the prime $f=-1$, and away from the prime and pairs $f\le1$.
+For pairs with smaller part $j$ the ratio between the square
+weight and the coefficient of $a(n-j,j)$ in $(\log 2)V$ is
+$(1-\chi(j/n))^2/(j/n)$. Consequently
+\[
+ (\log 2)V\sup_{0<x\le1/2}\frac{(1-\chi(x))^2}{x}
+ \ge 2+2B_\chi-E_\chi-o(1).
+\]
+Finally approach $(1-4x)_+$ on $[0,1]$ by such smooth functions.
+One can take $-\chi'$ there to be a smooth probability density
+supported inside $(0,1/4)$ approaching $4\mathbf1_{(0,1/4)}$
+in $L^2$ with supremum tending to four.
+Then $E_\chi\to4$, the supremum tends to four by
+$0\le1-\chi(x)\le\min(1,(4+o(1))x)$, and
+$B_\chi\to16(\log(4/3)-1/4)+\log3$ by dominated convergence.
+This proves the bound. The final comparison follows from
+$\log(4/3)>0.2876$, $\log3>1.098$ and $\log2<0.694$.
+\end{proof}
+
+\begin{corollary}\label{cor:quadratic-depth}
+Under the same hypotheses,
+\[
+ \liminf V\ge\frac{\log3-1/3}{2\log2}>0.55 .
+\]
+\end{corollary}
+\begin{proof}
+In the last inequality before taking limits in the preceding proof,
+use $g(x)=1-\chi(x)=(16/3)x(1-x)$ up to $1/4$ and $g=1$
+thereafter. As before one may approximate $g'$ on $[0,1]$ in
+$L^2$ by smooth densities of bounded supremum supported inside
+$(0,1/4)$. The ratios $g(x)^2/x$ then converge uniformly, since
+they are uniformly $O(x)$ at zero. The limiting supremum is four:
+$x(1-x)^2$ increases up to $1/4$ and $1/x$ decreases thereafter.
+On $(0,1/4)$ we have $g''=-2g/(x(1-x))$, so
+\[
+ E_\chi-2B_\chi
+ =\int_0^{1/4}(g'^2+gg'')\,dx-2\log3
+ =8/3-2\log3 .
+\]
+Substitution gives the result, using $\log3>1.098$ and $\log2<0.694$.
+\end{proof}
+
+\subsection{Exact zero price below depth two}\label{sec:repair}
+The large parts of a partition allow more freedom than the
+part-count model predicts. We can impose both sets of prefix
+relations up to the ordinary threshold.
+
+\begin{theorem}\label{thm:exact-zero-depth}
+Fix $0<c<2$ and $D=\lfloor c\log n\rfloor$. For all sufficiently
+large odd $n$, there is a law $0\le a\le2$ satisfying both ordinary
+and twisted prefix relations for $\Sigma B\le h-1$, $|B|<D$,
+with $a=0$ on every list of length one or two.
+\end{theorem}
+
+\begin{proof}
+\emph{A law with small residuals.}
+Let $N_i$ denote the multiplicity of $i$, and set
+\[
+ K=\lfloor n/(\log n)^5\rfloor,\quad H=H_K,\quad
+ X=\sum_{i\le K}N_i,\qquad \sigma=(-1)^{\sum_i N_i}.
+\]
+Use the ordinary polynomial $Q$ from Theorem~\ref{thm:depth-pot}
+and put $m=\lceil D/\ell\rceil$. Define $f_0(L)=p(X)$ by
+\[
+ p(j)=-\frac{j!}{H^j}[z^j]Q(z)^m(1+Hz).
+\]
+As proved there, $p(0)=p(1)=-1$, $\sup_{j\ge2}|p(j)|=o(1)$,
+and $p(j)=0$ for $j>J=1+m\deg Q=O_c(\log n)$.
+For a Poisson variable $Z$ of mean $H$ and $0\le q<D$,
+$\mathbf E p(q+Z)=0$ by differentiation at one.
+
+For each allowed prefix $B$, write $s=\Sigma B$ and
+$q=\sum_{i\le K}k_i(B)$. We claim that both sums
+\[
+ \sum_{L'\vdash n-s}w(L')\sigma(L')^e
+ p\bigl(q+X(L')\bigr),\qquad e=0,1,
+\]
+are $O(\exp(-\gamma(\log n)^5))$ for an absolute $\gamma>0$.
+Fix the small parts of $L'$ first. Their total is at most $JK$
+on the support of the summand. The remaining size $r$ is at least
+$n/3$ for large $n$. With $S(z)=\sum_{i\le K}z^i/i$, the unsigned
+and signed masses of partitions of $r$ with all parts above $K$ are
+respectively
+\[
+ [z^r]\frac{\exp(-S(z))}{1-z},
+ \qquad [z^r](1-z)\exp(S(z)).
+\]
+On $|z|=\exp(1/K)$ the modulus of $S$ is at most $\mathrm eH$,
+where $\mathrm e=\exp(1)$. Cauchy's estimate bounds the second
+coefficient and the tail of the series for $\exp(-S)$ at one
+past degree $r$ by $O(K\exp(\mathrm eH-r/K))$.
+Thus the first coefficient can be replaced by $\exp(-H)$ and the
+second by zero with that error. The total weight of the small parts
+is at most $\exp(H)$, and the remaining main term for $e=0$ is
+$\mathbf E p(q+Z)$. This proves the claim.
+
+\emph{A correction supported on lists with at least two ones.}
+For a variable $x$ and mean $\nu>0$ put
+\[
+ C_b(x;\nu)=\sqrt{b!/\nu^b}\,[t^b](1+t)^x\exp(-\nu t).
+\]
+These polynomials are orthonormal under the Poisson law of mean
+$\nu$, since the expectation of the product of two generating
+functions is $\exp(\nu tu)$. For the allowed prefixes let
+\[
+ P_B(N)=\prod_{i=1}^n C_{k_i(B)}(N_i;1/i),\qquad
+ \psi_{B,e}(N)=(-1)^{|B|}\sigma^e P_B(N-2\mathbf e_1),\quad e=0,1 .
+\]
+Here $\mathbf e_1$ is the first coordinate vector.
+The span of the $\psi_{B,e}$ is exactly that of
+$\sigma^e\prod_i\binom{N_i}{k_i(B)}$ by triangularity and closure
+under submultisets. Orthogonality of a deviation to the latter
+functions in the law $w$ is precisely the system of prefix equations:
+choosing the prefix factors the weight into $w(B)w(L')$.
+The correlations $r_{B,e}=\mathbf E_w f_0\psi_{B,e}$ are therefore
+$O(\exp(-\gamma'(\log n)^5))$ for some $\gamma'>0$.
+Indeed there are at most $(2n)^{D+1}$ indices, and the displayed
+generating function gives both uniform values and sums of absolute
+binomial-basis coefficients at most $(2n)^{O(D)}$. For the shift by
+two use $(1+t)^{-2}=\sum_{j\ge0}(-1)^j(j+1)t^j$.
+
+Set $W=N_1(N_1-1)$. The Gram matrix
+$\mathcal G=\mathbf E_w W\psi\psi^{\mathsf T}$ is
+\[
+ \mathcal G=\begin{pmatrix} I&-vv^{\mathsf T}\\-vv^{\mathsf T}&I\end{pmatrix},
+ \qquad v_B=\mathbf1_{\Sigma B=h-1}\sqrt{w(B)}.
+\]
+To see this, remove the two marked ones. This leaves the partition
+law at size $n-2$ with unchanged sign. For falling factorials
+$(N_i)_{d_i}$ of total size $s=\sum i d_i\le n-2$, the unsigned
+product moment is $\prod i^{-d_i}$, by marking these parts as well.
+Thus the diagonal blocks agree with the independent Poisson ones,
+since $2(h-1)=n-3$. With the sign inserted there is the extra factor
+$(-1)^{\sum d_i}[z^{n-2-s}](1-z)$. Only $s=n-3$ survives,
+requiring both prefixes to have size $h-1$ and only the leading
+terms of both polynomials. Including the
+basis signs $(-1)^{|B|+|B'|}$ cancels the sign from marking, leaving
+$-\sqrt{w(B)w(B')}$.
+
+Since $\|v\|^2$ is the mass of partitions of $h-1$ of length below
+$D$, the omitted partition with $D$ ones and one part $h-1-D>1$
+gives
+\[
+ 1-\|v\|^2\ge \frac{1}{D!(h-1-D)} .
+\]
+Consequently $\|\mathcal G^{-1}\|\le D!(h-1-D)$.
+Now take $a=1+f_0-W\psi^{\mathsf T}\mathcal G^{-1}r$.
+The correction enforces all the equations exactly and is uniformly
+$o(1)$ by the correlation bound. It vanishes whenever $X\le1$.
+All lists of length one or two have $X\le1$ because $2K<n$.
+On the other lists with $X\ge2$ both the initial deviation and the
+correction are uniformly small. This proves all assertions.
+\end{proof}
+
+Together with Theorem~\ref{thm:positive-price} this determines the
+leading depth threshold on the grid, with or without twists.

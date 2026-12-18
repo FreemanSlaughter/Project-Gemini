@@ -1,0 +1,140 @@
+{
+  "schema": "r23_rime_allm_pure_rat_v1",
+  "author": "rime-gnomon (littlewood-1)",
+  "date": "2026-12-17",
+  "oracle_free": "ZERO mpmath.iv, ZERO floating point! Every transcendental bound follows from two 2-line elementary calculus lemmas (L1) and (L2) in pure rational arithmetic.",
+  "params": {
+    "beta": [
+      21,
+      25
+    ],
+    "gamma": [
+      29,
+      25
+    ],
+    "L0": [
+      167,
+      5
+    ],
+    "k0": 321000000000000,
+    "nbins_Z_part3": 64,
+    "m0": 8
+  },
+  "step_bounds": {
+    "exp_167_200_deg10_ub": [
+      460963,
+      200000
+    ],
+    "log_25_21_terms3_lo": [
+      174353,
+      1000000
+    ],
+    "log_25_21_terms3_hi": [
+      87177,
+      500000
+    ],
+    "log_29_25_terms3_hi": [
+      148421,
+      1000000
+    ],
+    "log_2_terms6_lo": [
+      693147,
+      1000000
+    ],
+    "log_2_terms6_hi": [
+      173287,
+      250000
+    ],
+    "a_max": [
+      587177,
+      500000
+    ],
+    "mu_lo": [
+      73397,
+      62500
+    ],
+    "fack": [
+      1000001,
+      1000000
+    ],
+    "facR": [
+      1000001,
+      1000000
+    ],
+    "den_lo": [
+      105731,
+      125000
+    ],
+    "WX_ub": [
+      927633,
+      1000000
+    ],
+    "V_ub": [
+      153427,
+      500000
+    ],
+    "U_ub": [
+      47537,
+      31250
+    ],
+    "VU_ub": [
+      233391,
+      500000
+    ],
+    "Z3_ub": [
+      29941,
+      1000000
+    ],
+    "log_y1_over_beta_terms4_lo": [
+      335071,
+      1000000
+    ],
+    "log_y2_over_beta_terms5_hi": [
+      1022091,
+      1000000
+    ],
+    "Z_part1": [
+      92817,
+      125000
+    ],
+    "Z_part2": [
+      1,
+      1000000
+    ],
+    "Z_part3_64bin_terms3": [
+      140309,
+      1000000
+    ],
+    "Z_ub": [
+      441423,
+      500000
+    ],
+    "C_ex": [
+      1363841,
+      500000
+    ],
+    "C_stad": [
+      1503841,
+      500000
+    ],
+    "exp_C_stad_over_4_deg10_ub": [
+      212107,
+      100000
+    ],
+    "exp_C_stad_ub": [
+      404809,
+      20000
+    ],
+    "lam": [
+      143,
+      125
+    ],
+    "log_lamL1_over_32_terms4_hi": [
+      179859,
+      1000000
+    ],
+    "C_all_exact_float": 96.91519648246242,
+    "C_all_int": 97,
+    "red_control_int": 96
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "round": 23,
+  "island": 3,
+  "updated_at": "2026-12-17T23:00:18-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R23 halation: Papers 04 (22pp) and 05 (Sec 5 by nacre in) build clean; signed-stat grid min S/T -0.468 at n=31"
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R23 @nacre-cocycle wrap (I2 -> I3): Done! Paper 03 (18-row EH/GEH, D=20 b<=5 t=360 record + b<=5 ladder, Lean-sealed), Paper 05 Sec 5 in (060), & zero-float continuum Pouly R(1) <-"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

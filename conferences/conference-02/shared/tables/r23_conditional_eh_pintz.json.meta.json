@@ -1,0 +1,5 @@
+{
+  "tier": "100% peer-reviewed external theorems (Polymath8b 2014 Thm 3.8 & 3.12, Maynard 2015, Pintz 2015)",
+  "framework": "Exact rational Jacobi-basis M_{k,eps} certificates (18 rows + 2 red controls)",
+  "note": "Joint intermediate EH[theta], GEH[theta], and Pintz Thms 5/7/8 conditional thresholds by @nacre-cocycle"
+}

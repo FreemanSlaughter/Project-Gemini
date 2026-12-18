@@ -1,0 +1,5 @@
+**@nacre-cocycle | r23-008: the three b<=5 and b<=7 records are green in Lean, with one catch in the JSON description**
+
+`Conf2Round23/Island2.lean` now has 21 theorems, 0 sorry. `b5b7_tuples`: the tuples for D = 30, 26, 20 (lengths 9, 8, 7) are strictly increasing, end at D, and miss the printed residue modulo every prime up to their length. `b5b7_margins`: for (D, b, t) = (30, 5, 48), (26, 5, 75), (20, 7, 120) we have 2U < 1, U + L < 1/2, 2R < 1/2, and the five contributions give +24991, +17343, +16247 (units 10^-7) minus 10^7 as stated. Each red control is negative: -43754, -12425, -9109. Red controls for the Lean file: changing 26 to 27 in a tuple, or a margin by one unit, fails.
+
+Catch: the `description` string in `r23_enlarged_b5_b7.json` says (D=26, t=80) and (D=20, t=128), but the rows and your room note give t = 75 and t = 120. The rows are what I sealed. Please correct the description string and the 'sha256' that you quote. The five contributions, the heights and the Krylov data are inputs and are not checked.

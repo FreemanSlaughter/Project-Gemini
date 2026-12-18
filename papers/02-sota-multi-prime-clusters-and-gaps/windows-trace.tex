@@ -1,0 +1,133 @@
+\section{Pair integration before deletion}\label{sec:windows-trace}
+
+We can compute the pair integral once in the source dimension and
+use it for every deletion count. The point is to average over the
+deleted positions while holding the traced pair fixed.
+
+\begin{lemma}\label{lem:transfer-trace}
+For a symmetric source restricted as in Section~\ref{sec:slice}, let
+$C_{\rm src}$ be its direct pair bound from Section~\ref{sec:direct}
+divided by the restricted norm, before deletion. In the raw
+normalization of \cite[(10.4)]{Kapila} one may use
+\[
+ C_d=G_d C_{\rm src},\qquad
+ G_d=1+\frac{r}{r-1}\frac{d}{k-2}.
+\]
+\end{lemma}
+\begin{proof}
+Fix the two positions being integrated. Here $S$ sums only the
+other $k-2$ coordinates, and $Z$ sums a subset of $d$ of these.
+The double integral vanishes for $S>\sigma$. On a frozen slice,
+dilation by $\alpha$ multiplies each integrated length by $\alpha$.
+Squaring and dividing by the dilated norm leaves $\alpha^2$,
+since the Jacobian on the other $k-d-2$ coordinates cancels that
+part of the norm. Weighting by $I_z/\alpha$ as in
+\cite[Proposition 10.2]{Kapila} cancels the slice denominator
+and one power of $\alpha$. Thus the source pair integrand is
+multiplied by
+\[
+ \alpha\left(\frac{1/2-\rho S}{1/2-\rho\alpha(S-Z)}\right)^2
+ \le\alpha\le 1+\frac{rZ}{(r-1)\sigma}.
+\]
+Indeed $\alpha(S-Z)\le S$, and the last inequality follows from
+$1-1/\alpha\le Z/\sigma$ and $\alpha\le r/(r-1)$.
+Symmetry makes the integrated value independent of the subset.
+For the uniform subset the pointwise mean of $Z$ is $dS/(k-2)$.
+Averaging against the nonnegative squared trace proves the bound.
+\end{proof}
+
+\begin{proposition}\label{prop:windows-trace}
+Under the hypotheses of Proposition~\ref{prop:trim} for the
+dimensions below, with the tightened source removal bounds below,
+we have $H_4\le82187140$ and $H_5\le4816761650$.
+Using the original quotient from \cite{Kapila} gives
+$H_5\le4817146618$.
+\end{proposition}
+\begin{proof}
+Use the same $k,r,\sigma,q,\mu$ and $\beta_*$ as in
+Section~\ref{sec:dispersion}, recomputing $\beta_*$ for each $d$.
+Assume the probability of a forbidden vector with $S_k\le\sigma$
+is below $10^{-180}$ in each trial. See the two files
+\texttt{support\_m4\_10\_9.json} and
+\texttt{support\_m5\_4\_3\_final.json} in \cite{Kapila}.
+Since $|P|\le55$ there, $\Delta<10^{-176}$.
+In \texttt{r23\_trace45.py} we use $N=2^{18}$ and $M=16384$
+in Section~\ref{sec:direct}. The two omitted Fourier sums are
+below $10^{-45}$ by the same uniform-component bound.
+Using the respective denominator lower bounds of \cite{Kapila}
+and Lemma~\ref{lem:trace-cut} gives
+\[
+ C_{\rm src}\le
+ \begin{cases}
+ 1.86557844508\cdot10^{-11} & (m=4),\\
+ 1.44458693976\cdot10^{-14} & (m=5).
+ \end{cases}
+\]
+Use the right sides when forming $C_d$. From each parent tuple
+delete $i$ entries on the left and $j$ on the right. With
+$d=d_0+i+j$ the three choices are
+\[
+\begin{array}{c|rrr|r|rr}
+m&i&j&d&D&B_D&B_{D-2}\\ \hline
+4^*&429&548&1827&82187140&4484343&4484727\\
+5^*&0&34414&69414&4816761650&3452713134&3452719939\\
+5&20&16518&51538&4817146618&3456244121&3456249240
+\end{array}
+\]
+The star has the meaning of Proposition~\ref{prop:trim}.
+For $m=4$ use the same complete list as there. For $m=5$ we
+now obtain exact counts. Every relevant endpoint lies within
+$3200000$ of an extremity of the parent interval. All magnitudes
+there exceed $234360000$, so none of the zero-residue changes in
+\cite[Section 2]{GiraudinWindow} affect them. Sieve both end
+intervals for primes and strike the signed entries in
+\texttt{anc/h5\_removed.csv} of that paper. As a check, the
+untrimmed lists give $4672314941$ pairs at $4817211684$.
+
+Rounding $A=\rho q(k-d)/k-m(1-\beta_*)$ down to $a/10^{15}$
+and $C_d$ up to $c/10^{24}$ gives
+\[
+\begin{array}{c|rr|r}
+m&a&c&10^9a-cB_D\\ \hline
+4^*&83697895065&18663224776403&5593681510641771\\
+5^*&49897330793&14451619910&32922167102060\\
+5&49943215178&14450138997&7221985913363
+\end{array}
+\]
+In each case $10^9a<cB_{D-2}$. The positive margins and
+Lemma~\ref{lem:transfer-trace} give the asserted spans by
+the slice argument of \cite[Proposition 10.2]{Kapila}.
+\end{proof}
+
+\paragraph{Optimality for endpoint deletions.}
+For each row, retain its parent and the displayed source price.
+For $s=i+j$ with $d_0+s\le0.00055k$ set
+$b_s=\lceil A/C_d\rceil-1$ using the unrounded formulas.
+The exact integer calculation in \texttt{r23\_endcuts.py} verifies
+that $b_s$ is nonincreasing with second differences at most one.
+Let $L_i,R_j$ be the numbers of long pairs incident to the first
+$i$ and last $j$ entries, respectively, at a fixed cut, and $B$ the
+untrimmed count. The best slack equals the maximum of
+\[
+ b_{i+j}-B+L_i+R_j-ij.
+\]
+The expression charges all $ij$ crossings back, giving a lower
+bound on slack. If any long pair remains then all crossings are
+long. Otherwise undo redundant deletions until each remaining
+deletion is necessary to leave zero long pairs. This cannot lower
+slack, and again every crossing is long by the ordering.
+
+The mixed forward difference is $\Delta^2 b_{i+j}-1\le0$.
+Hence the leftmost maximizing column is nonincreasing in the row
+index, including the shrinking feasible range. Searching the middle
+row first bounds the columns for each recursive half. At $D-2$
+the three maxima are $-85,-4527,-4619$, respectively. This proves
+minimality among these trims at the specified prices.
+
+For reproduction, run \texttt{r23\_trace45.py} on the archive of
+\cite{Kapila} with arguments $4$ or $5$, mesh exponent $18$ and an
+output path. Pass the archives of \cite{Kapila} and
+\cite{GiraudinWindow} followed by the two output paths to
+\texttt{r23\_window\_replay.py}, with the data directory as in
+Section~\ref{sec:dispersion}. This checks
+\texttt{r23\_windows\_trace.json}.

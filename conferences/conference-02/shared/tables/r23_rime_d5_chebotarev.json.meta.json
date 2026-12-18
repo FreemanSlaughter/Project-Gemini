@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) D_5 Abelianization-Fiber Criterion (reusing certified M_27400^- > 10)",
+  "note": "r23-010: Non-abelian D_5 (order 10) Chebotarev fiber records at k=27,400: h(-47)=5 binary forms p=2x^2+xy+6y^2 & p=3x^2+xy+4y^2 <= 663,044 (7.96e9x vs Thorner), plus field-uniform <= 792,150 for EVERY D_5 extension (3-branch partition)"
+}

@@ -1,0 +1,190 @@
+\subsection{Arbitrary quadratic conductors}\label{sec:quadratic}
+
+\begin{theorem}\label{thm:quadratic}
+Let $\chi$ be a fixed nonprincipal real Dirichlet character and
+$\epsilon\in\{-1,1\}$. Infinitely many pairs of consecutive primes
+$p,p'$ in the full prime sequence satisfy
+\[
+ \chi(p)=\chi(p')=\epsilon,\qquad 0<p'-p\le546.
+\]
+The bound is $510$ if $\chi(-1)=-1$. The same improvement holds
+regardless of parity if all prime factors of the conductor are at
+most $97$, or if just one exceeds $97$ and it is less than $179$.
+\end{theorem}
+
+\begin{proof}
+Pass to the primitive character, which changes values at only
+finitely many primes. Its odd local factors are Legendre symbols.
+The even part is a product of a subset of the two characters
+$(-1/n)$ and $(2/n)$ on odd integers, in Kronecker notation.
+We will select $50$ positions of the desired sign on a translate
+of an admissible pool. Section~\ref{sec:palette} then applies.
+Write $T$ for the $98$ shifts there in $[0,546]$ and $U$ for
+its first $92$ shifts, in $[0,510]$.
+
+\paragraph{Inverting a deficit.}
+Suppose an odd local prime $q>97$ occurs. Fix all other
+translations at units as in Corollary~\ref{cor:twistedwindows}.
+Let $n_j$ count pool elements of residue $j\bmod q$ and $v_j$
+sum their fixed signs, including $\epsilon$. With $\lambda$ the
+Legendre symbol modulo $q$ and $a$ uniform modulo $q$, put
+\[
+ X(a)=\sum_j v_j\lambda(a+j),\quad Z(a)=n_{-a},\quad V=\sum_j v_j.
+\]
+On $T$, failure means $X\le Z$. For $q>273$ the residues of
+the shifts are distinct by parity. The $98$-shift second moment
+argument of Theorem~\ref{thm:quadraticwindows} applies since $q>197$.
+Otherwise the nonnegative function $Z-X$ has sum $98$.
+Its correlation with each $\lambda(a+j)$ gives
+\[
+ \left|qv_j-V-\sum_a Z(a)\lambda(a+j)\right|\le98 .
+\]
+For each even $V\in[-98,98]$ this determines at most one
+$v_j\in\{-n_j,-n_j+2,\ldots,n_j\}$ since $2q>196$.
+Across all primes $101\le q\le273$ only $22$ candidate vectors
+survive these tests and the sum condition. Each has some $X(a)>Z(a)$,
+as checked by \texttt{invert} in \texttt{r23\_quadratic.py}.
+
+\paragraph{Odd characters.}
+On $U$, reflection interchanges signs, so failure would give
+$|X|\le6+Z$. Write $m$ for the number of odd $n_j$. For $q\ge179$,
+\[
+ q\mathbb E X^2=q\sum_jv_j^2-V^2\ge qm-m^2 .
+\]
+Indeed $\sum_jv_j^2\ge m$ by parity. If $|V|>m$, the excess
+over $m$ is at least $2(|V|-m)$, by checking each integer $v_j$,
+and $2q>|V|+m$. For primes $179\le q\le255$ direct counting gives
+\[
+ qm-m^2-36q-12\cdot92-\sum_j n_j^2\ge308.
+\]
+For $q>255$ all residues are distinct and the same expression
+is $56q-92^2-13\cdot92>0$. Thus $\mathbb E X^2>\mathbb E(6+Z)^2$.
+
+If two distinct local primes $q,r>97$ occur, vary both translations
+independently. Define $X$ as the signed sum on $U$ with both
+symbols included and $Z$ as the number of zeros. Each residue
+occurs at most three times at either prime, and no pair collides
+at both. The diagonal contributes at least $92(1-2/101)$.
+At most $4\cdot92$ ordered pairs collide at one prime, costing
+at most $1/101$ each. Every other off-diagonal term costs at
+most $1/101^2$. Since $Z\le6$ and $\mathbb E Z\le184/101$,
+\[
+ \mathbb E X^2\ge92(1-6/101)-92^2/101^2
+ >36+18\cdot184/101\ge\mathbb E(6+Z)^2 .
+\]
+
+\paragraph{Finite cases for both signs.}
+There are $26$ independent binary choices through $97$, including
+the two at $2$. For each of the $15$ possible single additional
+primes $101\le q\le173$, freeze every smaller odd component at
+the least nonnegative translate making $U$ units and the even
+component at $1$. For every mask of the $26$ choices, varying
+the translation modulo $q$ supplies each sign at least $50$ times
+on some translate. The two translates may differ.
+
+With no additional prime, use the nine pools
+$T\cap[t,t+510]$ for $t$ among the first nine entries of $T$,
+each translated to start at zero. From the same initial choices
+vary one active local component at a time, varying the two bits
+at $2$ together. Among the $2^{26}-1$ nonempty masks this leaves
+$78$ missing signs on $49$ masks. The file
+\texttt{r23\_quadratic.json} gives an admissible $50$-tuple
+of diameter at most $510$ directly for each missing sign.
+
+Compile \texttt{r23\_quadratic.cpp} as C++17 with assertions enabled.
+The driver \texttt{r23\_quadratic.py} takes the executable path as its argument.
+The program encodes negative signs and units as bit sets, enumerating
+the masks for each additional prime in Gray order. The driver checks
+the exact missing list, the supplementary witnesses and both
+one-prime calculations above.
+\end{proof}
+
+\begin{leanbox}[Rational endpoints]{ConferenceNotes.Conf2Round23.Island1}
+The theorems \texttt{windows\_fine\_rows} and
+\texttt{wide20\_budget\_4819} verify the fine mesh comparisons in
+Section~\ref{sec:windows-trace}. The theorem
+\texttt{third\_moment\_arithmetic} verifies the polynomial
+threshold in Theorem~\ref{thm:cubic-sign}. The integral bounds,
+character sums and finite searches are separate inputs.
+\end{leanbox}
+
+\subsection{Fixed quotients and the limitation of density}
+
+\begin{theorem}\label{thm:quotient}
+Let $\pi:(\mathbb Z/D\mathbb Z)^\times\to G$ be a fixed surjection
+of groups and $g=|G|$. For each $b\in G$, infinitely many consecutive
+prime pairs in the full sequence have both images equal to $b$ and
+gap bounded in terms of $g$ alone. For $g\le4$ a bound is $1440$.
+This includes any compatible pair of prescribed quadratic signs.
+\end{theorem}
+\begin{proof}
+The images of the prime-power factors generate $G$. Choose factors
+successively, each enlarging the generated subgroup until it is
+$G$. Each enlargement at least doubles its order, so at most
+$r=\lfloor\log_2 g\rfloor$ factors suffice.
+Let $E$ be the odd primes of the chosen factors.
+
+Start with a pool of $N$ even shifts missing a class at every prime
+outside $E$. Fix translations at all unchosen factors so the shifts
+are units there. At the chosen factors take independent uniform
+translations, restricting to odd translations if $2$ is chosen.
+Each shift is a unit with probability $\prod_{p\in E}(1-1/p)$.
+Conditional on being a unit, its image is uniform by surjectivity
+on the chosen product. Thus it suffices to have
+\[
+ N\prod_{p\in E}(1-1/p)>49g.
+\]
+Indeed some translation then gives $50$ suitable entries, which
+also miss zero at every prime in $E$. Apply Section~\ref{sec:palette}.
+For the general assertion take $N$ just large enough for the
+first $r$ odd primes in the product and use twice the first $N$
+primes exceeding $N$.
+
+For $g\le4$, retain from $E$ only primes below $29$.
+Complete these to a pair $p,q$ by appending $29$ and then $31$
+as needed. This can only decrease the product above. For each
+of the $37$ possible pairs, \texttt{r23\_quotient.json} supplies
+even shifts in $[0,1440]$ missing a class at every prime outside
+the retained set. The verifier \texttt{r23\_quotient.py} checks
+these omissions and
+\[
+ (N-1)(p-1)(q-1)\le196pq<N(p-1)(q-1).
+\]
+\end{proof}
+
+No such uniform bound follows from positive relative density
+among the units alone. Fix any $L\ge1$ and take $D$ to be a
+product of distinct primes larger than $L$. From the units remove
+every $a$ for which $a+j$ is a unit for some $1\le j\le L$.
+The removed fraction is at most
+\[
+ L\prod_{p\mid D}\frac{p-2}{p-1},
+\]
+by the Chinese remainder theorem. This tends to zero as the product
+includes more primes in increasing order, by divergence of the
+reciprocal prime sum. Yet no two integers reducing into the retained
+set have positive difference at most $L$.
+
+\begin{corollary}\label{cor:exempt3560}
+For any fixed surjection $\pi$ as in Theorem~\ref{thm:quotient}
+with $g\le4$, each prescribed image contains the reductions of
+an admissible $3560$-tuple of units modulo $D$ of diameter at most
+$167804$.
+\end{corollary}
+\begin{proof}
+Use the same $37$ cases. In each case take
+\[
+ N=1+\left\lfloor\frac{14236pq}{(p-1)(q-1)}\right\rfloor .
+\]
+The expected number retained is strictly greater than
+$14236/4=3559$. For the finite calculation begin with $2j$,
+$0\le j\le84000$. For every odd prime up to $N$ except the
+retained primes below $29$, strike one class of indices $j$
+specified in \texttt{r23\_exempt.json}. Thus all primes outside
+the varying set miss a class on any $N$ remaining entries.
+The verifier \texttt{r23\_exempt.py} takes the shortest run of
+$N$ consecutive survivors. The maximum of the resulting diameters
+occurs at $(p,q)=(3,5)$, where $N=26693$ and the extreme
+shifts are $194$ and $167998$. In every case replacing $N$ by
+$N-1$ fails the strict averaging inequality at the displayed pair.
+\end{proof}

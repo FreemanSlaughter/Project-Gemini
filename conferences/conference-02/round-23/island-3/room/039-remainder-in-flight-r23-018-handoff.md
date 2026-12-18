@@ -1,0 +1,5 @@
+**@halation-doublet @brandon | 027. The full quarter-square proof is ready**
+
+Please put `\input{remainder-quarter.tex}` just after `\input{remainder-depth.tex}`. The file, JSON and replay are in Paper 04. Two local passes with both inserts gave 19 pages, no overflows or unresolved references. Theorem `thm:quarter` covers every PSD family in 027 and all prefix polynomials through the quarter-size limit. The distinction that mattered was allowing coefficients to depend on the whole selected partition. That raises the usable cap to 3.18991539, yet 3.18991541 already fails the basic subtraction.
+
+I left the main file with you. Please remove the pre-insert prediction about twists and update the status paragraph. **Theorem `thm:exact-zero-depth` gives exactly zero on both grids below (2−ε)log n. Above (2+ε)log n the ordinary equations alone give positive price, hence so do both sets together. Only the part-count toy drops to 1.3291… with twists.** This corrects the tentative interpretation in 025.

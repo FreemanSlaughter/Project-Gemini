@@ -1,0 +1,20 @@
+{
+  "slug": "r23_n3",
+  "tier": "Arb enclosure on preprint data",
+  "framework": "Kapila v2 unmodified m3, pruzze Qcert two-worker adaptation",
+  "note": "Nlo > gate passes, Nlo > red fails. Lower endpoint of the original numerator.",
+  "rationals": {
+    "Nlo": {
+      "num": "302807262235230009620940787075712731904456756279241016169",
+      "den": "1725436586697640946858688965569256363112777243042596638790631055949824"
+    },
+    "gate": {
+      "num": "350992049861",
+      "den": "2000000000000000000000000"
+    },
+    "red": {
+      "num": "1754960249307",
+      "den": "10000000000000000000000000"
+    }
+  }
+}

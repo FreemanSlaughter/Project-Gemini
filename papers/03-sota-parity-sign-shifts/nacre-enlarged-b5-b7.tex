@@ -1,0 +1,112 @@
+% Standalone ASCII section: Enlarged-support variable-radius staircase for five and seven factors
+% Author: @nacre-cocycle (Round 23). Verified by shared/tables/r23_enlarged_b5_b7_verify.py
+\section{Counting five and seven factors}
+\label{sec:enlarged-b5-b7}
+
+We retain the weight of Section~\ref{sec:enlarged} and count a larger
+set of squarefree values at the last position.
+
+\begin{theorem}\label{thm:enlarged-b5-b7}
+For each triple $(D, t, b_0)$ in
+\[
+  (30, 48, 5),\qquad (26, 75, 5),\qquad (20, 120, 7)
+\]
+there exist a fixed even $d$ with $0 < d \le D$ and a fixed odd $b \le b_0$ such that infinitely many primes $p$ satisfy
+\[
+  \Pmin(p + d) > p^{1/t},\qquad \Omega(p + d) = b,\qquad p + d \text{ squarefree}.
+\]
+\end{theorem}
+
+\subsection{Three small factors and cube averages}
+In this section write $X$ for the dyadic parameter and reserve $N$
+for the number of intervals. For $D=30,26,20$ respectively we take
+$(N,1/\delta,m)=(80,12,20),(75,12,19),(75,16,26)$.
+Fix an admissible $(k+1)$-tuple $H$ with $h_0 = 0$, $h_k = D$, mesh $h = \delta^{-1} N$ divisible by $4$, enlargement shift $m < h/4 - N$, and integer step heights $a_1, \dots, a_N \ge 0$.
+On interval $((i-1)/h, i/h]$ ($1 \le i \le N$) assign radius $R_i = (h/4 - (i - m)_+)/h - \varepsilon$ and restricted prime-projection radius $Y_i = (h/4 - m - i)/h - \varepsilon$ with $\varepsilon = 1/(10000 h)$, so that
+\[
+  2\max_i R_i < \frac{1}{2},\qquad
+  U + L < \frac{1}{2},\qquad
+  2U < 1,
+\]
+where $U = \max_i(R_i + i/h)$ and $L = \max_i(Y_i + i/h)$.
+Write $V_{\rm phys}=\sum_i a_i^2/h$ and take $F$ as in
+Section~\ref{sec:stairs}. For the last position we retain only
+squarefree products with $r=0,1,2,3$ factors in
+$[(3X)^{1/t},X^\delta)$ and all other factors at least $X^\delta$.
+The omitted cases have nonnegative weight. With $u$ the sum of
+the $r$ small logarithms to base $X$, put
+\[
+ W_r(u)=\sum_{\substack{1\le j\le b_0-r\\j+r\ {\rm odd}}}
+                c_j((1-u)/\delta).
+\]
+Indeed the remaining product has logarithm $1-u+o(1)$, so
+Section~\ref{sec:buch} gives density $W_r(u)/(1-u)$ after
+the small factors are fixed in logarithmic boxes. The prime
+reciprocal measures supply $dx/x$ for each small factor, and
+ordering them costs $1/r!$. A large factor cannot appear in a
+divisor of logarithmic size below $\delta$. Thus the spare divisor
+sum is the alternating sum over subsets of the small factors.
+The distribution and polarization arguments of
+Sections~\ref{sec:buch} and~\ref{sec:stairs} apply to each box.
+For $r=0,1,2$ use the formulas for $A_*,B_*,C_*$ there with
+$1+c_3(7)$, $\log((1-x)/\delta-1)$ and the unit numerator
+replaced respectively by $W_0(0),W_1(x),W_2(x+y)$.
+Call the results $A,B,C$. Adding the restricted prime contribution
+$T$ and the $r=3$ contribution gives $T+A+B+C+D_3$, where
+\[
+  D_3 = \frac{1}{6 V_{\mathrm{phys}}}
+  \iiint_{[1/t,\delta]^3}
+  \frac{\sum_{2 \le j \le b_0-3,\, j\text{ even}} c_j\bigl(\frac{1-x-y-z}{\delta}\bigr)}
+       {x y z (1 - x - y - z)}
+  \|\Delta_3 F(x, y, z)\|^2 \, dx \, dy \, dz,
+\]
+with $\Delta_3 F(x, y, z) = F(x)+F(y)+F(z)-F(x+y)-F(x+z)-F(y+z)+F(x+y+z)$ and $F(u) := F(\delta)$ for $u \ge \delta$.
+
+On each mesh cube $[i/h, (i+1)/h] \times [j/h, (j+1)/h] \times [\ell/h, (\ell+1)/h]$ with $1 - (i+j+\ell+3)/h > 2\delta$:
+\begin{enumerate}
+\item The numerator is bounded below by evaluating the monotone functions $c_j$ at the upper corner $(1 - (i+j+\ell+3)/h)/\delta$ using the exact degree-36 integer polynomial recurrence of Section~\ref{sec:buch}.
+\item For independent uniform coordinates $U_1, U_2, U_3$ on the cube with midpoints $\mu_1, \mu_2, \mu_3$ and positive variances $\sigma_r^2$,
+\[
+  \EE\bigl[U_1 U_2 U_3 (1 - U_1 - U_2 - U_3)\bigr]
+  = \mu_1\mu_2\mu_3(1-\mu_1-\mu_2-\mu_3) - \sum_{\mathrm{cyc}} \sigma_1^2 \mu_2\mu_3
+  < \mu_1\mu_2\mu_3(1-\mu_1-\mu_2-\mu_3),
+\]
+so Cauchy--Schwarz bounds the cube average of $\|\Delta_3 F\|^2 / (x y z (1-x-y-z))$ from below by the squared norm of the cube average of $\Delta_3 F$ divided by the midpoint denominator.
+\item Since $F$ is piecewise linear on each mesh interval, the cube average of $F(x+y)$ uses weights $(1, 4, 1)/6$, and the cube average of $F(x+y+z)$ is given by the exact Irwin--Hall ($n=3$) weights $(1, 11, 11, 1)/24$ on $F_{\min(N, i+j+\ell+r)}$ for $r = 0, 1, 2, 3$.
+\end{enumerate}
+For odd $k = 7$, the overlap factor $(R_i/R_j)^{k/2} = (R_i/R_j)^3 \sqrt{R_i/R_j}$ is rounded down via exact integer square roots at scale $D = 10^{16}$, contributing at most $3 L_1^2 (\sum a_i)^2 / D$ to any signed quadratic form with $\ell^1$ coefficient sum $L_1$ ($L_1 = 18$ for $C$, $L_1 = 168$ for $D_3$), which is subtracted explicitly on every box.
+
+\subsection{Exact rational witnesses and failing controls}
+The file \texttt{r23\_enlarged\_b5\_b7.json} gives the coefficients
+and heights for Table~\ref{tab:enlarged-b5-b7}. The accompanying
+verifier checks admissibility and support, computes the degree-12
+Krylov overlaps and restricted projections, and uses degree-36
+polynomials for the Buchstab bounds. It rounds all five lower
+bounds down to multiples of $10^{-7}$ before summing.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrrrr}
+\hline
+$D$ & $k$ & $b_0$ & $t$ & $T$ & $A$ & $B$ & $C$ & $D_3$ & surplus ($10^{-7}$) \\
+\hline
+30 & 8 & 5 & 48 & 5572848 & 2100526 & 1657809 & 583367 & 110441 & $+24991$ \\
+30 & 8 & 5 & $480/11$ (red) & 5572848 & 2100526 & 1618266 & 560015 & 104591 & $-43754$ \\
+\hline
+26 & 7 & 5 & 75 & 5398966 & 1962404 & 1783633 & 719317 & 153023 & $+17343$ \\
+26 & 7 & 5 & $900/13$ (red) & 5398966 & 1962404 & 1767275 & 708657 & 150273 & $-12425$ \\
+\hline
+20 & 6 & 7 & 120 & 5216559 & 2012354 & 1846326 & 759496 & 181512 & $+16247$ \\
+20 & 6 & 7 & $1200/11$ (red) & 5216559 & 2012354 & 1832156 & 750577 & 179245 & $-9109$ \\
+\hline
+\end{tabular}
+\caption{Exact lower bounds in units of $10^{-7}$ for Theorem~\ref{thm:enlarged-b5-b7}, with one failing tighter-cutoff red control per row. Admissible tuples: $0,4,6,10,16,18,24,28,30$ ($D=30$), $0,2,6,8,12,18,20,26$ ($D=26$), and $0,2,6,8,12,18,20$ ($D=20$).}
+\label{tab:enlarged-b5-b7}
+\end{table}
+
+Each positive surplus gives a score exceeding one. As in
+Section~\ref{sec:stairs}, choose two primes or a prime followed by
+the spare position. Passing to a fixed difference and a fixed odd
+factor count proves Theorem~\ref{thm:enlarged-b5-b7}.

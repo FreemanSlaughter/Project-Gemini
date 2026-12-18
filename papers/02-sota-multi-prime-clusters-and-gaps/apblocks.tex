@@ -1,0 +1,336 @@
+\subsection{Longer blocks and different moduli}\label{sec:apblocks}
+
+\begin{proposition}\label{prop:apblocks}
+For each $s\mid D$ in the first column we have
+$L_D(k)\le e_D C_k(s)$, where the entries give $C_k(s)$.
+\[
+\begin{array}{r|rr|rr}
+s & k=3520 & 210000 & 2520 & 121000\\ \hline
+1&16122&1369236&11155&754809\\
+3&11185&934357&7658&525604\\
+5&13347&1145157&9193&618181\\
+7&14288&1219702&9851&673915\\
+15&9133&820485&6384&438459\\
+21&9852&841530&6751&467738\\
+35&11658&1004241&8151&563912\\
+105&8099&676149&5596&376613\\
+1155&7484&633578&5138&350448\\
+15015&7044&595682&4798&330301
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+For each entry \texttt{r23\_apblocks.json} gives an interval and one
+excluded residue for each odd prime $p\le k$ not dividing $s$, in
+increasing prime order. The verifier \texttt{r23\_apblocks.py}
+strikes the corresponding progressions. Precisely $k$ points remain,
+including both endpoints. Multiply by $e_D$ to impose the parity
+condition when needed. Extra prime divisors of $D$ can only remove
+constraints.
+\end{proof}
+
+\begin{corollary}\label{cor:apblocks}
+For any fixed $D$ and $(a,D)=1$, there are infinitely many blocks
+of three consecutive primes all congruent to $a$ modulo $D$ of span
+at most $De_D C_{3520}(s)$, and infinitely many blocks of four
+of span at most $De_D C_{210000}(s)$, for any listed divisor $s$ of $D$.
+In particular if $30\mid D$ the bounds are $9133D$ and $820485D$.
+\end{corollary}
+\begin{proof}
+In Lemma~\ref{lem:relativeBV} use $\vartheta=4999/10000$.
+The two enlarged-simplex lower endpoints in
+Table~\ref{tab:bv-enlarged} satisfy
+$8.0038766552\vartheta>4$ and $12.0174571216\vartheta>6$.
+\end{proof}
+
+The last two columns apply to the respective three- and four-prime
+problems for squarefree $D$ whenever the sieve at that dimension
+gives the positive sum of \cite[Lemma~18]{Polymath8b} for every
+allowed class modulo $W$. Indeed, the blocking construction in
+Lemma~\ref{lem:relativeBV} then has $W'=W$. This formulation
+requires no distribution estimate for moduli with repeated factors.
+
+\section{Covering progressions in a signed prime set}\label{sec:wheel}
+
+For the largest dimension we can replace a search for empty residue
+classes at individual primes by a single covering of a short interval.
+
+\begin{lemma}\label{lem:wheel}
+Let $M$ be a product of distinct odd primes. Suppose one residue
+$r_p$ for each $p\mid M$ covers $0,\ldots,b-1$, meaning that every
+such integer belongs to some $r_p\bmod p$. If $U>A>M$ are integers
+and $(b+1)(A+1)>U+M$, then
+\[
+ \{\pm \ell : A<\ell\le U,\ \ell\ \text{prime}\}
+\]
+is admissible.
+\end{lemma}
+\begin{proof}
+The zero class is empty at every prime up to $A$. Fix a prime
+$q>A$. By the Chinese remainder theorem choose an odd $v$ in
+\[
+ [-U+2q-2M,-U+2q)
+\]
+satisfying $v\equiv-2qr_p\pmod p$ for every $p\mid M$.
+Every odd integer congruent to $v$ modulo $q$ has the form $v+2qj$.
+We have $v-2q<-U$ and
+$v+2qb\ge -U+2q(b+1)-2M>U$.
+Thus every such integer in $[-U,U]$ has $0\le j<b$. Some
+$p\mid M$ then divides $v+2qj$, so its absolute value cannot
+be a prime larger than $A$. This proves the required omission.
+\end{proof}
+
+\begin{proposition}\label{prop:wheel}
+The following are upper bounds for ordinary admissible diameters.
+\[
+\begin{array}{r|r}
+k & H(k)\\ \hline
+2520&22310\\
+121000&1509618\\
+5660000&93366706\\
+268000000&5675557918\\
+13600000000&356148337834
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+The first two rows use $D=1$ in Proposition~\ref{prop:apblocks}.
+For the third row repeat the index construction of
+Proposition~\ref{prop:windows} with $u=23800000$ and initial cutoff
+$230000$. The $5927496$ initial points reduce to $5768633$ after
+$42002$ nonempty deletions of residue classes. Restriction to
+$[-47570108,45796598]$ gives the required set.
+For the fourth row repeat the signed construction there with prime
+interval $(38000000,2860000001]$. Of $271417282$ initial points
+we discard $1375734$ in pairs and trim $2041548$ outside
+$[-2837778959,2837778959]$.
+
+For the last row take $b=22$ and the following cover.
+\[
+\begin{array}{c|rrrrrrrrr}
+p&3&5&7&11&13&17&19&23&29\\ \hline
+r_p&0&3&0&5&4&2&1&10&11
+\end{array}
+\]
+Here $M=3234846615$, $U=178074168917$ and $A=7883000675$.
+The inequalities in Lemma~\ref{lem:wheel} hold, and
+\[
+ 2(\pi(U)-\pi(A))=2(7162650057-362650057)=13600000000 .
+\]
+Replacing $U$ by $U-1$ with $A$ fixed loses two entries.
+
+Run \texttt{r23\_wheel\_large.cpp} compiled with C++17 and arguments
+$4$, $5$ and $6$ separately. To reproduce each $\pi(n)$, keep
+the values $F(v)=v-1$ for positive $v\le\lfloor\sqrt n\rfloor$
+and for $v=\lfloor n/j\rfloor$ with $1\le j\le\lfloor\sqrt n\rfloor$.
+For successive primes $p\le\sqrt n$ and decreasing $v\ge p^2$ use
+\[
+ F(v)\ \gets\ F(v)-F(\lfloor v/p\rfloor)+F(p-1).
+\]
+Before this update $F(v)$ counts primes below $p$ up to $v$ together
+with integers from $2$ to $v$ having no prime factor below $p$.
+Thus $F(p)>F(p-1)$ detects the next prime, and the subtraction
+removes exactly the composites of least prime factor $p$.
+The stored arguments are closed under the required divisions,
+so the final $F(n)$ equals $\pi(n)$.
+\end{proof}
+
+In the five rows, respectively, a proof of $\mathrm{DHL}[k,m+1]$
+for $m=2,\ldots,6$ gives the corresponding bound on $H_m$.
+
+\subsection{Choosing a cover for each modulus}
+
+We can lower the cutoff $A$ further by allowing the cover to depend
+on $q$. When the search fails, we pay for that modulus by deleting
+just the two entries $\pm q$.
+
+\begin{proposition}\label{prop:manycovers}
+We have $H(13600000000)\le 353121703574$.
+\end{proposition}
+\begin{proof}
+Set $V=177500000001$, $U=176560851787$ and
+\[
+ A=\lfloor V/28\rfloor=6339285714,\qquad
+ B=\lfloor (V+3234846615)/23\rfloor=7858036809.
+\]
+Start with both signs of the primes in $(A,U]$. Primes up to $A$
+miss zero. For primes above $B$ use the 22 positions of
+Proposition~\ref{prop:wheel} on $[-V,V]$. Its proof gives a class
+whose odd elements in that interval all have a prime divisor at
+most 29, which still excludes every entry here.
+
+For each prime $A<q\le B$, take $M=31\cdot3234846615$ and test
+odd residues $t$ modulo $2M$ such that
+$\gcd(t+2j,M)>1$ for $0\le j<w$. Write
+\[
+ c=(qt+V)\bmod 2M,\qquad 0\le c<2M.
+\]
+Accept if $c<2q$ and $c+2qw>2V$. Indeed, $v=-V+c$ is odd.
+Its predecessor $v-2q$ lies below $-V$ and $v+2qw$ lies above $V$.
+Thus every odd element of this class modulo $q$ in $[-V,V]$ is
+$v+2qj\equiv q(t+2j)\pmod{2M}$ for some $0\le j<w$. Each has a
+prime divisor at most 31. If no test succeeds, delete $\pm q$,
+so that zero is then omitted modulo $q$.
+
+The verifier \texttt{r23\_many.cpp} starts with $t=1\bmod 2$
+and processes the prime factors of $M$ in increasing order.
+At each prime it branches once per residue covering at least one
+still uncovered position. As soon as all positions are covered
+it takes the least positive representative of the current congruences.
+The verifier checks every resulting cover directly. The search need
+only produce witnesses. A segmented sieve gives the following counts
+in decreasing order of $w$.
+\[
+\begin{array}{c|rrrrrr}
+w&28&27&26&25&24&23\\ \hline
+\text{trials}&2&16&114&232&854&2772\\
+\text{first successes}&9151388&32518992&15639275&20521&3376&3
+\end{array}
+\]
+Of $66958334$ primes tested, $9624779$ require deletion under this rule.
+Using the prime count recurrence above, the remaining size is
+\[
+ 2(7104221403-294596624-9624779)=13600000000.
+\]
+The diameter is $2U$. With the same tests at $V$, changing $U$ to
+$U-1$ loses both endpoints.
+\end{proof}
+
+\subsection{Repairing incomplete covers with several shifts}
+
+\begin{proposition}\label{prop:shifts}
+We have $H(13600000000)\le 348441374458$.
+\end{proposition}
+\begin{proof}
+Allow a few indices $j$ with $\gcd(t+2j,M)=1$ in the preceding
+construction. Call these indices holes. Now take
+\[
+ V=174999999999,\quad U=174220687229,\quad
+ A=\lfloor V/40\rfloor,\quad B=\lfloor (V+3234846615)/23\rfloor.
+\]
+Use both signs of primes in $(A,U]$ as before. Only primes
+$A<q\le B$ require a search. Here we reduce $M$ to the product
+of the odd primes through 23, namely $111546435$. This gives
+several representatives of each template in the allowed interval.
+
+For $w=\lfloor V/q\rfloor+1$ and, if at most 40, its successor,
+take an odd template $t$ of length $w$ and set
+$c=(qt+V)\bmod 2M$. Start with the shifts
+\[
+ 0\le n<64,\qquad c+2Mn<2q.
+\]
+For each hole $j$, keep only those shifts for which some prime
+$29\le p\le199$ satisfies
+\[
+ c+2qj\equiv V-2Mn\pmod p.
+\]
+The prime may depend on $j$, but the same $n$ must survive every
+hole. For such an $n$ put $v=-V+c+2Mn$. We have
+$v-2q<-V$ and $v+2qw>V$. At a hole the displayed congruence
+forces a divisor of $v+2qj$. At all other indices a prime divisor
+of $M$ does so. This proves the omission modulo $q$.
+
+The verifier \texttt{r23\_shifts.cpp} forms templates by the same
+branching rule as in Proposition~\ref{prop:manycovers}, retaining
+the first twelve or fewer with the smallest number of holes found
+for each $w$. It recomputes the holes by gcd. For each $p$ and each
+residue it stores the valid shifts in one 64-bit word and checks
+each bit by direct substitution. It takes a union over $p$ for each
+hole and an intersection over holes. Among $149894179$ primes
+tested, $6946323$ fail and we delete both signs of each. Thus
+\[
+ 2(\pi(U)-\pi(A)-6946323)
+ =2(7013834076-206887753-6946323)=13600000000.
+\]
+The diameter is $2U$. Reducing $U$ by one with $V$ fixed loses
+two entries.
+\end{proof}
+
+\subsection{Leaving the central position uncovered}
+
+\begin{proposition}\label{prop:centerwheel}
+We have $H(656000000000)\le 19697612476286$.
+\end{proposition}
+\begin{proof}
+Take both signs of all primes in $(A,U]$, where
+\[
+ A=331636216106,\qquad U=9848806238143.
+\]
+Let $M=100280245065$ be the product of the odd primes through
+31 and take $t=112964474383$. Direct calculation gives
+\[
+ \gcd(t+2j,M)>1\qquad(1\le |j|\le14).
+\]
+The gap at $j=0$ falls inside the interval deleted at the origin.
+Indeed, for a prime $q>A$ choose the odd representative
+$v\equiv qt\bmod 2M$ with $|v|\le M$. Every odd integer in
+the class $v\bmod q$ is $v+2qj$. For $|j|\ge15$ its absolute
+value is at least $30(A+1)-M=U+2$. At $j=0$ it is at most
+$M<A$. At all remaining indices it has a prime factor dividing
+$M$, by the displayed gcd test. Thus this class is omitted.
+For primes at most $A$ the zero class is omitted.
+
+The recurrence in Proposition~\ref{prop:wheel}, implemented in
+\texttt{r23\_center.cpp}, gives
+\[
+ 2(\pi(U)-\pi(A))=2(341013264019-13013264019)=656000000000.
+\]
+It also gives $\pi(U-1)=341013264018$, so lowering $U$ by
+one with $A$ fixed loses two entries. The diameter is $2U$.
+\end{proof}
+
+Consequently $\mathrm{DHL}[656000000000,8]$ implies
+$H_7\le19697612476286$.
+
+\subsection{Two choices of class reduce the exceptions to prime triples}
+
+\begin{proposition}\label{prop:triplewheel}
+We have $H(656000000000)\le19578686782334$.
+\end{proposition}
+\begin{proof}
+Retain $M$ and $t$ from Proposition~\ref{prop:centerwheel}. Put
+\[
+\begin{aligned}
+ A&=276000000000, & U&=9789343391167,\\
+ V&=9799999999999, & B&=\lfloor(V+M)/30\rfloor=330009341502 .
+\end{aligned}
+\]
+From the primes of either sign with absolute value in $(A,U]$,
+remove both signs of every prime $q\in(A,B]$ for which $q+2M$
+and $q+4M$ are both prime. The zero class is missing at every
+prime through $A$ and at every removed prime. For primes above
+$B$ the previous central construction applies since
+$30(B+1)-M>V>U$.
+
+For each remaining prime $A<q\le B$, choose $i\in\{1,2\}$
+such that $q+2iM$ is composite. Use $v=q-2iM$. The odd integers
+in this class are $(2j+1)q-2iM$. For $|2j+1|\ge37$ the absolute
+value exceeds $V$ since $37(A+1)-4M>V$. Every odd integer
+of absolute value from 3 through 35 has a common factor with
+$M$. This leaves only $v$, with $|v|\le A$, and $-q-2iM$,
+of composite absolute value.
+
+The C++17 verifier \texttt{r23\_triple.cpp} sieves each reduced
+class of $q$ modulo $30$ in $(A,B]$. For primes $7\le p\le
+\sqrt{B+4M}$ it strikes $q\equiv 0,-2M,-4M\bmod p$.
+These tests are exact since all three integers exceed the sieve
+limit and are coprime to 30. The survivor counts, in increasing
+order of residue, are
+\[
+\begin{array}{c|rrrr}
+ q\bmod30&1&7&11&13\\ \hline
+ &14583279&14589831&14584131&14588152\\
+ q\bmod30&17&19&23&29\\ \hline
+ &14585967&14587296&14583017&14578759
+\end{array}
+\]
+Thus the final tuple has size
+\[
+ 2(\pi(U)-\pi(A)-116680432)
+ =2(339025541324-10908860892-116680432)=656000000000 .
+\]
+The same recurrence gives $\pi(U-1)=339025541323$. The deletions
+are unchanged at this shorter endpoint. The diameter is $2U$.
+\end{proof}
+
+Thus $\mathrm{DHL}[656000000000,8]$ yields $H_7\le19578686782334$.

@@ -1,0 +1,91 @@
+{
+  "tier": "Exact integer construction",
+  "framework": "Admissible diameter. Deduction of H7 uses separate DHL in 038.",
+  "note": "Triple counts for q mod 30. With V and A fixed, U-1 loses two shifts. Replay with r23_triple.cpp.",
+  "rationals": {
+    "U": {
+      "num": 9789343391167,
+      "den": 1
+    },
+    "M": {
+      "num": 100280245065,
+      "den": 1
+    },
+    "V": {
+      "num": 9799999999999,
+      "den": 1
+    },
+    "A": {
+      "num": 276000000000,
+      "den": 1
+    },
+    "B": {
+      "num": 330009341502,
+      "den": 1
+    },
+    "t": {
+      "num": 112964474383,
+      "den": 1
+    },
+    "piA": {
+      "num": 10908860892,
+      "den": 1
+    },
+    "piU": {
+      "num": 339025541324,
+      "den": 1
+    },
+    "piRed": {
+      "num": 339025541323,
+      "den": 1
+    },
+    "bad": {
+      "num": 116680432,
+      "den": 1
+    },
+    "diameter": {
+      "num": 19578686782334,
+      "den": 1
+    },
+    "size": {
+      "num": 656000000000,
+      "den": 1
+    },
+    "sizeRed": {
+      "num": 655999999998,
+      "den": 1
+    },
+    "r1": {
+      "num": 14583279,
+      "den": 1
+    },
+    "r7": {
+      "num": 14589831,
+      "den": 1
+    },
+    "r11": {
+      "num": 14584131,
+      "den": 1
+    },
+    "r13": {
+      "num": 14588152,
+      "den": 1
+    },
+    "r17": {
+      "num": 14585967,
+      "den": 1
+    },
+    "r19": {
+      "num": 14587296,
+      "den": 1
+    },
+    "r23": {
+      "num": 14583017,
+      "den": 1
+    },
+    "r29": {
+      "num": 14578759,
+      "den": 1
+    }
+  }
+}

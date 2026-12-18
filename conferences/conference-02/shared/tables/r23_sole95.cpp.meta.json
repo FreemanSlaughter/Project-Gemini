@@ -1,0 +1,4 @@
+{
+  "tier": "Exact finite arithmetic, Hasse, BV and Polymath8b",
+  "framework": "Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-prime Gram bound."
+}

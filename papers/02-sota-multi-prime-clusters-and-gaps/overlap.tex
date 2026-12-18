@@ -1,0 +1,52 @@
+\section{Coupled residue changes}\label{sec:overlap}
+
+Two changes can improve the score of Section~\ref{sec:sweep} even
+when neither alone helps. Fix the classes for all primes except two,
+and let $Z$ be the points surviving those fixed exclusions.
+On $Z$ write $A,B$ for the indicators of the two current excluded
+classes and $A',B'$ for their proposed replacements. If $G_1,G_2$
+are the individual gains and $G_{12}$ is the joint gain, then
+\[
+ G_{12}-G_1-G_2=\sum_{x\in Z} w(x)(A'(x)-A(x))(B'(x)-B(x)).
+\]
+This follows by expanding $(1-A)(1-B)$. Two new exclusions hitting
+one survivor pay for it only once. Releasing a point blocked twice
+also gives a positive correction. An old and a new exclusion hitting
+the same point give a negative correction. We used shared points to
+propose pairs of changes, occasionally perturbed the single-class
+costs to escape local maxima, and restarted from selected windows.
+
+\begin{proposition}\label{prop:overlap}
+There is an admissible $110070$-element set $Y$ in
+$[-626044,732232]$ with the following least spans at each pair budget.
+The last column gives strict lower bounds on the surplus
+$\rho q-3-B_D(Y)P$ using the indicated quotient and price.
+\[
+\begin{array}{l|r|r|r|r|r}
+ \text{Inputs} & b & D & B_D(Y) & B_{D-2}(Y) & \text{Surplus}\\ \hline
+ (q,P)&3640&1357130&3634&3644&1.39744\cdot10^{-7}\\
+ (q,P_*)&3749&1357114&3742&3756&1.51975\cdot10^{-7}\\
+ (q',P_*)&4018&1357076&4014&4029&9.92579\cdot10^{-8}\\
+ (q'',P'')&4232&1357046&4222&4233&2.18670\cdot10^{-7}\\
+ (q_f,P_f)&4240&1357044&4233&4254&1.52465\cdot10^{-7}
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+Start with the residue list for $X$ in \texttt{r22\_walk.json}.
+Replace the classes for the $1541$ primes specified by the
+prime-residue pairs in \texttt{r23\_overlap.json}. Strike all
+$10460$ progressions in the displayed interval. Exactly $110070$
+points survive. Take them all. The verifier
+\texttt{r23\_overlap\_check.py} repeats both counts from
+Proposition~\ref{prop:walk} and computes the surpluses by rational
+arithmetic. In each row the surplus at $D-2$ is negative.
+All differences are even, so the spans are minimal for this list.
+\end{proof}
+
+Applying the respective weight hypotheses of
+Corollaries~\ref{cor:weighted}, \ref{cor:direct}, \ref{cor:cell},
+\ref{cor:multi} and~\ref{cor:fine} to $Y$ with $m=3$ gives
+$H_3\le D$ in each row by deletion. At $D=1357044$ the count exceeds
+the fourth budget by exactly one pair. Thus the finer estimate
+changes the attainable span even after the tuple search.

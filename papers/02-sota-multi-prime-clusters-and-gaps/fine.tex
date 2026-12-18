@@ -1,0 +1,69 @@
+\section{A sharper bin inequality and a finer pair mesh}\label{sec:fine}
+
+We retain the six-cell profile of Section~\ref{sec:many}. First we
+use the mean and the oscillation on each bin jointly. This improves
+the numerator without changing the bins.
+
+\begin{lemma}\label{lem:beads}
+Suppose a real random variable $Y$ satisfies $|\mathbb E Y|=m$
+and range of width at most $w$. Let $u,r\ge0$, $f(x)=ux^2-2r|x|$,
+$h=\min(w/2,r/u)$ and $A=h(2r-uh)$, taking $h=w/2$ when $u=0$.
+Then
+\[
+ \mathbb E f(Y)\ \ge\ f(m)-\frac{(A-rm)_+^2}{A},
+\]
+where the fraction is zero for $A=0$.
+\end{lemma}
+\begin{proof}
+Reflect to mean $m$. If $r=0$ or $w=0$ this follows immediately.
+If $um\ge r$, Jensen applied to the absolute value gives the result
+since $\mathbb E|Y|\ge m$ and $f$ is increasing on $[m,\infty)$.
+If $um<r$ and $uw/2\ge r$, the right side is the global minimum
+$-r^2/u$. In the remaining case collapse each sign to its conditional
+mean by convexity. A single sign suffices for the bound. With two
+signs of positive probabilities, move both atoms apart at fixed
+probabilities and mean until their separation reaches $2h=w$.
+The derivative of the cost per unit increase in each of the positive
+and negative first moments is $2u$ times the separation minus $4r$,
+which is nonpositive. For final positions $c\pm h$ the cost is
+\[
+ uh^2-2rh+2m(u-r/h)c+(2r/h-u)c^2 .
+\]
+Its vertex $c=m(r-uh)/(2r-uh)$ lies in $[0,h]$ since $m\le 2h$.
+Minimizing subject to $c\ge m-h$ gives the stated expression by
+completing the square.
+\end{proof}
+
+On a bin $I$ of positive length take $p=N|I|$, $m=|y_I|/p$,
+$u=u_I$, $r=r_I$ and $w=w_I$. Apply the lemma to $d$ sampled
+uniformly on $I$. A lower bound for the bin contribution is $2v_I y_I$
+plus $p$ times the right side of Lemma~\ref{lem:beads}.
+With $N=2^{18}$, \texttt{r23\_h3\_beads.py} gives
+$E>5.38548815604\cdot10^{-10}$, with the notation of
+Section~\ref{sec:many}. For the pair integral alone,
+\texttt{r23\_fine\_pair.py} repeats the calculation of
+Section~\ref{sec:direct} with $N=2^{19}$ and the modified profile,
+inserting the additional step boundaries before taking interval
+hulls. It gives $R'<3.425208\cdot10^{-13}$.
+
+\begin{corollary}\label{cor:fine}
+Under the hypotheses of Corollary~\ref{cor:multi} on the tuple $X$
+of Proposition~\ref{prop:walk}, one has $H_3\le1357336$.
+\end{corollary}
+\begin{proof}
+The improved numerator and the unchanged norm and restriction bounds
+give a quotient exceeding $q_f=11.42892269521$. Lemma~\ref{lem:trace-cut}
+gives a price below $P_f=2.12070\cdot10^{-8}$ since
+\[
+ \frac{3.425208\cdot10^{-13}+3\cdot10^{-31}}{0.000016151322120}
+ <P_f .
+\]
+The added term covers $2\sqrt{R'\Delta}+\Delta$ for
+$\Delta<10^{-51}$. At these endpoints
+$\rho q_f-3-4240P_f>4.01665\cdot10^{-9}$ but
+$\rho q_f-3-4241P_f<0$. The counts on $X$ at $1357336$ and
+$1357334$ are $4239$ and $4246$. Thus the former passes the deletion
+test. The latter fails at these endpoints. The exact checks are in
+\texttt{r23\_cell\_check.py}, using \texttt{r23\_cell.json},
+\texttt{r23\_beads.json} and \texttt{r22\_walk.json}.
+\end{proof}

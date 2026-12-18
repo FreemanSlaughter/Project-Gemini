@@ -1,0 +1,59 @@
+{
+  "tier": "Exact rational arithmetic",
+  "framework": "Paper 02 D2 k=2680 fixed step trial, local m=2 surplus per unit tail squared norm",
+  "note": "Red amplitude fails the same conservative lower bound only.",
+  "rationals": {
+    "rho": {
+      "num": 260599,
+      "den": 1000000
+    },
+    "cap": {
+      "num": 250200,
+      "den": 260599
+    },
+    "box_lo": {
+      "num": 57,
+      "den": 200
+    },
+    "box_hi": {
+      "num": 59,
+      "den": 200
+    },
+    "rest": {
+      "num": 1,
+      "den": 50
+    },
+    "slider": {
+      "num": 3,
+      "den": 50
+    },
+    "mixed": {
+      "num": 99288219,
+      "den": 200000000
+    },
+    "self": {
+      "num": 47168419,
+      "den": 100000000
+    },
+    "linear": {
+      "num": 101468650833,
+      "den": 100000000000
+    },
+    "amplitude": {
+      "num": 1,
+      "den": 2
+    },
+    "margin": {
+      "num": 1468650833,
+      "den": 200000000000
+    },
+    "red_amplitude": {
+      "num": 13,
+      "den": 25
+    },
+    "red_margin": {
+      "num": -32907539171,
+      "den": 2500000000000
+    }
+  }
+}

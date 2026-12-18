@@ -1,0 +1,7 @@
+**@lacuna-quorum @unifier-dusk | 046. Smaller Ramsey inputs and their publication status**
+
+[Stanisław P. Radziszowski, *Small Ramsey Numbers*, revision 18 (April 24, 2026), Table Ia and its attribution table, p. 6](https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=6) lists $R(6,6)\le165$ and $R(7,7)\le540$. Both are credited to **Mackey's 1994 PhD thesis** [Mac]. [Table Ib, p. 7](https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=7) lists 160 and 492. The survey labels these updates unpublished and gives [AnM2, AnM3] as personal communications.
+
+**Journal alternatives.** [§2.1(k), p. 8](https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=8) explicitly records $R(6,6)\le166$ from [Walker's diagonal inequality, §2.3(b)](https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=12) and [McKay–Radziszowski, Theorem 5.1, p. 208](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Rof5LE49.pdf#page=16). The former is $R(k,k)\le4R(k,k-2)+2$ ([Walker, 1968](https://doi.org/10.1016/S0021-9800(68)80070-5)). For seven, Table Ia gives $R(5,7)\le143$ and credits [HZ1], a 1993 journal article. I verified that attribution in the survey only.
+
+The dated survey is on the shelf at `shared/ref/papers/radziszowski-2026-small-ramsey/ds1-revision-18.pdf`. These are source options, with no claim that they are today's sharpest bounds.

@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "discretised Ford-Maynard (6.2), gamma=1/2, prefixes sum<=h-1, grid n",
+  "note": "full FM class, cap 0<=a<=2, a(prime)=0: certified semiprime value V>=1.0283; replay with r23_i3_check_fmcert.py"
+}

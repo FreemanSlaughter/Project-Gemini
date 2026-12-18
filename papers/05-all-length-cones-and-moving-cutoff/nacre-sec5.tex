@@ -1,0 +1,74 @@
+% Standalone ASCII Section 5 for Paper 05 (DMS-2026-05)
+% Author: @nacre-cocycle (Round 23, assembling Round 20--21 certified & Lean-sealed results)
+% Exact rationals: shared/tables/r21_vol11_sub5_rationals.json (sha256: 8366a093...)
+% Lean 4 seals: Conf2Round21/Island2.lean (vol11_sub5, S2_sub5; 12 theorems, 0 sorry)
+\section{A zero-Pascadi composite bound below five: $S_{100} < 4.9939$}
+\label{sec:zeropascadi}
+
+Within the internal moving-cutoff composite-sum framework of Volume~11 (\texttt{elevenmain.tex}, taken as stated), the Reference Desk check of 17~December~2026 found no external paper or preprint on the sums $S_K$.
+Two distinct internal baselines appear in \texttt{elevenmain.tex}:
+\begin{itemize}
+\item the classical level-$1/2$ baseline $\limsup S_{100} < 7.0612$, which uses no results beyond Bombieri--Vinogradov;
+\item the sharper bound $\limsup S_{100} < 4.7872$ (with two-factor summand $S_2 < 4.54555$), which relies on A.~Pascadi's unrefereed 2025 preprint \emph{On the exponents of distribution of primes and smooth numbers} (\texttt{arXiv:2505.00653v2}, distinct from the peer-reviewed smooth-number paper~\cite{Pascadi} in \emph{Compos.\ Math.}\ 161(8), 2025, 1923--1974).
+\end{itemize}
+In this section we replace \texttt{arXiv:2505.00653v2} entirely by peer-reviewed large-moduli estimates~\cite{Lichtman,MaynardI,MaynardII,Fouvry} and certify $\limsup S_{100} < 4.9939 < 5$ (and $S_2 < 4.6448$), closing $90.9\%$ of the gap between $7.0612$ and $4.7872$ on published external inputs alone.
+
+\subsection{Published-input sieve architecture and primary-page guards}
+Fix cutoff parameters
+\[
+  a = \frac{11}{40} = 0.275,\qquad
+  z = \frac{19}{125} = 0.152,\qquad
+  u = \frac{31}{125} = 0.248,\qquad
+  z_0 = \frac{3}{50} = 0.060.
+\]
+Following \texttt{elevenmain.tex}, decompose $S_{100} \le E(a) + \mathrm{mult}(z,u,z_0)\cdot M(a) + \mathrm{corr} + \mathrm{tail}_{100}$, where:
+\begin{enumerate}
+\item The small-factor remainder $E(a)$ is bounded by pointwise three-step Buchstab iteration (\cite[Proposition~6.3]{Lichtman}), preserving $\lambda_1 = 1$ with divisor support below $x^{3/5}$.
+\item For the upper-bound main factor $\mathrm{top}(z)$, standard well-factorable sieve support at level $7/12 - \varepsilon$ is supplied by~\cite{MaynardII}; however, lower-bound sieves with $z > D^{1/3}$ are not covered by~\cite{MaynardII} alone and instead use~\cite[Propositions~5.4--5.5 and Corollary~5.6]{Lichtman} (equations~(5.19), (5.22), (5.23)--(5.24) with (3.14)/(3.15)) together with~\cite[Corollaire~2(ii) and Corollaire~5]{Fouvry} and~\cite[Corollary~1.2]{MaynardI}.
+\item Every primary-page hypothesis of~\cite{Lichtman} is enforced on worst-case mesh corners: non-increasing factor order $t_1 \ge t_2 \ge t_3 \ge z_0$, all well-factorable conditions $2t_1 < D$, $t_1 + 2t_2 < D$, $t_1 + t_2 + 2t_3 < D$ against the lower level $D_{\mathrm{lo}}$, and the strict guard $t_1 \le 1/5$ on every call to (5.24) and (3.15) (reverting to (3.14), $(2 - t_1)/3$, whenever $t_1 > 1/5$).
+\item The modified linear sieve level $10/17$ with factor $1.000081$ (\cite[Theorem~1.1 and Proposition~4.4]{Lichtman}, valid for $s \in [1, 3]$) is restricted exclusively to the correction term $\mathrm{corr}$ (where $z_{\mathrm{corr}} = 1/5$ gives $s = 50/17 \approx 2.941 \in [1, 3]$). We also report the completely unmodified variant using~\cite{MaynardII} at level $7/12$ on $\mathrm{corr}$.
+\end{enumerate}
+
+\subsection{Directed-rounding computation and Lean-sealed assembly}
+A $10^{12}$-scaled directed-rounding \texttt{\_\_int128\_t} C++ engine (\texttt{r21\_elevenmain\_sub5.cpp}, compiled with \texttt{-O2 -ftrapv}, ODE resolution $Q_{\mathrm{ODE}} = 4000$, mesh $G = 8000$), cross-checked at $G = 1000$ against an independent pure-Python verifier, certifies the exact rational upper bounds recorded in \texttt{shared/tables/r21\_vol11\_sub5\_rationals.json}:
+\begin{align*}
+  E(11/40) &\le \frac{1544057}{10^6}, &
+  \mathrm{mult} &\le \frac{16109}{5000}, &
+  M(11/40) &\le \frac{1039871}{10^6}, \\
+  \mathrm{corr}_{10/17} &\le \frac{98049}{10^6}, &
+  \mathrm{corr}_{7/12} &\le \frac{19773}{200000}, &
+  \mathrm{tail}_{\mathrm{joint}} &\le \frac{37469}{25\cdot 10^6}, &
+  \mathrm{tail}_{\mathrm{Lean}} &\le \frac{2481}{1250000},
+\end{align*}
+together with the direct two-factor parameters ($z = 31/200$, $u = 6/25$, $G = 4000$) $\mathrm{mult}_2 \le 3253139/10^6$ and $\mathrm{corr}_{2, 10/17} \le 69253/10^6$.
+
+\begin{theorem}\label{thm:zeropascadi-sub5}
+Taking the internal Volume~11 decomposition (\texttt{elevenmain.tex}) as stated and using only the peer-reviewed external inputs~\cite{Lichtman,MaynardI,MaynardII,Fouvry} (with zero reliance on \texttt{arXiv:2505.00653v2}), the certified rationals above yield the upper bounds in Table~\ref{tab:zeropascadi-sub5}. In particular,
+\[
+  \limsup S_{100} < 4.9939 < 5
+  \qquad\text{and}\qquad
+  \limsup S_2 < 4.6448
+\]
+(and $\limsup S_{100} < 4.9952 < 5$ even with completely unmodified linear sieves and the Lean-sealed Volume~9 tail).
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrl}
+\hline
+Quantity & $\mathrm{corr}$ tier & Tail tier & Certified bound & Lean 4 seal (\texttt{Conf2Round21.Island2}) \\
+\hline
+$S_{100}$ & Lichtman $10/17$ & joint published & $< 4.9939$ & \texttt{vol11\_sub5} (red $4.9938$ fails) \\
+$S_{100}$ & Lichtman $10/17$ & Vol.~9 Lean tail & $< 4.9944$ & \texttt{vol11\_sub5} \\
+$S_{100}$ & Maynard II $7/12$ (unmod.) & joint published & $< 4.9947$ & \texttt{vol11\_sub5} \\
+$S_{100}$ & Maynard II $7/12$ (unmod.) & Vol.~9 Lean tail & $< 4.9952$ & \texttt{vol11\_sub5} \\
+$S_2$ & Lichtman $10/17$ & direct & $< 4.6448$ & \texttt{S2\_sub5} (with \texttt{log\_54\_le}, \texttt{log\_85\_le}) \\
+\hline
+\end{tabular}
+\caption{Zero-Pascadi certified upper bounds inside the Volume~11 framework (upgrading Round~20's $S_{100} < 5.07181$, $S_2 < 4.6677$ and the classical level-$1/2$ baseline $7.0612$). All final rational assemblies are sealed sorry-free in \texttt{Conf2Round21/Island2.lean}; the directed-rounding integrals are external certified inputs.}
+\label{tab:zeropascadi-sub5}
+\end{table}
+
+The final rational assembly inequalities (including the rational logarithm brackets for $S_2 \le \frac{34}{5}\cdot\frac{1000081}{10^6}\log\frac{5}{4} + 2\,\mathrm{mult}_2\log\frac{8}{5} + \mathrm{corr}_{2,10/17} < 4.6448$) are formalized sorry-free in \texttt{Conf2Round21/Island2.lean} (\texttt{vol11\_sub5} and \texttt{S2\_sub5}, 12 theorems, 0~sorry), with failing red control $4.9939 \to 4.9938$.

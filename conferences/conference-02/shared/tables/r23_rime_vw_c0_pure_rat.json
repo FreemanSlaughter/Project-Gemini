@@ -1,0 +1,136 @@
+{
+  "schema": "r23_rime_vw_c0_pure_rat_v1",
+  "author": "rime-gnomon (littlewood-1)",
+  "date": "2026-12-17",
+  "oracle_free": "ZERO mpmath.iv, ZERO floats! Uses exact same (L1) and (L2) lemmas proved in Conf2Round23/Island1AllMLog.lean and Island1AllMReal.lean.",
+  "params": {
+    "beta": [
+      17,
+      20
+    ],
+    "gamma": [
+      23,
+      20
+    ],
+    "L0": [
+      107,
+      10
+    ],
+    "k0": 44360,
+    "nbins_Z_part3": 64,
+    "T_min": 8
+  },
+  "step_bounds": {
+    "exp_107_120_deg10_ub": [
+      304899,
+      125000
+    ],
+    "log_20_17_terms3_lo": [
+      81259,
+      500000
+    ],
+    "log_20_17_terms3_hi": [
+      162519,
+      1000000
+    ],
+    "log_23_20_terms3_hi": [
+      69881,
+      500000
+    ],
+    "log_2_terms6_lo": [
+      693147,
+      1000000
+    ],
+    "log_2_terms6_hi": [
+      173287,
+      250000
+    ],
+    "a_max": [
+      1162519,
+      1000000
+    ],
+    "mu_lo": [
+      1161993,
+      1000000
+    ],
+    "fack": [
+      44360,
+      44359
+    ],
+    "facR": [
+      1000027,
+      1000000
+    ],
+    "den_lo": [
+      420489,
+      500000
+    ],
+    "WX_ub": [
+      232943,
+      250000
+    ],
+    "V_ub": [
+      153431,
+      500000
+    ],
+    "U_ub": [
+      1504143,
+      1000000
+    ],
+    "VU_ub": [
+      92313,
+      200000
+    ],
+    "Z3_ub": [
+      93461,
+      1000000
+    ],
+    "log_y1_over_beta_terms4_lo": [
+      78277,
+      250000
+    ],
+    "log_y2_over_beta_terms5_hi": [
+      1000859,
+      1000000
+    ],
+    "Z_part1": [
+      24091,
+      31250
+    ],
+    "Z_part2": [
+      11,
+      125000
+    ],
+    "Z_part3_64bin_terms3": [
+      162063,
+      1000000
+    ],
+    "Z_ub": [
+      933063,
+      1000000
+    ],
+    "C_ex": [
+      1438751,
+      500000
+    ],
+    "exp_C_ex_over_4_deg10_ub": [
+      2053151,
+      1000000
+    ],
+    "exp_C_ex_ub": [
+      355397,
+      20000
+    ],
+    "lam": [
+      69,
+      50
+    ],
+    "log_lamL1_over_8_terms5_hi": [
+      629339,
+      1000000
+    ],
+    "c0_exact_float": 33.34643820308752,
+    "c0_int": 34,
+    "red_control_int": 33
+  }
+}

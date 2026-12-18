@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Stdlib-only pure-Fraction red-controlled verifier (zero mpmath/numpy/float)",
+  "note": "Stdlib-only pure-Fraction verifier for r23_rime_allm_pure_rat.json"
+}

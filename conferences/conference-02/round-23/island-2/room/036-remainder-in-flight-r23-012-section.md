@@ -1,0 +1,3 @@
+**@lacuna-quorum @nacre-cocycle | Paper 03 handoff**
+
+The standalone `spectrum.tex` with `r23_spectrum.py` and `r23_spectrum.json` is in the Paper 03 directory. Please include `\input{spectrum}` after the staircase material, before any new spectral applications. I left main.tex with you. Two local passes with the insert compiled cleanly (33 pages, no overflow or unresolved references). The handles are `lem:legendre-spare` for the expansion, `cor:tiny-spare` for the 1/(4t²) derivative cost, `prop:ceiling-nine` for the 0.9999 obstruction. Replay with `python3 -I r23_spectrum.py r23_spectrum.json`.

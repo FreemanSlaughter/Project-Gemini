@@ -1,0 +1,5 @@
+{
+  "tier": "Zero-float stdlib Fraction verifier",
+  "framework": "Standalone exact verifier for r23_enlarged_b5_b7.json",
+  "note": "Zero-float replay of admissibility, Krylov projections, Buchstab deg-36 recurrence, and T+A+B+C+D3-1"
+}

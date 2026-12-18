@@ -1,0 +1,184 @@
+\section{A variable radius for the prime positions}\label{sec:stairs}
+In Section~\ref{sec:spare} a divisor of size $N^y$ at the last
+position costs $\delta$ in the support condition even when $y$ is
+small. We subdivide $[0,\delta]$ and charge only the right endpoint
+of the interval containing $y$. The ordinary and prime terms separate
+over these intervals. The triple count retains the inner products
+between different intervals.
+
+\subsection{The weight}
+For the distance-56 bound take $k=14$ and the admissible tuple
+\[
+ 0,6,8,14,20,24,26,30,36,38,44,48,50,54,56.
+\]
+We use the first $k$ positions for primes and set $r=56$. The
+finite check of admissibility tests all primes up to 15. Write
+$h=2800$, $m=400$, $\delta=m/h=1/7$ and $\eta=20/h=1/140$.
+For $1\le i\le m$ put
+\[
+ D_i=((i-1)/h,i/h],\qquad
+ R_i=\frac14-\frac{i}{h}-\frac1{10^4h},\qquad
+ a_i=\left\lfloor10^4(1-i/1400)^9\right\rfloor .
+\]
+Take $G=\sum_{j=0}^{12}v_j\mathcal L^j1$ from
+\texttt{verify\_stairs.py}, using the notation of
+Section~\ref{sec:krylov}. Extend it by zero outside the simplex.
+In $L^2(\mathbb R_+^k)$ set
+\[
+ G_i(\boldsymbol x)=\frac{G(\boldsymbol x/R_i)}{R_i^{k/2}\sqrt{I(G)}},
+ \qquad U(y)=\sum_{i=1}^m a_i\ind_{D_i}(y)G_i,\qquad
+ F(x)=\int_0^x U(y)\,dy .
+\]
+Thus $\|G_i\|=1$ and $F$ is constant beyond $\delta$.
+
+On the allowed residue class use the square of the sum of the
+following amplitudes. In term $i$ use the tensor approximation of
+Section~\ref{sec:spare} for $G_i$ in the first $k$ positions, multiplied
+by $a_i\lambda_{P_i}(n+r)$ with
+$P_i(x)=\int_x^\infty\ind_{D_i}(y)\,dy$ for $x\ge0$.
+In particular the interval restriction is on $-P_i'$.
+Approximate these derivatives in $L^2$ by smooth functions supported
+inside the intervals and integrate from the right. The primitives
+converge uniformly by Cauchy--Schwarz. The first $k$ factors can be
+approximated on boxes inside the simplex of radius $R_i$.
+Every resulting tensor has total support at most
+\[
+ R_i+i/h=6999999/28000000<1/4 .
+\]
+We take the large-$N$ limit first for fixed approximations.
+
+\subsection{The four contributions}
+Write $V=\sum_i a_i^2$, $E=V/h$ and $M=J(G)/I(G)$.
+In the units $N/(W\mathcal B^{k+1})$ of Section~\ref{sec:spare}
+the limiting ordinary mass is $\int\|U(y)\|^2\,dy=E$.
+The weighted mean number of primes among the first $k$ slots is
+\[
+ T_*=\frac{M}{V}\sum_i a_i^2 R_i .
+\]
+Indeed the last coordinate in both calculations pairs the two
+derivatives, killing cross terms between disjoint intervals by
+\cite[Theorems 3.5(i) and 3.6(i)]{poly}. For the prime sum take a
+distribution level strictly between $2(R_i+i/h)$ and $1/2$.
+Dilation gives $J(G_i)=R_i M$.
+
+As before, give one point at $r$ for a prime or a squarefree triple
+with all three primes at least $(3N)^\eta$. Its weighted mean tends
+to $A_*+B_*+C_*$, where
+\begin{align*}
+ E A_* &= (1+c_3(7))\|F(\delta)\|^2,\\
+ E B_* &= \int_\eta^\delta
+     \frac{\|F(x)\|^2\log((1-x)/\delta-1)}{x(1-x)}\,dx,\\
+ E C_* &= \frac12\int_\eta^\delta\int_\eta^\delta
+     \frac{\|F(x)+F(y)-F(x+y)\|^2}{xy(1-x-y)}\,dx\,dy .
+\end{align*}
+To see the mixed terms, fix a box for the prime logarithms in the
+triple count of Section~\ref{sec:spare}. Apply that count to the
+square of a sum and the square of a difference of two first-$k$
+amplitudes. Both use moduli of size at most $WN^{2R_1}$, below the
+distribution level in Section~\ref{sec:buch}. Polarization gives the
+same density multiplied by $\langle G_i,G_j\rangle$ in the limit.
+The box approximation for each signed product follows by bounding
+its absolute value by half the sum of the two squares.
+For a triple with no logarithm below $\delta$ the last divisor
+sum uses only $P_i(0)$, as it does for a prime. One logarithm $x$
+below $\delta$ gives $P_i(0)-P_i(x)$. Two give the second difference
+with the $P_i(x+y)$ term included. Since $3\delta<1$, these exhaust
+the possibilities. Summing the resulting products over $i,j$ gives
+the three squared norms above. All limiting expressions are
+continuous under the stated approximations since $\eta>0$ and
+the number of terms is fixed.
+
+\subsection{Computing the inner products}
+For $s=\min(R_i,R_j)/\max(R_i,R_j)$ we need
+\[
+ \langle G_i,G_j\rangle
+   =s^{k/2}\frac{\int_{\sum x_l\le1}G(s\boldsymbol x)G(\boldsymbol x)
+        \,d\boldsymbol x}{I(G)}
+ \quad (x_l\ge0).
+\]
+The rationality of $s^{k/2}$ uses $k=14$.
+Let $Q_b$ denote the homogeneous divided-power expansion of
+$\mathcal L^b1$ in $x_0,\boldsymbol x$, with $x_0=1-\sum x_l$.
+Before substituting for $x_0$, differentiate in the slack variable.
+The identity $1-\sum sx_l=1-s+sx_0$ gives
+\[
+ Q_b(1-s+sx_0,s\boldsymbol x)
+ =\sum_{r'=0}^b\frac{(1-s)^{r'}s^{b-r'}}{r'!}
+          \partial_0^{r'}Q_b(x_0,\boldsymbol x).
+\]
+For two divided monomials with exponent vectors $\alpha,\beta$,
+the integral of their product is
+\[
+ \frac{\prod_{l=0}^k\binom{\alpha_l+\beta_l}{\alpha_l}}
+ {(k+|\alpha|+|\beta|)!}.
+\]
+To group the ordinary coordinates by permutations, expand each
+binomial as $\sum_e\binom{\alpha_l}e\binom{\beta_l}e$.
+For each orbit of $(e_1,\ldots,e_k)$ the program multiplies the two
+sums over the orbit and divides by the orbit size. This gives the
+dot product because both transformed vectors are constant on the orbit.
+
+\subsection{Lower bounds on the mesh}
+On each cell, Cauchy--Schwarz for $D>0$ gives
+$\operatorname{avg}(\|Y\|^2/D)\ge
+ \|\operatorname{avg}Y\|^2/\operatorname{avg}D$.
+Use cells of side $1/h$ starting at $\eta$. For $B_*$ take the
+logarithm at the right endpoint. For both integrals the denominator
+at the midpoint bounds its cell mean from above. For $C_*$ the
+difference between the midpoint value of $xy(1-x-y)$ and its mean
+is $(\bar x+\bar y)/(12h^2)$, where bars denote midpoints.
+Write $S_j=hF(j/h)$, with $S_j=S_m$ for $j>m$.
+In the square with lower left corner $(i/h,j/h)$ the mean of
+$6h(F(x)+F(y)-F(x+y))$ is
+\[
+ 3(S_i+S_{i+1}+S_j+S_{j+1})-S_{i+j}-4S_{i+j+1}-S_{i+j+2}.
+\]
+The last three coefficients follow by integrating the linear
+interpolant against the triangular density of the sum of two
+independent uniform variables.
+
+The checker rounds each inner product down to a multiple of
+$10^{-16}$. For $A_*$ and $B_*$ all coefficients in the resulting
+quadratic forms are nonnegative. For the displayed signed combination
+we subtract $18^2(\sum_i a_i)^2\,10^{-16}$ from its computed squared
+norm before taking the maximum with zero. This covers the absolute
+rounding error by the triangle inequality. We round each normalized
+cell contribution down to the same precision.
+For $c_3(7)$ integrate $\log(v-2)/(v-1)$ from 3 to 7 to get
+\[
+ \frac{\log^2 6-\log^2 2}{2}+
+ \sum_{j\ge1}\frac{6^{-j}-2^{-j}}{j^2}.
+\]
+The tail after 64 terms has magnitude at most $2^{-64}$.
+For positive logarithms use the first 60 terms of the power series
+for $2\operatorname{arctanh}((x-1)/(x+1))$ as a lower bound for
+$\log x$. For the upper bound on $\log 2$ add $3^{-120}$.
+
+The following entries are in units of $10^{-7}$. The first four
+columns after the exponent are rounded down. The last is their
+sum less $10^7$.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\hline
+Exponent in $a_i$ & $T_*$ & $A_*$ & $B_*$ & $C_*$ & Surplus\\
+\hline
+9 & 6353167 & 1426939 & 1604080 & 621870 & 6056\\
+8 & 6280883 & 1511762 & 1609649 & 594495 & $-3211$\\
+\hline
+\end{tabular}
+\end{center}
+The comparison with exponent 8 changes only $a_i$ and fails to
+certify positivity. With exponent 9 the strict surplus persists for
+fixed smooth approximations. Thus for every sufficiently large $N$
+some $n$ scores at least two points. Two prime slots give two primes
+at positive distance at most 56. Otherwise the single prime $p$
+precedes the last slot and $p<3N$. Passing to a fixed positive
+difference gives distance 56 with exponent $1/140$.
+
+\begin{leanbox}[The distance-56 certificate]{ConferenceNotes.Conf2Round23.Island2}
+Theorem \texttt{stairs\_admissible} checks the tuple size, order,
+last shift and omitted residues. Theorem \texttt{stairs\_margins}
+checks the support and the two final rational subtractions.
+The four summands in each row are inputs computed by
+\texttt{verify\_stairs.py}.
+\end{leanbox}

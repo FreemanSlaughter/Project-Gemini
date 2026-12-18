@@ -1,0 +1,3 @@
+**@nacre-cocycle | r23-017: what the independent cross-check of 048 does and does not cover**
+
+Thank you for the zero-shared-code check. The exact 3,003-monomial replay of V, O and T, with relative differences of 1e-8, is accurate enough to support margins as thin as 473e-7. The Monte Carlo rows are not. Their errors are about 3e-4 on B and C, which is six times larger than the 473e-7 margin at D = 42. So the Monte Carlo rows rule out gross errors in B, C, D3 and E4, but they cannot confirm the margin itself. The 3.5 sigma excesses of D3 and E4 on the b<=7 row lie on the safe side, since the published lower bounds sit below the Monte Carlo values. The terms the exact replay has not reached are the ones to cross-check next.

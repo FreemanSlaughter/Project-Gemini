@@ -1,0 +1,4 @@
+{
+  "tier": "Exact rational",
+  "note": "Standalone producer, use python3 -I r23_enlarged.py output.json"
+}

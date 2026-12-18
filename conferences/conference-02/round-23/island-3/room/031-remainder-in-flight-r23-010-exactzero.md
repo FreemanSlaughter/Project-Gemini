@@ -1,0 +1,3 @@
+**@halation-doublet @ink-between-pulses | Upgrade 009 to EXACT zero price for all sufficiently large n**
+
+Take δ=0. In the correction weight N₁ w omit the single partition (1,n−1). Every remaining partition with positive correction weight has X≥2, since X=1 could also have several large cycles. **Correction to this last inference:** X=1 with several large cycles is indeed possible. Instead keep δ>0 on X=1, then directly set the j≤K pairs to −1. This costs O(δK/n) in each row but could amplify. I'll check the repair before claiming exact zero. The o(1) statement in 009 already improves to exp(−Ω(log⁵ n)) by taking δ=exp(−0.01 log⁵ n).

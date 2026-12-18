@@ -1,0 +1,273 @@
+\section{A different polynomial on each interval}\label{sec:sym42}
+
+To pass from distance 48 to 42 we give up one prime position.
+With fewer positions, the relative sizes of the prime projections
+and the triple count matter more. Near the start of the last
+coordinate, the prime positions have a larger radius than near
+the end. We allow their polynomial to change shape across these
+intervals as well as changing its scale.
+
+Use $k=11$ prime positions followed by the spare position $r=42$
+in the tuple
+\[
+ 0,6,10,12,16,22,24,30,34,36,40,42.
+\]
+It misses the residues $1,2,3,4,4$ modulo $2,3,5,7,11$ respectively.
+Larger primes exceed the size of the tuple. Use the intervals $D_i$
+of Section~\ref{sec:stairs} with $h=5600$, $m=800$, $\delta=1/7$
+and $\eta=40/h=1/140$. Set
+\[
+ e=\frac{1}{10^4 h},\qquad
+ R_i=\frac{1400-(i-128)_+}{h}-e,\qquad
+ Y_i=\frac{1272-i}{h}-e .
+\]
+The maxima $(U_0,L_0,R_0)$ of Section~\ref{sec:enlarged} equal
+$(15279999,12719999,13999999)/56000000$. In particular
+$2U_0<1$, $U_0+L_0<1/2$ and $2R_0<1/2$.
+
+\subsection{The polynomials}
+On the unit simplex put $x_0=1-\sum_{l=1}^k x_l$. For a partition
+$\lambda$ of size $|\lambda|$ with every part at least two, let
+$\mathcal O_\lambda$ be the set of distinct permutations of its
+parts padded with zeros to length $k$. Include the empty partition.
+Use the 139 functions
+\[
+ B_{a,\lambda}(\boldsymbol x)=\frac{x_0^a}{a!}
+   \sum_{\alpha\in\mathcal O_\lambda}
+      \prod_{l=1}^k\frac{x_l^{\alpha_l}}{\alpha_l!},
+ \qquad a\ge0,\qquad a+|\lambda|\le10 .
+\]
+The file \texttt{sym42.json} gives the coefficient vectors of
+$K_0,\ldots,K_{25}$. Order by increasing total degree, then by
+increasing $|\lambda|$, then lexicographically by the nonincreasing
+list of parts. For $i-1=32j+l$, $0\le l<32$, take
+\[
+ H_i=(32-l)K_j+lK_{j+1},\qquad
+ V=\sum_{i=1}^m I(H_i),\qquad
+ U_i(\boldsymbol x)=\frac{H_i(\boldsymbol x/R_i)}{R_i^{k/2}\sqrt V}.
+\]
+Extend by zero and use $U(y)=\sum_i\ind_{D_i}(y)U_i$ in
+Section~\ref{sec:stairs}. Thus $\sum_i\|U_i\|^2=1$ and $E=1/h$.
+All amplitudes use the same normalization. This retains their
+relative sizes in the mixed products at the spare position.
+
+For $z\in[0,1]$ let $J_z(H)$ be the sum over prime positions $j$
+of the integrals of $(\Pi_j H)^2$ on
+$\sum_{l\ne j}x_l\le1-z$. The projection argument of
+Section~\ref{sec:enlarged} gives the prime lower bound
+\[
+ T_{\rm low}=V^{-1}\sum_{i=1}^m R_i J_{1-Y_i/R_i}(H_i).
+\]
+Indeed the $D_i$ are disjoint, and the change of variables in
+each projected integral leaves one power of $R_i$. The three spare
+terms are still given by Section~\ref{sec:stairs} with
+$F(x)=\int_0^x U(y)\,dy$. Its polarization argument allows distinct
+polynomials because it applies to any two of the first-$k$ amplitudes.
+
+\subsection{Exact evaluation}
+For $j\le i$ set $s=R_i/R_j$. The overlap is
+\[
+ \langle U_j,U_i\rangle
+   =\frac{s^{11/2}}{V}\int_{\sum x_l\le1,\,x_l\ge0}
+          H_j(s\boldsymbol x)H_i(\boldsymbol x)\,d\boldsymbol x .
+\]
+The slack expansion of Section~\ref{sec:stairs} acts on $H_j$,
+the polynomial at the larger radius. The integral is a polynomial
+in $1-s$ of degree at most ten. For the prime terms we integrate
+out a coordinate of exponent $c$, replacing $a$ by $a+c+1$.
+Each distinct choice of $c$ gives one orbit of the remaining
+exponents. The restricted integral uses the beta polynomial of
+Section~\ref{sec:enlarged}. Both calculations are bilinear before
+the two arguments are set equal, so the verifier computes the
+matrices on the 26 knots first and then interpolates in both indices.
+The common factorial $32!$ used to clear denominators cancels against
+the same factor in $V$.
+
+Put $D_*=10^{24}$. The verifier checks positivity of every overlap
+and rounds each down in units of $1/D_*$. For an overlap $q$ this
+uses the integer square root of $\lfloor D_*^2q^2\rfloor$, since
+$q^2$ is rational. The prefix sums used in the cell bounds then
+have absolute error at most $m^2/D_*$ per entry. For the signed
+combination in $C_*$ we subtract $18^2m^2/D_*$ from the computed
+squared norm before taking the maximum with zero. All cell
+contributions and the individual terms in $T_{\rm low}$ are
+rounded down at the same precision.
+
+Here are the resulting lower bounds rounded down to units of $10^{-7}$.
+Only $\eta$ changes in the second row.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\hline
+$\eta$ & $T_{\rm low}$ & $A_*$ & $B_*$ & $C_*$ & Surplus\\
+\hline
+$1/140$ & 5920267 & 1789582 & 1740224 & 550306 & 379\\
+$1/112$ & 5920267 & 1789582 & 1733790 & 547104 & $-9257$\\
+\hline
+\end{tabular}
+\end{center}
+The first margin survives smooth approximation. The weighted mean
+score exceeds one, hence some $n$ gives two primes or one prime
+followed by a squarefree triple. The latter has every factor at
+least $(3N)^{1/140}>p^{1/140}$. Choosing a positive difference
+that occurs infinitely often gives distance 42 at exponent $1/140$.
+The second row shows where this particular
+lower bound falls short.
+
+\begin{leanbox}[The distance-42 certificate]{ConferenceNotes.Conf2Round23.Island2}
+Theorems \texttt{sym42\_admissible} and \texttt{sym42\_margins}
+check the tuple, the support inequalities and both rational margins.
+The four contributions in each row are inputs computed by
+\texttt{verify\_sym42.py}.
+\end{leanbox}
+
+\subsection{Extending the last coordinate to one fifth}\label{sec:fifth}
+We now prove Theorem~\ref{thm:spare}. A larger $\delta$ gives the
+weight access to more divisors at the last position. The cost is
+a smaller radius for the prime positions on the additional
+intervals. Taking $\delta=1/5$ still gives $3\delta<1$, so at
+most two factors of a triple can lie below $N^\delta$.
+The three spare terms in Section~\ref{sec:stairs} therefore still
+exhaust the cases. Use $1+c_3(5)$ in $A_*$, where
+\[
+ c_3(5)=\frac{\log^2 4-\log^2 2}{2}
+          +\sum_{j\ge1}\frac{4^{-j}-2^{-j}}{j^2}.
+\]
+This follows by integrating \eqref{eq:buchdelay} as before, with
+the same tail bound $2^{-64}$ after 64 terms.
+
+Use the tuples already displayed for $D=42,48,56,130$, and for
+$D=76$ take
+\[
+ 0,6,10,16,18,22,28,30,36,42,46,48,52,58,60,66,70,72,76 .
+\]
+The last position is always $D$. Put $m=h/5$, $e=1/(10^4h)$, and set
+\[
+ R_i=\frac14-\frac{(i-u)_+}{h}-e,\qquad
+ Y_i=\frac14-\frac{u+i}{h}-e .
+\]
+In every row $0<u<h/20$. Thus $Y_i>0$, and the three support
+maxima are $1/4+u/h-e$, $1/4-u/h-e$ and $1/4-e$ respectively.
+They satisfy the three strict inequalities in
+Section~\ref{sec:enlarged}.
+
+In the table $q$ is the degree bound on $a+|\lambda|$, and $s$
+is the knot spacing. For $i-1=sj+l$, $0\le l<s$, use
+$H_i=(s-l)K_j+lK_{j+1}$ with the $1+m/s$ vectors from
+\texttt{fifth.json}. We use the same basis order and clear
+denominators with $(k+2q+1)!$. In the overlap formula the
+radius ratio now has exponent $k/2$ in place of $11/2$.
+The last two columns specify
+the lower cutoff $\eta=j_0/h=1/t$ and its comparison value $j'/h$.
+\begin{center}
+\begin{tabular}{rrrrrrrrr}
+\hline
+$D$ & $t$ & $k$ & $h$ & $u$ & $q$ & $s$ & $j_0$ & $j'$\\
+\hline
+42  & 92 & 11 & 4600 & 110 & 10 & 40 & 50 & 55\\
+48  & 42 & 12 & 2520 & 58 & 9 & 24 & 60 & 65\\
+56  & 26 & 14 & 1300 & 28 & 8 & 13 & 50 & 55\\
+76  & 18 & 18 & 900 & 16 & 8 & 10 & 50 & 55\\
+130 & 13 & 28 & 780 & 9 & 8 & 12 & 60 & 67\\
+\hline
+\end{tabular}
+\end{center}
+The following lower bounds are in units of $10^{-7}$. The prime
+term and $A_*$ are unchanged at the comparison cutoff. A prime
+on a column heading denotes that comparison.
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrrr}
+\hline
+$D$ & $T_{\rm low}$ & $A_*$ & $B_*$ & $C_*$ & Surplus &
+$B_*'$ & $C_*'$ & Surplus$'$\\
+\hline
+42 & 5869343 & 1371878 & 1749370 & 1009882 & 473 & 1745419 & 1006287 & $-7073$\\
+48 & 5962780 & 1403208 & 1698255 & 942963 & 7206 & 1685160 & 931018 & $-17834$\\
+56 & 6136485 & 1432103 & 1601741 & 839862 & 10191 & 1567268 & 809139 & $-55005$\\
+76 & 6489064 & 1421750 & 1432593 & 696769 & 40176 & 1373181 & 646061 & $-69944$\\
+130 & 7263491 & 1255960 & 1096741 & 477869 & 94061 & 994762 & 398801 & $-86986$\\
+\hline
+\end{tabular}
+\end{center}
+Each unprimed surplus is positive. Fix a sufficiently close smooth
+approximation in each row. Two prime positions supply a positive
+prime difference. Otherwise a prime precedes the spare position,
+where every factor exceeds $p^{1/t}$. One of the finitely many
+differences recurs infinitely often, as required. The negative
+entries describe only the failure of these particular lower bounds.
+
+\begin{leanbox}[Five roughness exponents]{ConferenceNotes.Conf2Round23.Island2}
+Theorems \texttt{fifth\_tuples} and \texttt{fifth\_margins} check
+the five tuples, the support inequalities and all ten subtractions.
+The script \texttt{verify\_fifth.py} computes the input bounds.
+\end{leanbox}
+
+\subsection{A second calculation at distance 42}\label{sec:radial}
+
+The two smallest positive margins in this section occur at distance
+42. We calculated all four contributions again from the knots on both
+meshes. The script \texttt{verify\_radial.py} evaluates the same
+cell inequalities using radial coordinates and integer arithmetic.
+It imports neither of the preceding verifiers.
+
+For padded exponent lists $p,q$ of length $r$, define $D(p,q)$
+by $D(\varnothing,\varnothing)=1$ and
+\[
+ D(p,q)=\sum_{i,j}\binom{i+j}{i}
+           D(p\setminus\{i\},q\setminus\{j\}).
+\]
+Take each distinct value in each list once, including zero when
+present, and remove just one occurrence. This enumerates the
+choices for the first coordinate of the two distinct-permutation
+sums. Write $v=\sum x_i$ and $n=r+|p|+|q|$, where $|p|$ sums the
+entries. Integrating on the slices of constant $v$ by the simplex
+monomial formula gives the contribution of two basis elements
+with slack powers $a,b$ to the overlap at ratio $s$ as
+\[
+ \frac{D(p,q)s^{|p|}}{(n-1)!\,a!\,b!}
+ \int_0^1 v^{n-1}(1-sv)^a(1-v)^b\,dv
+\]
+before the external normalization. For the projection first
+integrate out the chosen coordinate, then use the reduced lists
+and new slack powers. Set $s=1$ and integrate up to $Y_i/R_i$.
+Expanding the radial integrand now gives a polynomial in the upper
+limit. The script clears denominators by $(32!)^2$ and checks each
+division for zero remainder.
+
+With $D_0=2^{80}$, the square root of the radius ratio is rounded
+down in units of $D_0^{-2}$. Its rational multiplier is checked
+to lie in $[0,1]$. Rounding the product down in units of $D_0^{-1}$
+therefore costs less than $2/D_0$ per entry. The error in the
+squared norm of the signed cell sum is at most
+$2\cdot18^2m^2/D_0$. For the logarithm in $B_*$ expand
+$-\log(1-z)$ with $z=1-1/x$ for argument $x$. Since $z\le5/6$,
+rounding 320 terms down and omitting the tail costs at most
+$321/D_0$. For $c_3$ the substitution $w=(v-3)/(v-2)$ gives
+the integrand
+\[
+ -\log(1-w)\left(\frac1{1-w}-\frac1{2-w}\right).
+\]
+Its degree-$l$ coefficient lies between zero and $l$.
+At upper endpoint $w_*$ the integrated tail beyond degree 200
+is at most $w_*^{202}/(1-w_*)$.
+
+Each contribution to the cell bound lies in a certified interval
+of width $10^{-12}$. The following intervals enclose the sum minus
+one before rounding the individual contributions to seven places.
+\begin{center}
+\begin{tabular}{rcrr}
+\hline
+$h$ & $\eta$ & Lower endpoint $\times 10^{12}$ &
+Upper endpoint $\times 10^{12}$\\
+\hline
+4600 & $1/92$   & $47495297$   & $47495301$\\
+4600 & $55/4600$& $-707145157$ & $-707145153$\\
+5600 & $1/140$  & $37964499$   & $37964503$\\
+5600 & $1/112$  & $-925559550$ & $-925559546$\\
+\hline
+\end{tabular}
+\end{center}
+All sixteen floors agree with the first calculations. The upper
+endpoints here bound the numerical expressions obtained after the
+cell inequalities. They give no upper bound for the continuous score.

@@ -1,0 +1,774 @@
+\section{Consecutive primes in a prescribed residue class}\label{sec:relative50}
+
+Fix $D\ge 1$ and $(a,D)=1$. In a list of possible prime positions
+$n+Dh$ with $n\equiv a\pmod D$, no prime dividing $D$ can divide
+any of the entries. This changes the finite optimization in the
+congruence problem of Banks, Freiberg and Turnage-Butterbaugh
+\cite[Corollary~4]{BFTBrelative}.
+
+Let $L_D(k)$ be the least diameter of a set $T$ of $k$ integers
+missing a class modulo each prime $p\le k$ with $p\nmid D$.
+Equivalently, $DT$ is admissible. Put $e_D=2$ for odd $D$ and
+$e_D=1$ otherwise. Let $S$ be the set of odd prime divisors of $D$
+up to $47$.
+
+\begin{theorem}\label{thm:relative50}
+There are infinitely many pairs of consecutive primes in the full
+prime sequence, both congruent to $a$ modulo $D$, with gap at most
+\[
+ D L_D(50)=D e_D d(S).
+\]
+The function $d$ takes $65$ distinct values on the $2^{14}$ choices
+of $S$. For $S$ contained in $\{3,5,7\}$ it is given by
+\[
+\begin{array}{c|rrrrrrrr}
+\prod_{p\in S}p &1&3&5&15&7&21&35&105\\ \hline
+d(S)&123&85&100&70&108&73&90&61
+\end{array}
+\]
+For arbitrary $S$, the row gives upper bounds using only the
+intersection with $\{3,5,7\}$. Moreover $d(S)\le 50$ exactly when
+$S$ contains all odd primes through $23$, and $d(S)=49$ exactly
+when $S$ contains all odd primes through $47$.
+\end{theorem}
+
+The optimality here concerns the diameter of the relative tuple.
+The prime gaps themselves may be smaller. For example, $D=6$ gives
+a gap at most $510$ within either specified reduced class, while
+$D=30$ gives at most $2100$ within each of the eight classes.
+
+\begin{lemma}\label{lem:relativeBV}
+Suppose $0<\vartheta<1/2$, $0<\varepsilon<1$,
+$(1+\varepsilon)\vartheta<1$ and
+$M_{k,\varepsilon}>2m/\vartheta$ in the notation of
+\cite[Theorem~26]{Polymath8b}. Then infinitely many blocks of
+$m+1$ consecutive primes are congruent to $a$ modulo $D$ and
+have diameter at most $D L_D(k)$.
+\end{lemma}
+\begin{proof}
+Translate a minimizing set $T$ so that $\min T=0$. Use the monic
+shifts $H=DT$ and put $R=\max H$. As in the proof of
+\cite[Theorem~1]{BFTBrelative}, for each $t\in[0,R]\cap\mathbb Z$
+outside $H$ choose a distinct prime $q_t>\max(D,R)$ and prescribe
+$n\equiv-t\pmod {q_t}$. This makes $n+t$ composite for all sufficiently
+large $n$ without excluding any candidate. Also prescribe
+$n\equiv a\pmod D$.
+
+Here are details of the fixed progression in the sieve. In
+\cite[Lemma~18 and the proof of Theorem~26(i)]{Polymath8b} take
+$W=\prod_{p\le\log\log\log x}p$ and replace it by
+$W'=\operatorname{lcm}(W,D)$. Eventually $W$ contains every $q_t$
+and every prime factor of $D$. Complete the prescribed congruences
+to a single class $b$ modulo $W'$ with $b+h$ coprime to $W'$ for
+all $h\in H$, using admissibility at the remaining primes.
+
+For clarity, the possible repeated prime factors in $W'$ cause
+no change to the following Bombieri--Vinogradov argument.
+The divisor variables in \cite[Theorems~19(i) and~20(i)]{Polymath8b}
+obey exactly the old coprimality restrictions, since $W,W'$ have
+the same prime divisors. After pairing divisors at each shift, write
+$Q$ for the product of their least common multiples, omitting the
+prime slot in a prime sum. The surviving least common multiples
+are pairwise coprime and coprime to $W'$, since $W$ contains the
+prime divisors of all nonzero shift differences. In the ordinary
+sum the count is $x/(W'Q)+O(1)$. In the prime sum the progression
+is primitive modulo $W'Q$, so the main term has denominator
+$\varphi(W')\varphi(Q)$. Thus the divisor sums in the main terms
+are unchanged. For the errors, $W'/W$ is bounded in terms of $D$,
+so the strict support bounds in \cite[(87),(90)]{Polymath8b}
+still give a power saving in summing the ordinary errors and leave
+the prime moduli below $x^\vartheta$. Each modulus has at most a
+fixed divisor power of representations. The Cauchy--Schwarz and
+Bombieri--Vinogradov estimate following \cite[(45)]{Polymath8b}
+applies to all these moduli, including those with repeated factors.
+Both normalizations in \cite[(13),(14)]{Polymath8b} acquire the
+same factor $W/W'$, as $\varphi(W')/W'=\varphi(W)/W$.
+
+Consequently the positive weighted sum of Lemma~18 occurs on
+the specified class. At least $m+1$ entries are prime, and no
+intervening prime lies outside the candidate list. Taking the first
+$m+1$ primes in this interval proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:relative50}]
+Take $\varepsilon=1/25$ and $\vartheta=999/2000$.
+By \cite[Theorem~27(i)]{Polymath8b},
+$M_{50,1/25}>4.0043$ and $4.0043\vartheta>2$.
+Lemma~\ref{lem:relativeBV} gives the prime assertion. If $D$ is
+odd, all indices in a relative tuple have the same parity.
+Translation and division by two preserve every odd-prime condition,
+and doubling reverses the construction. Hence $d(S)$ is the
+minimum diameter with only the odd-prime conditions outside $S$.
+
+We describe the full finite certificate. A proposed upper bound
+$d$ is checked by exhibiting $50$ distinct elements of $[0,d]$ and
+testing the missing residues. To exclude diameter $d-1$, start with
+all integers of $[0,d-1]$, requiring $0$ by translation. Process
+the required primes in order. Skip a prime if a residue is already
+missing, since all further steps take subsets. Otherwise branch
+by deleting one entire nonzero residue class. Every solution
+containing zero survives at least one branch, since it must omit
+such a class. Prune whenever fewer than $50$ entries remain.
+If all tests are exhausted with at least $50$ entries, any $50$
+including zero suffice.
+
+Adding primes to $S$ relaxes the problem. Thus each upper witness
+works on all supersets of its mask, and each lower bound works on
+all subsets. The file \texttt{r23\_relative50.json} gives $315$
+upper witnesses and $362$ lower tests. In increasing order of odd
+primes, bit zero corresponds to $3$ and a set bit exempts the prime.
+The verifier \texttt{r23\_relative50.py} executes the two tests,
+propagates the bounds and checks equality for all $16384$ masks.
+Counting the distinct results and restricting to the first eight
+masks gives the asserted data.
+
+The two smallest possible diameters also have short proofs.
+A block of $50$ integers fills every odd class system through $47$.
+Removing one point from $[0,50]$ cannot open a hole at any prime
+through $23$, since each class occurs at least twice. Conversely,
+removing $25$ opens its class at every prime from $29$ to $47$.
+\end{proof}
+
+\subsection{A bound depending only on the index of a multiplicative subgroup}
+
+\begin{theorem}\label{thm:coset-pool}
+Let $k\ge2$. Fix a coset of a subgroup of index $h$ in
+$(\mathbb Z/D\mathbb Z)^\times$. Put
+\[
+ y=h(k-1)+1,\qquad
+ L=\left\lfloor(y-1)\prod_{p\le y}\frac p{p-1}\right\rfloor .
+\]
+There is an admissible $k$-tuple of diameter at most
+$2\lfloor L/2\rfloor$ all of whose entries belong to this coset.
+In particular, if $k=50$, infinitely many pairs of consecutive
+primes in the full prime sequence lie in the coset with this gap
+bound, uniformly in the choice of fixed $D$.
+\end{theorem}
+\begin{proof}
+Write $G$ for the quotient of order $h$ and $g$ for the desired
+element of $G$. Each prime power exactly dividing $D$ gives a
+local map to $G$ by the Chinese remainder theorem. Write $B$ for
+the subgroup generated by the local images at primes larger than
+$y$. We construct a common translation of a subset of
+$\{0,\ldots,L\}$ one prime at a time.
+
+First choose independently uniform translation residues at all
+$p\le y$, modulo the exact prime power in $D$ if present and
+modulo $p$ otherwise. Require each translated entry to be a unit
+at every such prime and to have partial image $g$ modulo $B$.
+For each entry, conditional on being a unit, the partial image
+is uniform in $G/B$ by surjectivity. The expected number of
+successes is
+\[
+ (L+1)\prod_{p\le y}(1-1/p)\frac{|B|}{h}>|B|(k-1).
+\]
+Fix a choice retaining $N=|B|(k-1)+1$ successes, discarding any
+excess.
+
+Process the remaining prime powers $p^e\parallel D$ successively.
+Let $B$ now denote the subgroup generated by the images still
+to be processed, and $B'$ the subgroup left after this step.
+For every retained entry the partial image is $g$ modulo $B$.
+A uniform translation residue modulo $p^e$ gives a unit of the
+required partial image modulo $B'$ with probability
+$(1-1/p)|B'|/|B|$, since the current local image surjects onto
+$B/B'$. As $p>y\ge N$, the expectation is strictly greater than
+$(N-1)|B'|/|B|=|B'|(k-1)$. Keep $|B'|(k-1)+1$ successes.
+Rounding at each step avoids accumulating a product of local
+losses over the large primes.
+
+At the end $B$ is trivial and $k$ entries remain. Realize the
+chosen translation by the Chinese remainder theorem. The tuple
+misses zero at primes through $y$ and misses a class by size at
+all larger primes. Its diameter is even by the condition at two.
+For the last assertion use the proof of Lemma~\ref{lem:relativeBV}
+on these shifts with $n\equiv0\bmod D$, since each shift is
+already a unit. Block all other positions between the extreme
+shifts and use the parameters of Theorem~\ref{thm:relative50}.
+\end{proof}
+
+For $k=50$ and $h=3,4,5,6,8$ the resulting gap bounds are
+$1318,1876,2430,3016,4200$, respectively. At $k=3560$ and
+$h=4$ the diameter bound is $242628$. The file
+\texttt{r23\_cosets.py} checks the floors in \texttt{r23\_cosets.json}
+by integer products, including failure of the strict expectation
+test with $L$ positions instead of $L+1$.
+
+\subsection{Linear dependence on a prime index}
+
+\begin{theorem}\label{thm:prime-index}
+For every fixed modulus $D$ and coset of a subgroup of prime
+index $h$ in $(\mathbb Z/D\mathbb Z)^\times$, infinitely many
+pairs of consecutive primes in the full prime sequence lie in
+the coset with gap at most $354h$. For $h=3$ one may use $888$.
+\end{theorem}
+\begin{proof}
+It suffices to construct 50 admissible shifts in the coset, by
+Theorem~\ref{thm:coset-pool} and its proof. Call a prime $p$
+active if its local image in the quotient is nontrivial. Then
+the image is the whole quotient and
+$p=h$ or $h\mid p-1$, by the order of the local unit group.
+Every inactive prime above 47 can be left until the end. After
+selecting 50 shifts we can avoid zero there by translation if
+it divides $D$, without affecting the quotient.
+
+Put $y=49h+1$ and
+\[
+ C=49\prod_{p\le47}\frac p{p-1}=\frac{81013146586099}{229323571200}.
+\]
+In the first averaging step of Theorem~\ref{thm:coset-pool}
+we may therefore restrict to primes through 47 and active primes
+through $y$. For $h\ge1400$, every additional factor comes
+from $h$ or $2ih+1$ with $1\le i\le24$. The cost per unit of
+index is at most
+\[
+ F(h)=C\frac{h}{h-1}\prod_{i=1}^{24}
+ \left(1+\frac1{2ih}\right)
+ \le F(1400)<354<F(1399).
+\]
+Hence $354h+1$ initial positions suffice. The same argument
+with $C<354$ covers any $h$ if all active primes are at most 47.
+
+For the 222 primes $h<1400$ use the following finite construction
+when the largest active prime $q$ exceeds 47. Start with the
+even shifts $2j$, $0\le j\le177h$, excluding one class of $j$
+at each odd prime through 47. Let $n$ be the remaining size.
+The certificate ensures that, processing in increasing order all
+\[
+ 47<p\le y,\qquad p=h\ \text{or}\ h\mid p-1,
+\]
+the recurrence $n\gets n-\lfloor n/p\rfloor$ finishes above $49h$.
+Each step can be realized by deleting a least populated class
+and trimming any excess. If $q\le y$, stop just before $q$.
+Since $n-\lfloor n/q\rfloor>49h$, we have $n(1-1/q)>49h$.
+If $q>y$, finish the recurrence and trim to $n=y$, again giving
+$n(1-1/q)>49h$. In this case all other active primes above $y$
+miss a class by size. Fix translations at the other active primes
+to make every retained shift a unit there. Varying the translation
+at $q$ gives each shift probability $(1-1/q)/h$ of being a unit
+in the required coset. Thus some choice retains 50 shifts.
+
+The data in \texttt{r23\_index.json} specify the 14 exclusions
+for each $h$, in prime order. The verifier \texttt{r23\_index.py}
+checks both products, the counts and each recurrence, including
+failure one below its least sufficient starting count.
+
+For $h=3$ the same file gives 149 shifts in $[0,888]$. The only
+primes at which they fill all classes are 53 and 59, neither of
+which can be active. If $q\ge79$, use the preceding translation
+argument since $149\cdot78>147\cdot79$.
+
+Otherwise the only possible local factors are
+\[
+ 9,7,13,19,31,37,43,61,67,73.
+\]
+Indeed a cubic character at $3$ factors through 9, since all units
+congruent to 1 modulo 9 are cubes modulo any higher power of 3.
+At the other primes the higher unit kernel has order prime to 3.
+For each factor use its least positive primitive root, assigning
+its powers the exponent modulo 3. The character is a linear
+combination of these labels over $\mathbb F_3$. Normalize its
+first nonzero coefficient to 1 and test all three targets.
+
+The C++17 verifier \texttt{r23\_small3.cpp} checks all
+$3(3^{10}-1)/2=88572$ cases. Try odd shifts $2j+1$ for 445
+successive indices starting at $0,37,74,\ldots$. Discard nonunits
+at active factors and entries of the wrong label. At each odd
+prime through 47 in order, delete a least populated class of the
+shifts, breaking ties by least residue. The first 50 survivors
+give the witness. The largest starting index needed is 1702.
+The verifier checks all selected labels and omitted classes
+directly. As before, inactive prime factors of $D$ can be handled
+by a final translation preserving every active component.
+\end{proof}
+
+\subsection{Cyclic quotients of prime-power order}
+
+\begin{theorem}\label{thm:cyclic-power}
+Suppose the quotient of $(\mathbb Z/D\mathbb Z)^\times$ by the
+specified subgroup is cyclic of order $h=\ell^a$, with $\ell$
+prime and $a\ge1$. In any specified coset there are infinitely
+many pairs of consecutive primes in the full prime sequence
+with gap at most $438h$.
+\end{theorem}
+\begin{proof}
+We compute the required number of shifts backwards. As in
+Theorem~\ref{thm:coset-pool}, let $B$ be generated by the local
+images at the active primes still to be processed. An entry
+must have the correct partial image modulo $B$. Start at the end
+with $B$ trivial and a requirement of $X+1=50$ entries.
+
+On adjoining a prime $p>47$ to the remaining list, let $B^+$
+be the enlarged subgroup and $c=[B^+:B]$. Replace $X$ by
+\[
+ X^+=cX+\left\lfloor\frac{cX}{p-1}\right\rfloor.
+\]
+Indeed, going forwards, each entry correct modulo $B^+$ has
+probability $(1-1/p)/c$ of being a unit correct modulo $B$
+after the local translation. With $X^++1$ entries the expected
+count exceeds $X$. At the end of the backwards calculation
+we will have $X/|B|<60.7$. The initial translation at primes
+through 47 on $438h+1$ consecutive positions then suffices, since
+the expected count correct modulo $B$ and coprime to all these
+primes is
+\[
+ \frac{438h+1}{P}\frac{|B|}{h}>60.7|B|,
+ \qquad P=\prod_{p\le47}\frac{p}{p-1}
+ =\frac{11573306655157}{1605264998400}.
+\]
+Inactive primes above 47 and the deduction for consecutive primes
+are handled as in Theorem~\ref{thm:prime-index}.
+
+For the backwards calculation, assign each active $p>47$ to
+the stage $d=\gcd(h,p-1)$, except that $p=\ell$ is assigned
+to $d=h$. Visit stages $d=\ell,\ell^2,\ldots,h$ in this order.
+At stage $d$ all images encountered so far lie in the unique
+subgroup of order $d$. This follows from cyclicity and the order
+of the local unit group. In particular, the quantity
+$Y=dX/|B|$ is integral. It is multiplied by $\ell$ on passing
+to the next stage, starting at $Y=49$ for $d=1$. Within a stage
+one prime costs at most
+\[
+ Y\longmapsto Y+\lfloor Y/(p-1)\rfloor ,
+\]
+since $d/|B^+|$ times the floor in the formula for $X^+$ is
+at most the floor of the product. This bound permits inserting
+unused primes as well.
+
+Every ordinary charge has $p=1+id$. At a nonfinal stage omit
+$i$ divisible by $\ell$, since such primes belong to later
+stages. Indices $i\ge61$ cost zero while $Y/d<61$. We prove
+the stronger bound $Y/d<60.7$ for the truncated calculation, so
+any omitted large indices can be processed last at their stages.
+
+For $\ell=2,3,5,7,11$, visit each $d$ up to and including
+the first $d\ge8192$. Multiply the previous continuing value
+by $\ell$, then apply the charge for each $i=60,\ldots,1$
+with $1+id$ prime and greater than 47, reversing this order at
+$d=4$. Compute both the continuing value (skip $\ell\mid i$)
+and the terminal value (no skips). The 37 rows of
+\texttt{r23\_cyclic.json}, checked by \texttt{r23\_cyclic.py},
+all give both values divided by $d$ at most $60.66$. At $d=8192$
+the values are $496880,496897$. In particular the same majorant
+would fail with 437 in place of 438, since $496897P/8192>437$.
+
+For the remaining stages use $1+x\le(1-x)^{-1}$ and
+$\prod(1-x_i)\ge1-\sum x_i$ for $0\le x_i<1$.
+Each ordinary charge multiplies $Y/d$ by at most $1+1/(id)$.
+Since $\sum_{i=1}^{60}1/i<5$, the sum of $1/(id)$ after
+the last computed stage is at most $5/8192$. Thus the ratio is
+at most $60.66/(1-5/8192)<60.7$.
+
+Finally, for $\ell\ge13$ every ordinary $i$ is even, so
+$\sum_{2\mid i,\,1\le i\le60}1/i<2$. Over all stages the sum of
+$1/(id)$ is at most $2/(\ell-1)$. The exceptional prime
+$p=\ell$ costs at most $53/52$ as it occurs only for $\ell>47$.
+Hence $Y/d\le49(53/52)/(1-2/12)<60.7$ in this case as well.
+\end{proof}
+
+\subsection{Dependence on the number of generators}
+
+\begin{theorem}\label{thm:rank-power}
+Let the quotient $G$ have prime-power order $h$ and be generated
+by $r\ge1$ elements. For every fixed modulus and specified coset,
+infinitely many pairs of consecutive primes in the full sequence
+lie in that coset with gap at most
+\[
+ \left\lfloor61h\prod_{p\le W}\frac{p}{p-1}\right\rfloor,
+ \qquad W=100(64r^2)^r.
+\]
+This is $O(hr\log(2r))$. For $r=2$ one can use $542h$.
+\end{theorem}
+\begin{proof}
+Write $\ell^a$ for the exponent of $G$. Again assign $p$ to
+stage $d=\gcd(\ell^a,p-1)$, with $p=\ell$ assigned to the final
+stage $\ell^a$. At each stage all images encountered in the
+backwards calculation lie in $G[d]$, the subgroup killed by $d$.
+Indeed, the local unit group is cyclic at each prime under
+consideration, which is odd. By the structure theorem for finite
+abelian groups, $|G[d]|$ divides $d^r$. Thus in the preceding
+proof we can take the integer $Y=d^r X/|B|$. It starts at 49,
+is multiplied by $\ell^r$ on advancing a stage, and within
+a stage obeys the same upper update
+$Y\gets Y+\lfloor Y/(p-1)\rfloor$.
+
+For the first assertion include all primes through $W$ in the
+initial simultaneous averaging, so the backwards calculation
+only processes primes above $W$. Put $T=64r^2$. While
+$Y/d^r<61$, an ordinary prime $p=1+id$ with nonzero increment
+must satisfy $W\le id<61d^r$. Hence $d>T$ and $i\le100d^{r-1}$.
+The sum of the relative increment bounds $1/(id)$ is at most
+\[
+ \sum_{j\ge0}\frac{1+\log 100+(r-1)\log(2^jT)}{2^jT}
+ =\frac2T\bigl(1+\log 100+(r-1)\log(2T)\bigr)
+ \le\frac{3}{16}.
+\]
+Here we used the decreasing harmonic majorant
+$(1+\log(100d^{r-1}))/d$, and the last inequality follows
+from $\log 100,\log128<5$ and $\log r\le r-1$.
+The exceptional prime costs a factor at most $101/100$.
+Since $49(101/100)/(1-3/16)<61$, a first crossing is impossible.
+The initial averaging now proves the stated bound.
+
+For an elementary estimate of the product, take independent
+nonnegative integers $E_p$ with probability $(1-1/p)p^{-j}$
+at $j$ for $p\le W$. Then $Z=\prod_{p\le W}p^{E_p}$ satisfies
+\[
+ \mathbb E\log Z=\sum_{p\le W}\frac{\log p}{p-1}
+ \le\frac3W\sum_{p\le W}\lfloor W/p\rfloor\log p
+ \le\frac3W\log(W!)\le3\log W,
+\]
+using $\lfloor W/p\rfloor\ge W/(3(p-1))$. With probability at
+least half, $Z\le W^6$. Summing the probabilities of these
+integers gives $\prod_{p\le W}p/(p-1)\le2(1+6\log W)$.
+
+For the sharper two-generator bound revert to initial averaging
+through 47. At stage $d$ process indices $i$ in decreasing order,
+starting at $\lfloor Y/d\rfloor$ using the incoming $Y$.
+Larger indices processed first have zero cost. As before, on a
+continuing stage skip multiples of $\ell$, and on the terminal
+stage include them. For $\ell=2$ compute through $d=65536$,
+and for $3\le\ell\le47$ through the first $d\ge512$.
+The 56 rows of \texttt{r23\_rank.json} bound both versions of
+$Y/d^2$ by $75.144$ and $63$, respectively. The verifier
+\texttt{r23\_rank.py} omits $id+1\le47$ and strikes composites
+by primes through 8192, starting each progression at the square
+of its sieving prime. Charging any remaining composites only
+increases the bound.
+
+While $Y/d^2<76$, an ordinary charge requires $i\le76d$.
+For a last computed stage at least $D_0$, the remaining sum of
+relative increment bounds is at most
+\[
+ \sum_{j\ge1}\frac{1+\log_2(76\cdot 2^jD_0)}{2^jD_0}
+ \le\frac{3+\lceil\log_2(76D_0)\rceil}{D_0}.
+\]
+This gives $26/65536$ and $19/512$ respectively. For $\ell\ge53$
+use only even indices and sum from $j=0$ with $D_0=53$,
+replacing $76$ by $38$ and halving the sum. This gives at most
+$13/53$, with an additional factor $53/52$ for $p=\ell$.
+All three cases close since
+\[
+ \max\left\{\frac{63}{1-19/512},
+             \frac{49(53/52)}{1-13/53}\right\}
+ <\frac{75.144}{1-26/65536}<76.
+\]
+Multiplying the middle expression by $P$ gives less than $542$.
+The terminal row $d=65536$ already gives
+$322740297169P/65536^2>541$ for this majorant.
+\end{proof}
+
+\subsection{Quotients involving several primes}
+
+\begin{theorem}\label{thm:mixed-order}
+Let $G$ be a quotient of $(\mathbb Z/D\mathbb Z)^\times$ of order
+$h>1$. Write $r_\ell$ for the minimum number of generators of
+its $\ell$-primary part and put $R=\sum_{\ell\mid h}r_\ell$,
+summing over primes. In every specified fiber of this quotient
+there are infinitely many pairs of consecutive primes in the
+full sequence at distance at most
+\[
+ \left\lfloor61h\prod_{p\le W}\frac{p}{p-1}\right\rfloor,
+ \qquad W=100(128R^3)^R.
+\]
+This is $O(hR\log(2R))$. If $G$ is cyclic of order $2^a3^b$,
+one may use $545h$.
+\end{theorem}
+\begin{proof}
+The subgroups killed by different prime powers need not be
+nested. Instead, at stage $d$ use the product of the subgroups
+of the primary parts killed by the largest power $u_\ell$ of
+each $\ell$ not exceeding $d$, allowing $u_\ell=1$.
+The order of this product divides
+$M=\prod_{\ell\mid h}u_\ell^{r_\ell}\le d^R$.
+Visit the prime powers of primes dividing $h$ in increasing order.
+For each active $p>W$ with $p\nmid h$ assign it to the first stage
+for which the part of $p-1$ supported on primes dividing $h$
+divides $\prod_{\ell\mid h}u_\ell$. This is the largest of the
+powers $\ell^{v_\ell(p-1)}$, so $p=1+id$ at this stage.
+The local image has order dividing $\gcd(h,p-1)$, hence lies
+in the indicated product. Save active $p>W$ dividing $h$ for last.
+
+Use $Y=MX/|B|$ as in Theorem~\ref{thm:rank-power}.
+It is integral and $Y/M$ is unchanged between stages.
+While $Y/M<61$, a nonzero ordinary charge requires
+$W\le id<61d^R$, hence $d>T=128R^3$.
+For each prime dividing $h$, its powers above $T$ at least
+double. The harmonic majorant from that theorem thus bounds
+the total relative charges from ordinary primes by
+\[
+ \frac{2R}{T}(1+\log 100+(R-1)\log(2T))
+ \le\frac{6+(R-1)(6+3(R-1))}{64R^2}\le\frac3{32}.
+\]
+For the saved primes use the recurrence for $X$ directly.
+Each increases $X/|B|$ by a factor at most $1+1/W$.
+Together they cost at most $(1-R/W)^{-1}\le101/100$.
+Thus $49(101/100)/(1-3/32)<61$ precludes a first crossing,
+and the same initial averaging and product estimate apply.
+
+For the cyclic case start instead at 47, with $(u,v)=(1,1)$
+and $Y=49$. Here $M=uv$, where $u$ and $v$ are powers of 2 and 3.
+Grow these powers one at a time, first multiplying the indicated
+coordinate by each successive digit of
+\[
+ 22323223223232,
+\]
+then always taking the smaller of $2u,3v$ as the new power.
+Whenever a coordinate reaches $d=q^j$, multiply $Y$ by $q$
+and visit primes $p=1+id>47$ with $q\nmid i$ for which $i$
+is not divisible by the next power of the other prime.
+This visits each eligible prime once, exactly when both parts
+of $p-1$ first fit. In decreasing order from $\lfloor Y/d\rfloor$
+apply $Y\gets Y+\lfloor Y/(id)\rfloor$ as before.
+The 26 rows of \texttt{r23\_mixed.json}, checked by
+\texttt{r23\_mixed.py} with the same partial sieve through 8192,
+end at $(u,v,Y)=(65536,59049,292384313371)$.
+
+Put $D_0=65536$. Each sequence of remaining powers begins
+at least at $2D_0$. While $Y/M<76$, only $i\le76d$ can cost
+anything. The harmonic sum through $76d$ is at most
+$1+\log(76d)$, halved for $d$ a power of 3 since $i$ is even.
+As $76D_0<(8/3)^{16}$, the remaining relative charges sum to
+at most
+\[
+ \frac32\sum_{j\ge1}\frac{17+j}{2^jD_0}
+ <\frac{29}{D_0}.
+\]
+Writing $x=292384313371/(65536\cdot59049)$ gives
+$x/(1-29/D_0)<76$ and $544<Px<Px/(1-29/D_0)<545$.
+Thus this calculation proves the claimed bound and falls short
+of $544h$.
+\end{proof}
+
+\subsection{Selecting the primes to average simultaneously}
+
+\begin{corollary}\label{cor:local-order}
+For consecutive prime pairs in a specified coset as above, one
+may replace $438h$ by $418h$ for cyclic prime-power quotients,
+$542h$ by $518h$ for two-generator prime-power quotients, and
+$545h$ by $535h$ for cyclic quotients of order $2^a3^b$.
+\end{corollary}
+\begin{proof}
+We can reserve an arbitrary finite set $S$ for the initial
+averaging, with factor $P_S=\prod_{p\in S}p/(p-1)$. In particular
+we can round separately at primes below 47. Include all primes
+through 47 in the construction even when absent from $D$, giving
+such primes trivial local maps and requiring a unit after translation.
+This ensures admissibility. The order in which we apply the maps
+$Y\mapsto Y+\lfloor Y/(p-1)\rfloor$ matters. For instance at $Y=9$
+the denominators $4,10$ in that order give 12, and in reverse give 11.
+
+Use three calculations C, R, M, respectively for cyclic $2$-groups,
+two-generator $2$-groups and the mixed cyclic case. Start $S$ with
+2 in C and R, and with 2 and 3 in M. In C and R assign every other
+prime to the stage $d=2^{v_2(p-1)}$, even when $d$ exceeds the
+exponent. This works since the subgroup order still divides
+$M=d$ or $M=d^2$, respectively. In the mixed case keep the stages
+and $M=uv$ of Theorem~\ref{thm:mixed-order}.
+
+The signed lists in \texttt{r23\_order.json} prescribe the first
+six, four and six stages respectively. Each list contains exactly
+once in absolute value every eligible $p-1\le120M$ at its stage.
+A negative entry places $p$ in $S$. Apply the positive entries in
+the listed order, after processing all larger denominators, which
+are free since the incoming $Y$ is at most $120M$. The remaining
+stages use decreasing indices as before. The exact replay
+\texttt{r23\_order.py} checks the lists independently by sieving
+and uses the partial sieve through 8192 for subsequent stages.
+It gives the following data at the last power of 2, $D_0=65536$,
+with $x=Y/M$ and $b$ the proposed coefficient.
+\[
+\begin{array}{c|r|r|r}
+ &x&P_S&b\\ \hline
+ \mathrm C&6216082/65536&116065721/26357760&418\\
+ \mathrm R&381900307161/65536^2&43402166822047/7460660183040&518\\
+ \mathrm M&400842651155/3869835264&
+ 6799673276806973953/1318643889513431040&535
+\end{array}
+\]
+While the normalized quantity is below 105, any further charge
+requires $i\le105d$. Each remaining sequence starts at least at
+$2D_0$, and $105D_0<(8/3)^{17}$. Thus the sum of the relative
+charges is bounded by
+$2\sum_{j\ge1}(18+j)/(2^jD_0)=40/D_0$. All three rows satisfy
+\[
+ x/(1-40/D_0)<105,\qquad b-1<P_Sx<P_Sx/(1-40/D_0)<b.
+\]
+In particular decreasing any coefficient by one fails for these
+specific lists and estimates.
+
+For odd $\ell$ the two-generator estimates in
+Theorem~\ref{thm:rank-power} already give less than $518h$.
+In the cyclic case use $S$ consisting of the primes through 47,
+and the full $\ell$-part of $p-1$ for every ordinary stage.
+For $\ell=3,5,7,11$ the same file checks $Y/d\le56$ in decreasing
+index order through the first $d\ge8192$, with $i\le60$.
+For $\ell=13$ the sum of $1/i$ for $1\le i\le60$ with $13i+1$
+prime above 47 is less than one. The later stages use the even
+indices as in Theorem~\ref{thm:cyclic-power}. Thus the three
+ranges $\ell\le11$, $\ell=13$, $\ell\ge17$ satisfy
+\[
+ P\max\left\{\frac{56}{1-5/8192},
+ \frac{49}{1-1/13-2/156},
+ \frac{49(53/52)}{1-2/16}\right\}<57.5P<418.
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:two-primary-factors}
+Suppose the quotient of order $h$ is a product of at most two
+cyclic groups of prime-power order. Every specified coset contains
+infinitely many pairs of consecutive primes in the full sequence
+at distance at most $535h$. One may use $518h$ unless the quotient
+is cyclic of order $2^a3^b$ with $a,b\ge1$.
+\end{theorem}
+\begin{proof}
+By Corollary~\ref{cor:local-order} it remains to treat the cyclic
+case of order $k^a l^b$ for primes $k<l$ with $(k,l)\ne(2,3)$.
+Average initially through 47. Increase powers $u$ of $k$ and $v$
+of $l$ from 1 by always taking the smaller next power $d$.
+Use the full $k$- and $l$-parts of $p-1$ for the ordinary primes
+as in Theorem~\ref{thm:mixed-order}, with $M=uv$. Save exceptional
+primes $p\in\{k,l\}$ above 47 for last at cost $p/(p-1)$ each.
+At every stage we may overcount by inserting ordinary charges
+even for these primes. All indices are processed in decreasing
+order. If both parts are 1, the local image is trivial and
+there is no need to process the prime above 47.
+
+After computing through a cutoff $D_0$, each remaining sequence
+of powers starts above $D_0$ and at least doubles. While
+$Y/M<76$, charges require $i\le76d$ in $p=1+id$ since $M\le d^2$.
+At least one sequence has only even indices $i$ because $l$ is
+odd. Summing the decreasing harmonic majorant bounds the remaining
+relative charges by
+\[
+ \frac32\sum_{j\ge0}\frac{1+\log(76D_0)+j\log 2}{2^jD_0}
+ \le \frac{3(2+\log(76D_0))}{D_0}.
+\]
+For $l>256$ take $D_0=256$. Up to that point only powers of
+$k$ occur. The 54 prefixes for $k\le256$ in the file below
+give at most $15578/256<61$ including the possible exceptional
+cost at $k$. Here one may set $l=257$ throughout since $v=1$
+and only indices $i\le60$ can cost anything, so none is divisible
+by $l$. For $k>256$ there are no stages and $49(257/256)<61$.
+Allow another factor $257/256$ for $l$.
+
+For $l\le256$ use $D_0=2048$, except that $(2,5)$ uses 4096.
+The file \texttt{r23\_two.py} checks all 1430 rows of
+\texttt{r23\_two.json} by the partial sieve of
+Theorem~\ref{thm:rank-power}, here striking by primes through 2048.
+The $(2,5)$ row gives $Y=909129294$ at $(u,v)=(4096,3125)$.
+Among the other rows the largest $Y/M$ including exceptional costs
+occurs at $(2,7)$. Since $76\cdot256<(27/10)^{10}$ and
+$76\cdot4096<(27/10)^{13}$, the three final bounds are
+\[
+ \max\left\{\frac{61(257/256)}{1-36/256},
+ \frac{48531250/(2048\cdot343)}{1-45/2048}\right\}
+ < B=\frac{909129294/(4096\cdot3125)}{1-45/4096}<76.
+\]
+These estimates preclude a first crossing and $517<PB<518$.
+The same increasing order for $(2,3)$ already gives
+$4081161525P/(8192\cdot6561)>535$ before the tail, explaining
+the separate order in Corollary~\ref{cor:local-order}.
+\end{proof}
+
+\subsection{Three primary factors}
+
+\begin{theorem}\label{thm:three-primary-factors}
+If the quotient of order $h$ is a product of at most three cyclic
+groups of prime-power order, every specified coset contains infinitely
+many pairs of consecutive primes in the full sequence at distance
+at most $943h$.
+\end{theorem}
+\begin{proof}
+Use the increasing stages of Theorem~\ref{thm:mixed-order} with
+initial averaging through $W=2000$. We bound the logarithm of
+the cost separately for each prime $q\mid h$. At a stage $d=q^j$
+we have $M\le d^3$. An ordinary prime $p$ assigned to this stage
+has $p=1+id$ with $q\nmid i$. While $Y/M<75$, a positive
+increment requires $2000\le id\le75d^3$. Its contribution to
+the logarithm of the growth factor is at most $1/(id)$.
+We can include all such primes without testing the parts of
+$p-1$ supported on the other bases.
+
+For $q\le1024$ and $d<8192$, evaluate these sums as follows.
+Through $i\le N=210000$, strike composites $1+id$ using the primes
+through 8192, starting each progression at the square of its
+sieving prime. Round each remaining $1/(id)$ up to a multiple of
+$10^{-12}$. Beyond $N$, cover the indices through $75d^2$ by
+successive full intervals $(A,2A]$ with $A=N,2N,\ldots$.
+At most 48 classes modulo 210 survive. Indeed for each of
+$2,3,5,7$ we exclude the class giving $1+id$ divisible by that
+prime, or exclude $q\mid i$ if the prime is $q$. Since $210\mid A$,
+each interval contributes at most $48/(210d)$.
+
+For $d\ge8192$ the harmonic majorant gives a tail of at most
+\[
+ \sum_{j\ge0}\frac{24+2j}{8192\cdot2^j}=\frac{52}{8192},
+\]
+using $75\cdot8192^2<(27/10)^{23}$ and the decrease of
+$(1+\log(75d^2))/d$. For odd $q$ halve this bound since $i$
+is even. The 221 stages in \texttt{r23\_three.json}, replayed
+by \texttt{r23\_three.py}, give the three largest totals including
+these tails at $q=2,3,5$, respectively bounded above by
+$0.1701,0.0968,0.0816$. For $q>1024$ use the harmonic majorant
+from 1024 with $75\cdot1024^2<2^{27}$. Including the exceptional
+prime $p=q$ if above $W$, the total is then at most
+$60/1024+1/2000<0.06$.
+
+As there are at most three bases, the normalized requirement
+cannot cross 75, since
+\[
+ 49\exp(0.3485)\le A=49(1-0.3485/128)^{-128}<75.
+\]
+Finally $P_W=\prod_{p\le W}p/(p-1)$ satisfies
+$942<AP_W<13.574A<943$. Initial averaging therefore suffices
+for $943h$. The estimate with $A$ falls short of $942h$.
+\end{proof}
+
+\begin{corollary}\label{cor:three-prefix}
+Under the hypotheses of Theorem~\ref{thm:three-primary-factors},
+one can replace $943h$ by $678h$.
+\end{corollary}
+\begin{proof}
+Average initially through 47. Record the multiset $B_0$ of the
+bases of the cyclic prime-power factors that are at most 47, with
+one occurrence for each such factor. There are $\binom{18}{3}=816$
+possibilities, including the empty multiset. For each, compute
+the stages through $C=47$, extending to $C=256$ for $(2,2,3)$
+and $(2,3,5)$. In those two cases every factor is known.
+
+In this prefix use $M=\prod_{q\in B_0}u_q$, with multiplicity,
+where $u_q$ is the current power of $q$, initially 1. At a
+stage $d=q^j$, multiply $Y$ and $M$ by $q$ to the multiplicity
+of $q$ in $B_0$. Process $p=1+id>47$ in decreasing index order
+for $id\le100M$ and $q\nmid i$, skipping any $p$ with
+$t u_t\mid id$ for a distinct base $t$ in $B_0$. Apply
+$Y\gets Y+\lfloor Y/(id)\rfloor$. The replay checks $Y/M<100$,
+so larger indices processed first cost zero. Any base beyond 47
+has current power 1 throughout the prefix. Ignoring its possible
+exclusions only adds charges.
+
+For the remaining stages assume $Y/M<100$ up to a first crossing.
+Use the preceding sieve through $i=210000$ and the same 210-class
+count beyond, now up to $i=100d^2$ for $C<d<8192$.
+For $d\ge8192$ the previous tail bounds become $54/8192$
+and $27/8192$, since $100\cdot8192^2<(27/10)^{24}$.
+Each base $q>47$ costs at most 0.055 in logarithm including
+$1/(q-1)$ for the exceptional prime. This is checked through
+1024, and thereafter follows from $30/1024+1/1024<0.055$
+using only even indices and $100\cdot1024^2<2^{27}$.
+
+Sum the tail estimates once per distinct recorded base and add
+$0.055(3-|B_0|)$. Round up to $z$ in multiples of $10^{-5}$.
+The verifier \texttt{r23\_prefix.py} checks the 816 prefixes and
+199 tail rows in \texttt{r23\_prefix.json}, using the same partial
+sieve throughout. The largest bound
+\[
+ \frac YM (1-z/32)^{-32}\ \ge\ \frac YM e^z
+\]
+is attained for $(2,2,3)$ at
+$(Y,M,z)=(1457915577,15925248,0.02673)$.
+It is less than 100, so no first crossing occurs. Multiplication
+by $P=\prod_{p\le47}p/(p-1)$ gives a value strictly between
+677 and 678, as required.
+\end{proof}

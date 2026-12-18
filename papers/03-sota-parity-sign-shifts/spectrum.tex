@@ -1,0 +1,176 @@
+\section{A spectral bound for the enlarged projection}\label{sec:spectrum}
+
+The staircase method allows the polynomial to vary from one interval
+to the next. We give a common upper bound for the resulting scores at
+five prime positions and nine factors. The same expansion gives lower
+bounds at other parameters.
+
+\subsection{Counting the factors at the last position}
+Let $A\in L^2([0,1];\mathcal H)$, with $\mathcal H$ the real $L^2$
+space of the other coordinates, and put $f(u)=\int_u^1 A(v)\,dv$.
+Write $H_f(\boldsymbol x)=\sum_{S\subseteq\{1,\ldots,m\}}
+(-1)^{|S|}f(\sum_{i\in S}x_i)$. For $x_i>0$ summing to one set
+\[
+ B_m(A)=\frac1{m!}\int_{\sum x_i=1}
+ \|H_f(\boldsymbol x)\|^2\frac{dx_1\cdots dx_{m-1}}{x_1\cdots x_m}.
+\]
+Thus $B_1=\|f(0)\|^2$. These are the unrestricted simplex integrals
+underlying Section~\ref{sec:stairs}. Imposing a lower bound on every
+$x_i$ can only reduce them.
+
+\begin{lemma}\label{lem:legendre-spare}
+Let $\phi_j(y)=\sqrt{2j+1}\,P_j(2y-1)$ with $P_j$ the Legendre
+polynomial satisfying $P_j(1)=1$. Then for $|z|\le1$,
+\[
+ \sum_{m\ge1}z^m B_m(A)=\sum_{j\ge0} L_j(z)
+ \left\|\int_0^1\phi_j(y)A(y)\,dy\right\|^2 ,
+\]
+where $L_0=z$, $L_1=z^2$, and for $j\ge1$,
+\[
+ (j+1)(j+2)L_{j+1}=2(2j+1)zL_j+j(j-1)L_{j-1}.
+\]
+\end{lemma}
+
+\begin{proof}
+First polarize in scalar profiles. Replace the total one by $r>0$
+and use primitives $e^{-ux},e^{-vx}$, which may be changed by constants.
+The Laplace transform in $r$ at $s>0$ is
+\[
+ \exp\left(z\int_0^\infty e^{-sx}
+ (1-e^{-ux})(1-e^{-vx})\,\frac{dx}{x}\right)-1
+ =\left(1+\frac{uv}{s(s+u+v)}\right)^z-1 .
+\]
+Expand at $u=v=0$. Each coefficient uses finitely many terms.
+For the term of binomial order $l+1$ the inverse transform of
+$s^{-l-1}(s+u+v)^{-l-1}$ at one is
+$\int_0^1 y^l(1-y)^l e^{-(u+v)y}\,dy/(l!)^2$ by convolution.
+Comparing powers of $u,v$ in the derivative profiles
+$ue^{-uy},ve^{-vy}$ therefore gives for polynomials $A,C$ the form
+\[
+ \sum_{l\ge0}\binom z{l+1}\frac1{(l!)^2}
+ \int_0^1 y^l(1-y)^l A^{(l)}(y)C^{(l)}(y)\,dy .
+\]
+The operator after integration by parts is symmetric and preserves
+each degree filtration. Its leading multiplier in degree $j\ge l$
+is $(j+l)!/(j-l)!$, so it is diagonal in the $\phi_j$. Thus
+\[
+ L_j(z)=\sum_{l=0}^j\binom z{l+1}\binom{j+l}l\binom jl .
+\]
+Substitution using $z\binom zq=q\binom zq+(q+1)\binom z{q+1}$
+gives the recurrence by comparing coefficients.
+At $z=1$ this proves an isometry into the direct sum of the simplex
+spaces. It extends by density, also for Hilbert-valued profiles by
+orthogonal expansion. The primitives converge uniformly under
+$L^2$ approximation, identifying every component of the extension
+with the stated finite difference. Absolute convergence follows.
+\end{proof}
+
+Each $L_j$ generates a probability law for a count $K_j$ of parity
+$j+1$ modulo two. Couple $K_0=1,K_1=2$, and take $K_{j+1}=K_j+1$
+with probability $2(2j+1)/((j+1)(j+2))$, independently of the past,
+and $K_{j+1}=K_{j-1}$ otherwise. Neighbours differ by one, so
+$K_{j+1}\ge K_{j-1}$. In particular $w_j=\Pr(K_j\le b)$ decreases
+weakly along even indices. On support in $[0,1/2]$ the total energy
+of the even modes is $\|A\|_2^2/2$, by orthogonality to the reflection.
+
+\begin{corollary}\label{cor:tiny-spare}
+Suppose $A$ vanishes beyond $\delta$, with $2\delta<1-\eta$.
+For odd counts through $b$ and $x_i\ge\eta$ one may use any finite
+sum of the even modes weighted by $w_j$ as a lower bound after
+subtracting
+\[
+ \frac12\int_0^\eta\int_0^{1-x}
+ \|A(u)-A(u+x)\|^2\,du\,\frac{dx}{x}.
+\]
+For an absolutely continuous profile this cost is at most
+$\eta^2\|A'\|_2^2/4$. For steps of width at least $\eta$ it equals
+$\eta/2$ times the sum of squared jumps, including the final drop
+to zero and excluding the origin.
+\end{corollary}
+\begin{proof}
+Mark one factor $x<\eta$, allowing overcounting, and admit every
+positive even count on the remaining simplex. The mark changes
+$m!$ to $(m-1)!$. Rescale the remaining total $r=1-x$ to one.
+The measure contributes $1/r$ and the new derivative is
+$r(A(ry)-A(x+ry))$. Its support is below $1/2$. Hence half its
+energy enters by reflection, giving the integral after $u=ry$.
+Cauchy--Schwarz bounds the inner integral by $x^2\|A'\|_2^2$.
+For steps the intervals crossing individual jumps are disjoint.
+\end{proof}
+
+\subsection{The nine-factor ceiling}
+\begin{proposition}\label{prop:ceiling-nine}
+In Section~\ref{sec:enlarged} take $k=5$. On each slice $y$ allow
+any symmetric polynomial of total degree at most ten on the simplex
+of radius $r(y)$, extended by zero. For a common $s\ge0$ require
+\[
+ r(y)\le R(y)=1/4-(y-s)_+,\qquad Y(y)\le 1/4-s-y ,
+\]
+where $Y$ is the radius retained after a prime projection.
+Take $A$ zero outside $[0,1/2]$ or where $R\le0$, and give zero
+prime credit where $Y\le0$. The sum of the restricted prime
+projection energies and $B_1+B_3+B_5+B_7+B_9$, divided by
+$\|A\|_2^2>0$, is at most $9999/10000$.
+\end{proposition}
+This bounds the particular lower estimate for the prime terms.
+It places no upper bound on the true number of primes.
+
+\begin{proof}
+We detail the two rational tests in \texttt{r23\_spectrum.py}.
+For the unit simplex and relative excluded width $z$ the restricted
+moment of Section~\ref{sec:enlarged} satisfies
+\[
+ M_G(z)\le F(z)=40143/20000-8\min(z,1/8)^3\quad(0\le z\le1).
+\]
+Indeed use the 113 orbit sums of distinct permutations of monomials.
+For $0\le z\le1/8$ expand the matrix of $I(G)(F(z)-M_G(z))$
+in the Bernstein basis of degree 26 in $8z$. In this basis $z^i$
+has coefficient $\binom li/(8^i\binom{26}i)$ at index $l$.
+The verifier forms the moments by monomial integration. For a pair
+of exponents $\alpha,\beta$ the fraction removed in slot $q$ is
+$\Pr(\mathrm{Bin}(6+|\alpha|+|\beta|,z)>\alpha_q+\beta_q+2)$,
+by integrating the slack after projection.
+All 27 coefficient matrices are positive definite. After clearing
+denominators the check rounds each Schur update by subtracting
+the floor of the quotient and a further 113 on each diagonal.
+The latter dominates the rounding error by the row sum bound.
+For larger $z$ use monotonicity.
+
+For fixed $Y>0$ the majorant $rF((1-Y/r)_+)$ increases with $r$,
+since on the cubic part $F+(1-z)F'>0$. We can thus take $r=R$.
+Use $h=2000$ and group shifts by $j=\min(63,\lfloor hs\rfloor)$.
+Partition $y$ at the following numerators over $h$:
+\[
+ 0,1,\ldots,100,500,1000 .
+\]
+On a cell with left numerator $a<500$ the prime credit per unit
+energy is at most
+\[
+ T_j(y)=\left(\frac14-\frac{(a-j-1)_+}h\right)
+ F\left(\frac4h\min(2j,a+j)\right)
+\]
+for $j<63$. Indeed $R-Y\ge\min(2s,y+s)$ and $R\le1/4$.
+For $j=63$ replace the first factor by $1/4$. For $a\ge500$
+set $T_j=0$.
+
+Put $b=9$, $\tau=9999/10000$. Charge every even mode from 14 on
+at $w_{14}=1178322583/1210809600$. By reflection this leaves
+the budget $D_j(y)=\tau-w_{14}/2-T_j(y)>0$ for seven terms
+with weights $w_{2i}-w_{14}$, $0\le i\le6$. Writing
+$p_i(y)=P_{2i}(2y-1)$, the sufficient matrix inequality is
+\[
+ \left(\int_0^{1/2}\frac{p_i(y)p_l(y)}{D_j(y)}\,dy\right)_{i,l=0}^6
+ \preceq
+ \operatorname{diag}_{0\le i\le6}
+ \frac1{(4i+1)(w_{2i}-w_{14})}.
+\]
+This is the Gram matrix test for the seven functionals on
+$\sqrt{D_j}A$, applied in each Hilbert coordinate.
+Round $1/D_j$ upwards in units of $10^{-12}$, integrate the
+polynomials exactly on each cell and round the right diagonal
+downwards in units of
+$(10^{12}h^{25}\operatorname{lcm}(1,\ldots,25))^{-1}$.
+All 64 differences are positive definite by rational elimination.
+With $\tau=9998/10000$ the same test has a negative pivot on
+bins 20 through 27. This last check only tests the certificate.
+\end{proof}

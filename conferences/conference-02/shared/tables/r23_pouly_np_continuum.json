@@ -1,0 +1,136 @@
+{
+  "schema": "r23_pouly_np_continuum_v1",
+  "description": "Zero-float pure-Fraction certificate for the Continuum Pouly R(1) <-> Paper 04 V Neyman-Pearson Reduction Theorem (0 <= a <= 2, full continuum, zero discretization): R_1(a) <= pi*sqrt(2)/4 + 2*sum_{r>=1} (pi/2)^{4r}/((4r)!(4r-1)!) - 2*int_{u_*(V_0)}^{1/2} K(x) dx. Certifies sup R_1(a) < -7/200 (-0.03546) in the continuum Paper 04 Selberg-type kernel subclass (V_0 = 1.223097939), and R_1(a) < -1/500 (-0.00248) for any continuum law with V(a) >= 1.196, while V_0 = 1.190 fails to force R_1 < 0.",
+  "panels": 256,
+  "pi_bracket": [
+    {
+      "num": "314159265358979",
+      "den": "100000000000000"
+    },
+    {
+      "num": "15707963267949",
+      "den": "5000000000000"
+    }
+  ],
+  "sqrt2_bracket": [
+    {
+      "num": "1414213562373",
+      "den": "1000000000000"
+    },
+    {
+      "num": "14142135623731",
+      "den": "10000000000000"
+    }
+  ],
+  "log2_bracket": [
+    {
+      "num": "34657359027997",
+      "den": "50000000000000"
+    },
+    {
+      "num": "13862943611199",
+      "den": "20000000000000"
+    }
+  ],
+  "bessel_2tail_hi": {
+    "num": "4227843371",
+    "den": "50000000000"
+  },
+  "C_upper_bound": {
+    "num": "29881940049",
+    "den": "25000000000"
+  },
+  "C_upper_bound_dec": "1.195277602",
+  "rows": [
+    {
+      "name": "kernel_continuum_p04",
+      "V0": {
+        "num": "1223097939",
+        "den": "1000000000"
+      },
+      "V0_dec": "1.223097939",
+      "u_star_hi": {
+        "num": "4721012217",
+        "den": "20000000000"
+      },
+      "u_star_hi_dec": "0.236050611",
+      "two_int_K_lo": {
+        "num": "1230739409693",
+        "den": "1000000000000"
+      },
+      "two_int_K_lo_dec": "1.230739410",
+      "R1_upper_bound": {
+        "num": "-35461807733",
+        "den": "1000000000000"
+      },
+      "R1_upper_bound_dec": "-0.035461808",
+      "certified_lt": {
+        "num": "-7",
+        "den": "200"
+      },
+      "red_threshold_fails": {
+        "num": "-9",
+        "den": "250"
+      }
+    },
+    {
+      "name": "critical_v1196",
+      "V0": {
+        "num": "299",
+        "den": "250"
+      },
+      "V0_dec": "1.196000000",
+      "u_star_hi": {
+        "num": "60797900879",
+        "den": "250000000000"
+      },
+      "u_star_hi_dec": "0.243191604",
+      "two_int_K_lo": {
+        "num": "59888013373",
+        "den": "50000000000"
+      },
+      "two_int_K_lo_dec": "1.197760267",
+      "R1_upper_bound": {
+        "num": "-4965331",
+        "den": "2000000000"
+      },
+      "R1_upper_bound_dec": "-0.002482665",
+      "certified_lt": {
+        "num": "-1",
+        "den": "500"
+      },
+      "red_threshold_fails": {
+        "num": "-3",
+        "den": "1000"
+      }
+    },
+    {
+      "name": "red_below_crit_v1190",
+      "V0": {
+        "num": "119",
+        "den": "100"
+      },
+      "V0_dec": "1.190000000",
+      "u_star_hi": {
+        "num": "244763707219",
+        "den": "1000000000000"
+      },
+      "u_star_hi_dec": "0.244763707",
+      "two_int_K_lo": {
+        "num": "1190496335001",
+        "den": "1000000000000"
+      },
+      "two_int_K_lo_dec": "1.190496335",
+      "R1_upper_bound": {
+        "num": "4781266959",
+        "den": "1000000000000"
+      },
+      "R1_upper_bound_dec": "+0.004781267",
+      "certified_lt": null,
+      "red_threshold_fails": {
+        "num": "0",
+        "den": "1"
+      }
+    }
+  ]
+}

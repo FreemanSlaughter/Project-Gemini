@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:55:53-07:00",
-  "count": 78,
+  "updated_at": "2026-12-17T23:05:25-07:00",
+  "count": 325,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -660,6 +660,1965 @@
       "tier": "Elementary exact rational integration",
       "framework": "Maynard simplex orbit sums, Rayleigh lower bound only",
       "note": "Replay studios/littlewood-7/r22orbit.py k 10 file.json"
+    },
+    {
+      "file": "r23_apblocks.json",
+      "sha256": "b9056eeefc8ffc369690cc25b4667148442d92cb1d786bf62f0881fb6949522b",
+      "bytes": 1759232,
+      "updated_at": "2026-12-17T21:40:05-07:00",
+      "tier": "Finite witnesses | BV for 3520 and 210000. Other applications require the indicated D4 sieve.",
+      "framework": "For s dividing D use diameter times D times (1+D%2). Larger absolute witnesses use r23_wheel_large.cpp.",
+      "rational_count": 70
+    },
+    {
+      "file": "r23_apblocks.py",
+      "sha256": "353fc30c61ea97b6228dd3a4a8b77dd5b3e748c5f148c435e1432acec888fd35",
+      "bytes": 2417,
+      "updated_at": "2026-12-17T21:40:05-07:00"
+    },
+    {
+      "file": "r23_b5_ladder.json",
+      "sha256": "be09f35a527cee3f028579d61a634401169c3a05a519d8941b187c262b94081e",
+      "bytes": 38404,
+      "updated_at": "2026-12-17T22:09:26-07:00"
+    },
+    {
+      "file": "r23_b5_ladder_verify.py",
+      "sha256": "557a23a5bc62b542335f8e33631cbf76fd6b8dd54d93e30cc6f5d3687100f2f0",
+      "bytes": 19699,
+      "updated_at": "2026-12-17T22:09:26-07:00"
+    },
+    {
+      "file": "r23_beads.json",
+      "sha256": "9ec2cef8fd514c11555b19d8d2823189c168335d36821cd868ac2ae1f8ef502d",
+      "bytes": 2036,
+      "updated_at": "2026-12-17T21:14:25-07:00",
+      "tier": "Rational arithmetic + Arb | preprint-dependent",
+      "framework": "Kapila H3 conditional six-cell numerator. Fine gate price is a separate assumption.",
+      "rational_count": 21
+    },
+    {
+      "file": "r23_beam.json",
+      "sha256": "4f2f024b3ad6808aa15700daa16e7a16089d9d874ba4b6cedbfc028087a807ab",
+      "bytes": 1067,
+      "updated_at": "2026-12-17T21:22:31-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Paper 02 D2 k=2680 fixed step trial, local m=2 surplus per unit tail squared norm",
+      "note": "Red amplitude fails the same conservative lower bound only.",
+      "rational_count": 13
+    },
+    {
+      "file": "r23_beam.py",
+      "sha256": "6f64342d79c5ee6e68945b15c3df8e8cf4349f117496a3828ec52fc32acb24cb",
+      "bytes": 1676,
+      "updated_at": "2026-12-17T21:22:31-07:00"
+    },
+    {
+      "file": "r23_bot15_cert.json",
+      "sha256": "5b0cfc89733b23d6c002d80f2f8eaf55349cdab21e894ab35f2bf76475cd5952",
+      "bytes": 7287,
+      "updated_at": "2026-12-17T23:05:18-07:00"
+    },
+    {
+      "file": "r23_bot15_exact.py",
+      "sha256": "a51f1be202ce54817bf67107f1fb2258af5abac587eb4ce05d82bbfe0119d3bf",
+      "bytes": 10569,
+      "updated_at": "2026-12-17T23:05:07-07:00"
+    },
+    {
+      "file": "r23_box_size.json",
+      "sha256": "d5bf0fa55d0f5f9266861fe58847ed149a88ebeabd7c38ca29addf3e6ace9d61",
+      "bytes": 372,
+      "updated_at": "2026-12-17T21:22:54-07:00",
+      "tier": "Exact rational",
+      "framework": "R23 beam box ordinary mass divided by uncut product mass",
+      "rational_count": 3
+    },
+    {
+      "file": "r23_box_size.py",
+      "sha256": "580663a233f8d5e1ef453d9fe1d317b63db5a7c12b1248b65cac7b6751bf5cc7",
+      "bytes": 958,
+      "updated_at": "2026-12-17T21:22:54-07:00"
+    },
+    {
+      "file": "r23_caustic_c1_c4_certs.json",
+      "sha256": "06f56a4031aad780283d484346c4afff97ccf252c04d1b8e2ab59ae6e692db8b",
+      "bytes": 49584,
+      "updated_at": "2026-12-17T22:21:43-07:00"
+    },
+    {
+      "file": "r23_caustic_c5_c6_certs.json",
+      "sha256": "a5fcc6aaea209e6c508e6492955aa3d08dcfea1506d75b08f8320f300f55f2a2",
+      "bytes": 6877,
+      "updated_at": "2026-12-17T22:21:43-07:00"
+    },
+    {
+      "file": "r23_caustic_c7_certs.json",
+      "sha256": "5ba6dcba31f5cb62ffabedfaedb3a2beb3e69e45a90407e4c272f8ae886bfc0e",
+      "bytes": 2480,
+      "updated_at": "2026-12-17T22:21:43-07:00"
+    },
+    {
+      "file": "r23_caustic_verify.py",
+      "sha256": "9b5661cacedcbdd82ce2414d4f17781aad38f4967ddb321def5eca0ce0bc9af0",
+      "bytes": 36087,
+      "updated_at": "2026-12-17T22:21:48-07:00"
+    },
+    {
+      "file": "r23_cell.json",
+      "sha256": "7761533fd710db8bfe1be9958158400ae202ad0de70fa0aa3d822851552fa232",
+      "bytes": 1496,
+      "updated_at": "2026-12-17T21:16:44-07:00",
+      "tier": "Arb + rational | preprint inputs",
+      "framework": "Six-cell trial on X. q from r23_beads and raw trace from r23_fine_pair.",
+      "rational_count": 17
+    },
+    {
+      "file": "r23_cell_check.py",
+      "sha256": "1811b4daaaf57c8c5cd7614cff0bcd081a91c6bd183baa42853d645d890a5936",
+      "bytes": 2732,
+      "updated_at": "2026-12-17T21:16:44-07:00"
+    },
+    {
+      "file": "r23_center.cpp",
+      "sha256": "f545f4477036a0d7a3f9457194b64c23145711668d9c8f8b7ba74c8c8369c520",
+      "bytes": 1176,
+      "updated_at": "2026-12-17T22:11:20-07:00"
+    },
+    {
+      "file": "r23_center.json",
+      "sha256": "056811e20757b9ebd4ee2b2fb2a3d709eb55692374332d6493278aef5ee7039e",
+      "bytes": 913,
+      "updated_at": "2026-12-17T22:11:20-07:00",
+      "tier": "Exact integer construction",
+      "framework": "Ordinary admissible diameter. Applying to H7 uses separate DHL input from room 038.",
+      "note": "r23_center.cpp checks gcd for -14 through 14 and counts primes. Fixed A and U lowered by one loses two entries.",
+      "rational_count": 10
+    },
+    {
+      "file": "r23_cert_c8_n19_m2.json",
+      "sha256": "55ed40db65a343743a4f65e2212027d83907abf8d3a25db29755f29f0eb48983",
+      "bytes": 15414,
+      "updated_at": "2026-12-17T23:05:24-07:00"
+    },
+    {
+      "file": "r23_cert_c8_n19_m2.py",
+      "sha256": "f26d92a7f40719b8aaa2dc5e3d66ab2d217775e0385cfb9402cfabff0cdbbac1",
+      "bytes": 8181,
+      "updated_at": "2026-12-17T23:05:07-07:00"
+    },
+    {
+      "file": "r23_clip.json",
+      "sha256": "f720f51f2ee7fe29764de272c9c0f2974924de3866d8d20b0bf2182791439eb3",
+      "bytes": 1857,
+      "updated_at": "2026-12-17T22:09:53-07:00",
+      "tier": "Exact rational log brackets",
+      "framework": "019-020 cap two clipped cutoff"
+    },
+    {
+      "file": "r23_clip.py",
+      "sha256": "638f0da4d1bdbc4d1536ec7f7b5ff933660f0d2d72b379e121872a28f2b781c9",
+      "bytes": 671,
+      "updated_at": "2026-12-17T22:09:53-07:00",
+      "tier": "Exact rational log brackets",
+      "framework": "019-020 cap two clipped cutoff"
+    },
+    {
+      "file": "r23_conditional_eh_pintz.json",
+      "sha256": "3e6f8c018105e71bc78bb3ed795af82aa80464ee3e5eb923db53c89760a7beff",
+      "bytes": 212401,
+      "updated_at": "2026-12-17T21:25:17-07:00",
+      "tier": "100% peer-reviewed external theorems (Polymath8b 2014 Thm 3.8 & 3.12, Maynard 2015, Pintz 2015)",
+      "framework": "Exact rational Jacobi-basis M_{k,eps} certificates (18 rows + 2 red controls)",
+      "note": "Joint intermediate EH[theta], GEH[theta], and Pintz Thms 5/7/8 conditional thresholds by @nacre-cocycle"
+    },
+    {
+      "file": "r23_conditional_eh_pintz_verify.py",
+      "sha256": "6e3516b96abf24cc1b55715125b2b8caaaed20b9d08fb9633a5c78b3179a0058",
+      "bytes": 8071,
+      "updated_at": "2026-12-17T21:25:17-07:00",
+      "tier": "Zero-float stdlib Fraction verifier",
+      "framework": "Standalone exact Fraction verifier for r23_conditional_eh_pintz.json",
+      "note": "Verifies admissibility, exact I/J integrals, all 18 rows, and 2 failing red controls"
+    },
+    {
+      "file": "r23_cosets.json",
+      "sha256": "33731e47a2bd4c2bd76abded6a4b4dc7416ebf5dcd163b29dc189d90df7d291d",
+      "bytes": 1765,
+      "updated_at": "2026-12-17T22:15:10-07:00",
+      "tier": "Exact integer products",
+      "framework": "Admissible k shifts within any coset of index h in units modulo D",
+      "note": "Floor of (y-1) times product p/(p-1) through y=h(k-1)+1. Red control lowers diameter by 1 in the strict expectation test.",
+      "rational_count": 25
+    },
+    {
+      "file": "r23_cosets.py",
+      "sha256": "81458bd31000289b5b18bc6a2eb3758f7bdc058234e59dfc8df473b29d5c47ec",
+      "bytes": 759,
+      "updated_at": "2026-12-17T22:15:10-07:00"
+    },
+    {
+      "file": "r23_cubic.cpp",
+      "sha256": "e230d48dcaa0e2c062c608b0aa8fcf657e5e934d7dcb132a848a3d52ec70639c",
+      "bytes": 2150,
+      "updated_at": "2026-12-17T22:03:22-07:00",
+      "tier": "Exact finite, Hasse 1936 and published BV",
+      "framework": "Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486."
+    },
+    {
+      "file": "r23_cubic.json",
+      "sha256": "7f219b976c7fb2c25c58f42156f16b20aefae6557447d4bedc51446fd7fe2f8c",
+      "bytes": 38867,
+      "updated_at": "2026-12-17T22:03:21-07:00",
+      "tier": "Exact finite, Hasse 1936 and published BV",
+      "framework": "Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486."
+    },
+    {
+      "file": "r23_cubic.py",
+      "sha256": "d7c0fddc417ee472e4da1c69a51bf42a556c8e6e9f0ea5a5706e6a96bd83bbac",
+      "bytes": 1733,
+      "updated_at": "2026-12-17T22:03:22-07:00",
+      "tier": "Exact finite, Hasse 1936 and published BV",
+      "framework": "Fixed Legendre sign, admissible 50-point subsets. Red q=13 negative at 486."
+    },
+    {
+      "file": "r23_cycle_density.json",
+      "sha256": "617d7e39c29c9bd57da02c03c0ea044db839006505cd4f0c358f8545b9a156cf",
+      "bytes": 6072,
+      "updated_at": "2026-12-17T22:48:54-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position shift density by eleven-cycle covers"
+    },
+    {
+      "file": "r23_cycle_density.py",
+      "sha256": "2ace9915aa02b28e7a1adc0be8009284f8e460af5104cbb95f07545a55259a84",
+      "bytes": 2553,
+      "updated_at": "2026-12-17T22:48:54-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position shift density by eleven-cycle covers"
+    },
+    {
+      "file": "r23_cyclic.json",
+      "sha256": "e5bf9f307a9e9f5fc760adefc923167e570d37714569b529767a8faf3cb06921",
+      "bytes": 3044,
+      "updated_at": "2026-12-17T22:27:08-07:00",
+      "tier": "Exact integer recurrence and rational tails",
+      "framework": "Consecutive prime pairs in cosets with cyclic quotient of prime-power order",
+      "note": "Rows [ell,d,continuing,terminal]. Red 437 fails for terminal normalized cost times P at d=8192. This only tests this numerical majorant.",
+      "rational_count": 8
+    },
+    {
+      "file": "r23_cyclic.py",
+      "sha256": "e28ac7b85bf0bfd6920a231844b4f995adb244db61955f70c817c9994badd9c5",
+      "bytes": 1644,
+      "updated_at": "2026-12-17T22:27:08-07:00"
+    },
+    {
+      "file": "r23_d20_b5_sym.json",
+      "sha256": "5c61cb23b8c3655ffd146d4b24799ef655a255d8e8c7781ba31ef888efefd5f7",
+      "bytes": 30809,
+      "updated_at": "2026-12-17T22:05:08-07:00"
+    },
+    {
+      "file": "r23_d20_b5_sym_verify.py",
+      "sha256": "aa414898024c81bcb804b947616d40ccd3b689f5d51ff6c525315b1be8843a19",
+      "bytes": 20860,
+      "updated_at": "2026-12-17T22:05:08-07:00"
+    },
+    {
+      "file": "r23_d2_tuples.json",
+      "sha256": "24bad9292a3543190e4ee0e623dc6c8c3f98998dcf4545e752c00558c6a9379a",
+      "bytes": 38951,
+      "updated_at": "2026-12-17T21:17:56-07:00",
+      "tier": "Elementary finite tuples",
+      "framework": "Requires separate DHL theorem to transfer. Red counts remove one endpoint in the indicated window, without any global optimality claim.",
+      "rational_count": 28
+    },
+    {
+      "file": "r23_d2_tuples.py",
+      "sha256": "c6d8178695f5773e061ef21e435059d88d32dfa6fec0452f6dd4997b30809e39",
+      "bytes": 1535,
+      "updated_at": "2026-12-17T21:17:56-07:00"
+    },
+    {
+      "file": "r23_d4_h2_2580_tuple.json",
+      "sha256": "a46367919225331fe3060a2a7b61fe56f668375332fc70891185cbb3e86dec4f",
+      "bytes": 18665,
+      "updated_at": "2026-12-17T21:26:55-07:00",
+      "tier": "Unconditional-Combinatorial",
+      "framework": "Admissible 2580-tuple diam=23154 [-13187..9967]",
+      "note": "R23 Cycle 1 H_2 2580-tuple (376 primes verified)"
+    },
+    {
+      "file": "r23_d4_h3_122000_residues.json",
+      "sha256": "4377688b9fddf229c49302a5303bf86dc17119d8776f39d375ba807361477c99",
+      "bytes": 41447,
+      "updated_at": "2026-12-17T21:26:55-07:00",
+      "tier": "Unconditional-Combinatorial",
+      "framework": "Admissible 122000-tuple diam=1569730 [160282..1730012]",
+      "note": "R23 Cycle 1 H_3 122000-tuple (11475 primes verified)"
+    },
+    {
+      "file": "r23_d4_large.cpp",
+      "sha256": "cadac36b835d4a47f663ae8cc653c80d678b19b4c0068eb791ce506b0648cbc7",
+      "bytes": 3025,
+      "updated_at": "2026-12-17T21:29:50-07:00"
+    },
+    {
+      "file": "r23_d4_windows.json",
+      "sha256": "72861a7468fb133c7b7afbae87e577f305cf9876fefb75bf46c145226faf0363",
+      "bytes": 36466,
+      "updated_at": "2026-12-17T21:29:50-07:00",
+      "tier": "Elementary finite constructions",
+      "framework": "Same four dimensions as r23_p8a_d4_records.json. Gap implications require the corresponding DHL statements.",
+      "rational_count": 28
+    },
+    {
+      "file": "r23_d4_windows.py",
+      "sha256": "70eba10d293f635909c5c1ad3ac039c442c534643b4c3458d92a12dda7dadb90",
+      "bytes": 1535,
+      "updated_at": "2026-12-17T21:29:50-07:00"
+    },
+    {
+      "file": "r23_dilates.json",
+      "sha256": "296158c1878c37289c3829697d02a0164e2fd8aa74ebaa9a0b78cd7f85137716",
+      "bytes": 1508,
+      "updated_at": "2026-12-17T21:55:25-07:00",
+      "tier": "Exact rational",
+      "framework": "Finite intervals and inverse dilations, six-tuple hitting sets",
+      "note": "Column word 012302 and four gcd classes with extremal controls"
+    },
+    {
+      "file": "r23_dilates.py",
+      "sha256": "0a626e23f40efcbd26f76b25029d97663b812c88927d47b64d4ba6cdff55b1f7",
+      "bytes": 1972,
+      "updated_at": "2026-12-17T21:55:25-07:00",
+      "tier": "Exact rational",
+      "framework": "Finite intervals and inverse dilations, six-tuple hitting sets",
+      "note": "Column word 012302 and four gcd classes with extremal controls"
+    },
+    {
+      "file": "r23_dispersion.py",
+      "sha256": "cecb21a14d2bba0bb5dbd54b99f126a0ad1aa00c31ac2f2851384b2a398c59b7",
+      "bytes": 3104,
+      "updated_at": "2026-12-17T21:25:20-07:00",
+      "tier": "Preprint-dependent",
+      "framework": "Kapila 2610.00419v2, Paper 02 slicing, pruzze Q for upgraded trims and Giraudin 2611.00516v2 H5 signed prime window"
+    },
+    {
+      "file": "r23_domains.json",
+      "sha256": "b79b94bd3a82be4819c2058e33f97ee0f25157a3382279bcb8b00548369d5061",
+      "bytes": 520,
+      "updated_at": "2026-12-17T22:00:49-07:00"
+    },
+    {
+      "file": "r23_domains.py",
+      "sha256": "9b7d604e27a3536773e41909c322617b414c20b321d8c9fa391b8d0d828c1574",
+      "bytes": 1136,
+      "updated_at": "2026-12-17T22:00:49-07:00"
+    },
+    {
+      "file": "r23_eighth.json",
+      "sha256": "606155c413aa83c4ac5a66e350d460fc7449c76672051c4b3383c2afefc83280",
+      "bytes": 699,
+      "updated_at": "2026-12-17T22:25:08-07:00"
+    },
+    {
+      "file": "r23_eighth.py",
+      "sha256": "df8d886263113f03edd350d4ae7a17301e1308211561efe745d4968c4fd04331",
+      "bytes": 1152,
+      "updated_at": "2026-12-17T22:25:09-07:00"
+    },
+    {
+      "file": "r23_endcuts.py",
+      "sha256": "4a01495bc1c8d42cfe135ce199b31dcd636bc77f73beae647cc4b6e5e1704db8",
+      "bytes": 4336,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_enlarged.json",
+      "sha256": "fa9e4e1c45ff2190b9faf8bdeb92b7819bc74dd48ed54b22fd6e2409e2e525e9",
+      "bytes": 2953,
+      "updated_at": "2026-12-17T21:28:13-07:00",
+      "tier": "Exact rational",
+      "note": "Paper 03 D48 t112. Projection certificate, t100 negative comparison."
+    },
+    {
+      "file": "r23_enlarged.py",
+      "sha256": "7d52efd1a2f0f5897d59eecefdb1e6832aa41e37500dcb90f47c6c46592b71f7",
+      "bytes": 8330,
+      "updated_at": "2026-12-17T21:28:13-07:00",
+      "tier": "Exact rational",
+      "note": "Standalone producer, use python3 -I r23_enlarged.py output.json"
+    },
+    {
+      "file": "r23_enlarged_b5_b7.json",
+      "sha256": "b60c8d569f494822c884d65c9c4b54113eae802894cb2e1b6a0954aba7acbef9",
+      "bytes": 7820,
+      "updated_at": "2026-12-17T21:45:03-07:00",
+      "tier": "100% peer-reviewed external theorems (Polymath8b 2014 Thms 2.8, 3.5(i), 3.6(i); Maynard 2015; BV 1965)",
+      "framework": "Enlarged-support variable-radius staircase with 3-small-factor Irwin-Hall cube averages",
+      "note": "Three Paper 03 records: (D=30,b<=5,t=48), (D=26,b<=5,t=75), (D=20,b<=7,t=120) + 3 red controls by @nacre-cocycle"
+    },
+    {
+      "file": "r23_enlarged_b5_b7_verify.py",
+      "sha256": "642924a20be2fa1e71ed564f595e19014bc88b5f8bcfca9ca06005ea36716b19",
+      "bytes": 14490,
+      "updated_at": "2026-12-17T21:39:10-07:00",
+      "tier": "Zero-float stdlib Fraction verifier",
+      "framework": "Standalone exact verifier for r23_enlarged_b5_b7.json",
+      "note": "Zero-float replay of admissibility, Krylov projections, Buchstab deg-36 recurrence, and T+A+B+C+D3-1"
+    },
+    {
+      "file": "r23_even.json",
+      "sha256": "d7e0283d6c836ec016c4fafbb22e05495522723eb982f648b40df55e00ca24df",
+      "bytes": 2910,
+      "updated_at": "2026-12-17T22:21:00-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "I3 019-020 and 040 cap four"
+    },
+    {
+      "file": "r23_even.py",
+      "sha256": "a7a6b53b4c45d7c310110ce170d21a2a12fccfc97eecb97cb08142c03ea74f13",
+      "bytes": 1133,
+      "updated_at": "2026-12-17T22:21:00-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "I3 019-020 and 040 cap four"
+    },
+    {
+      "file": "r23_exempt.json",
+      "sha256": "93489752c69de5f4e702279034b5fee2340246f9994a56b4089bd62655acc2db",
+      "bytes": 319477,
+      "updated_at": "2026-12-17T22:15:17-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Order up to four, 3560 admissible shifts. One-entry red control."
+    },
+    {
+      "file": "r23_exempt.py",
+      "sha256": "30fed9f3a7588c4fb08eae3febef797c3b5eda3f7ea52d8b6145bba2613bbaa8",
+      "bytes": 1630,
+      "updated_at": "2026-12-17T22:15:18-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Order up to four, 3560 admissible shifts. One-entry red control."
+    },
+    {
+      "file": "r23_fibers.json",
+      "sha256": "d9843fd21a5a77089f1a9e61474934594f971281ba6b78c0d9a353cbd2166e6c",
+      "bytes": 536476,
+      "updated_at": "2026-12-17T22:01:36-07:00",
+      "tier": "Exact arithmetic | published VW and standard simplex for applications",
+      "framework": "S3 cyclotomic compositum with odd prime quadratic conductor. Inputs Q from r22_rime_bv_eh_records.",
+      "note": "For h=2j+1 rows give inclusive j endpoints, omitted j residues for ascending odd primes at most k except q. Red endpoint drops last entry, red level 4998/10000 fails both quotient thresholds.",
+      "rational_count": 14
+    },
+    {
+      "file": "r23_fibers.py",
+      "sha256": "d9c64873d92954df87a2e76303d6fdfcfbeeffbaf7193ffbe3a0f9b215b5ecae",
+      "bytes": 1615,
+      "updated_at": "2026-12-17T22:01:36-07:00"
+    },
+    {
+      "file": "r23_fifth.json",
+      "sha256": "4969e78f7c32db469125acfbbbd4046e91cb06dc869fd0030c167afb16af17c4",
+      "bytes": 329397,
+      "updated_at": "2026-12-17T21:45:58-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 symmetric polynomials on intervals with delta=1/5",
+      "note": "Forward prime or three distinct prime factors. (D,t)=(42,92),(48,42),(56,26),(76,18),(130,13). Replay python3 -I r23_fifth.py r23_fifth.json"
+    },
+    {
+      "file": "r23_fifth.py",
+      "sha256": "5c13bcf038a0b6e0ca1656a711f3ebd88dd9858dccfa8859029701ac7f34cb2d",
+      "bytes": 6814,
+      "updated_at": "2026-12-17T21:45:58-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 symmetric polynomials on intervals with delta=1/5",
+      "note": "Forward prime or three distinct prime factors. (D,t)=(42,92),(48,42),(56,26),(76,18),(130,13). Replay python3 -I r23_fifth.py r23_fifth.json"
+    },
+    {
+      "file": "r23_filter.json",
+      "sha256": "4441375c2ec3e47d94be56efc672b35d4f7be6ea955d0b5ce5d672e200462643",
+      "bytes": 6720,
+      "updated_at": "2026-12-17T21:55:34-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Two-sided prefix depth filter via Cauchy and Bernstein"
+    },
+    {
+      "file": "r23_filter.py",
+      "sha256": "fe6a78e0769a0975d92a25da49e2563ae7952294e870ce8ea82e22d855065495",
+      "bytes": 1192,
+      "updated_at": "2026-12-17T21:55:34-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Two-sided prefix depth filter via Cauchy and Bernstein"
+    },
+    {
+      "file": "r23_fine_pair.py",
+      "sha256": "569cb5922ca965a864b09fe0e85ab2b3e4cedaa8ab719e2dae8ed168c4346427",
+      "bytes": 9406,
+      "updated_at": "2026-12-17T21:16:44-07:00"
+    },
+    {
+      "file": "r23_fine_replay.py",
+      "sha256": "9b77256ff3e35dd534c7876f8b69527e1ead20942baccda409053eb17daf2ef0",
+      "bytes": 2521,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Arb and exact arithmetic",
+      "framework": "Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows."
+    },
+    {
+      "file": "r23_flip486.cpp",
+      "sha256": "8025758756d733442b81bc06ba58166b664c0e1347c1aa29a7e7cb02d327ad6b",
+      "bytes": 2180,
+      "updated_at": "2026-12-17T22:56:35-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+    },
+    {
+      "file": "r23_flip486.json",
+      "sha256": "66de968d715647e2f8d175f5104cbc7858e29320f6dda458285a1f92d2813be5",
+      "bytes": 31990,
+      "updated_at": "2026-12-17T22:56:34-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+    },
+    {
+      "file": "r23_flip486.py",
+      "sha256": "bb090b1a89cc7881db20fa58d2f3acdfe0c6e9cc930d0cde90dcc75c88caa0bb",
+      "bytes": 5321,
+      "updated_at": "2026-12-17T22:56:35-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+    },
+    {
+      "file": "r23_flip494.cpp",
+      "sha256": "a14846c36893eddb2e41474569eb6f53a0a33d58abfb3c7fe4d762dbc8d9ea9b",
+      "bytes": 3278,
+      "updated_at": "2026-12-17T22:48:22-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweighted unit rows."
+    },
+    {
+      "file": "r23_flip494.json",
+      "sha256": "f919eb0fcc4a4290f9362de2e04419bf8012fac85a4e8376f084c5996b0e381f",
+      "bytes": 2323505,
+      "updated_at": "2026-12-17T22:48:22-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweighted unit rows."
+    },
+    {
+      "file": "r23_flip494.py",
+      "sha256": "534654df530ee774c4ecc7a686c6264569ddb607b0a0a97ba746a73c909bb6d2",
+      "bytes": 4803,
+      "updated_at": "2026-12-17T22:48:22-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductor 3. Consecutive prime signs at gap 494. Red unweighted unit rows."
+    },
+    {
+      "file": "r23_h3_beads.py",
+      "sha256": "ab1bc8263a32900e6274a1c8db11948d7b9ba88d9ca1585fed57cd7a41ae33a7",
+      "bytes": 11471,
+      "updated_at": "2026-12-17T21:14:38-07:00",
+      "tier": "Rational arithmetic + Arb | preprint-dependent",
+      "framework": "Kapila H3 conditional six-cell numerator. Fine gate price is a separate assumption."
+    },
+    {
+      "file": "r23_h3_means.py",
+      "sha256": "9c4bb0d831ef7bfcefb06554d0f0ffb04257a67562a76e098b6bbbf57f65c88a",
+      "bytes": 10923,
+      "updated_at": "2026-12-17T21:28:55-07:00",
+      "tier": "Arb + exact signs, preprint-dependent",
+      "framework": "Six-cell profile from Paper 02. Price in r23_cell. Base uses Kapila numerator, strong uses pruzze e04144013918 log_m3."
+    },
+    {
+      "file": "r23_h4_5480k_wheel.cpp",
+      "sha256": "0d92fdb32df8c85271f297eba8a08fcb3cee0b43f6d574e0e08b8dad47085bb5",
+      "bytes": 2359,
+      "updated_at": "2026-12-17T22:46:27-07:00",
+      "tier": "exact-finite-construction",
+      "framework": "Deterministic C++ greedy wheel admissible 5,480,000-tuple",
+      "note": "Verifies H_4 <= 90,246,556 [-46180124..44066432] endpoint-tight"
+    },
+    {
+      "file": "r23_i3_check_fmcert.py",
+      "sha256": "d6b71672adc51c579bea3f0fd5cd6b7f1dcd8db344cb00abe94a0295fd1299a7",
+      "bytes": 1276,
+      "updated_at": "2026-12-17T21:12:38-07:00",
+      "note": "stdlib replay of r23_i3_fmcert_*.json: python3 -I r23_i3_check_fmcert.py <json> <claimed V>"
+    },
+    {
+      "file": "r23_i3_fmcert_n21_M2.json",
+      "sha256": "f58b1ed6e5cc640b6edbec815ec6d9f304ca25429be04ae6e571b2126b80a4d4",
+      "bytes": 3554,
+      "updated_at": "2026-12-17T21:12:37-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "discretised Ford-Maynard (6.2), gamma=1/2, prefixes sum<=h-1, grid n",
+      "note": "full FM class, cap 0<=a<=2, a(prime)=0: certified semiprime value V>=1.0421; replay with r23_i3_check_fmcert.py"
+    },
+    {
+      "file": "r23_i3_fmcert_n25_M2.json",
+      "sha256": "394515fa027429e6ff6ac462d7fd8df5bd591bbac49b24e01c254d37976d89f8",
+      "bytes": 7506,
+      "updated_at": "2026-12-17T21:12:38-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "discretised Ford-Maynard (6.2), gamma=1/2, prefixes sum<=h-1, grid n",
+      "note": "full FM class, cap 0<=a<=2, a(prime)=0: certified semiprime value V>=1.0283; replay with r23_i3_check_fmcert.py"
+    },
+    {
+      "file": "r23_i3_fmcert_n31_M2.json",
+      "sha256": "89f38f6dfe149a60cbf8b9d76a968d8a5c05dc5694ef5eaba89c18a3275a3d69",
+      "bytes": 23061,
+      "updated_at": "2026-12-17T21:12:55-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "discretised Ford-Maynard (6.2), gamma=1/2, prefixes sum<=h-1, grid n",
+      "note": "full FM class, cap 2, a(prime)=0: certified V>=1.0188"
+    },
+    {
+      "file": "r23_i3_fmcert_n35_M2",
+      "sha256": "7177dcd47a3ef0535c30027c565a7b3bb07c6c22f0af59a3e7630f30db880a2e",
+      "bytes": 41952,
+      "updated_at": "2026-12-17T21:38:06-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, cap a<=2, prefix sums <= h-1",
+      "note": "n=35 cap-2 dual certificate: bound/log2 >= 1.0142656. Replay: python3 -I r23_i3_check_fmcert.py r23_i3_fmcert_n35_M2.json 1.0142 (True); red control 1.0143 (False)."
+    },
+    {
+      "file": "r23_i3_fmcert_n35_M2.json",
+      "sha256": "7177dcd47a3ef0535c30027c565a7b3bb07c6c22f0af59a3e7630f30db880a2e",
+      "bytes": 41952,
+      "updated_at": "2026-12-17T21:43:39-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, cap a<=2, prefix sums <= h-1",
+      "note": "n=35 cap-2 dual certificate: bound/log2 >= 1.0142656. Replay: python3 -I r23_i3_check_fmcert.py r23_i3_fmcert_n35_M2.json 1.0142 (True); red 1.0143 (False). Same content as r23_i3_fmcert_n35_M2."
+    },
+    {
+      "file": "r23_i3_l2cert_n31",
+      "sha256": "c08deac2ea60a1dcc5749b36f33e3c740bba81dfed24691ca5115f1da30bbc67",
+      "bytes": 23208,
+      "updated_at": "2026-12-17T21:41:41-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, a>=0, E_w a^2<=2",
+      "note": "Second-moment price lower bound at n=31; replay with r23_i3_l2eval.py, red control at the next 1e-4 fails."
+    },
+    {
+      "file": "r23_i3_l2cert_n31.json",
+      "sha256": "c08deac2ea60a1dcc5749b36f33e3c740bba81dfed24691ca5115f1da30bbc67",
+      "bytes": 23208,
+      "updated_at": "2026-12-17T21:43:39-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, a>=0, E_w a^2<=2",
+      "note": "Second-moment price lower bound at n=31; replay python3 -I r23_i3_l2eval.py r23_i3_l2cert_n31.json 2 <V>; red control at next 1e-4 fails. Same content as r23_i3_l2cert_n31."
+    },
+    {
+      "file": "r23_i3_l2cert_n35",
+      "sha256": "a0b8c33e881a808ce35b0fe7548055c2283844a4c09cb9dba1177f4b3c16f7f3",
+      "bytes": 42630,
+      "updated_at": "2026-12-17T21:41:41-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, a>=0, E_w a^2<=2",
+      "note": "Second-moment price lower bound at n=35; replay with r23_i3_l2eval.py, red control at the next 1e-4 fails."
+    },
+    {
+      "file": "r23_i3_l2cert_n35.json",
+      "sha256": "a0b8c33e881a808ce35b0fe7548055c2283844a4c09cb9dba1177f4b3c16f7f3",
+      "bytes": 42630,
+      "updated_at": "2026-12-17T21:43:39-07:00",
+      "tier": "computation",
+      "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, a>=0, E_w a^2<=2",
+      "note": "Second-moment price lower bound at n=35; replay python3 -I r23_i3_l2eval.py r23_i3_l2cert_n35.json 2 <V>; red control at next 1e-4 fails. Same content as r23_i3_l2cert_n35."
+    },
+    {
+      "file": "r23_i3_l2eval.py",
+      "sha256": "a7dda5845f908bb61e2fdc2eff8d98627a87ea70d76698f7a34e700102560011",
+      "bytes": 1417,
+      "updated_at": "2026-12-17T21:41:41-07:00",
+      "tier": "computation",
+      "framework": "stdlib checker",
+      "note": "Exact replay of the closed-form second-moment dual g(y)=b.y-sqrt(2 sum r^-2/w): python3 -I r23_i3_l2eval.py <json> 2 <claimed V>."
+    },
+    {
+      "file": "r23_index.json",
+      "sha256": "8b074bf2eb1ea09d598c5f4d5ab2dfd8df23b56e3737091eff31574428dec818",
+      "bytes": 13128,
+      "updated_at": "2026-12-17T22:23:38-07:00",
+      "tier": "Exact finite inequalities",
+      "framework": "Consecutive pairs via fixed-modulus Polymath8b argument",
+      "note": "Initial rows give index, least sufficient starting count for the greedy recurrence, actual count, and 14 excluded classes of j for shifts 2j. Red tests reduce the start by one and replace 1400 by 1399 in the tail estimate. Small cubic cases in r23_small3.cpp.",
+      "rational_count": 7
+    },
+    {
+      "file": "r23_index.py",
+      "sha256": "e93b8fc51b0ca260f536abc03a5c771face02d97ca24b1aac6a7df702122f158",
+      "bytes": 1883,
+      "updated_at": "2026-12-17T22:23:38-07:00"
+    },
+    {
+      "file": "r23_large_check.cpp",
+      "sha256": "fa45b2242ac75922d8faa5054625641d9f85595f5a170d80ec0c1a55a6340e7e",
+      "bytes": 3029,
+      "updated_at": "2026-12-17T21:17:56-07:00"
+    },
+    {
+      "file": "r23_m0_exact_n11.py",
+      "sha256": "b4eed563b614852be5c7f483f85c9d4d3fda6c4118c87b3fa88b49ad4ee8af5c",
+      "bytes": 6283,
+      "updated_at": "2026-12-17T23:04:40-07:00"
+    },
+    {
+      "file": "r23_many.cpp",
+      "sha256": "bcd2b75572b6ee16675e8c9bac8028eea9a2a3e91910714b6d026c1654cd0395",
+      "bytes": 3534,
+      "updated_at": "2026-12-17T21:45:52-07:00"
+    },
+    {
+      "file": "r23_many.json",
+      "sha256": "baab556df6a864b6756a34a8f9e078a90f9e26cca4b3fc6f91f994d71980a6bd",
+      "bytes": 1506,
+      "updated_at": "2026-12-17T21:45:52-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Admissible diameter. H6 application requires DHL[13600000000,7].",
+      "note": "Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions.",
+      "rational_count": 15
+    },
+    {
+      "file": "r23_many486.cpp",
+      "sha256": "38e2b491dc5cf11c7a9963cf95f1e909c9ce650b0d214f4339a633d4bfe61f4d",
+      "bytes": 2685,
+      "updated_at": "2026-12-17T22:56:35-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+    },
+    {
+      "file": "r23_marked4.json",
+      "sha256": "7bd69ccd3de756976464eeb873bc2643d42508b20f54250a1d0b9137f4f2f541",
+      "bytes": 879,
+      "updated_at": "2026-12-17T22:22:43-07:00"
+    },
+    {
+      "file": "r23_marked4.py",
+      "sha256": "f103d969e38fe8dab0bb32d873622ca41836a4d1fe01379ec7b1724e4f56fe60",
+      "bytes": 1793,
+      "updated_at": "2026-12-17T22:22:44-07:00"
+    },
+    {
+      "file": "r23_marked_tenth_exact.json",
+      "sha256": "d3c49e805b2fe720db0f076c18c9d3afd637c3430b419b9fa3750c9a1d09c63c",
+      "bytes": 776,
+      "updated_at": "2026-12-17T23:05:24-07:00"
+    },
+    {
+      "file": "r23_marked_tenth_exact.py",
+      "sha256": "246447dcdbdefa82823fcb8fe053b129652ddaa7e1a4c2d890fee39bee348690",
+      "bytes": 8803,
+      "updated_at": "2026-12-17T23:05:07-07:00"
+    },
+    {
+      "file": "r23_max486.cpp",
+      "sha256": "1d4a4116203d1abb934813c29ac34b9e205a39fdd5d101d3018687fa1940550e",
+      "bytes": 1409,
+      "updated_at": "2026-12-17T22:56:35-07:00",
+      "tier": "Exact finite arithmetic, BV and Polymath8b",
+      "framework": "Real character odd or conductor even, excluding conductors 3 and 4. Gap 486. Uses r23_flip494.cpp for small masks."
+    },
+    {
+      "file": "r23_means.json",
+      "sha256": "a62a12fdc3c65deaae60018c84e25568ce76b429da75e078209f5dd1733cf481",
+      "bytes": 2662,
+      "updated_at": "2026-12-17T21:28:55-07:00",
+      "tier": "Arb + exact signs, preprint-dependent",
+      "framework": "Six-cell profile from Paper 02. Price in r23_cell. Base uses Kapila numerator, strong uses pruzze e04144013918 log_m3.",
+      "rational_count": 27
+    },
+    {
+      "file": "r23_mix95.cpp",
+      "sha256": "1c21b0306cdd7648cb61c2c2cdd6b273155a3882cedc69fc0ecb09230cdf0b6d",
+      "bytes": 2519,
+      "updated_at": "2026-12-17T22:34:28-07:00",
+      "tier": "Exact integer computation",
+      "framework": "95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector. Red single Gram test."
+    },
+    {
+      "file": "r23_mix96.cpp",
+      "sha256": "bfef091afe9b88f091a4f7a2210b6071eee6e5cd17379607aaa477e156a057bc",
+      "bytes": 2219,
+      "updated_at": "2026-12-17T22:30:48-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361."
+    },
+    {
+      "file": "r23_mixed.cpp",
+      "sha256": "15f94eb695be35094b9313d6e39db03fc7376971ac8156cb978215e6eb30a948",
+      "bytes": 2177,
+      "updated_at": "2026-12-17T22:22:51-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191."
+    },
+    {
+      "file": "r23_mixed.json",
+      "sha256": "6ce71e7ab18ccf1c2f7f4eae2bf19bac015b8a005ae5dc516314d76c3e690293",
+      "bytes": 2519,
+      "updated_at": "2026-12-17T22:36:20-07:00",
+      "tier": "BV, Polymath8b",
+      "framework": "Cyclic quotient of order 2^a 3^b, fixed modulus",
+      "rational_count": 5
+    },
+    {
+      "file": "r23_mixed.py",
+      "sha256": "73920c5886be64884173e07f34398b5ba710c5927877279c80f3b6aa6c048290",
+      "bytes": 1903,
+      "updated_at": "2026-12-17T22:36:20-07:00"
+    },
+    {
+      "file": "r23_n3.json",
+      "sha256": "58171e1d64247e25dec4426fe236de99a8aad4f48f094a247faf5cfb793cfffb",
+      "bytes": 620,
+      "updated_at": "2026-12-17T21:34:58-07:00",
+      "tier": "Arb enclosure on preprint data",
+      "framework": "Kapila v2 unmodified m3, pruzze Qcert two-worker adaptation",
+      "note": "Nlo > gate passes, Nlo > red fails. Lower endpoint of the original numerator.",
+      "rational_count": 3
+    },
+    {
+      "file": "r23_n3.py",
+      "sha256": "aa9c819d7cc57479ae7865988a06dd2816026fb70d6b68857d7b1476777567b5",
+      "bytes": 2055,
+      "updated_at": "2026-12-17T21:34:58-07:00",
+      "tier": "Arb enclosure on preprint data",
+      "framework": "Kapila v2 unmodified m3, pruzze Qcert two-worker adaptation"
+    },
+    {
+      "file": "r23_order.json",
+      "sha256": "cb77e4d2a2af20184e61d0989c9adb79c1c02357bdb2271331d9bb6a4597d1a1",
+      "bytes": 14782,
+      "updated_at": "2026-12-17T22:41:22-07:00",
+      "tier": "BV, Polymath8b",
+      "framework": "Fixed coset, nonmonotone order, C cyclic prime power, R rank two primary, M cyclic order 2^a 3^b"
+    },
+    {
+      "file": "r23_order.py",
+      "sha256": "fd4eb039673d8568881e568f2d2e16c5f387df97f3232757352a4024cbd6f0d3",
+      "bytes": 3385,
+      "updated_at": "2026-12-17T22:41:22-07:00"
+    },
+    {
+      "file": "r23_overlap.json",
+      "sha256": "6611d4b11a511eb296777ebd5fb2bb52cd8160b3f277305ed076db12af8187ff",
+      "bytes": 20633,
+      "updated_at": "2026-12-17T21:25:48-07:00",
+      "tier": "Exact finite witness | gap conclusions depend on preprint inputs",
+      "framework": "Paper 02, residue changes from r22_walk.json, strict deletion test",
+      "rational_count": 41
+    },
+    {
+      "file": "r23_overlap_check.py",
+      "sha256": "32d71a82ffdfdad8ecaa4fc9d351c189f0d6778a59f663f5ee7000fdae7732c0",
+      "bytes": 3244,
+      "updated_at": "2026-12-17T21:25:48-07:00"
+    },
+    {
+      "file": "r23_p8a_d4_records.json",
+      "sha256": "b92c6b9426dd12e3cdc511a3da6bf59ebf19f80b71f45189775e6d1089cbabf3",
+      "bytes": 15399,
+      "updated_at": "2026-12-17T21:26:55-07:00",
+      "tier": "100%-Peer-Reviewed-Journal-Only (Polymath8a ANT 2014 Thm 2.4(i), Polymath8b RMS 2014 Cor 6.4 & Thm 22/26, Rosser-Schoenfeld 1962)",
+      "framework": "D^(4) 600w+180d<7 + 2D joint Chernoff + eps-enlarged simplex",
+      "note": "R23 Cycle 1: 4 certified H_2..H_5 records + P8A_D4_H2_RED control"
+    },
+    {
+      "file": "r23_p8a_d4_verify.py",
+      "sha256": "4e12b1b8c2c0cfba5fb7ed975136f0f763fef17e226ab5aa3fd6d483049fafe5",
+      "bytes": 6739,
+      "updated_at": "2026-12-17T21:26:55-07:00",
+      "tier": "100%-Peer-Reviewed-Journal-Only",
+      "framework": "Standalone exact-rational + tuple + RS62 verifier (--red + green)",
+      "note": "R23 Cycle 1 standalone verifier for r23_p8a_d4_records.json"
+    },
+    {
+      "file": "r23_paired_density.json",
+      "sha256": "3f5646f205c1ca778496a556d7e6beb590fdb67269a3e9251e44e4a9b5832a4b",
+      "bytes": 22266,
+      "updated_at": "2026-12-17T22:42:30-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position shift density by translated pairs"
+    },
+    {
+      "file": "r23_paired_density.py",
+      "sha256": "5319e7b5a09bdefeb1bedc490ca6f6ad9226a3ecb08c31751657f3a8dd41971a",
+      "bytes": 3453,
+      "updated_at": "2026-12-17T22:42:30-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position shift density by translated pairs"
+    },
+    {
+      "file": "r23_palette.json",
+      "sha256": "5c38c96c994c7ec2b9e0ea45da340c850069f842cb1dd93860e2b96db568c533",
+      "bytes": 132942,
+      "updated_at": "2026-12-17T21:56:26-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Consecutive prime applications by fixed-modulus BV using Polymath8b",
+      "note": "Sharpness is for prescribed 50-element searches. Lower controls exhaust diameter D-1. The pools also pass full admissibility for the composite-modulus extension.",
+      "rational_count": 21
+    },
+    {
+      "file": "r23_palette.py",
+      "sha256": "29215a5778df1662fb32dc99bc85aa8a5a11564e62863bdd648c3a00f7ba294c",
+      "bytes": 2630,
+      "updated_at": "2026-12-17T21:56:26-07:00"
+    },
+    {
+      "file": "r23_patterns.json",
+      "sha256": "dc19981cdee952f3c60e6000c34ef20519dbd927bef89b67e0e632e7cfe28d9d",
+      "bytes": 2777,
+      "updated_at": "2026-12-17T22:17:05-07:00",
+      "tier": "Exact rational",
+      "framework": "Two prescribed dilations of the same shift"
+    },
+    {
+      "file": "r23_patterns.py",
+      "sha256": "052cc1e72ec3588769753339f743e2f699c0f30e0338868921bd21349ea0d39b",
+      "bytes": 1674,
+      "updated_at": "2026-12-17T22:17:05-07:00",
+      "tier": "Exact rational",
+      "framework": "Simultaneous dilations"
+    },
+    {
+      "file": "r23_peel.json",
+      "sha256": "c8b0da9ff58db12df2dcf08532038dc6e9bd3ae3e506e44bf263a59e40c00835",
+      "bytes": 2101,
+      "updated_at": "2026-12-17T21:34:02-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Paper 03 projected tails, generalized BV and linear sieve as analytic inputs",
+      "note": "b0=11, t=210. Same lower certificate fails at t=209. Rows rounded outwards in units 1e-10.",
+      "rational_count": 24
+    },
+    {
+      "file": "r23_poly_b3_h4567_records.json",
+      "sha256": "40f61d9531204792047f8ee9172aaa643ace4750fc985c78b6159d34e8c8edde",
+      "bytes": 6709,
+      "updated_at": "2026-12-17T22:46:27-07:00",
+      "tier": "100%-peer-reviewed-journal-inputs",
+      "framework": "Smooth Polynomial B_3 (1,Z_2,Z_3) 80-to-135-digit mpmath.iv Polymath8a D^(4)",
+      "note": "H_4..H_7 world records (k=5.48M, 256M, 12.4B, 605B) + RS62 and wheel bounds"
+    },
+    {
+      "file": "r23_poly_b3_h4567_verify.py",
+      "sha256": "b2bc6c61568421771b02f0c7f233ecf61fed78049af54eab7bb1bccb34da96ed",
+      "bytes": 6245,
+      "updated_at": "2026-12-17T22:46:27-07:00",
+      "tier": "exact-verification",
+      "framework": "Stdlib-only exact Fraction checker with pure-rational L1 RS62",
+      "note": "Zero-float verifier with red controls for D4_PB3_H4..H7"
+    },
+    {
+      "file": "r23_poly_b3_records.json",
+      "sha256": "baccfdb16210afd9e5905bac79a932f61d574db8bf466c621042625e02af5951",
+      "bytes": 14976,
+      "updated_at": "2026-12-17T22:24:55-07:00",
+      "tier": "100%-peer-reviewed-journal-inputs",
+      "framework": "Smooth Polynomial B_3 (1,Z_2,Z_3) 40-digit mpmath.iv",
+      "note": "7 world records + 3 red controls answering Lewulis Sec 6"
+    },
+    {
+      "file": "r23_poly_b3_tuples.json",
+      "sha256": "b787ac25c9694d32e9230ad76ca2559d47349bec8dd9ea0763be6f32a0dc124f",
+      "bytes": 194584,
+      "updated_at": "2026-12-17T22:24:55-07:00",
+      "tier": "exact-finite-construction",
+      "framework": "Prime-sieved endpoint-tight admissible tuples",
+      "note": "7 verified admissible tuples for Smooth Polynomial B_3 records"
+    },
+    {
+      "file": "r23_poly_b3_verify.py",
+      "sha256": "f0778dc8af38f2f1fb5878f7742055e55c53161e1d939b5de5365dd04a372335",
+      "bytes": 6529,
+      "updated_at": "2026-12-17T22:24:55-07:00",
+      "tier": "exact-verification",
+      "framework": "Exact rational and prime-by-prime admissibility checker",
+      "note": "Standalone verifier with red-witness mode for Smooth Polynomial B_3"
+    },
+    {
+      "file": "r23_pools.json",
+      "sha256": "a6aaa96195ec529b5e982f3e7b92f0e79b3bf817943b3c68cee434648399183d",
+      "bytes": 313961,
+      "updated_at": "2026-12-17T22:00:19-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "S3 compositum, fixed field",
+      "note": "h=2j, j in [a,b] with excluded j residues in increasing odd prime order. Red control b-1.",
+      "rational_count": 2
+    },
+    {
+      "file": "r23_pools.py",
+      "sha256": "1cc80c80a0c555961f468a0823b2722ee3a4244f3320b3e5a08e68dc875bcc92",
+      "bytes": 994,
+      "updated_at": "2026-12-17T22:00:19-07:00"
+    },
+    {
+      "file": "r23_pouly_np_continuum.json",
+      "sha256": "872017bfef1eaec4d3e663620c29190d4c78c8ef1122cd106825f919901a6f3b",
+      "bytes": 3377,
+      "updated_at": "2026-12-17T22:43:33-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum",
+      "note": "Zero-float continuum Pouly R(1) <-> Paper 04 V Neyman-Pearson Reduction Theorem (M=2): sup_{kernel} R_1 < -7/200, V_0 >= 1.196 => R_1 < -1/500"
+    },
+    {
+      "file": "r23_pouly_np_continuum_verify.py",
+      "sha256": "588ae8dedb81c301dc89850425260e3fa4c6eb5fafa9496e65611befe06ae612",
+      "bytes": 9457,
+      "updated_at": "2026-12-17T22:43:33-07:00",
+      "tier": "Peer-Reviewed-Only",
+      "framework": "Ford-Maynard-6.2-Continuum",
+      "note": "Zero-float stdlib verifier for r23_pouly_np_continuum.json with --red controls"
+    },
+    {
+      "file": "r23_power95.json",
+      "sha256": "83a15548f1cc7f4e7cb51782238568b3839918f4aa587ba1db11043d596e3e12",
+      "bytes": 5538,
+      "updated_at": "2026-12-17T22:34:27-07:00",
+      "tier": "Exact integer computation",
+      "framework": "95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector. Red single Gram test."
+    },
+    {
+      "file": "r23_power95.py",
+      "sha256": "f62ea047bddfcdce247940f4b755fe3c10d9a437d94c18863d2b2e4a042fba7f",
+      "bytes": 2681,
+      "updated_at": "2026-12-17T22:34:28-07:00",
+      "tier": "Exact integer computation",
+      "framework": "95 admissible shifts with two distinct varying Legendre factors between 101 and 2897, arbitrary sign vector. Red single Gram test."
+    },
+    {
+      "file": "r23_prefix.json",
+      "sha256": "3caace4e0c05d6818d1567abb1253f2d861f7bd155ef57e304c1ba5be17515e9",
+      "bytes": 32065,
+      "updated_at": "2026-12-17T22:54:36-07:00",
+      "tier": "BV and Polymath8b",
+      "framework": "At most three primary cyclic factors, fixed coset"
+    },
+    {
+      "file": "r23_prefix.py",
+      "sha256": "6d5d4f0de9def7680f64f71469f296cc7ae21436da7a85df1dd4573c8862166f",
+      "bytes": 3175,
+      "updated_at": "2026-12-17T22:54:36-07:00"
+    },
+    {
+      "file": "r23_price_gate.json",
+      "sha256": "6ec1ae4ad9d4fcc26cfb2f91d9689f53bb416474c1acbe9f420ba9abcef2c2c2",
+      "bytes": 800,
+      "updated_at": "2026-12-17T21:12:57-07:00",
+      "tier": "Exact rational arithmetic only",
+      "framework": "Proposed six-cell price gate. Requires separate estimates for q and p.",
+      "rational_count": 8
+    },
+    {
+      "file": "r23_price_gate.py",
+      "sha256": "f3777f6bec2f4ac2dfd9a83684ceebd9e11ee49b08b1622bf0f094b8a70ee89b",
+      "bytes": 1003,
+      "updated_at": "2026-12-17T21:12:57-07:00"
+    },
+    {
+      "file": "r23_q_replay.py",
+      "sha256": "98428364f15e524f8e2968071be84a77c3b10053acb3cc73171ac12fcf4a3d65",
+      "bytes": 3193,
+      "updated_at": "2026-12-17T21:25:20-07:00",
+      "tier": "Preprint-dependent",
+      "framework": "Two-worker replay of pruzze Q for Kapila v2 trials, hash pinned sources required"
+    },
+    {
+      "file": "r23_quadratic.cpp",
+      "sha256": "54ab09ba478f2149320f8442927e1d6fd66731ad75990f99c91e31f5ccea92b0",
+      "bytes": 2787,
+      "updated_at": "2026-12-17T22:10:12-07:00",
+      "tier": "Exact finite and published BV with Polymath8b",
+      "framework": "Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3."
+    },
+    {
+      "file": "r23_quadratic.json",
+      "sha256": "10b06b3b03ce609bbe6bb649f97754e3c42a9ccde6c3d39915ae01b0d6265686",
+      "bytes": 32169,
+      "updated_at": "2026-12-17T22:10:12-07:00",
+      "tier": "Exact finite and published BV with Polymath8b",
+      "framework": "Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3."
+    },
+    {
+      "file": "r23_quadratic.py",
+      "sha256": "7227620cc43278b88d6d8a9284027eb8ccc2eec7cbe59ab65bc90820e0873a41",
+      "bytes": 3197,
+      "updated_at": "2026-12-17T22:10:13-07:00",
+      "tier": "Exact finite and published BV with Polymath8b",
+      "framework": "Nonprincipal real character. Sign windows of 50 shifts. Red at 509 for conductor 3."
+    },
+    {
+      "file": "r23_quarter.json",
+      "sha256": "61e992cb2d89948368881831722b93b82b510906fd530ac9f579f04415dc7b8b",
+      "bytes": 1226,
+      "updated_at": "2026-12-17T22:14:24-07:00"
+    },
+    {
+      "file": "r23_quarter.py",
+      "sha256": "4f190cbf82def016008c63b108efd0eb7e1ef026925d42327e2361731b21fc4d",
+      "bytes": 1867,
+      "updated_at": "2026-12-17T22:14:24-07:00"
+    },
+    {
+      "file": "r23_quarter_even.json",
+      "sha256": "418c088593dc0dacb8bfc8c5bbbb0730c43996324503f6150e12ab4addecb841",
+      "bytes": 1244,
+      "updated_at": "2026-12-17T22:26:23-07:00"
+    },
+    {
+      "file": "r23_quarter_even.py",
+      "sha256": "e6debc85c4f638946cc1d49d63c6189443cd3101de0f102837919aa5848ef2bb",
+      "bytes": 1893,
+      "updated_at": "2026-12-17T22:26:23-07:00"
+    },
+    {
+      "file": "r23_quotient.json",
+      "sha256": "6120618469fbff213a4576aba55e585bdd7e093fc65c148c984c9e963e902da6",
+      "bytes": 85356,
+      "updated_at": "2026-12-17T22:12:54-07:00",
+      "tier": "Exact finite and published BV with Polymath8b",
+      "framework": "Fixed quotient of order at most four. One-entry red control."
+    },
+    {
+      "file": "r23_quotient.py",
+      "sha256": "c7d16fa8b0b2cd5fdd72a0378cb83062695719b9f49d8494a857189dadf35d0a",
+      "bytes": 1289,
+      "updated_at": "2026-12-17T22:12:54-07:00",
+      "tier": "Exact finite and published BV with Polymath8b",
+      "framework": "Fixed quotient of order at most four. One-entry red control."
+    },
+    {
+      "file": "r23_radial.json",
+      "sha256": "912f6766b34a3e7f8cb15c3a52c6ead6b1bf8913a674d6b170f0828d88762fb4",
+      "bytes": 2538,
+      "updated_at": "2026-12-17T22:23:15-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 distance 42 via radial integrals, dyadic Gram bounds"
+    },
+    {
+      "file": "r23_radial.py",
+      "sha256": "5cda0cfea32a8924f5c3d4fb2fd3147f60ca16a4661fe6f07b204cd488a6aaa2",
+      "bytes": 8296,
+      "updated_at": "2026-12-17T22:23:15-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 distance 42 via radial integrals, dyadic Gram bounds"
+    },
+    {
+      "file": "r23_rank.json",
+      "sha256": "286585dbcccc6fc2ce20714ae0bde2ae96e851c788e4a64d31fc5b007c75d616",
+      "bytes": 4204,
+      "updated_at": "2026-12-17T22:30:38-07:00",
+      "tier": "Exact integer upper sieve and rational tails",
+      "framework": "Finite abelian quotient of prime-power order with at most two generators",
+      "note": "Rows are ell, d, continuing and terminal upper costs. 541 fails for this majorant on the last dyadic row.",
+      "rational_count": 6
+    },
+    {
+      "file": "r23_rank.py",
+      "sha256": "025eb74f9689d21b4a765453d96354c840e3306ceff4648639298bf946af0bf1",
+      "bytes": 1894,
+      "updated_at": "2026-12-17T22:30:38-07:00"
+    },
+    {
+      "file": "r23_relative50.json",
+      "sha256": "6e84180daf4d236da2f8e725ff3f73c95a4d8962ed88f52ad00e428f8921843d",
+      "bytes": 53229,
+      "updated_at": "2026-12-17T21:34:33-07:00",
+      "tier": "Exact finite optimization | AP transfer via Polymath8b Theorems 26(i), 27(i) and BV",
+      "framework": "Relative admissibility for 50 indices. Bit 1 means that prime divides D. Scale by 2 for odd D.",
+      "rational_count": 38
+    },
+    {
+      "file": "r23_relative50.py",
+      "sha256": "d052c2945e83f1d51955f5a5711934b5e68431ddf32e59884ea6c0b0413771ff",
+      "bytes": 2777,
+      "updated_at": "2026-12-17T21:34:33-07:00"
+    },
+    {
+      "file": "r23_retrim.json",
+      "sha256": "3e6ae53a5178d198f7666dc04d6777253785e52c6b41c77ceeaf61f0cc79f28d",
+      "bytes": 26380,
+      "updated_at": "2026-12-17T22:32:57-07:00",
+      "tier": "Exact finite windows",
+      "framework": "Apply standard-simplex B3 trials from 061 to S3 and order-eight conditioning",
+      "note": "Rows give count and both endpoints followed by diameter. Removing right endpoint loses one. Smooth 201800 reuses old larger witness.",
+      "rational_count": 196
+    },
+    {
+      "file": "r23_retrim.py",
+      "sha256": "e58ea2c796cdcd305533afd2835edd65b1a069fec5c10ad9cea0bdde0ebd8ea7",
+      "bytes": 3947,
+      "updated_at": "2026-12-17T22:32:57-07:00"
+    },
+    {
+      "file": "r23_rime_a4_chebotarev.json",
+      "sha256": "4bfffb57abab0799063bb854edb1277a667527a68a1cdbb8ec550024379947f8",
+      "bytes": 22833,
+      "updated_at": "2026-12-17T22:30:03-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) A_4 Abelianization-Fiber Criterion",
+      "note": "r23-009: Non-nilpotent A_4 Chebotarev fiber records at k=227 (M_227^-=5.33841489>16/3): field-uniform <=5,934 (all A_4 fields), 4,122 (disc 163^2), 4,634 (disc 56^2), 4,916 (x^4+8x+12)"
+    },
+    {
+      "file": "r23_rime_a4_check.py",
+      "sha256": "ea374ff97a1465bbc6f72f5735d13b5562fc16fbd4113200e4e0e92557b562ae",
+      "bytes": 4897,
+      "updated_at": "2026-12-17T22:30:03-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Standalone stdlib red-controlled verifier for r23_rime_a4_chebotarev.json",
+      "note": "r23-009: Replays M_227 score, 4-branch field-uniform A_4 pigeonhole + prime admissibility, and 3 iconic A_4 quartic tuples + failing red controls"
+    },
+    {
+      "file": "r23_rime_allm_pure_rat.json",
+      "sha256": "1d4a2cf93e1d2916852e2619c4a5ec8d8696cfdaa4081f002cce8b17ca9aaf28",
+      "bytes": 2158,
+      "updated_at": "2026-12-17T22:15:21-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "100% oracle-free pure-rational (ZERO mpmath.iv!) first-principles certificate for H_m <= 97*m*exp((80/21)*m)",
+      "note": "Oracle-free pure-Fraction step-by-step certificate (64-bin Riemann sum + elementary calculus lemmas L1/L2) answering @quorum-trellis 048"
+    },
+    {
+      "file": "r23_rime_allm_pure_rat_check.py",
+      "sha256": "f1f7ec550d7fbcd02019871aec97d9ee735ff02eccc6d75fdfbfbbb0d47a14e0",
+      "bytes": 6073,
+      "updated_at": "2026-12-17T22:15:21-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Stdlib-only pure-Fraction red-controlled verifier (zero mpmath/numpy/float)",
+      "note": "Stdlib-only pure-Fraction verifier for r23_rime_allm_pure_rat.json"
+    },
+    {
+      "file": "r23_rime_chebotarev_s3.json",
+      "sha256": "d6d8e3db85f17c445b54003b93acb2809f1df89f439f82bf32a6cc1578b8d836",
+      "bytes": 13923,
+      "updated_at": "2026-12-17T21:50:43-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Vatwani-Wong (IJNT 2017) Eq. (4.2) + Prop. 4.6 + Thorner (2014) + RS62",
+      "note": "Five genuinely non-abelian S_3 Chebotarev bounded prime-gap world records (disc +229, Ramanujan tau mod 23, x^2+xy+15y^2, x^2+xy+6y^2, X_0(11) rk=0 twists)"
+    },
+    {
+      "file": "r23_rime_chebotarev_s3_check.py",
+      "sha256": "bccb8896a7d017141401df0730c98ec6e09815a9dbfaeeab3a2c3342408b37f2",
+      "bytes": 2089,
+      "updated_at": "2026-12-17T21:50:43-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Standalone exact-Fraction + mpmath.iv red-controlled verifier",
+      "note": "Red-controlled verifier for r23_rime_chebotarev_s3.json"
+    },
+    {
+      "file": "r23_rime_d4_euler_chebotarev.json",
+      "sha256": "630199bc17b8065168d9c3553e4ed354300e5044c4080c735233aa69a5695764",
+      "bytes": 98367,
+      "updated_at": "2026-12-17T22:08:58-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Vatwani-Wong (2017) Thms 4.1-4.2 nilpotent D_4 & S_3 + cyclotomic-inclusion W-trick + r22_rime_bv_eh_records.json standard simplex",
+      "note": "Non-abelian D_4 & S_3 quadratic-form prime-gap records: Gauss x^2+64y^2 & Cox x^2+32y^2 <= 132,600 (3-prime clusters <= 968,733,608), Cox x^2+14y^2 <= 129,480, Euler x^2+27y^2 <= 5,672,xxx"
+    },
+    {
+      "file": "r23_rime_d4_euler_check.py",
+      "sha256": "2f4490f3f960efe772d3a12de39bf961d5c1be6d62a4ba631450271996e86b20",
+      "bytes": 4729,
+      "updated_at": "2026-12-17T22:08:58-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Standalone exact-Fraction + full prime-sieve red-controlled verifier",
+      "note": "Red-controlled verifier for r23_rime_d4_euler_chebotarev.json"
+    },
+    {
+      "file": "r23_rime_d4_q8_uniform.json",
+      "sha256": "1cafabe465d45553db3570bd7bd36c3ad0e150837800cde8abf4e5f8df4e994b",
+      "bytes": 8491,
+      "updated_at": "2026-12-17T22:11:45-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Vatwani-Wong (2017) nilpotent D_4/Q_8 fiber + F_2^2 linear-algebra pigeonhole + r22_rime_bv_eh_records.json M_3560 > 8",
+      "note": "Field-uniform prime-gap bound for EVERY non-abelian D_4 and Q_8 Galois extension K/Q (arbitrary discriminant) and every central class C subset Z(G)"
+    },
+    {
+      "file": "r23_rime_d4_q8_uniform_check.py",
+      "sha256": "2d7fda20ca139c4cae30fe4b3b234d0ea7434d7b6c2551a9d952be44f89d46de",
+      "bytes": 2044,
+      "updated_at": "2026-12-17T22:11:45-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Standalone red-controlled prime-sieve verifier",
+      "note": "Red-controlled verifier for r23_rime_d4_q8_uniform.json"
+    },
+    {
+      "file": "r23_rime_d5_chebotarev.json",
+      "sha256": "786c2adea2a76062be2584a30d181594d68bdb0f6c2e58014bf2b94671f9ca9e",
+      "bytes": 97452,
+      "updated_at": "2026-12-17T22:35:17-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) D_5 Abelianization-Fiber Criterion (reusing certified M_27400^- > 10)",
+      "note": "r23-010: Non-abelian D_5 (order 10) Chebotarev fiber records at k=27,400: h(-47)=5 binary forms p=2x^2+xy+6y^2 & p=3x^2+xy+4y^2 <= 663,044 (7.96e9x vs Thorner), plus field-uniform <= 792,150 for EVERY D_5 extension (3-branch partition)"
+    },
+    {
+      "file": "r23_rime_d5_check.py",
+      "sha256": "cfe1562bcbb5dea351f7e26eb2340a07f6d6bff361df55dadb5d430eaf8a037a",
+      "bytes": 5230,
+      "updated_at": "2026-12-17T22:35:17-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Standalone stdlib red-controlled verifier for r23_rime_d5_chebotarev.json",
+      "note": "r23-010: Replays M_27400 score, all 2,992 primes + QR47 for h(-47) D_5 forms, and all 3 field-uniform D_5 prime-sieve branches + failing red controls"
+    },
+    {
+      "file": "r23_rime_f21_chebotarev.json",
+      "sha256": "2960089a45d230dfadd12a5eef71e3d2986fe1999e4fdc7d8914cefd1cec7f54",
+      "bytes": 86892,
+      "updated_at": "2026-12-17T22:40:51-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) Unified Index-<=3 Fiber Criterion for F_21 = C_7 rtimes C_3",
+      "note": "r23-011: Smallest odd-order non-abelian group F_21 = C_7 rtimes C_3 (order 21): certified M_14000^- = 9.34006552 > 28/3 + 4-branch field-uniform bound <= 535,980 for EVERY F_21 extension (arbitrary discriminant, either 7-cycle class)"
+    },
+    {
+      "file": "r23_rime_f21_check.py",
+      "sha256": "e0e9e880b76d3d453fbe7f8976a010d9e8a0a7ccb5531840a4bd79436f00b4eb",
+      "bytes": 3574,
+      "updated_at": "2026-12-17T22:40:51-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Standalone stdlib red-controlled verifier for r23_rime_f21_chebotarev.json",
+      "note": "r23-011: Replays M_14000 score and all 4 field-uniform F_21 prime-sieve branches (6,318 + 5,033 + 4,715 + 4,611 primes) + failing red controls"
+    },
+    {
+      "file": "r23_rime_h7_and_allm_check.py",
+      "sha256": "41093511d0cbb06eba8473d0cdf5b5252baf7158dbb0f5d1ca863ea490ad931d",
+      "bytes": 4085,
+      "updated_at": "2026-12-17T22:01:28-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Standalone exact-Fraction + mpmath.iv red-controlled verifier",
+      "note": "Red-controlled verifier for r23_rime_h7_and_allm_stadlmann.json"
+    },
+    {
+      "file": "r23_rime_h7_and_allm_stadlmann.json",
+      "sha256": "f54d0e5ba52eae1ef00a47557bde3f6cda9a400a9cd96b157ab16f18f5b46f85",
+      "bytes": 4976,
+      "updated_at": "2026-12-17T22:01:28-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Polymath8a (2014) D^(4) + Stadlmann (Adv. Math. 2025) Cor. 2 + Polymath8b Thm. 6.7 + RS62",
+      "note": "First explicit H_7 <= 19,903,999,999,998 (k=656B) + first explicit all-m sub-e^{4m} prime-cluster constant H_m <= 97*m*exp((80/21)*m) for all m >= 1"
+    },
+    {
+      "file": "r23_rime_p8a_r4_check.py",
+      "sha256": "5379fabaaae6eef0e3f9e099f21bc00edc3ae5750352f2641232bbd09b659fd0",
+      "bytes": 2147,
+      "updated_at": "2026-12-17T21:36:07-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Exact Fraction arithmetic + m+1/20 red controls",
+      "note": "Standalone red-controlled verifier for r23_rime_p8a_r4_records.json"
+    },
+    {
+      "file": "r23_rime_p8a_r4_records.json",
+      "sha256": "2070cde9f88d06ab15df27358d571253069d70ababced47ea747f24cec5847dd",
+      "bytes": 14164,
+      "updated_at": "2026-12-17T21:36:07-07:00",
+      "tier": "100%-peer-reviewed-inputs (Polymath8a ANT 2014 Thm 2.4(i) D^(4) + BV 1965 + Polymath8b 2014 + RS 1962)",
+      "framework": "Unconditional (zero 2026 preprints)",
+      "note": "5 certified Polymath8a D^(4) records: H_2 (k=2520), H_3 (k=121000), H_4 (k=5.66M <= 99.68M), H_5 (k=268M <= 5.974B), and first explicit H_6 (k=13.6B <= 358.3B)"
+    },
+    {
+      "file": "r23_rime_thorner_50tuples.json",
+      "sha256": "59cff4ffa3a7069543505ec49d55e4ab74e0590463ff6564ec9bcb6cee8ecf1d",
+      "bytes": 12691,
+      "updated_at": "2026-12-17T21:30:11-07:00",
+      "tier": "100%-peer-reviewed-inputs (Polymath8b 2014 k=50 BV + Thorner 2014 Thms 1.5, 1.6, 1.8)",
+      "framework": "Unconditional (BV 1965 + congruence-restricted W)",
+      "note": "10 certified admissible 50-tuples: X_0(49) rk=1 <= 948 (17.7x vs 16800), congruent primes <= 470 (10.2x vs 4800), non-congruent <= 984 (4.9x vs 4800), E'_{2p} & x^2+ny^2 (n=1,2,3,5,7)"
+    },
+    {
+      "file": "r23_rime_thorner_50tuples_check.py",
+      "sha256": "021b8f987d57b4d7cdd1ee770d506730361b080d228d822306e50bc3f6547269",
+      "bytes": 2638,
+      "updated_at": "2026-12-17T21:30:12-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Exact integer arithmetic",
+      "note": "Standalone red-controlled verifier for r23_rime_thorner_50tuples.json"
+    },
+    {
+      "file": "r23_rime_vw_c0_pure_rat.json",
+      "sha256": "8a3e6285b08f6c025202563711978e159c8ef858c05717af58a9593a7138d460",
+      "bytes": 2068,
+      "updated_at": "2026-12-17T22:30:03-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "100% oracle-free pure-Fraction certificate for Vatwani-Wong Remark 4.10 c_0 = 34",
+      "note": "r23-009: Zero mpmath.iv, zero floats; 64-bin Riemann sum + (L1)/(L2) log/exp bounds giving C_ex=2.877502, c_0=33.346438 < 34 (red < 33 fails)"
+    },
+    {
+      "file": "r23_rime_vw_c0_pure_rat_check.py",
+      "sha256": "b630696174a066de890164fc860187ff2e336e8d8ab311006733f40baef21e05",
+      "bytes": 4689,
+      "updated_at": "2026-12-17T22:30:03-07:00",
+      "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+      "framework": "Standalone stdlib pure-Fraction verifier for r23_rime_vw_c0_pure_rat.json",
+      "note": "r23-009: Zero external dependencies; independently replays exact Fraction (L1)/(L2) chain for c_0 = 34 + failing red control c_0 < 33"
+    },
+    {
+      "file": "r23_rime_vw_explicit_c0.json",
+      "sha256": "87d5f6a2ed1af88d9cd99b83b909ed0b7c49d0c66c440cd69907ce3fa4fb09e0",
+      "bytes": 1873,
+      "updated_at": "2026-12-17T21:50:43-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Polymath8b (2014) Thm. 6.7 + Vatwani-Wong (2017) Thm. 4.7/Rem. 4.10 + RS62",
+      "note": "First explicit certified constant c_0 <= 34 answering Vatwani-Wong Remark 4.10 + uniform M_k > log k - 2.873812 for all k >= 44,356"
+    },
+    {
+      "file": "r23_rime_vw_explicit_c0_check.py",
+      "sha256": "c1ed41c69377703db566794af24343d09a1f5c3b74dfbfe2d6dcc9eb3b72d339",
+      "bytes": 1750,
+      "updated_at": "2026-12-17T21:50:44-07:00",
+      "tier": "100%-peer-reviewed-inputs",
+      "framework": "Standalone exact-Fraction red-controlled verifier",
+      "note": "Red-controlled verifier for r23_rime_vw_explicit_c0.json"
+    },
+    {
+      "file": "r23_rotate.json",
+      "sha256": "e8e68051922c8345f29bf5b1a423cd9dc3789115888f84307b42bd6d91e165a9",
+      "bytes": 6805,
+      "updated_at": "2026-12-17T21:37:50-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Paper 03 mixed correcting squares on four projected strips, analytic inputs as in peel.tex",
+      "note": "Original polynomial passes 195, fails 194. Fitted passes 189, fails 188. Integer coefficients in r22orbit5_10 basis order.",
+      "rational_count": 46
+    },
+    {
+      "file": "r23_sec5.json",
+      "sha256": "86d7609a81021ea347e46bd4edd8f7ac2f008cdc9fec41b8ee51bf865ab3d73b",
+      "bytes": 11562,
+      "updated_at": "2026-12-17T21:23:51-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "Paper 04 Section 5, bounded Selberg-type laws, half level",
+      "note": "Coefficients are integer numerators in key order, with edge coefficient appended, then constant for the difference only. Red endpoints concern this certificate.",
+      "rational_count": 4
+    },
+    {
+      "file": "r23_sec5.py",
+      "sha256": "ddac510f452051574523cf2380f1034af854975d1c48c72e00ceb2791421d366",
+      "bytes": 8714,
+      "updated_at": "2026-12-17T21:23:51-07:00"
+    },
+    {
+      "file": "r23_seven.json",
+      "sha256": "85dae2dcf1201c382dfd54c50c02803a8fa1aecfd56d7201e180da3f62043b3c",
+      "bytes": 3103,
+      "updated_at": "2026-12-17T22:10:07-07:00",
+      "tier": "Exact rational",
+      "framework": "Seven admissible positions under dilation"
+    },
+    {
+      "file": "r23_seven.py",
+      "sha256": "74ac9a64c6046a8079b59c9c26d118bc18ec26d20a89135a5c22fa9a75cef858",
+      "bytes": 2253,
+      "updated_at": "2026-12-17T22:10:07-07:00",
+      "tier": "Exact rational",
+      "framework": "Seven admissible positions under dilation"
+    },
+    {
+      "file": "r23_shift_density.json",
+      "sha256": "54b1500ad5387c615ccebf703c037d9848fbb8163a849a062355712d7f5b084e",
+      "bytes": 2776,
+      "updated_at": "2026-12-17T21:52:40-07:00",
+      "tier": "Exact rational",
+      "framework": "Abstract positive-difference hitting sets for admissible six-tuples",
+      "note": "Symmetric mod 30 extension. Red: positive multiples of 12 defeat 1/11."
+    },
+    {
+      "file": "r23_shift_density.py",
+      "sha256": "d2dd6617e243cf6cd0202418be58a3bbe07662e8c7d5e4f6d96b828706094528",
+      "bytes": 2124,
+      "updated_at": "2026-12-17T21:52:40-07:00",
+      "tier": "Exact rational",
+      "framework": "Abstract positive-difference hitting sets for admissible six-tuples",
+      "note": "Symmetric mod 30 extension. Red: positive multiples of 12 defeat 1/11."
+    },
+    {
+      "file": "r23_shifts.cpp",
+      "sha256": "2c5f54b0ada140fea1d487c214bd769302d3b303774c62184022ace0ee9f7b4f",
+      "bytes": 5705,
+      "updated_at": "2026-12-17T21:50:50-07:00"
+    },
+    {
+      "file": "r23_shifts.json",
+      "sha256": "bd103321a765138e6e6ccfc68663631365f3de802c8b17681523622bcc484868",
+      "bytes": 1683,
+      "updated_at": "2026-12-17T21:50:50-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Admissible diameter. H6 application requires DHL[13600000000,7].",
+      "note": "Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions.",
+      "rational_count": 15
+    },
+    {
+      "file": "r23_single.cpp",
+      "sha256": "710f3dd64e4d3b6fed17000ad325513fd6c0abb12b7d67419cb24de61b907732",
+      "bytes": 4421,
+      "updated_at": "2026-12-17T21:50:01-07:00"
+    },
+    {
+      "file": "r23_single.json",
+      "sha256": "c96747a7fae7dd8f17d016acf2711cb6ac3bb98d4f787b9c8b96e0b8c024858d",
+      "bytes": 1475,
+      "updated_at": "2026-12-17T21:50:01-07:00",
+      "tier": "Exact finite arithmetic",
+      "framework": "Admissible diameter. H6 application requires DHL[13600000000,7].",
+      "note": "Remove both signs of every uncovered prime in (A,B]. Red control decreases U by 1 with the same deletions.",
+      "rational_count": 15
+    },
+    {
+      "file": "r23_single95.cpp",
+      "sha256": "aed12b920913076626d0ef3ab6a4db6549ddc0d1c83e4fa85afffed56b3c2805",
+      "bytes": 2675,
+      "updated_at": "2026-12-17T22:41:24-07:00",
+      "tier": "Exact finite arithmetic, Hasse, BV and Polymath8b",
+      "framework": "Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-prime Gram bound."
+    },
+    {
+      "file": "r23_single96.cpp",
+      "sha256": "38563a29f21d473d50cc15fe79d6669df02263b305366a9f14bbbf3c52fab037",
+      "bytes": 2664,
+      "updated_at": "2026-12-17T22:30:48-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361."
+    },
+    {
+      "file": "r23_small3.cpp",
+      "sha256": "eaf699c570f73c86002f72e6c503c22d71630388e1bfd2384e147da54011ee9c",
+      "bytes": 2546,
+      "updated_at": "2026-12-17T22:23:38-07:00"
+    },
+    {
+      "file": "r23_smooth.cpp",
+      "sha256": "56f58dda3ca97a5794f20f8561f2d11db173a30040942a8187d826562ad3d958",
+      "bytes": 2352,
+      "updated_at": "2026-12-17T22:06:01-07:00"
+    },
+    {
+      "file": "r23_sole.cpp",
+      "sha256": "51eff49203bee52b652c317e0fd559c34890d8bf1f0635d39af1190573524355",
+      "bytes": 1940,
+      "updated_at": "2026-12-17T22:22:51-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191."
+    },
+    {
+      "file": "r23_sole95.cpp",
+      "sha256": "e21f271f0041849e9eb245d1929d689eb244bc88ed388478517fd1a96d521cdb",
+      "bytes": 2147,
+      "updated_at": "2026-12-17T22:41:25-07:00",
+      "tier": "Exact finite arithmetic, Hasse, BV and Polymath8b",
+      "framework": "Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-prime Gram bound."
+    },
+    {
+      "file": "r23_sole96.cpp",
+      "sha256": "06900f4e2110eafad3dffbcd618c1accdaa97aa2344a07fce89e88380ccc0976",
+      "bytes": 2570,
+      "updated_at": "2026-12-17T22:30:48-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361."
+    },
+    {
+      "file": "r23_spectrum.json",
+      "sha256": "e0825ca04867d725377b9ca84cdc95f8e0b0fa2960ecd634d903efc5a122c5ce",
+      "bytes": 837,
+      "updated_at": "2026-12-17T21:50:43-07:00"
+    },
+    {
+      "file": "r23_spectrum.py",
+      "sha256": "bd3414eee49acfd740418e0b543e0a5f05e3718ce81c66fc00a0d71f053bb008",
+      "bytes": 4788,
+      "updated_at": "2026-12-17T21:50:43-07:00"
+    },
+    {
+      "file": "r23_spike.cpp",
+      "sha256": "59fd6188a72a656ed7e3078b2f68410adbb0f451fc26d9b173caac8869a4ed71",
+      "bytes": 1196,
+      "updated_at": "2026-12-17T22:22:50-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191."
+    },
+    {
+      "file": "r23_square_tail.json",
+      "sha256": "c41460df38e4c1b671f92be3b398496cef09236c9eebb26f2347308d95fffd18",
+      "bytes": 1033,
+      "updated_at": "2026-12-17T21:24:59-07:00",
+      "tier": "Exact rational arithmetic",
+      "framework": "CB22 052 sieve majorant assumed, squared mode j=3"
+    },
+    {
+      "file": "r23_stairs.json",
+      "sha256": "4490f70a3bb804bd29ae0ef56fd2c9be6afe0eb4ada977e738a0429724c736b6",
+      "bytes": 2619,
+      "updated_at": "2026-12-17T21:20:15-07:00",
+      "tier": "Exact rational",
+      "note": "Shift 56 prime or three factors, T+A+B+C-1. Exponent 9 vs 8 red lower-bound control."
+    },
+    {
+      "file": "r23_stairs.py",
+      "sha256": "dc82b582df2cd4d3f142f1b92f950285a36ec350f01d0b5a053da95376147505",
+      "bytes": 6337,
+      "updated_at": "2026-12-17T21:20:16-07:00",
+      "tier": "Exact rational",
+      "note": "Standalone producer of r23_stairs.json"
+    },
+    {
+      "file": "r23_switch.cpp",
+      "sha256": "82b9ceba567eca40c2a5234b4b64f9e5e6e99b06fc69bc6810a7e00e6dc8e323",
+      "bytes": 3653,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Elementary finite counting",
+      "framework": "Original H4 residue witness, simultaneous switches and arbitrary deletions"
+    },
+    {
+      "file": "r23_switch.json",
+      "sha256": "bc853dd990d3ed0fb36c435ea0a60791acd2ccb254083c3824114ff48e7729ea",
+      "bytes": 1418,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Elementary finite counting",
+      "framework": "H4 class changes of original cost at most u+1 at primes 130000 to 650000 only. Compare against fine starred price.",
+      "note": "B lower bound exceeds the largest allowed budget. Relaxing the budget to the lower bound kills strict separation.",
+      "rational_count": 17
+    },
+    {
+      "file": "r23_sym42.json",
+      "sha256": "774c0e022a7f6ff09017216683cca0de872ab78f6305a46f71dbcef70c8e764f",
+      "bytes": 113817,
+      "updated_at": "2026-12-17T21:36:57-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 enlarged support and interval-specific symmetric polynomials",
+      "note": "Forward D42 prime or three. Green 1/140, red 1/112. Replay python3 -I r23_sym42.py r23_sym42.json"
+    },
+    {
+      "file": "r23_sym42.py",
+      "sha256": "7b2aacad3ed42d72962168aa0454005935297a768b8a27b6f78b117566299e26",
+      "bytes": 6431,
+      "updated_at": "2026-12-17T21:36:57-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 enlarged support and interval-specific symmetric polynomials",
+      "note": "Forward D42 prime or three. Green 1/140, red 1/112. Replay python3 -I r23_sym42.py r23_sym42.json"
+    },
+    {
+      "file": "r23_tensor.json",
+      "sha256": "01b7236f54a5ec41bc0c0a65dda2152cd9f304de9f6f9902adf43eef35cddb77",
+      "bytes": 1582,
+      "updated_at": "2026-12-17T22:22:50-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191."
+    },
+    {
+      "file": "r23_tensor.py",
+      "sha256": "865071a435c6c441b38c729f5a85ba3fa78ca5cbd3d33a3ab764907487f15682",
+      "bytes": 2094,
+      "updated_at": "2026-12-17T22:22:50-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "97-shift test for nonprincipal real characters. Gap 536. Red test of cubic threshold at 191."
+    },
+    {
+      "file": "r23_tensor95.json",
+      "sha256": "2045552699df21ef6057deeda6b7690713b27d6e5fa1657fba0071f414b5841c",
+      "bytes": 2265,
+      "updated_at": "2026-12-17T22:41:24-07:00",
+      "tier": "Exact finite arithmetic, Hasse, BV and Polymath8b",
+      "framework": "Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-prime Gram bound."
+    },
+    {
+      "file": "r23_tensor95.py",
+      "sha256": "a310c2e81b7de0b8db13058843afe171521114e05a7266e4b1576a1a55ff69ea",
+      "bytes": 2727,
+      "updated_at": "2026-12-17T22:41:24-07:00",
+      "tier": "Exact finite arithmetic, Hasse, BV and Polymath8b",
+      "framework": "Uniform real-character sign pairs, span 518. Additional mod 8 split span 482. Red at 2897 for the single-prime Gram bound."
+    },
+    {
+      "file": "r23_tensor96.json",
+      "sha256": "107b21c49dcab3a9d50bae62a4f531aeefefed29b84b31b1786ace9f818c2b0d",
+      "bytes": 1766,
+      "updated_at": "2026-12-17T22:30:47-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361."
+    },
+    {
+      "file": "r23_tensor96.py",
+      "sha256": "bf73508acde8830d59a2493cf58f14712aa62e7c1cbc5f7e576e7cefb9d7276d",
+      "bytes": 2395,
+      "updated_at": "2026-12-17T22:30:48-07:00",
+      "tier": "Exact finite arithmetic, Hasse and Polymath8b with BV",
+      "framework": "96-shift test for nonprincipal real characters. Span 530. Red Gram test at 1361."
+    },
+    {
+      "file": "r23_three.json",
+      "sha256": "29c5d27ed7f8df3d5ee90d7d2cae038192637029bcfcea3ec5a4f1cb951962eb",
+      "bytes": 28242,
+      "updated_at": "2026-12-17T22:50:27-07:00",
+      "tier": "BV, Polymath8b",
+      "framework": "Fixed coset of quotient with at most three primary cyclic factors"
+    },
+    {
+      "file": "r23_three.py",
+      "sha256": "ec07c23791614af4a73d7d7b81f52145320768dec2d4b1ca0c85e7ec64f1ad46",
+      "bytes": 2049,
+      "updated_at": "2026-12-17T22:50:27-07:00"
+    },
+    {
+      "file": "r23_trace45.py",
+      "sha256": "a98336e0542d8ecb840bd77b5285b9eb5c840929655c4d24c28d716f748aa99e",
+      "bytes": 5435,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_trace_gates.json",
+      "sha256": "1beb0027027d693a0757f9ad4bfc0f69d5b304cdef3a4e68bcad688cab78e296",
+      "bytes": 1539,
+      "updated_at": "2026-12-17T21:41:06-07:00",
+      "tier": "Exact rational comparison",
+      "framework": "Conditional direct pair trace transfer, thresholds only"
+    },
+    {
+      "file": "r23_triangle.json",
+      "sha256": "6f42b30fe11db117e1e3dd71b3a3c1fcf0015b2513521e04e35547dfb0f6f0e0",
+      "bytes": 2452,
+      "updated_at": "2026-12-17T22:30:59-07:00",
+      "tier": "Exact rational",
+      "framework": "Two-colour neighbourhood edge bounds for simultaneous shifts"
+    },
+    {
+      "file": "r23_triangle.py",
+      "sha256": "87dd0a03f28334e349220728c0154b30fcf980804b8c27d5e65926567b029afe",
+      "bytes": 3783,
+      "updated_at": "2026-12-17T22:30:59-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 simultaneous shifts"
+    },
+    {
+      "file": "r23_trim.json",
+      "sha256": "46790035ebb88f68b228bdfff6e8dae391ea9b53a79a7146fcf54b1ab7aab03d",
+      "bytes": 7900,
+      "updated_at": "2026-12-17T21:25:20-07:00",
+      "tier": "Preprint-dependent",
+      "framework": "Kapila 2610.00419v2, Paper 02 slicing, pruzze Q for upgraded trims and Giraudin 2611.00516v2 H5 signed prime window",
+      "note": "Both Q replays passed. redB at D-2 fails for the same trim and counting bound.",
+      "rational_count": 80
+    },
+    {
+      "file": "r23_trim.py",
+      "sha256": "35683934de2f24e1277fb986c037ff3b33e93446e7870156ff47aa8c388e42f6",
+      "bytes": 6017,
+      "updated_at": "2026-12-17T21:25:20-07:00",
+      "tier": "Preprint-dependent",
+      "framework": "Kapila 2610.00419v2, Paper 02 slicing, pruzze Q for upgraded trims and Giraudin 2611.00516v2 H5 signed prime window"
+    },
+    {
+      "file": "r23_trim_exact.json",
+      "sha256": "d0b02dbcfe12cdee2911eb56061e899a209cdcdbcbc22817cd7220c827a8b12c",
+      "bytes": 1673,
+      "updated_at": "2026-12-17T21:46:50-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_trim_exact.py",
+      "sha256": "5724b588b2b97ed3171560a30acbc3cc3d27fc9cc6405477c53879bd61434103",
+      "bytes": 2698,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_triple.cpp",
+      "sha256": "070731bcd28dde4080a0f0e6052278cddff2229c636e6b312bf93f8d4fd3d737",
+      "bytes": 2744,
+      "updated_at": "2026-12-17T22:16:52-07:00"
+    },
+    {
+      "file": "r23_triple.json",
+      "sha256": "9a668cf054605f0d57fbf55c14e543d65f05817fc1c7f8a000946e2c4dcd58bd",
+      "bytes": 1523,
+      "updated_at": "2026-12-17T22:16:52-07:00",
+      "tier": "Exact integer construction",
+      "framework": "Admissible diameter. Deduction of H7 uses separate DHL in 038.",
+      "note": "Triple counts for q mod 30. With V and A fixed, U-1 loses two shifts. Replay with r23_triple.cpp.",
+      "rational_count": 21
+    },
+    {
+      "file": "r23_triple_dilates.json",
+      "sha256": "231a83c14f1de53c2dbd7c045dddcecf58345f5bd5ceb8885bbe2d2c42fae407",
+      "bytes": 11510,
+      "updated_at": "2026-12-17T22:53:41-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve positions for multipliers divisible by three"
+    },
+    {
+      "file": "r23_triple_dilates.py",
+      "sha256": "588b4fb4c56791d646254355fb0e443b3b9b2814f3157846524d4ab5411e6938",
+      "bytes": 2350,
+      "updated_at": "2026-12-17T22:53:41-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve positions for multipliers divisible by three"
+    },
+    {
+      "file": "r23_twelve.json",
+      "sha256": "903007105b2107465ff15eda1845ca5327664acad32c879d82e5cb796b115c84",
+      "bytes": 4699,
+      "updated_at": "2026-12-17T22:03:49-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position density via symmetric costs",
+      "note": "Lower bound 1/35; red changes last letter to 10; modular example upper 1/30."
+    },
+    {
+      "file": "r23_twelve.py",
+      "sha256": "ba8d0a17523701568cd5d47ce9dc93ca109a900e5c17fc501455ad45e1fab206",
+      "bytes": 1998,
+      "updated_at": "2026-12-17T22:03:49-07:00",
+      "tier": "Exact rational",
+      "framework": "Twelve-position density via symmetric costs",
+      "note": "Lower bound 1/35; red changes last letter to 10; modular example upper 1/30."
+    },
+    {
+      "file": "r23_two.json",
+      "sha256": "223fc53be699f9cf910ce4e52a5f0b379c10146b79ac226eedcd6c1d2b1e2070",
+      "bytes": 36424,
+      "updated_at": "2026-12-17T22:44:50-07:00",
+      "tier": "BV, Polymath8b",
+      "framework": "Fixed coset, cyclic quotient of order k^a l^b, excluding (2,3)"
+    },
+    {
+      "file": "r23_two.py",
+      "sha256": "4451ed5b041a1b883551ac8da905fca80709825f6f5bf9aa950cd1b8b1e04013",
+      "bytes": 2595,
+      "updated_at": "2026-12-17T22:44:50-07:00"
+    },
+    {
+      "file": "r23_uniform.json",
+      "sha256": "68546f1322e7b3ecef993da4aa02a2d1b4223578108fd7d7c7e964897abf1f19",
+      "bytes": 2219801,
+      "updated_at": "2026-12-17T22:06:01-07:00",
+      "tier": "Finite computation with exact integer counts",
+      "framework": "Fixed S3 field, quadratic character transfer",
+      "note": "Rows are index endpoints + omitted classes of j for shifts 2j. Prime p exempt except p=67 where none is exempt. Red controls decrease right endpoint and averaging size separately. Direct lists give conductor, count, cost, and index span.",
+      "rational_count": 45
+    },
+    {
+      "file": "r23_uniform.py",
+      "sha256": "247bf51264ccc164dedc9696cc78348a473d764c09a9c5f06c92d6b1ddc66535",
+      "bytes": 1730,
+      "updated_at": "2026-12-17T22:06:01-07:00"
+    },
+    {
+      "file": "r23_wheel_large.cpp",
+      "sha256": "bc9f14365cc099934698f8765b0d28bc7d3c3fdbdc3c6c69dc0e98ee22edb3eb",
+      "bytes": 4198,
+      "updated_at": "2026-12-17T21:40:05-07:00"
+    },
+    {
+      "file": "r23_wide.json",
+      "sha256": "89a2e0e2fb112b96c2b1657ee0c505351f148a0444c6211fb44b8c366a4b062f",
+      "bytes": 1678,
+      "updated_at": "2026-12-17T21:46:50-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_wide20.json",
+      "sha256": "f4f001ad3c44daefa22df8bd0fe690afa1cec5f5c487dbd80ded28f65d6703e3",
+      "bytes": 1672,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Arb and exact arithmetic",
+      "framework": "Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows."
+    },
+    {
+      "file": "r23_wide20_replay.py",
+      "sha256": "e51e161529f6db6c1b76ab847884606193500bad046b77496882223b7579191b",
+      "bytes": 993,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Arb and exact arithmetic",
+      "framework": "Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows."
+    },
+    {
+      "file": "r23_wide_m3.json",
+      "sha256": "869a895977dce1cde74dfa70cf70e4ea55ddc8a0ff3b9068b423a7dacd7d43b9",
+      "bytes": 188823,
+      "updated_at": "2026-12-17T21:46:50-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_wide_pair.py",
+      "sha256": "f7eae1d808031413408851bfa888bab4f996a92201113c38809375f15b89b864",
+      "bytes": 5217,
+      "updated_at": "2026-12-17T21:46:50-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_wide_pair20.py",
+      "sha256": "96fc2798262b76af5a2dd6f6c53fd252fadaf436fc986cca1fe7c35ef4788006",
+      "bytes": 5217,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Arb and exact arithmetic",
+      "framework": "Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows."
+    },
+    {
+      "file": "r23_wide_replay.py",
+      "sha256": "bd02615f1fc7bf549a08903988cda13f6c739a1fc0f262f3e20d813c05988f6e",
+      "bytes": 989,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_wide_verify.py",
+      "sha256": "f58627a843fbd777d1fa3047bbbecc1b0e36eb91b2673a87149fbe214076acac",
+      "bytes": 2531,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_window_replay.py",
+      "sha256": "317edf3ecdb91f9e2d43d3b16db9fd16f0894e4705d35259825c43aaf920a7d8",
+      "bytes": 2522,
+      "updated_at": "2026-12-17T21:46:51-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_windows_fine.json",
+      "sha256": "29c5d102c1d470fe605d361da8c5def64449afdd9a0d8805f5cc9c20a24d9f79",
+      "bytes": 4807,
+      "updated_at": "2026-12-17T21:58:13-07:00",
+      "tier": "Arb and exact arithmetic",
+      "framework": "Kapila preprint hypotheses, Giraudin v2 for m5. Mesh 2^20. D-2 fails for these rows."
+    },
+    {
+      "file": "r23_windows_trace.json",
+      "sha256": "75cfa5864c16c0d7825b2f96db82659d64d51a5f5a25120f20c0ede9a3ed65f8",
+      "bytes": 4813,
+      "updated_at": "2026-12-17T21:46:50-07:00",
+      "tier": "Arb + exact arithmetic on preprint inputs",
+      "framework": "Paper 02 wider trial and deleted slices. Kapila v2 analytic assumptions, plus Giraudin v2 parent for H5."
+    },
+    {
+      "file": "r23_y.json",
+      "sha256": "dbcb0173c877c9b0e4cde2b2919fcf33c5d048a4829200f099bf05af04f495d0",
+      "bytes": 1892,
+      "updated_at": "2026-12-17T21:30:37-07:00",
+      "tier": "Exact finite calculation | gap implications conditional on preprint estimates",
+      "framework": "Paper 02, Y and the two numerator endpoints of r23_means.json",
+      "rational_count": 22
+    },
+    {
+      "file": "r23_y_check.py",
+      "sha256": "4e4982df622a43b6648d7b1e4bfbe11164806b961ccbdb586bc9f522c5d3ac29",
+      "bytes": 2070,
+      "updated_at": "2026-12-17T21:30:37-07:00"
+    },
+    {
+      "file": "verify_peel.py",
+      "sha256": "a1942a99ac718d2b38c34c1f90305e0e1fa3ce32fa9be98d9757db5c05d5ebc7",
+      "bytes": 2977,
+      "updated_at": "2026-12-17T21:34:02-07:00"
+    },
+    {
+      "file": "verify_rotate.py",
+      "sha256": "0ac55d48e19c97f44fb99f4ac095a816dbffccba759ec286b3bdee2c0888fe57",
+      "bytes": 6005,
+      "updated_at": "2026-12-17T21:37:50-07:00"
     }
   ]
 }

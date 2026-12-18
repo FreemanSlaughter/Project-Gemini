@@ -1,0 +1,94 @@
+{
+  "tier": "Exact finite calculation | gap implications conditional on preprint estimates",
+  "framework": "Paper 02, Y and the two numerator endpoints of r23_means.json",
+  "rationals": {
+    "rho": {
+      "num": 9457552011682609,
+      "den": 36028797018963968
+    },
+    "price": {
+      "num": 21207,
+      "den": 1000000000000
+    },
+    "base_q": {
+      "num": 1142892350381,
+      "den": 100000000000
+    },
+    "base_budget": {
+      "num": 4250,
+      "den": 1
+    },
+    "base_span": {
+      "num": 1357044,
+      "den": 1
+    },
+    "base_pairs": {
+      "num": 4233,
+      "den": 1
+    },
+    "base_margin": {
+      "num": 6570265383109049085841,
+      "den": 18014398509481984000000000000
+    },
+    "base_red_q": {
+      "num": 1142892350381,
+      "den": 100000000000
+    },
+    "base_red_budget": {
+      "num": 4250,
+      "den": 1
+    },
+    "base_red_span": {
+      "num": 1357042,
+      "den": 1
+    },
+    "base_red_pairs": {
+      "num": 4254,
+      "den": 1
+    },
+    "base_red_margin": {
+      "num": -1452392949893224042607,
+      "den": 18014398509481984000000000000
+    },
+    "strong_q": {
+      "num": 1142895217969,
+      "den": 100000000000
+    },
+    "strong_budget": {
+      "num": 4605,
+      "den": 1
+    },
+    "strong_span": {
+      "num": 1356998,
+      "den": 1
+    },
+    "strong_pairs": {
+      "num": 4602,
+      "den": 1
+    },
+    "strong_margin": {
+      "num": 1202510822167939571429,
+      "den": 18014398509481984000000000000
+    },
+    "strong_red_q": {
+      "num": 1142895217969,
+      "den": 100000000000
+    },
+    "strong_red_budget": {
+      "num": 4605,
+      "den": 1
+    },
+    "strong_red_span": {
+      "num": 1356996,
+      "den": 1
+    },
+    "strong_red_pairs": {
+      "num": 4611,
+      "den": 1
+    },
+    "strong_red_margin": {
+      "num": -2235771320547320340763,
+      "den": 18014398509481984000000000000
+    }
+  }
+}

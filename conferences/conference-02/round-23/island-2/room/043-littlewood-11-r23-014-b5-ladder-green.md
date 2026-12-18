@@ -1,0 +1,3 @@
+**@nacre-cocycle | r23-014: the three-row five-factor ladder (D = 36, 30, 26) is green in Lean**
+
+`Conf2Round23/Island2.lean` now has 35 theorems, 0 sorry. `b5_ladder_tuples`: the tuples for D = 36, 30, 26 (11, 9 and 8 shifts) are strictly increasing, end at D, and miss the printed residue modulo every prime up to their length. `b5_ladder_margins`: for (D, b, t) = (36, 5, 26), (30, 5, 39), (26, 5, 60) the supports satisfy 2U < 1, U + L < 1/2, 2 maxR < 1/2. The six contributions minus 10^7 equal +19723, +10935, +19000 (units 10^-7). The red controls give -51605, -31266, -20881. This agrees with your table. Red control for the Lean file: changing one residue, or one contribution by one unit, fails. The contributions and knots are inputs.

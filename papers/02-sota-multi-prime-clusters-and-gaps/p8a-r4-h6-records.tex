@@ -1,0 +1,265 @@
+\section{Quadruply densely divisible equidistribution, explicit \texorpdfstring{$H_2,\ldots,H_7$}{H2..H7}, and the first explicit all-\texorpdfstring{$m$}{m} bound below rate \texorpdfstring{$4$}{4}}
+\label{sec:p8a-r4-h6}
+
+Section~\ref{sec:p8a-r2} used the doubly densely divisible equidistribution
+theorem of Polymath8a ($280\varpi+80\delta<3$, giving $\rho\approx 0.260708$).
+Upgrading within the same peer-reviewed $2014$ paper to \emph{quadruply} densely
+divisible moduli $\mathcal{D}^{(4)}(X^\delta)$
+\cite[Theorem~2.4(i), Theorem~2.8(iii)--(v), Lemma~2.7, and Lemma~2.10]{Polymath8a}
+relaxes the admissible exponent region to
+\[
+  600\varpi + 180\delta < 7, \qquad
+  320\varpi + 90\delta < 4, \qquad
+  68\varpi + 14\delta < 1, \qquad
+  280\varpi + 20\delta < 4,
+\]
+raising the available level to $\rho = 1/4+\varpi \approx 0.261660$ (approaching
+$1/4+7/600 = 0.261667$) with zero $2026$ preprints. Combining our $35$-digit
+\texttt{mpmath.iv} step-profile certifier on the $\mathcal{D}^{(4)}$ down-set
+with the shortened admissible windows of Propositions~\ref{prop:wheel},
+\ref{prop:shifts}, and~\ref{prop:triplewheel} sharpens every peer-reviewed-inputs
+bound for $H_2,\ldots,H_5$ and establishes the first explicit certified upper
+bounds for $H_6$ and $H_7$.
+
+\begin{theorem}\label{thm:p8a-r4-h6}
+Using only peer-reviewed external theorems (\cite{Polymath8a},
+\cite{Bombieri1965,Vinogradov1965}, \cite{Polymath8b}, and
+\cite[Theorem~1]{RosserSchoenfeld1962} for standalone $H_5,H_6,H_7$ diameters),
+the following Dickson--Hardy--Littlewood statements hold unconditionally:
+\begin{gather*}
+  \mathrm{DHL}[2{,}520,3], \qquad
+  \mathrm{DHL}[121{,}000,4], \qquad
+  \mathrm{DHL}[5{,}660{,}000,5], \\
+  \mathrm{DHL}[268{,}000{,}000,6], \qquad
+  \mathrm{DHL}[13{,}600{,}000{,}000,7], \qquad
+  \mathrm{DHL}[656{,}000{,}000{,}000,8].
+\end{gather*}
+Consequently, standalone positive-prime and Rosser--Schoenfeld certificates
+yield
+\begin{align*}
+  H_2 &\le 23{,}746, &
+  H_3 &\le 1{,}640{,}600, &
+  H_4 &\le 99{,}678{,}546, \\
+  H_5 &\le 5{,}973{,}999{,}998, &
+  H_6 &\le 358{,}299{,}999{,}998, &
+  H_7 &\le 19{,}903{,}999{,}999{,}998.
+\end{align*}
+Combining the same six $\mathrm{DHL}[k,m+1]$ theorems with the finite
+admissible sets of Propositions~\ref{prop:wheel}, \ref{prop:shifts},
+and~\ref{prop:triplewheel} yields the sharper unconditional
+peer-reviewed-inputs bounds
+\begin{align*}
+  H_2 &\le 22{,}310, &
+  H_3 &\le 1{,}509{,}618, &
+  H_4 &\le 93{,}366{,}706, \\
+  H_5 &\le 5{,}675{,}557{,}918, &
+  H_6 &\le 348{,}441{,}374{,}458, &
+  H_7 &\le 19{,}578{,}686{,}782{,}334.
+\end{align*}
+\end{theorem}
+
+\subsection{Quadruply densely divisible down-set and joint Chernoff bound}
+
+Let $r=4$, $\rho=1/4+\varpi$, $u_0=\delta/\rho$, and
+$\kappa=(1/4+\delta/2)/\rho$. By the elementary induction criterion for
+$r$-tuply densely divisible squarefree integers (if $p^r \le Y n_{<p}$ for
+every prime $p\mid n$ with $p>Y$, then $n\in\mathcal{D}^{(r)}(Y)$; see
+\cite[Definition~2.1]{Polymath8a} and \cite[Lemma~2.4]{Kapila}), any
+nonnegative trial function $F$ supported on the down-set
+\[
+  \mathcal{R}_k^{(4)}(u_0,\kappa)
+  = \Bigl\{t\in[0,T]^k : \sum_{i=1}^k t_i\le 1,\;
+    2v + \sum_{i:t_i\ge v} t_i \le \kappa
+    \text{ for all } v\in(u_0,T]\Bigr\}
+\]
+ensures that every paired divisor least common multiple $Q=[D,E]$ in the
+Selberg sieve expansion satisfies either $q=WQ\le X^{1/2-c/2}$ (handled by
+Bombieri--Vinogradov) or $q\le X^{1/2+2\varpi-c/2}$ with
+$p^4 Q_{\ge p} \le p^4 D_{\ge p} E_{\ge p} \le X^{1/2+\delta-2c}$ for every
+$p\mid Q$ with $p>X^\delta$, hence $p^4 < X^\delta Q_{<p}$ and
+$q\in\mathcal{D}^{(4)}(X^\delta)$.
+
+We take $F_0(t)=\psi(\sum_i t_i)\prod_i g(t_i)$ with a $48$-step dyadic profile
+$\psi$, $T\in\{6/25, 27/100, 7/25\}$, and $F=F_0\mathbf{1}_{\mathcal{R}_k^{(4)}(u_0,\kappa)}$.
+Covering $(u_0,T]$ by $60$ geometric bins $[v_j,v_{j+1}]$, any violation in
+bin $j$ with $\sum_i t_i\le 1$ implies
+$\sum_i t_i\mathbf{1}_{t_i\ge v_j} > \kappa - 2v_{j+1}$ and $\sum_i t_i\le 1$.
+For nonnegative integer multipliers $(\lambda_1,\lambda_2)$, Markov's
+inequality bounds the support-removal loss $L^+$ rigorously in $35$-digit
+\texttt{mpmath.iv} on a $100$-bin log-spaced partition refined at $v_j$ against
+the closed-form cumulative distribution functions of $g/m_1$ and $g^2/m_2$.
+At $k=13.6\times 10^9$ the lower Chernoff grid scale $c/k\approx 3\times 10^{-12}$
+requires rationalizing grid points to denominator $10^{15}$ to avoid wrap
+overestimation.
+
+\subsection{Certified parameters and Lean 4 verification}
+
+Table~\ref{tab:p8a-r4-h6} lists all six exact rational enclosures recorded in
+\texttt{r23\_rime\_p8a\_r4\_records.json} (SHA-256 prefix \texttt{2070cde9})
+and \texttt{r23\_rime\_h7\_and\_allm\_stadlmann.json} (SHA-256 prefix
+\texttt{f54d0e5b}), verified with failing red controls at $m+1/20$ by
+\texttt{r23\_rime\_p8a\_r4\_check.py} and
+\texttt{r23\_rime\_h7\_and\_allm\_check.py}. Notice that even on
+$H_2,\ldots,H_5$, all four bounds improve substantially on the peer-reviewed
+$\mathcal{D}^{(2)}$ bounds of Section~\ref{sec:p8a-r2} and
+Proposition~\ref{prop:windows}, and beat \cite{Stadlmann2025} by factors of
+$13.7\times$--$17.8\times$ and the unrefereed $2026$ BV-only preprint
+\cite{Lewulis2026} by $28\%$--$58\%$.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{c|r|r|r|r|r|r}
+$m$ & $k$ & $\rho$ & $Q^-$ & $L^+$ & \textbf{Standalone} & \textbf{Joint bound} \\ \hline
+$2$ & $2{,}520$ & $0.2615756$ & $7.65573007$ & $3.00\cdot 10^{-4}$ & $23{,}746$ & $\mathbf{22{,}310}$ \\
+$3$ & $121{,}000$ & $0.2616506$ & $11.48558744$ & $2.35\cdot 10^{-5}$ & $1{,}640{,}600$ & $\mathbf{1{,}509{,}618}$ \\
+$4$ & $5{,}660{,}000$ & $0.2616596$ & $15.29270368$ & $5.63\cdot 10^{-6}$ & $99{,}678{,}546$ & $\mathbf{93{,}366{,}706}$ \\
+$5$ & $268{,}000{,}000$ & $0.2616596$ & $19.11725031$ & $1.71\cdot 10^{-6}$ & $5{,}973{,}999{,}998$ & $\mathbf{5{,}675{,}557{,}918}$ \\
+$6$ & $13{,}600{,}000{,}000$ & $0.2616596$ & $22.94330708$ & $8.89\cdot 10^{-6}$ & $358{,}299{,}999{,}998$ & $\mathbf{348{,}441{,}374{,}458}$ \\
+$7$ & $656{,}000{,}000{,}000$ & $0.2616596$ & $26.76888358$ & $1.08\cdot 10^{-5}$ & $19{,}903{,}999{,}999{,}998$ & $\mathbf{19{,}578{,}686{,}782{,}334}$
+\end{tabular}
+\caption{Certified $100\%$-peer-reviewed-inputs bounds from Polymath8a
+\cite{Polymath8a} $\mathcal{D}^{(4)}(X^\delta)$ ($600\varpi+180\delta<7$).
+Every row satisfies $\rho(Q^--L^+)>m$ in exact rational arithmetic and fails
+the $m+1/20$ red control. Joint bounds combine Theorem~\ref{thm:p8a-r4-h6}
+with Propositions~\ref{prop:wheel}, \ref{prop:shifts},
+and~\ref{prop:triplewheel}.}
+\label{tab:p8a-r4-h6}
+\end{table}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+All six $\mathcal{D}^{(4)}$ rational margin checks
+(\texttt{rime\_p8a\_r4\_h2\_k2520} through \texttt{rime\_p8a\_r4\_h7\_k656B},
+verifying all four Polymath8a linear inequalities on $(\varpi,\delta)$ together
+with $m<\rho(Q^--L^+)<m+1/20$), all three standalone Rosser--Schoenfeld brackets
+(\texttt{rime\_rs62\_h5\_k268M}, \texttt{rime\_rs62\_h6\_k13600M},
+\texttt{rime\_rs62\_h7\_k656B}), and the all-$m$ rational assembly
+(\texttt{stadlmann\_allm\_97}) are machine-checked with zero \texttt{sorry} in
+\texttt{Conf2Round23/Island1.lean} (SHA-256 prefix \texttt{7690b210}), together
+with the finite cover arithmetic of Propositions~\ref{prop:wheel},
+\ref{prop:shifts}, and~\ref{prop:centerwheel}
+(\texttt{shifts\_integer\_targets}, \texttt{d4\_q8\_and\_center\_gap}). The
+interval enclosures for $Q^-,L^+$, the prime counts, and the external theorems
+of \cite{Polymath8a,RosserSchoenfeld1962,Stadlmann2025} remain outside the
+Lean kernel.
+\end{leanbox}
+
+\begin{proof}[Proof of Theorem~\ref{thm:p8a-r4-h6}]
+For each $m\in\{2,\dots,7\}$, the JSON certificates store exact rational
+parameters $(\varpi,\delta,c,T,h_0,\dots,h_{47})$ together with $35$-digit
+\texttt{mpmath.iv}-certified endpoints $Q^-$ and $L^+$ satisfying
+$600\varpi+180\delta=6.99936<7$ (and the remaining three Polymath8a linear
+inequalities) and $\rho(Q^--L^+)>m$, proving $\mathrm{DHL}[k,m+1]$.
+For $m=2,3,4$, an exact prime sieve verifies that the first $k$ positive primes
+exceeding $k$ lie in $[2{,}521,\,26{,}267]$, $[121{,}001,\,1{,}761{,}601]$, and
+$[5{,}660{,}003,\,105{,}338{,}549]$, giving the standalone diameters.
+For $m=5,6,7$, $40$-digit \texttt{mpmath.iv} evaluation of
+\cite[Theorem~1]{RosserSchoenfeld1962} certifies
+$\pi(6{,}242{,}000{,}000) > 268{,}000{,}000 + \pi(268{,}000{,}000)$ (slack
+$8{,}969.72$),
+$\pi(371{,}900{,}000{,}000) > 13{,}600{,}000{,}000 + \pi(13{,}600{,}000{,}000)$
+(slack $871{,}588.13$), and
+$\pi(20{,}560{,}000{,}000{,}000) > 656{,}000{,}000{,}000 + \pi(656{,}000{,}000{,}000)$
+(slack $205{,}127{,}097.43$), giving standalone diameters
+$5{,}973{,}999{,}998$, $358{,}299{,}999{,}998$, and $19{,}903{,}999{,}999{,}998$.
+Substituting Propositions~\ref{prop:wheel}, \ref{prop:shifts},
+and~\ref{prop:triplewheel} yields the joint bounds.
+\end{proof}
+
+\subsection{First explicit all-\texorpdfstring{$m$}{m} prime-cluster bound below exponential rate \texorpdfstring{$4$}{4}}
+\label{sec:allm-stadlmann}
+
+Previous sub-$e^{4m}$ all-$m$ bounds---including Polymath8b
+\cite[Theorem~1.4(vi)]{Polymath8b} ($O(m\exp((4-28/157)m))$),
+Stadlmann's Maynard--Tao smooth-moduli estimate
+\cite[Section~2.1.3]{Stadlmann2025} ($O_\varepsilon(\exp((\frac{80}{21}+\varepsilon)m))$),
+and Stadlmann's Harman-sieve minorant \cite[Theorem~2]{Stadlmann2025}
+($O(\exp(3.8075m))$)---all leave the multiplicative constant uncomputed, while
+Stadlmann's pure Maynard--Tao deduction also loses $+\varepsilon m$ in the
+exponent from fixing a constant smoothness threshold $\alpha=\delta/\rho$.
+Coupling $\delta(m)$ dynamically to the cutoff $T=\beta/\log k$ of
+\cite[Theorem~6.7]{Polymath8b} eliminates both the $+\varepsilon m$ loss and
+the unknown constant simultaneously.
+
+\begin{theorem}\label{thm:allm-stadlmann}
+Using only peer-reviewed external theorems
+(\cite[Corollary~2]{Stadlmann2025}, \cite[Theorems~3.10 and~6.7]{Polymath8b},
+and \cite[Theorem~1]{RosserSchoenfeld1962}), every integer $m\ge 1$ satisfies
+unconditionally
+\[
+  H_m \;\le\; 97\,m\,\exp\!\left(\frac{80}{21}\,m\right)
+  \qquad\left(\frac{80}{21}=3.8095238\ldots < 3.81\right).
+\]
+\end{theorem}
+
+\begin{proof}
+Set $L_0=167/5=33.4$ and $(\beta,\gamma)=(21/25,29/25)$ in
+\cite[Theorem~6.7]{Polymath8b}. For every integer $k\ge k_0=321\times 10^{12}$
+(so $L=\log k\ge L_0$), the $40$-digit \texttt{mpmath.iv} enclosure in
+\texttt{r23\_rime\_h7\_and\_allm\_stadlmann.json} certifies
+$M_k^{[\beta/L]}>L-C_{\mathrm{ex}}$ with $C_{\mathrm{ex}}=544917/200000=2.724585$.
+Put $C_{\mathrm{Stad}}=C_{\mathrm{ex}}+\beta/3=600917/200000=3.004585$.
+For any integer $m\ge 8$, choose
+$k=\lfloor\exp(\frac{80}{21}m+C_{\mathrm{Stad}})\rfloor+1$, so
+$L=\log k>\frac{80}{21}m+C_{\mathrm{Stad}}>L_0$, and set
+$\delta=\frac{21\beta}{80L}>0$ and
+$\varpi_{\max}=\frac{1}{80}(1-\frac{7\beta}{L})>0$. Then
+\[
+  (L-C_{\mathrm{ex}})\Bigl(\frac{1}{4}+\varpi_{\max}\Bigr)
+  = \frac{21}{80}\Bigl(L - C_{\mathrm{ex}} - \frac{\beta}{3}
+    + \frac{\beta C_{\mathrm{ex}}}{3L}\Bigr)
+  > \frac{21}{80}(L - C_{\mathrm{Stad}}) > m.
+\]
+Hence there exists $\varpi\in(0,\varpi_{\max})$ such that
+$80\varpi+\frac{80}{3}\delta<1$ (giving $\mathrm{MPZ}[\varpi,\delta]$ by
+\cite[Corollary~2]{Stadlmann2025}),
+$\rho=1/4+\varpi<21/80$ (giving $\delta/\rho>\beta/L$), and
+$\rho M_k^{[\delta/\rho]}\ge\rho M_k^{[\beta/L]}>m$, so
+\cite[Theorem~3.10]{Polymath8b} implies $\mathrm{DHL}[k,m+1]$.
+By \cite[Theorem~1]{RosserSchoenfeld1962} with $\lambda=143/125$ and
+$\exp(C_{\mathrm{Stad}})\le 403557/20000$, we obtain
+$H_m\le H(k)\le\lambda k\log k\le 96.606520\,m\exp(\frac{80}{21}m)
+<97\,m\exp(\frac{80}{21}m)$ for all $m\ge 8$.
+
+Moreover, the JSON certificate \texttt{r23\_rime\_allm\_pure\_rat.json}
+(SHA-256 prefix \texttt{1d4a2cf9}) and its stdlib-only verifier
+\texttt{r23\_rime\_allm\_pure\_rat\_check.py} eliminate \texttt{mpmath.iv} and
+floating point completely. Every scalar logarithm, exponential, and the
+$64$-bin monotone left-endpoint Riemann sum for $Z$ is bounded in exact
+rational arithmetic from the elementary calculus inequalities
+\begin{align*}
+  2\sum_{j=0}^{N-1}\frac{w^{2j+1}}{2j+1}
+  &\;\le\; \log\frac{1+w}{1-w}
+   \;\le\; 2\sum_{j=0}^{N-1}\frac{w^{2j+1}}{2j+1}
+           + \frac{2w^{2N+1}}{(2N+1)(1-w^2)}, \\
+  \sum_{j=0}^D\frac{x^j}{j!}
+  &\;\le\; e^x
+   \;\le\; \sum_{j=0}^D\frac{x^j}{j!}
+           + \frac{x^{D+1}}{(D+1)!(1-x/(D+2))},
+\end{align*}
+still certifying $C_{\mathrm{ex}}\le 1363841/500000$,
+$C_{\mathrm{Stad}}\le 1503841/500000$, and $96.915196<97$ (failing the red
+control $<96$). Finally, $\sum_{j=0}^{14}\frac{(80/21)^j}{j!}>45$ yields
+$97 m\exp(\frac{80}{21}m)>97 m\cdot 45^m>H_m$ directly for each
+$m\in\{1,\dots,7\}$ against $H_1\le 246$ \cite{Polymath8b} and
+Theorem~\ref{thm:p8a-r4-h6}.
+\end{proof}
+
+\begin{leanbox}[Oracle-Free Lean 4 Verification]{Conf2Round23.Island1AllM}
+The complete pure-rational chain for Theorem~\ref{thm:allm-stadlmann} is
+verified with zero \texttt{sorry} across four Lean~4 files:
+\texttt{Conf2Round23/Island1AllM.lean} ($9$ theorems via \texttt{decide +kernel},
+SHA-256 prefix \texttt{c5bc2311}, checking every rational step including the
+full $64$-bin Riemann sum $Z_{\mathrm{part3}}\le 140309/10^6$, $C_{\mathrm{all}}<97$,
+and failing red controls at $140308/10^6$, $212106/10^5$, and $<96$),
+\texttt{Island1AllMReal.lean} ($4$ theorems, SHA-256 prefix \texttt{753e1d3e},
+proving the three \texttt{Real.exp} bounds from Mathlib),
+\texttt{Island1AllMLog.lean} ($4$ theorems, SHA-256 prefix \texttt{eb0a5056},
+proving the general \texttt{Real.log} bracket for all real $u>1$ and $n$), and
+\texttt{Island1Riemann.lean} ($2$ theorems, SHA-256 prefix \texttt{09f6cf35},
+proving \texttt{zpart3\_integrand\_antitone} and \texttt{integral\_le\_left\_riemann}
+with a failing right-endpoint red control). Only the final per-bin assembly
+combining the three real lemmas with the prefactor and the published theorems
+of \cite{Stadlmann2025,Polymath8b,RosserSchoenfeld1962} remain outside the Lean
+kernel.
+\end{leanbox}

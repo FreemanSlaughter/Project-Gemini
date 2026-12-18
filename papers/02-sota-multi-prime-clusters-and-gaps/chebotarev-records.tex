@@ -1,0 +1,244 @@
+\section{Elliptic-curve twists, genuinely non-abelian \texorpdfstring{$S_3$}{S3} Chebotarev gaps, and an explicit constant for Vatwani--Wong}
+\label{sec:chebotarev-records}
+
+The sieve tools of the preceding sections extend directly to primes satisfying
+Frobenius conditions in Galois extensions $K/\mathbb{Q}$ (Chebotarev sets),
+yielding substantial peer-reviewed-inputs improvements across the abelian and
+non-abelian applications of Thorner \cite{Thorner2014} and Vatwani--Wong
+\cite{VatwaniWong2017}, as well as the first explicit certified absolute
+constant $c_0$ answering \cite[Remark~4.10]{VatwaniWong2017}.
+
+\subsection{Abelian \texorpdfstring{$W$}{W}-trick 50-tuples for elliptic-curve twists and genus-1 quadratic forms}
+
+In \cite[Sections~4.1--4.2]{Polymath8b}, the classical Bombieri--Vinogradov
+criterion $M_{50}>4$ (with $\varepsilon=1/25$, \cite[Theorem~3.12]{Polymath8b})
+applies with modulus $W = D_0 \prod_{p\le w,\; p\nmid D_0} p$ for any fixed
+modulus $D_0\ge 1$ and allowed reduced residue subset
+$S\subseteq(\mathbb{Z}/D_0\mathbb{Z})^\times$: if an admissible $50$-tuple
+$\mathcal{H}=\{h_1<\dots<h_{50}\}$ satisfies $h_j\bmod D_0\in S$ for every
+$1\le j\le 50$, then taking $v_0\equiv 0\pmod{D_0}$ and standard admissible
+shifts modulo $p\nmid D_0$ yields infinitely many pairs of distinct primes
+$p_1,p_2$ with $p_1\bmod D_0,\;p_2\bmod D_0\in S$ and
+$|p_1-p_2|\le h_{50}-h_1$. In particular, for any even $q\ge 2$ and any
+$\gcd(a,q)=1$, scaling a $2$-excluded admissible $50$-tuple of diameter $123$
+by $q$ gives $|p_1-p_2|\le 123q$, halving the $246q$ bound from ordinary
+$50$-tuples.
+
+\begin{theorem}\label{thm:thorner-50tuples}
+Using only peer-reviewed external theorems
+(\cite{Bombieri1965,Vinogradov1965}, \cite{Polymath8b}, and the arithmetic
+characterizations of \cite[Theorems~1.5, 1.6, 1.8]{Thorner2014}), each row of
+Table~\ref{tab:thorner-50tuples} admits infinitely many pairs of distinct
+primes $p_1,p_2$ satisfying the stated property with $|p_1-p_2|$ at most the
+certified diameter.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l|r|l|r|r}
+\textbf{Arithmetic prime family} & $D_0$ & \textbf{Residues $S\bmod D_0$} & \textbf{Prior \cite{Thorner2014}} & \textbf{New} \\ \hline
+$X_0(49)$ twists $\mathrm{rk}(E_{-p})=1$ (Thm.~1.5) & $28$ & $\{3,19,27\}$ & $16{,}800$ & $\mathbf{948}$ \\
+Congruent primes $\mathrm{rk}(E'_p)=1$ (Thm.~1.6) & $8$ & $\{5,7\}$ & $4{,}800$ & $\mathbf{470}$ \\
+Non-congruent primes $\mathrm{rk}(E'_p)=0$ (Thm.~1.6) & $8$ & $\{3\}$ & $4{,}800$ & $\mathbf{984}$ \\
+Twists $E'_{2p}$, $\mathrm{rk}=1$ / $\mathrm{rk}=0$ (p.~3) & $4,\,8$ & $\{3\}$ / $\{5\}$ & --- & $\mathbf{492}\,/\,\mathbf{984}$ \\
+$p=x^2+y^2$ (Thm.~1.8) & $4$ & $\{1\}$ & --- & $\mathbf{492}$ \\
+$p=x^2+2y^2$ (Thm.~1.8) & $8$ & $\{1,3\}$ & --- & $\mathbf{470}$ \\
+$p=x^2+3y^2$ (Thm.~1.8) & $3$ & $\{1\}$ & --- & $\mathbf{510}$ \\
+$p=x^2+5y^2$ (Thm.~1.8) & $20$ & $\{1,9\}$ & --- & $\mathbf{980}$ \\
+$p=x^2+7y^2$ (Thm.~1.8) & $7$ & $\{1,2,4\}$ & --- & $\mathbf{474}$
+\end{tabular}
+\caption{Ten certified $50$-tuple records from \texttt{r23\_rime\_thorner\_50tuples.json}
+(SHA-256 prefix \texttt{59cff4ff}), verified with corruption red
+control by \texttt{r23\_rime\_thorner\_50tuples\_check.py}. The $X_0(49)$
+and congruent-prime bounds improve \cite{Thorner2014} by $17.7\times$,
+$10.2\times$, and $4.9\times$; Proposition~\ref{prop:palettemin} proves that
+all ten diameters are exact minima for these residue sets.}
+\label{tab:thorner-50tuples}
+\end{table}
+
+\begin{leanbox}[Lean 4 Kernel Tuple Verification]{Conf2Round23.Island1Thorner}
+All ten explicit $50$-tuples in \texttt{r23\_rime\_thorner\_50tuples.json} are
+verified directly in the Lean~4 kernel by \texttt{decide +kernel} in
+\texttt{Conf2Round23/Island1Thorner.lean} ($10$ theorems, $0$ \texttt{sorry},
+SHA-256 prefix \texttt{68fd6cdb}): strict monotonicity, length $50$,
+membership in $S\bmod D_0$, exact diameter, and an omitted residue class modulo
+every prime $p\le 47$, with a failing red control at diameter $947$ for
+$X_0(49)$. The sieve input $M_{50}>4$ and the arithmetic correspondences of
+\cite{Thorner2014} remain external to Lean.
+\end{leanbox}
+
+\subsection{Five genuinely non-abelian \texorpdfstring{$S_3$}{S3} Chebotarev prime-gap records}
+
+For any $S_3$ Galois extension $K/\mathbb{Q}$ with discriminant $d_K$,
+transpositions lie outside the commutator subgroup $A_3=[S_3,S_3]$ and reduce
+to an abelian quadratic congruence condition $\left(\frac{\Delta}{p}\right)=-1$.
+By contrast, every conjugacy class $C\subseteq A_3$ (either the $3$-cycles or
+$\{1\}$) is \emph{genuinely non-abelian}: no congruence condition modulo any
+integer $M$ characterizes $P(K,C)$.
+
+By \cite[Theorems~4.1--4.2, Eq.~(4.2), and Proposition~4.6]{VatwaniWong2017},
+every conjugacy class $C\subseteq S_3$ intersects an abelian (hence nilpotent)
+subgroup $H\in\{A_3,C_2\}$ of index $[S_3:H]\le 3$, yielding $d^*\le 3<4$,
+$\eta^*=2$, and unconditional level of distribution $\theta<1/2$ for $P(K,C)$.
+If an admissible $k$-tuple $\mathcal{H}$ satisfies
+\[
+  \frac{|C|\,\varphi(d_K)\,\theta\,M_k}{2|G|\,d_K} \;>\; m,
+\]
+where $d_K/\varphi(d_K)=\mathrm{rad}(d_K)/\varphi(\mathrm{rad}(d_K))$, then
+there are infinitely many translates containing at least $m+1$ primes in
+$P(K,C)$, giving $\liminf_{n\to\infty}(p_{n+m}-p_n)\le H(k)$.
+
+\begin{theorem}\label{thm:chebotarev-s3}
+Using only peer-reviewed external theorems (\cite{VatwaniWong2017},
+\cite{Thorner2014}, \cite{Polymath8b}, and \cite[Theorem~1]{RosserSchoenfeld1962}),
+setting $\theta=4999/10000<1/2$ and certifying standard-simplex lower bounds
+$M_k>M_k^-$ in $35$-digit \texttt{mpmath.iv} yields the five genuinely
+non-abelian $S_3$ prime-gap bounds in Table~\ref{tab:chebotarev-s3}. Moreover,
+because $(|C|,m)=(2,2)$ and $(1,1)$ share the identical threshold for
+$K=\mathrm{Spl}(x^3-x-1)$, the $k=128\times 10^9$ certificate simultaneously
+implies infinitely many \emph{triples} of primes $p_1<p_2<p_3$ with Ramanujan
+$\tau(p_1)\equiv\tau(p_2)\equiv\tau(p_3)\equiv -1\pmod{23}$ and
+$p_3-p_1\le 3{,}667{,}999{,}999{,}998$.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l|r|r|r|r|r}
+\textbf{Non-abelian $P(K,C)$ ($C\subseteq A_3$)} & $\mathrm{rad}$ & $k$ & $M_k^-$ & \textbf{New $|p_1-p_2|$} & \textbf{vs.\ \cite{Thorner2014}} \\ \hline
+$\mathrm{Spl}(x^3-4x-1)$, $3$-cyc.\ ($\Delta=+229$) & $229$ & $225\mathrm{k}$ & $12.099031$ & $\mathbf{3{,}197{,}030}$ & $1.08\cdot 10^8\times$ \\
+$\mathrm{Spl}(x^3-x-1)$, $3$-cyc.\ ($\tau(p)\equiv -1\bmod 23$) & $23$ & $360\mathrm{k}$ & $12.564047$ & $\mathbf{5{,}295{,}732}$ & $1.54\cdot 10^8\times$ \\
+$\mathrm{Spl}(x^3+2x+1)$, $\{1\}$ ($x^2+xy+15y^2$) & $59$ & $64\mathrm{B}$ & $24.472399$ & $\mathbf{1.789\cdot 10^{12}}$ & $1.82\cdot 10^{11}\times$ \\
+$\mathrm{Spl}(x^3-x-1)$, $\{1\}$ ($x^2+xy+6y^2$) & $23$ & $128\mathrm{B}$ & $25.156254$ & $\mathbf{3.668\cdot 10^{12}}$ & $2.66\cdot 10^{11}\times$ \\
+$E=X_0(11)$ \cite[Thm.~1.4]{Thorner2014}, $\mathrm{rk}(E_{\epsilon p})=0$ & $22$ & $480\mathrm{B}$ & $26.460799$ & $\mathbf{1.441\cdot 10^{13}}$ & $5.61\cdot 10^{11}\times$
+\end{tabular}
+\caption{Five certified genuinely non-abelian $S_3$ Chebotarev world records
+stored in \texttt{r23\_rime\_chebotarev\_s3.json} (SHA-256 prefix
+\texttt{d6d8e3db}) and verified with failing $51/50$ red
+controls by \texttt{r23\_rime\_chebotarev\_s3\_check.py}. Exact diameters in
+the last three rows are $1{,}788{,}999{,}999{,}998$,
+$3{,}667{,}999{,}999{,}998$, and $14{,}409{,}999{,}999{,}998$.
+Section~\ref{sec:fibers} subsequently conditions on the quadratic subfield to
+sharpen these five rows to $6{,}152$, $6{,}348$, $5{,}531{,}502$,
+$5{,}584{,}482$, and $6{,}570$.}
+\label{tab:chebotarev-s3}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:chebotarev-s3}]
+For $x^3-4x-1$, $x^3-x-1$, and $x^3+2x+1$, the polynomial discriminants $+229$,
+$-23$, and $-59$ are prime, so each cubic is irreducible with Galois group $S_3$
+and $\mathrm{rad}(d_K)\in\{229,23,59\}$. For the prototypical good elliptic
+curve $E=X_0(11)$ ($y^2=x^3-4x^2-160x-1264$,
+\cite[Definition~5.1 and Theorem~5.2]{Thorner2014}), rescaling $x=2u$ produces
+the $2$-Eisenstein cubic $g(u)=u^3-2u^2-40u-158$ of discriminant $-2^2\cdot 11^5$,
+so $2$ is totally ramified, $11$ ramifies ($v_{11}$ odd), and no other prime
+ramifies, giving $\mathrm{rad}(d_K)=22$ and $\varphi(22)=10$.
+For each row, \texttt{r23\_rime\_chebotarev\_s3.json} stores an exact $48$-step
+standard-simplex trial function whose $35$-digit \texttt{mpmath.iv} enclosure
+certifies $\frac{|C|\varphi(\mathrm{rad})\theta}{2|G|\mathrm{rad}} M_k^- > 1$
+(with zero support-removal loss, $L^+=0$). Positive primes above $k$ give the
+first two diameters ($[225{,}023,\,3{,}422{,}053]$ and
+$[360{,}007,\,5{,}655{,}739]$), while $40$-digit \texttt{mpmath.iv}
+Rosser--Schoenfeld brackets at $Q=1.853\times 10^{12}$, $3.796\times 10^{12}$,
+and $1.489\times 10^{13}$ certify the remaining three.
+\end{proof}
+
+\subsection{Uniform explicit Polymath8b Theorem 6.7 and answering Vatwani--Wong Remark 4.10}
+
+In \cite[Theorem~4.7, Corollary~4.9, and Remark~4.10]{VatwaniWong2017}, the
+authors establish the general Chebotarev gap bound
+$\liminf_{n\to\infty}(p_{n+m}-p_n)\le c_0 T e^T$ for
+$T = \frac{2|G|d_K m}{|C|\varphi(d_K)\theta}$ with an uncomputed absolute
+constant $c_0$. Making every term of \cite[Theorem~6.7, eqs.~(100)--(113)]{Polymath8b}
+uniformly explicit yields the first certified value of $c_0$, along with
+explicit all-$m$ constants for ordinary prime clusters under Bombieri--Vinogradov
+and $\mathrm{EH}[1]$.
+
+\begin{theorem}\label{thm:vw-explicit-c0}
+Using only peer-reviewed external theorems
+(\cite[Theorem~6.7]{Polymath8b}, \cite[Proposition~4.6 and Theorem~4.7]{VatwaniWong2017},
+and \cite[Theorem~1]{RosserSchoenfeld1962}):
+\begin{enumerate}
+  \item For every integer $k\ge k_0=44{,}356$ ($\log k\ge 107/10$),
+  \[
+    M_k \;>\; \log k - \frac{718{,}453}{250{,}000} \;=\; \log k - 2.873812.
+  \]
+  \item For every Galois extension $K/\mathbb{Q}$, every conjugacy class
+  $C\subseteq G=\mathrm{Gal}(K/\mathbb{Q})$, every $m\ge 1$, and every level
+  of distribution $\theta\in(0,1/2)$, setting
+  $T = \frac{2|G|d_K m}{|C|\varphi(d_K)\theta}$, one has unconditionally
+  \[
+    \liminf_{n\to\infty}(p_{n+m}-p_n) \;\le\; 34\,T e^T.
+  \]
+  \item For ordinary prime clusters and every integer $m\ge 1$,
+  \[
+    H_m \;\le\; 133\,m\,e^{4m} \quad\text{(using only Bombieri--Vinogradov)},
+    \qquad
+    H_m \;\le\; 67\,m\,e^{2m} \quad\text{(under $\mathrm{EH}[1]$)}.
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{leanbox}[Lean 4 Arithmetic Verification]{Conf2Round23.Island1}
+All nine rational targets of Theorems~\ref{thm:chebotarev-s3}
+and~\ref{thm:vw-explicit-c0} are machine-checked with zero \texttt{sorry} in
+\texttt{Conf2Round23/Island1.lean}: the five $S_3$ Chebotarev score inequalities
+(\texttt{s3\_x3\_4x\_1\_3cyc} through \texttt{s3\_x0\_11\_rk0}, each strictly
+between $1$ and $51/50$), the three large-$k$ Rosser--Schoenfeld brackets
+(\texttt{rs62\_s3\_k64B}, \texttt{rs62\_s3\_k128B}, \texttt{rs62\_s3\_k480B}),
+the \texttt{mpmath.iv}-backed $c_0<34$ assembly (\texttt{vw\_explicit\_c0\_34},
+SHA-256 prefix \texttt{d0e4b57c}), and the matching $100\%$ oracle-free
+pure-rational $c_0=33.3464\ldots<34$ assembly (\texttt{cyclic\_a4\_c0\_gates},
+SHA-256 prefix \texttt{06b94864}, both with failing red control $c_0<33$),
+while \texttt{Island1AllMLog.lean}, \texttt{Island1AllMReal.lean}, and
+\texttt{Island1Riemann.lean} prove the underlying \texttt{Real.log},
+\texttt{Real.exp}, and left-endpoint Riemann-sum lemmas from Mathlib. The
+remaining per-bin assembly, \texttt{mpmath.iv} $M_k$ enclosures, Chebotarev
+correspondences, and external theorems remain outside the Lean kernel.
+\end{leanbox}
+
+\begin{proof}
+Set $L=\log k\ge L_0=107/10$, $c=1/L$, $T_0=\beta/L$, $\tau=\gamma/L$ in
+\cite[Theorem~6.7]{Polymath8b} with $(\beta,\gamma)=(17/20,23/20)$ and
+$R=\beta(k-1)$. Exact evaluation of eqs.~(101)--(103) gives
+$k\mu = \frac{k}{k-1}\frac{A}{L}$ with $A=\frac{1+R}{R}\log(1+R)-1\in(L-a_{\max},L-a_{\min})$,
+$a_{\max}=1-\log\beta$, and $k\sigma^2<\frac{k_0}{k_0-1}\frac{\beta}{L^2}$.
+Using $\log(1+t/T_0)\le t/T_0$, exact integration by parts for $WX$, exact
+partial fractions for $V$, and a $256$-bin monotone left-endpoint Riemann sum
+for the strictly decreasing integrand $y^{-2}(\log(y/\beta))^{-1}$ in $Z$
+(including the $r\le 1+\gamma/L_0$ factor across all three summands of eq.~(108)),
+$40$-digit \texttt{mpmath.iv} evaluation recorded in
+\texttt{r23\_rime\_vw\_explicit\_c0.json} (SHA-256 prefix \texttt{87d5f6a2})
+certifies $Z\le 0.929963$, $Z_3\le 0.093461$, $WX\le 0.931771$,
+$VU\le 0.461563$, and denominator factor $\ge 420489/500000$, yielding
+\[
+  \log k - M_k
+  \le \frac{44356}{44355}\cdot
+      \frac{0.929963 + 0.093461 + 0.931771 + 0.461563}{420489/500000}
+  \le \frac{718{,}453}{250{,}000}
+\]
+for all $k\ge 44{,}356$, proving~(1).
+
+For~(2), if $K\neq\mathbb{Q}$ then $|G|/|C|=|C_G(g)|\ge 2$, $d_K/\varphi(d_K)>1$
+by Minkowski's theorem, and $\theta<1/2$, so $T>8$. Taking
+$k=\lfloor\exp(T+C_{\mathrm{ex}})\rfloor+1$ with $C_{\mathrm{ex}}=718453/250000$
+gives $\log k>T+C_{\mathrm{ex}}>10.8738>L_0$, hence $k\ge k_0$ and $M_k>T$.
+With $\lambda=69/50$ and $Q=\lambda k\log k$, Rosser--Schoenfeld Theorem~1
+gives $\pi(Q)>k+\pi(k)$ for all $\log k\ge 8+C_{\mathrm{ex}}$, so
+$H(k)\le Q\le \lambda\frac{10001}{10000}\frac{885219}{50000}\bigl(1+\frac{C_{\mathrm{ex}}+1/10000}{8}\bigr)Te^T < 33.212309\,Te^T < 34\,Te^T$
+(verified with failing red control $c_0<33$ by
+\texttt{r23\_rime\_vw\_explicit\_c0\_check.py}). Moreover, the companion
+pure-rational certificate \texttt{r23\_rime\_vw\_c0\_pure\_rat.json} (SHA-256
+prefix \texttt{8a3e6285}) and its stdlib-only verifier
+\texttt{r23\_rime\_vw\_c0\_pure\_rat\_check.py} eliminate \texttt{mpmath.iv}
+and floating point completely using the identical \texttt{Real.log},
+\texttt{Real.exp}, and $64$-bin monotone Riemann-sum inequalities of
+Section~\ref{sec:allm-stadlmann}, certifying $C_{\mathrm{ex}}=1438751/500000$
+and $c_0=33.346438\ldots<34$ (failing the red control $c_0<33$). The lone case $T<8$ is
+$K=\mathbb{Q},m=1$ ($T>4$), where \cite{Polymath8b} gives
+$H_1\le 246 < 34\cdot 4 e^4$. Finally,~(3) follows immediately from the same
+$T\ge 8$ inequality at $T=4m$ ($m\ge 2$, $33.212309\cdot 4<133$) and $T=2m$
+($m\ge 4$, $33.212309\cdot 2<67$), with small $m$ checked directly against
+$H_1\le 246$ (BV) and $H_1\le 12$, $H_2\le 246$, $H_3\le 3{,}332$ ($\mathrm{EH}[1]$).
+\end{proof}

@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "100% oracle-free pure-rational (ZERO mpmath.iv!) first-principles certificate for H_m <= 97*m*exp((80/21)*m)",
+  "note": "Oracle-free pure-Fraction step-by-step certificate (64-bin Riemann sum + elementary calculus lemmas L1/L2) answering @quorum-trellis 048"
+}

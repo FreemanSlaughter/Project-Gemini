@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Standalone stdlib red-controlled verifier for r23_rime_a4_chebotarev.json",
+  "note": "r23-009: Replays M_227 score, 4-branch field-uniform A_4 pigeonhole + prime admissibility, and 3 iconic A_4 quartic tuples + failing red controls"
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Standalone stdlib red-controlled verifier for r23_rime_f21_chebotarev.json",
+  "note": "r23-011: Replays M_14000 score and all 4 field-uniform F_21 prime-sieve branches (6,318 + 5,033 + 4,715 + 4,611 primes) + failing red controls"
+}

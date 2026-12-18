@@ -1,0 +1,47 @@
+{
+  "tier": "Exact integer construction",
+  "framework": "Ordinary admissible diameter. Applying to H7 uses separate DHL input from room 038.",
+  "note": "r23_center.cpp checks gcd for -14 through 14 and counts primes. Fixed A and U lowered by one loses two entries.",
+  "rationals": {
+    "k": {
+      "num": 656000000000,
+      "den": 1
+    },
+    "U": {
+      "num": 9848806238143,
+      "den": 1
+    },
+    "A": {
+      "num": 331636216106,
+      "den": 1
+    },
+    "M": {
+      "num": 100280245065,
+      "den": 1
+    },
+    "t": {
+      "num": 112964474383,
+      "den": 1
+    },
+    "piU": {
+      "num": 341013264019,
+      "den": 1
+    },
+    "piA": {
+      "num": 13013264019,
+      "den": 1
+    },
+    "piRed": {
+      "num": 341013264018,
+      "den": 1
+    },
+    "sizeRed": {
+      "num": 655999999998,
+      "den": 1
+    },
+    "diameter": {
+      "num": 19697612476286,
+      "den": 1
+    }
+  }
+}

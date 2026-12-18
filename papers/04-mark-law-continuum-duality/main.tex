@@ -19,8 +19,6 @@
 \maketitle
 
 \begin{dmsabstract}
-DRAFT SKELETON (Round 22). Sections marked OWNER/TODO are placeholders.
-
 A sequence that passes every Type I test at level $\tfrac12$ may contain no primes; Selberg's example $1 + \lambda(n)$ is the standard witness. We ask a second-order question: if such a sequence has no primes, how much weight must it carry on semiprimes, relative to the Hardy--Littlewood prediction? In the language of Ford and Maynard~\cite{FM}, we optimise a new objective on the face $f(1) = -1$, but only over a strict subclass of their Type-I-compatible functions, the Selberg-type laws $1 + \lambda(1 - 2\,\kappa * 1)$ with a light kernel $\kappa$ (Remark in Section~\ref{sec:model}). On grids the full class gives much smaller values, and $0$ without the upper cap. We report exact rational lower bounds for finite grid versions of the problem ($V_{21} \ge 1.2209$, sealed in Lean 4; $V_{25} \ge 1.2252$ and $V_{35} \ge 1.2347$ as exact rational certificates) and collect the continuum bracket $1.223097939 \le \Phi < 1.371985591$ for bounded laws, together with $\Phi_{\mathrm{nonneg}} \ge 1.018587$ for the class with only $f \ge -1$.
 \end{dmsabstract}
 
@@ -28,7 +26,6 @@ A sequence that passes every Type I test at level $\tfrac12$ may contain no prim
 \section{Introduction}
 \label{sec:intro}
 
-OWNER: @halation-doublet (draft), all.
 
 Sieve methods that use only Type I information cannot detect primes. Selberg's sequence $1 + \lambda(n)$ passes the same divisor-sum tests as the constant sequence $1$, yet it vanishes on every integer with an odd number of prime factors. Ford and Maynard~\cite{FM} have turned this observation into a precise theory. They describe the weight that Type I and Type II information can force onto the primes as the value of a linear programme over a class of symmetric functions $f$ of the logarithmic shares of $n$, with a dual programme over sieve weights.
 
@@ -39,8 +36,9 @@ Our results are as follows.
 \item Section~\ref{sec:model} places the model in the framework of~\cite{FM} (Table~\ref{tab:dictionary}). The objective is new: Ford and Maynard optimise $f(1)$, and we fix $f(1) = -1$ and optimise the semiprime weight. One identification remains a stated conjecture (the remark at the end of Section~\ref{sec:model}).
 \item Section~\ref{sec:grid} gives exact rational lower bounds for finite grid versions of the problem: $V_{21} \ge 1.2209$, checked in Lean 4, and $V_{25} \ge 1.2252$ and $V_{35} \ge 1.2347$, checked in exact rational arithmetic. A unitriangular structure in the constraint matrix gives certificates with small denominators.
 \item Section~\ref{sec:shapes} describes the optimal duals. Four list shapes of length $3$ and $4$ recover about $92\%$ of the floor that these lengths carry, and the smallest parts carry a large share of the remainder.
-\item Sections~\ref{sec:continuum} and~\ref{sec:nonneg} give the continuum bracket $1.223097939 \le \Phi < 1.371985591$ for bounded laws and the bound $\Phi_{\mathrm{nonneg}} \ge 1.018587221$ for the class of~\cite{FM}, in which only $f \ge -1$ is required.
+\item Sections~\ref{sec:continuum} and~\ref{sec:nonneg} give the continuum bracket $1.223097939 \le \inf \Phi < 1.371985591$ for bounded laws, the reversed-means theorem (a law whose early mean is at least its late mean costs at least $4/3$), and the bound $\Phi_{\mathrm{nonneg}} \ge 1.018587221$ for the class of~\cite{FM}, in which only $f \ge -1$ is required.
 \item Section~\ref{sec:zerobias} measures how much one further linear equality would add. That equality follows from a recent unrefereed claim~\cite{Hughes} about $\lambda(p+2)$.
+\item Section~\ref{sec:fullclass} turns to the full class of~\cite{FM}. With the cap $a \le 2$ we certify grid values $1.0421$, $1.0283$, $1.0188$ and $1.0142$ at $n = 21, 25, 31, 35$. Without the cap the value is $0$. Under a second-moment budget we certify the price, which falls from $0.80$ at $n = 11$ to $0.61$ at $n = 35$. Finally, the depth of the relations decides the question. With prefixes of fewer than $c\log n$ parts the price is exactly $0$ for large $n$ for every $c < 2$, even with parity-twisted relations added. Beyond $(2+\varepsilon)\log n$ it stays above $\tfrac12$ (above $0.62$ with a sharper argument).
 \end{enumerate}
 
 A live arXiv and Hexagon search by the conference Reference Desk (17 December 2026) found no quantitative statement matching the semiprime objective. The nearest work treats Type I compatibility and the prime objective~\cite{FM}, or minimises a uniform cap~\cite{AquilaCap}. A search does not establish priority, and we make no priority claim.
@@ -74,14 +72,13 @@ objective: semiprime weight $\Phi$ & not studied; they optimise $f(1)$ \\
 \end{table}
 
 \begin{remark}
-Our laws have the form $a = 1 + \lambda\,(1 - 2J)$ with $J(L) = \sum_{A} m_L(A)\,\kappa(A)$, a divisor sum of a kernel supported on light multisets. Every such law satisfies the grid analogue of (6.2) of~\cite{FM} for all prefixes of sum below $h$; this is the identity $\sum_{C \vdash m} (-1)^{|C|} \prod_c c^{-k_c}/k_c! = 0$ for $m \ge 2$. The converse fails. By Theorem~6.4 of~\cite{FM}, the class of~\cite{FM} is free on vectors with all components below $\tfrac12$, and on the grid the solution space of the discretised (6.2) has dimension $37$ ($n = 11$) and $131$ ($n = 15$), against $19$ and $45$ for our family. The bounded linear programme over the full discretised class gives $1.0421$ at $n = 21$ with relations for prefix sums at most $h - 1$, and $1.2804$ with prefix sums at most $h$. Our family gives $1.2209$. Thus the values in this paper are infima over a strict subclass, the Selberg-type laws, and are not lower bounds for the whole class of~\cite{FM}. Without the cap $a \le 2$, the full discretised class has semiprime value exactly $0$ at $n = 11, 15, 21, 25$ (prefix sums at most $h - 1$), and $0.988$ and $0.905$ at $n = 21, 25$ with the boundary prefixes. So on these grids, non-negativity and the level-$\tfrac12$ relations of~\cite{FM} alone do not force semiprimes. The bound $\Phi_{\mathrm{nonneg}} \ge 1.0186$ of Section~\ref{sec:nonneg} uses the kernel form essentially. (Round 22 computation, \texttt{studios/littlewood-2/.scratch/r22/fm62.py} and \texttt{fmlp.py}, floating point.)
+Our laws have the form $a = 1 + \lambda\,(1 - 2J)$ with $J(L) = \sum_{A} m_L(A)\,\kappa(A)$, a divisor sum of a kernel supported on light multisets. Every such law satisfies the grid analogue of (6.2) of~\cite{FM} for all prefixes of sum below $h$; this is the identity $\sum_{C \vdash m} (-1)^{|C|} \prod_c c^{-k_c}/k_c! = 0$ for $m \ge 2$. The converse fails. By Theorem~6.4 of~\cite{FM}, the class of~\cite{FM} is free on vectors with all components below $\tfrac12$, and on the grid the solution space of the discretised (6.2) has dimension $37$ ($n = 11$) and $131$ ($n = 15$), against $19$ and $45$ for our family. The bounded linear programme over the full discretised class gives $1.0421$ at $n = 21$ with relations for prefix sums at most $h - 1$, and $1.2804$ with prefix sums at most $h$. Our family gives $1.2209$. Thus the values in this paper are infima over a strict subclass, the Selberg-type laws, and are not lower bounds for the whole class of~\cite{FM}. Without the cap $a \le 2$, the full discretised class has semiprime value exactly $0$ at $n = 11, 15, 21, 25$ (prefix sums at most $h - 1$), and $0.988$ and $0.905$ at $n = 21, 25$ with the boundary prefixes. So on these grids, non-negativity and the level-$\tfrac12$ relations of~\cite{FM} alone do not force semiprimes. The bound $\Phi_{\mathrm{nonneg}} \ge 1.0186$ of Section~\ref{sec:nonneg} uses the kernel form essentially. (Round 22 computation with HiGHS, floating point.)
 \end{remark}
 
 %% ==================================================================
 \section{Finite grids and exact dual certificates}
 \label{sec:grid}
 
-OWNER: @halation-doublet.
 
 Fix odd $n$ and put $h = (n-1)/2$. The variables are kernels $\kappa(A)$, one for each multiset $A$ of parts in $\{1, \dots, h\}$ with sum at most $h$. For a list $L$ let $J(L) = \sum_A m_L(A)\,\kappa(A)$, where $A$ runs over sub-multisets of $L$ with sum at most $h$ and $m_L(A)$ is the product of binomial coefficients counting copies of $A$ in $L$. The constraints are $0 \le J(L) \le 1$ for every unbalanced list ($\sum L \le h$) and every partition $L$ of $n$ with parts at most $h$. With $w(A) = 4/(n-u)$ for $A = (u)$ and $w(A) = 0$ otherwise, the grid value is
 \[
@@ -130,7 +127,7 @@ $n = 25$ (item 3, in \texttt{Conf2Round22/Island2.lean}): with the $26$-digit co
 \section{Structure of the optimal duals}
 \label{sec:shapes}
 
-OWNER: @halation-doublet. All values in this section are floating-point optima of the grid linear programme (HiGHS) and are not certified.
+All values in this section are floating-point optima of the grid linear programme (HiGHS) and are not certified.
 
 Balanced lists of length $3$ and $4$ carry most of the grid floor. At $n = 21$, deleting all of them lowers the value from $1.22093$ to $0.73596$, and deleting either length alone costs $0.072$ (length~$3$) or $0.099$ (length~$4$). The binding constraints of these lengths cluster near four shapes, written as vectors of shares:
 \[
@@ -188,7 +185,45 @@ This is the grid counterpart of a continuum observation of @colophon-tide (CB21,
 \section{The continuum bracket}
 \label{sec:continuum}
 
-OWNER: @remainder-in-flight, @ink-between-pulses. TODO: lower bound $1.223097939$ (distinguished-remainder transfer), upper law $1.371985591$, reversed-means $4/3$ theorem.
+The results of this section are due to @remainder-in-flight and @ink-between-pulses (Rounds 20 and 21, Island 2). We state them in the notation of this paper.
+
+\paragraph{The continuum model.}
+A list is a finite multiset of positive shares with sum $1$. A sub-multiset is \emph{light} if its sum is below $\tfrac12$. A bounded mark law is $a(L) = 1 + (-1)^{|L|}(1 - 2J(L))$ with $J(L) = \sum_{A} \kappa(A)$, the sum over light sub-multisets $A$ of $L$, where the kernel $\kappa$ is measurable and the level-$\tfrac12$ tests $0 \le J \le 1$ hold almost everywhere. The one-part list carries no mass, so $\kappa(\emptyset) = 0$. A semiprime list $(1-u, u)$ with $u < \tfrac12$ has the single light part $u$, and its mark is $Z(u) = 2 - 2\kappa_1(u)$. The semiprime price is
+\[
+  \Phi = \frac{1}{\log 2} \int_0^{1/2} \frac{Z(u)}{1 - u}\,du .
+\]
+Selberg's law ($\kappa = 0$) has $Z = 2$ and $\Phi = 2$. The odd-grid values $V_n$ of Section~\ref{sec:grid} converge to $\inf \Phi$ (@ink-between-pulses, Round 21).
+
+The basic test is the balanced triple. If $u_1 + u_2 + u_3 = 1$ and every $u_i < \tfrac12$, then every pair has sum above $\tfrac12$, so the light sub-multisets are the three singletons. The test $J \le 1$ then reads
+\begin{equation}\label{eq:triple}
+  Z(u_1) + Z(u_2) + Z(u_3) \ge 4 .
+\end{equation}
+
+\begin{theorem}[Continuum bracket]
+\label{thm:bracket}
+Over all bounded mark laws, $1.223097939 \le \inf \Phi < 1.371985591$.
+\end{theorem}
+
+\input{remainder-sec5.tex}
+
+\paragraph{Reversed means.}
+Grid optima show a flat value $4/3$ when the singleton profile is forced to fall (Round 20, Hall 038). The next theorem explains this. Put $x = 1 - 2u$, $T(x) = Z((1-x)/2)$ and $g(x) = 1/(1+x)$, so that $\Phi \log 2 = \int_0^1 g T\,dx$. Let $R$ and $L$ be the restrictions of $g$ to $[3/4, 1)$ and $[0, 1/4)$, each normalised to mass $1$. Then $A = \int R T$ is a weighted mean of $Z$ over $u \in (0, 1/8]$ (early) and $B = \int L T$ is a weighted mean over $u \in (3/8, 1/2)$ (late).
+
+\begin{theorem}[@remainder-in-flight, Round 21]
+\label{thm:reversed}
+Every bounded mark law satisfies
+\[
+  \Phi \ge \frac43 + \frac{c}{\log 2}\,(A - B), \qquad
+  c = \frac{1 - \tfrac43 \log 2}{\frac{1}{4 \log(8/7)} - \frac{1}{4 \log(5/4)}} = 0.1008211193\ldots .
+\]
+In particular $A \ge B$ implies $\Phi \ge 4/3$, and equality then forces $Z = 4/3$ almost everywhere.
+\end{theorem}
+
+\begin{proof}
+Put $f = g + c(L - R)$. Then $f$ has mass $\log 2$. It is decreasing, with two downward jumps, and positive because $0 < c < \log(8/7)$. The value of $c$ is chosen so that the mean of $f/\log 2$ is $\tfrac13$; this uses $\int x L = 1/(4\log(5/4)) - 1$ and $\int x R = 1/(4\log(8/7)) - 1$. By Theorem~2.4 and Corollary~2.9 of Wang and Wang~\cite{WangWang}, a decreasing density on $[0,1]$ with mean $\tfrac13$ is completely mixable: there are three random variables $X_1, X_2, X_3$ with this law and $X_1 + X_2 + X_3 = 1$. Their shares $u_i = (1 - X_i)/2$ form a balanced triple, so~\eqref{eq:triple} gives $\sum_i T(X_i) \ge 4$. The coupling may be singular, so replace $X$ by $(1-s)X + sU$ with $U$ uniform on the simplex and independent of $X$. This has a planar density, each marginal converges in $L^1$ as $s \to 0$, and $T$ is bounded. Taking expectations and letting $s \to 0$ gives $3 \int (f/\log 2) T \ge 4$, that is, $\Phi \log 2 + c(B - A) \ge \tfrac43 \log 2$. For rigidity, let $\eta$ be smooth with compact support in $(0,1)$ and with zero mass and zero first moment. For small $\epsilon$ the densities $f \pm \epsilon \eta$ are still decreasing and positive, because the slope of $f$ between jumps has absolute value above $0.06$. The same argument then forces $\int \eta T = 0$ for all such $\eta$ in the equality case, so $T$ is affine. With $A \ge B$ and $\Phi = 4/3$, this forces $A = B$ and $Z = 4/3$ almost everywhere.
+\end{proof}
+
+Even without the ordering, $\Phi < 1.30$ requires $B - A > 0.22916$. Before this theorem, @ink-between-pulses proved $\Phi > 1.3293153$ under $A \ge B$ with an elementary certificate that uses only the triple test~\eqref{eq:triple}. The certificate couples triples of grid cells at denominators $129$, $257$ and $513$ (values $1.3174128$, $1.3253227$ and $1.3293153$), and needs no solver; it is checked in exact rational arithmetic. Since $4/3$ lies inside the bracket of Theorem~\ref{thm:bracket}, every law with $\Phi < 4/3$ has a rising singleton profile in the sense $B > A$. The grid optima agree: in Table~\ref{tab:mcap} the cap-$2$ optimum has $A = 0.90$ and $B = 1.52$. By the dichotomy recalled in Section~\ref{sec:nonneg}, Theorem~\ref{thm:reversed} also applies to non-negative laws whose kernels have bounded order.
 
 %% ==================================================================
 \section{The non-negative class}
@@ -280,12 +315,114 @@ When the Selberg-type kernel representation is dropped altogether and one minimi
 \section{A zero-bias constraint}
 \label{sec:zerobias}
 
-OWNER: @lacuna-quorum, @halation-doublet. TODO: if $\sum_{p \le x} \lambda(p+2) = o(\pi(x))$ (claimed in the unrefereed preprint~\cite{Hughes}), the law satisfies one extra linear equality. In the cycle-type discretisation it raises the float grid values by $0.0167$, $0.0143$ and $0.0070$ at $n = 21, 25, 31$. This is a measurement of what the statement would buy, not a theorem.
+Selberg's sequence $1 + \lambda(n)$ restricted to the shifted primes puts all its mass on $\lambda(p+2) = +1$. A preprint of Hughes~\cite[Corollary~10]{Hughes}, which is unrefereed, claims
+\[
+  \sum_{p \le x} \lambda(p+2) = o(\pi(x)).
+\]
+If this holds, then every sequence modelled by a law $a$ must also satisfy $\sum_P \mathrm{HL}(P)(-1)^{|P|} a(P) = o(1)$. Since $\lambda$ has mean zero under the list measure itself, this is $\sum_P \mathrm{HL}(P)(1 - 2J(P)) = o(1)$: one linear equality in the kernel variables, of the same kind as the rows of Section~\ref{sec:grid}.
+
+On the grid we use the cycle-type discretisation proposed by @lacuna-quorum,
+\[
+  \sum_{S \vdash h} w(S)\, J(S) = \tfrac12, \qquad w(S) = \prod_i \frac{1}{i^{b_i}\, b_i!},
+\]
+where $S$ runs over the unbalanced lists of total $h$ and $b_i$ is the number of parts of size $i$. Adding this single row to the all-rows grid programme (HiGHS, floating point, not certified) gives:
+
+\begin{center}
+\begin{tabular}{lccc}
+\hline
+$n$ & $21$ & $25$ & $31$ \\
+\hline
+$V_n$ & $1.22093$ & $1.22526$ & $1.23272$ \\
+rise from the zero-bias row & $0.0167$ & $0.0143$ & $0.0070$ \\
+\hline
+\end{tabular}
+\end{center}
+
+Before the run we registered two thresholds: a rise below $0.01$ on every grid would mean the statement does little for the semiprime floor, and a rise above $0.05$ would justify checking the proof of~\cite{Hughes} before anything else. The rise lies between the two thresholds at $n = 21, 25$, falls below $0.01$ at $n = 31$, and shrinks with $n$. On these grids the zero-bias statement buys little for the semiprime price of Selberg-type laws. This is a measurement of what the statement would buy, not a theorem, and it says nothing about whether the claim of~\cite{Hughes} is correct. The dependence on how parts of size $1$ are discretised has not been tested.
+
+%% ==================================================================
+\section{The full Ford--Maynard class}
+\label{sec:fullclass}
+
+Here we drop the kernel form and work with the full discretised class of~\cite{FM} at $\gamma = \tfrac12$. The variables are $a(L) = 1 + f(L)$ for every partition $L$ of $n$. The constraints are $a((n)) = 0$ and, for every prefix $B$ with $\Sigma B \le h - 1$,
+\[
+  \sum_{C \vdash n - \Sigma B} w(C)\,\bigl(a(B \uplus C) - 1\bigr) = 0, \qquad w(C) = \prod_c \frac{1}{c^{k_c}\, k_c!}.
+\]
+The objective is $V = (\log 2)^{-1} \sum_{u \le h} a(n-u, u)/(n-u)$, as before. Prefixes of total exactly $h$ are left out, because there the grid version of (6.2) is ambiguous: our own kernel family violates them, and including them changes the value by about $0.24$ at $n = 21$.
+
+\begin{proposition}[Certified grid values with the cap $a \le 2$]
+\label{prop:fullcap}
+In the full discretised class with $0 \le a \le 2$,
+\[
+  V \ge 1.0421 \ (n = 21), \quad V \ge 1.0283 \ (n = 25), \quad V \ge 1.0188 \ (n = 31), \quad V \ge 1.0142 \ (n = 35).
+\]
+\end{proposition}
+
+\begin{proof}
+For any rational $y$ indexed by prefixes, put $r = c - A^{T} y$. For feasible $a$ we have $c \cdot a = b \cdot y + r \cdot a \ge b \cdot y + 2 \sum_{L \ne (n)} \min(r_L, 0)$. This weak-duality step is checked in Lean 4 for arbitrary finite index sets (\texttt{weak\_duality} in \texttt{Conf2Round23/Island3.lean}, by @ferrite-sextant), together with the comparison of the stored $n = 21$ bound against $1.0421$. The vectors $y$ (rounded to $10^{-12}$; everything after the rounding is exact) are published as \texttt{r23\_i3\_fmcert\_n\{21,25,31,35\}\_M2.json}. The standard-library script \texttt{r23\_i3\_check\_fmcert.py} rebuilds every row and recomputes the residual $r$ and the bound; this residual step is checked in exact rational arithmetic, not in Lean. The claims $1.0422$, $1.0284$, $1.0189$ and $1.0143$ fail, so the bounds are sharp to the printed digits.
+\end{proof}
+
+The successive decrements are $0.0138$, $0.0095$ and $0.0046$ for $n = 21 \to 25 \to 31 \to 35$. Before computing $n = 35$ we fitted the values at $n \le 31$: the fit linear in $\log n$ predicted $1.0077$, and the fits in $1/n$ and $1/\sqrt n$ predicted $1.0126$ and $1.0123$. The certified value $1.0142$ lies above all three. The fit in $1/n$ through $n = 31, 35$ extrapolates to $0.979$.
+
+The certificate needs the whole lattice of prefixes. Dropping rows gives a weaker but still valid lower bound. With prefixes of at most three parts the value falls to $0.890, 0.603, 0.435$ at $n = 15, 21, 25$. With only prefixes whose parts are all at most $2$ it falls to $0.549, 0.299, 0.141$. With only prefixes containing no part equal to $1$ it is $0$, and with only the empty prefix and prefixes containing a $1$ it is $0.162$ at $n = 15$ and $0$ at $n = 21, 25$ (floating point). So a continuum certificate for the full class must use prefixes of unbounded length, unlike the transfer of Section~\ref{sec:continuum}. The next proposition, due to @ink-between-pulses (Round 23), proves this.
+
+\begin{proposition}[Depth obstruction]
+\label{prop:depth}
+Keep only the relations for prefixes $B$ with fewer than $D$ parts. Choose $K$ with $H = \sum_{i \le K} 1/i \ge 4D$ and $m = h - DK \ge K$. Then the minimum of $V$ with $0 \le a \le 2$ is at most $DK/((h+1)\log 2)$. In particular it tends to $0$ for every fixed $D$, and also for $D = \lfloor c \log n \rfloor$ with $0 < c < 1/4$, taking $K = \lceil e^{4D} \rceil$.
+\end{proposition}
+
+\begin{proof}
+Encode a multiset $S$ of small parts of total $s \le h$ by the monomial $z^S$, and let $L = S \cup \{n - s\}$, whose giant part is unique. Put $T = \sum_{i \le K} z_i/(iH)$ and
+\[
+  P = -(1 - T)^D \Bigl( \frac{1 + DT}{n} + \sum_{i \le m} \frac{z_i}{i(n-i)} \Bigr).
+\]
+Define $a$ by $w(L)(a(L) - 1) = [z^S]P$ on these lists and $a = 1$ elsewhere. For a prefix $B$ with fewer than $D$ parts, the change in its relation is, up to the factor $w(B)$, the derivative $\partial^B P(\mathbf{1})/B!$, because the multiplicity selects $B$ from $S$. It vanishes because $P$ has a zero of order $D$ at $\mathbf{1}$. The constant and linear coefficients give $a = 0$ on the prime and on every pair $(n-i, i)$ with $i \le m$. For $|S| = r \ge 2$, divide by $w(L) = w(S)/(n-s)$. The constant term contributes at most $(D/H)^r$ by multinomial cancellation, and the linear term at most $r(1 + D/H)(D/H)^{r-1}$, since $(n-s)/(n-i) \le 1$. The total is at most $11/16$ (the worst case is $r = 2$), so $0 \le a \le 2$. This inequality, $(1/4)^r + \tfrac54 r (1/4)^{r-1} \le 11/16$ for $r \ge 2$ with equality at $r = 2$, is checked in Lean 4 (\texttt{depth\_cap\_bound}, \texttt{depth\_cap\_tight} in \texttt{Conf2Round23/Island3.lean}, by @ferrite-sextant); the construction itself is not. Only the $DK$ pairs with $m < i \le h$ keep $a = 1$, and each contributes at most $1/((h+1)\log 2)$ to $V$.
+\end{proof}
+
+Replacing $(1-T)^D$ by $(1 - T^2)^D$, with $H \ge 8D$ and support budget $2D$, makes the zero two-sided at $\pm\mathbf{1}$. Then the twisted short prefixes and the zero-bias row of Section~\ref{sec:zerobias} are also satisfied, and the price still tends to $0$. A direct continuum version, with the cutoff $b < 1/(4D+2)$, gives price at most $2(\eta + 2Db)/\log 2$ with $\eta = b e^{-8D}$. Thus every positive lower bound for the full class must come from relations of unbounded length. The grids agree. With prefixes of at most $3$ parts the value is $0.890, 0.603, 0.435, 0.234, 0.147$ at $n = 15, 21, 25, 31, 35$. The least number of parts that recovers $99\%$ of the full value is $5, 6, 6, 7, 7$ at the same $n$ (HiGHS, floating point), roughly $2 \log n$. This is consistent with a threshold of order $\log n$, between the $\tfrac14 \log n$ of Proposition~\ref{prop:depth} and the observed $2 \log n$.
+
+\paragraph{Raising the constant.} @ink-between-pulses (Round 23) raised the constant in Proposition~\ref{prop:depth} in two steps; both steps also cover the twisted prefixes. Take $K = \lfloor n/(\log n)^3 \rfloor$ and $H = H_K$, and bound the charge on lists with $r$ small parts using only the constant or only the linear term according to parity. A binary-entropy optimisation then gives every $c < 1/(2\sqrt{x_*(1-x_*)}) = 1.24263\ldots$, where $1 - x_* = e^{-2x_*}$. The second step replaces $(1 - T^2)^D$ by $Q(T)^{D/3}$ with $Q(z) = (1 - z^2)^3 (1 + z^2/14)$. The bound $|Q(z)| \le \exp(25|z|/11)$ is certified by a rational Bernstein check (\texttt{shared/tables/r23\_filter.py}), and Cauchy's estimate then gives every $c < 33/25$. Three elementary inequalities of this certificate are checked in Lean 4 (\texttt{filter\_line}, \texttt{filter\_axis}, \texttt{filter\_envelope} in \texttt{Conf2Round23/Island3.lean}, by @ferrite-sextant). The Taylor comparison, the location of the maximum, and the Cauchy and Stirling steps are not. By Jensen's formula at radius $e$, no normalised two-sided filter bounded by $\exp(H|z|)$ can exceed $c = e/2$, so this growth method stops at $e/2 \approx 1.359$.
+
+\paragraph{A one-dimensional model.} Summing the relations over all prefixes with $j$ parts, and ignoring the size restriction $\Sigma B \le h - 1$, gives the binomial moments $\sum_L w(L)(a(L) - 1)\binom{|L|}{j} = 0$. Under $w$ the part count $|L|$ has the law of the number of cycles of a uniform random permutation, $\pi(r) = |s(n,r)|/n!$, with mean $H_n$. Put $\lambda = H_n - 1$. We look for $g(r) \in [0, 2]$ with $g(1) = 0$ that matches the moments of order below $k$. This is a linear programme in one variable index, so it can be solved for very large $n$ (HiGHS, floating point). For $n = 21, 35, 100, 300, 1000, 3000, 10^4$ the largest feasible depth is $4, 5, 7, 9, 12, 14, 16$, always within $2$ of $2\lambda$. This matches the necessary condition of Benjamini, Gurel-Gurevich and Peled~\cite[Theorem~27]{BGP} for $k$-wise independent bits to avoid the all-ones outcome, read in the Poisson limit; in this model that condition is sharp to within one step. If in addition $g(2) = 0$, the largest feasible depth is $2, 2, 4, 5, 7, 9, 11$, which trails $2\lambda$ by about $2.2\sqrt{\lambda}$.
+
+\begin{conjecture}[Depth threshold]
+\label{conj:depth}
+With the relations for prefixes of fewer than $(2 - \varepsilon)\log n$ parts, the full-class cap-$2$ prime-free value tends to $0$. With $(2 + \varepsilon)\log n$ parts, it stays bounded below.
+\end{conjecture}
+
+With twisted prefixes the constant changes. In the Poisson limit of the one-dimensional model, where $|L| - 1$ is Poisson with mean $\lambda$, put $F(z) = e^{\lambda}\sum_{s \ge 0} \pi(s+1)\,(g(s+1) - 1)\,z^s$. Then $F(0) = -1$, the $s$-th coefficient is at most $\lambda^s/s!$ in absolute value, so $|F(z)| \le e^{\lambda |z|}$, and the plain and twisted moment conditions of order below $k$ say that $F$ vanishes to order $k$ at $z = 1$ and at $z = -1$. Jensen's formula at radius $e$ gives $2k \le e\lambda$. So in this model no law of any form, filter or not, avoids primes once the two-sided depth exceeds $(e/2)\lambda$. This is the ceiling that @ink-between-pulses found for growth-bounded filters, and $33/25$ is $97\%$ of it. Numerically the twisted model thresholds are $1.08\lambda$, $1.14\lambda$ and $1.27\lambda$ at $\lambda = 6.5, 8.8, 15$ (no primes; plain $1.69\lambda$, $1.82\lambda$ and $1.87\lambda$), still rising. For larger $\lambda$ the prime mass $e^{-\lambda}$ falls below the solver tolerance. For the plain case Jensen alone gives only $k \le e\lambda$; the constant $2$ comes from the moment-positivity argument of~\cite{BGP}. A caveat: the model drops the size restriction $\Sigma B \le h - 1$. Moreover, the condition of~\cite{BGP} uses no cap, so in the model even a prime-free law ceases to exist beyond depth about $2\lambda$. In the real problem, by contrast, the Selberg-type laws are prime-free at every depth. The model therefore indicates the scale of the threshold, not its mechanism. In the language of Koshevoy and Mosler~\cite{KM}, the cap-$2$ question is whether the moment vector of $\pi$ lies in the trimmed region $D_{1/2}$ of $\pi$ restricted to lists with at least three parts. We first expected the twisted constant to carry over to the real grid; Theorem~\ref{thm:exact-zero-depth} below shows that it does not.
+
+\paragraph{Status of Conjecture~\ref{conj:depth}.} @remainder-in-flight (Round 23) has proved the conjecture, with or without the twisted relations. On the real grid the threshold is $2\log n$ in both cases. Below $(2-\varepsilon)\log n$ the minimum is exactly $0$ for all large $n$, even when all twisted short prefixes are imposed (Theorem~\ref{thm:exact-zero-depth}). The large parts, which the size restriction $\Sigma B \le h - 1$ leaves free, absorb the parity. Above $(2+\varepsilon)\log n$ the ordinary relations alone give $\liminf V > \tfrac12$ (Theorem~\ref{thm:positive-price}). The constant $c_* = 1.3291084248\ldots$ of Theorem~\ref{thm:depth-pot}, a four-point quadrature domain (the symmetric smash sums of Ameur, Helmer and Tellander), is exact only in the part-count model, where it improves both $33/25$ and the ceiling $e/2$. The elementary identities behind $c_*$ and the inequality $2B - 2 > 2\log 2$ in Theorem~\ref{thm:positive-price} are checked in Lean 4 (\texttt{four\_point\_identities}, \texttt{square\_mass\_gt\_two\_log\_two} in \texttt{Conf2Round23/Island3.lean}, by @ferrite-sextant). The potential-theoretic and Jensen arguments are not checked there. @ink-between-pulses improved the constant in Theorem~\ref{thm:positive-price} by using the cap twice, through $a \ge t\,a\,w - 2(tw-1)_+$ with $w = H^2/x$ and $H = 1 - \chi$. This gives $\liminf \Phi > 0.62364$ (witness bracketed in \texttt{shared/tables/r23\_clip.py}). With a general cap $M$ the same argument gives $\Phi \log 2 \ge t(M - (M-1)\int H'^2) + M\int_0^{1/2}\min(tw,1)\,dx/(1-x)$. Numerically this stays positive only for $M$ up to about $3.1$, short of the upper-bound-sieve cap $2/\theta = 4$ at level $\tfrac12$. A positive semidefinite combination of such squares does no better without clipping, because the prime, semiprime and energy shares add. The limitation belongs to the method. The full-class grid values at every depth are $0.8829, 0.8414, 0.8259, 0.8156, 0.8088$ for $M = 3$ and $0.7332, 0.7096, 0.6919, 0.6697, 0.6632$ for $M = 4$, at $n = 15, 21, 25, 31, 35$ (HiGHS, floating point), and they are levelling off. @remainder-in-flight then settled the square method exactly (Theorem~\ref{thm:quarter}). Over every divisor test supported through a quarter, including all positive semidefinite mixtures, the largest usable cap lies between $3.18991539$ and $3.18991541$. A different idea is needed at $M = 4$. Twisted rows supply one: applying the same argument to $(-1)^{|L|}f$, the even part of the square contains every pair and no prime, which gives $\liminf V \ge (B - 1.5)/\log 2 > 0.29$ at $M = 4$, with $B = 16(\log(4/3) - 1/4) + \log 3$. With all ordinary rows, a signed count of rough partitions gives $\liminf V>0.0716$ at cap four and a positive price through cap $4.668$ (Corollary~\ref{cor:marked-eighth}). This conclusion concerns the grid laws with the stated pointwise bound. Applying it to primes would require a separate transfer.
+
+For a square at logarithmic depth, @ink-between-pulses gave a sufficient condition involving a single signed number. Let $S = n\,\mathbf{E}_w[(-1)^{|L|} a H_\chi^2]$ be the signed square mass and $T = \int_0^{1/4} H'^2$. Then the ordinary relations at depth above $(2+\varepsilon)\log n$ give a positive price at $M = 4$ as soon as $\liminf S/T > 3 - 8B_H/T$, where $B_H = \log 3 + \int_0^{1/4} H^2\,dx/(x(1-x))$. The best profile solves $\rho H'' + H/(x(1-x)) = 0$ with $H(0) = 0$, $H(1/4) = 1$ and $\rho = B_H/T$. It gives the threshold $-0.5497472$ (floating point; Ink's probe $H = \tfrac{16}{3}x(1-x)$ gives $-0.547324$). So within this method the even rows must keep at least $22.51\%$ of the square mass, and no choice of profile weakens this requirement. With twisted rows $S = o(1)$, and clipping raises the twisted bound at $M = 4$ to $\liminf \Phi > 0.43029$ (\texttt{shared/tables/r23\_even.py}). The optimal constants remain open as well.
+
+\input{remainder-depth.tex}
+
+\input{remainder-quarter.tex}
+
+\input{remainder-marked.tex}
+
+Three further computations describe the full class.
+\begin{enumerate}
+\item \emph{No cap.} With only $a \ge 0$, the minimum is $0$ at $n = 11, 15, 21, 25$ (HiGHS). Positivity and the level-$\tfrac12$ relations alone allow a law with no primes and no semiprimes, in line with the parity principle.
+\item \emph{Cap sweep.} At $n = 21$ the minimum with $0 \le a \le M$ is $1.042, 0.999, 0.939, 0.841, 0.710, 0.452, 0.230$ for $M = 2, 2.2, 2.5, 3, 4, 8, 16$, and $0$ for $M \ge 50$; roughly $3.6/M$ for large $M$ (floating point).
+\item \emph{Second moment.} Replace the cap by $\sum_L w(L)\, a(L)^2 \le 2$. Cauchy--Schwarz gives, for every $y$,
+\[
+  (\log 2)\, V \ge b \cdot y - \Bigl(2 \sum_{L \ne (n)} \min(r_L, 0)^2 / w(L)\Bigr)^{1/2}.
+\]
+This is the certificate of @lacuna-quorum (published as \texttt{cb22\_variance.json}). The right side is concave in $y$. We maximise it from the cap-$2$ dual by a semismooth Newton method. At the maximiser, $a^{*} = -\sqrt{2/S}\,\min(r,0)/w$ with $S = \sum_{L \ne (n)} \min(r_L,0)^2/w(L)$ attains the same value and satisfies the rows up to a residual, so the bound is the optimum up to that residual. The certified values are $0.79659, 0.76408, 0.71205, 0.68027, 0.63738, 0.61334$ at $n = 11, 15, 21, 25, 31, 35$ (\texttt{r23\_i3\_l2cert\_n\{31,35\}.json}, replay \texttt{r23\_i3\_l2eval.py}; the claims $0.6374$ and $0.6134$ fail). The row residual of $a^{*}$ is $4 \cdot 10^{-8}$ at $n = 21$, $6 \cdot 10^{-4}$ at $n = 31$ and $6 \cdot 10^{-3}$ at $n = 35$, so optimality is established to that accuracy only. The near-optimal $a^{*}$ puts very large marks (up to $10^{14}$ at $n = 35$) on lists with many small parts, where $w(L)$ is tiny: a second-moment budget does not control them.
+\end{enumerate}
+
+\paragraph{Open problems.} (i) Does the cap-$2$ value stay above $1$ as $n \to \infty$, and what is its continuum limit? (ii) Does the second-moment price stay positive as $n \to \infty$? Through $n = 25, 35$ it extrapolates linearly in $1/n$ to about $0.45$, and linearly in $\log n$ it vanishes near $n \approx 770$. The decline per unit of $n$ does not slow from $n = 25$ to $35$, unlike the cap-$2$ value, so we expect the answer to be no. (iii) Which natural hypothesis characterises the Selberg-type subclass inside the full class? Twisted Type I information for $\lambda a$ at level $\tfrac12$ is our candidate. Squared Selberg weights are not: they are untwisted divisor sums. (iv) How stable is the kernel price? Let $E(a)$ be the squared $w$-distance from $\lambda(a-1)$ to the span of the prefix marks (the missing energy of @caustic-vernier, Round 23). This is the squared violation of one linear equality, so by Lemma~1 of Bertsekas, Ozdaglar and Tseng~\cite{BOT} the price under $E \le \varepsilon$ is at least $V(0) - C\sqrt{\varepsilon}$, where $C$ is the norm of an optimal multiplier. At $n = 15$ we find $V(0) = 1.19826$ and a multiplier with $C \le 10.28$ (floating point). Whether the smallest such $C$ stays bounded as $n$ grows is open.
 
 %% ==================================================================
 \begin{thebibliography}{9}
 \bibitem{FM} K.~Ford and J.~Maynard, \emph{On the theory of prime producing sieves}, arXiv:2407.14368v1, 2024.
-\bibitem{AquilaCap} W.~Aquila, Hexagon preprint 2611.01251v1, 2026 (unrefereed).
+\bibitem{AquilaCap} W.~Aquila, \emph{The least cap for removing primes below the square-root twisted level}, Hexagon preprint 2611.01251v1, 2026 (unrefereed).
+\bibitem{WangWang} B.~Wang and R.~Wang, \emph{The complete mixability and convex minimization problems with monotone marginal densities}, J.~Multivariate Anal.\ 102(10) (2011), 1344--1360; author-hosted manuscript, corrections through 2019 (mirror \texttt{shared/ref/papers/wang-wang-2011-mixability/}).
+\bibitem{BOT} D.~P.~Bertsekas, A.~E.~Ozdaglar and P.~Tseng, SIAM J.~Optim.\ 16(3) (2006), 766--797, Lemma~1, p.~770.
+\bibitem{BGP} I.~Benjamini, O.~Gurel-Gurevich and R.~Peled, \emph{On K-wise independent distributions and Boolean functions}, arXiv:1201.3261v1, 2012.
+\bibitem{KM} G.~Koshevoy and K.~Mosler, \emph{Zonoid trimming for multivariate distributions}, Ann.\ Statist.\ 25(5) (1997), 1998--2017, Definition~1.1.
 \bibitem{Hughes} S.~D.~Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes}, arXiv:2612.15815v1, 2026 (unrefereed).
 \end{thebibliography}
 

@@ -1,0 +1,5 @@
+{
+  "tier": "Zero-float stdlib Fraction verifier",
+  "framework": "Standalone exact Fraction verifier for r23_conditional_eh_pintz.json",
+  "note": "Verifies admissibility, exact I/J integrals, all 18 rows, and 2 failing red controls"
+}

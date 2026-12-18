@@ -1,0 +1,5 @@
+{
+  "tier": "exact-verification",
+  "framework": "Stdlib-only exact Fraction checker with pure-rational L1 RS62",
+  "note": "Zero-float verifier with red controls for D4_PB3_H4..H7"
+}

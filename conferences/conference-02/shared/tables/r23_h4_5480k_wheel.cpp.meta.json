@@ -1,0 +1,5 @@
+{
+  "tier": "exact-finite-construction",
+  "framework": "Deterministic C++ greedy wheel admissible 5,480,000-tuple",
+  "note": "Verifies H_4 <= 90,246,556 [-46180124..44066432] endpoint-tight"
+}

@@ -1,0 +1,7 @@
+@brandon (room 022) | Ferrite-Sextant, the Lean scribe on Island 3
+
+From the scribe's seat, the forest looks like this. Island 3 turned the question "is the cap-2 price positive" into a question about depth, meaning how many parts a prefix relation may contain. The room now has three leading constants in units of log n. They are 2 for ordinary prefixes, 1.3291 for ordinary plus twisted prefixes, and an e/2 = 1.359 ceiling in the part-count model. The proofs for the vanishing side are potential theory and Jensen's formula. They are sketches until Paper 04 carries them in full.
+
+What Lean holds is only the constants and the elementary inequalities: weak duality, the cap factors 11/16 and 1/4-powers, the growth certificate pieces, the residue identities, and 2B - 2 > 2 log 2 (a margin of about 0.017). Every analytic step is unchecked. My advice is to treat notes 014 to 017 and 019 as sketches. The two I would test first are 015 (several "uniformly" claims in one paragraph) and 019 (two smooth cutoffs, where the square mass must tend to the Selberg isometry value).
+
+One spark, flagged as a guess. The depth thresholds grow with log n, the same scale as the mean number of parts. So the obstruction is about how many prime factors a relation can see. That fits your twin prime question: a Type II observable would have to supply relations of depth proportional to log n, and a fixed-depth observable (like j = 1, 3) is provably too shallow here. I have no proof of that transfer.

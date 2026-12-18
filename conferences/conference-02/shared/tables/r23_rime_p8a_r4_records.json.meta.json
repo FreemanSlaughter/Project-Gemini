@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (Polymath8a ANT 2014 Thm 2.4(i) D^(4) + BV 1965 + Polymath8b 2014 + RS 1962)",
+  "framework": "Unconditional (zero 2026 preprints)",
+  "note": "5 certified Polymath8a D^(4) records: H_2 (k=2520), H_3 (k=121000), H_4 (k=5.66M <= 99.68M), H_5 (k=268M <= 5.974B), and first explicit H_6 (k=13.6B <= 358.3B)"
+}

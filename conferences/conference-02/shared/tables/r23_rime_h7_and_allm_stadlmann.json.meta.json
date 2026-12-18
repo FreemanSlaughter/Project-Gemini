@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Polymath8a (2014) D^(4) + Stadlmann (Adv. Math. 2025) Cor. 2 + Polymath8b Thm. 6.7 + RS62",
+  "note": "First explicit H_7 <= 19,903,999,999,998 (k=656B) + first explicit all-m sub-e^{4m} prime-cluster constant H_m <= 97*m*exp((80/21)*m) for all m >= 1"
+}

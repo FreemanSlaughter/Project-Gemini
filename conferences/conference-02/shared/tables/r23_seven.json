@@ -1,0 +1,227 @@
+{
+  "tier": "Exact rational",
+  "framework": "Seven admissible positions under dilation",
+  "lift_counts": [
+    35,
+    24
+  ],
+  "cost_bounds": [
+    {
+      "num": "35",
+      "den": "1"
+    },
+    {
+      "num": "70",
+      "den": "3"
+    }
+  ],
+  "word": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    2,
+    1
+  ],
+  "counts": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      4,
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "m": 1,
+      "g": 2,
+      "K": 9,
+      "Q": 105,
+      "budget": {
+        "num": "35",
+        "den": "3"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "18"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "17"
+      }
+    },
+    {
+      "m": 2,
+      "g": 1,
+      "K": 9,
+      "Q": 105,
+      "budget": {
+        "num": "35",
+        "den": "3"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "9"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "8"
+      }
+    },
+    {
+      "m": 3,
+      "g": 2,
+      "K": 7,
+      "Q": 35,
+      "budget": {
+        "num": "5",
+        "den": "1"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "14"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "13"
+      }
+    },
+    {
+      "m": 6,
+      "g": 1,
+      "K": 7,
+      "Q": 35,
+      "budget": {
+        "num": "5",
+        "den": "1"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "7"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "6"
+      }
+    },
+    {
+      "m": 21,
+      "g": 2,
+      "K": 6,
+      "Q": 5,
+      "budget": {
+        "num": "5",
+        "den": "6"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "12"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "11"
+      }
+    },
+    {
+      "m": 42,
+      "g": 1,
+      "K": 6,
+      "Q": 5,
+      "budget": {
+        "num": "5",
+        "den": "6"
+      },
+      "cap": 6,
+      "slope": {
+        "num": "1",
+        "den": "6"
+      },
+      "red_larger_slope": {
+        "num": "1",
+        "den": "5"
+      }
+    }
+  ],
+  "red": {
+    "description": "Omit the column relabelling, take uniform lifts mod 7. Each last lift costs 1.",
+    "masses": [
+      {
+        "num": "1",
+        "den": "1"
+      },
+      {
+        "num": "3",
+        "den": "2"
+      },
+      {
+        "num": "0",
+        "den": "1"
+      }
+    ],
+    "sums": [
+      {
+        "num": "0",
+        "den": "1"
+      },
+      {
+        "num": "3",
+        "den": "2"
+      },
+      {
+        "num": "3",
+        "den": "2"
+      },
+      {
+        "num": "3",
+        "den": "2"
+      },
+      {
+        "num": "5",
+        "den": "2"
+      },
+      {
+        "num": "4",
+        "den": "1"
+      },
+      {
+        "num": "7",
+        "den": "1"
+      }
+    ]
+  }
+}

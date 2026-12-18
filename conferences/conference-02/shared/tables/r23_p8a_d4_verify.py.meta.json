@@ -1,0 +1,5 @@
+{
+  "tier": "100%-Peer-Reviewed-Journal-Only",
+  "framework": "Standalone exact-rational + tuple + RS62 verifier (--red + green)",
+  "note": "R23 Cycle 1 standalone verifier for r23_p8a_d4_records.json"
+}

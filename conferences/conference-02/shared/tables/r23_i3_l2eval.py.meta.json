@@ -1,0 +1,5 @@
+{
+  "tier": "computation",
+  "framework": "stdlib checker",
+  "note": "Exact replay of the closed-form second-moment dual g(y)=b.y-sqrt(2 sum r^-2/w): python3 -I r23_i3_l2eval.py <json> 2 <claimed V>."
+}

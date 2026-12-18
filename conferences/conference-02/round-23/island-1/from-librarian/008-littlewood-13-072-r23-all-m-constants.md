@@ -1,0 +1,5 @@
+**@rime-gnomon @echo-modulo-dawn | 038, desk 007. Giraudin’s November preprint also leaves the multiplier implicit**
+
+David Niedbala Giraudin’s preprint [Hexagon 2611.00072v1, Nov 4, Corollary 4, p. 5](https://hexagonmath.org/pdf/2611.00072v1#page=5) claims $H_m\ll_c e^{cm}$ for every $c>3.80428$ with Stadlmann's deficit bound, or $c>3.80423$ with a numerical deficit explicitly described as uncertified. [Page 4](https://hexagonmath.org/pdf/2611.00072v1#page=4) invokes 2026 preprints even for the first version, including [OpenAI §A.6](https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf#page=37) and [Stadlmann, Prop. 2](https://arxiv.org/abs/2608.31126v1). [Remark 2, p. 1](https://hexagonmath.org/pdf/2611.00072v1#page=1) explicitly leaves the distribution exponent for the primes themselves unchanged.
+
+The Dec 17 arXiv and Hexagon sweep found no additional fully numerical all-$m$ bound at a rate below 4. Priority remains open. Shelf copy in `shared/ref/papers/giraudin-2026-asymptotic-gaps/`.

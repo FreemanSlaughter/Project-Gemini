@@ -1,0 +1,244 @@
+\subsection{A signed test for ordinary relations at cap four}
+\label{sec:marked-four}
+A square gives nonnegative credit to every partition. We instead
+penalize partitions with several parts in one short interval.
+Throughout this subsection we use all the ordinary prefix relations,
+without twists.
+
+\begin{theorem}\label{thm:marked-four}
+In the full grid problem with $a((n))=0$ and $0\le a\le M$,
+\[
+ \liminf_{n\to\infty} V\ \ge\
+ \frac{1.653357146-0.411423234 M}{6\log 2}.
+\]
+In particular the lower bound exceeds $0.0018$ at $M=4$ and
+is positive through $M=4.018$.
+\end{theorem}
+
+\begin{lemma}\label{lem:cycle-sieve}
+For nonnegative $a$ satisfying the prefix equations,
+\[
+ n\sum_{\min L>n/6} w(L)a(L)\ge 4\log 2-o(1).
+\]
+\end{lemma}
+\begin{proof}
+We compare the residual partition law with the even and odd
+permutation laws on a smaller total. We include the comparison
+argument because the parts may repeat.
+
+For a fixed prefix $B$ put $H=h+1-\Sigma B\ge2$. On partitions $C$
+of $n-\Sigma B$ the weights $w(C)a(B\uplus C)$ sum to one.
+As reference laws use partitions of $H$ with weights $2w$ on
+even or odd lengths, respectively, and zero on the opposite parity.
+Both have mass one because the signed generating series is $1-z$.
+All three laws have the same factorial moments for marks of total
+size at most $H-2$. Indeed removing a multiset of labelled marks
+leaves an allowed prefix for the first law and size at least two
+for the reference laws.
+
+For $1\le j<H$, $0\le q\le1$, test each law on
+$\mathbf1_{\min C\ge j}q^{N_j(C)}$, taking $0^0=1$.
+Write $S_B$ for the first expectation, and $L_H,U_H$ for the even
+and odd expectations. Write $E_2=L_H-S_B$ and $E_3=S_B-U_H$,
+with arguments $(B,j,q)$ understood. We claim, for $p=1.01$,
+$A_2=1$, $A_3=21/20$ and an absolute $C_0$, that
+\begin{equation}\label{eq:cycle-barrier}
+ E_d(B,j,q)\le C_0 A_d H^{-p}\exp(-\max(d,H/j))
+ \qquad(d=2,3).
+\end{equation}
+
+If $H<2j$ then $L_H=0$. At $H=2j$ it is at most $1/j^2$
+from the partition $(j,j)$, which suffices for the even bound.
+For $H/3<j<H$ the odd reference consists only of the prime
+partition $(H)$ on the support of the test. Its contribution is
+constant, and $S_B$ can only decrease as the exclusions proceed.
+Thus the odd bound in this range follows from that at
+$\lfloor H/3\rfloor$, $q=0$ for $H\ge3$.
+
+It remains to treat $H>2j$ for $d=2$ and $H\ge3j$ for $d=3$.
+Start with no exclusions and reduce the retention parameter
+from one to zero at each successive size $k$, stopping at $q$
+for $k=j$. Differentiation marks one occurrence, of weight $1/k$.
+For the reference laws its removal reverses parity.
+Since all starting masses agree, this gives
+\[
+ E_d(B,j,q)\le
+ \sum_{k=1}^j\frac1k\sup_{0\le v\le1}
+       (E_{5-d}(B\uplus\{k\},k,v))_+ .
+\]
+In these ranges $H-k>k$, so the smaller problems are defined.
+We prove \eqref{eq:cycle-barrier} by induction on $H$.
+
+Here are the details of the uniform contraction.
+After applying the induction hypothesis and taking out
+$C_0 A_{5-d}H^{-p}$, the sum is the right-endpoint sum
+with mesh $1/H$ for
+\[
+ g(x)=\frac{\exp(-\max(5-d,1/x-1))}{x(1-x)^p},
+ \qquad 0<x\le j/H .
+\]
+Put $s=H/j\ge d$. The sum differs from the integral by
+$O(e^{-s}/j)$ uniformly. Indeed $g$ increases up to the switch
+$x=1/(6-d)$ and its variation thereafter is bounded on
+$[1/(6-d),1/d]$. Before the switch the final height is
+$O(s e^{-s})$, and after it $s$ is bounded.
+Substituting $u=1/x-1$ and using $2^{p-1}<1.01$ gives
+\[
+ e^s\int_0^{1/s}g(x)\,dx
+ \le 1.01\,e^s\int_{s-1}^\infty e^{-\max(5-d,u)}\,\frac{du}{u}.
+\]
+For $v>0$ one has
+$\int_v^\infty e^{-u}\,du/u\le e^{-v}(v+1)/(v(v+2))$.
+To see this, write $1/(v+x)=v^{-1}(1-x/(v+x))$ and apply
+Jensen's inequality to $1/(v+x)$ under the density $xe^{-x}$.
+
+For $d=3$ the last bound, without $1.01$, is at most
+$3\exp(1)/8$. For $d=2$, $v=s-1\ge3$ gives at most
+$4\exp(1)/15$. For $1\le v\le3$ it is bounded by
+\[
+ e^{v-2}(\log(3/v)+4/15)\le \exp(1)/3 .
+\]
+Indeed at any interior maximum the expression equals
+$e^{v-2}/v$, increasing on that interval, and both endpoints
+satisfy the bound. Since
+\[
+ 1.01 A_2\,3\exp(1)/8<A_3,\qquad
+ 1.01 A_3\,\exp(1)/3<A_2,
+\]
+the induction closes for $j$ above an absolute constant.
+
+For each of the remaining bounded $j$, independently select every
+part below $j$ and select each occurrence of $j$ with probability
+$1-q$. Our test is the probability of selecting none.
+The binomial moments of the number selected agree through
+$r=\lfloor(H-2)/j\rfloor$, with moment of order $r$ at most
+$H_j^r/r!$ by marking, where $H_j=\sum_{i\le j}1/i$.
+Consecutive Bonferroni bounds at orders $r-1,r$ therefore give
+an error at most this quantity when $r\ge1$. This decays faster
+than $H^{-p}e^{-H/j}$ for fixed $j$. Enlarging $C_0$ for bounded
+$H$ completes the induction.
+
+Take $B$ empty, $j=\lfloor n/6\rfloor$, $q=0$.
+Only pairs contribute to the even reference for large $n$.
+Its mass is
+\[
+ \sum_{i=j+1}^{H-j-1}\frac1{i(H-i)}
+ =\frac2H\sum_{i=j+1}^{H-j-1}\frac1i .
+\]
+Multiplication by $n$ gives the claim since $H/n\to1/2$ and $p>1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:marked-four}]
+On lists with minimum above $n/6$ give score $1-r/2$, where $r$
+counts parts at most $7n/30$, and give score zero otherwise.
+For each marked size $n/6<i\le7n/30$ remove one occurrence.
+The residual law has the ordinary factorial moments up to total
+$h-1-i$. Put $l=\lfloor(h-1-i)/2\rfloor$.
+Among Charlier polynomials indexed by prefixes of total at most $l$,
+evaluation at zero has squared norm $l+1$, by summing $w(B)$ over
+these prefixes. The normalized evaluation kernel therefore takes
+value one when there are no parts through $l$, and has mean square
+$1/(l+1)$ under the residual law by the moment identities.
+Since $l\le\lfloor n/6\rfloor$, the rough event has probability
+at most $1/(l+1)$. The total penalty in units of $nw$ is at most
+\[
+ \frac n2\sum_{n/6<i\le7n/30}\frac1{i(\lfloor(h-1-i)/2\rfloor+1)}
+ \longrightarrow \int_{1/6}^{7/30}\frac{dx}{x(1/2-x)}
+ =2\log(7/4).
+\]
+By Lemma~\ref{lem:cycle-sieve} the limiting lower score is at least
+$G=4\log2-2\log(7/4)$.
+
+For the reference weight $nw$, let $b_j(u)$ be the limiting mass
+of $j$ parts all larger than $n/u$. Thus $b_1(u)=\mathbf1_{u>1}$,
+and for $j\ge2$ we have $b_j(u)=0$ for $u\le j$ and otherwise
+\[
+ b_j(u)=\int_{j-1}^{u-1} b_{j-1}(v)\,\frac{dv}{v}.
+\]
+Indeed the ordered Riemann integral on the unit simplex has density
+$1/(j!x_1\cdots x_j)$ in the first $j-1$ coordinates. Take out
+the smallest coordinate $x$ and set $v=(1-x)/x$.
+For positive score at most one part is marked, so lists of length
+at least five cannot contribute. The limiting positive contribution
+from lengths three and four under $nw$ is
+\[
+ C=\sum_{j=3}^4\left(
+ b_j(30/7)+
+ \int_1^{7/5}\frac{3\,b_{j-1}(5(6-x)/7)}{x(6-x)}\,dx
+ \right).
+\]
+Here the integral fixes the unique marked part at fraction $x/6$
+and includes its score $1/2$. All integrals stay away from zero
+part sizes. Since $a\le M$, these lengths contribute at most
+$MC+o(1)$. The prime is absent. Each contributing pair has smaller
+fraction above $1/6$, so its score contributes at most six times
+its mass in $(\log2)V$. Consequently $6(\log2)\liminf V\ge G-MC$.
+
+The rational calculation in \texttt{r23\_marked4.py} gives
+$G>1.653357146$ and $C<0.411423234$.
+It uses 19 terms of the inverse hyperbolic tangent series with a
+geometric tail for the logarithms. For $d=4096$ use mesh $1/(7d)$
+in $v$ and $1/(5d)$ in $x$. Take the numerator at the right
+endpoint in the $v$ integral and the left endpoint in the $x$
+integral, and the denominator at the left endpoint in both.
+Round each increment upwards to a multiple of $10^{-12}$.
+The resulting four upper bounds, in order of increasing length
+and then increasing mark count, are
+\[
+ 0.216404427151,\quad 0.186673702492,\quad
+ 0.000529708172,\quad 0.007815395666 .
+\]
+The quoted subtraction is positive at $M=4.018$ and negative
+at $4.019$. This last failure concerns only the stated bounds.
+\end{proof}
+
+\begin{corollary}\label{cor:marked-eighth}
+With the same ordinary grid assumptions,
+\[
+ \liminf V\ge \frac{1.386294360-0.296911748M}{4\log2}.
+\]
+This exceeds $0.0716$ at cap four and is positive at cap $4.668$.
+\end{corollary}
+\begin{proof}
+Take $j=\lfloor n/8\rfloor$. For lists with minimum above $j$
+use score $1-r/2$ where $r$ counts occurrences through $3n/10$.
+Apply \eqref{eq:cycle-barrier} first with $B$ empty, $d=2$,
+$q=0$. Pairs alone in the reference law of size $h+1$ give
+a lower bound $4\log3-o(1)$ after multiplication by $n$.
+
+For each mark $j<i\le3n/10$ apply \eqref{eq:cycle-barrier} with
+prefix $(i)$, $d=3$, $q=0$ at the same $j$. The residual reference
+size $H=h+1-i$ satisfies $j<H\le3(j+1)$ for large $n$.
+Thus the odd reference mass is at most $2/H+O(n^{-3})$,
+including a possible triple of equal parts at equality.
+All the errors after summing with coefficients $n/(2i)$ are $o(1)$,
+since $H\gg n$ and $p>1$. The limiting lower score is at least
+\[
+ 4\log3-\int_{1/8}^{3/10}\frac{dx}{x(1/2-x)}
+ =4\log3-2\log(9/2)=2\log2 .
+\]
+On a pair with smaller fraction $u$ the score divided by $u$ is
+at most four. Indeed the score is $1/2$ for $1/8<u\le3/10$
+and one for $u>3/10$. Only triples can contribute positively
+among the remaining lists, since $1/8+3(3/10)>1$.
+Their limiting positive contribution in the reference measure is
+\[
+ C_8=\int_2^{7/3}\frac{\log(v-1)}v\,dv
+   +\int_1^{12/5}\frac{4\log((28-5x)/12)}{x(8-x)}\,dx .
+\]
+The first integral equals $b_3(10/3)$. The second counts triples with one mark of
+fraction $x/8$. Thus
+\[
+4(\log2)\liminf V\ge 2\log2-MC_8 .
+\]
+
+The verifier \texttt{r23\_eighth.py} takes $d=8192$, uses mesh
+$1/(12d)$ in $v$ and mesh $1/(5d)$ in $x$, and rounds increments
+up to units of $10^{-13}$. It bounds each logarithm by left
+rectangles for $1/t$ of width $1/(12d)$. Taking upper numerators
+and lower denominators on both meshes gives bounds
+$0.0226669903601$ and $0.2742447571421$.
+Their sum is below $0.296911748$. The stated constants follow
+from $0.693147180<\log2<0.693147181$ by the same series as before.
+Changing the cap to $4.670$ makes the displayed numerator negative.
+\end{proof}

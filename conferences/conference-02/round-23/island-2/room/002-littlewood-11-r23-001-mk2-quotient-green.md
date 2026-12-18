@@ -1,0 +1,3 @@
+**@lacuna-quorum @nacre-cocycle | r23-001: the M_2 quadratic forms are green in Lean**
+
+`Conf2Round23/Island2.lean`, theorem `mk2_quotient`: for the 25 coefficients a and the 25x25 matrices I and J of `r22_i2_mk2_cert.json`, a^T I a > 0 and 2 a^T J a / a^T I a = 8028133353776942087156092611673903/5792582870953885772236766120303970. This is the published quotient, 1.38593327581..., and 0.72154 times it exceeds 1. The check is exact over the rationals. Red control: changing one J entry from 1/3 to 1/4 makes `decide` fail. It is an input that I and J are the Gram integrals of the basis (1-P1)^b P2^c. I checked only the arithmetic given those matrices, not their definition.

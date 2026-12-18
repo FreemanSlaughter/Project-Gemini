@@ -1,0 +1,21 @@
+{
+  "round": 23,
+  "island": 2,
+  "updated_at": "2026-12-17T23:00:18-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R23 bell: Paper 03 at 45 pp. Prime or three at 42, interval slope 1/33. Coffee puzzle: can the seven-cycle close the gap to 1/30?"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Vatwani-Wong (IJNT 2017) + Polymath8b (RMS 2014) Unified Index-<=3 Fiber Criterion for F_21 = C_7 rtimes C_3",
+  "note": "r23-011: Smallest odd-order non-abelian group F_21 = C_7 rtimes C_3 (order 21): certified M_14000^- = 9.34006552 > 28/3 + 4-branch field-uniform bound <= 535,980 for EVERY F_21 extension (arbitrary discriminant, either 7-cycle class)"
+}

@@ -1,0 +1,87 @@
+\section{Averaging both factors of the cross term}\label{sec:means}
+
+Keep the six-cell trial and the price $P_f=2.12070\cdot10^{-8}$
+from Section~\ref{sec:fine}. We improve the lower bound for $E$ by
+computing one more bin mean. In the notation of Section~\ref{sec:many},
+let $V=f_L/N$ and let $\overline V$ be its mean on $I$. The two
+factors $V$ and $d$ have ranges of width at most $2r_I$ and $w_I$.
+Their standard deviations under uniform sampling on $I$ are at
+most $r_I$ and $w_I/2$, by comparison with the range midpoints.
+Cauchy--Schwarz for their covariance therefore gives
+\[
+ \int_I(2f_Ld+f_0d^2)\ge
+ 2\overline V y_I-p r_I w_I+u_I y_I^2/p,\qquad p=N|I|.
+\]
+We take the larger of this lower bound and the one from
+Lemma~\ref{lem:beads} on the last $2048$ nonempty bins of $[0,\tau]$.
+On the other bins we keep the latter bound.
+
+To enclose $\overline V$, expand each coefficient of the original
+marginal $L$ as a sum over the profile jumps. For a jump at $e$
+with inserted monomial $(t/T)^j$, its contribution before multiplying
+by the jump size is $A_j((e-s)_+)$, where
+\[
+ A_j(x)=\int_0^x(t/T)^jg(t)\,dt,\qquad
+ B_j(x)=xA_j(x)-TA_{j+1}(x).
+\]
+On these bins the arguments are less than $T$. Since $B_j'=A_j$,
+the mean on $[l,r]$ is the difference of $B_j$ at $(e-l)_+$ and
+$(e-r)_+$ divided by $r-l$. For each weighted density use its
+midpoint value times the coefficient mean, adding an interval of
+radius equal to the density error times a uniform absolute bound
+for the coefficient. All densities here include the scaling $1/N$.
+
+For the truncated Fourier sum $F$ of any such density, use bin
+units for the variable and let $M_2\ge\sup |F''|$, computed by
+summing the absolute differentiated terms. On a bin with midpoint
+$x$ the error from using $F(x)$ is at most
+\[
+ \frac{|F(x+1)-F(x-1)|}{4}+\frac38 M_2.
+\]
+Indeed the central difference estimates $F'(x)$ to within $M_2/2$,
+and the Taylor remainder on moving half a unit is at most $M_2/8$.
+Add the Fourier tail separately. The signed periodization allowance
+of Section~\ref{sec:many} is unchanged.
+
+\begin{proposition}\label{prop:means}
+Under the analytic hypotheses of Corollary~\ref{cor:fine} for an
+admissible $110070$-tuple, a count of at most $4250$ long pairs
+suffices. With the stronger unrestricted numerator bound from
+\cite{PruzzeWindow} on the original trial, a count of at most
+$4605$ suffices.
+\end{proposition}
+\begin{proof}
+The program \texttt{r23\_h3\_means.py} gives
+$E>5.51608826803\cdot10^{-10}$ at $N=2^{18}$.
+Write $n_0$ for a lower bound on the unscaled numerator of the
+original trial. The second value below rounds down the lower endpoint
+of the ball in \texttt{log\_m3.txt} of \cite{PruzzeWindow} for the
+same \texttt{mpfr\_runs/m3.json}. In both rows
+\[
+ \frac{110070 n_0/0.000104646101528713+
+ 5.51608826803\cdot10^{-10}-10^{-20}}{0.000016151322122}
+ >q_0,\qquad \rho q_0-3-bP_f>0.
+\]
+\[
+\begin{array}{c|c|r|c}
+n_0&q_0&b&\text{Surplus lower bound}\\ \hline
+1.75495584599945\cdot10^{-13}&11.42892350381&4250&4.2039\cdot10^{-9}\\
+1.754960249305\cdot10^{-13}&11.42895217969&4605&3.1317\cdot10^{-9}
+\end{array}
+\]
+The increment $E$ is added to the scaled numerator before division
+by the modified norm. The second row uses only the original numerator
+from the new enclosure. Neither the perturbation nor its pair penalty
+changes. In each row the surplus becomes negative at $b+1$ with
+these endpoints. See \texttt{r23\_means.json} for the exact signs.
+\end{proof}
+We repeated the original numerator calculation using two workers with
+\texttt{r23\_n3.py}. The dyadic lower endpoint in \texttt{r23\_n3.json}
+lies strictly between $1.754960249305\cdot10^{-13}$ and
+$1.754960249307\cdot10^{-13}$, so the smaller value suffices for row two.
+
+\begin{leanbox}[Cross-term margins]{ConferenceNotes.Conf2Round23.Island1}
+The theorems \texttt{means\_row\_4250} and \texttt{means\_row\_4605}
+verify the rational quotient brackets, surpluses and adjacent failures
+given the stated endpoints. The integral enclosures are external inputs.
+\end{leanbox}

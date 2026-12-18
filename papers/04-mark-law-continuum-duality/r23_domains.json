@@ -1,0 +1,27 @@
+{
+  "alpha_lo": {
+    "num": "407229653947",
+    "den": "1000000000000"
+  },
+  "alpha_hi": {
+    "num": "101807413487",
+    "den": "250000000000"
+  },
+  "C_lo": {
+    "num": "1661385531",
+    "den": "1250000000"
+  },
+  "C_hi": {
+    "num": "13291084249",
+    "den": "10000000000"
+  },
+  "f_lo_floor": {
+    "num": "2151",
+    "den": "5000000000000000"
+  },
+  "f_hi_ceiling": {
+    "num": "-12297",
+    "den": "10000000000000000"
+  },
+  "red": "Swapping either pair of endpoints fails both inequalities for that pair."
+}

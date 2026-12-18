@@ -1,0 +1,61 @@
+% Standalone ASCII section: Joint intermediate EH[theta], GEH[theta], and Pintz conditional thresholds
+% Author: @nacre-cocycle (Round 23). Verified by shared/tables/r23_conditional_eh_pintz_verify.py
+\subsection{Intermediate Elliott--Halberstam prime-gap thresholds via enlarged simplices}
+\label{subsec:intermediate-eh}
+
+We compare the parity thresholds of Table~\ref{tab:conditional} with
+prime-gap bounds under Elliott--Halberstam. For the latter, we use
+the enlarged simplex of Polymath~\cite[Theorem~3.12(i)]{poly}.
+In Table~\ref{tab:eh-geh-pintz-joint} a single $D$ bounds $H_1$.
+A pair $(D_1,D_2)$ bounds $|d|$ in the sign and roughness conclusions
+respectively. The last four rows use independently chosen polynomials,
+which accounts for the slight differences from Table~\ref{tab:conditional}.
+For $k=5$ the threshold lies below $1/2$. The proof of
+Proposition~\ref{prop:conditional} works at $\vartheta=1/2$ with
+Bombieri--Vinogradov and \cite[Lemma~3]{pintz}, since the chosen
+$\theta$ is strictly smaller. Use $H$ of Section~1 with $r=8$ for
+the sign conclusion and $r=16$ for the roughness conclusion.
+Specifically, for any fixed $0<\varepsilon<1$, any $0<\vartheta_0<1$ with $1+\varepsilon<1/\vartheta_0$, and any certified rational lower bound $M_{k,\varepsilon}>2/\vartheta_0$, Polymath~\cite[Theorem~3.12(i)]{poly} implies $\mathrm{DHL}[k,2]$ (hence $H_1\le h(k)$) under $\mathrm{EH}[\vartheta_0]$, and therefore under $\mathrm{EH}[\vartheta]$ for every $\vartheta\ge\vartheta_0$ by monotonicity of $\mathrm{EH}[\vartheta]$.
+At level one we can still apply this result at any smaller level
+$\vartheta_0$ satisfying both inequalities.
+Under $\mathrm{GEH}[\vartheta]$, Polymath~\cite[Theorem~3.12(ii)]{poly} relaxes the side condition to $\varepsilon<1/(k-1)$.
+
+To certify $M_{k,\varepsilon}$ in exact rational arithmetic, we work in the symmetric polynomial basis $(1-S)^a m_\lambda(u)$ on the rescaled unit simplex $R_k$ ($t=(1+\varepsilon)u$, $\alpha=(1-\varepsilon)/(1+\varepsilon)$), where $m_\lambda$ runs over monomial symmetric functions with all parts $\ge 2$ (all parts even for $k\ge 11$).
+Every Gram entry of $I(f)$ and $J_{1,1-\varepsilon}(f)$ is an exact rational linear combination of factorial ratios and binomial expansions of $(1-S')^r = \sum_{t=0}^r \binom{r}{t}(1-\alpha)^t(\alpha-S')^{r-t}$.
+The accompanying Python verifier and the coefficient file
+\texttt{r23\_conditional\_eh\_pintz.json} check the integrals,
+admissibility, threshold products and side conditions for all 18 rows.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrl}
+\hline
+Track & Criterion & $k$ & $D$ & $\varepsilon$ & $M_{\mathrm{lb}}$ & Suff.\ $\vartheta >$ & Benchmark / Note \\
+\hline
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 5 & 12 & $23/500$ & $2.0922538$ & $0.955907$ & plain $0.9965$; beats GPY $k=6$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 6 & 16 & $4/25$ & $2.3213522$ & $0.861567$ & at $0.90$: $16$ vs GPY $26$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 7 & 20 & $3/20$ & $2.4261881$ & $0.824339$ & at $0.85$: $20$ vs GPY $32$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 8 & 26 & $11/80$ & $2.5194044$ & $0.793839$ & at $0.80$: $26$ vs GPY $42$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 9 & 30 & $1/8$ & $2.6035997$ & $0.768168$ & intermediate rung \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 10 & 32 & $9/80$ & $2.6802453$ & $0.746201$ & at $0.75$: $32$ vs GPY $60$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 11 & 36 & $1/10$ & $2.7500574$ & $0.727258$ & intermediate rung \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 12 & 42 & $9/100$ & $2.8145199$ & $0.710601$ & intermediate rung \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 13 & 48 & $9/100$ & $2.8800478$ & $0.694433$ & at $0.70$: $48$ vs GPY $90$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 17 & 66 & $3/40$ & $3.0918918$ & $0.646854$ & at $0.65$: $66$ vs GPY $158$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 23 & 94 & $3/50$ & $3.3368569$ & $0.599367$ & at $0.60$: $94$ vs GPY $336$ \\
+$\mathrm{EH}[\vartheta]$ & Thm.~3.12(i) & 34 & 156 & $1/24$ & $3.6417486$ & $0.549187$ & at $0.55$: $156$ vs GPY $1204$ \\
+\hline
+$\mathrm{GEH}[\vartheta]$ & Thm.~3.12(ii) & 4 & 8 & $1/4$ & $2.0708361$ & $0.965794$ & beats Rem.~7.4 ($2.05411$) \\
+$\mathrm{GEH}[\vartheta]$ & Thm.~3.12(ii) & 5 & 12 & $1/5$ & $2.2045985$ & $0.907195$ & $\varepsilon = 1/5 < 1/4$ \\
+\hline
+Pintz & (2.1)--(2.2) & 2 & $(2,6)$ & $0$ & $1.3859332$ & $0.721536$ & Thms.~7--8, Cor.~1--2 ($0.729$) \\
+Pintz & (2.1)--(2.2) & 3 & $(6,8)$ & $0$ & $1.6464398$ & $0.607372$ & Thms.~7--8 ($0.616/0.739$) \\
+Pintz & (2.1)--(2.2) & 4 & $(8,12)$ & $0$ & $1.8454007$ & $0.541888$ & Thms.~7--8 ($0.554/0.643$) \\
+Pintz & (2.1)--(2.2) & 5 & $(12,16)$ & $0$ & $2.0071139$ & $0.498228$ & Thm.~5 ($0.515$); uncond.\ BV \\
+\hline
+\end{tabular}
+\caption{Certified sufficient levels $\vartheta$ across intermediate $\mathrm{EH}[\vartheta]$, $\mathrm{GEH}[\vartheta]$, and Pintz's conditional parity family (Theorems~5, 7, 7', 7'', 8, 8', Corollaries~1--2). In the published journal version of~\cite{poly}, Theorem~3.12 and Remark~7.4 are numbered Theorem~26 and Remark~44. GPY benchmarks are from Goldston--Pintz--Yildirim (\emph{Ann.\ of Math.}, 2009, p.~832 and eq.~(4.11)).}
+\label{tab:eh-geh-pintz-joint}
+\end{table}

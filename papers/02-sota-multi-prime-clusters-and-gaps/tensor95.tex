@@ -1,0 +1,75 @@
+\subsection{Completing the 95-shift bound}
+
+\begin{theorem}\label{thm:tensor95}
+For any fixed nonprincipal real Dirichlet character and either
+prescribed sign, infinitely many pairs of consecutive primes in the
+full sequence have that sign at both primes and gap at most $518$.
+The same bound holds in Corollary~\ref{cor:twistedwindows}
+for arbitrary twists when $q>2897$.
+\end{theorem}
+\begin{proof}
+Use the shifts of Proposition~\ref{prop:power95}.
+For one prime $q>2897$ and any fixed signs on the $n=95$ shifts,
+failure gives $X\le3+Z$, hence $(X-3)(X+32)^2\le36^2Z$.
+As in Theorem~\ref{thm:tensor96},
+\[
+ -q\mathbb E X^3\ge L=61(nq-n^2)-3\cdot32^2 q-36^2n.
+\]
+For $q>620^2$ the Hasse estimate forces $g(\sqrt q)\le0$ with
+$g(s)=2723s^2-1660980s-700435$. But $g(620)=16213165$
+and $g$ increases thereafter. For $2897<q\le620^2$ there are
+$15315$ primitive difference pairs in the triple calculation.
+Absolute entry sums suffice for $25930$ primes. For the remaining
+$6288$, the minimum of $L^2-n^3M_1$ is $1289007154114$.
+At $2897$ the same difference is $-454028095004$.
+
+If two distinct prime factors of the conductor lie in $[101,2897]$,
+apply Proposition~\ref{prop:power95} with the other components
+as twist. Theorem~\ref{thm:quadratic} handles odd characters,
+conductors supported through $97$, and those with just one
+additional prime below $179$.
+
+This leaves even characters with a single additional prime
+$q\in[179,2897]$. The character modulo $4$ has odd parity,
+so its presence is determined once the other $25$ bits and $q$
+are fixed. In the Gray order computation, toggle this bit as well
+whenever the component changed is odd. Both signs pass in all
+$379\cdot2^{25}$ cases. Apply Section~\ref{sec:palette}.
+The single-prime and mask checks are reproduced by
+\texttt{python3 r23\_tensor95.py} with GNU C++17.
+\end{proof}
+
+\begin{corollary}\label{cor:halfconductor}
+The gap in Theorem~\ref{thm:tensor95} is at most $510$ for
+characters of even conductor $D$. If $8\mid D$ and some prime
+$q\mid D$ exceeds $1220$, the bound improves to $482$.
+\end{corollary}
+\begin{proof}
+Pass to the primitive character. Translation by $D/2$ fixes all
+odd local components and negates the component at $2$, since the
+latter is primitive modulo $4$ or $8$. Thus a tuple of either sign
+supplies one of the prescribed sign by translation, preserving
+diameter and admissibility. This replaces reflection in the
+odd-character proof of Theorem~\ref{thm:quadratic}.
+
+When $8\mid D$, remove the least element of the $89$-shift pool
+of Theorem~\ref{thm:quadraticwindows} and recenter at the new least
+element. This leaves $88$ shifts of span $482$, split into $47$ and
+$41$ shifts congruent to $0$ and $2$ modulo $4$, respectively.
+Freeze the other odd factors at units and vary the translation
+at $q$. Write $X_0,X_2$ for the signed sums on the two classes
+with the translation at $8$ initially fixed at $1$. Changing it to
+$3$ reverses exactly one class, since the local character is
+primitive modulo $8$. Adding $4$ reverses both. Thus the largest
+signed sum over the four choices is $|X_0|+|X_2|$.
+
+Failure implies $|X_0|+|X_2|\le10+Z$. When $Z=0$, both sums are
+odd, so $X_0^2+X_2^2\le9^2+1=82$. When $Z=1$ the bound is $121$.
+Taking second moments at $q$ now gives
+\[
+ 88-\frac{47^2+41^2}{q}\le82+\frac{39\cdot88}{q},
+ \qquad 6q\le7322,
+\]
+which is impossible. The split is checked in
+\texttt{r23\_tensor95.py} using the option \texttt{arithmetic}.
+\end{proof}

@@ -1,0 +1,5 @@
+{
+  "tier": "computation",
+  "framework": "full discretised Ford-Maynard (6.2), gamma=1/2, a>=0, E_w a^2<=2",
+  "note": "Second-moment price lower bound at n=31; replay with r23_i3_l2eval.py, red control at the next 1e-4 fails."
+}

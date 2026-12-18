@@ -1,0 +1,48 @@
+\section{Three varying coefficients}\label{sec:wide}
+
+The six-cell construction varied the constant coefficient near the
+cutoff. We now refine the original partition to $1425$ cells and
+vary the coefficients of $1,Z_2,Z_3$. For discovery, we projected
+the residual of the quotient onto these three functions on each
+new cell by solving a local Gram system. Only the resulting trial
+enters the verification. The file \texttt{r23\_wide\_m3.json}
+specifies all heights as exact binary64 numbers. It adapts the
+profile of \cite{Kapila} under the licence cited in Section~1.
+
+\begin{proposition}\label{prop:wide}
+Assume the first-moment and pair inequalities of \cite[Sections 3
+and 8]{Kapila} for this restricted trial on $Y$, the forbidden-vector
+probability bound of Section~\ref{sec:cell}, and the unrestricted
+norm and quotient enclosures below. Then $H_3\le1356972$.
+\end{proposition}
+\begin{proof}
+The law of each coordinate, the support test and the monomials
+are unchanged. The sum over monomials of the maximum absolute height
+times $T^{-j}$, with $j$ the number of factors $Z_\ell$ in the
+monomial, is below $14$. Thus $|P|\le14\sigma^2<15$ as before.
+The two-worker adaptation of the integration code of
+\cite{PruzzeWindow} gives unrestricted endpoints
+\[
+ D_0>0.0000161513582114,\qquad Q_0>11.428969335317.
+\]
+Section~\ref{sec:direct} at $N=2^{18}$ gives
+$R_0<3.42781855505\cdot10^{-13}$. The removed squared mass
+is below $10^{-51}$. The drop in scaled numerator is at most
+$2kT\sqrt{D_0\,10^{-51}}$. Divide by $D_0$ and use its lower
+bound to see that the quotient loss is below $10^{-15}$.
+Using Lemma~\ref{lem:trace-cut}, we may therefore take
+\[
+ q=11.4289693353,\qquad P_*=2.12230979\cdot10^{-8}.
+\]
+Indeed the increase in the unnormalized pair bound is below
+$3\cdot10^{-31}$. We have $4813<(\rho q-3)/P_*<4814$.
+The counting procedure of Corollary~\ref{cor:means-y} gives
+$4795$ pairs at $1356972$ and $4820$ at $1356970$.
+The respective surpluses exceed $3.9995\cdot10^{-7}$ and fall
+below $-1.3062\cdot10^{-7}$. Apply the deletion criterion.
+\end{proof}
+
+Run \texttt{r23\_wide\_replay.py} without arguments for the dyadic
+endpoints in \texttt{r23\_wide.json} and the tuple calculation.
+Passing the pinned \texttt{qcert} directory of \cite{PruzzeWindow}
+as its argument also recomputes both integrals and the norm.

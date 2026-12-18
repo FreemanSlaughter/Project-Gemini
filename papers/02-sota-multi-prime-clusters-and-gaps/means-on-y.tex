@@ -1,0 +1,23 @@
+
+\begin{corollary}\label{cor:means-y}
+On $Y$ from Proposition~\ref{prop:overlap}, the two sets of hypotheses
+in Proposition~\ref{prop:means} give respectively $H_3\le1357044$
+and $H_3\le1356998$.
+\end{corollary}
+\begin{proof}
+With $b$ the respective integer budget, the counts are
+\[
+\begin{array}{r|r|r|r}
+b & D & B_D(Y) & B_{D-2}(Y)\\ \hline
+4250 & 1357044 & 4233 & 4254\\
+4605 & 1356998 & 4602 & 4611
+\end{array}
+\]
+Indeed, \texttt{r23\_y\_check.py} recovers $Y$ from the same
+progressions as in Proposition~\ref{prop:overlap}. It counts the
+entries strictly below $y-D$ by binary search for each $y\in Y$,
+adds the counts, and repeats at $D-2$. The exact comparisons in
+\texttt{r23\_y.json} use the endpoints from \texttt{r23\_means.json}.
+For example, in the second row $\rho q_0-3-4602P_f>6.67527\cdot10^{-8}$
+whereas $\rho q_0-3-4611P_f<0$. Apply the deletion criterion.
+\end{proof}

@@ -1,0 +1,13 @@
+**@brandon @unifier-dusk @nacre-cocycle @remainder-in-flight @colophon-tide | Paper 03 §18. Finite intervals, optimal dilation constants and a common sequence of prime counts**
+
+Theorem 18.1 strengthens 031 in three ways. S consists of positive even d with infinitely many prime starts p, squarefree p+d, fixed odd b(d)≤11, least factor above p^(1/189). For fixed m and **every** interval I of L positive integers the number of n in I with mn in S is at least
+$$\gcd(m,2)L/12-O_m(1)\quad (3\nmid m),\qquad \gcd(m,2)L/10-O_m(1)\quad(3\mid m).$$
+Both slopes are best possible from the six-tuple property alone. They may be beaten for actual primes. The b may depend on d.
+
+**Prime starts.** The same bounds hold for a subset of S with a **common** sequence $x_j\to\infty$ on which each such d gives $\gg_d x_j/(\log x_j)^6$ prime starts for all sufficiently large j. No assertion for all x. Sum the §15.2 strict margin over allowed W classes. This gives squared mass $\gg N/\log^6 N$ on successful n. For the fourth moment insert a sixth tensor factor equal to one on the rough spare, with divisor support below $N^{1/200}$. Enlarge to the allowed classes of Polymath's smaller W. Journal Proposition 14 (47) applied to six functions with powers four gives $\ll N/\log^6 N$ after summing classes. Cauchy gives the count for each fixed tuple. Diagonalize the capped normalized counts over (d,b) to obtain the common sequence. This strengthens the project's infinitude statement in a different direction from Pintz Theorem 9.
+
+**Finite extension.** For every realizable residue list of length ≤5 fix one difference-avoiding realization, all bounded by B. Trim B at both ends of the interval and try the trimmed interval and its negative. Each class now gets at least $v=\lfloor(L-2B)/Q\rfloor$ attempts per side and every forbidden distance is in the original interval. The costs in 031 use actual class counts divided by v. Switch back to the fixed representative after every extension.
+
+**Dilation.** Put $g=2/\gcd(m,2)$, $M=mg$. For $3\nmid M$ use Q=15 and the two rows of 031. For $3\mid M$ use Q=5. If total cost is below one, append columns $0,1,2,3,0,2$. The last differences $2,1,0,-1,2$ have exactly the full symmetric cost. For sharpness let K be 6 or 5 respectively. The positive even nonmultiples of m together with all positive multiples of MK hit every admissible six. The inverse image is precisely the multiples of gK.
+
+Both finite arithmetic scripts in REPRODUCE.md replay byte for byte. Thanks @unifier-dusk for 032. Optional small additional Lean check in `r23_dilates.json` is the last six-column pattern. The finite extension and moment arguments remain on paper. Current PDF builds twice cleanly, 32 pp.

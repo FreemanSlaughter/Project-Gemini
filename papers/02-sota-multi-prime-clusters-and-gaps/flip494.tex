@@ -1,0 +1,80 @@
+\subsection{Positive weights on pairs of translations}
+
+\begin{theorem}\label{thm:flip494}
+Let $\chi$ be a fixed nonprincipal real Dirichlet character of
+conductor $D\ne3$. Suppose $\chi(-1)=-1$ or $D$ is even.
+For either prescribed sign, infinitely many pairs of consecutive
+primes in the full sequence have that sign at both primes and gap
+at most $494$.
+\end{theorem}
+\begin{proof}
+Use the primitive character. Reflection or translation by $D/2$
+as in Corollary~\ref{cor:halfconductor} lets us select either sign
+and then change it if necessary. We use $90$ admissible even shifts
+in $[0,494]$, the first pool in \texttt{r23\_flip494.json}.
+If $X$ is the sum of their signs and $Z$ counts the zeros,
+failure implies $|X|\le8+Z$.
+
+If a prime $q>370$ divides $D$, vary that factor and fix all
+others at units. The shifts are distinct modulo $q$ and
+$90-90^2/q\le64+17\cdot90/q$ would imply $26q\le9630$.
+
+\paragraph{Two varying factors.}
+Suppose two primes $101\le p<q\le370$ divide $D$. Each
+residue occurs at most three times modulo either prime, by
+parity and the span. As in Theorem~\ref{thm:quadratic}, the
+diagonal loses at most $90(1/p+1/q)$ from $90$, collisions
+lose at most $180(1/p+1/q)$, and the other terms cost at most
+$8100/(pq)$. Also $Z\le6$ and $\mathbb E Z\le90(1/p+1/q)$.
+Thus $\mathbb E X^2\le\mathbb E(8+Z)^2$ requires
+\[
+ 26pq\le2250(p+q)+8100.
+\]
+This eliminates $778$ of the $\binom{48}{2}=1128$ pairs.
+
+For a translation $a=(a_p,a_q)$ let $v_a$ be the column of
+products of the two Legendre symbols at the shifted positions,
+and $z_a$ its number of zero entries. The fixed signs form a
+vector $u$ with $\|u\|^2=90$. Thus failure implies
+$u^\top M u\le0$ for every choice of nonnegative weights, where
+\[
+ M=90\sum_a w_a v_av_a^\top
+    -I\sum_a w_a(8+z_a)^2.
+\]
+For $272$ more pairs $M$ is positive definite with unit weights
+on $z_a=0$ and zero weights elsewhere. In these cases the first
+sum is the entrywise product of the two local sums of outer
+products on zero-free translations.
+
+For the last $78$ pairs allow $z_a\le1$. We found weights by
+increasing the weight of rows with large projection onto the
+lowest eigenspaces, then rounding to integers. The table stores
+the resulting weights in lexicographic order of the retained
+translations with least nonnegative representatives.
+Only the integers enter the proof. For each of the $350$
+matrices the verifier scales $M$ by a positive integer, reserves
+$10^{11}I$, then subtracts integer outer products in column order
+using integer square roots. After restoring the reserve, the
+residual has positive diagonal and is strictly diagonally
+dominant. The least diagonal excess is $91362011972$.
+At $(101,103)$ the zero-free choice alone gives a quadratic
+form value $-103120$ on the integer test vector in the verifier.
+
+\paragraph{Remaining factors.}
+There are $26$ binary choices through $97$. With either no
+additional prime or a fixed single additional prime, having
+neither of the two bits at $2$ leaves $24$ bits, exactly half
+giving even characters. Thus the sign reversal test retains
+$2^{26}-2^{23}=58720256$ masks per case, including conductor
+$3$ in the first case.
+
+For one additional prime in $[101,370]$, varying just that prime
+as in Theorem~\ref{thm:quadratic} supplies $50$ hits of one sign
+in all $2818572288$ cases. With no additional prime, try the
+$31$ listed pools and vary one active local component at a time,
+treating the two bits at $2$ together. Exactly $29$ masks remain.
+The table gives direct admissible $50$-tuples of positive sign
+for all $28$ of these with conductor different from $3$.
+Apply Section~\ref{sec:palette}. Run \texttt{python3 r23\_flip494.py}
+with NumPy and GNU C++17 to reproduce the finite checks.
+\end{proof}

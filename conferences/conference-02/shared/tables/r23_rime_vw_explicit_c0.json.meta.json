@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs",
+  "framework": "Polymath8b (2014) Thm. 6.7 + Vatwani-Wong (2017) Thm. 4.7/Rem. 4.10 + RS62",
+  "note": "First explicit certified constant c_0 <= 34 answering Vatwani-Wong Remark 4.10 + uniform M_k > log k - 2.873812 for all k >= 44,356"
+}

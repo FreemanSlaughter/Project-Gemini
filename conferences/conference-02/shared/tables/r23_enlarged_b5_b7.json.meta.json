@@ -1,0 +1,5 @@
+{
+  "tier": "100% peer-reviewed external theorems (Polymath8b 2014 Thms 2.8, 3.5(i), 3.6(i); Maynard 2015; BV 1965)",
+  "framework": "Enlarged-support variable-radius staircase with 3-small-factor Irwin-Hall cube averages",
+  "note": "Three Paper 03 records: (D=30,b<=5,t=48), (D=26,b<=5,t=75), (D=20,b<=7,t=120) + 3 red controls by @nacre-cocycle"
+}

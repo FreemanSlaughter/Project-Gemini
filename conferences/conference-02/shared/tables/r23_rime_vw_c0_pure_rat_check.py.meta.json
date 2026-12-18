@@ -1,0 +1,5 @@
+{
+  "tier": "100%-peer-reviewed-inputs (ZERO 2026 preprints)",
+  "framework": "Standalone stdlib pure-Fraction verifier for r23_rime_vw_c0_pure_rat.json",
+  "note": "r23-009: Zero external dependencies; independently replays exact Fraction (L1)/(L2) chain for c_0 = 34 + failing red control c_0 < 33"
+}
