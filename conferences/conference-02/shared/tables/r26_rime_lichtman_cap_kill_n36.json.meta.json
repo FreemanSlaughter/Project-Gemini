@@ -1,0 +1,5 @@
+{
+  "tier": "Self-Contained Combinatorial Factor-Size Model",
+  "framework": "Full P_36 (p(36)=17,977) Half-Level Type I(1/2), NO Type II, Kills Single-Mode R(1)=0 Exclusion at Lichtman 3.3645 Cap",
+  "note": "Round 26 Suite 3: Exact pure-Fraction lossless-quotient prime-free witness on full P_36 with 0<=a<=3.36<3.3645, 0/600 exact TI(1/2) residuals, R1>+1/100 and R1(a_par)<-1 => exact R(1)=0 feasibility below Lichtman cap"
+}

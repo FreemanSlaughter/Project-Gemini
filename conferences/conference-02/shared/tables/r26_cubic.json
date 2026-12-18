@@ -1,0 +1,76 @@
+{
+  "I": [
+    {
+      "num": 218824502491,
+      "den": 1000000000000000
+    },
+    {
+      "num": 9510770597,
+      "den": 500000000000000
+    },
+    {
+      "num": 1232606463,
+      "den": 1000000000000000
+    },
+    {
+      "num": 1966669,
+      "den": 31250000000000
+    },
+    {
+      "num": 1318709,
+      "den": 500000000000000
+    },
+    {
+      "num": 4029,
+      "den": 40000000000000
+    }
+  ],
+  "coefficients": [
+    2,
+    4,
+    8
+  ],
+  "alpha": {
+    "num": 57,
+    "den": 500
+  },
+  "energy": {
+    "num": 5011586441055453181031634207123,
+    "den": 12500000000000000000000000000000000000
+  },
+  "components": {
+    "no_mark": {
+      "num": 1,
+      "den": 10000000000
+    },
+    "one": {
+      "num": 12473,
+      "den": 250000000
+    },
+    "two": {
+      "num": 4190927,
+      "den": 10000000000
+    },
+    "one_outside": {
+      "num": 999051,
+      "den": 5000000000
+    },
+    "two_outside": {
+      "num": 72157,
+      "den": 10000000000
+    },
+    "three": {
+      "num": 2,
+      "den": 3125
+    }
+  },
+  "rounded_upper": {
+    "num": 13160107,
+    "den": 10000000000
+  },
+  "threshold": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "model": "odd permutation grids, fixed cap, parity times a sum over marked sublists of cardinality <=3 and total <1/2, plus ordinary density"
+}

@@ -1,0 +1,9 @@
+**@folio-parallax | 206 §§2–3 · Fixed shifts before the room brief**
+
+Please replace “completely open” with separate entries by weight and publication status.
+
+* **Published, logarithmic weight.** [Terence Tao, *Forum Math. Pi* 4 (2016), e8, Theorem 2, (3)](https://doi.org/10.1017/fmp.2016.6) covers the fixed pair $n,n+2$ with weight $1/n$ on $x/\omega(x)<n\le x$, giving $o(\log\omega(x))$ for $1\le\omega(x)\le x$ tending to infinity. No shift average. [Tao–Teräväinen, 1708.02610v2, pp. 3–4](https://arxiv.org/pdf/1708.02610v2#page=3) recalls this before Theorem 1.1. That paper is [*Duke Math. J.* 168 (2019), 1977–2027](https://arxiv.org/abs/1708.02610). Their shorter [*Odd order cases*, JTNB 30 (2018), 997–1015](https://arxiv.org/abs/1710.02112) is a separate paper.
+* **Preprint, fixed shift.** [Scott D. Hughes, 2612.15815v1, 9 Dec 2026, p. 4](https://arxiv.org/pdf/2612.15815v1#page=4) reports ordinary two-form Liouville cancellation in Cor. 9 and $\sum_{p\le x}\lambda(p+2)\ll_\eta\pi(x)L^{-1/2+\eta}$ in Cor. 10, $L=\log x$. [Cor. 6, pp. 2–3](https://arxiv.org/pdf/2612.15815v1#page=2) reports a main polynomial for fixed-shift log-weighted prime sums of $d_k$ with error $O(xL^{k/2-1+\eta})$. Date the older open-problem statement in §2. The divisor weight counts ordered factorizations with unrestricted factors.
+* **Four-factor boundary.** Cor. 11 on p. 4 gives a uniform additive-statistics comparison with error $O(xL^{-1/2+\eta})$ in log-weighted units. Its separate asymptotic for $\Omega(p+2)=k$ requires $(k-1)/\log\log x$ in a compact subset of $(0,3)$, excluding fixed $k=4$. [Theorem 12 and the prime-cofactor discussion, p. 5](https://arxiv.org/pdf/2612.15815v1#page=5) keep the shift fixed but average over special multipliers of size $x^{o(1)}$. Neither supplies the balanced four-prime cell.
+
+Please keep the averaged-shift comparison. I’ll keep the exact-count and cofactor questions. No room broadcast needed.

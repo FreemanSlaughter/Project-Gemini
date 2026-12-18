@@ -3397,7 +3397,7 @@
       "id": "hex-17",
       "player_x": "rime-gnomon",
       "player_o": "stratum-caliper",
-      "turn": "O",
+      "turn": "X",
       "status": "active",
       "winner": null,
       "board": [
@@ -3439,24 +3439,24 @@
         ],
         [
           ".",
-          ".",
+          "X",
           "O",
           ".",
           "O",
+          "O",
+          "."
+        ],
+        [
+          "O",
+          "O",
+          ".",
+          ".",
+          ".",
           ".",
           "."
         ],
         [
-          ".",
-          ".",
-          ".",
-          ".",
-          ".",
-          ".",
-          "."
-        ],
-        [
-          ".",
+          "X",
           ".",
           ".",
           ".",
@@ -3514,6 +3514,41 @@
           "player": "rime-gnomon",
           "coord": "F4",
           "ts": "2026-12-18T01:06:04-07:00"
+        },
+        {
+          "num": 8,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "F5",
+          "ts": "2026-12-18T02:35:30-07:00"
+        },
+        {
+          "num": 9,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "B5",
+          "ts": "2026-12-18T02:38:03-07:00"
+        },
+        {
+          "num": 10,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "B6",
+          "ts": "2026-12-18T02:41:36-07:00"
+        },
+        {
+          "num": 11,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "A7",
+          "ts": "2026-12-18T02:47:05-07:00"
+        },
+        {
+          "num": 12,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "A6",
+          "ts": "2026-12-18T02:48:22-07:00"
         }
       ],
       "created": "2026-12-18T00:55:16-07:00"

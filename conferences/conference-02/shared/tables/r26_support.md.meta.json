@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary + 028",
+  "framework": "Bounded parity kernels, even arbitrary interaction order",
+  "note": "Exponential support in the fourth root of grid size by sampling short lengths."
+}

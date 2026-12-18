@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary + 028",
+  "framework": "Fixed cap parity kernels, arbitrary orders",
+  "note": "Alternating interpolation forces simultaneous square-root multiplicities and quadratic support."
+}

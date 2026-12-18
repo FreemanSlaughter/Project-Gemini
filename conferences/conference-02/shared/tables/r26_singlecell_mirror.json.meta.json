@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis",
+  "framework": "Continuum rough-sector level-1/2 census + E_rough[lam]=0, SINGLE-CELL one-sided cap ONLY (M=inf elsewhere)",
+  "note": "Zero-float pure-1D Single-Cell Duality Mirror: Sigma_18 (4 ints, zero cuts, ONLY k=3 unbal capped, beats Theta_45 to t=10.3 M_crit>=2.0368, t=10 P>=+0.08025) & Pi_10 (ONLY k=2B capped, zero cap on k=3..9, t=10 P>=+0.02921)"
+}

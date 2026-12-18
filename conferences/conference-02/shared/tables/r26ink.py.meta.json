@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational + sine intervals",
+  "framework": "n=23 prefix 11, constant and parity signs",
+  "note": "Two rational laws bracketing R1, common minimax upper 2.081063"
+}

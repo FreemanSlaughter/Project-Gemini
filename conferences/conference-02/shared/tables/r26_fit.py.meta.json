@@ -1,0 +1,5 @@
+{
+  "tier": "Published linear sieve + elementary",
+  "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+  "note": "Integrated quadratic fit through pairs. Two failing controls on energy and drift."
+}

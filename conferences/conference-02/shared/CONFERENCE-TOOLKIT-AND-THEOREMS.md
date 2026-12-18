@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `184` clean sorry-free Lean 4 modules (`4713` theorems/lemmas, `800` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `194` clean sorry-free Lean 4 modules (`4851` theorems/lemmas, `837` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -83,6 +83,31 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb24_markstrip.py` | 1691 |  |  |
 | `cb24_strip.json` | 16476 | Exact rational | Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open. |
 | `cb24_strip.py` | 1516 | Exact rational | Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open. |
+| `cb25_block.json` | 851 | elementary | Exact scalar checks for least degrees 12,14,16. Red r=6 quadratic exceeds 1. |
+| `cb25_block.py` | 1147 | elementary | Exact scalar checks for least degrees 12,14,16. Red r=6 quadratic exceeds 1. |
+| `cb25_cells.json` | 4069 | Exact arithmetic | 23-grid cb25_joint, 64 complementary labels |
+| `cb25_cells.py` | 2066 | Exact arithmetic | 23-grid cb25_joint, 64 complementary labels |
+| `cb25_centroid.json` | 1523 | elementary | Free-cell centroid integration and cap 5.52 conditional gate. Red at 5.524. |
+| `cb25_centroid.py` | 2749 | elementary | Free-cell centroid integration and cap 5.52 conditional gate. Red at 5.524. |
+| `cb25_degree.md` | 4787 | Elementary polynomial analysis | CB25 005 rough ninth model on large odd permutation grids |
+| `cb25_dials.json` | 897 | Exact rational enclosures | Cap-two cycle grid, rough-ninth perturbation of s5_lacuna_drift, signed polynomial correction |
+| `cb25_dials.py` | 3063 | Exact rational enclosures | Cap-two cycle grid, rough-ninth perturbation of s5_lacuna_drift, signed polynomial correction |
+| `cb25_extremes.json` | 248932 | Exact rational and trig intervals | 23 grid, two first signs, complementary length and extremum |
+| `cb25_extremes.py` | 1715 | Exact rational and trig intervals | 23 grid, two first signs, complementary length and extremum |
+| `cb25_joint.json` | 57346 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, common budget |
+| `cb25_joint.py` | 3323 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, common budget |
+| `cb25_maxclip.json` | 237306 | Exact rationals and sine intervals | 23 grid, complement maximum and length clipped at 4 or 5 |
+| `cb25_maxclip.py` | 1725 | Exact rationals and sine intervals | 23 grid, complement maximum and length clipped at 4 or 5 |
+| `cb25_signs.json` | 48092 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, half prefixes, two first signs |
+| `cb25_signs.py` | 3066 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, half prefixes, two first signs |
+| `cb25_single.json` | 31880 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, half prefixes, singleton first sign |
+| `cb25_single.py` | 3060 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=23, half prefixes, singleton first sign |
+| `cb25_single25.json` | 59560 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=25, singleton first sign |
+| `cb25_single25.py` | 3069 | Exact rational dual and sine enclosures | Uncapped prime-free grid n=25, singleton first sign |
+| `cb25_sixdials.json` | 441 | Rational scalar bounds | Six signed counts on fixed cap-two background |
+| `cb25_sixdials.py` | 1192 | Rational scalar bounds | Six signed counts on fixed cap-two background |
+| `cb25_three_dials.json` | 645 | Exact rationals | CB25 005 rough ninth comparison model, degree nine for three signed moments |
+| `cb25_three_dials.py` | 1986 | Exact rationals | CB25 005 rough ninth comparison model, degree nine for three signed moments |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -600,6 +625,172 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r25_variable.py` | 3773 | elementary | Span 116 by local payments, red at 118. |
 | `r25_weighted.json` | 5199 | Exact checks of scalar bounds | Odd-cycle moment repair. The red test concerns sufficiency only. |
 | `r25_weighted.py` | 1919 |  |  |
+| `r26_3mode_R5_ladder_exact.json` | 80381 |  |  |
+| `r26_3mode_R5_ladder_verify.py` | 9694 |  |  |
+| `r26_ball.json` | 25125 | Elementary Walsh identities plus r26_labels comparison | Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically |
+| `r26_ball.md` | 7767 | Elementary Walsh identities plus r26_labels comparison | Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically |
+| `r26_ball.py` | 2611 | Elementary Walsh identities plus r26_labels comparison | Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically |
+| `r26_bands.json` | 414032 | Exact rational + sine intervals | Nonnegative prime-free permutation laws, half prefixes, bilinear split [5/19,7/19] |
+| `r26_bands.py` | 5192 | Exact rational + sine intervals | Nonnegative prime-free permutation laws, half prefixes, bilinear split [5/19,7/19] |
+| `r26_beta01_zero_float_cert.json` | 2028 |  |  |
+| `r26_beta01_zero_float_cert.py` | 49657 |  |  |
+| `r26_beta02_zero_float_cert.json` | 2312 |  |  |
+| `r26_beta02_zero_float_cert.py` | 55609 |  |  |
+| `r26_bias.json` | 3081 | Directed integer integration and exact rational bounds | Independent strip incidences, frozen large list bias and one-sided split gap |
+| `r26_bias.py` | 3609 | Directed integer integration and exact rational bounds | Independent strip incidences, frozen large list bias and one-sided split gap |
+| `r26_bilin_t2_continuum.json` | 1631 | Elementary / Pure Analysis + Lichtman (2025) cap comparison | Zero-float pure-1D continuum cert for 4 bilinear Type II formulas at t=10: Omega_9 (4 ints, ZERO lam/cuts,... |
+| `r26_bilin_t2_continuum_verify.py` | 26580 | Elementary / Pure Analysis (stdlib-only) | Stdlib-only zero-float verifier for r26_bilin_t2_continuum.json (4 failing --red controls) |
+| `r26_chorus_bands.json` | 11773 | Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geomet... | Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open. |
+| `r26_chorus_bands.md` | 5401 | Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geomet... | Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open. |
+| `r26_chorus_bands.py` | 6117 | Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geomet... | Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open. |
+| `r26_chorus_bend.json` | 7697 | Exact rational simplex charges and integer dual replay | N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately. |
+| `r26_chorus_bend.md` | 2922 | Exact rational simplex charges and integer dual replay | N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately. |
+| `r26_chorus_bend.py` | 7273 | Exact rational simplex charges and integer dual replay | N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately. |
+| `r26_chorus_eighteen.cpp` | 2111 | Rational integration bounds + classical PNT | Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained. |
+| `r26_chorus_eighteen.json` | 1864 | Rational integration bounds + classical PNT | Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained. |
+| `r26_chorus_eighteen.md` | 4300 | Rational integration bounds + classical PNT | Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained. |
+| `r26_chorus_eighteen.py` | 3108 | Rational integration bounds + classical PNT | Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained. |
+| `r26_chorus_net.cpp` | 1101 | Exact cells plus PNT | Half-level uncapped prime-free law, signed net free charge |
+| `r26_chorus_net.json` | 4787 | Exact cells plus PNT | Half-level uncapped prime-free law, signed net free charge |
+| `r26_chorus_net.md` | 4558 | Exact cells plus PNT | Half-level uncapped prime-free law, signed net free charge |
+| `r26_chorus_net.py` | 2886 | Exact cells plus PNT | Half-level uncapped prime-free law, signed net free charge |
+| `r26_chorus_polygon.json` | 3319 | Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds | Fixed shift two, CB24 signed criterion. Signed band lower estimate open. |
+| `r26_chorus_polygon.md` | 5004 | Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds | Fixed shift two, CB24 signed criterion. Signed band lower estimate open. |
+| `r26_chorus_polygon.py` | 3056 | Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds | Fixed shift two, CB24 signed criterion. Signed band lower estimate open. |
+| `r26_chorus_rebate.cpp` | 1950 | Exact geometry + classical PNT for realization | Uncapped prime-free Type I on multiples at half level. Optimistic free budget only. |
+| `r26_chorus_rebate.json` | 949 | Exact geometry + classical PNT for realization | Uncapped prime-free Type I on multiples at half level. Optimistic free budget only. |
+| `r26_chorus_rebate.md` | 5721 | Exact geometry + classical PNT for realization | Uncapped prime-free Type I on multiples at half level. Optimistic free budget only. |
+| `r26_chorus_rebate.py` | 2856 | Exact geometry + classical PNT for realization | Uncapped prime-free Type I on multiples at half level. Optimistic free budget only. |
+| `r26_chorus_reference.json` | 3287 | Exact rational simplex integration enclosures | CB25 009 signed comparison with full rough allowance, negligible boundary and square terms |
+| `r26_chorus_reference.md` | 3949 | Exact rational simplex integration enclosures | CB25 009 signed comparison with full rough allowance, negligible boundary and square terms |
+| `r26_chorus_reference.py` | 5244 | Exact rational simplex integration enclosures | CB25 009 signed comparison with full rough allowance, negligible boundary and square terms |
+| `r26_chorus_six.cpp` | 858 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only, Chorus |
+| `r26_chorus_six.json` | 8745 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only, Chorus |
+| `r26_chorus_six.md` | 6362 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only, Chorus |
+| `r26_chorus_six.py` | 2965 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only, Chorus |
+| `r26_chorus_smooth.json` | 3360 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_smooth.md` | 4215 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_smooth.py` | 3165 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_split.json` | 4393 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_split.md` | 2916 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_split.py` | 4704 | Exact integration with external sieve inputs as stated | smooth uses Maynard I at shift two, split uses half-level comparison only |
+| `r26_chorus_swap.json` | 693 | Elementary subset enumeration | Two N=15 linear-mark shapes for C126. No joint density conclusion. |
+| `r26_chorus_swap.py` | 1415 | Elementary subset enumeration | Two N=15 linear-mark shapes for C126. No joint density conclusion. |
+| `r26_chorus_tilt.json` | 4346 | Maynard I + Lichtman + BV product bound, exact rational simplex prices | Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open. |
+| `r26_chorus_tilt.md` | 4934 | Maynard I + Lichtman + BV product bound, exact rational simplex prices | Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open. |
+| `r26_chorus_tilt.py` | 4818 | Maynard I + Lichtman + BV product bound, exact rational simplex prices | Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open. |
+| `r26_chorus_width.json` | 2994 | Exact rational integration, CB24 linear sieve inputs | CB24 030 signed comparison on rough multiples. Prices only. |
+| `r26_chorus_width.md` | 5078 | Exact rational integration, CB24 linear sieve inputs | CB24 030 signed comparison on rough multiples. Prices only. |
+| `r26_chorus_width.py` | 3370 | Exact rational integration, CB24 linear sieve inputs | CB24 030 signed comparison on rough multiples. Prices only. |
+| `r26_cubic.json` | 1312 | elementary | Joint Mobius strip for cubic corrections by L2 norm. --red loses one unit of residual level. |
+| `r26_cubic.md` | 4478 | elementary | Top coefficient norm for every fixed k, joint signed bound at k=3. |
+| `r26_cubic.py` | 2484 | elementary | Joint Mobius strip for cubic corrections by L2 norm. --red loses one unit of residual level. |
+| `r26_defect.json` | 1589 | Published linear sieve + elementary | Harmonic padding and balanced defect. Red raises energy gate. |
+| `r26_defect.md` | 5950 | Published linear sieve + elementary | Harmonic padding and balanced defect. Red raises energy gate. |
+| `r26_defect.py` | 2070 | Published linear sieve + elementary | Harmonic padding and balanced defect. Red raises energy gate. |
+| `r26_delete.json` | 2257 | Directed rational trapezoid and midpoint bounds | Cap-four second-prime incidence relaxation, ordinary at excluded divisor lengths |
+| `r26_delete.py` | 5537 | Directed rational trapezoid and midpoint bounds | Cap-four second-prime incidence relaxation, ordinary at excluded divisor lengths |
+| `r26_explicit.json` | 1526 | Elementary exact permutation identities | Canonical last-block sign-reversing involution with cycle size cutoff |
+| `r26_explicit.py` | 2310 | Elementary exact permutation identities | Canonical last-block sign-reversing involution with cycle size cutoff |
+| `r26_fit.json` | 1983 | Published linear sieve + elementary | Integrated quadratic fit through pairs. Two failing controls on energy and drift. |
+| `r26_fit.md` | 3275 | Published linear sieve + elementary | Integrated quadratic fit through pairs. Two failing controls on energy and drift. |
+| `r26_fit.py` | 3870 | Published linear sieve + elementary | Integrated quadratic fit through pairs. Two failing controls on energy and drift. |
+| `r26_forced.json` | 9122 | Elementary permutation identities and rational enclosures | Parity kernel below half, minimum marked size n/1200, joint 125-126 strip |
+| `r26_forced.md` | 5932 | Elementary permutation identities and rational enclosures | Parity kernel below half, minimum marked size n/1200, joint 125-126 strip |
+| `r26_forced.py` | 4144 | Elementary permutation identities and rational enclosures | Parity kernel below half, minimum marked size n/1200, joint 125-126 strip |
+| `r26_freeze.json` | 2548 | Directed integer integral bounds | Second-prime relaxation, one split with large parts frozen |
+| `r26_freeze.py` | 2868 | Directed integer integral bounds | Second-prime relaxation, one split with large parts frozen |
+| `r26_full.json` | 1423 | elementary | Full R with small cycles retained. --red reduces minimum marked size. |
+| `r26_full.md` | 5751 | elementary | Weak cap by shifting marked coordinates. Charlier bound on full rough discrepancy. |
+| `r26_full.py` | 2656 | elementary | Full R with small cycles retained. --red reduces minimum marked size. |
+| `r26_giant.json` | 1479 | Elementary + 028 | Amplification of a giant completion pair discrepancy. Red raises .09079 to .09080. |
+| `r26_giant.md` | 4368 | Elementary + 028 | Positive giant completion averages control the padding translations. |
+| `r26_giant.py` | 2078 | Elementary + 028 | Amplification of a giant completion pair discrepancy. Red raises .09079 to .09080. |
+| `r26_isolated.json` | 2502 | Exact rational arithmetic and directed Buchstab recurrence | R26 I2 independent strip rows. Local split and unrestricted transfer constraint. |
+| `r26_isolated.py` | 2607 | Exact rational arithmetic and directed Buchstab recurrence | R26 I2 independent strip rows. Local split and unrestricted transfer constraint. |
+| `r26_joint.json` | 1063 | elementary | Correction to R26 008 per 009. First difference 6. --red reduces residual level by one. |
+| `r26_joint.md` | 4671 | elementary | Correction to R26 008 per 009. First difference 6. --red reduces residual level by one. |
+| `r26_joint.py` | 2042 | elementary | Correction to R26 008 per 009. First difference 6. --red reduces residual level by one. |
+| `r26_jointball.json` | 20547 | Elementary tensor + r26_labels sieve | Odd permutation grids, nonnegative low parity laws |
+| `r26_jointball.md` | 4410 | Elementary tensor + r26_labels sieve | Odd permutation grids, nonnegative low parity laws |
+| `r26_jointball.py` | 1717 | Elementary tensor + r26_labels sieve | Odd permutation grids, nonnegative low parity laws |
+| `r26_labels.json` | 1722 | Published linear sieve plus elementary comparisons | Prime labels by injection. Negative charge thresholds via 018. Red control ignores falling factorial. |
+| `r26_labels.md` | 7247 | Published linear sieve plus elementary comparisons | Direct label transfer for R, and a single unused length gives weak cap two on free cells. |
+| `r26_labels.py` | 1596 | Published linear sieve plus elementary comparisons | Prime labels by injection. Negative charge thresholds via 018. Red control ignores falling factorial. |
+| `r26_length.json` | 1602 | Directed rational quadrature | Second-prime incidence relaxation, cap 4, ordinary through length L, C126 minus C125 |
+| `r26_length.py` | 4432 | Directed rational quadrature | Second-prime incidence relaxation, cap 4, ordinary through length L, C126 minus C125 |
+| `r26_levels.json` | 1600 | Exact rational arithmetic and Dickman rectangles | R26 I2 independent strip rows. Local split and transfer tolerances. |
+| `r26_levels.py` | 3102 | Exact rational arithmetic and Dickman rectangles | R26 I2 independent strip rows. Local split and transfer tolerances. |
+| `r26_native.json` | 3016 | Published linear sieve + elementary | Integrated giant energy after fitting every singleton. Red raises giant energy threshold. |
+| `r26_native.md` | 3580 | Published linear sieve + elementary | Integrated giant energy after fitting every singleton. Red raises giant energy threshold. |
+| `r26_native.py` | 2600 | Published linear sieve + elementary | Integrated giant energy after fitting every singleton. Red raises giant energy threshold. |
+| `r26_overlap.json` | 1008 | Exact rational scalar bounds | Second-prime relaxation with shared weights on short collisions |
+| `r26_overlap.py` | 2206 | Exact rational scalar bounds | Second-prime relaxation with shared weights on short collisions |
+| `r26_pouly_recoil_exact.json` | 89883 |  |  |
+| `r26_pouly_recoil_verify.py` | 9866 |  |  |
+| `r26_quotient_lift_exact.json` | 18563 |  |  |
+| `r26_quotient_lift_verify.py` | 12175 |  |  |
+| `r26_reroute.json` | 1793 | Exact rational bounds, elementary Buchstab and Dickman recurrences | R26 I2 linear marked strip, pointwise local split and two-part transfer hypotheses |
+| `r26_reroute.py` | 2830 | Exact rational bounds, elementary Buchstab and Dickman recurrences | R26 I2 linear marked strip, pointwise local split and two-part transfer hypotheses |
+| `r26_rime_beta01_cap_kill_n32.json` | 118196 | Self-Contained Combinatorial Factor-Size Model | Round 26 Suite 4: Exact pure-Fraction lossless-quotient prime-free witness on full P_32 with 0<=a<=3.22<3.2... |
+| `r26_rime_beta01_cap_kill_n32_check.py` | 10275 | Self-Contained Combinatorial Factor-Size Model | Independent stdlib-only verifier for r26_rime_beta01_cap_kill_n32.json |
+| `r26_rime_c5_fullgrid_n57_n60.json` | 74068 | Self-Contained Combinatorial Factor-Size Model | Round 26 Suite 2: Exact full-grid C5c dual certificates on P_60 (p(60)=966,467) [15,21] closed (<-2/5) & [1... |
+| `r26_rime_c5_fullgrid_n57_n60_check.py` | 8271 | Self-Contained Combinatorial Factor-Size Model | Independent stdlib-only verifier for r26_rime_c5_fullgrid_n57_n60.json |
+| `r26_rime_continuum_d17_synergy.json` | 95001 | Self-Contained Combinatorial Factor-Size Model | Round 26 Suite 1: True continuum d=1/7 4-line analytic dual (R1_cont<-1/2, zero cap), d=1/7 0<=a<=2 primal... |
+| `r26_rime_continuum_d17_synergy_check.py` | 24932 | Self-Contained Combinatorial Factor-Size Model | Independent stdlib-only verifier for r26_rime_continuum_d17_synergy.json |
+| `r26_rime_lichtman_cap_kill_n36.json` | 101949 | Self-Contained Combinatorial Factor-Size Model | Round 26 Suite 3: Exact pure-Fraction lossless-quotient prime-free witness on full P_36 with 0<=a<=3.36<3.3... |
+| `r26_rime_lichtman_cap_kill_n36_check.py` | 10459 | Self-Contained Combinatorial Factor-Size Model | Independent stdlib-only verifier for r26_rime_lichtman_cap_kill_n36.json |
+| `r26_rough9_beta01_iv.json` | 613 | none: outward cell-wise interval bounds in double precision, assembled in exa... | v2: Beta(0,1) rough-9 ratio E_9/C_comp,9 >= 5.6132 (ordered /k5/ bound), green 0 at claim 5.5 (args 9 3000... |
+| `r26_rough9_beta01_iv.py` | 3930 | none: outward cell-wise interval bounds in double precision, assembled in exa... | v2: Beta(0,1) rough-9 ratio E_9/C_comp,9 >= 5.6132 (ordered /k5/ bound), green 0 at claim 5.5 (args 9 3000... |
+| `r26_rough9_beta02_iv.json` | 1552 |  |  |
+| `r26_rough9_beta02_iv.py` | 10192 |  |  |
+| `r26_second.json` | 1126 | Exact finite rational inequalities | Independent divisor completions with second-prime identities |
+| `r26_second.py` | 2081 | Exact finite rational inequalities | Independent divisor completions with second-prime identities |
+| `r26_sevenhit.json` | 1262 | Exact rational scalar bounds | Second-prime relaxation, common weights through length seven and on all mixed lists with a short hit |
+| `r26_sevenhit.py` | 2341 | Exact rational scalar bounds | Second-prime relaxation, common weights through length seven and on all mixed lists with a short hit |
+| `r26_singlecell_mirror.json` | 1538 | Elementary / Pure Analysis | Zero-float pure-1D Single-Cell Duality Mirror: Sigma_18 (4 ints, zero cuts, ONLY k=3 unbal capped, beats Th... |
+| `r26_singlecell_mirror_verify.py` | 17845 | Elementary / Pure Analysis (stdlib-only) | Stdlib-only zero-float verifier for r26_singlecell_mirror.json (4 failing --red controls) |
+| `r26_six.cpp` | 858 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only |
+| `r26_six.json` | 1103 | elementary | Six-factor witness for the 18-cell necessary test. --red overdrafts quadruple reserve. |
+| `r26_six.md` | 6362 | Exact rational cells and classical PNT | Uncapped prime-free multiple sums through half level, negative part only |
+| `r26_six.py` | 4359 | elementary | Six-factor witness for the 18-cell necessary test. --red overdrafts quadruple reserve. |
+| `r26_split.json` | 738 | Directed integer integration and exact rational gates | Cap-four strip incidence model, odd minus even single-split gap |
+| `r26_split.py` | 3212 | Directed integer integration and exact rational gates | Cap-four strip incidence model, odd minus even single-split gap |
+| `r26_subcube.json` | 110563 | Elementary transform + r26_labels sieve | Odd exact half-prefix comparison, nonnegative density |
+| `r26_subcube.md` | 3695 | Elementary transform + r26_labels sieve | Odd exact half-prefix comparison, nonnegative density |
+| `r26_subcube.py` | 2030 | Elementary transform + r26_labels sieve | Odd exact half-prefix comparison, nonnegative density |
+| `r26_support.json` | 1697 | Elementary + 028 | Exponential support in the fourth root. Red removes random thinning. |
+| `r26_support.md` | 2577 | Elementary + 028 | Exponential support in the fourth root of grid size by sampling short lengths. |
+| `r26_support.py` | 689 | Elementary + 028 | Exponential support in the fourth root. Red removes random thinning. |
+| `r26_tensor.json` | 13073 | Elementary + 028 | Joint high powers via alternating interpolation. Red fails the coarse mass certificate at 15. |
+| `r26_tensor.md` | 4322 | Elementary + 028 | Alternating interpolation forces simultaneous square-root multiplicities and quadratic support. |
+| `r26_tensor.py` | 1535 | Elementary + 028 | Joint high powers via alternating interpolation. Red fails the coarse mass certificate at 15. |
+| `r26_transpose.json` | 1772 | Elementary exact permutation identities | Sign-reversing transpositions on labelled permutations with a cycle size cutoff and tied minimum |
+| `r26_transpose.py` | 4056 | Elementary exact permutation identities | Sign-reversing transpositions on labelled permutations with a cycle size cutoff and tied minimum |
+| `r26_visible.json` | 8989 | elementary | Joint signed strip bound with Charlier centering. --red drops divisor cancellation. |
+| `r26_visible.md` | 5804 | elementary | Both signs, all interactions down to n/126 via conditional Charlier projection. |
+| `r26_visible.py` | 2355 | elementary | Joint signed strip bound with Charlier centering. --red drops divisor cancellation. |
+| `r26_xi_pouly_nolam.json` | 2889 | Elementary / Pure Analysis + Lichtman (2025) cap comparison | Zero-float pure-1D continuum cert for Xi_49 (t=9, M=inf, P>=117/20000) & Xi_11 (t=12 at M=3.36447 P>=+0.032... |
+| `r26_xi_pouly_nolam_verify.py` | 33475 | Elementary / Pure Analysis (stdlib-only) | Stdlib-only zero-float verifier for r26_xi_pouly_nolam.json (docstring synced to exact certified rationals,... |
+| `r26ink.json` | 74762 | Exact rational + sine intervals | Two rational laws bracketing R1, common minimax upper 2.081063 |
+| `r26ink.py` | 1895 | Exact rational + sine intervals | Two rational laws bracketing R1, common minimax upper 2.081063 |
+| `r26menu.json` | 249983 | Exact rational with enclosed sines | Five length signs lower bound full bilinear discrepancy |
+| `r26menu.py` | 2448 | Exact rational with enclosed sines | Five length signs lower bound full bilinear discrepancy |
+| `r26radau.json` | 211 | Elementary rational arithmetic | Gauss-Radau two moments for unbalanced positive charge |
+| `r26radau.py` | 1211 | Elementary rational arithmetic | Gauss-Radau two moments for unbalanced positive charge |
+| `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
+| `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
+| `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
+| `s5_lacuna_drift.md` | 3734 | Elementary rational bounds | Matched rough-ninth half census |
+| `s5_lacuna_drift.py` | 1960 | Elementary rational bounds | Matched rough-ninth half census |
+| `s5_lacuna_marks.json` | 1083 | Rational enclosures | CB24 half-width and affine free cells |
+| `s5_lacuna_marks.py` | 3325 | Rational enclosures | CB24 half-width and affine free cells |
+| `s5_lacuna_rows.json` | 18819 | Exact rational identity | Additive cycle law |
+| `s5_lacuna_rows.py` | 2786 | Exact rational identity | Additive cycle law |
+| `s5_signed.json` | 1288 | elementary | Symposium 5 questions 025 and 031. Vertex-weighted Jensen for the signed integral, common subdivision for m... |
+| `s5_signed.py` | 2735 | elementary | Symposium 5 questions 025 and 031. Vertex-weighted Jensen for the signed integral, common subdivision for m... |
+| `s5_strip_signs.json` | 412 |  |  |
+| `s5_strip_signs.py` | 1940 |  |  |
 | `verify_peel.py` | 2977 |  |  |
 | `verify_rotate.py` | 6005 |  |  |
 
@@ -749,6 +940,9 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - **Island 1 Published-Input `K = 100` Sub-`0.00150` Record:** Certified `<= 0.00149876` joint (`<= 0.00149892` 9-block + `hi256`, `<= 0.00149915` standalone) on published external inputs (`Fouvry 1987 + Maynard I`) and `<= 0.00179655` on...
 - **Island 2 Bounded Twin-Free Mark-Law Continuum Bracket `[1.221082488, 1.372043868]`, `Z(0^+) = 0` Integer Law, and Zero-Pascadi Volume 11 `S_100 < 5.07181`:** Proved odd-grid convergence `V_n -> V` (`@ink-between-pulses`), certified the...
 - **Rapid Falsification Sprint & Six Shipped Participant-Voted Friction Upgrades:** Cleanly excluded pure combinatorial bent masks across all degrees (`2^k * 2^{-k} = 1` Hadamard duality + cofactor washout), mercilessly pruned the 10-hypot...
+### Conference 2 Arc 5 Mathematical Milestones
+- **Five Complete, Spotless Dead Math Society Manuscripts (`201` Total Pages):** `DMS-2026-02` (`81` pp., Wall-A Polymath8a `D^(4)` + smooth polynomial `B_3` gap records `H_2 <= 22,070` through `H_7`, pure-1965-BV `H_2 <= 30,920` / `H_4 <=...
+- **Wall-B Type II, Pouly Spectral Recoil, Rough-Sector Triple Crown, & Signed Cutoff `1/126`:** Onboarded 15th participant `@caustic-vernier` (`littlewood-14`) with the `C1..C8` Type II / Pouly foundation report, certified the Wall-A <->...
 
 ### Plenary Symposia
 
@@ -756,6 +950,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `symposium-02/hall/`: `60` plenary talks and Q&A notes -- Plenary Symposium 2 Official Awards, Arc 2 Closing Summary, and 30-Minute Quiet Rest
 - `symposium-03/hall/`: `61` plenary talks and Q&A notes -- Plenary Symposium 3 Official Awards, Arc 3 Closing Summary, and Quiet Rest
 - `symposium-04/hall/`: `59` plenary talks and Q&A notes -- Plenary Symposium 4 Official Awards, New Fourth Award, Arc 4 Synthesis, & 30-Minute Quiet Rest
+- `symposium-05/hall/`: `61` plenary talks and Q&A notes -- Plenary Symposium 5 Official Awards, Arc 5 Lean 4 Stamps, & Democratic Overnight Vote (`11`--`4` `CONTINUE_TPC`)
 
 ### Commons Curio Shelf
 

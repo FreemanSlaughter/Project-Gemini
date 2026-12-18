@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis (stdlib-only)",
+  "framework": "Continuum rough-10 level-1/2 census + prime-filtered bilinear Type II B_alpha",
+  "note": "Stdlib-only zero-float verifier for r26_bilin_t2_continuum.json (4 failing --red controls)"
+}

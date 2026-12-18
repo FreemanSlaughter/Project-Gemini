@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `184` clean sorry-free modules (`4713` theorems/lemmas, `800` defs, `55225` lines, `0` sorry).
+Generated from `194` clean sorry-free modules (`4851` theorems/lemmas, `837` defs, `57159` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `94` modules, `2100` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `104` modules, `2238` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -5707,3 +5707,188 @@ Generated from `184` clean sorry-free modules (`4713` theorems/lemmas, `800` def
 - L25: `theorem derivative_cost`
 - L28: `theorem finite_block`
 - L35: `theorem red_tail`
+## `ConferenceNotes.Conf2Round26.Forced` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/Forced.lean`)
+- L13: `theorem affine_toggle` -- An affine toggle on two distinct coordinates has zero mixed difference.
+- L17: `theorem one_eligible` -- The single eligible part costs at most 0.0091 times its length.
+- L22: `theorem strip_density` -- Affine density bound in the zero-eligible strip with t measured from the right.
+- L27: `theorem zero_roots` -- Squared bounds and sum of the rounded roots for the zero group.
+- L38: `theorem one_roots` -- Squared bounds and sum of the rounded roots for the one group.
+- L49: `theorem higher_roots` -- Squared bounds and sum of the rounded roots for the higher group.
+- L138: `theorem forced_gate` -- The aggregate is below target. Both coarser controls exceed it.
+## `ConferenceNotes.Conf2Round26.HalationOrderedK5` (9 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round26/HalationOrderedK5.lean`)
+- L16: `def bd` -- Backward difference `Delta_a f (y) = f y - f (y - a)`.
+- L18: `theorem bd_comm`
+- L24: `def Q5` -- The five-part score in canonical order.
+- L26: `theorem Q5_swap12`
+- L30: `theorem Q5_swap23`
+- L34: `theorem Q5_swap34`
+- L38: `theorem Q5_swap45`
+- L43: `theorem Q5_inner12` -- The canonical score equals the form with `a1, a2` inner (three outer moves).
+- L56: `theorem bd_abs_le_of_nonneg`
+- L62: `theorem bd_abs_le_double`
+- L73: `theorem Q5_ordered_bound` -- Ordered five-part bound: with `0 <= g'' <= 3` in discrete form, the canonical score at `(a1, ..., a5)` is at most `12 a1 a2`. On the ordered cell `a1 <= ......
+## `ConferenceNotes.Conf2Round26.HalationTruncPair` (4 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round26/HalationTruncPair.lean`)
+- L10: `noncomputable def gB2`
+- L13: `noncomputable def gT` -- The truncated profile: `gB2` on `s <= 1/2`, zero beyond.
+- L15: `theorem gB2_symm`
+- L17: `theorem gB2_half`
+- L19: `theorem pair`
+- L28: `theorem trunc_k4`
+## `ConferenceNotes.Conf2Round26.Island1` (32 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/Island1.lean`)
+- L14: `theorem six_factor_gates` -- Echo's six-factor gates (R26 room note 001, `r26_six`): the five rational inequalities, and the total negative charge exceeds `.0009007`, hence `.0008516598`...
+- L25: `theorem eighteen_cell_gates` -- Echo's 18-cell gates (R26 room note 003): the ten-cell charge exceeds the tightened CB25 009 value and the old ceiling, and the three reserve products stay b...
+- L36: `theorem net_test_gates` -- Chorus's net-test gates (R26 room note 006). Net charge stays above `.000895`, hence above `.000854163509`. The law, the replay script and the integrals are...
+- L47: `theorem joint_sign_rational_end` -- Echo's joint-sign rational end (R26 room note 008).
+- L53: `theorem second_difference_bound` -- Coefficient step as printed: `|q-u-v+c| <= 12` holds on the stated boxes.
+- L59: `theorem first_difference_bound` -- Missing-hypothesis catch: with `c in [-3,1]` and `u in [-1,3]` the first difference is only bounded by `6`, and `6` is attained. With `c in [-1,3]` the state...
+- L68: `theorem cubic_order_scalars` -- Echo's cubic-order scalar targets (R26 room note 010).
+- L77: `theorem reference_price_gates` -- Chorus's reference-price gates (R26 room note 011): the shortfall and the 5.571 cap.
+- L88: `theorem rebate_gates` -- Chorus's rebate gates (R26 room note 014).
+- L104: `theorem visible_strip_totals` -- Corrected joint-sign total (R26 room note 016) and the visible-part numerator sum.
+- L113: `theorem toggle_gate` -- Toggle gate: `.561461 (2/125) b + .000010 < .01 b` for real `b >= .99`.
+- L119: `theorem h8_rational_gate` -- Rime's Contract B (R26 note 017): the `H_8` rational gate. External: `Q_lo`, `L_ub` enclosures and the Rosser-Schoenfeld prime counts.
+- L133: `theorem c0_chain_rational_gates` -- Rime's Contract A (R26 note 017): the rational and power gates of the `c_0 < 34` chain. The real `exp` and `log` links to these powers are external to this t...
+- L148: `theorem width_gates` -- Chorus's width-integral scalar gates (R26 room note 018).
+- L161: `theorem width_derivative_sign` -- Derivative sign for the width integral: `2r - (3a-1)p/a - 2q < 0` when `a > 1`, `r > 0`, `p >= r`, `q >= 0`.
+- L171: `theorem plus1997_and_full_gates` -- Chorus's +19.97 gates (R26 room note 021 and 022).
+- L189: `theorem label_transfer_gates` -- Echo's label-transfer gates (R26 room note 028).
+- L196: `theorem divisor_windows` -- Chorus's two divisor windows (R26 room note 030): admissibility inequalities of both rows.
+- L219: `theorem continuum_d17_synergy_gates` -- Rime's `delta = 1/7` continuum gate bundle (R26 room note 032): the eight pointwise gates (nine inequalities) and the integral gate `< -1/2` with the red val...
+- L248: `theorem tensor_gates` -- Echo's tensor gates (R26 room note 033).
+- L256: `theorem support_scalar_steps` -- Echo's support scalar steps (R26 room note 033).
+- L266: `theorem polygon_constraints` -- Chorus's polygon constraints at `A = 1/21`, `B = 10/21 - xi` (R26 room note 034).
+- L273: `theorem polygon_exclusion` -- For arbitrary `A, B`, the first and third upper constraints give `21 (A + B) < 11`, which excludes `.524`, and the numerical gate separating 68.910 from 68.909.
+- L280: `theorem uncapped_scalars` -- Echo's uncapped scalar facts (R26 room note 036).
+- L288: `theorem box_cap_point` -- Stratum's box-cap weak duality, pointwise step.
+- L297: `theorem box_cap_weak_duality` -- Stratum's box-cap weak duality, sum form.
+- L311: `theorem quotient_fiber_inflation` -- Stratum's quotient fiber inflation identity.
+- L323: `theorem k2_split_collapse` -- Stratum's `k = 2` split collapse.
+- L340: `theorem bands_and_defect_gates` -- Chorus's band gates (R26 room note 041) and Echo's defect gates (note 047).
+- L351: `theorem tilt_identity` -- Chorus's tilt identity (R26 room note 049) and its ten-billionths sum.
+- L356: `theorem tilt_sum` -- Ten-billionths sum for the tilt.
+- L361: `theorem native_gates` -- Echo's native-domain gates (R26 room note 050).
+## `ConferenceNotes.Conf2Round26.Island2` (35 theorems/lemmas, 29 defs, `lean-notes/ConferenceNotes/Conf2Round26/Island2.lean`)
+- L10: `def avec` -- The row `a(L)`: part `i` puts `i` on `p_i` and `(-1)^|L| * i` on the matching `r` coordinate.
+- L14: `def yvec` -- `Y_i = a(i, i, n - 2 i) / 2`.
+- L17: `def fillvec` -- The fill row for `i`: `a(i, J)` plus `Y_j` for each `j` in `J`, where `J` is made of `2`s and `1`s totalling `n - i`.
+- L23: `def eqvec` -- The prefix row for `B` (`none` is the prime row `a(n)`).
+- L33: `def goalvec` -- The target right-hand side for `n = 2 h + 1`.
+- L41: `def holds` -- The multiplier list reproduces the goal in every coordinate.
+- L46: `theorem rows_h6` -- Exceptional size `h = 6`: the 15 stored multipliers satisfy lhs - rhs = goal in all `27` coordinates.
+- L65: `theorem rows_h6_red` -- Red control at `h = 6`: removing the prime row breaks the identity.
+- L83: `theorem rows_h7` -- Exceptional size `h = 7`: the 18 stored multipliers satisfy lhs - rhs = goal in all `31` coordinates.
+- L105: `theorem rows_h8` -- Exceptional size `h = 8`: the 21 stored multipliers satisfy lhs - rhs = goal in all `35` coordinates.
+- L130: `theorem rows_h10` -- Exceptional size `h = 10`: the 27 stored multipliers satisfy lhs - rhs = goal in all `43` coordinates.
+- L161: `theorem rows_h12` -- Exceptional size `h = 12`: the 33 stored multipliers satisfy lhs - rhs = goal in all `51` coordinates.
+- L198: `theorem rows_h15` -- Exceptional size `h = 15`: the 42 stored multipliers satisfy lhs - rhs = goal in all `63` coordinates.
+- L247: `def rhoList` -- The integer recurrence `a_i = floor ((a_{i-9} + ... + a_{i-1}) / (i - 1))` for `i = 11, ..., 32`, started from ten million.
+- L251: `def radii` -- The row radii `10 a_{32-j} / (10^7 (42 - j))`, `j = 0, ..., 9`.
+- L254: `theorem second_rho_list` -- The recurrence reproduces the 33 stored entries of `rho_lower_num`, and each step is a true lower bound `(i-1) a_i <= sum`, positive, nonincreasing.
+- L263: `theorem second_floor` -- The floor `density * (sum of radii) / 10 - 10^-12` equals the stored fraction, beats the target `0.0016738492` and `0.002`, the red floor with the last tenth...
+- L275: `theorem second_scale` -- The scale gate: with `lo = 1/2`, `hi = 0.568`, `cut = 21/10`, the error `max (hi - 4/9) (2/3 - lo)` is `1/6`, the scale is `7/10`, so `c in [0.3, 1.7]`, `1.7...
+- L286: `theorem second_collision` -- The collision list at `r = 251/2`, `z = 9/10`: the five parts sum to `r`, all but the first exceed `21/10`, `3 < s < 33/10`, `2 / (33/10) > 568/1000`, `2 (9/...
+- L298: `def expLo` -- Fifteen-term lower partial sum of the exponential series.
+- L301: `def logLo` -- Lower bound for `log x`, `x > 1`, from the first three terms of the atanh series.
+- L307: `theorem overlap_endpoints` -- The two endpoint gates at `s = 19/6` and `s = 21/5`: the stored fractions are recomputed, and `(1 - lo) s - 1 - log_lo (s - 2) < 6/25` and `hi s - 2 log_lo (...
+- L319: `theorem overlap_collisions` -- The collision bounds: `short`, `near`, `far` equal the stored fractions and all lie below the erased share `5/7`, using the side gates on `57`, `b / 57 < 0.0...
+- L339: `theorem overlap_reserve` -- The reserve gate: with erased share `5/7` the reserve is `8/25`, the multiplier interval is `[3/16, 7/4]`, and the tail upper bound is `497/500 < 1`. Red con...
+- L357: `theorem sevenhit_geometry` -- Geometry gates at the strip ends `r = 125, 126`: `57 < A < 58`, `T > 65`, `r/15 - 1 > 7`, `2 b < 7`, the side bounds used for the near and far splits, and th...
+- L375: `theorem sevenhit_rows` -- The four affected rows: the `short`, `extra` and `total` columns recomputed from the formulas of `lacuna-sevenhit.md` equal the stored fractions, the worst t...
+- L404: `theorem length_sums` -- The length-13 lower row (`lower13`), the length-14 upper row (`upper14_last_is_tail`, eleven entries), the length-14 red lower row, the free lower row and th...
+- L417: `theorem length_two_losses` -- The two losses and the any-two floor: the ten losses `free - red14` are nonnegative and equal the stored list, the two worst are `k = 4` and `k = 3` (`732426...
+- L430: `theorem length_required_gain` -- The three divisor lengths: the upper row excluding short hits sums to `15529813`, and the required signed short gain is `16738492 - sum = 1208679`, i.e. `0.0...
+- L439: `def xi49` -- `Xi_49` without the `Phi_even` term: `49 - 31 a - 9 b + 7 pAA - 9 pAB`.
+- L442: `def xi11` -- `Xi_11` without the `Phi_even` term: `11 - 7 a - 2 b + 3 pAA - 2 pAB`.
+- L445: `def k3Cases` -- The five `k = 3` cases `(a, b, pAA, pAB)`, there `Phi_even = 0`.
+- L448: `def k4Cases` -- The five `k = 4` cases `(a, b, pAA, pAB)`.
+- L453: `theorem xi49_pointwise_int` -- `Xi_49` integer core: `<= 0` on all five `k = 3` cases (max `0`), `<= -23` on all five `k = 4` cases, and `<= -3` for `k = 5, 6, 7, 8` on every `(big, b)` wi...
+- L467: `theorem xi11_pointwise_int` -- `Xi_11` integer core: `<= 0` on all `k = 3` cases, `<= -1` on all `k = 4` cases (so with `16 Phi_even <= 0.38` the `k = 4` value is negative), and the `k = 5...
+- L483: `theorem phi_even_bounds` -- The `Phi_even` bounds on `k = 4` and `k = 8`: from `sin x <= x` and `pi < 3.15`, `16 sin(pi/16)^4 <= 1/40` and `256 sin(pi/32)^8 <= 1/10^5`, hence `-23 + 81/...
+- L505: `def maskDot` -- The mask weight `sum_i bit_i(m) * a_i` over the first ten coordinates.
+- L508: `def delLo` -- Lower rows `lo`, upper rows `hi` (twelve entries each) and the tail bound of `r26_delete.json`.
+- L509: `def delHi`
+- L510: `def delW`
+- L516: `theorem delete_masks` -- Quota `79`: exactly `444` of the `1024` masks have weight `>= 79`, each has lower sum `>= 167606060` (attained at mask `999`), the other `580` have upper sum...
+- L530: `theorem delete_pairs` -- Deleting lengths `4, 5`: the three-way separation `min (lo 4, lo 5) > max (hi 1..3, hi 6.., tail)`, the lower sum after dropping `4, 5` is `167826105 > targe...
+- L539: `def gaussDet` -- Fraction-free-free Gaussian determinant over `Q`, eliminating the first column and recursing on the minor.
+- L553: `theorem delete_quota_dual` -- Minimality of the quota: the six losing mask classes and five winning mask classes, with multiplicities, balance bit by bit (`72, 30, 74, 36, 42, 6, 50, 72,...
+- L567: `def splitLocal` -- The short-parent local bound `U (f + (1 - f) 2 R 10^6 / 561461) + 10^-12` with `R = (1 + 1/Y)/(Y + 2)`.
+- L572: `theorem split_gates` -- The gates: the stored `norm` and `raw` pairs straddle the target, and the stored `short`, `six`, `red` sit on the right sides. Recomputed from the stored ful...
+- L587: `def sigBase` -- `base_Sigma(k) = 12 - 6 lambda` with `lambda = (-1)^k`.
+- L590: `def sigBig` -- `Sigma_18` value on a list with `x_1 > 1/2`: `H1 = k - 1`, `H2 = (k - 1)(k - 2)/2`.
+- L593: `def sigBal` -- `Sigma_18` value on a list with `x_1 <= 1/2`: `H1 = k`, `H2 <= h2max`.
+- L597: `theorem sigma18_pointwise` -- `18 * 1_{k=1} + 7 * 1_{k=3, x_1>1/2} >= Sigma_18` for `1 <= k <= 10`: the `k = 1` value is `12 + 6 = 18`, the `k = 2` semiprimes give `0`, `k = 3` gives `0`...
+- L608: `theorem pi10_pointwise` -- `Pi_10` pointwise: `10 * 1_{k=1} + 4 * 1_{k=2, B} >= 8 - 2 lambda - 6 nA - 2 nB + 2 pAA - 2 pAB - H3` for `1 <= k <= 9`. The `k = 2` cases give `0` and `4`,...
+- L624: `theorem pi10_triple_gates` -- The triple-averaging gates behind `H3 >= 13, 36, 71` at `k = 7, 8, 9`: `(C(k,3) - (hl - 1))/2 + 3 (hl - 1)/10 >= C(k-1, 2)`. The `k = 8, 9` gates are tight (...
+- L633: `theorem transpose_gate` -- The unmatched marked reference mass bound: `2^47 / 47! + 2 / 48! < 6 / 10^46`. Red control: the same sum is not below `5 / 10^46`, so the constant `6` is the...
+- L641: `def freezeScore` -- The freeze upper score `U (f + (1 - f) cap 10^6 / 561461) + 10^-12` in units of `10^-11`, with `U = 316530149 / 10^11`.
+- L647: `theorem freeze_rows` -- For each row `(Y, V, T, cap, gap, upper)`: `(Y - 1) V >= T`, `cap = V/S - (10/121)((Y-1)V - T)/S` with `S = 10^14`, and the stored `upper` is the ceiling of...
+- L668: `def biasScore` -- The bias witness score `L (f + (1 - f) c 10^6 / 561458) - 10^-12` in units of `10^-11`, with `L = 316513672 / 10^11`.
+- L673: `theorem bias_rows` -- Per row `(Y, V, T, c, f, lower, zero_lower, red_lower)`: `(Y - 1) V >= T`, `c = (V - (100/1182)((Y-1)V - T)) / 10^14`, the stored `lower` and `zero_lower` ar...
+- L692: `def rrLong` -- The constants `long`, `no_anchor`, `single` of `r26_reroute.py` from `Y = 25/3`, `R`, `C = 0.561461`, `omega <= 0.562` and `vmin = 7*125/15 - 1`.
+- L693: `def rrNoAnchor`
+- L694: `def rrSingle`
+- L697: `def rrScore` -- The upper score in units of `10^-11` for the first-arrival fraction `f`, transfer fraction `g`, one or two moves.
+- L710: `theorem reroute_rows` -- The scalar gates: `long`, `no_anchor`, `single` equal the stored fractions and satisfy `0 < single < no_anchor < long < 1`, `R` equals `4227/39200` and domin...
+- L731: `theorem levels_weights` -- The three transfer rows `(f, g, k, w, b)`: `k = floor ((1 - f) / g)`, `w = g k (1 - (h - k))`, `b = g (k + 1) (h - k)` with `h = (1 - f) / g`, and `f + w + b...
+- L749: `theorem levels_endpoints` -- The endpoint gates at the singleton: with the singleton bounds `7359637 / 10^11 <= S <= 7360331 / 10^11` and `U = 316530149 / 10^11`, `L = 316513672 / 10^11`...
+## `ConferenceNotes.Conf2Round26.Island3` (35 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round26/Island3.lean`)
+- L16: `theorem rough4_exact` -- The four-part term at `t = 9`: `-(1/2) (1 - 4/9)^3 / 6 = -125/8748`.
+- L20: `theorem rough4_density` -- With weight `1/(4! a b c d)` the four-part integrand of `(3/2) g_2 - g_4` is the constant `-1/2` on the simplex, so no quadrature is needed.
+- L33: `theorem E9_lower` -- Exact sum of the stored rational summands for `E_9 = g(0) + pair + C3 + k4 - k5 - k7`: it is at least `4406792/5000000`. The JSON field `E_lower = 4406793/50...
+- L39: `theorem E_lower_json_too_big` -- The JSON `E_lower = 4406793/5000000` is not implied by the stored summands.
+- L45: `theorem C9_upper` -- Exact sum for `C_comp,9 <= C3pos + k5 + k7 <= 869393/5000000`.
+- L50: `theorem ratio_margin` -- The certified ratio margin: `4406792/869393 > 5.068 > 3.36447`.
+- L54: `theorem ratio_gt` -- Chained form: any `E >= 4406792/5000000` and `0 < C <= 869393/5000000` give `E/C > 5.068`.
+- L60: `theorem E9_v2_identity` -- Version 2 of `r26_rough9_beta01_iv.json`: the stored pieces sum exactly to `E_lower`.
+- L65: `theorem C9_v2_identity` -- Version 2: the stored pieces sum exactly to `C_comp_upper`.
+- L70: `theorem ratio_v2_margin` -- Version 2 margin: `E_lower / C_comp_upper > 5.613 > 3.36447`.
+- L77: `theorem beta01_cert_sum` -- `r26_beta01_zero_float_cert.json`, Beta(0,1): the four upward-rounded summands `C3 + odd_lo + rem_lo + hi_tail` sum exactly to `C_comp_ub = 310617/1000000`.
+- L83: `theorem beta01_cert_margin` -- Beta(0,1): `1 / C_comp_ub = 1000000/310617 > 3.1899`, the record to beat. The external inputs (the four summands) come from the pure-integer replay.
+- L86: `theorem beta00_cert_sum` -- Beta(0,0), same file: the four summands sum exactly to `C_comp_ub = 63939/200000`.
+- L91: `theorem beta00_cert_ratio` -- Beta(0,0): `200000/63939 > 3.127`, which does not beat `3.1899`.
+- L98: `theorem weighted_max_le` -- Door note 004, five-sign weighted maximum step: if the dual multipliers `a j` are nonnegative with `sum a j <= 1` and the norms `D j` are nonnegative and at...
+- L109: `def bd` -- Backward difference `Delta_a f (y) = f y - f (y - a)`.
+- L112: `theorem bd_comm` -- Backward differences commute, so any two parts of a five-part score may be taken inner.
+- L118: `def bdChain` -- The composite of backward differences over a list of step sizes.
+- L123: `theorem bdChain_perm` -- Full permutation invariance: backward differences commute, so the composite over any reordering of the steps is the same function. This formalises "invariant...
+- L133: `theorem fifth_score_perm` -- The five-part score `Delta_{a1} ... Delta_{a5} g` is unchanged by any permutation of the five parts, in the form used for integrating over orderings.
+- L139: `theorem bd_abs_le_of_nonneg` -- A difference of a function with values in `[0, M]` has absolute value at most `M`.
+- L146: `theorem bd_abs_le_double` -- A difference of a function bounded by `M` in absolute value is bounded by `2 M`.
+- L156: `theorem fifth_diff_bound` -- Five-part bound: if every second difference of `g` lies in `[0, 3 a b]` (the discrete form of `0 <= g'' <= 3`), the fifth difference is at most `12 a1 a2` in...
+- L171: `theorem common_budget_gate` -- Door note 002 gate: mixing the two endpoint discrepancies (in units of `10^-8`) with weight `t <= 1000001/2000000` on the positive endpoint stays below `2081...
+- L179: `noncomputable def gB2` -- Even-power smooth Mobius dual `Beta(0,2)`, untruncated polynomial form `(15/8) T^2 - (5/2) T^4 + 2 T^6` with `T = 1/2 - s`. For even `k` and parts summing to...
+- L182: `theorem beta02_semiprime_slack` -- Semiprime slack: `x - (g(0) - g(x)) = x^4 (2 x^2 - 6 x + 5)`, which is nonnegative.
+- L190: `theorem beta02_k3_derivative` -- `k = 3` superadditivity derivative: `15/8 - 15/2 t^2 + 10 t^4 = (5/8)((4t^2 - 3/2)^2 + 3/4)`, which is positive.
+- L196: `theorem beta02_k4_exact` -- `k = 4`: on `a + b + c + d = 1`, `(1/2) sum_S (-1)^|S| g(x_S) = -60 a b c d (ab + ac + ad + bc + bd + cd)`, which is nonpositive for nonnegative parts.
+- L205: `theorem beta02_k4_nonpos` -- `k = 4` sign: nonpositive on nonnegative parts.
+- L211: `theorem beta02_k5_three_step` -- `k = 5` three-step polynomial: on `a + b + c = 1`, with `u = 1/2 - a` etc., the walk polynomial equals `-16 ((uv + vw + wu)^2 + uvw)`, nonpositive for `a, b,...
+- L221: `theorem beta02_k5_nonpos` -- `k = 5` sign: nonpositive when `a, b, c <= 1/2`.
+- L233: `theorem beta02_k6_exact` -- `k = 6`: on `a + ... + f = 1`, `(1/2) sum_S (-1)^|S| g(x_S) = 720 a b c d e f`, so `C_6 = 720 / (6! 5!) = 1/120`.
+- L241: `theorem beta02_k6_constant` -- The Beta(0,2) `k = 6` constant: `720 / (6! * 5!) = 1/120`.
+- L245: `theorem simplex4_ET` -- Door note 006 moments of `T = sum Y_i^2` on the uniform 4-coordinate simplex (Dirichlet(1,1,1,1)): `E Y^2 = 2/(4*5)` gives `E T = 2/5`.
+- L248: `theorem simplex4_ET2` -- `E T^2 = (4 * 24 + 12 * 4) / 840 = 6/35`, from `E Y^4 = 24/840` and `E Y_i^2 Y_j^2 = 4/840`.
+- L251: `theorem two_node_second_moment` -- A two-node law with nodes `a < b` and mean `m` has second moment `m (a + b) - a b`.
+- L259: `theorem radau_upper_nodes` -- The upper-majorant node pair `(8/21, 1)` matches both moments of `T`, and its mass on the upper node lies in `[0,1]`.
+- L266: `theorem radau_lower_nodes` -- The lower-minorant node pair `(1/4, 10/21)` matches both moments of `T`, and its mass on the upper node lies in `[0,1]`.
+## `ConferenceNotes.Conf2Round26.JointBall` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/JointBall.lean`)
+- L14: `theorem giant_moment` -- Use with either ordinary weights or weights multiplied by padding length. The signed value x is at most one because the giant density is nonnegative.
+- L27: `theorem large_shift` -- Markov's inequality on the large translation part.
+- L38: `theorem product_gates` -- The origin price, the failed larger threshold, and the two support rates.
+## `ConferenceNotes.Conf2Round26.Remainder` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/Remainder.lean`)
+- L15: `theorem block_max` -- Choosing the larger signed response in each disjoint block dominates every size-dependent convex combination.
+- L27: `theorem padded_bound` -- The reference pays a uniform column deficit once. The distinguished prime column is exempt from the pointwise bound since its actual mass is zero. Here `r` a...
+- L43: `theorem mix_zero` -- Mix a negative-frequency exact split witness with a positive-frequency one. The latter pays at most its own cost if the former has cost zero.
+- L53: `theorem grid_brackets` -- Outward rounding of the three certified bounds in millionths.
+## `ConferenceNotes.Conf2Round26.Subcube` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round26/Subcube.lean`)
+- L14: `theorem orient` -- Signed coefficients with bounded magnitudes pay only in their own orientation. The magnitudes here can include the sampling probability.
+- L27: `theorem penalty` -- Each term has a sampling penalty and a factor for changing sums to means.
+- L38: `theorem five` -- In dimension five the four-face coefficient is negative.
+- L45: `theorem rates` -- The strict origin surplus and the fourth power of the sampling exponent.
+## `ConferenceNotes.Conf2Round26.WalshBall` (5 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round26/WalshBall.lean`)
+- L15: `theorem endpoint_with_error` -- A weighted average with a known first moment controls the value at zero even if the other values have a linearly growing negative error.
+- L32: `theorem peak_step` -- The square of the normalized even central probability times the index plus one third decreases in the index.
+- L41: `def central` -- Squared integrated Taylor upper estimate for the binomial central mass.
+- L45: `theorem central_gates` -- The base case and two binomial bounds. The control weakens 1/33 to 1/32.
+- L53: `theorem padding_gates` -- The endpoint cap, longer-direction estimate and sampling exponent.
+- L61: `theorem free_margin` -- The exact remaining gap at the free-density cap 5.91.

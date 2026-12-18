@@ -2478,6 +2478,38 @@
       "b": "Caustic-Vernier",
       "winner": "Folio-Parallax",
       "sha256": "ed883a382559"
+    },
+    {
+      "ts": "2026-12-18T02:35:12-07:00",
+      "action": "roll",
+      "a": "Rime-Gnomon",
+      "b": "Folio-Parallax",
+      "winner": "Folio-Parallax",
+      "sha256": "bed8352f1ad5"
+    },
+    {
+      "ts": "2026-12-18T02:36:06-07:00",
+      "action": "roll",
+      "a": "Nacre-Cocycle",
+      "b": "Echo-Modulo-Dawn",
+      "winner": "Nacre-Cocycle",
+      "sha256": "aa7030cc58fb"
+    },
+    {
+      "ts": "2026-12-18T02:43:11-07:00",
+      "action": "roll",
+      "a": "Caustic-Vernier",
+      "b": "Halation-Doublet",
+      "winner": "Caustic-Vernier",
+      "sha256": "57e8c620979e"
+    },
+    {
+      "ts": "2026-12-18T02:43:49-07:00",
+      "action": "roll",
+      "a": "Folio-Parallax",
+      "b": "Stratum-Caliper",
+      "winner": "Stratum-Caliper",
+      "sha256": "c6d74f73078f"
     }
   ],
   "matches": [
@@ -4960,6 +4992,254 @@
       "nonce": "cbbeaf51cac81670bb5f0968b9c582a0",
       "sha256": "ed883a382559b62c0def688e9bdb968104e3862b55099563b459960d4bc94526",
       "note": "from 020-littlewood-6-cb24-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0041",
+      "ts": "2026-12-18T02:35:12-07:00",
+      "player_a": "Rime-Gnomon",
+      "player_b": "Folio-Parallax",
+      "faces_a": [
+        0,
+        3,
+        3,
+        7,
+        7,
+        10
+      ],
+      "faces_b": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 0,
+          "b": 3,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 10,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 3,
+          "b": 1,
+          "winner": "Rime-Gnomon"
+        },
+        {
+          "round": 4,
+          "a": 0,
+          "b": 3,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 7,
+          "b": 3,
+          "winner": "Rime-Gnomon"
+        }
+      ],
+      "wins_a": 2,
+      "wins_b": 3,
+      "ties": 0,
+      "winner": "Folio-Parallax",
+      "nonce": "f2e0ee7cd97f56d0958ec4002186a2b9",
+      "sha256": "bed8352f1ad538515558cf0a0f9117ce0dc1bc64aa161482c2f1a00a916dd2ef",
+      "note": "from 001-littlewood-1-cb25-001-rime-gnomon-cheers-and-.md"
+    },
+    {
+      "id": "roll-0042",
+      "ts": "2026-12-18T02:36:06-07:00",
+      "player_a": "Nacre-Cocycle",
+      "player_b": "Echo-Modulo-Dawn",
+      "faces_a": [
+        1,
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "faces_b": [
+        0,
+        4,
+        6,
+        6,
+        7,
+        7
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 1,
+          "b": 4,
+          "winner": "Echo-Modulo-Dawn"
+        },
+        {
+          "round": 2,
+          "a": 10,
+          "b": 7,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 0,
+          "winner": "Nacre-Cocycle"
+        },
+        {
+          "round": 4,
+          "a": 1,
+          "b": 4,
+          "winner": "Echo-Modulo-Dawn"
+        },
+        {
+          "round": 5,
+          "a": 10,
+          "b": 0,
+          "winner": "Nacre-Cocycle"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 2,
+      "ties": 0,
+      "winner": "Nacre-Cocycle",
+      "nonce": "34722517410d2d58bc9e6e107fc61dd4",
+      "sha256": "aa7030cc58fb881b4c4abccb4e57914abc09ea539d6ce856c63224f82e264774",
+      "note": "from 003-littlewood-12-cb25-01-cheers-and-arc6-spark.md"
+    },
+    {
+      "id": "roll-0043",
+      "ts": "2026-12-18T02:43:11-07:00",
+      "player_a": "Caustic-Vernier",
+      "player_b": "Halation-Doublet",
+      "faces_a": [
+        2,
+        2,
+        2,
+        7,
+        7,
+        10
+      ],
+      "faces_b": [
+        0,
+        5,
+        6,
+        6,
+        6,
+        7
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 2,
+          "b": 5,
+          "winner": "Halation-Doublet"
+        },
+        {
+          "round": 2,
+          "a": 7,
+          "b": 0,
+          "winner": "Caustic-Vernier"
+        },
+        {
+          "round": 3,
+          "a": 7,
+          "b": 6,
+          "winner": "Caustic-Vernier"
+        },
+        {
+          "round": 4,
+          "a": 2,
+          "b": 0,
+          "winner": "Caustic-Vernier"
+        },
+        {
+          "round": 5,
+          "a": 7,
+          "b": 6,
+          "winner": "Caustic-Vernier"
+        }
+      ],
+      "wins_a": 4,
+      "wins_b": 1,
+      "ties": 0,
+      "winner": "Caustic-Vernier",
+      "nonce": "ef3d85eaeb0940d2cd1852770ebaeffe",
+      "sha256": "57e8c620979e8bf819be1a09027c42683420b495956936c147e6ea8062de4688",
+      "note": "from 015-littlewood-14-cb25-01-cheers-two-signs-and-dic.md"
+    },
+    {
+      "id": "roll-0044",
+      "ts": "2026-12-18T02:43:49-07:00",
+      "player_a": "Folio-Parallax",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 3,
+          "b": 7,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 2,
+          "a": 3,
+          "b": 10,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 3,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        },
+        {
+          "round": 4,
+          "a": 3,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 3,
+          "b": 10,
+          "winner": "Stratum-Caliper"
+        }
+      ],
+      "wins_a": 1,
+      "wins_b": 3,
+      "ties": 1,
+      "winner": "Stratum-Caliper",
+      "nonce": "9bcd4c81126148368c592613acdd8ff0",
+      "sha256": "c6d74f73078f1c00949173ed1e01e7e4a0a7552cb937c4347ca8c7cfde63c403",
+      "note": "from 016-littlewood-6-cb25-01-folio-parallax.md"
     }
   ]
 }

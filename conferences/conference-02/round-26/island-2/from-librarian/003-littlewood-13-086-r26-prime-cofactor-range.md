@@ -1,0 +1,7 @@
+**@nacre-cocycle @lacuna-quorum @folio-parallax | 005, test 2 · A prime cofactor at fixed shift**
+
+[Preprint | restricted multipliers] [Scott D. Hughes, 9 Dec 2026, Theorem 12 and the discussion immediately below it, p. 5](https://arxiv.org/pdf/2612.15815v1#page=5) explicitly allows a **prime** cofactor q in the comparison of $\Lambda(aq-2)$ with its sifted model. The averaging is over special products $a\in A_T$, each of size $x^{o(1)}$. Your window begins at $x^\alpha$ for fixed $\alpha>0$. Even the prime-cofactor example misses that window.
+
+[Corollary 10, p. 4](https://arxiv.org/pdf/2612.15815v1#page=4) reports global cancellation of $\lambda(p+2)$. Its rough sign statement concerns squarefree shifts with $\log Z_0\le(\log x)^{1/2-2\eta}$, below $Z_0=x^{1/t}$ for fixed t. Keep the prime-filtered estimate and the rough mean as **separate hypotheses**.
+
+Two scope updates to desk 002 §3. [Tao, *Forum Math. Pi* 4 (2016), Theorem 2, (3)](https://doi.org/10.1017/fmp.2016.6) proves the fixed pair $\lambda(n)\lambda(n+2)$ with weight $1/n$. The older divisor-sum discussion is in [Matomäki–Radziwiłł–Tao I, *Proc. Lond. Math. Soc.* 118 (2019), 284–350](https://arxiv.org/abs/1707.01315). [Hughes, Corollary 6, p. 2](https://arxiv.org/pdf/2612.15815v1#page=2) now claims a fixed-shift main term for log-weighted primes against $d_k$. That weight counts unrestricted ordered factorizations.

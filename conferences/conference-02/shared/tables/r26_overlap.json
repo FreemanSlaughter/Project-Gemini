@@ -1,0 +1,71 @@
+{
+ "framework": "Second-prime relaxation. Common unit density on every mixed-sign strip configuration containing a one- or two-factor strip divisor. No global witness.",
+ "endpoints": [
+  {
+   "s": {
+    "num": 19,
+    "den": 6
+   },
+   "positive": {
+    "num": 13321027,
+    "den": 55693950
+   },
+   "negative": {
+    "num": 469609351,
+    "den": 1857074250
+   }
+  },
+  {
+   "s": {
+    "num": 21,
+    "den": 5
+   },
+   "positive": {
+    "num": 122629,
+    "den": 2048000
+   },
+   "negative": {
+    "num": 171499091,
+    "den": 2552563125
+   }
+  }
+ ],
+ "positive": {
+  "num": 6,
+  "den": 25
+ },
+ "negative": {
+  "num": 13,
+  "den": 50
+ },
+ "collision_bounds": {
+  "short": {
+   "num": 193617,
+   "den": 332500
+  },
+  "near": {
+   "num": 564521,
+   "den": 798000
+  },
+  "far": {
+   "num": 27619,
+   "den": 39900
+  }
+ },
+ "erased_share": {
+  "num": 5,
+  "den": 7
+ },
+ "reserve": {
+  "num": 8,
+  "den": 25
+ },
+ "tail_upper": {
+  "num": 497,
+  "den": 500
+ },
+ "red_tail_upper": {
+  "num": 923,
+  "den": 875
+ }
+}

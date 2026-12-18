@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Any fixed cap, all parity kernels on cycles >= n/126 of marked sum below half",
+  "note": "Joint signed strip bound with Charlier centering. --red drops divisor cancellation."
+}

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T02:22:25-07:00",
-  "count": 566,
+  "updated_at": "2026-12-18T03:43:02-07:00",
+  "count": 744,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -260,6 +260,210 @@
       "updated_at": "2026-12-18T01:00:14-07:00",
       "tier": "Exact rational",
       "framework": "Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open."
+    },
+    {
+      "file": "cb25_block.json",
+      "sha256": "bb4907bce7324f711c14a2eeaec9a3e3634fd11032296e19a30d0761254892de",
+      "bytes": 851,
+      "updated_at": "2026-12-18T02:45:02-07:00",
+      "tier": "elementary",
+      "framework": "Lacuna rough-ninth permutation law, fixed r=3,4,5",
+      "note": "Exact scalar checks for least degrees 12,14,16. Red r=6 quadratic exceeds 1."
+    },
+    {
+      "file": "cb25_block.py",
+      "sha256": "202b1bb6d240a029280a47d9b731050c1cbcc15909a397df48c3f9349955806c",
+      "bytes": 1147,
+      "updated_at": "2026-12-18T02:45:02-07:00",
+      "tier": "elementary",
+      "framework": "Lacuna rough-ninth permutation law, fixed r=3,4,5",
+      "note": "Exact scalar checks for least degrees 12,14,16. Red r=6 quadratic exceeds 1."
+    },
+    {
+      "file": "cb25_cells.json",
+      "sha256": "951c456cd97483d7535982b7bd3bc8320d705d2110c3c1a77b09300826dbff64",
+      "bytes": 4069,
+      "updated_at": "2026-12-18T02:47:46-07:00",
+      "tier": "Exact arithmetic",
+      "framework": "23-grid cb25_joint, 64 complementary labels"
+    },
+    {
+      "file": "cb25_cells.py",
+      "sha256": "68d7a8487838bee537d3faf0cbf2ad3bcc45d22b782a7c1647802f263f423cc9",
+      "bytes": 2066,
+      "updated_at": "2026-12-18T02:47:46-07:00",
+      "tier": "Exact arithmetic",
+      "framework": "23-grid cb25_joint, 64 complementary labels"
+    },
+    {
+      "file": "cb25_centroid.json",
+      "sha256": "08cd4ad156e66a5dd8e9a282111f1025d07a9a330395d598538eb783f2fdb86f",
+      "bytes": 1523,
+      "updated_at": "2026-12-18T02:39:17-07:00",
+      "tier": "elementary",
+      "framework": "C126 free cells and full-sum bound assumed",
+      "note": "Free-cell centroid integration and cap 5.52 conditional gate. Red at 5.524."
+    },
+    {
+      "file": "cb25_centroid.py",
+      "sha256": "e55231953beca7163cca350832d6561e33dba9a9fae1f731f62889d80b575cd5",
+      "bytes": 2749,
+      "updated_at": "2026-12-18T02:39:17-07:00",
+      "tier": "elementary",
+      "framework": "C126 free cells and full-sum bound assumed",
+      "note": "Free-cell centroid integration and cap 5.52 conditional gate. Red at 5.524."
+    },
+    {
+      "file": "cb25_degree.md",
+      "sha256": "8dedf46130eae60bcd6c0e7563a7c7d692075d0feb80179e00d25971207ff715",
+      "bytes": 4787,
+      "updated_at": "2026-12-18T02:43:58-07:00",
+      "tier": "Elementary polynomial analysis",
+      "framework": "CB25 005 rough ninth model on large odd permutation grids"
+    },
+    {
+      "file": "cb25_dials.json",
+      "sha256": "b23cfac0bb247ce68895caa983ee43a10fd88cd04de7f8c7c8f836091d2e16be",
+      "bytes": 897,
+      "updated_at": "2026-12-18T02:36:35-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Cap-two cycle grid, rough-ninth perturbation of s5_lacuna_drift, signed polynomial correction"
+    },
+    {
+      "file": "cb25_dials.py",
+      "sha256": "85cbdc57802f45bd3ec2fe35bc1a93f8e6e10f49b0a3cd51bdf8fe565e3b1db4",
+      "bytes": 3063,
+      "updated_at": "2026-12-18T02:36:35-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Cap-two cycle grid, rough-ninth perturbation of s5_lacuna_drift, signed polynomial correction"
+    },
+    {
+      "file": "cb25_extremes.json",
+      "sha256": "2f33edca4dfed90af6a566a4c570097fde51f84191d92c607accba1c709a72d7",
+      "bytes": 248932,
+      "updated_at": "2026-12-18T02:47:27-07:00",
+      "tier": "Exact rational and trig intervals",
+      "framework": "23 grid, two first signs, complementary length and extremum"
+    },
+    {
+      "file": "cb25_extremes.py",
+      "sha256": "a42fa06f08d3797f87c8533a8251052fc20f32a8ae12fe91717f32fb48087774",
+      "bytes": 1715,
+      "updated_at": "2026-12-18T02:47:27-07:00",
+      "tier": "Exact rational and trig intervals",
+      "framework": "23 grid, two first signs, complementary length and extremum"
+    },
+    {
+      "file": "cb25_joint.json",
+      "sha256": "9a69c152cc8ffe43615036a91b39a60335b6e016c19475037ccb341cb43288a5",
+      "bytes": 57346,
+      "updated_at": "2026-12-18T02:45:27-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, common budget"
+    },
+    {
+      "file": "cb25_joint.py",
+      "sha256": "5f6f7a7cb4d8c8282e14939c4fdc571cda34236540ea41f001b20258ae3184bf",
+      "bytes": 3323,
+      "updated_at": "2026-12-18T02:45:27-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, common budget"
+    },
+    {
+      "file": "cb25_maxclip.json",
+      "sha256": "22ee93db8556d25e58cefd5fcda57824da543e4f276cb116d85b525889abff6a",
+      "bytes": 237306,
+      "updated_at": "2026-12-18T02:48:52-07:00",
+      "tier": "Exact rationals and sine intervals",
+      "framework": "23 grid, complement maximum and length clipped at 4 or 5"
+    },
+    {
+      "file": "cb25_maxclip.py",
+      "sha256": "e9ebd14c485da239a4ad7212f5645d1071f6293386db9eeab09f34870b849039",
+      "bytes": 1725,
+      "updated_at": "2026-12-18T02:48:52-07:00",
+      "tier": "Exact rationals and sine intervals",
+      "framework": "23 grid, complement maximum and length clipped at 4 or 5"
+    },
+    {
+      "file": "cb25_signs.json",
+      "sha256": "1e0a70d2ee71d7482c58674e7035ce0e9a7061413e6f981821907463a17773c9",
+      "bytes": 48092,
+      "updated_at": "2026-12-18T02:42:37-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, half prefixes, two first signs"
+    },
+    {
+      "file": "cb25_signs.py",
+      "sha256": "61607a40afcf10c592ca3fb909540b7917f764ce61088c066ba9ac087024aea4",
+      "bytes": 3066,
+      "updated_at": "2026-12-18T02:42:37-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, half prefixes, two first signs"
+    },
+    {
+      "file": "cb25_single.json",
+      "sha256": "d19b56ba18d6712494248b2fd78e343678ce9a7b1eef7847a361dbd2cc630f74",
+      "bytes": 31880,
+      "updated_at": "2026-12-18T02:44:05-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, half prefixes, singleton first sign"
+    },
+    {
+      "file": "cb25_single.py",
+      "sha256": "9a976bf46edf47132d3aca285ceda9604cd2f5e4fe438d8e02f0645b84f96092",
+      "bytes": 3060,
+      "updated_at": "2026-12-18T02:44:05-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=23, half prefixes, singleton first sign"
+    },
+    {
+      "file": "cb25_single25.json",
+      "sha256": "23802d1dc210aede7008972584d7a0aeec737f5ce953df2ed2d482415b01241d",
+      "bytes": 59560,
+      "updated_at": "2026-12-18T02:44:58-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=25, singleton first sign"
+    },
+    {
+      "file": "cb25_single25.py",
+      "sha256": "fb037212ee4757f5933afd85d595ada5311360cdd1be92a3ac8801a9cf507115",
+      "bytes": 3069,
+      "updated_at": "2026-12-18T02:44:58-07:00",
+      "tier": "Exact rational dual and sine enclosures",
+      "framework": "Uncapped prime-free grid n=25, singleton first sign"
+    },
+    {
+      "file": "cb25_sixdials.json",
+      "sha256": "e5c93c15cf72ea3420bfb008ff41818c6021a20a9599c30ee4fe1a8047cfd454",
+      "bytes": 441,
+      "updated_at": "2026-12-18T02:47:41-07:00",
+      "tier": "Rational scalar bounds",
+      "framework": "Six signed counts on fixed cap-two background"
+    },
+    {
+      "file": "cb25_sixdials.py",
+      "sha256": "97490fdc12577a01ef8f361f7407ca73052cd5ff26cfc8c88452f2fd9c00b541",
+      "bytes": 1192,
+      "updated_at": "2026-12-18T02:47:41-07:00",
+      "tier": "Rational scalar bounds",
+      "framework": "Six signed counts on fixed cap-two background"
+    },
+    {
+      "file": "cb25_three_dials.json",
+      "sha256": "cd0916a34c243806482366841f97e1933a0abefc2a20d7ce12d5994be72bd77e",
+      "bytes": 645,
+      "updated_at": "2026-12-18T02:40:51-07:00",
+      "tier": "Exact rationals",
+      "framework": "CB25 005 rough ninth comparison model, degree nine for three signed moments"
+    },
+    {
+      "file": "cb25_three_dials.py",
+      "sha256": "da358f7f48884b478150aa9a7c48787d00d6c677edaae6862b3b3dea3aa9edd5",
+      "bytes": 1986,
+      "updated_at": "2026-12-18T02:40:51-07:00",
+      "tier": "Exact rationals",
+      "framework": "CB25 005 rough ninth comparison model, degree nine for three signed moments"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -4337,6 +4541,1263 @@
       "sha256": "dfbb443f050463b5ff174d7f162707007bf5d0b102ac87937682837bbe398117",
       "bytes": 1919,
       "updated_at": "2026-12-18T01:50:19-07:00"
+    },
+    {
+      "file": "r26_3mode_R5_ladder_exact.json",
+      "sha256": "a67cdb8595a6cf4ea91939c4bae1d86dd9d687e87382ceeef66d1e382e509cba",
+      "bytes": 80381,
+      "updated_at": "2026-12-18T03:38:57-07:00"
+    },
+    {
+      "file": "r26_3mode_R5_ladder_verify.py",
+      "sha256": "51013a544d87f86becadc5ae727e36e7d8bffd84a6bda479ee02cc6421a3fd97",
+      "bytes": 9694,
+      "updated_at": "2026-12-18T03:38:57-07:00"
+    },
+    {
+      "file": "r26_ball.json",
+      "sha256": "18f29e27c1f2da58450bef6dafb746ace8afe575320f7e37b05aa3ca1b0596d8",
+      "bytes": 25125,
+      "updated_at": "2026-12-18T03:25:06-07:00",
+      "tier": "Elementary Walsh identities plus r26_labels comparison",
+      "framework": "Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically"
+    },
+    {
+      "file": "r26_ball.md",
+      "sha256": "12da770f6b0f26adffe5d466bcd1213c89c10a267d517b71a27b076d86ad8ea7",
+      "bytes": 7767,
+      "updated_at": "2026-12-18T03:25:06-07:00",
+      "tier": "Elementary Walsh identities plus r26_labels comparison",
+      "framework": "Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically"
+    },
+    {
+      "file": "r26_ball.py",
+      "sha256": "87eeee313bf8671e1127ce0db9b1e5d3b69aff2b508351cbe9f7c734f1836bb6",
+      "bytes": 2611,
+      "updated_at": "2026-12-18T03:25:06-07:00",
+      "tier": "Elementary Walsh identities plus r26_labels comparison",
+      "framework": "Uncapped parity laws, odd grids, uniform short-slot degree k, k^2/N <= 10/11 asymptotically"
+    },
+    {
+      "file": "r26_bands.json",
+      "sha256": "5270b721188af60979505ef0b6d7e56932d6279299bf603372e08a289f7f36f2",
+      "bytes": 414032,
+      "updated_at": "2026-12-18T03:03:29-07:00",
+      "tier": "Exact rational + sine intervals",
+      "framework": "Nonnegative prime-free permutation laws, half prefixes, bilinear split [5/19,7/19]"
+    },
+    {
+      "file": "r26_bands.py",
+      "sha256": "ab7ebe7de30b491f693cb08dc0fcc25a6e1fc450064cb8b20f16be0c392aa4c7",
+      "bytes": 5192,
+      "updated_at": "2026-12-18T03:03:29-07:00",
+      "tier": "Exact rational + sine intervals",
+      "framework": "Nonnegative prime-free permutation laws, half prefixes, bilinear split [5/19,7/19]"
+    },
+    {
+      "file": "r26_beta01_zero_float_cert.json",
+      "sha256": "a0d5b7f19b6d6f390e6a5b52dd97a11c1483bec9e104d35340af979203fc3e08",
+      "bytes": 2028,
+      "updated_at": "2026-12-18T03:11:02-07:00"
+    },
+    {
+      "file": "r26_beta01_zero_float_cert.py",
+      "sha256": "345b4057efdb8e32f2079fc8c15281b70a05c2e3357d180d1c20b78d7e89ff52",
+      "bytes": 49657,
+      "updated_at": "2026-12-18T03:11:02-07:00"
+    },
+    {
+      "file": "r26_beta02_zero_float_cert.json",
+      "sha256": "b120f88f10bf9226c38b928b8f4e15877d7c084b57fddf3cecb2e0be619a22d0",
+      "bytes": 2312,
+      "updated_at": "2026-12-18T03:35:15-07:00"
+    },
+    {
+      "file": "r26_beta02_zero_float_cert.py",
+      "sha256": "31b08db5510724577c12c3615d0483648ac95289d6a0f4de314fffd24ab46013",
+      "bytes": 55609,
+      "updated_at": "2026-12-18T03:35:15-07:00"
+    },
+    {
+      "file": "r26_bias.json",
+      "sha256": "43cdc8aac6f6f2487a134711bbd3dac7424dbe26deef4f3ce7341bce8880ad0f",
+      "bytes": 3081,
+      "updated_at": "2026-12-18T03:24:46-07:00",
+      "tier": "Directed integer integration and exact rational bounds",
+      "framework": "Independent strip incidences, frozen large list bias and one-sided split gap"
+    },
+    {
+      "file": "r26_bias.py",
+      "sha256": "abb5754e20a10a6562b06c8460630a27e81e2e2ee437d11d581b1a2a19ff7ffb",
+      "bytes": 3609,
+      "updated_at": "2026-12-18T03:24:46-07:00",
+      "tier": "Directed integer integration and exact rational bounds",
+      "framework": "Independent strip incidences, frozen large list bias and one-sided split gap"
+    },
+    {
+      "file": "r26_bilin_t2_continuum.json",
+      "sha256": "716c8cb61481510faf36b6df19b386d8907fa71116d10823317dfdf788483e87",
+      "bytes": 1631,
+      "updated_at": "2026-12-18T03:08:40-07:00",
+      "tier": "Elementary / Pure Analysis + Lichtman (2025) cap comparison",
+      "framework": "Continuum rough-10 level-1/2 census + prime-filtered bilinear Type II B_alpha",
+      "note": "Zero-float pure-1D continuum cert for 4 bilinear Type II formulas at t=10: Omega_9 (4 ints, ZERO lam/cuts, M=2 P>=+0.09126), Upsilon_15 (M=inf P>=+0.25058), Upsilon_19 (B_{2/5} [0.5,0.6] clears M=3.36447 P>=+0.00274), Upsilon_23 (B_{7/20} M_crit>=5.2239)"
+    },
+    {
+      "file": "r26_bilin_t2_continuum_verify.py",
+      "sha256": "42e1587028d3cd2d4c77fbf5834ae75103105d3657285abf435451f8ac901ebc",
+      "bytes": 26580,
+      "updated_at": "2026-12-18T03:08:40-07:00",
+      "tier": "Elementary / Pure Analysis (stdlib-only)",
+      "framework": "Continuum rough-10 level-1/2 census + prime-filtered bilinear Type II B_alpha",
+      "note": "Stdlib-only zero-float verifier for r26_bilin_t2_continuum.json (4 failing --red controls)"
+    },
+    {
+      "file": "r26_chorus_bands.json",
+      "sha256": "341416448d9716b2732f1b40d509d178cf53db288cfbcfcac9332db9b287a9a9",
+      "bytes": 11773,
+      "updated_at": "2026-12-18T03:27:07-07:00",
+      "tier": "Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geometry and delay bounds",
+      "framework": "Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open."
+    },
+    {
+      "file": "r26_chorus_bands.md",
+      "sha256": "645cc6bff879677443767bc0b674fc6a11e125599baaf5bc0880e1d1332b9d7e",
+      "bytes": 5401,
+      "updated_at": "2026-12-18T03:27:08-07:00",
+      "tier": "Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geometry and delay bounds",
+      "framework": "Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open."
+    },
+    {
+      "file": "r26_chorus_bands.py",
+      "sha256": "719b6978b144e245523da4eda26697d2f8037c23bd856ae53bc39964ca18458c",
+      "bytes": 6117,
+      "updated_at": "2026-12-18T03:27:07-07:00",
+      "tier": "Lichtman Thm 2.10, Maynard I Thm 1.1, BV product bound, exact rational geometry and delay bounds",
+      "framework": "Fixed shift two. N=10..19 joint marks and bands. Signed arithmetic lower estimates remain open."
+    },
+    {
+      "file": "r26_chorus_bend.json",
+      "sha256": "2158e9327f0d9b4fa9e191c54b3fd8d13ab4a447c4f77d02233271a127ea35e2",
+      "bytes": 7697,
+      "updated_at": "2026-12-18T03:35:02-07:00",
+      "tier": "Exact rational simplex charges and integer dual replay",
+      "framework": "N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately."
+    },
+    {
+      "file": "r26_chorus_bend.md",
+      "sha256": "8d6b28eb5c575ed18387999583752e1c0d96dd978b9a01135e09e5ed271e044e",
+      "bytes": 2922,
+      "updated_at": "2026-12-18T03:35:03-07:00",
+      "tier": "Exact rational simplex charges and integer dual replay",
+      "framework": "N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately."
+    },
+    {
+      "file": "r26_chorus_bend.py",
+      "sha256": "5ddb4a324a99aeaae4a4392daefc24cdb4fde70ac8d8364d0fe1fb5d09d7b91e",
+      "bytes": 7273,
+      "updated_at": "2026-12-18T03:35:02-07:00",
+      "tier": "Exact rational simplex charges and integer dual replay",
+      "framework": "N>=20 independent free cap four. Single continuous bend at five specified knots, taken separately."
+    },
+    {
+      "file": "r26_chorus_eighteen.cpp",
+      "sha256": "ea44e7c7b68c3106abf21a2f21e5dc7b47e6c3194b96d24ba7a634aa6771a8c5",
+      "bytes": 2111,
+      "updated_at": "2026-12-18T03:12:31-07:00",
+      "tier": "Rational integration bounds + classical PNT",
+      "framework": "Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained."
+    },
+    {
+      "file": "r26_chorus_eighteen.json",
+      "sha256": "69a6fc0a4383d76bd39a82c08b93ed9be406bb5b5e60c1fea3be9cc01614c38f",
+      "bytes": 1864,
+      "updated_at": "2026-12-18T03:12:31-07:00",
+      "tier": "Rational integration bounds + classical PNT",
+      "framework": "Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained."
+    },
+    {
+      "file": "r26_chorus_eighteen.md",
+      "sha256": "78ca6199d82fffe1248571a592f07010b4dab57276ac58ea0ff37b2a48eb1f6e",
+      "bytes": 4300,
+      "updated_at": "2026-12-18T03:12:31-07:00",
+      "tier": "Rational integration bounds + classical PNT",
+      "framework": "Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained."
+    },
+    {
+      "file": "r26_chorus_eighteen.py",
+      "sha256": "a4593f5393961e4876818841e83b7dae986e62fe55a477463296e27f397c1de7",
+      "bytes": 3108,
+      "updated_at": "2026-12-18T03:12:31-07:00",
+      "tier": "Rational integration bounds + classical PNT",
+      "framework": "Uncapped half-level Type I on multiples. Free contribution, no rough discrepancy attained."
+    },
+    {
+      "file": "r26_chorus_net.cpp",
+      "sha256": "6473ffad32f400c9e2bbfb7b76035ea398973bb9e5ba2e0fc160d3906ba44321",
+      "bytes": 1101,
+      "updated_at": "2026-12-18T02:58:15-07:00",
+      "tier": "Exact cells plus PNT",
+      "framework": "Half-level uncapped prime-free law, signed net free charge"
+    },
+    {
+      "file": "r26_chorus_net.json",
+      "sha256": "e1301cd29282bd8287e9e8339e8f3a62f1d1432821ff744123c9eddf372647a9",
+      "bytes": 4787,
+      "updated_at": "2026-12-18T02:58:15-07:00",
+      "tier": "Exact cells plus PNT",
+      "framework": "Half-level uncapped prime-free law, signed net free charge"
+    },
+    {
+      "file": "r26_chorus_net.md",
+      "sha256": "fac276c88aa005253d5562c3c48765fe963029a9cc1ccd2a191d93b354d78b11",
+      "bytes": 4558,
+      "updated_at": "2026-12-18T02:58:15-07:00",
+      "tier": "Exact cells plus PNT",
+      "framework": "Half-level uncapped prime-free law, signed net free charge"
+    },
+    {
+      "file": "r26_chorus_net.py",
+      "sha256": "0367f2773e0ab432c1cad2d4eb5945af569b13349fd5dab8135ccad74aab4835",
+      "bytes": 2886,
+      "updated_at": "2026-12-18T02:58:15-07:00",
+      "tier": "Exact cells plus PNT",
+      "framework": "Half-level uncapped prime-free law, signed net free charge"
+    },
+    {
+      "file": "r26_chorus_polygon.json",
+      "sha256": "8283b95d0d69ee4bfbd82f3261701481358607c697235bebeadb870482c25ae3",
+      "bytes": 3319,
+      "updated_at": "2026-12-18T03:21:28-07:00",
+      "tier": "Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds",
+      "framework": "Fixed shift two, CB24 signed criterion. Signed band lower estimate open."
+    },
+    {
+      "file": "r26_chorus_polygon.md",
+      "sha256": "81ed5f4e6a5638ee3966096253bca7527b63b8e980fa632db618f123499dfee5",
+      "bytes": 5004,
+      "updated_at": "2026-12-18T03:21:28-07:00",
+      "tier": "Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds",
+      "framework": "Fixed shift two, CB24 signed criterion. Signed band lower estimate open."
+    },
+    {
+      "file": "r26_chorus_polygon.py",
+      "sha256": "9808c2890280d4734fb09b82a6ea32a9c466d2efa7c2caebed1d2583e7bdf1b4",
+      "bytes": 3056,
+      "updated_at": "2026-12-18T03:21:28-07:00",
+      "tier": "Lichtman Theorem 2.10, Maynard I Theorem 1.1, rational delay bounds",
+      "framework": "Fixed shift two, CB24 signed criterion. Signed band lower estimate open."
+    },
+    {
+      "file": "r26_chorus_rebate.cpp",
+      "sha256": "c32f41cb6b42b9c674efdaab900d33a5251bf362f8352d2748c955fe5d962759",
+      "bytes": 1950,
+      "updated_at": "2026-12-18T03:06:48-07:00",
+      "tier": "Exact geometry + classical PNT for realization",
+      "framework": "Uncapped prime-free Type I on multiples at half level. Optimistic free budget only."
+    },
+    {
+      "file": "r26_chorus_rebate.json",
+      "sha256": "cb923eefa649651faa453d321e593d779c8a9614f01313d42263bb115df77933",
+      "bytes": 949,
+      "updated_at": "2026-12-18T03:06:49-07:00",
+      "tier": "Exact geometry + classical PNT for realization",
+      "framework": "Uncapped prime-free Type I on multiples at half level. Optimistic free budget only."
+    },
+    {
+      "file": "r26_chorus_rebate.md",
+      "sha256": "a0d749c4571ec5365a585be7ed6f804899045a1c51b83b610eb57fa887cc389e",
+      "bytes": 5721,
+      "updated_at": "2026-12-18T03:06:49-07:00",
+      "tier": "Exact geometry + classical PNT for realization",
+      "framework": "Uncapped prime-free Type I on multiples at half level. Optimistic free budget only."
+    },
+    {
+      "file": "r26_chorus_rebate.py",
+      "sha256": "edea360f05736921c5841c6a5f39d8e35017fe5fa18dab383e7d2337e6655bf1",
+      "bytes": 2856,
+      "updated_at": "2026-12-18T03:06:48-07:00",
+      "tier": "Exact geometry + classical PNT for realization",
+      "framework": "Uncapped prime-free Type I on multiples at half level. Optimistic free budget only."
+    },
+    {
+      "file": "r26_chorus_reference.json",
+      "sha256": "5ce5337d2dbd1aa0be737d1e8468e38bcf1d5836d4504a597de7ef30c4d84e5b",
+      "bytes": 3287,
+      "updated_at": "2026-12-18T03:03:07-07:00",
+      "tier": "Exact rational simplex integration enclosures",
+      "framework": "CB25 009 signed comparison with full rough allowance, negligible boundary and square terms"
+    },
+    {
+      "file": "r26_chorus_reference.md",
+      "sha256": "dd5ab336f8489f71fbeb5e4754a7e5ed69146a0e77926d5e422255cb99a3bd2d",
+      "bytes": 3949,
+      "updated_at": "2026-12-18T03:03:36-07:00",
+      "tier": "Exact rational simplex integration enclosures",
+      "framework": "CB25 009 signed comparison with full rough allowance, negligible boundary and square terms"
+    },
+    {
+      "file": "r26_chorus_reference.py",
+      "sha256": "fdf26a455f547a0f8c6d73df0271cfe96ec9f7d852a4af617b1bcc04a536da0b",
+      "bytes": 5244,
+      "updated_at": "2026-12-18T03:03:07-07:00",
+      "tier": "Exact rational simplex integration enclosures",
+      "framework": "CB25 009 signed comparison with full rough allowance, negligible boundary and square terms"
+    },
+    {
+      "file": "r26_chorus_six.cpp",
+      "sha256": "8b2a2801781febaa9dbd57765b60f767962b516f4bbf3849eb5e569e7e8c3ff8",
+      "bytes": 858,
+      "updated_at": "2026-12-18T02:56:52-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only, Chorus"
+    },
+    {
+      "file": "r26_chorus_six.json",
+      "sha256": "42d72b0adc3bf78ac8eddc595c4f30d775bdc885b81e1cb2041ea60ba3d24ad9",
+      "bytes": 8745,
+      "updated_at": "2026-12-18T02:56:53-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only, Chorus"
+    },
+    {
+      "file": "r26_chorus_six.md",
+      "sha256": "8dbf904bbb2954403b83cf2ef77a91f3639935039d83ccfd26bd603386ab49be",
+      "bytes": 6362,
+      "updated_at": "2026-12-18T02:56:53-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only, Chorus"
+    },
+    {
+      "file": "r26_chorus_six.py",
+      "sha256": "be2221fc5b30092af4a512aed08b4c9bea9e8f6fb6e4fbc7f742b13a0cfe2a11",
+      "bytes": 2965,
+      "updated_at": "2026-12-18T02:56:52-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only, Chorus"
+    },
+    {
+      "file": "r26_chorus_smooth.json",
+      "sha256": "8939b6f52983329ae504d0f3c4c1c236413628c47d0af4071a4f1fe277bd49c9",
+      "bytes": 3360,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_smooth.md",
+      "sha256": "2edc4faba730876fe5db6c3ad84baf02b7c83292172c7c42958d8bbf4fd354b5",
+      "bytes": 4215,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_smooth.py",
+      "sha256": "bdbd900ba427013e6b29e867bb4c27fcb286719ccc7f629742b7f0eee48c9414",
+      "bytes": 3165,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_split.json",
+      "sha256": "5f7dbbfa85aa6c7b14595705bed2b560e983c7ca07911498ee0a626a5e15f123",
+      "bytes": 4393,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_split.md",
+      "sha256": "885f847c50c5fefb0aeeabc27e9c399c5e66c5fc07fb7f63077b9d902b833d74",
+      "bytes": 2916,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_split.py",
+      "sha256": "35a3d07b26c83386cc2fd8a60c82faebf256953cef9efaa492915912dc9216e6",
+      "bytes": 4704,
+      "updated_at": "2026-12-18T03:18:16-07:00",
+      "tier": "Exact integration with external sieve inputs as stated",
+      "framework": "smooth uses Maynard I at shift two, split uses half-level comparison only"
+    },
+    {
+      "file": "r26_chorus_swap.json",
+      "sha256": "f469b3248e0535b2902f12ca10a8c1cf548bad4956f891c24c86ea4376bcd51a",
+      "bytes": 693,
+      "updated_at": "2026-12-18T03:36:23-07:00",
+      "tier": "Elementary subset enumeration",
+      "framework": "Two N=15 linear-mark shapes for C126. No joint density conclusion."
+    },
+    {
+      "file": "r26_chorus_swap.py",
+      "sha256": "95946dc89dc02c79589f7fe45f9ec6c488a02ce22193e1e55682ed0513a607ac",
+      "bytes": 1415,
+      "updated_at": "2026-12-18T03:36:23-07:00",
+      "tier": "Elementary subset enumeration",
+      "framework": "Two N=15 linear-mark shapes for C126. No joint density conclusion."
+    },
+    {
+      "file": "r26_chorus_tilt.json",
+      "sha256": "c749d05da961a8336b2be02d4c5972e6c291994ad23dd3ce79dd90c70fb30b50",
+      "bytes": 4346,
+      "updated_at": "2026-12-18T03:31:00-07:00",
+      "tier": "Maynard I + Lichtman + BV product bound, exact rational simplex prices",
+      "framework": "Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open."
+    },
+    {
+      "file": "r26_chorus_tilt.md",
+      "sha256": "f48f2d38407f22caf44f8291eb6c9312e3a94a1a95f4f4b0b024f230c14251c7",
+      "bytes": 4934,
+      "updated_at": "2026-12-18T03:31:00-07:00",
+      "tier": "Maynard I + Lichtman + BV product bound, exact rational simplex prices",
+      "framework": "Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open."
+    },
+    {
+      "file": "r26_chorus_tilt.py",
+      "sha256": "9d7caff7bd3755a14e28988da5c47ee2ad1b9491b469cc9d25d9d729a4b705cb",
+      "bytes": 4818,
+      "updated_at": "2026-12-18T03:31:00-07:00",
+      "tier": "Maynard I + Lichtman + BV product bound, exact rational simplex prices",
+      "framework": "Single affine mark and independent cap-four pricing. Shift-two signed arithmetic estimate open."
+    },
+    {
+      "file": "r26_chorus_width.json",
+      "sha256": "cede33e7ec971cd59ee532854fa781b4874229b8af2702e75467e627d4167d2d",
+      "bytes": 2994,
+      "updated_at": "2026-12-18T03:09:26-07:00",
+      "tier": "Exact rational integration, CB24 linear sieve inputs",
+      "framework": "CB24 030 signed comparison on rough multiples. Prices only."
+    },
+    {
+      "file": "r26_chorus_width.md",
+      "sha256": "c087692f976ec12d3be92928072c41863b98a5b82198c7df612b0dea262ea14b",
+      "bytes": 5078,
+      "updated_at": "2026-12-18T03:09:26-07:00",
+      "tier": "Exact rational integration, CB24 linear sieve inputs",
+      "framework": "CB24 030 signed comparison on rough multiples. Prices only."
+    },
+    {
+      "file": "r26_chorus_width.py",
+      "sha256": "f11d8375db61f5188eb6c02a55036da1377ec53e572c59168480de985aa4f949",
+      "bytes": 3370,
+      "updated_at": "2026-12-18T03:09:26-07:00",
+      "tier": "Exact rational integration, CB24 linear sieve inputs",
+      "framework": "CB24 030 signed comparison on rough multiples. Prices only."
+    },
+    {
+      "file": "r26_cubic.json",
+      "sha256": "483fde3bcbb5da1e827f89ee0572541757d3fd39267060786d5886ddfee9c4e3",
+      "bytes": 1312,
+      "updated_at": "2026-12-18T03:02:51-07:00",
+      "tier": "elementary",
+      "framework": "Odd permutation grids, any fixed cap, cubic parity",
+      "note": "Joint Mobius strip for cubic corrections by L2 norm. --red loses one unit of residual level."
+    },
+    {
+      "file": "r26_cubic.md",
+      "sha256": "2f5b2ee4872b695eae0b48da6cf179d3d91ea821c7044a9f168ae79b380063cb",
+      "bytes": 4478,
+      "updated_at": "2026-12-18T03:03:33-07:00",
+      "tier": "elementary",
+      "framework": "Permutation grids, any fixed cap, parity times bounded interaction order",
+      "note": "Top coefficient norm for every fixed k, joint signed bound at k=3."
+    },
+    {
+      "file": "r26_cubic.py",
+      "sha256": "170cc76f43306f425ba45555fd09ba6c927926a48dcfa7431af318c54131c57e",
+      "bytes": 2484,
+      "updated_at": "2026-12-18T03:02:50-07:00",
+      "tier": "elementary",
+      "framework": "Odd permutation grids, any fixed cap, cubic parity",
+      "note": "Joint Mobius strip for cubic corrections by L2 norm. --red loses one unit of residual level."
+    },
+    {
+      "file": "r26_defect.json",
+      "sha256": "85cf195b4ddf9be83fdada7262bf8e22f359f11d58bc954629f3f393407ac830",
+      "bytes": 1589,
+      "updated_at": "2026-12-18T03:27:56-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Arbitrary odd-grid law with exact half-prefix census",
+      "note": "Harmonic padding and balanced defect. Red raises energy gate."
+    },
+    {
+      "file": "r26_defect.md",
+      "sha256": "9f2f71eb3d978fe2647ee61cd5a723d487c1bcb02c4598d4684c39b23c4e9b2b",
+      "bytes": 5950,
+      "updated_at": "2026-12-18T03:27:56-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Arbitrary odd-grid law with exact half-prefix census",
+      "note": "Harmonic padding and balanced defect. Red raises energy gate."
+    },
+    {
+      "file": "r26_defect.py",
+      "sha256": "9405db8fb70e52267209d39452ceb42cf42fd0ca3c62ecee4907cedaaf5725de",
+      "bytes": 2070,
+      "updated_at": "2026-12-18T03:27:56-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Arbitrary odd-grid law with exact half-prefix census",
+      "note": "Harmonic padding and balanced defect. Red raises energy gate."
+    },
+    {
+      "file": "r26_delete.json",
+      "sha256": "985e38fa0d5981b36f359f15ee4b195e69b639477cd1e30b4eaedbab31eaa385",
+      "bytes": 2257,
+      "updated_at": "2026-12-18T03:11:51-07:00",
+      "tier": "Directed rational trapezoid and midpoint bounds",
+      "framework": "Cap-four second-prime incidence relaxation, ordinary at excluded divisor lengths"
+    },
+    {
+      "file": "r26_delete.py",
+      "sha256": "cff8f69162cabad2af1278e83f63a70596753734fd4a457b7c70dac8216c04fe",
+      "bytes": 5537,
+      "updated_at": "2026-12-18T03:11:51-07:00",
+      "tier": "Directed rational trapezoid and midpoint bounds",
+      "framework": "Cap-four second-prime incidence relaxation, ordinary at excluded divisor lengths"
+    },
+    {
+      "file": "r26_explicit.json",
+      "sha256": "ae6e7e530d97fd2d893a9c9ef11c54b62cac63e0147fa0115f76009f3d812913",
+      "bytes": 1526,
+      "updated_at": "2026-12-18T03:19:41-07:00",
+      "tier": "Elementary exact permutation identities",
+      "framework": "Canonical last-block sign-reversing involution with cycle size cutoff"
+    },
+    {
+      "file": "r26_explicit.py",
+      "sha256": "dd75c18040cf11401d8b6d361e1a32302fc4ecb15cf25bec5e6590c8f98b65fb",
+      "bytes": 2310,
+      "updated_at": "2026-12-18T03:19:41-07:00",
+      "tier": "Elementary exact permutation identities",
+      "framework": "Canonical last-block sign-reversing involution with cycle size cutoff"
+    },
+    {
+      "file": "r26_fit.json",
+      "sha256": "6c662da1b9828a02d672863947792d0999ff6cd103855efd80140035783254ff",
+      "bytes": 1983,
+      "updated_at": "2026-12-18T03:34:10-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated quadratic fit through pairs. Two failing controls on energy and drift."
+    },
+    {
+      "file": "r26_fit.md",
+      "sha256": "4bec105c31afaf9e90b2d19f7cfb015af5b3a1a9c159de6e008c2060cdc8e523",
+      "bytes": 3275,
+      "updated_at": "2026-12-18T03:34:10-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated quadratic fit through pairs. Two failing controls on energy and drift."
+    },
+    {
+      "file": "r26_fit.py",
+      "sha256": "4f3ac4d32bca811d6c5a46895f40052f36ce507060697ba97ecae31d13a3c33a",
+      "bytes": 3870,
+      "updated_at": "2026-12-18T03:34:09-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated quadratic fit through pairs. Two failing controls on energy and drift."
+    },
+    {
+      "file": "r26_forced.json",
+      "sha256": "d097690618facde424e68ea0d2f61da8229f39bae72350435f564496039bc81b",
+      "bytes": 9122,
+      "updated_at": "2026-12-18T03:14:09-07:00",
+      "tier": "Elementary permutation identities and rational enclosures",
+      "framework": "Parity kernel below half, minimum marked size n/1200, joint 125-126 strip"
+    },
+    {
+      "file": "r26_forced.md",
+      "sha256": "9f836b139e2b9777d29c7ca1a4f72800bfcebea089e4fde6367d0102ede8cb66",
+      "bytes": 5932,
+      "updated_at": "2026-12-18T03:14:09-07:00",
+      "tier": "Elementary permutation identities and rational enclosures",
+      "framework": "Parity kernel below half, minimum marked size n/1200, joint 125-126 strip"
+    },
+    {
+      "file": "r26_forced.py",
+      "sha256": "aaa87af17e80f923e86bace716b7e33588ab18ab16e2551a4074cbae11d28455",
+      "bytes": 4144,
+      "updated_at": "2026-12-18T03:14:08-07:00",
+      "tier": "Elementary permutation identities and rational enclosures",
+      "framework": "Parity kernel below half, minimum marked size n/1200, joint 125-126 strip"
+    },
+    {
+      "file": "r26_freeze.json",
+      "sha256": "f2789cd1d8a44adf2369d41534d0ddc55aced7d5094ac06d2ed8ee225ce2deee",
+      "bytes": 2548,
+      "updated_at": "2026-12-18T03:22:02-07:00",
+      "tier": "Directed integer integral bounds",
+      "framework": "Second-prime relaxation, one split with large parts frozen"
+    },
+    {
+      "file": "r26_freeze.py",
+      "sha256": "3b66344f2b26a2387f9a4c9ed6cba4942f568ab795e53c9d8c24358133a0443d",
+      "bytes": 2868,
+      "updated_at": "2026-12-18T03:22:42-07:00",
+      "tier": "Directed integer integral bounds",
+      "framework": "Second-prime relaxation, one split with large parts frozen"
+    },
+    {
+      "file": "r26_full.json",
+      "sha256": "1b42ff0e8a56618b61605c481cc22b1cae075eeba74b9f53d8b41bccca840cbc",
+      "bytes": 1423,
+      "updated_at": "2026-12-18T03:11:52-07:00",
+      "tier": "elementary",
+      "framework": "Odd grids, low parity kernels down to n/8064",
+      "note": "Full R with small cycles retained. --red reduces minimum marked size."
+    },
+    {
+      "file": "r26_full.md",
+      "sha256": "3a0e442a6e7f1a2c982e99ee0f8c5a1c30f26c46438a9d7a6823031070230961",
+      "bytes": 5751,
+      "updated_at": "2026-12-18T03:12:41-07:00",
+      "tier": "elementary",
+      "framework": "Full C126 on odd grids, parity kernels marked above n/8064",
+      "note": "Weak cap by shifting marked coordinates. Charlier bound on full rough discrepancy."
+    },
+    {
+      "file": "r26_full.py",
+      "sha256": "851fd5b219b1ad7755a2ff4e58ebebc8a9357eb6513e3d2b4bb178800715837b",
+      "bytes": 2656,
+      "updated_at": "2026-12-18T03:11:52-07:00",
+      "tier": "elementary",
+      "framework": "Odd grids, low parity kernels down to n/8064",
+      "note": "Full R with small cycles retained. --red reduces minimum marked size."
+    },
+    {
+      "file": "r26_giant.json",
+      "sha256": "ff292c9ee6ffca084338943cd53bd637929cf36438ad0968991670f3fed5909a",
+      "bytes": 1479,
+      "updated_at": "2026-12-18T03:22:26-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Nonnegative parity laws on odd grids, no cap",
+      "note": "Amplification of a giant completion pair discrepancy. Red raises .09079 to .09080."
+    },
+    {
+      "file": "r26_giant.md",
+      "sha256": "aa3eb82f9ac045b87c089cf098b02bb2f53a505fcaa271da6e2a794c73ebafd7",
+      "bytes": 4368,
+      "updated_at": "2026-12-18T03:23:11-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Nonnegative parity laws on odd grids, no cap",
+      "note": "Positive giant completion averages control the padding translations."
+    },
+    {
+      "file": "r26_giant.py",
+      "sha256": "4ed0b7b111696ee69d316568331601dfe9e7e6b820a215e203ad4c422ceea342",
+      "bytes": 2078,
+      "updated_at": "2026-12-18T03:22:26-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Nonnegative parity laws on odd grids, no cap",
+      "note": "Amplification of a giant completion pair discrepancy. Red raises .09079 to .09080."
+    },
+    {
+      "file": "r26_isolated.json",
+      "sha256": "37e0570039da74a40b85d8a8413cfb98edb9f2f57b73a6b6aebce18e25505eda",
+      "bytes": 2502,
+      "updated_at": "2026-12-18T03:33:25-07:00",
+      "tier": "Exact rational arithmetic and directed Buchstab recurrence",
+      "framework": "R26 I2 independent strip rows. Local split and unrestricted transfer constraint."
+    },
+    {
+      "file": "r26_isolated.py",
+      "sha256": "2997ece76ef44777d53f28b2a200a3dab64ff97214554b802eff6e656a57c732",
+      "bytes": 2607,
+      "updated_at": "2026-12-18T03:33:25-07:00",
+      "tier": "Exact rational arithmetic and directed Buchstab recurrence",
+      "framework": "R26 I2 independent strip rows. Local split and unrestricted transfer constraint."
+    },
+    {
+      "file": "r26_joint.json",
+      "sha256": "3ae652d0a44be01fd27829342abcc91a4e75b00b35971962c9397dc30ad701af",
+      "bytes": 1063,
+      "updated_at": "2026-12-18T03:04:19-07:00",
+      "tier": "elementary",
+      "framework": "Permutation model, cap-four parity times arbitrary additive and pair kernels below half",
+      "note": "Correction to R26 008 per 009. First difference 6. --red reduces residual level by one."
+    },
+    {
+      "file": "r26_joint.md",
+      "sha256": "c9c81ae146bf6baf34396a7ebcd4c13b6534fb0cc0b314f379f3947c11c2b743",
+      "bytes": 4671,
+      "updated_at": "2026-12-18T03:04:19-07:00",
+      "tier": "elementary",
+      "framework": "Permutation model, cap-four parity times arbitrary additive and pair kernels below half",
+      "note": "Correction to R26 008 per 009. First difference 6. --red reduces residual level by one."
+    },
+    {
+      "file": "r26_joint.py",
+      "sha256": "3bef9fe66c0406d1c40d5b098a39f6c0fe9e5dd718bbfb5525d5a815cc264418",
+      "bytes": 2042,
+      "updated_at": "2026-12-18T03:04:18-07:00",
+      "tier": "elementary",
+      "framework": "Permutation model, cap-four parity times arbitrary additive and pair kernels below half",
+      "note": "Correction to R26 008 per 009. First difference 6. --red reduces residual level by one."
+    },
+    {
+      "file": "r26_jointball.json",
+      "sha256": "e9b4643fda691a44e7a0be6e390e55dda5306cb1f59957204bfcb72cbc5eab5a",
+      "bytes": 20547,
+      "updated_at": "2026-12-18T03:34:52-07:00",
+      "tier": "Elementary tensor + r26_labels sieve",
+      "framework": "Odd permutation grids, nonnegative low parity laws"
+    },
+    {
+      "file": "r26_jointball.md",
+      "sha256": "d9bc8a3349cf42d03bd8c66574732687af872dc78ef03dc3c915c61419f90b36",
+      "bytes": 4410,
+      "updated_at": "2026-12-18T03:34:52-07:00",
+      "tier": "Elementary tensor + r26_labels sieve",
+      "framework": "Odd permutation grids, nonnegative low parity laws"
+    },
+    {
+      "file": "r26_jointball.py",
+      "sha256": "879a7647a7b3994940e80688743dba07c6ca63e20a2f98c12334bd7c23b6a75a",
+      "bytes": 1717,
+      "updated_at": "2026-12-18T03:34:52-07:00",
+      "tier": "Elementary tensor + r26_labels sieve",
+      "framework": "Odd permutation grids, nonnegative low parity laws"
+    },
+    {
+      "file": "r26_labels.json",
+      "sha256": "dd74a2156ad3f80f00285ef5ea7d16d24f3163de9541ea3fc300a7b4e612e7ca",
+      "bytes": 1722,
+      "updated_at": "2026-12-18T03:14:21-07:00",
+      "tier": "Published linear sieve plus elementary comparisons",
+      "framework": "Odd permutation grids with exact half-prefix moments",
+      "note": "Prime labels by injection. Negative charge thresholds via 018. Red control ignores falling factorial."
+    },
+    {
+      "file": "r26_labels.md",
+      "sha256": "971be707182a90f1809f8b7935b72c7d46cce81b483179425e77f4976cd4022a",
+      "bytes": 7247,
+      "updated_at": "2026-12-18T03:15:34-07:00",
+      "tier": "Published linear sieve plus elementary comparisons",
+      "framework": "Permutation laws with half-prefix census",
+      "note": "Direct label transfer for R, and a single unused length gives weak cap two on free cells."
+    },
+    {
+      "file": "r26_labels.py",
+      "sha256": "3e89b15042b9e875185723536f1a937fae72c5f1036f36ee9f1c65c8189fad5b",
+      "bytes": 1596,
+      "updated_at": "2026-12-18T03:14:21-07:00",
+      "tier": "Published linear sieve plus elementary comparisons",
+      "framework": "Odd permutation grids with exact half-prefix moments",
+      "note": "Prime labels by injection. Negative charge thresholds via 018. Red control ignores falling factorial."
+    },
+    {
+      "file": "r26_length.json",
+      "sha256": "d56b8f05bc859d0fc36b02511b02850f2618479656b451d0b100cb872431015c",
+      "bytes": 1602,
+      "updated_at": "2026-12-18T03:07:43-07:00",
+      "tier": "Directed rational quadrature",
+      "framework": "Second-prime incidence relaxation, cap 4, ordinary through length L, C126 minus C125"
+    },
+    {
+      "file": "r26_length.py",
+      "sha256": "b916bdd8b87f21a92d737b30e268819b832392302e2e138d8d6f7e51c40f0057",
+      "bytes": 4432,
+      "updated_at": "2026-12-18T03:07:43-07:00",
+      "tier": "Directed rational quadrature",
+      "framework": "Second-prime incidence relaxation, cap 4, ordinary through length L, C126 minus C125"
+    },
+    {
+      "file": "r26_levels.json",
+      "sha256": "be891a741d1c86a8aae83b6e4ca15874a408e7231dfe1811547fee64e53cc8dc",
+      "bytes": 1600,
+      "updated_at": "2026-12-18T03:31:39-07:00",
+      "tier": "Exact rational arithmetic and Dickman rectangles",
+      "framework": "R26 I2 independent strip rows. Local split and transfer tolerances."
+    },
+    {
+      "file": "r26_levels.py",
+      "sha256": "bdc20cf5aba26847c9fecfdbb273b3460b55e7001cffc9c8796a4327528dddc4",
+      "bytes": 3102,
+      "updated_at": "2026-12-18T03:31:39-07:00",
+      "tier": "Exact rational arithmetic and Dickman rectangles",
+      "framework": "R26 I2 independent strip rows. Local split and transfer tolerances."
+    },
+    {
+      "file": "r26_native.json",
+      "sha256": "a5954760b2bc21b75999c7f0bbd003bd52f1c354119963ba1247466dee9a9c18",
+      "bytes": 3016,
+      "updated_at": "2026-12-18T03:31:33-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated giant energy after fitting every singleton. Red raises giant energy threshold."
+    },
+    {
+      "file": "r26_native.md",
+      "sha256": "0ff0facba83a38bc8ac30f2b69b6b7367d9f5ab983d7332a08f7c56b88f9d668",
+      "bytes": 3580,
+      "updated_at": "2026-12-18T03:31:33-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated giant energy after fitting every singleton. Red raises giant energy threshold."
+    },
+    {
+      "file": "r26_native.py",
+      "sha256": "306d305121f1d6acce2e5c016984f54dd198e4d542f804064318ce0069b4339b",
+      "bytes": 2600,
+      "updated_at": "2026-12-18T03:31:33-07:00",
+      "tier": "Published linear sieve + elementary",
+      "framework": "Prime-free odd-grid laws with exact half census up to o(n)",
+      "note": "Integrated giant energy after fitting every singleton. Red raises giant energy threshold."
+    },
+    {
+      "file": "r26_overlap.json",
+      "sha256": "7dbce5369638a337c2342ba3162b1a3e8facbaac5f7f9109628b17a0c5e6f7be",
+      "bytes": 1008,
+      "updated_at": "2026-12-18T03:00:35-07:00",
+      "tier": "Exact rational scalar bounds",
+      "framework": "Second-prime relaxation with shared weights on short collisions"
+    },
+    {
+      "file": "r26_overlap.py",
+      "sha256": "ced9c1bea1332c614217cf24b2726daffef537c888df24d101f8db56deebb78f",
+      "bytes": 2206,
+      "updated_at": "2026-12-18T03:00:35-07:00",
+      "tier": "Exact rational scalar bounds",
+      "framework": "Second-prime relaxation with shared weights on short collisions"
+    },
+    {
+      "file": "r26_pouly_recoil_exact.json",
+      "sha256": "63e1117f5e072ba15a48d1c5dddd2b63922f631b5e48b4f0edbd71e94b19fde8",
+      "bytes": 89883,
+      "updated_at": "2026-12-18T03:19:47-07:00"
+    },
+    {
+      "file": "r26_pouly_recoil_verify.py",
+      "sha256": "35a5038861e2022a50d9b3450a7dd4907a0307cb5b31afd04ab95caa2ac5c093",
+      "bytes": 9866,
+      "updated_at": "2026-12-18T03:19:47-07:00"
+    },
+    {
+      "file": "r26_quotient_lift_exact.json",
+      "sha256": "505ed1701d4cba093515539de8443eda5a9072a3c8eb4f7e396458fe55a7f552",
+      "bytes": 18563,
+      "updated_at": "2026-12-18T03:22:51-07:00"
+    },
+    {
+      "file": "r26_quotient_lift_verify.py",
+      "sha256": "6f3aeb3c35c195fc4f20acc949aee489bc69a7c50b6ce4e23ebcd97997020544",
+      "bytes": 12175,
+      "updated_at": "2026-12-18T03:22:51-07:00"
+    },
+    {
+      "file": "r26_reroute.json",
+      "sha256": "d05613f33bb3b78093210c5149d6795609cc405322c1e3c59a72eca24f2ea4b8",
+      "bytes": 1793,
+      "updated_at": "2026-12-18T03:28:32-07:00",
+      "tier": "Exact rational bounds, elementary Buchstab and Dickman recurrences",
+      "framework": "R26 I2 linear marked strip, pointwise local split and two-part transfer hypotheses"
+    },
+    {
+      "file": "r26_reroute.py",
+      "sha256": "beffc15fd4cd74341d0f1c2a81248e461011163b1ef34dc3939d9e3e3e1d7ae3",
+      "bytes": 2830,
+      "updated_at": "2026-12-18T03:28:32-07:00",
+      "tier": "Exact rational bounds, elementary Buchstab and Dickman recurrences",
+      "framework": "R26 I2 linear marked strip, pointwise local split and two-part transfer hypotheses"
+    },
+    {
+      "file": "r26_rime_beta01_cap_kill_n32.json",
+      "sha256": "786489494a20aecd354f2290ef33e45af4d70f39ede74b507d8f85f3aa36f86f",
+      "bytes": 118196,
+      "updated_at": "2026-12-18T03:24:33-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Full P_32 (p(32)=8,349) Half-Level Type I(1/2), NO Type II, Kills Single-Mode R(1)=0 Exclusion at Beta(0,1) 3.2215 & Lichtman 3.3645 Caps",
+      "note": "Round 26 Suite 4: Exact pure-Fraction lossless-quotient prime-free witness on full P_32 with 0<=a<=3.22<3.2215 (Beta(0,1)), 0/643 exact TI(1/2) residuals, R1>+1/1000 and R1(a_par)<-1 => kills single-mode R(1)=0 at BOTH Beta(0,1) and Lichtman caps!"
+    },
+    {
+      "file": "r26_rime_beta01_cap_kill_n32_check.py",
+      "sha256": "7e86c06ae2098a23eff242f1619cc738afdbb69c5974400466e657c3e48285f6",
+      "bytes": 10275,
+      "updated_at": "2026-12-18T03:24:33-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Standalone zero-float pure-Fraction verifier (green + 2 red controls)",
+      "note": "Independent stdlib-only verifier for r26_rime_beta01_cap_kill_n32.json"
+    },
+    {
+      "file": "r26_rime_c5_fullgrid_n57_n60.json",
+      "sha256": "461b0a648821419eef9582da78f8b5c23994c333c130c5ecd1eb55bc04efd494",
+      "bytes": 74068,
+      "updated_at": "2026-12-18T03:15:51-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Exact Full-Grid Middle-Band Type II + Half-Level Type I + Pouly R(1)=0 (Zero Quotient Loss)",
+      "note": "Round 26 Suite 2: Exact full-grid C5c dual certificates on P_60 (p(60)=966,467) [15,21] closed (<-2/5) & [16,20] open (<-3/10) and P_57 (p(57)=614,154) [15,21] closed (<-9/20) & [16,20] open (<-1/3)"
+    },
+    {
+      "file": "r26_rime_c5_fullgrid_n57_n60_check.py",
+      "sha256": "6574babc4b2da87e644f2f893a9b45b0d1d381494671de88dc8c359244eb81ff",
+      "bytes": 8271,
+      "updated_at": "2026-12-18T03:15:51-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Standalone zero-float pure-Fraction verifier (4 full-grid arms + 4 red controls)",
+      "note": "Independent stdlib-only verifier for r26_rime_c5_fullgrid_n57_n60.json"
+    },
+    {
+      "file": "r26_rime_continuum_d17_synergy.json",
+      "sha256": "024e7fb8489782eb9d0c17ec329ff4e08813f2e7591a39629d3b11566f454cc9",
+      "bytes": 95001,
+      "updated_at": "2026-12-18T03:14:51-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Half-level Type I(1/2) + Small-Factor Type II [0, delta] + Pouly R(1)=0",
+      "note": "Round 26 Suite 1: True continuum d=1/7 4-line analytic dual (R1_cont<-1/2, zero cap), d=1/7 0<=a<=2 primal (n=42), C7c exact n=120 (p(120)=1.84B), unconditional delta>1/6 primes (n=60), & d=1/22 phase-break escape witness (n=44, R1>+1/100)"
+    },
+    {
+      "file": "r26_rime_continuum_d17_synergy_check.py",
+      "sha256": "fb008318ccf3f30ea754a466ca01490d03c3e54c1beda0cd9b49411c4689d867",
+      "bytes": 24932,
+      "updated_at": "2026-12-18T03:14:51-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Standalone zero-float pure-Fraction verifier (5 arms + 5 red controls)",
+      "note": "Independent stdlib-only verifier for r26_rime_continuum_d17_synergy.json"
+    },
+    {
+      "file": "r26_rime_lichtman_cap_kill_n36.json",
+      "sha256": "24c0a36b4eb65617f153f550d5556c33890e7b852dbecbf9910e2b181ea835d3",
+      "bytes": 101949,
+      "updated_at": "2026-12-18T03:18:24-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Full P_36 (p(36)=17,977) Half-Level Type I(1/2), NO Type II, Kills Single-Mode R(1)=0 Exclusion at Lichtman 3.3645 Cap",
+      "note": "Round 26 Suite 3: Exact pure-Fraction lossless-quotient prime-free witness on full P_36 with 0<=a<=3.36<3.3645, 0/600 exact TI(1/2) residuals, R1>+1/100 and R1(a_par)<-1 => exact R(1)=0 feasibility below Lichtman cap"
+    },
+    {
+      "file": "r26_rime_lichtman_cap_kill_n36_check.py",
+      "sha256": "9767596012df5251cb407dfdb023e166fe100e473d8a5559181ac172cd65f315",
+      "bytes": 10459,
+      "updated_at": "2026-12-18T03:18:24-07:00",
+      "tier": "Self-Contained Combinatorial Factor-Size Model",
+      "framework": "Standalone zero-float pure-Fraction verifier (green + 2 red controls)",
+      "note": "Independent stdlib-only verifier for r26_rime_lichtman_cap_kill_n36.json"
+    },
+    {
+      "file": "r26_rough9_beta01_iv.json",
+      "sha256": "14d6978020f901e0f1d3cbf6b62147200d8074cc127111485d51b088daa08beb",
+      "bytes": 613,
+      "updated_at": "2026-12-18T03:09:44-07:00",
+      "tier": "none: outward cell-wise interval bounds in double precision, assembled in exact rationals",
+      "framework": "continuum smooth Mobius dual, rough sector min part > 1/9",
+      "note": "v2: Beta(0,1) rough-9 ratio E_9/C_comp,9 >= 5.6132 (ordered |k5| bound); green 0 at claim 5.5 (args 9 3000 5.5 2000), --red claim 6.3 exits 1"
+    },
+    {
+      "file": "r26_rough9_beta01_iv.py",
+      "sha256": "920d17632318b71f1333928e2b62e13bfbfd2b0d3aa93b24cdeba2e75e6c7807",
+      "bytes": 3930,
+      "updated_at": "2026-12-18T03:09:44-07:00",
+      "tier": "none: outward cell-wise interval bounds in double precision, assembled in exact rationals",
+      "framework": "continuum smooth Mobius dual, rough sector min part > 1/9",
+      "note": "v2: Beta(0,1) rough-9 ratio E_9/C_comp,9 >= 5.6132 (ordered |k5| bound); green 0 at claim 5.5 (args 9 3000 5.5 2000), --red claim 6.3 exits 1"
+    },
+    {
+      "file": "r26_rough9_beta02_iv.json",
+      "sha256": "01eccd05e0a7d85e4281765660f0078abbc1b181d8cab335722de814a78caf20",
+      "bytes": 1552,
+      "updated_at": "2026-12-18T03:21:33-07:00"
+    },
+    {
+      "file": "r26_rough9_beta02_iv.py",
+      "sha256": "c27829eff93d46f2ee0ea3b716c4556b71d339c09cf6a0ebffbef3d6056fe684",
+      "bytes": 10192,
+      "updated_at": "2026-12-18T03:21:33-07:00"
+    },
+    {
+      "file": "r26_second.json",
+      "sha256": "955229708f60ffd986ab56bb159c29df2b32856c37e776d0c359b380fedf9497",
+      "bytes": 1126,
+      "updated_at": "2026-12-18T02:54:25-07:00",
+      "tier": "Exact finite rational inequalities",
+      "framework": "Independent divisor completions with second-prime identities"
+    },
+    {
+      "file": "r26_second.py",
+      "sha256": "98c790968d250db81028384a4d269799c6c2493a4a7a9364cf68c861482c8650",
+      "bytes": 2081,
+      "updated_at": "2026-12-18T02:54:26-07:00",
+      "tier": "Exact finite rational inequalities",
+      "framework": "Independent divisor completions with second-prime identities"
+    },
+    {
+      "file": "r26_sevenhit.json",
+      "sha256": "f8249873e0e5fcbde963b903f1b92f0e3dc2efa15c61d73b0b2ee6ce9d705f6a",
+      "bytes": 1262,
+      "updated_at": "2026-12-18T03:03:46-07:00",
+      "tier": "Exact rational scalar bounds",
+      "framework": "Second-prime relaxation, common weights through length seven and on all mixed lists with a short hit"
+    },
+    {
+      "file": "r26_sevenhit.py",
+      "sha256": "a84faf001e27832d1fd4166d85be31ca4bf39b66317fe337abbda6832efe2fb2",
+      "bytes": 2341,
+      "updated_at": "2026-12-18T03:03:46-07:00",
+      "tier": "Exact rational scalar bounds",
+      "framework": "Second-prime relaxation, common weights through length seven and on all mixed lists with a short hit"
+    },
+    {
+      "file": "r26_singlecell_mirror.json",
+      "sha256": "8e154c8b0cc21eedfeff60cde9eafd12589a70e4d575ab5b409914bac1730108",
+      "bytes": 1538,
+      "updated_at": "2026-12-18T03:16:20-07:00",
+      "tier": "Elementary / Pure Analysis",
+      "framework": "Continuum rough-sector level-1/2 census + E_rough[lam]=0, SINGLE-CELL one-sided cap ONLY (M=inf elsewhere)",
+      "note": "Zero-float pure-1D Single-Cell Duality Mirror: Sigma_18 (4 ints, zero cuts, ONLY k=3 unbal capped, beats Theta_45 to t=10.3 M_crit>=2.0368, t=10 P>=+0.08025) & Pi_10 (ONLY k=2B capped, zero cap on k=3..9, t=10 P>=+0.02921)"
+    },
+    {
+      "file": "r26_singlecell_mirror_verify.py",
+      "sha256": "1ec190377acf61a4490987fc92dcfd1fabbd3a2d36c60d7cd1a11cf0edde439f",
+      "bytes": 17845,
+      "updated_at": "2026-12-18T03:16:20-07:00",
+      "tier": "Elementary / Pure Analysis (stdlib-only)",
+      "framework": "Continuum rough-sector level-1/2 census + E_rough[lam]=0, SINGLE-CELL cap ONLY",
+      "note": "Stdlib-only zero-float verifier for r26_singlecell_mirror.json (4 failing --red controls)"
+    },
+    {
+      "file": "r26_six.cpp",
+      "sha256": "8b2a2801781febaa9dbd57765b60f767962b516f4bbf3849eb5e569e7e8c3ff8",
+      "bytes": 858,
+      "updated_at": "2026-12-18T02:53:57-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only"
+    },
+    {
+      "file": "r26_six.json",
+      "sha256": "8f7c2566f0a216b0ceab3759bff5fe815c2a37e1bfedfe21d5b0ffd5ad8943b7",
+      "bytes": 1103,
+      "updated_at": "2026-12-18T02:55:06-07:00",
+      "tier": "elementary",
+      "framework": "Uncapped half-level permutation prefix comparison",
+      "note": "Six-factor witness for the 18-cell necessary test. --red overdrafts quadruple reserve."
+    },
+    {
+      "file": "r26_six.md",
+      "sha256": "8dbf904bbb2954403b83cf2ef77a91f3639935039d83ccfd26bd603386ab49be",
+      "bytes": 6362,
+      "updated_at": "2026-12-18T02:53:57-07:00",
+      "tier": "Exact rational cells and classical PNT",
+      "framework": "Uncapped prime-free multiple sums through half level, negative part only"
+    },
+    {
+      "file": "r26_six.py",
+      "sha256": "b058e48aaa0769d6d957ec43bd8516ab4799401c555c0b62d2053798237310e8",
+      "bytes": 4359,
+      "updated_at": "2026-12-18T02:55:06-07:00",
+      "tier": "elementary",
+      "framework": "Uncapped half-level permutation prefix comparison",
+      "note": "Six-factor witness for the 18-cell necessary test. --red overdrafts quadruple reserve."
+    },
+    {
+      "file": "r26_split.json",
+      "sha256": "c42a36c6c8611ad37c4c9b070d63d0bd4eb8d053af5495609aab0acc52e4d013",
+      "bytes": 738,
+      "updated_at": "2026-12-18T03:15:27-07:00",
+      "tier": "Directed integer integration and exact rational gates",
+      "framework": "Cap-four strip incidence model, odd minus even single-split gap"
+    },
+    {
+      "file": "r26_split.py",
+      "sha256": "bcfbe47a58f94fa861588319faad0f80b387f50a0fe8f61e4fcf9b3eec4cdb1c",
+      "bytes": 3212,
+      "updated_at": "2026-12-18T03:15:27-07:00",
+      "tier": "Directed integer integration and exact rational gates",
+      "framework": "Cap-four strip incidence model, odd minus even single-split gap"
+    },
+    {
+      "file": "r26_subcube.json",
+      "sha256": "50b9986f658f06c8f33fd86f9d8ec84d1866ec42dfe3f14a434737e450a104c4",
+      "bytes": 110563,
+      "updated_at": "2026-12-18T03:33:23-07:00",
+      "tier": "Elementary transform + r26_labels sieve",
+      "framework": "Odd exact half-prefix comparison, nonnegative density"
+    },
+    {
+      "file": "r26_subcube.md",
+      "sha256": "033c7c6e9eae7c908028fd00f7c0ca533e0fe6ee1191bb2488e24d2f995f0606",
+      "bytes": 3695,
+      "updated_at": "2026-12-18T03:33:23-07:00",
+      "tier": "Elementary transform + r26_labels sieve",
+      "framework": "Odd exact half-prefix comparison, nonnegative density"
+    },
+    {
+      "file": "r26_subcube.py",
+      "sha256": "dbf02dc285fb5e2934b4fdf319a87699415424a2327b7200cb923d7a604fd440",
+      "bytes": 2030,
+      "updated_at": "2026-12-18T03:33:23-07:00",
+      "tier": "Elementary transform + r26_labels sieve",
+      "framework": "Odd exact half-prefix comparison, nonnegative density"
+    },
+    {
+      "file": "r26_support.json",
+      "sha256": "ad2a1e3d322dfbe464532335d8b05519c043e9589722c8a92a14e25cf170810c",
+      "bytes": 1697,
+      "updated_at": "2026-12-18T03:19:44-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Bounded parity kernels, half sampling short marks",
+      "note": "Exponential support in the fourth root. Red removes random thinning."
+    },
+    {
+      "file": "r26_support.md",
+      "sha256": "20fa785b8a3dd8c183c219d01042e76457704dd6d2b8fcc53a1fd4f1aff63381",
+      "bytes": 2577,
+      "updated_at": "2026-12-18T03:20:11-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Bounded parity kernels, even arbitrary interaction order",
+      "note": "Exponential support in the fourth root of grid size by sampling short lengths."
+    },
+    {
+      "file": "r26_support.py",
+      "sha256": "604f7d72e07993eab95806a9b5d7f1a8876cb9166ffefef948a8876d20320016",
+      "bytes": 689,
+      "updated_at": "2026-12-18T03:19:44-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Bounded parity kernels, half sampling short marks",
+      "note": "Exponential support in the fourth root. Red removes random thinning."
+    },
+    {
+      "file": "r26_tensor.json",
+      "sha256": "e857ce45c46a32886073df9554b08b3575eb2547e56d2631f33e3dbad8442871",
+      "bytes": 13073,
+      "updated_at": "2026-12-18T03:18:07-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Fixed cap parity kernels and two short lengths",
+      "note": "Joint high powers via alternating interpolation. Red fails the coarse mass certificate at 15."
+    },
+    {
+      "file": "r26_tensor.md",
+      "sha256": "b0f465e9a5e8fb894c5539c3bb0931ad4e1df8c0c7b61d3c0b9ee901fe1c6790",
+      "bytes": 4322,
+      "updated_at": "2026-12-18T03:19:01-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Fixed cap parity kernels, arbitrary orders",
+      "note": "Alternating interpolation forces simultaneous square-root multiplicities and quadratic support."
+    },
+    {
+      "file": "r26_tensor.py",
+      "sha256": "5c7c30dc6f180bbc0046b9e0fd24619812f2b9b136564a635122b685d511d1b0",
+      "bytes": 1535,
+      "updated_at": "2026-12-18T03:18:06-07:00",
+      "tier": "Elementary + 028",
+      "framework": "Fixed cap parity kernels and two short lengths",
+      "note": "Joint high powers via alternating interpolation. Red fails the coarse mass certificate at 15."
+    },
+    {
+      "file": "r26_transpose.json",
+      "sha256": "d7f8e2b39714acbffeadf4cdb8f529bdf3629006f90f038b16596ddfb4f7610a",
+      "bytes": 1772,
+      "updated_at": "2026-12-18T03:18:29-07:00",
+      "tier": "Elementary exact permutation identities",
+      "framework": "Sign-reversing transpositions on labelled permutations with a cycle size cutoff and tied minimum"
+    },
+    {
+      "file": "r26_transpose.py",
+      "sha256": "2e42247ae6b9b18afcc7b1ed125701dc89b05c2a8f4f3121fc1a199d594d8e01",
+      "bytes": 4056,
+      "updated_at": "2026-12-18T03:18:29-07:00",
+      "tier": "Elementary exact permutation identities",
+      "framework": "Sign-reversing transpositions on labelled permutations with a cycle size cutoff and tied minimum"
+    },
+    {
+      "file": "r26_visible.json",
+      "sha256": "e17d54f2d59f702eefb48109302bc17344394abb3b8da61bfc3276977fac8702",
+      "bytes": 8989,
+      "updated_at": "2026-12-18T03:07:27-07:00",
+      "tier": "elementary",
+      "framework": "Any fixed cap, all parity kernels on cycles >= n/126 of marked sum below half",
+      "note": "Joint signed strip bound with Charlier centering. --red drops divisor cancellation."
+    },
+    {
+      "file": "r26_visible.md",
+      "sha256": "ce41ff65c1d6b9365b8dc157f14bff243ee30a133a78804980136d14ca05bfc1",
+      "bytes": 5804,
+      "updated_at": "2026-12-18T03:08:12-07:00",
+      "tier": "elementary",
+      "framework": "Visible half-prefix parity kernels on odd grids. Fixed cap automatic.",
+      "note": "Both signs, all interactions down to n/126 via conditional Charlier projection."
+    },
+    {
+      "file": "r26_visible.py",
+      "sha256": "76971e566ecf5006befd1d52e0168fe46a07ef18ea7a53df36a6dc1aa2647c18",
+      "bytes": 2355,
+      "updated_at": "2026-12-18T03:07:27-07:00",
+      "tier": "elementary",
+      "framework": "Any fixed cap, all parity kernels on cycles >= n/126 of marked sum below half",
+      "note": "Joint signed strip bound with Charlier centering. --red drops divisor cancellation."
+    },
+    {
+      "file": "r26_xi_pouly_nolam.json",
+      "sha256": "e7297d46887f91aecaffccbe4f282661d0a516f20d1273f0d384738fc26c15a9",
+      "bytes": 2889,
+      "updated_at": "2026-12-18T03:05:16-07:00",
+      "tier": "Elementary / Pure Analysis + Lichtman (2025) cap comparison",
+      "framework": "Continuum rough-sector level-1/2 census + R_1=0 (ZERO E[lam]=0)",
+      "note": "Zero-float pure-1D continuum cert for Xi_49 (t=9, M=inf, P>=117/20000) & Xi_11 (t=12 at M=3.36447 P>=+0.032082, t=13 at M=2 P>=+0.023229)"
+    },
+    {
+      "file": "r26_xi_pouly_nolam_verify.py",
+      "sha256": "f55681a1450499db50bd3027c183fca8c5788d5c3f70221dcd225e3b452be39b",
+      "bytes": 33475,
+      "updated_at": "2026-12-18T03:17:42-07:00",
+      "tier": "Elementary / Pure Analysis (stdlib-only)",
+      "framework": "Continuum rough-sector level-1/2 census + R_1=0 (ZERO E[lam]=0)",
+      "note": "Stdlib-only zero-float verifier for r26_xi_pouly_nolam.json (docstring synced to exact certified rationals; 4 failing --red controls)"
+    },
+    {
+      "file": "r26ink.json",
+      "sha256": "7c4064679ddb1d3505bed28a6f5bec03ed3002d6c774954e2b5f39dcabf91c16",
+      "bytes": 74762,
+      "updated_at": "2026-12-18T03:02:04-07:00",
+      "tier": "Exact rational + sine intervals",
+      "framework": "n=23 prefix 11, constant and parity signs",
+      "note": "Two rational laws bracketing R1, common minimax upper 2.081063"
+    },
+    {
+      "file": "r26ink.py",
+      "sha256": "4ac9741ae8e342e1d78c7411923aed10a3e8597d38ba99a78b8c22c185fca565",
+      "bytes": 1895,
+      "updated_at": "2026-12-18T03:02:04-07:00",
+      "tier": "Exact rational + sine intervals",
+      "framework": "n=23 prefix 11, constant and parity signs",
+      "note": "Two rational laws bracketing R1, common minimax upper 2.081063"
+    },
+    {
+      "file": "r26menu.json",
+      "sha256": "8ee0eb0d9daf213c02410cec3d19bde6aed5b497cd69d708b711bef16ebe30d8",
+      "bytes": 249983,
+      "updated_at": "2026-12-18T03:15:37-07:00",
+      "tier": "Exact rational with enclosed sines",
+      "framework": "Uncapped prime-free through half, R1=0, first sizes 5/19 to 7/19",
+      "note": "Five length signs lower bound full bilinear discrepancy"
+    },
+    {
+      "file": "r26menu.py",
+      "sha256": "850d1e37f46ba59f14acc93382d01db2f0fbc226066d807cee9233e62eebd599",
+      "bytes": 2448,
+      "updated_at": "2026-12-18T03:15:36-07:00",
+      "tier": "Exact rational with enclosed sines",
+      "framework": "Uncapped prime-free through half, R1=0, first sizes 5/19 to 7/19",
+      "note": "Five length signs lower bound full bilinear discrepancy"
+    },
+    {
+      "file": "r26radau.json",
+      "sha256": "60c2a686bceb46ac970bba557b4c45447c72133abf2d04907245c9342fe479bb",
+      "bytes": 211,
+      "updated_at": "2026-12-18T03:29:28-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Beta(0,2) unbalanced five-factor signed identity",
+      "note": "Gauss-Radau two moments for unbalanced positive charge"
+    },
+    {
+      "file": "r26radau.py",
+      "sha256": "cdf4bf0959df4cfd22157cad89506aed7cc042aae43025341c5a1cde2e345225",
+      "bytes": 1211,
+      "updated_at": "2026-12-18T03:29:28-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Beta(0,2) unbalanced five-factor signed identity",
+      "note": "Gauss-Radau two moments for unbalanced positive charge"
     },
     {
       "file": "s5_colophon_reference.json",

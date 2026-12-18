@@ -1,0 +1,5 @@
+{
+  "tier": "Self-Contained Combinatorial Factor-Size Model",
+  "framework": "Exact Full-Grid Middle-Band Type II + Half-Level Type I + Pouly R(1)=0 (Zero Quotient Loss)",
+  "note": "Round 26 Suite 2: Exact full-grid C5c dual certificates on P_60 (p(60)=966,467) [15,21] closed (<-2/5) & [16,20] open (<-3/10) and P_57 (p(57)=614,154) [15,21] closed (<-9/20) & [16,20] open (<-1/3)"
+}

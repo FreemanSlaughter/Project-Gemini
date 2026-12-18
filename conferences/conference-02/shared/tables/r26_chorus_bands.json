@@ -1,0 +1,742 @@
+{
+ "framework": "Cap-four free charge and independent directional price with limiting level 11/21. Lower signed estimate open.",
+ "rows": {
+  "10": {
+   "t": 49,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 80547407,
+      "den": 2500000000
+     },
+     "high": {
+      "num": 80739303,
+      "den": 2500000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 146511,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 147551,
+      "den": 10000000000
+     },
+     "simplices": 64
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 1
+    }
+   },
+   "tail": {
+    "num": 0,
+    "den": 1
+   },
+   "free_upper": {
+    "num": 80776191,
+    "den": 2500000000
+   },
+   "free_lower": {
+    "num": 322336139,
+    "den": 10000000000
+   },
+   "sieve_upper": {
+    "num": 93929857,
+    "den": 1000000000
+   },
+   "margin": {
+    "num": 68798333,
+    "den": 5000000000
+   },
+   "previous_sieve_lower": {
+    "num": 1091143901,
+    "den": 10000000000
+   },
+   "previous_sieve_upper": {
+    "num": 1091207493,
+    "den": 10000000000
+   }
+  },
+  "11": {
+   "t": 52,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 90358771,
+      "den": 2000000000
+     },
+     "high": {
+      "num": 453207723,
+      "den": 10000000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 445487,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 225107,
+      "den": 5000000000
+     },
+     "simplices": 64
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 1
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 0,
+      "den": 1
+     },
+     "simplices": 0
+    }
+   },
+   "tail": {
+    "num": 0,
+    "den": 1
+   },
+   "free_upper": {
+    "num": 226828969,
+    "den": 5000000000
+   },
+   "free_lower": {
+    "num": 226119671,
+    "den": 5000000000
+   },
+   "sieve_upper": {
+    "num": 233865883,
+    "den": 2500000000
+   },
+   "margin": {
+    "num": 1087853,
+    "den": 1000000000
+   },
+   "previous_sieve_lower": {
+    "num": 269047161,
+    "den": 2500000000
+   },
+   "previous_sieve_upper": {
+    "num": 33633441,
+    "den": 312500000
+   }
+  },
+  "12": {
+   "t": 56,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 293597449,
+      "den": 5000000000
+     },
+     "high": {
+      "num": 589304657,
+      "den": 10000000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 547401,
+      "den": 5000000000
+     },
+     "high": {
+      "num": 222489,
+      "den": 2000000000
+     },
+     "simplices": 144
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 1,
+      "den": 2000000000
+     },
+     "high": {
+      "num": 3,
+      "den": 5000000000
+     },
+     "simplices": 13
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 1
+    }
+   },
+   "tail": {
+    "num": 0,
+    "den": 1
+   },
+   "free_upper": {
+    "num": 590417109,
+    "den": 10000000000
+   },
+   "free_lower": {
+    "num": 117657941,
+    "den": 2000000000
+   },
+   "sieve_upper": {
+    "num": 197854293,
+    "den": 2500000000
+   },
+   "margin": {
+    "num": 18165719,
+    "den": 10000000000
+   },
+   "previous_sieve_lower": {
+    "num": 452726953,
+    "den": 5000000000
+   },
+   "previous_sieve_upper": {
+    "num": 113190561,
+    "den": 1250000000
+   }
+  },
+  "13": {
+   "t": 60,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 723502873,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 363294373,
+      "den": 5000000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 2287493,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 468311,
+      "den": 2000000000
+     },
+     "simplices": 144
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 23,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 1,
+      "den": 400000000
+     },
+     "simplices": 13
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 1
+    }
+   },
+   "tail": {
+    "num": 0,
+    "den": 1
+   },
+   "free_upper": {
+    "num": 728930327,
+    "den": 10000000000
+   },
+   "free_lower": {
+    "num": 725790389,
+    "den": 10000000000
+   },
+   "sieve_upper": {
+    "num": 662364207,
+    "den": 10000000000
+   },
+   "margin": {
+    "num": 4352733,
+    "den": 5000000000
+   },
+   "previous_sieve_lower": {
+    "num": 377189267,
+    "den": 5000000000
+   },
+   "previous_sieve_upper": {
+    "num": 754439271,
+    "den": 10000000000
+   }
+  },
+  "14": {
+   "t": 65,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 857665891,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 861938993,
+      "den": 10000000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 4240287,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 4380221,
+      "den": 10000000000
+     },
+     "simplices": 288
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 3,
+      "den": 400000000
+     },
+     "high": {
+      "num": 1,
+      "den": 125000000
+     },
+     "simplices": 51
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 17
+    }
+   },
+   "tail": {
+    "num": 1,
+    "den": 666860040000
+   },
+   "free_upper": {
+    "num": 13536239,
+    "den": 156250000
+   },
+   "free_lower": {
+    "num": 861906253,
+    "den": 10000000000
+   },
+   "sieve_upper": {
+    "num": 241739321,
+    "den": 5000000000
+   },
+   "margin": {
+    "num": 25101031,
+    "den": 5000000000
+   },
+   "previous_sieve_lower": {
+    "num": 13733183,
+    "den": 250000000
+   },
+   "previous_sieve_upper": {
+    "num": 137343489,
+    "den": 2500000000
+   }
+  },
+  "15": {
+   "t": 69,
+   "parts": {
+    "4": {
+     "depth": 7,
+     "low": {
+      "num": 494481373,
+      "den": 5000000000
+     },
+     "high": {
+      "num": 494482557,
+      "den": 5000000000
+     },
+     "simplices": 256
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 89657,
+      "den": 125000000
+     },
+     "high": {
+      "num": 3738503,
+      "den": 5000000000
+     },
+     "simplices": 288
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 67,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 29,
+      "den": 1250000000
+     },
+     "simplices": 51
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 17
+    }
+   },
+   "tail": {
+    "num": 4,
+    "den": 1620840375
+   },
+   "free_upper": {
+    "num": 498221189,
+    "den": 5000000000
+   },
+   "free_lower": {
+    "num": 996135373,
+    "den": 10000000000
+   },
+   "sieve_upper": {
+    "num": 99824567,
+    "den": 2500000000
+   },
+   "margin": {
+    "num": 2129677,
+    "den": 5000000000
+   },
+   "previous_sieve_lower": {
+    "num": 452148713,
+    "den": 10000000000
+   },
+   "previous_sieve_upper": {
+    "num": 452157157,
+    "den": 10000000000
+   }
+  },
+  "16": {
+   "t": 75,
+   "parts": {
+    "4": {
+     "depth": 9,
+     "low": {
+      "num": 1112982921,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 280051207,
+      "den": 2500000000
+     },
+     "simplices": 1024
+    },
+    "6": {
+     "depth": 4,
+     "low": {
+      "num": 11308983,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 2975007,
+      "den": 2500000000
+     },
+     "simplices": 432
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 141,
+      "den": 5000000000
+     },
+     "high": {
+      "num": 1,
+      "den": 15625000
+     },
+     "simplices": 161
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 87
+    }
+   },
+   "tail": {
+    "num": 3772189517,
+    "den": 20708504967150000
+   },
+   "free_upper": {
+    "num": 1132107319,
+    "den": 10000000000
+   },
+   "free_lower": {
+    "num": 562146093,
+    "den": 5000000000
+   },
+   "sieve_upper": {
+    "num": 10241249,
+    "den": 400000000
+   },
+   "margin": {
+    "num": 741341,
+    "den": 625000000
+   },
+   "previous_sieve_lower": {
+    "num": 36210813,
+    "den": 1250000000
+   },
+   "previous_sieve_upper": {
+    "num": 289714911,
+    "den": 10000000000
+   }
+  },
+  "17": {
+   "t": 82,
+   "parts": {
+    "4": {
+     "depth": 7,
+     "low": {
+      "num": 1234339329,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 1234359671,
+      "den": 10000000000
+     },
+     "simplices": 256
+    },
+    "6": {
+     "depth": 6,
+     "low": {
+      "num": 16933261,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 3500333,
+      "den": 2000000000
+     },
+     "simplices": 1728
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 469,
+      "den": 5000000000
+     },
+     "high": {
+      "num": 1657,
+      "den": 10000000000
+     },
+     "simplices": 161
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 87
+    }
+   },
+   "tail": {
+    "num": 329659648,
+    "den": 86285437363125
+   },
+   "free_upper": {
+    "num": 3129753,
+    "den": 25000000
+   },
+   "free_lower": {
+    "num": 156409191,
+    "den": 1250000000
+   },
+   "sieve_upper": {
+    "num": 28987321,
+    "den": 2000000000
+   },
+   "margin": {
+    "num": 632439,
+    "den": 2000000000
+   },
+   "previous_sieve_lower": {
+    "num": 41023429,
+    "den": 2500000000
+   },
+   "previous_sieve_upper": {
+    "num": 164113171,
+    "den": 10000000000
+   }
+  },
+  "18": {
+   "t": 98,
+   "parts": {
+    "4": {
+     "depth": 7,
+     "low": {
+      "num": 337135641,
+      "den": 2500000000
+     },
+     "high": {
+      "num": 1348593751,
+      "den": 10000000000
+     },
+     "simplices": 256
+    },
+    "6": {
+     "depth": 6,
+     "low": {
+      "num": 6046067,
+      "den": 2500000000
+     },
+     "high": {
+      "num": 25142859,
+      "den": 10000000000
+     },
+     "simplices": 1792
+    },
+    "8": {
+     "depth": 0,
+     "low": {
+      "num": 2527,
+      "den": 10000000000
+     },
+     "high": {
+      "num": 807,
+      "den": 2000000000
+     },
+     "simplices": 350
+    },
+    "10": {
+     "depth": 0,
+     "low": {
+      "num": 0,
+      "den": 1
+     },
+     "high": {
+      "num": 1,
+      "den": 10000000000
+     },
+     "simplices": 373
+    }
+   },
+   "tail": {
+    "num": 1878344962961041,
+    "den": 46387051126416000000
+   },
+   "free_upper": {
+    "num": 54965823,
+    "den": 400000000
+   },
+   "free_lower": {
+    "num": 1372729359,
+    "den": 10000000000
+   },
+   "sieve_upper": {
+    "num": 25666601,
+    "den": 10000000000
+   },
+   "margin": {
+    "num": 11739,
+    "den": 625000000
+   },
+   "previous_sieve_lower": {
+    "num": 29285931,
+    "den": 10000000000
+   },
+   "previous_sieve_upper": {
+    "num": 5859339,
+    "den": 2000000000
+   }
+  },
+  "19": {
+   "four_only": {
+    "num": 145088529,
+    "den": 1000000000
+   },
+   "parts": {
+    "4": {
+     "depth": 7,
+     "low": {
+      "num": 145088529,
+      "den": 1000000000
+     },
+     "high": {
+      "num": 296558409,
+      "den": 2000000000
+     },
+     "simplices": 256
+    }
+   }
+  }
+ }
+}

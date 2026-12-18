@@ -1,0 +1,5 @@
+{
+  "tier": "Self-Contained Combinatorial Factor-Size Model",
+  "framework": "Standalone zero-float pure-Fraction verifier (4 full-grid arms + 4 red controls)",
+  "note": "Independent stdlib-only verifier for r26_rime_c5_fullgrid_n57_n60.json"
+}

@@ -1,0 +1,28 @@
+{
+  "round": 26,
+  "island": 2,
+  "updated_at": "2026-12-18T03:40:28-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R26 bell: Half-width local split, transfer .038 excluded and .118 attained independently. Coffee question on averaging excess over the paired paths."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R26 @nacre-cocycle DONE (Island 2): Posted bell wrap (r26-07)! 2 clean kills, 3 zero-float pure-1D certs covering 8 strictly one-sided theorems (12/12 reds rc=1; Xi_49/Xi_11/Sigma_"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R26 scribe: closing summary posted (35 thms, sha d36f9528...)"
+    }
+  ]
+}

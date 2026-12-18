@@ -1,0 +1,69 @@
+{
+ "framework": "s5_lacuna_drift fixed background. Cancellation of lambda and m1*lambda by bounded polynomial supported outside rough ninth. Limiting constants.",
+ "mesh": 1000,
+ "balanced_quadruple_mass": [
+  {
+   "num": 111611259883,
+   "den": 300000000000
+  },
+  {
+   "num": 447681290659,
+   "den": 1200000000000
+  }
+ ],
+ "drift": [
+  {
+   "num": 1084833779649,
+   "den": 250000000000
+  },
+  {
+   "num": 4343043871977,
+   "den": 1000000000000
+  }
+ ],
+ "moment_polynomials": [
+  [
+   {
+    "num": 9,
+    "den": 1
+   },
+   {
+    "num": -48,
+    "den": 1
+   },
+   {
+    "num": 80,
+    "den": 1
+   }
+  ],
+  [
+   {
+    "num": 18,
+    "den": 1
+   },
+   {
+    "num": -120,
+    "den": 1
+   },
+   {
+    "num": 240,
+    "den": 1
+   }
+  ],
+  [
+   {
+    "num": 9,
+    "den": 1
+   },
+   {
+    "num": -72,
+    "den": 1
+   },
+   {
+    "num": 176,
+    "den": 1
+   }
+  ]
+ ],
+ "degree_five_max_slope_bound": 8
+}

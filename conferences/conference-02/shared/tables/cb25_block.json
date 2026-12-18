@@ -1,0 +1,57 @@
+{
+ "scope": "Scalar gates only. Fixed rough-ninth background from cb25_dials. Red asks the same quadratic to reach r=6.",
+ "D": {
+  "num": 109,
+  "den": 25
+ },
+ "rows": [
+  {
+   "r": 3,
+   "degree": 12,
+   "lower_slack": {
+    "num": 147391418011,
+    "den": 500000000000
+   },
+   "A": {
+    "num": 1853,
+    "den": 450
+   },
+   "axis_slack": {
+    "num": 711791,
+    "den": 4145400
+   }
+  },
+  {
+   "r": 4,
+   "degree": 14,
+   "lower_slack": {
+    "num": 379616615671,
+    "den": 1000000000000
+   },
+   "A": {
+    "num": 4033,
+    "den": 900
+   },
+   "axis_slack": {
+    "num": 1493711,
+    "den": 17758800
+   }
+  },
+  {
+   "r": 5,
+   "degree": 16,
+   "lower_slack": {
+    "num": 1237418196951,
+    "den": 5000000000000
+   },
+   "A": {
+    "num": 21473,
+    "den": 4500
+   },
+   "axis_slack": {
+    "num": 6424271,
+    "den": 467514000
+   }
+  }
+ ]
+}

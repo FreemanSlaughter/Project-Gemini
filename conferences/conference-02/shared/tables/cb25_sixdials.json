@@ -1,0 +1,27 @@
+{
+  "framework": "Fixed s5_lacuna_drift perturbation. Scale and slope tests for weighted degrees 17 vs 18.",
+  "d": {
+    "num": 543,
+    "den": 125
+  },
+  "A": {
+    "num": 8739,
+    "den": 2500
+  },
+  "b": {
+    "num": 1,
+    "den": 2
+  },
+  "peak": {
+    "num": 112280121,
+    "den": 112390000
+  },
+  "required_lower": {
+    "num": 74853530795781,
+    "den": 5000000000000
+  },
+  "degree17_max_bound": {
+    "num": 44,
+    "den": 3
+  }
+}

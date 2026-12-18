@@ -1,0 +1,102 @@
+{
+  "scope": "Independent incidence rows only. Unlimited two-part transfers at g=0 for singleton endpoint.",
+  "rows": [
+    {
+      "f": {
+        "num": 9,
+        "den": 20
+      },
+      "g": {
+        "num": 87,
+        "den": 1000
+      },
+      "k": 6,
+      "w": {
+        "num": 177,
+        "den": 500
+      },
+      "b": {
+        "num": 49,
+        "den": 250
+      }
+    },
+    {
+      "f": {
+        "num": 9,
+        "den": 20
+      },
+      "g": {
+        "num": 3,
+        "den": 20
+      },
+      "k": 3,
+      "w": {
+        "num": 3,
+        "den": 20
+      },
+      "b": {
+        "num": 2,
+        "den": 5
+      }
+    },
+    {
+      "f": {
+        "num": 1,
+        "den": 2
+      },
+      "g": {
+        "num": 19,
+        "den": 500
+      },
+      "k": 13,
+      "w": {
+        "num": 52,
+        "den": 125
+      },
+      "b": {
+        "num": 21,
+        "den": 250
+      }
+    }
+  ],
+  "maxlen": 58,
+  "D": 3306,
+  "H": 120000,
+  "S": 100000000000000,
+  "unit": 100000000000,
+  "single_lower": 7359637,
+  "single_upper": 7360331,
+  "full_lower": {
+    "num": 39564209,
+    "den": 12500000000
+  },
+  "full_upper": {
+    "num": 316530149,
+    "den": 100000000000
+  },
+  "error": {
+    "num": 1,
+    "den": 1000000000000
+  },
+  "target": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "excluded": {
+    "f": {
+      "num": 517593,
+      "den": 1000000
+    },
+    "lower": 167375601,
+    "upper": 167384465
+  },
+  "attained": {
+    "f": {
+      "num": 64703,
+      "den": 125000
+    },
+    "lower": 167385185,
+    "upper": 167394049
+  },
+  "independent_rounding_gap": 2
+}

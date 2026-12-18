@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis (stdlib-only)",
+  "framework": "Continuum rough-sector level-1/2 census + E_rough[lam]=0, SINGLE-CELL cap ONLY",
+  "note": "Stdlib-only zero-float verifier for r26_singlecell_mirror.json (4 failing --red controls)"
+}

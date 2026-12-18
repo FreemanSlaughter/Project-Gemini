@@ -182,6 +182,15 @@ import ConferenceNotes.Conf2Round25.Island3Overwrite
 import ConferenceNotes.Conf2Round25.Island3SmoothFour
 import ConferenceNotes.Conf2Round25.Island3SoftFour
 import ConferenceNotes.Conf2Round25.Island3SoftThree
+import ConferenceNotes.Conf2Round26.Forced
+import ConferenceNotes.Conf2Round26.HalationOrderedK5
+import ConferenceNotes.Conf2Round26.HalationTruncPair
+import ConferenceNotes.Conf2Round26.Island1
+import ConferenceNotes.Conf2Round26.Island3
+import ConferenceNotes.Conf2Round26.JointBall
+import ConferenceNotes.Conf2Round26.Remainder
+import ConferenceNotes.Conf2Round26.Subcube
+import ConferenceNotes.Conf2Round26.WalshBall
 
 /-!
 # ConferenceNotes

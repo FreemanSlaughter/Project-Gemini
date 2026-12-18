@@ -1,0 +1,124 @@
+{
+  "scope": "Conditional exclusion of a prime-free relative-cap comparator at C126 >= -0.86 with full discrepancy <=0.0400863402. Boundary and repeated-prime errors assumed negligible. No arithmetic estimate proved.",
+  "fields": [
+    "length",
+    "depth",
+    "simplices",
+    "positive_upper_trillionths",
+    "negative_upper_trillionths"
+  ],
+  "rows": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      11,
+      4096,
+      98901259622,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      7,
+      1536,
+      158219251,
+      188812002
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      3,
+      408,
+      17416,
+      1414
+    ],
+    [
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      0,
+      17,
+      1,
+      1
+    ],
+    [
+      11,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      12,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      13,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "positive": {
+    "num": 99059496291,
+    "den": 1000000000000
+  },
+  "negative": {
+    "num": 188813417,
+    "den": 1000000000000
+  },
+  "fee": {
+    "num": 200431701,
+    "den": 5000000000
+  },
+  "cap": {
+    "num": 138,
+    "den": 25
+  },
+  "slack": {
+    "num": 4542901,
+    "den": 6250000000000
+  },
+  "red": {
+    "num": 1381,
+    "den": 250
+  },
+  "red_slack": {
+    "num": -7097377,
+    "den": 250000000000000
+  }
+}

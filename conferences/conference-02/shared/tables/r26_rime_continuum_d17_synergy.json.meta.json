@@ -1,0 +1,5 @@
+{
+  "tier": "Self-Contained Combinatorial Factor-Size Model",
+  "framework": "Half-level Type I(1/2) + Small-Factor Type II [0, delta] + Pouly R(1)=0",
+  "note": "Round 26 Suite 1: True continuum d=1/7 4-line analytic dual (R1_cont<-1/2, zero cap), d=1/7 0<=a<=2 primal (n=42), C7c exact n=120 (p(120)=1.84B), unconditional delta>1/6 primes (n=60), & d=1/22 phase-break escape witness (n=44, R1>+1/100)"
+}

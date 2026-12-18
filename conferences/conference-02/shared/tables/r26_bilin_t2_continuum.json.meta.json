@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis + Lichtman (2025) cap comparison",
+  "framework": "Continuum rough-10 level-1/2 census + prime-filtered bilinear Type II B_alpha",
+  "note": "Zero-float pure-1D continuum cert for 4 bilinear Type II formulas at t=10: Omega_9 (4 ints, ZERO lam/cuts, M=2 P>=+0.09126), Upsilon_15 (M=inf P>=+0.25058), Upsilon_19 (B_{2/5} [0.5,0.6] clears M=3.36447 P>=+0.00274), Upsilon_23 (B_{7/20} M_crit>=5.2239)"
+}

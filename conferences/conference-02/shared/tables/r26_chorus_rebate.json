@@ -1,0 +1,59 @@
+{
+ "scope": "Ideal limiting free-cell charge with +4 on six-cell 4. R is a required discrepancy, not an attained one.",
+ "ticks": [
+  436,
+  362,
+  575,
+  334
+ ],
+ "rationals": {
+  "triple_small": {
+   "num": 36330533389,
+   "den": 20000000000
+  },
+  "triple_mixed": {
+   "num": 183725494859,
+   "den": 100000000000
+  },
+  "unit_small": {
+   "num": 186722177,
+   "den": 10000000000
+  },
+  "unit_pair": {
+   "num": 393083957,
+   "den": 10000000000
+  },
+  "rebate": {
+   "num": 148,
+   "den": 525
+  },
+  "single": {
+   "num": 17613889,
+   "den": 12000000
+  },
+  "net_lo": {
+   "num": 530362539,
+   "den": 500000000000
+  },
+  "charged_lo": {
+   "num": 49963024037,
+   "den": 500000000000
+  },
+  "charged_hi": {
+   "num": 99927437289,
+   "den": 1000000000000
+  },
+  "Rlo": {
+   "num": 40072562711,
+   "den": 1000000000000
+  },
+  "Rhi": {
+   "num": 20036975963,
+   "den": 500000000000
+  },
+  "slack": {
+   "num": 6194137,
+   "den": 500000000000
+  }
+ }
+}

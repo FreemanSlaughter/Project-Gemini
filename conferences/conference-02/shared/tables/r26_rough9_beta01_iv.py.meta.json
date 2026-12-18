@@ -1,0 +1,5 @@
+{
+  "tier": "none: outward cell-wise interval bounds in double precision, assembled in exact rationals",
+  "framework": "continuum smooth Mobius dual, rough sector min part > 1/9",
+  "note": "v2: Beta(0,1) rough-9 ratio E_9/C_comp,9 >= 5.6132 (ordered |k5| bound); green 0 at claim 5.5 (args 9 3000 5.5 2000), --red claim 6.3 exits 1"
+}

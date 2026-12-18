@@ -1,0 +1,36 @@
+{
+  "scope": "R26 I2 independent strip incidence model. Pointwise oriented split gap and adjacent mean gap, cap four. No common law asserted.",
+  "mesh": 120000,
+  "scale": 100000000000000,
+  "den": 100000000000,
+  "target": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "error": {
+    "num": 1,
+    "den": 1000000000000
+  },
+  "full_lower": 316513672,
+  "full_upper": 316530149,
+  "norm_controls": [
+    528811,
+    528840
+  ],
+  "raw_controls": [
+    34777,
+    34779
+  ],
+  "control_den": 1000000,
+  "norm": {
+    "upper_at_smaller": 167384625,
+    "lower_at_larger": 167385090
+  },
+  "raw": {
+    "upper_at_smaller": 167382851,
+    "lower_at_larger": 167385647
+  },
+  "short": 166902838,
+  "six": 166965460,
+  "red": 168846049
+}

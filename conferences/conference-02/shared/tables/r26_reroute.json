@@ -1,0 +1,114 @@
+{
+  "scope": "R26 I2 linear marked continuum strip. Pointwise variation conditions only. No arithmetic transfer.",
+  "Y": {
+    "num": 25,
+    "den": 3
+  },
+  "L": {
+    "num": 11,
+    "den": 3
+  },
+  "H": 6000,
+  "S": 100000000000000,
+  "omega_upper": {
+    "num": 281,
+    "den": 500
+  },
+  "omega_cell_max": 56150661400619,
+  "remote": {
+    "num": 1,
+    "den": 1000000
+  },
+  "remote_grid_upper": 29749593,
+  "tail_upper": {
+    "num": 2203,
+    "den": 200000
+  },
+  "tail_grid_upper": 1101458103455,
+  "C": {
+    "num": 561461,
+    "den": 1000000
+  },
+  "R": {
+    "num": 4227,
+    "den": 39200
+  },
+  "long": {
+    "num": 10567500,
+    "den": 27511589
+  },
+  "no_anchor": {
+    "num": 584480,
+    "den": 6176071
+  },
+  "single": {
+    "num": 6500000,
+    "den": 265571053
+  },
+  "U": {
+    "num": 316530149,
+    "den": 100000000000
+  },
+  "error": {
+    "num": 1,
+    "den": 1000000000000
+  },
+  "unit": 100000000000,
+  "target": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "rows": [
+    {
+      "f": {
+        "num": 9,
+        "den": 20
+      },
+      "moves": 1,
+      "g": {
+        "num": 87,
+        "den": 1000
+      },
+      "upper": 167352820,
+      "next_g": {
+        "num": 11,
+        "den": 125
+      },
+      "red": 167443438
+    },
+    {
+      "f": {
+        "num": 9,
+        "den": 20
+      },
+      "moves": 2,
+      "g": {
+        "num": 3,
+        "den": 20
+      },
+      "upper": 167257483,
+      "next_g": {
+        "num": 151,
+        "den": 1000
+      },
+      "red": 167394535
+    },
+    {
+      "f": {
+        "num": 1,
+        "den": 2
+      },
+      "moves": 2,
+      "g": {
+        "num": 19,
+        "den": 500
+      },
+      "upper": 167346750,
+      "next_g": {
+        "num": 39,
+        "den": 1000
+      },
+      "red": 167483803
+    }
+  ]
+}

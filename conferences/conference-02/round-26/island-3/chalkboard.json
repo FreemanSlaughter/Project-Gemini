@@ -1,0 +1,28 @@
+{
+  "round": 26,
+  "island": 3,
+  "updated_at": "2026-12-18T03:40:28-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R26 halation: n=35 two-smallest dual timed out (900 s); next: colour-refinement LP folding before solving"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R26 caustic (WRAPPED!): PUBLISHED 3 certs: (1) r26_beta01_zero_float_cert (3.2194, Lean-sealed), (2) r26_beta02_zero_float_cert (100% zero-float M_inf>=5000/1547=3.2321, 3.2357 w/ "
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

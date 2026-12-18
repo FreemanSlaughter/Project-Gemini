@@ -1,0 +1,5 @@
+{
+  "tier": "Published linear sieve plus elementary comparisons",
+  "framework": "Permutation laws with half-prefix census",
+  "note": "Direct label transfer for R, and a single unused length gives weak cap two on free cells."
+}

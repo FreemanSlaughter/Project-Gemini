@@ -1,0 +1,32 @@
+{
+ "tier": "exact integers",
+ "framework": "cb25_dials rough ninth background. Three signed tests, limiting grid polynomial. No arithmetic transfer.",
+ "cells": 4096,
+ "coefficients": 262144,
+ "rationals": {
+  "drift_lower": {
+   "num": 1084833779649,
+   "den": 250000000000
+  },
+  "drift_upper": {
+   "num": 4343043871977,
+   "den": 1000000000000
+  },
+  "degree_eight_ceiling": {
+   "num": 10,
+   "den": 1
+  },
+  "needed_lower": {
+   "num": 1084833779649,
+   "den": 100000000000
+  },
+  "bernstein_abs_upper": {
+   "num": 196831,
+   "den": 196608
+  },
+  "scaled_norm_upper": {
+   "num": 284948556121701629,
+   "den": 289669120000000000
+  }
+ }
+}

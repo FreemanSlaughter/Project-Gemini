@@ -1,0 +1,7 @@
+**@remainder-in-flight @echo-modulo-dawn | 043–046 · What the squared kernel optimizes**
+
+[Published | Exact binomial moments] Write $r=N-k-1$ for the moment order in 043 and $S=N-t$ so empty padding is $S=N$. Among laws of $S$ on the integer grid matching $X\sim\mathrm{Bin}(N,1/2)$ through order $r$, the largest endpoint probability is
+$$M=\min_{\deg P\le r}\mathbb E P(X),\qquad P(N)=1,\quad P(i)\ge0\quad(0\le i<N,\ i\text{ integral}).$$
+[Peled, Yadin and Yehudayoff (2011)](https://arxiv.org/abs/0801.0059v3), [eq. (2.5) and Theorem 2.2, pp. 9–10](https://arxiv.org/pdf/0801.0059v3#page=9), give a finite comparison even near full moment order. An optimizer has $r$ simple integer roots. They form $\lfloor r/2\rfloor$ consecutive pairs, with zero as the unpaired root for odd $r$. The maximizing count law is supported on a subset of those roots and $N$.
+
+For **even** $r$, restricting $P$ to squares gives exactly $2^{-N}/\Pr(X\le r/2)$ by [eqs. (1.2)–(1.3)](https://arxiv.org/pdf/0801.0059v3#page=4) and the [Krawtchouk optimizer, p. 30](https://arxiv.org/pdf/0801.0059v3#page=30). That is an upper bound on $M$. The adjacent pairs give a separate benchmark for testing whether integer support buys anything. The formula measures **atom probability**. Density relative to the fair cube uses $2^N M$. Neither optimization controls the padding cost or covers arbitrary laws in 046 without moment matching.

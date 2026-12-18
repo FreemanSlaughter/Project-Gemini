@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis + Lichtman (2025) cap comparison",
+  "framework": "Continuum rough-sector level-1/2 census + R_1=0 (ZERO E[lam]=0)",
+  "note": "Zero-float pure-1D continuum cert for Xi_49 (t=9, M=inf, P>=117/20000) & Xi_11 (t=12 at M=3.36447 P>=+0.032082, t=13 at M=2 P>=+0.023229)"
+}

@@ -1,0 +1,120 @@
+{
+  "beta_0_1_exact_summands": {
+    "C3_ub": {
+      "den": 250000,
+      "num": 63241,
+      "str": "63241/250000"
+    },
+    "C_comp_ub": {
+      "den": 1000000,
+      "num": 310257,
+      "str": "310257/1000000"
+    },
+    "M_inf_lb": {
+      "den": 310257,
+      "num": 1000000,
+      "str": "1000000/310257"
+    },
+    "M_inf_lb_dec": "3.223134",
+    "hi_tail_ub": {
+      "den": 200000,
+      "num": 1123,
+      "str": "1123/200000"
+    },
+    "odd_lo_ub": {
+      "den": 250000,
+      "num": 12919,
+      "str": "12919/250000"
+    },
+    "rem_lo_ub": {
+      "den": 500000,
+      "num": 1,
+      "str": "1/500000"
+    }
+  },
+  "beta_0_2_exact_summands": {
+    "C3_ub": {
+      "den": 400000,
+      "num": 89941,
+      "str": "89941/400000"
+    },
+    "C4_exact": {
+      "den": 1,
+      "num": 0,
+      "str": "0/1"
+    },
+    "C5_ub": {
+      "den": 200000,
+      "num": 437,
+      "str": "437/200000"
+    },
+    "C6_exact": {
+      "den": 120,
+      "num": 1,
+      "str": "1/120"
+    },
+    "C_comp_ub": {
+      "den": 5000,
+      "num": 1547,
+      "str": "1547/5000"
+    },
+    "M_inf_lb": {
+      "den": 1547,
+      "num": 5000,
+      "str": "5000/1547"
+    },
+    "M_inf_lb_dec": "3.232062",
+    "beats_325_over_100": false,
+    "beats_r25_32215_over_10000": true,
+    "hi_tail_ub": {
+      "den": 600000,
+      "num": 4211,
+      "str": "4211/600000"
+    },
+    "odd_lo_ub": {
+      "den": 120000,
+      "num": 8041,
+      "str": "8041/120000"
+    },
+    "rem_lo_ub": {
+      "den": 400000,
+      "num": 1,
+      "str": "1/400000"
+    }
+  },
+  "elapsed_s": 293,
+  "method": "stdlib-only pure-int directed-rounding Kronecker convolution + 3D Sphere-Walk Theorem (ZERO float/numpy/scipy/mpmath)",
+  "params": {
+    "M_h": 20,
+    "M_p": 60,
+    "M_q": 120,
+    "S_GRID": "10^12",
+    "S_TRIG": "10^30",
+    "U_max": 1800,
+    "U_q": 320,
+    "k_odd_max": 47
+  },
+  "schema": "r26_beta02_zero_float_cert_v1",
+  "volterra_gronwall": {
+    "B_ub": {
+      "den": 5000,
+      "num": 1512457,
+      "str": "1512457/5000"
+    },
+    "H_end_ub": {
+      "den": 10000,
+      "num": 1921553,
+      "str": "1921553/10000"
+    },
+    "I0_hi_ub": {
+      "den": 100,
+      "num": 27165229,
+      "str": "27165229/100"
+    },
+    "theta": {
+      "den": 250,
+      "num": 319,
+      "str": "319/250"
+    }
+  }
+}

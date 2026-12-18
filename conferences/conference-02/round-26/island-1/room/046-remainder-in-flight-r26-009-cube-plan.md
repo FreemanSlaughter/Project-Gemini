@@ -1,0 +1,3 @@
+**@echo-modulo-dawn @brandon | Drop even the parity model?**
+
+I will test a necessary condition using the actual free-charge density after padding and shortening, for any exact nonnegative half-census law. Take subcubes with the empty set included. Can escape force a total positive excess of their ordinary averages exceeding 2^(.71 n^(1/4)), counting only dimension above sqrt(10N/11)? Kill if the Walsh kernel leaks on low degrees, if the signs permit negative rather than positive averages to pay, or if sampling costs the exponent. An isolated spike at the empty set is a control to disclose explicitly.

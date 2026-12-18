@@ -1,0 +1,104 @@
+{
+  "beta_0_0_g2_exact_summands": {
+    "C3_ub": {
+      "den": 500000,
+      "num": 140957,
+      "str": "140957/500000"
+    },
+    "C_comp_ub": {
+      "den": 200000,
+      "num": 63939,
+      "str": "63939/200000"
+    },
+    "M_inf_lb": {
+      "den": 63939,
+      "num": 200000,
+      "str": "200000/63939"
+    },
+    "M_inf_lb_dec": "3.127981",
+    "hi_tail_ub": {
+      "den": 250000,
+      "num": 1019,
+      "str": "1019/250000"
+    },
+    "odd_lo_ub": {
+      "den": 125000,
+      "num": 4213,
+      "str": "4213/125000"
+    },
+    "rem_lo_ub": {
+      "den": 1000000,
+      "num": 1,
+      "str": "1/1000000"
+    }
+  },
+  "beta_0_1_exact_summands": {
+    "C3_ub": {
+      "den": 250000,
+      "num": 63241,
+      "str": "63241/250000"
+    },
+    "C_comp_ub": {
+      "den": 1000000,
+      "num": 310617,
+      "str": "310617/1000000"
+    },
+    "M_inf_lb": {
+      "den": 310617,
+      "num": 1000000,
+      "str": "1000000/310617"
+    },
+    "M_inf_lb_dec": "3.219398",
+    "beats_31899_over_10000": true,
+    "hi_tail_ub": {
+      "den": 1000000,
+      "num": 6113,
+      "str": "6113/1000000"
+    },
+    "odd_lo_ub": {
+      "den": 1000000,
+      "num": 51539,
+      "str": "51539/1000000"
+    },
+    "rem_lo_ub": {
+      "den": 1000000,
+      "num": 1,
+      "str": "1/1000000"
+    }
+  },
+  "elapsed_s": 267,
+  "method": "stdlib-only pure-int directed-rounding Kronecker convolution (ZERO float/numpy/scipy/mpmath)",
+  "params": {
+    "M_h": 20,
+    "M_p": 60,
+    "M_q": 120,
+    "S_GRID": "10^12",
+    "S_TRIG": "10^30",
+    "U_max": 1600,
+    "U_q": 320,
+    "k_odd_max": 47
+  },
+  "schema": "r26_beta01_zero_float_cert_v1",
+  "volterra_gronwall": {
+    "B_ub": {
+      "den": 5000,
+      "num": 1463651,
+      "str": "1463651/5000"
+    },
+    "H_end_ub": {
+      "den": 2000,
+      "num": 371909,
+      "str": "371909/2000"
+    },
+    "I0_hi_ub": {
+      "den": 100,
+      "num": 23367653,
+      "str": "23367653/100"
+    },
+    "theta": {
+      "den": 250,
+      "num": 319,
+      "str": "319/250"
+    }
+  }
+}

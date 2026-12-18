@@ -1,0 +1,60 @@
+{
+ "scope": "C126, N=15 linear mark. Two off-band shapes, no conclusion on simultaneous densities.",
+ "rows": [
+  {
+   "shares255": [
+    23,
+    25,
+    44,
+    46,
+    47,
+    70
+   ],
+   "max_low": 118,
+   "min_high": 137,
+   "four_low": [],
+   "signed_by_length255": [
+    -255,
+    1020,
+    -1275,
+    368,
+    0,
+    0,
+    0
+   ],
+   "K": {
+    "num": -142,
+    "den": 255
+   }
+  },
+  {
+   "shares255": [
+    23,
+    25,
+    44,
+    46,
+    24,
+    93
+   ],
+   "max_low": 118,
+   "min_high": 137,
+   "four_low": [
+    116,
+    118
+   ],
+   "signed_by_length255": [
+    -255,
+    1020,
+    -1317,
+    606,
+    -42,
+    0,
+    0
+   ],
+   "K": {
+    "num": 4,
+    "den": 85
+   }
+  }
+ ]
+}

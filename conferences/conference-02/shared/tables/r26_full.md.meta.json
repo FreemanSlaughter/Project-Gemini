@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Full C126 on odd grids, parity kernels marked above n/8064",
+  "note": "Weak cap by shifting marked coordinates. Charlier bound on full rough discrepancy."
+}

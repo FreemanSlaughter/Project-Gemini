@@ -1,0 +1,150 @@
+{
+  "scope": "Independent rows, Y=25/3, pointwise local splits and unrestricted two-part transfers. Isolated odd lift only.",
+  "H": 12000,
+  "S": 100000000000000,
+  "omega_grid_min": 56143107505115,
+  "omega": {
+    "num": 5613,
+    "den": 10000
+  },
+  "Y": {
+    "num": 25,
+    "den": 3
+  },
+  "C": {
+    "num": 280729,
+    "den": 500000
+  },
+  "ratio": {
+    "num": 113,
+    "den": 298
+  },
+  "full": {
+    "num": 316513671,
+    "den": 100000000000
+  },
+  "frozen": {
+    "num": 23433743,
+    "den": 50000000000
+  },
+  "pure": {
+    "num": 14398381,
+    "den": 100000000000
+  },
+  "single": {
+    "num": 1839909,
+    "den": 25000000000
+  },
+  "unit": 100000000000,
+  "target": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "rows": [
+    {
+      "f": {
+        "num": 9,
+        "den": 20
+      },
+      "g": {
+        "num": 21,
+        "den": 40
+      },
+      "lift": {
+        "num": 1,
+        "den": 40
+      },
+      "upper_height": {
+        "num": 1,
+        "den": 1
+      },
+      "lower": 167396541,
+      "only_single": 167220573,
+      "previous": 167364072
+    },
+    {
+      "f": {
+        "num": 19,
+        "den": 40
+      },
+      "g": {
+        "num": 293,
+        "den": 1000
+      },
+      "lift": {
+        "num": 29,
+        "den": 125
+      },
+      "upper_height": {
+        "num": 1,
+        "den": 1
+      },
+      "lower": 167416591,
+      "only_single": 165783602,
+      "previous": 167384122
+    },
+    {
+      "f": {
+        "num": 1,
+        "den": 2
+      },
+      "g": {
+        "num": 59,
+        "den": 500
+      },
+      "lift": {
+        "num": 59,
+        "den": 500
+      },
+      "upper_height": {
+        "num": 92,
+        "den": 125
+      },
+      "lower": 167429151,
+      "only_single": 166598579,
+      "previous": 167382605
+    },
+    {
+      "f": {
+        "num": 51,
+        "den": 100
+      },
+      "g": {
+        "num": 51,
+        "den": 1000
+      },
+      "lift": {
+        "num": 51,
+        "den": 1000
+      },
+      "upper_height": {
+        "num": 153,
+        "den": 250
+      },
+      "lower": 167402070,
+      "only_single": 167043094,
+      "previous": 167355523
+    },
+    {
+      "f": {
+        "num": 103,
+        "den": 200
+      },
+      "g": {
+        "num": 9,
+        "den": 500
+      },
+      "lift": {
+        "num": 9,
+        "den": 500
+      },
+      "upper_height": {
+        "num": 551,
+        "den": 1000
+      },
+      "lower": 167411802,
+      "only_single": 167285105,
+      "previous": 167365256
+    }
+  ]
+}

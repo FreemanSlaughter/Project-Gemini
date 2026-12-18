@@ -1,0 +1,73 @@
+{
+  "framework": "Second-prime relaxation. Ordinary multiplier on all mixed lists with a short hit OR total length <=7 including the least prime.",
+  "rows": {
+    "3near": {
+      "short": {
+        "num": 5733179,
+        "den": 9177000
+      },
+      "extra": {
+        "num": 46803,
+        "den": 682640
+      },
+      "total": {
+        "num": 674411249,
+        "den": 972762000
+      }
+    },
+    "3far": {
+      "short": {
+        "num": 71923,
+        "den": 279300
+      },
+      "extra": {
+        "num": 81,
+        "den": 640
+      },
+      "total": {
+        "num": 3432701,
+        "den": 8937600
+      }
+    },
+    "4near": {
+      "short": {
+        "num": 5190881,
+        "den": 9177000
+      },
+      "extra": {
+        "num": 9285,
+        "den": 68264
+      },
+      "total": {
+        "num": 170636159,
+        "den": 243190500
+      }
+    },
+    "4far": {
+      "short": {
+        "num": 164081,
+        "den": 558600
+      },
+      "extra": {
+        "num": 57,
+        "den": 260
+      },
+      "total": {
+        "num": 3725063,
+        "den": 7261800
+      }
+    }
+  },
+  "worst": {
+    "num": 170636159,
+    "den": 243190500
+  },
+  "limit": {
+    "num": 5,
+    "den": 7
+  },
+  "red": {
+    "num": 22827281,
+    "den": 9177000
+  }
+}

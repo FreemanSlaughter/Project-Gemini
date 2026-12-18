@@ -1,0 +1,122 @@
+{
+  "scope": "nonnegative low parity expansion on odd grids; paired giant discrepancy on low lists",
+  "fields": [
+    "ordered_cell",
+    "amplification",
+    "nonpositive_throughout"
+  ],
+  "rows": {
+    "6": [
+      [
+        0,
+        29,
+        true
+      ],
+      [
+        1,
+        43,
+        true
+      ],
+      [
+        2,
+        19,
+        true
+      ],
+      [
+        3,
+        29,
+        true
+      ],
+      [
+        4,
+        43,
+        true
+      ],
+      [
+        5,
+        37,
+        true
+      ],
+      [
+        8,
+        23,
+        false
+      ],
+      [
+        9,
+        35,
+        false
+      ],
+      [
+        10,
+        49,
+        true
+      ],
+      [
+        11,
+        31,
+        true
+      ]
+    ],
+    "8": [
+      [
+        5,
+        259,
+        true
+      ],
+      [
+        6,
+        321,
+        true
+      ],
+      [
+        7,
+        185,
+        true
+      ],
+      [
+        9,
+        203,
+        false
+      ],
+      [
+        10,
+        351,
+        false
+      ]
+    ],
+    "10": [
+      [
+        0,
+        1695,
+        true
+      ],
+      [
+        2,
+        1471,
+        false
+      ],
+      [
+        3,
+        2561,
+        true
+      ]
+    ]
+  },
+  "Xi": {
+    "num": 162385171,
+    "den": 20000000000
+  },
+  "margin": {
+    "num": 737206463,
+    "den": 1000000000000
+  },
+  "delta": {
+    "num": 9079,
+    "den": 100000
+  },
+  "slack": {
+    "num": 117958491,
+    "den": 2000000000000000
+  }
+}

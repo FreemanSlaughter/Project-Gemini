@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary + 028",
+  "framework": "Fixed cap parity kernels and two short lengths",
+  "note": "Joint high powers via alternating interpolation. Red fails the coarse mass certificate at 15."
+}

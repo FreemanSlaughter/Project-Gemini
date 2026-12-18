@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Permutation grids, any fixed cap, parity times bounded interaction order",
+  "note": "Top coefficient norm for every fixed k, joint signed bound at k=3."
+}

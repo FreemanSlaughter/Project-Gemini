@@ -1,0 +1,5 @@
+{
+  "tier": "Self-Contained Combinatorial Factor-Size Model",
+  "framework": "Standalone zero-float pure-Fraction verifier (green + 2 red controls)",
+  "note": "Independent stdlib-only verifier for r26_rime_lichtman_cap_kill_n36.json"
+}

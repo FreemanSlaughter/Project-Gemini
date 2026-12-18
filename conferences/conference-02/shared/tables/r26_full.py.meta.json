@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Odd grids, low parity kernels down to n/8064",
+  "note": "Full R with small cycles retained. --red reduces minimum marked size."
+}
