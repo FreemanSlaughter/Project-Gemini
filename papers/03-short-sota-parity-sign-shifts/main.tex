@@ -73,7 +73,7 @@ columns correspond in order.
 \begin{array}{c|l|l}
  b_0&D&t\\ \hline
  3&42,48,56,76,130&92,42,26,18,13\\
- 5&20,26,30&360,75,48\\
+ 5&20,26,30&360,60,39\\
  7&20&96\\
  11&16&189
 \end{array}
@@ -82,7 +82,7 @@ columns correspond in order.
 At distance twenty we may increase the least prime factor bound from
 $p^{1/360}$ to $p^{1/96}$ by allowing seven factors. At Pintz's
 distance thirty we can retain the bound of five factors and raise
-the threshold to $p^{1/48}$. The first row gives the smallest odd
+the threshold to $p^{1/39}$. The first row gives the smallest odd
 upper bound beyond primality. For instance, increasing the distance
 from 42 to 48 improves the exponent from $1/92$ to $1/42$.
 \begin{theorem}\label{density}
@@ -736,8 +736,8 @@ nonnegative contributions. For $D=20,26,30$ use respectively
  (0,2,6,8,12,18,20),\quad(0,2,6,8,12,18,20,26),
  \quad(0,4,6,10,16,18,24,28,30).
 \]
-We use polynomials of degree eight. The last two rows give stronger
-least prime factor bounds than those stated in Theorem~\ref{main}.
+We use polynomials of degree eight. The last two rows use a separate
+polynomial at each knot to improve the fixed polynomial bounds below.
 \[
 \begin{array}{rrr|rrrrrr}
 D&b_0&t&1/\delta&m&h&u_*&s&s_4\\\hline
@@ -786,11 +786,10 @@ t&T_*&A_0&A_1&A_2&A_3&A_4&\text{excess}\\\hline
 39&5474281&1788987&1717968&782970&217887&28842&10935
 \end{array}
 \]
-This proves both distance-20 claims and implies the exponents
-$1/75$ and $1/48$ by monotonicity.
+This proves the five- and seven-factor claims of Theorem~\ref{main}.
 
 \subsection{A fixed polynomial for the two longer distances}
-The bounds at 26 and 30 also admit certificates requiring only
+The weaker exponents $1/75$ at 26 and $1/48$ at 30 require only
 three small logarithms and a single polynomial up to dilation and
 amplitude. This gives a second way to evaluate the projected
 regions without the four-dimensional quadrature.
@@ -1293,7 +1292,7 @@ modulo nine, again forcing a repetition. For twelve offsets the
 positive multiples of 30 meet the positive differences of every admissible tuple, since at
 most $1\cdot2\cdot4=8$ classes modulo 30 can occur. Thus for
 twelve offsets the optimal slope from this property lies
-between $1/33$ and $1/30$.
+between $1/33$ and $1/30$. The example omits the shift 2.
 
 The bounded loss at the interval endpoints is also intrinsic to
 this argument. Delete $[A,2A)$ from the positive even integers.

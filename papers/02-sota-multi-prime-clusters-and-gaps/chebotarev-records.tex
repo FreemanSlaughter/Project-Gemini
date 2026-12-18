@@ -187,15 +187,23 @@ and~\ref{thm:vw-explicit-c0} are machine-checked with zero \texttt{sorry} in
 (\texttt{s3\_x3\_4x\_1\_3cyc} through \texttt{s3\_x0\_11\_rk0}, each strictly
 between $1$ and $51/50$), the three large-$k$ Rosser--Schoenfeld brackets
 (\texttt{rs62\_s3\_k64B}, \texttt{rs62\_s3\_k128B}, \texttt{rs62\_s3\_k480B}),
-the \texttt{mpmath.iv}-backed $c_0<34$ assembly (\texttt{vw\_explicit\_c0\_34},
-SHA-256 prefix \texttt{d0e4b57c}), and the matching $100\%$ oracle-free
-pure-rational $c_0=33.3464\ldots<34$ assembly (\texttt{cyclic\_a4\_c0\_gates},
-SHA-256 prefix \texttt{06b94864}, both with failing red control $c_0<33$),
+the \texttt{mpmath.iv}-backed $c_0<34$ assembly (\texttt{vw\_explicit\_c0\_34})
+and the matching $100\%$ oracle-free pure-rational $c_0=33.3464\ldots<34$
+assembly (\texttt{cyclic\_a4\_c0\_gates}, both with failing red control
+$c_0<33$, final Round~23 bundle: $66$ theorems, SHA-256 prefix
+\texttt{24fc712d}),
 while \texttt{Island1AllMLog.lean}, \texttt{Island1AllMReal.lean}, and
 \texttt{Island1Riemann.lean} prove the underlying \texttt{Real.log},
-\texttt{Real.exp}, and left-endpoint Riemann-sum lemmas from Mathlib. The
-remaining per-bin assembly, \texttt{mpmath.iv} $M_k$ enclosures, Chebotarev
-correspondences, and external theorems remain outside the Lean kernel.
+\texttt{Real.exp}, and left-endpoint Riemann-sum lemmas from Mathlib.
+Furthermore, \texttt{Conf2Round25/Island1Z.lean} ($8$ theorems, $0$
+\texttt{sorry}, SHA-256 prefix \texttt{cfb9a5f2}, theorem
+\texttt{zpart3\_real\_bound}) seals the continuous $Z_{\mathrm{part3}}$ real
+integral for the $c_0=34$ parameters ($\mu=1161993/10^6$, $\gamma=23/20$,
+$\beta=17/20$, $L_0=107/10$, $64$ bins, $3$ $\operatorname{artanh}$ terms)
+directly in Mathlib \texttt{Real} ($\le 162063/10^6$, with failing red control
+$162062/10^6$). The remaining per-bin assembly, \texttt{mpmath.iv} $M_k$
+enclosures, Chebotarev correspondences, and external theorems remain outside
+the Lean kernel.
 \end{leanbox}
 
 \begin{proof}

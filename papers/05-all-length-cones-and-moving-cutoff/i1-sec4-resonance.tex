@@ -1,0 +1,297 @@
+\section{The golden-ratio tail and the \texorpdfstring{$\mathrm{sech}^2$}{sech-squared} lattice resonance}
+\label{sec:resonance}
+
+How many prime factors must a divisor test see?  Take two sets
+$\mathcal A,\mathcal B\subset (X,2X]\cap\mathbb N$, each of size
+$N\gg X/L^A$, where $A\ge1$ is fixed, $L=\log X$ and $h=\log L$.
+Write $\Delta f$ for the mean on $\mathcal A$ minus the mean on
+$\mathcal B$. Interchange them so that $g=\Delta 1_{\mathbb P}\ge0$.
+Fix $1/2<\theta<1$ and $\beta=1-\theta$. Assume, for every squarefree
+$d$ with $\omega(d)\le M$, including $d=1$, that
+\[
+ \Delta 1_{d\mid n}=0\quad(d\le X^\theta),\qquad
+ \Delta(\lambda(n)1_{d\mid n})=0\quad(d\le X^\beta),
+ \qquad \lambda(n)=(-1)^{\Omega(n)}.
+\]
+Here $\omega$ counts distinct prime factors and $\Omega$ counts with
+multiplicity. We call these two families the ordinary and signed
+censuses. A selection of distinct primes costs one unit of degree per
+prime and mass $\sum x_p$, where $x_p=\log p/L$. In expanding products
+of divisibility indicators we merge repeated selections. In particular,
+a degree $d$ polynomial in the number of primes dividing $n$ in a given
+range selects at most $d$ of them.
+
+\subsection{The shortfall below the square-root scale}
+
+Let $s\ge e$ be the unique solution of $s\log s-s=A-1$. Put
+\[
+ U=\lceil (s+h^{-1/4})h\rceil,\qquad
+ K=2\lfloor (s-h^{-1/4})h/2\rfloor .
+\]
+The same large-deviation calculation controls the upper tail of a prime
+count and the supply of integers for our examples.
+
+\begin{lemma}\label{lem:overflow}
+For any $0\le t(n)\le\omega(n)$, fixed $C\ge1$ and $d=O(\sqrt h)$,
+\[
+ \frac1N\sum_{\substack{n\le2X\\t(n)>U}}(Ct(n)/U)^d
+ \ll \exp(-c_A h^{3/4}).
+\]
+\end{lemma}
+\begin{proof}
+Divisor expansion and Mertens' estimate give
+$\sum_{n\le2X}s^{\omega(n)}\le 2X\prod_{p\le2X}(1+(s-1)/p)
+\ll_s X L^{s-1}$. The function $(Ct/U)^d s^{-t}$ decreases beyond $U$.
+The resulting exponent is at most
+$(A+s-1)h-U\log s+O(\sqrt h)$, as required.
+\end{proof}
+
+\begin{lemma}[Realization by integers]\label{lem:packet}
+Suppose $1\le M=O(\sqrt h)$. On any $M+1$ distinct integer nodes in
+$[1,K/2]$ take $w_j$ equal to the negative of the Lagrange coefficient
+at zero. Set $w_0=1$ and all other weights zero. If $V=\sum_j|w_j|=O(1)$,
+there are disjoint squarefree sets satisfying both censuses with
+$N\asymp X/L^A$ and $g=2/V$. Every integer has Liouville sign $-1$.
+For $M\to\infty$ each has exactly one prime above $X^{4/M}$.
+\end{lemma}
+\begin{proof}
+Take $0<\gamma<\beta/2$ and choose a set $S$ of $K$ distinct primes in
+$[h^3,X^{\gamma/K}]$. Clear the denominators of
+$w_j/\binom K{2j}$ by an integer $D$ with
+$\log D=O(M^2\log K+MK)=o(L)$, using the product of all positive
+node differences and the relevant binomial coefficients.
+For every $2j$-subset of $S$ with product $m$, request
+$D|w_j|/\binom K{2j}$ integers $mP$ with $P$ prime in $(X/m,2X/m]$,
+on the side indicated by the sign of $w_j$.
+This entire collection is one packet. The large prime exceeds both
+census cutoffs. For any prescribed $t$-subset of $S$, $0\le t\le M$,
+the difference of counts is
+\[
+ D\sum_j w_j\binom{2j}{t}\big/\binom Kt=0
+\]
+by polynomial interpolation. No other tested divisor occurs. All rows
+have odd length, so the signed differences vanish too. The two sides
+each request $DV/2$ integers, with all $D$ primes on the first side.
+
+To meet the requests, let $\pi(S)$ be the law of $K$ independent
+draws with weights $1/(pH)$ conditioned to be distinct, where
+$H=\sum_p1/p=h-O(\log h)$ on this range. The collision probability is
+$O(K^2/(h^3 H^2))=o(1)$. A uniform $t$-subset of the resulting set
+has any prescribed product $m$ with probability at most
+$2t!/(H^t m)$. Log convexity and Stirling's formula give
+\[
+ \max_{0\le t\le K} t!/H^t=\max(1,K!/H^K)\le L^{A-1},
+\]
+since $\log(K!/H^K)=(A-1)h-h^{3/4}\log s+O(h^{1/2}+\log h)$.
+Take $\lfloor T\pi(S)\rfloor$ whole packets for each $S$, with
+$T=\epsilon X/(D L^A)$. There are at most $X^\gamma=o(T)$ possible
+sets by unique factorization. At any $m$ the total demand is at most
+$2TDV L^{A-1}/m$, within the prime supply $\gg X/(mL)$ for sufficiently
+small fixed $\epsilon$ by the prime number theorem, uniformly for
+$m\le X^\gamma$. Choose distinct primes at fixed $m$. Different $m$
+give different integers by uniqueness of the largest prime.
+\end{proof}
+
+\begin{theorem}[Sharp shortfall]\label{thm:shortfall}
+If $1\le M=o(\sqrt h)$, then
+\[
+ 1-g\ \ge\ (2/s-o(1))\,M^2/h .
+\]
+Examples attain this asymptotic at size $N\asymp X/L^A$.
+In particular the coefficient at $A=1$ is $2/e$.
+\end{theorem}
+\begin{proof}
+We may restrict to sequences with $D_0=1-g=O(M^2/h)$. This is the sum
+of the composite fraction on $\mathcal A$ and the prime fraction on
+$\mathcal B$. The empty signed test shows that the even-$\Omega$
+fraction on either side is at most $D_0$.
+
+Put $b=\theta/(2M)$ and let $t$ count distinct prime divisors with
+$x_p\le b$. We show that $t\ge2$ on all but $o(N)$ members of
+$\mathcal B$. We use the Chebyshev polynomial of the first kind in
+the form
+\[
+ Z_{d,V}(u)=\frac{T_d((V+1-2u)/(V-1))}{T_d((V+1)/(V-1))}.
+\]
+It equals one at zero and on $[1,V]$ has modulus at most
+$1/\cosh(2d/\sqrt V)$ by the hyperbolic cosine formula.
+
+First discard primes in $b<x_p\le\theta$ as follows. Above any fixed
+$v_0>0$ the singleton counts cost $O_{v_0}(D_0)$ in proportion by
+ordinary matching, since each composite has at most $2/v_0$ such factors.
+For bounded $M$ this suffices. For $M\to\infty$ partition $(b,v_0]$
+into dyadic intervals $(v/2,v]$, truncating the last. For the count in
+each interval take $V=\lceil4/v\rceil$, $d=\lceil 4/\sqrt v\rceil$.
+The sum of the degrees is $O_\theta(\sqrt M)$ and the mass is
+$O(\sqrt{v_0})<\theta$ for small fixed $v_0$. One minus the product
+of the filters is in $[0,2]$, vanishes on primes and is at least
+$1/2$ upon any occupancy. Its mean on $\mathcal B$ is at most $2D_0$.
+
+Next, a repeated prime greater than $L^{A+2}$ costs $O(X/L^{A+2})$
+integers. For smaller primes let $u$ count distinct divisors that are
+prime and at most $L^{A+2}$. With $V=\lceil C_A h/\log h\rceil$,
+the normalized tail above $V$, even weighted by $1+(8u/V)^M$, is
+$o(1/h)$. Indeed counting $j$-subsets gives
+$\#\{n\le2X:u\ge j\}\le 2X(O_A(\log h))^j/j!$.
+After weighting, successive bounds have ratio $o(1)$ for $j\ge V$,
+and the first divided by $N$ is at most
+$\exp((A-C_A+o(1))h)$ for large fixed $C_A$.
+Now $1-Z_{M,V}(u)$ costs $o(1)$ mass and is between zero and two
+through $V$, with value $\gg\min(1,M^2/V)$ on positive counts there.
+The tail estimate covers the polynomial outside this range.
+Matching gives a proportion
+$O((D_0+o(1/h))/\min(1,M^2/V))=o(1)$ with $u>0$ on $\mathcal B$.
+Almost all remaining members are squarefree odd-length composites.
+At most one factor exceeds $X^\theta$, proving the claim about $t$.
+
+Finally $Q(t)=T_M((U+2-2t)/(U-2))$ has matching means since $Mb<\theta$.
+On $[2,U]$ its modulus is at most one, whereas
+\[
+ 1<Q(1)<Q(0)=1+(4/s+o(1))M^2/h.
+\]
+Lemma~\ref{lem:overflow} handles $t>U$. The exceptional composites
+on $\mathcal B$ with $t<2$ cost only $o(M^2/h)$ beyond the bound one.
+Subtracting the prime contributions gives
+$gQ(0)\le 2-g+o(M^2/h)$, as desired.
+
+For sharpness round the $M+1$ Chebyshev extrema on $[1,K/2]$ to the
+nearest integers. Before rounding, alternation gives
+$V=1+T_M((K+2)/(K-2))=2+(4/s+o(1))M^2/h$.
+In increasing order from index zero the nodes satisfy
+$|x_i-x_j|\gg K(i-j)^2/M^2$ by the cosine difference formula.
+Thus they stay distinct. In each absolute Lagrange coefficient the
+relative rounding error is $O(M^2/K)$ by summing reciprocal spacings
+and $1/x_i$ for $i\ge1$ (the first node stays at one).
+Apply this estimate only to the positive $w_j$ away from zero.
+Their sum is $V/2-1$ both before and after rounding, and signs are
+unchanged. Hence the leading term of $V-2$ survives, and
+Lemma~\ref{lem:packet} gives the assertion.
+\end{proof}
+
+\subsection{The golden-ratio tail above the square-root scale}
+
+When $M/\sqrt h$ grows, a persistent gap requires many different
+prime factors even after all small primes are excluded.
+Let $\varphi=(1+\sqrt5)/2$.
+
+\begin{theorem}\label{thm:golden-tail}
+Suppose $M/\sqrt h\to\infty$ and $g\ge\delta>0$. Write
+$m=\min(M,\lfloor h\rfloor)$ and
+$R=c_A\min(m/\sqrt h,m^{1/5})$ with $c_A>0$ sufficiently small.
+Let $P_k$ count, on the two sides together and divided by $N$,
+squarefree integers with exactly $k$ prime factors, all above $X^{4/m}$.
+For some $c>0$ and all sufficiently large $X$ there exists $k$ with
+\[
+ c\log\log R\le k\le m/2,\qquad
+ \varphi^k P_k\gg \delta\log(2k).
+\]
+\end{theorem}
+\begin{proof}
+We first suppress the small primes while reserving nearly all the mass
+allowed by each census. Split the primes with $x_p\le4/m$ at $1/(mR)$.
+Apply $Z_{d,V}$ from the preceding proof to the two distinct divisor
+counts, in increasing size order, with parameters
+\[
+ (\lfloor m/8\rfloor,\lceil B_A h\rceil),\qquad
+ (\lfloor m/(8R)\rfloor,\lceil 2mR\rceil).
+\]
+Their product $Z$ uses degree at most $m/4$ and mass at most
+$\eta=1/R$. The second count always lies in range because the total
+mass is at most two. In the first count $t>V$, the polynomial has
+modulus at most $(8t/V)^d\le 2^{t/2}$ for large fixed $B_A$. As
+$\sum_{n\le2X}2^{\omega(n)}\ll XL$, this tail costs
+$O(2^{-V/2}L^{A+1})$ in normalized absolute mean.
+Within range the two ratios $d/\sqrt V$ are respectively
+$\gg_A m/\sqrt h$ and $\gg\sqrt m/R^{3/2}$. Thus choosing $B_A$
+large and then $c_A$ small, the mean of $|Z|$ over excluded integers
+with a small prime, normalized by $N$, is $O(e^{-10R})$ on each side.
+On the rest $Z=1$, and those divisible by a prime square cost
+$O(L^A X^{-4/m})$ by summing over squares.
+
+Write $\Delta_*$ for the original difference of means restricted to
+the integers counted by the $P_k$, keeping the denominator $N$. Define
+\[
+ H(z)=e^{\theta z}\Delta_*\prod_{p\mid n}(1-e^{-zx_p}).
+\]
+Then $H'(0)=g+O(1/L)$, since only primes contribute. On $|z|\le R$
+we have $|H(z)|\le 2e^{5R}$ by
+$|1-e^{-zx}|\le Rx e^{Rx}$ and $\prod Rx_p\le e^{2R}$.
+
+Fix a large absolute $C$ and let $0<r=|z|\le R$,
+$|\arg z|\le\gamma(r)=\pi/(2\log(C+r))$. For each $x=x_p>4/m$ put
+\[
+ a=e^{-zx},\qquad q=\varphi+3/(C+r),\qquad
+ \ell=\min(q,1+rx).
+\]
+If $rx\le\tfrac12\log(C+r)$, include $\varphi-e^{-rx}/10$ in the
+minimum. Each possible choice satisfies $|\ell^2-1+a|\ge\ell$.
+For $1+rx$ use $|1-a|\le rx$. For $q$ use $\varphi^2-1=\varphi$
+and, if $\Re a<0$, the estimate
+$|a|\le\exp(-(\pi/2)\cot\gamma(r))\le 2/(C+r)$.
+For the last choice $|x\Im z|\le\pi/4$, so
+$\Re a\ge e^{-rx}/\sqrt2$. Consequently
+\[
+ b_x=\frac{\ell}{\ell^2-1+a},\qquad
+ A_x(w)=\frac{1-\ell b_x w}{1-b_xw/\ell}
+\]
+satisfy $|b_x|\le1$, $A_x(0)=1$, $A_x(a)=1-a$ and
+$|A_x(w)|\le\ell$ for $|w|\le1$ by the disk automorphism formula.
+
+For $(d,\xi)=(\theta,1)$ or $(\beta,\lambda)$ apply the maximum
+principle in $\Re u\ge0$ to
+\[
+ e^{(d-\eta)u}\Delta\left[\xi(n) Z(n)
+         \prod_{\substack{p\mid n\\x_p>4/m}} A_{x_p}(e^{-ux_p})\right].
+\]
+For fixed $X,z$ this function is bounded. Indeed, expand each factor
+as $1+O_{X,z}(e^{-x_p\Re u})$, retaining the exact difference as
+the second term. Selections of mass below $d-\eta$ vanish identically
+by the census upon expanding $Z$. There are at most $m/2$ large
+factors, so the degree fits as well. For the half-plane principle one
+may divide by $1+\epsilon u$ and let $\epsilon\downarrow0$.
+On the imaginary axis the discarded rows cost $o(1)$ since
+$\prod\ell\le e^{2r}$. At $u=z$ they still cost $o(1)$.
+Restoring $\eta$ costs at most $e$. On the retained rows
+$\prod(1-e^{zx_p})=\lambda(n)e^{z\log_X n}\prod(1-e^{-zx_p})$.
+Thus the two choices bound $H(z)$ and $H(-z)$ respectively by
+a constant times one plus the combined normalized sum of $\prod\ell$
+on retained rows. The reflection error is $O(Re^{3R}/L)=o(1)$.
+
+Only $O(r)$ factors can have $\ell>\varphi$, by total mass. Hence
+$\prod\ell\ll\varphi^k$. If $k\ge8r/\log(C+r)$ at least half the
+factors satisfy $x_p\le4/k$, giving the improved bound
+$\ll\varphi^k\exp(-c_0 k/\sqrt{C+r})$ for some $c_0>0$.
+Suppose now $\varphi^kP_k\le\epsilon\log(2k)$ for all
+$k\ge k_0=\lceil c\log\log R\rceil$ up to $m/2$.
+Summing below $8r/\log(C+r)$ costs $O(\epsilon(1+r))$ for
+$k\ge k_0$. Above it the exponential discount costs
+$O(\epsilon\sqrt{C+r}\log(C+r))$. Thus on both real sectors
+\[
+ |H(\pm z)|\ll A_0+\epsilon r,\qquad A_0=1+2\varphi^{k_0}.
+\]
+
+To extend the estimate into the two intervening regions put
+$B=\log R/\log\log R$, rotate to $w=\mp iz$ in the upper and
+lower regions respectively, and set $W=w\log(2C+2w)$.
+Here $|\arg w|\le\pi/2-\gamma(r)$, and the argument of the logarithm
+factor has modulus less than $\gamma(r)$ since $|2C+2w|\ge C+r$.
+Thus $\Re W>0$. Stop at $|W|=D=R\log(C+R)/2$, reached before $r=R$.
+On the sector sides $|H(z)/(B+w)|\ll A_0/B+\epsilon$.
+On the stopping arc the logarithm of the quotient's modulus is $O(R)$
+from above. The harmonic function
+$(4/\pi)\Re\arctan(W/D)$ is nonnegative in the right half disk,
+one on the open semicircle and $O(|W|/D)$ near zero.
+The maximum principle therefore bounds the log modulus by
+\[
+ \log\big(C_1(A_0/B+\epsilon)\big)
+      + C_2 R(4/\pi)\Re\arctan(W/D).
+\]
+On $|z|=B$ the last term is $O(1)$ because
+$|W|\ll B\log(C+B)$. Together with the real sectors this yields
+$|H(z)|\ll A_0+\epsilon B$ on the whole circle. Cauchy's estimate
+gives $\delta-o(1)\ll A_0/B+\epsilon$. Taking $c$ small enough that
+$A_0=o(B)$ and then $\epsilon$ a sufficiently small multiple of
+$\delta$ proves the assertion.
+\end{proof}
+
+\input{i1-sec4-lattice.tex}

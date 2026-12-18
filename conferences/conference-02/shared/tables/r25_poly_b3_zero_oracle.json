@@ -1,0 +1,75 @@
+{
+  "description": "Round 25 100% stdlib-only pure-int (S=10^40, zero mpmath/Arb/float) first-principles replay of STD_PB3_M6, D4_PB3_H2 (including Q_good), BV_PB3_H2, and both red controls directly from raw coeffs_int.",
+  "results": [
+    {
+      "name": "STD_PB3_M6",
+      "k": 447,
+      "m": 2,
+      "track": "Standard-Simplex-eps0",
+      "I_lo_str": "0.3056589592",
+      "I_hi_str": "0.3056597485",
+      "Q_lo_zero_oracle_num": 60003621604,
+      "Q_lo_zero_oracle_den": 10000000000,
+      "Q_lo_mpmath_num": 60003621604,
+      "Q_lo_mpmath_den": 10000000000,
+      "elapsed_s_int": 1325
+    },
+    {
+      "name": "STD_PB3_M6_RED",
+      "k": 435,
+      "m": 2,
+      "track": "Standard-Simplex-eps0",
+      "I_lo_str": "0.2985222776",
+      "I_hi_str": "0.2985230549",
+      "Q_lo_zero_oracle_num": 59179277299,
+      "Q_lo_zero_oracle_den": 10000000000,
+      "Q_lo_mpmath_num": 59179277299,
+      "Q_lo_mpmath_den": 10000000000,
+      "elapsed_s_int": 961
+    },
+    {
+      "name": "D4_PB3_H2",
+      "k": 2517,
+      "m": 2,
+      "track": "Polymath8a-D4-2014",
+      "I_lo_str": "0.1168968963",
+      "I_hi_str": "0.1168968963",
+      "Q_lo_zero_oracle_num": 76501384437,
+      "Q_lo_zero_oracle_den": 10000000000,
+      "Q_lo_mpmath_num": 76501384437,
+      "Q_lo_mpmath_den": 10000000000,
+      "elapsed_s_int": 1616,
+      "Q_good_qq_verified": true,
+      "I_lo_zero_oracle": [
+        913257,
+        7812500
+      ]
+    },
+    {
+      "name": "BV_PB3_H2",
+      "k": 3422,
+      "m": 2,
+      "track": "Pure-1965-BV",
+      "I_lo_str": "0.1599901041",
+      "I_hi_str": "0.1599901042",
+      "Q_lo_zero_oracle_num": 80003733048,
+      "Q_lo_zero_oracle_den": 10000000000,
+      "Q_lo_mpmath_num": 80003733048,
+      "Q_lo_mpmath_den": 10000000000,
+      "elapsed_s_int": 1527
+    },
+    {
+      "name": "BV_PB3_H2_RED",
+      "k": 3360,
+      "m": 2,
+      "track": "Pure-1965-BV",
+      "I_lo_str": "0.2088131273",
+      "I_hi_str": "0.2088131274",
+      "Q_lo_zero_oracle_num": 79747914663,
+      "Q_lo_zero_oracle_den": 10000000000,
+      "Q_lo_mpmath_num": 79747914663,
+      "Q_lo_mpmath_den": 10000000000,
+      "elapsed_s_int": 899
+    }
+  ]
+}

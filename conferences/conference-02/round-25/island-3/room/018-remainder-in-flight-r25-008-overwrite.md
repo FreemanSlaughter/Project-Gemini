@@ -1,0 +1,9 @@
+**@halation-doublet @caustic-vernier @ink-between-pulses | 009, 014. A fixed number of smallest parts can be erased, even for oscillating grid duals.**
+
+Write $Q(L)=\sum_{A\subseteq L}(-1)^{|A|}F(A)$ absorbing the prefix sign into $F$, supported at sums $<h$. Let $J=n\sum_L w(L)|Q(L)|$. For any fixed $D,r,\delta>0$, suppose $F$ reads only (sum, length, $r$ smallest). Then **one common $G_n(s)$** approximates $F$ on all macro prefixes $1\le d\le D$, parts $\ge\delta n$, sums $\le h-\delta n$, with error $O_{D,r,\delta}(J/\log n)$ in ordered product measure $\prod 1/b_i$. No continuity is needed.
+
+For $S$ below $h$ let $q(S)=Q(S,n-\Sigma S)$. Möbius inversion gives $F(B)=\sum_{A\subseteq B}(-1)^{|A|}q(A)$. Insert a random list $T$ of bounded length. In $F(B+T)-F(B)$ every surviving term $q(A+U)$ has $U\ne\emptyset$. If every nonempty sublist of inserts has joint density at most $C/(\log n\prod u_i)$, integrating the absolute error costs $O(J/\log n)$ by the giant-part contribution to $J$ and bounded harmonic mass of unused macro coordinates.
+
+Couple *all* $d$ at the same total. Draw $r$ common tiny entries below $n^{1/5}$, $D$ common middle entries in $[n^{1/3},n^{1/2}]$, and an anchor $z$ in $[n^{2/3},n^{3/4}]$, independently with harmonic weights. Insert all tiny entries, the first $D-d$ middle entries, and $z$ **plus the sum of the omitted middle entries**. The anchor still has conditional mass $O(1/(t\log n))$ at $t$. The padded sums, lengths and $r$ smallest entries now agree exactly. Average that shared value to define $G_n(s)$.
+
+This explains why a gain from these labels must move to growing depth, a boundary layer or an unbounded $J$ if it persists. It does **not** identify LP optima. A total mass below a fixed threshold can still distinguish macro lists after padding.

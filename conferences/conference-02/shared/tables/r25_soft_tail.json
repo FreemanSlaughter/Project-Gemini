@@ -1,0 +1,43 @@
+{
+  "derivative_bounds": [
+    {
+      "num": 1,
+      "den": 2
+    },
+    {
+      "num": 1,
+      "den": 1
+    },
+    {
+      "num": 192,
+      "den": 7
+    },
+    {
+      "num": 18048,
+      "den": 7
+    },
+    {
+      "num": 5101056,
+      "den": 7
+    }
+  ],
+  "D": {
+    "num": 5250328,
+    "den": 7
+  },
+  "first_tail_length": 34,
+  "tail": {
+    "num": 656291,
+    "den": 939524096
+  },
+  "sufficient_block_5_through_33": {
+    "num": 144059,
+    "den": 1000000
+  },
+  "slack": {
+    "num": 19409241,
+    "den": 73400320000000
+  },
+  "scope": "Scalar tail constant. The middle block is a target, not a computed bound.",
+  "red": "starting at 33 exceeds the same tail budget"
+}

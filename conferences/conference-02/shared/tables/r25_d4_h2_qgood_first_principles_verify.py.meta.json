@@ -1,0 +1,5 @@
+{
+  "tier": "peer-reviewed-journal-inputs",
+  "framework": "Polymath8a-D4-2014",
+  "note": "Stdlib-only zero-float zero-mpmath verifier for r25_d4_h2_qgood_first_principles.json (+ 3 failing --red controls)"
+}

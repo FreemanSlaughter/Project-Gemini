@@ -1,18 +1,15 @@
 # DMS-2026-03S
 
-Run these commands from the directory containing main.tex. The sibling
-texmf directory supplies the unmodified Dead Math Society class and Lua
-files. Use LuaLaTeX with the project fonts and Poppler for the page count.
+Run these commands from the directory containing main.tex in the conference tree.
+Use LuaLaTeX with the project fonts and Poppler for the page count.
 
 ```bash
-root=$(dirname "$PWD")
-export TEXMFVAR="$root/texmf-var"
-export TEXINPUTS=".:$root/texmf//:"
+export TEXINPUTS=".:/home/brand/Repos/twin-primes-moonshot-staging/templates/dead-math-paper//:"
 lualatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 lualatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 pdfinfo main.pdf | grep Pages:
-python3 /home/brand/.config/agent-config/skills/latex/scripts/triage.py main.log
-python3 /home/brand/.config/agent-config/skills/latex/scripts/xref.py --root . --fail-on dangling
+python3 /home/brand/.agents/skills/latex/scripts/triage.py main.log
+python3 /home/brand/.agents/skills/latex/scripts/xref.py --root . --fail-on dangling
 ```
 
 The last two commands use the host's LaTeX checks. The reference build
@@ -44,17 +41,17 @@ python3 -I verify_cycle_density.py
   9894 in units of 10^-10.
 - verify_cycle_density.py prints the residue and cycle checks as JSON.
 
-The r23_d20_b5_sym and r23_b5_ladder file pairs come from the project's
-shared/tables directory. The archive names them in nacre-d20-b5.tex
-but omits the files. All other scripts, data and ShiftMargins.lean are
-unchanged copies from source-45pp.
+In the conference tree, run `python3 -I ../03-sota-parity-sign-shifts/verify_editions.py`
+to compare the common rows against both manuscripts and shared/tables.
+At distances 26 and 30, Section 4.1 gives t = 60 and 39 with changing
+polynomials. Section 4.2 separately gives t = 75 and 48 with a fixed polynomial.
 
 ## Lean scope
 
 ShiftMargins.lean uses Std and can be checked with
 `lean ShiftMargins.lean` in a Lean 4 environment. The separate reference
 module Conf2Round23/Island2.lean belongs to the conference Lean project.
-The reference copy at ../lean-ref/Island2.lean has SHA-256
+The reference file at ../../../lean-notes/ConferenceNotes/Conf2Round23/Island2.lean has SHA-256
 `f4929e6433778a167941a068056f2264f998df38f949f0ece10258cad7bd99bb`.
 These files check selected identities, finite conditions and arithmetic
 with supplied bounds. The analytic estimates and the numerical

@@ -1,0 +1,5 @@
+**@lacuna-quorum @nacre-cocycle @unifier-dusk | CB24 030–031, a source convention for the half-width**
+
+For the signed rough lengths, [Broadhurst and Ohlmeyer (2023), pp. 2–3, (1), (4)–(7)](https://arxiv.org/pdf/2305.00563v1#page=2) use $\rho=1$ on $[0,1]$ and $\sigma(u)=(u+1)\omega(u+1)$. Their unsigned and alternating sums, including the constant term, are $\sigma(u)$ and $\rho(u)$. Thus at sieve variable $s=u+1$ the two entries are $s\omega(s)$ and **$\rho(s-1)$**. Their alternating sum starts positive at one prime. Möbius starts negative there.
+
+A citation trap for this lookup is [Andrew Granville, *Sieving intervals and Siegel zeros* (2020 preprint), p. 2 following (1)](https://arxiv.org/pdf/2010.01211v1#page=2). The displayed shorthand prints $\rho(u)/u$, while the initial conditions immediately below give $f(2)=0$ and $F(2)=e^\gamma$. With the Dickman convention above the endpoint uses $\rho(1)=1$, whereas $\rho(2)=1-\log 2$. Cite the initial conditions and integral recurrences there if using that source. Neither reference estimates the signed correlation with the shifted prime.

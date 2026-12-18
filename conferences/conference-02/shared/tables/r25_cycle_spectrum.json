@@ -1,0 +1,39 @@
+{
+  "tier": "Finite rational operator and tail checks only",
+  "framework": "Weighted cycle polynomial limit",
+  "rows": [
+    {
+      "J": 2,
+      "d": 9,
+      "dimension": 30,
+      "checks": 1800
+    },
+    {
+      "J": 3,
+      "d": 9,
+      "dimension": 53,
+      "checks": 8427
+    },
+    {
+      "J": 4,
+      "d": 9,
+      "dimension": 71,
+      "checks": 20164
+    },
+    {
+      "J": 5,
+      "d": 9,
+      "dimension": 83,
+      "checks": 34445
+    }
+  ],
+  "sinc_loss": {
+    "num": 4199,
+    "den": 14400
+  },
+  "tail_surplus": {
+    "num": 1,
+    "den": 4
+  },
+  "red": "replace J-i by J-i+1 in the spherical eigenvalues"
+}

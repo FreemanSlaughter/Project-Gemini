@@ -1,0 +1,5 @@
+{
+  "tier": "peer-reviewed",
+  "framework": "Polymath8a (ANT 2014) Thm 2.4(i) D^(4) + Polymath8b (2014) + Rosser-Schoenfeld (1962) Thm 1",
+  "note": "First explicit 100%-peer-reviewed H_8 bound (9 consecutive primes): H_8 <= 1,168,999,999,999,998 at k=34T"
+}

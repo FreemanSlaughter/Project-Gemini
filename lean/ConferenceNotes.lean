@@ -171,6 +171,17 @@ import ConferenceNotes.Conf2Round24.Island2Moved
 import ConferenceNotes.Conf2Round24.Island2Refund
 import ConferenceNotes.Conf2Round24.Island3
 import ConferenceNotes.Conf2Round24.Island3Window
+import ConferenceNotes.Conf2Round25.Island1
+import ConferenceNotes.Conf2Round25.Island1B3H4567
+import ConferenceNotes.Conf2Round25.Island1Gates
+import ConferenceNotes.Conf2Round25.Island1Z
+import ConferenceNotes.Conf2Round25.Island2
+import ConferenceNotes.Conf2Round25.Island3
+import ConferenceNotes.Conf2Round25.Island3NinthWindow
+import ConferenceNotes.Conf2Round25.Island3Overwrite
+import ConferenceNotes.Conf2Round25.Island3SmoothFour
+import ConferenceNotes.Conf2Round25.Island3SoftFour
+import ConferenceNotes.Conf2Round25.Island3SoftThree
 
 /-!
 # ConferenceNotes

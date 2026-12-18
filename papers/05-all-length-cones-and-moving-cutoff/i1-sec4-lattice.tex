@@ -1,0 +1,1077 @@
+\subsection{The critical scale and its lattice resonances}
+\label{lat:section}
+
+At the square-root scale the spacing of the first few interpolation
+nodes matters. The following result identifies the limiting gap in a
+restricted family and gives an exact test for agreement with the
+continuous Chebyshev prediction. In this subsection we allow the
+signed cutoff exponent $\beta$ to be independent of $\theta$.
+
+\begin{theorem}[Critical curve]\label{lat:curve}
+Put $L=\log X$, $h=\log L$, and let $M/\sqrt h\to C\in(0,\infty)$.
+Consider two sets in $(X,2X]$ of common size $N\gg X/L^A$, for fixed
+$A\ge1$. Require equal counts of multiples of every squarefree $d$
+with $\omega(d)\le M$ and $d\le X^\theta$, and equal sums of
+$\lambda(n)=(-1)^{\Omega(n)}$ over the multiples of squarefree $d\le X^\beta$
+with the same arity restriction. Here $1/2<\theta<1$ and $0<\beta<1$
+are fixed, and both tests include $d=1$.
+
+In each set require that every composite have a prime factor at most
+$X^{4/M}$, and that each integer have at most two distinct prime factors
+above $X^{4/M}$. Let $s\ge e$ solve $s\log s-s=A-1$, and put
+$\alpha=C\sqrt{2/s}$. Define
+\[
+ \mathcal E(\alpha)=\sup_F |F(0)|,\qquad
+ |F(z)|\le C_F e^{2\alpha|\operatorname{Im}z|},\qquad
+ |F(\sqrt j)|\le1\quad(j=1,2,\ldots),
+\]
+where $F$ ranges over even entire functions real on the real line.
+The absolute difference of prime fractions is at most
+$2/(1+\mathcal E(\alpha))+o(1)$, and disjoint squarefree examples
+of size $\asymp X/L^A$ attain this bound up to $o(1)$.
+Moreover,
+\[
+ \frac{2}{1+\mathcal E(\alpha)}\le \frac1{\cosh^2\alpha},
+ \qquad
+ \text{with equality precisely when }\quad
+ D=\frac{\pi^2}{4\alpha^2}\in\mathbb N .
+\]
+\end{theorem}
+
+\begin{lemma}[Endpoint on an integer grid]\label{lat:limit}
+Write $E(U,d)$ for the maximum of $|p(0)|$ over real polynomials
+of degree at most $d<U$ with $|p(j)|\le1$ for $1\le j\le U$.
+If $U\to\infty$ and $d/\sqrt U\to\alpha>0$, then
+$E(U,d)\to\mathcal E(\alpha)$.
+\end{lemma}
+
+\begin{proof}
+First we bound such polynomials on $[0,U]$ uniformly when
+$d\le B\sqrt U$. From a point between nodes, take the longer
+one-sided string of consecutive nodes, at distances
+$\delta,\delta+1,\ldots$ with $0<\delta\le1$. On any selection of
+$d+1$ nodes the absolute Lagrange coefficients there are at most
+those for $\delta=1$, since only the numerators increase.
+Thus it suffices to interpolate at zero from the first $\lfloor U/2\rfloor$
+positive integers.
+
+Fix an integer $b>4(B+1)^2$. For $d>b$ use the $b+1$ nodes
+$1,\ldots,b+1$ and the nodes $x_i=\lfloor i^2/b\rfloor$ for
+$b+1\le i\le d$. These are distinct, since $x_{b+1}=b+2$ and the
+subsequent gaps are at least two. The coefficients of the first
+$b+1$ nodes are bounded in terms of $b$ by convergence of
+$\sum 1/x_i$. For a later node $x_j$ start with
+\[
+ \prod_{\substack{1\le i\le d\\i\ne j}}
+ \frac{i^2}{|i^2-j^2|}=\frac{2(d!)^2}{(d-j)!(d+j)!}\le2 .
+\]
+Deleting $i\le b$ costs $O_b(j^{2b})$, and inserting the initial
+nodes contributes $O_b(j^{-2b-2})$. Rounding the quadratic nodes
+down shrinks the numerators. The relative denominator losses are
+at most $b/|i^2-j^2|<1/2$, with bounded sum by comparison with
+$b\sum_{i\ne j}(i-j)^{-2}$. This gives a summable $O_b(j^{-2})$
+bound. Bounded degrees use the first $d+1$ integers directly.
+
+For extremizers $p$ the polynomials $p(z^2)$ are therefore bounded
+by a common constant on $[-\sqrt U,\sqrt U]$. Under
+$z=\sqrt U(w+w^{-1})/2$, $|w|\ge1$, the maximum principle applied
+after division by $w^{2d}$ bounds them by that constant times
+$|w|^{2d}$. On compact sets
+$\log|w|=|\operatorname{Im}z|/\sqrt U+O(U^{-1})$ by the local
+expansion of the inverse cosine at zero. A locally uniform limit along
+a subsequence realizing the upper limit satisfies all the conditions
+on $F$.
+
+Conversely take an admissible $F$ and $0<\epsilon<1$. The samples of
+$F((1-\epsilon)z)$ have modulus at most $1+o_{\epsilon\to0}(1)$
+uniformly in $j$. Indeed, Cauchy's estimate bounds $F'$ on the real
+axis, so the shrinking sample gaps give $|F(t)|\le1+O_F(1/t)$ for
+$t\ge1$, and the finitely many remaining samples follow by continuity.
+In the same $w$ variable truncate the Laurent expansion of the dilate
+to powers from $-2d$ to $2d$. Symmetry under inversion and negation
+gives a polynomial in $z^2$ of degree at most $d$. The circles
+$|w|=e^{\pm v}$ bound the error on $|w|=1$ by
+\[
+ O_{F,v}\bigl(\exp(2\alpha(1-\epsilon)\sqrt U\sinh v-2dv)\bigr).
+\]
+Fix $v>0$ so small that $(1-\epsilon)\sinh v<v$. The error tends
+to zero. Normalize by the sample bound, then let $\epsilon$ tend to
+zero to obtain the reverse inequality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{lat:curve}]
+\emph{Transferring the upper bound.}
+Write $x_p=\log p/L$. Fix $1/2<a<\theta$ and
+$0<\kappa<\min(\theta-a,\beta)/3$. Count distinct factors in
+$x_p\le\kappa/M$ and $\kappa/M<x_p\le4/M$ by $t$ and $u$
+respectively, and set $\tau=\sum_{x_p\le\kappa/M,\,p\mid n}x_p$.
+Also count distinct factors at most $L^{A+3}$ by $w$.
+Use the Chebyshev filter $Z_{r,V}$ of Theorem~\ref{thm:shortfall},
+which is one at zero and $O(\exp(-c r/\sqrt V))$ on $[1,V]$ for
+an absolute $c>0$. Denote the two filters by $Z_u,Z_w$, with
+respective parameters $(V,r)$ given by
+\[
+ \left(\lceil 2M/\kappa\rceil,\lceil M h^{-1/8}\rceil\right),
+ \qquad
+ \left(\lceil (10+2A)h/\log h\rceil,
+              \lceil M/(\log h)^{1/4}\rceil\right).
+\]
+Both errors tend to zero. Denote the degrees by $r_u,r_w$.
+Take an odd $J\sim h^{1/8}$. For the rest of this proof let $U$
+denote the half-grid length, and put
+\[
+ U=\left\lceil (s+h^{-1/4})h/2\right\rceil,\quad
+ d=M-r_u-r_w-2J-1,\qquad E=E(U,d).
+\]
+Choose an extremizer $p(0)=E$ and set
+\[
+ f_J(y)=2\sum_{i<J/2}\binom Ji y^i(1-y)^{J-i},
+ \qquad B(n)=1-\sum_{\substack{p'\mid n\\4/M<x_{p'}\le a}}
+ f_J(x_{p'}+\tau/2).
+\]
+Here and below a prime index in a divisor sum ranges over distinct primes.
+The two sets have equal sums of the score
+\[
+ Z_u(u) Z_w(w)\frac{p(t/2)}{E}
+ (1-\tau)^J\frac{B(n)-\lambda(n)}2 .
+\]
+Indeed expansion in prime-divisibility indicators merges repeated
+selections. At most $M$ remain. The total selected logarithmic size
+is at most $\kappa+4r_u/M+o(1)$ in the signed terms and at most
+$a$ more in the ordinary ones. These fit the respective cutoffs.
+The arguments of $f_J$ lie in $[0,1]$ since $x_{p'}+\tau\le1+O(1/L)$
+and $x_{p'}\le a$. Thus the last two factors are bounded.
+
+We give the error estimates for discarding exceptional integers.
+All means below are over either set. For $t>2U$, interpolation at
+$d+1$ equally spaced grid nodes of step $\lfloor(U-1)/d\rfloor$
+starting at one gives $|p(t/2)|\le(C_0t/U)^d$ for an absolute
+$C_0$, by summing the absolute coefficients with denominators
+$i!(d-i)!$ times the step to power $d$. Thus the tail contribution
+to the mean square is $o(1)$ by Lemma~\ref{lem:overflow} with
+degree $2d$. The full mean square is bounded by the grid lemma.
+For $w$ beyond its cutoff $V$, the squared filter
+is at most $(8w/V)^{2r_w}$. The proportion with $w\ge j$ is at most
+$O(L^A)(O_A(\log h))^j/j!$ by counting $j$-subsets. Summing the
+weighted bound from $V$ gives $\exp((A-10-2A+o(1))h)$ by Stirling
+and a geometric tail. Cauchy--Schwarz thus discards this overflow.
+The remaining filter values are bounded. Repetitions of primes
+above $L^{A+3}$ occur on a proportion $O(L^{-3})$ by the square
+tail, and positive $w$ up to $V$ has filter $o(1)$. These too cost
+$o(1)$ in mean. Finally $u\le2M/\kappa$, so we may restrict to
+$u=0$ and squarefree integers.
+
+For two large factors of sizes $x,y$, the shifted arguments
+$x+\tau/2,y+\tau/2$ sum to $1+O(1/L)$ and lie in $[0,1]$ since
+both sizes exceed $4/M$. Now $f_J(v)+f_J(1-v)=2$,
+$|f'_J|\le2J$ by differentiation, and $f_J(v)=o(1)$ uniformly for
+$v\ge a$ by the binomial variance bound. Thus $B(n)=-1+o(1)$.
+For one large factor above $a$, $B(n)=1$. In the remaining cases
+$\tau\ge1-a$, so $(1-\tau)^J=o(1)$. It follows from the Liouville
+sign that the multiplier of $p(t/2)/E$ is $o(1)$ for odd $t$ and
+has modulus at most $1+o(1)$ for even $t$. This explains why the
+grid has half as many points as the count range.
+
+Only primes have $t=u=0$, and they score one. If the prime fractions
+are $b_1\ge b_2$, comparing the two sums gives
+\[
+ b_1-b_2\le (2-b_1-b_2)/E+o(1)\le(2-b_1+b_2)/E+o(1).
+\]
+Now $d/\sqrt U\to\alpha$, giving the asserted upper bound.
+
+\emph{Attainment.}
+Let $K=2\lfloor(s-h^{-1/4})h/2\rfloor$.
+Evaluation at zero on the grid $1,\ldots,K/2$ through degree $M$
+has a representation by weights of total variation $E(K/2,M)$
+by finite-dimensional norm duality. Minimizing the sum of positive
+and negative parts gives a basic solution on at most $M+1$ nodes.
+Fewer nodes are impossible by testing the polynomial vanishing
+precisely on them. Thus the weights are rational Lagrange
+coefficients. Give the origin mass one and the selected nodes the
+negatives of these coefficients. This signed measure annihilates
+all polynomials through degree $M$, with total variation $1+E(K/2,M)$.
+
+Since $M/\sqrt{K/2}\to\alpha$, this variation is bounded by
+Lemma~\ref{lat:limit}. Apply Lemma~\ref{lem:packet}, taking
+$0<\gamma<\min(\beta/2,1-\theta,1-\beta)$ in its proof to ensure
+that the appended prime exceeds both cutoffs also for independent
+$\beta$. Every composite has small factors from the bank, and the
+appended prime is the unique large factor. This realizes the gap
+$2/(1+E(K/2,M))$ with the desired limit.
+
+\emph{Resonance.}
+Set $v^2=(z^2-1)/D$. The even function $\cos(\pi v)$ is admissible
+and has value $\cosh(2\alpha)$ at zero. Indeed
+$|\operatorname{Im}\sqrt{z^2-1}|\le|\operatorname{Im}z|+1$.
+For integral $D$ and any admissible $F$, the function
+$G(w)=F(\sqrt{1+Dw^2})$ is even entire, bounded by one at the
+integers and by $C_F e^{\pi|\operatorname{Im}w|}$ everywhere,
+using $|\operatorname{Im}\sqrt{1+Dw^2}|\le\sqrt D|\operatorname{Im}w|$.
+With $y=1/\sqrt D$, integrate $G(w)/((w^2+y^2)\sin(\pi w))$
+around squares centered at zero of half-integral half-width tending
+to infinity. The boundary integrals tend to zero since the exponential
+growth cancels and the denominator retains a quadratic factor.
+The residues give
+\[
+ F(0)=G(iy)=\frac{y\sinh(\pi y)}{\pi}
+ \sum_{n\in\mathbb Z}\frac{(-1)^nG(n)}{n^2+y^2}.
+\]
+The triangle inequality is sharp for $G(w)=\cos(\pi w)$.
+
+If $D$ is nonintegral, replace the cosine trial by
+\[
+ \cos(\pi v)+\epsilon\,\frac{v\sin(\pi v)}{v^2-1}.
+\]
+The poles are removable and the growth condition is unchanged.
+At the samples, $v^2=(j-1)/D$ avoids one, so $|v/(v^2-1)|$
+is bounded there. Cauchy--Schwarz bounds the sample norm by
+$1+O_D(\epsilon^2)$. At zero the gain is
+$\epsilon y\sinh(\pi y)/(1+y^2)>0$ for $\epsilon>0$.
+Normalization preserves a strict gain for sufficiently small
+$\epsilon$, proving the equality criterion.
+\end{proof}
+
+\begin{corollary}[Macroscopic factors in probability]\label{lat:macro}
+In Theorem~\ref{lat:curve} replace both factor restrictions as follows.
+Fix an integer $r\ge2$ with $\theta>1-1/r$. For every fixed $v>0$,
+on each side assume that only $o(N)$ integers have more than $r$
+distinct prime factors above $X^v$, and only $o(N)$ composites have
+all their prime factors above $X^v$. Then the same sharp curve holds.
+In particular, the number of factors above $X^{4/M}$ may grow.
+\end{corollary}
+
+\begin{proof}
+Take $1-\theta<b<1/r$, put $\delta=1/r-b$, and use
+$a=1-b$ in the choice of $\kappa$. Fix $v>0$ sufficiently small.
+We first construct an ordinary score $B$ on the list of distinct
+prime sizes above $v$. Give the empty sublist price one. For a
+sublist $S$ of length $1\le j<r$ append $z=1-\sum_{x\in S}x$
+to form the list $y$. Give $S$ price zero if $z\le b$, and otherwise
+set
+\[
+ c(S)=\frac{z-b}{\max\{\delta,\sum_i(y_i-b)_+\}}
+ \left((-1)^j-\sum_{\substack{I\subseteq [j+1]\\ |I|<j}} c(y_I)\right).
+\]
+Sum these prices, including the empty one, over all sublists of
+length below $r$ to get $B$. The prices are bounded and Lipschitz
+for fixed $r,b$ by induction, and use mass at most $a$.
+On a unit list of length $1\le k\le r$, $B=(-1)^{k-1}$.
+Indeed the full list has zero or absent price, and for $k\ge2$
+the $k$ deletions share the residual exactly since
+$\sum_i(y_i-b)_+\ge1-kb\ge\delta$.
+
+Replace $Z_u$ by a product of filters on dyadic intervals $(w'/2,w']$
+from $v$ down to $\kappa/M$, truncating the last. For the count in
+each interval use $V=\lceil4/w'\rceil$ and degree
+$\lceil v^{-1/4}\sqrt V\rceil$. Together these cost
+$O_{v,\kappa}(\sqrt M)$ selections and $O(v^{1/4})$ mass by geometric
+summation. Thus the budgets fit for small $v$, reserving also $r-1$
+selections for $B$ and reducing the grid degree accordingly to
+$M-o(M)$. The product has modulus at most one and is
+$O(\exp(-c v^{-1/4}))$ upon any occupancy.
+
+Use the same score and damping as in Theorem~\ref{lat:curve}.
+For fixed $v$ the bound $|B|\ll_{r,b} v^{1-r}$ and the same tail
+estimates allow us to discard the two exceptional sets at cost
+$o_v(1)$ as $X\to\infty$. Occupied intervals cost at most
+$O_{r,b}(v^{1-r}\exp(-c v^{-1/4}))$ in the limiting means.
+On remaining squarefree rows with at least one size above $v$,
+adjust the largest size to complete the list to mass one. This
+changes $B$ by $O_{r,b}(\tau+1/L)$, negligible after damping.
+With no such size, $\tau\ge1$ and damping alone suffices.
+Only primes remain at $t=0$. The same parity argument now applies,
+first letting $X\to\infty$ and then $v\downarrow0$.
+The examples in Theorem~\ref{lat:curve} satisfy both new conditions.
+\end{proof}
+
+\subsection{The obstruction at the endpoint}
+
+At $\theta=1-1/r$ the missing part in a deletion can have size
+exactly $1/r$. The limiting ordinary tests then leave only one
+possible signed measure up to scale. For $r=3$, its coefficients
+at $(1/3,1/3,1/3)$, $(1/3,2/3)$ and $(1)$ are $1,-3,2$.
+
+Work under the hypotheses of Corollary~\ref{lat:macro} with $r\ge3$
+and this endpoint value of $\theta$. Pass to a subsequence on which
+the gap tends to $g_*$, with the first side having the greater prime
+fraction. Keep squarefree integers with no prime factor at most
+$L^{A+3}$. Put $Y=X^{1/M^2}$. For fixed $t\ge0$ and $1\le k\le r$
+take the rows with $t$ primes through $Y$ and $k$ above $Y$.
+Record the sorted $k$ logarithmic sizes above $Y$ with mass $1/N$
+per row. On both sides simultaneously take subsequential weak limits
+on the compact ordered cubes $[0,2]^k$, then discard the faces
+with any zero coordinate. Write $\nu_{k,t}$ for the first resulting
+measure minus the second. These measures live on positive unit lists,
+since the omitted mass is at most $t/M^2$. Their total variations
+sum to at most two. By the hypothesis on composites, the only term
+at $t=0$ is $\nu_{1,0}=g_*\delta_{(1)}$.
+
+\begin{proposition}[Endpoint cycle law]\label{lat:cycle}
+For any $F$ as in Theorem~\ref{lat:curve}, set
+\[
+ \nu_F=\sum_{k,t}F(\sqrt{t/2})\nu_{k,t},\qquad
+ D_F=\nu_F\bigl(\{(1/r,\ldots,1/r)\}\bigr)
+\]
+on the disjoint union of the list spaces. If $y(\pi)$ is the sorted
+list of cycle lengths of $\pi\in S_r$ divided by $r$, then
+\[
+ \nu_F=D_F\sum_{\pi\in S_r}\operatorname{sgn}(\pi)\,\delta_{y(\pi)},
+ \qquad
+ g_*(1+F(0))-2\le \frac{(-1)^{r-1}r!}{2}\,D_F .
+\]
+Hence a gap strictly above the curve forces a nonzero signed atom at
+the equal list for some fixed $t\ge1$. This is a necessary condition.
+We next rule out the excess at a range of resonances.
+\end{proposition}
+
+\begin{proof}
+First we transfer the tests to the limit. For every $j<r$, the
+projection of $\nu_F$ counting all $j$-sublists with multiplicities
+vanishes on the open region of total size below $\theta$, including
+the empty test for $j=0$. We also have
+\[
+ \sum_{k,t}(-1)^{k+t} F(\sqrt{t/2})\int d\nu_{k,t}=0 .
+\]
+To see this, start with a function of strictly smaller exponential
+type, bounded as in the theorem with a smaller $\alpha$ and tending
+to zero on the real axis at infinity. Test a bounded continuous
+function of the selected sizes supported a fixed distance below the
+cutoff, using only primes with $x_p>v$ for fixed small $v$. For the
+signed test use only the empty selection. Multiply by the dyadic
+filters of Corollary~\ref{lat:macro} from $v$ down to $4/M$.
+In the filter $Z_w$ of Theorem~\ref{lat:curve} count both primes
+through $L^{A+3}$ and those with $1/M^2<x_p\le4/M$. Their combined
+reciprocal sum is still $O_A(\log h)$ by Mertens' estimate, so the
+same overflow bound holds. This filter costs $o(M)$ selections and
+$o(1)$ mass.
+
+Use the remaining $d=M-o(M)$ slots for a polynomial in $t/2$.
+The Laurent truncation in Lemma~\ref{lat:limit} approximates
+$F(\sqrt{t/2})$ uniformly for $0\le t\le2U$ with the half-grid
+$U$ of Theorem~\ref{lat:curve}. The mass cost is at most $1/M$.
+All products therefore fit the tests for small enough $v$.
+The same mean-square tail estimate applies since $t\le\omega(n)$.
+For fixed $v$ the sublist sum is $O_r(v^{-j})$ for a test bounded
+by one. Hence, after removing the overflow and repeated factors as
+before, the limiting cost of occupied dyadic intervals is
+$O_r(v^{-j}\exp(-c v^{-1/4}))$. The remaining rows have all factors
+above $Y$ larger than $X^v$, with only $o(N)$ exceptions to $k\le r$.
+For bounded $t$, $k=0$ is impossible. The contribution of unbounded
+$t$ can be made arbitrarily small at fixed $v$ by the decay of $F$.
+Thus we may pass to the weak limits, choosing $v$ away from the
+countably many atoms of the coordinate marginals, then let $v$
+decrease to zero. Finally use
+\[
+ F((1-\epsilon)z)\frac{\sin(\epsilon\alpha z)}{\epsilon\alpha z}
+\]
+and dominated convergence in the absolutely summable measures to
+obtain both identities for general $F$.
+
+For the ordinary projections the asserted cycle sum lies in the
+kernel. Fix the selected disjoint cycles. Strict visibility leaves
+at least two unused labels, whose permutations cancel in sign.
+Conversely, projecting to $r-1$ entries isolates the length $r$
+measure, since shorter lists cannot contribute below total size one.
+A visible deletion determines the original list by appending the
+missing mass. Pushing the projection back thus multiplies the
+measure by the number of entries greater than $1/r$. This number
+is positive except at the equal list. Subtract $D_F$ times the cycle
+sum, whose coefficient there is one. Descending in length, the same
+argument now removes every shorter list, since each has an entry
+greater than $1/r$.
+
+On a permutation with $k$ cycles,
+$(-1)^{k-1}\operatorname{sgn}(\pi)=(-1)^{r-1}$. Thus the integral
+of $(-1)^{k-1}$ against $\nu_F$ equals $(-1)^{r-1}r!D_F$.
+By the signed test half this integral is the contribution of even
+$t$. The term at zero is $g_*F(0)$ and the positive even terms
+cost at most $2-g_*$ by the sample bounds. This proves the inequality.
+\end{proof}
+
+\begin{theorem}[Odd samples at the endpoint]\label{lat:odd}
+In Proposition~\ref{lat:cycle} let $D=\pi^2/(4\alpha^2)$ be a positive
+integer. Put $a=\pi/\sqrt D$, $b=a/\sqrt2$, $B=3-4/r$ and
+\[
+ c=(\cosh b-B)_+\frac{b}{\sinh b}.
+ \qquad\text{Then}\qquad
+ g_*\le \frac{2}{1+\cosh a-c\,\sinh(a)/a}.
+\]
+The sharp arithmetic gap is $\operatorname{sech}^2\alpha$ whenever
+$c=0$, namely for $D\ge5$, for $D=3,4$ with $r\ge4$, and for $D=2$
+with $r\ge9$. In the other cases the displayed bound is sharp in
+the relaxation retaining only the cycle identity, the signed empty
+test, the total variation budget and the prescribed term at $t=0$.
+Arithmetic attainment in those cases remains open.
+\end{theorem}
+
+\begin{proof}
+Weight each measure by $(-1)^{k-1}F(\sqrt{t/2})$. Denote the resulting
+total masses for even $t$ by $u,v$ on $k=1,k>1$ respectively, and for
+odd $t$ by $x,y$ in the same order. The signed empty test gives
+$u+v=x+y$. After this orientation every permutation has the same
+sign, and a fraction $1/r$ have one cycle. Thus
+\[
+ r(u+x)=u+v+x+y,\qquad Bu+(1-4/r)v+x-y=0.
+\]
+If $|F(\sqrt{t/2})|\le B$ at odd $t$, divide the last identity by
+$B$ and isolate the prime contribution $g_*F(0)$. All remaining
+coefficients have modulus at most one, so $g_*(1+F(0))\le2$.
+
+Take $w^2=(z^2-1)/D$ and
+\[
+ F(z)=\cos(\pi w)-c\,\frac{\sin(\pi w)}{\pi w}.
+\]
+This is even entire of the required growth and
+$F(1/\sqrt2)=\min(\cosh b,B)$. For clarity, $\cosh b$ lies respectively
+in $(4.66,4.67)$, $(2.509,2.510)$, $(1.94,1.95)$, $(1.68,1.69)$,
+$(1.53,1.54)$ at $D=1,\ldots,5$, then decreases. At the first four
+indices $c$ is at most $1.47,0.58,0.22,0.014$ respectively, by using
+$B\ge5/3$. These bounds follow from $3.14159<\pi<3.14160$ by summing
+the first 18 terms of the positive series for $\cosh b$ and
+$\sinh(b)/b$ with twice the first omitted term as remainder bound.
+In particular $0\le c\le2/D$.
+
+At odd $t\ge3$ we have $w\ge1/\sqrt{2D}$, so Cauchy--Schwarz
+gives $|F|\le\sqrt{1+8/(\pi^2D)}<5/3$. At positive even $t$ take
+$w\ge0$ with $Dw^2$ integral. The case $w=0$ is immediate.
+Write $w=n\pm d$ with $n$ a nearest integer and $0\le d\le1/2$.
+After multiplication by $(-1)^n$ the value is
+$\cos(\pi d)\mp c\sin(\pi d)/(\pi w)$, bounded below by $-1$
+since $w\ge1/\sqrt D$. Only $w=n-d$, $d>0$, needs an upper check.
+Here $w/n\ge1/\sqrt2$ by nearest rounding for $n\ge2$ and by the
+grid for $n=1$. Hence
+\[
+ \pi w\tan(\pi d/2)\ge
+ \frac{\pi^2w(n^2-w^2)}{2(n+w)}
+ \ge\frac{\pi^2}{2(1+\sqrt2)D}>\frac2D .
+\]
+This proves the sample bounds. When $c=0$ the examples of
+Theorem~\ref{lat:curve} give equality in the limit.
+
+For $c>0$ we construct a witness in the stated relaxation. Work
+with oriented measures $(-1)^{k-1}\nu_{k,t}$ and initially give
+the prime mass one. Write $q=1/\sqrt2$, $R=(\sinh(a)/a)/(\sinh(b)/b)$
+and
+\[
+ L_n(y)=\frac{y\sinh(\pi y)}{\pi(n^2+y^2)}.
+\]
+At $k=1$, $t=2(1+Dn^2)$ add mass
+$-(-1)^n[L_n(a/\pi)-R L_n(b/\pi)]$ for each $n\in\mathbb Z$.
+The bracket is nonnegative, vanishing at zero, by direct division.
+For every admissible test $G$, the residue formula in
+Theorem~\ref{lat:curve}, evaluated at both imaginary arguments, gives
+total even contribution $R G(q)$ including the prime.
+The added variation is $\cosh a-R\cosh b$ by testing the cosine.
+
+At $t=1$ put mass $(2/r-1)R$ on the one-part list and distribute
+$2(1-1/r)R$ according to the cycle lists of a uniform permutation
+conditioned to have more than one cycle. The odd contribution also
+equals $R G(q)$, and the combined oriented measure is precisely
+$2R G(q)$ times the uniform permutation law on cycle lists.
+This gives both required identities. The odd variation is $BR$, so
+the total variation is $1+\cosh a-c\,\sinh(a)/a$. Rescale to
+variation two to attain the stated bound.
+\end{proof}
+
+\begin{theorem}[Signed selections at the endpoint]\label{lat:fixed}
+Under the assumptions of Proposition~\ref{lat:cycle}, if $\beta>1/r$
+the upper bound in Theorem~\ref{lat:odd} holds with $B=3$. In
+particular the sharp gap is $\operatorname{sech}^2\alpha$ at every
+integer resonance $D\ge2$. If $\beta>\lceil\sqrt r\rceil/r$, the
+sharp gap is $2/(1+\mathcal E(\alpha))$ for every $\alpha>0$.
+\end{theorem}
+
+\begin{proof}
+For an admissible $F$, write $E,O$ for the sums of the oriented
+measures $(-1)^{k-1}F(\sqrt{t/2})\nu_{k,t}$ over even and odd $t$
+respectively. Then $E+O$ is proportional to the cycle law of a
+uniform permutation. Let $n$ count entries equal to $1/r$.
+For $j/r<\beta$, the integral of $\binom nj$ against $E-O$ vanishes.
+Indeed, repeat the projection argument of Proposition~\ref{lat:cycle}
+with the signed census, using its cutoff $\beta$. The asserted
+integral is the mass at the list of $j$ equal entries in this
+zero projection. Thus $E-O$ annihilates every polynomial in $n$
+of degree strictly below $r\beta$.
+
+It suffices to find two scores $U,V$ with $U=1$ on the one-part
+list, $|U|\le1$, $|V|\le1/B$, such that $U-V$ is such a polynomial
+and $U+V$ has zero mean under the uniform cycle law. Indeed
+$\int U\,dE+\int V\,dO=0$. As in Theorem~\ref{lat:odd} this gives
+$g_*(1+F(0))\le2$ when the odd samples are bounded by $B$.
+
+For $B=3$ let $I$ indicate the one-part list and take
+\[
+ V=\frac13\left(\frac{n(n+r-4)}{r(r-2)}-1+2I\right),
+ \qquad U=V+\frac23-\frac{2n}r .
+\]
+For integral $0\le n\le r$ we have $0\le n(n+r-4)\le 2r(r-2)$
+and $nI=0$.
+Thus $|V|\le1/3$, $U\le1$ and $U=1$ on the one-part list.
+For $I=0$ we have $3r(r-2)(1+U)=(r-n)(4r-8-n)\ge0$.
+Under the uniform cycle law $n$ counts fixed points, with first
+and second moments one and two, and $\mathbb E I=1/r$.
+This gives $\mathbb E(U+V)=0$. The first claim follows using the
+same cosine and sinc as before, now with the smaller correction
+corresponding to $B=3$.
+
+For the second claim put $d=\lceil\sqrt r\rceil$ and
+$Z(n)=T_d(1-2n/d^2)$, so $|Z|\le1$ and $Z(0)=1$. We show that
+$m=\mathbb E Z\le0$. The factorial moments of $n$ through order $d$
+are all one by counting ordered fixed points. Hence the mean is
+unchanged if we use a uniform permutation of $d^2$ letters.
+For $d=2$, $Z=1-2n+n^2/2$ has mean zero. For $d\ge3$ we have
+\[
+ (Z(1),Z(2),Z(3),Z(4))\le(-0.41,-0.94,-0.85,-0.32)
+ \quad\text{coordinatewise}.
+\]
+Indeed the angle in $Z(j)=\cos(2d\arcsin(\sqrt j/d))$
+decreases from its value at $d=3$ to $2\sqrt j$,
+staying in $[0,2\pi]$. Check the two endpoints with $T_3$ and the
+cosine series through degree twelve, an upper bound by alternating
+remainders. Inclusion-exclusion gives
+$j!\Pr(n=j)=\sum_{i=0}^{d^2-j}(-1)^i/i!$, at most $0.368$ for
+$j=0$ and at least $0.366$ for $1\le j\le4$. The fifth factorial
+moment bounds $\Pr(n\ge5)$ by $1/120$. Thus
+\[
+ m\le 0.368-0.366(0.41+0.94/2+0.85/6+0.32/24)+1/120
+ =-743/300000 .
+\]
+Now $U=(Z-m)/(1-m)$ and $V=0$ work without any restriction on
+the odd samples. Taking the supremum over $F$ proves the bound.
+The packets of Theorem~\ref{lat:curve} give the matching examples.
+\end{proof}
+
+\begin{proposition}[Cost of using fixed points alone]\label{lat:degree}
+Let $d_r$ be the least degree of a real polynomial $P$ with
+$P(0)=1$, $|P|\le1$ on $\{0,\ldots,r-2,r\}$, and mean zero on the
+fixed-point count of a uniform permutation of $r$ letters.
+Then
+\[
+ \frac{d_r}{\sqrt r}\longrightarrow c_*,
+ \qquad \frac{\pi}{\sqrt{11}}<c_*<0.962 .
+\]
+Here $c_*$ is the least $c\ge0$ admitting an $F$ as in
+Theorem~\ref{lat:curve} with $\alpha=c$, $F(0)=1$ and
+$\sum_{j\ge0}F(\sqrt j)/j!\le0$.
+Thus $\beta>d_r/r$ suffices for the full curve in
+Theorem~\ref{lat:fixed}. The lower bound concerns only its
+polynomial construction with $V=0$.
+\end{proposition}
+
+\begin{proof}
+On a positive unit list with at most $r$ entries, $r-1$ copies
+of $1/r$ force the last copy. This explains the grid and proves
+sufficiency. A nonpositive mean suffices by the affine normalization
+in Theorem~\ref{lat:fixed}. Along a subsequence realizing the lower
+limit, apply the compactness argument of Lemma~\ref{lat:limit}
+with $U=r-2$ to $P(z^2)$. The limiting function has the required
+type bound at that lower limit. Its Poisson mean vanishes by
+inclusion-exclusion and dominated convergence, since the probability
+of $j$ fixed points is at most $1/j!$.
+
+Conversely, given a feasible $F$ at $c$ and any $b>c$, replace it by
+\[
+ -1+(1+F(z))\left(\frac{\sin(\epsilon z)}{\epsilon z}\right)^2,
+ \qquad 0<\epsilon<b-c .
+\]
+The positive samples lie in $[-1,1-\delta]$ for some $\delta>0$
+and the Poisson mean is strictly negative. The value at zero
+remains one. The Laurent truncation in Lemma~\ref{lat:limit}
+with $U=r$ and degree $\lfloor b\sqrt r\rfloor$ in $z^2$ has
+uniform error $o(1)$ since $c+\epsilon<b$. Divide by the value
+at zero and subtract the fixed-point mean, then divide by one
+minus that mean. The negative limiting mean absorbs any lower
+overshoot and $\delta$ absorbs the upper error. This proves
+convergence and attainment.
+
+For the lower bound let $a=\pi/\sqrt{11}$ and suppose $c\le a$.
+Compare $F$ with $W(z)=\cos(2az)$ using
+\[
+ H(z)=\frac{\sin(az)}{az}\cos\!\left(a\sqrt{z^2-1/4}\right).
+\]
+Its positive zeros $s$ have $s^2=11k^2$ for $k\ge1$ or
+$s^2=(11m^2+1)/4$ for odd $m\ge1$, all integers.
+For $j=1,2$ integrate $(F-W)(z)/(z(z^2-j)H(z))$ on centered
+squares of half-width $(k+1/4)\sqrt{11}$. The integrals vanish
+in the limit since $|zH(z)|\gg e^{2a|\operatorname{Im}z|}$ there
+by $\sqrt{z^2-1/4}=\pm(z+O(1/z))$. Zero is removable, giving
+\[
+ F(\sqrt j)-W(\sqrt j)=
+ -2jH(\sqrt j)\sum_{s>0:\,H(s)=0}
+ \frac{F(s)-W(s)}{s(s^2-j)H'(s)} .
+\]
+At the first family $H'(s)>0$ and $W(s)=1$, so these terms
+contribute nonnegatively. At the second put
+$u=a(s-\sqrt{s^2-1/4})\le\pi/(44m)<1/(14m)$.
+Then $sH'(s)=-s\cos u/\sqrt{s^2-1/4}$ and $2as=m\pi+2u$.
+The two families have $|sH'(s)|$ bounded away from zero,
+so the series converges absolutely.
+For the second family $(1-\cos(2u))/\cos u\le 1/(97m^2)$.
+Consequently the loss from $W(\sqrt j)$ is at most
+\[
+ \frac{2jH(\sqrt j)}{97}
+ \left(\frac1{3-j}+\frac1{81}\right),
+\]
+since $s^2-j\ge2m^2$ for $m\ge3$ and
+$\sum_{m\ge3}m^{-4}\le2/81$ by integration.
+For $j=1,2$ respectively, $2jH(\sqrt j)$ lies between zero and
+$1.2,1$, the losses are below $0.007,0.011$, and
+$W(\sqrt j)>-0.319,-0.895$. Hence the Poisson sum without the
+factor $e^{-1}$ exceeds $1-0.326-0.906/2-0.219=0.002$,
+using $e<2.719$ for the tail. This contradicts feasibility.
+
+For the upper bound $\cos(2cz)$ at $c=0.962$ gives a sum below
+$-0.0008$, so continuity suffices. All decimal bounds follow by
+using $3.1415926<\pi<3.1415927$, the cosine and sine quotient
+series through indices 15 and 16 starting at zero, and truncating
+the Poisson sum after $j=8$ with error at most $2/9!$.
+The rational calculations are in \texttt{r25\_poisson\_degree.py}.
+\end{proof}
+
+\begin{proposition}[All cycle lengths]\label{lat:allcycles}
+On the cycle lists of $S_r$ suppose $|U|\le1$, $U((1))=1$,
+$|V|\le v$ and $\mathbb E(U+V)=0$ under the uniform law.
+If $P=U-V$ is a linear combination of sublist counts with
+total selected length at most $d/r$, $0\le d<r$ integral, then
+\[
+ (r-d-1)(1-3v)\le
+ 2(1+v)\left(d+\sum_{j=1}^d\lfloor d/j\rfloor^2\right).
+\]
+In particular $v=0$ requires $d\ge(\sqrt{3}/\pi-o(1))\sqrt r$.
+Even allowing all lengths, bounded $d$ cannot improve the odd
+sample allowance $3$ of Theorem~\ref{lat:fixed} by a fixed amount
+as $r\to\infty$.
+\end{proposition}
+
+\begin{proof}
+Write $n_j$ for the number of $j$-cycles and $S=\sum_{j\le d}jn_j$.
+Each sublist count is a product of binomial coefficients in the
+$n_j$, so $P$ has degree at most $\lfloor d/j\rfloor$ in $n_j$
+and ignores longer cycles. Let $P_0$ be its value at zero counts.
+For $S<r-d-1$ insert the counts in increasing order of $j$.
+At a step with $n_j>0$ and $T$ letters already inserted, take
+\[
+ N=\left\lfloor\frac{r-d-1-T}{jn_j}\right\rfloor .
+\]
+We may insert $i n_j$ cycles for any $0\le i\le N$ by completing
+the unused letters with one cycle longer than $d$.
+Average the resulting value of $P$ over $i\sim\mathrm{Bin}(N,t)$.
+This polynomial in $t$ has degree at most $\lfloor d/j\rfloor$
+by factorial moments and norm at most $1+v$ on $[0,1]$.
+Its derivative at zero is $N$ times the change at this step.
+For degree $b$ the endpoint derivative is bounded by $2b^2$
+times the norm. Indeed, the Lagrange derivatives at zero for
+the nodes $(1-\cos(k\pi/b))/2$, $0\le k\le b$, alternate in sign,
+so $T_b(1-2t)$ attains the bound for $b\ge1$.
+
+Since $Njn_j\ge r-d-1-S$, telescoping gives
+\[
+ (r-d-1)(P_0-P)\le
+ 2(1+v)\left(S+\sum_{j\le d}jn_j\lfloor d/j\rfloor^2\right).
+\]
+For $S\ge r-d-1$ this follows directly from the norm.
+Now $\mathbb E(jn_j)=1$ by counting cycles, $P_0\ge1-v$
+and $\mathbb E P=-2\mathbb E V\le2v$. Taking expectations proves
+the claim, with the asymptotic bound from $\sum j^{-2}=\pi^2/6$.
+\end{proof}
+
+\begin{theorem}[Transpositions improve the cutoff]\label{lat:two}
+Under the assumptions of Theorem~\ref{lat:fixed}, for every
+sufficiently large fixed $r$, the full sharp curve holds at all
+$\alpha>0$ if $\beta>0.936/\sqrt r$. The construction uses only
+entries $1/r$ and $2/r$, and $V=0$. This beats the fixed-point
+lower bound $\pi/\sqrt{11}$ of Proposition~\ref{lat:degree}.
+\end{theorem}
+
+\begin{proof}
+Let $n,m$ count entries $1/r,2/r$ respectively. Put $x=n/r$,
+$y=2m/r$, so $x+y\le1$. In the cycle law these counts record
+fixed points and transpositions. Assign $x^k y^l$ weighted
+degree $k+2l$. Every polynomial of weighted degree below $r\beta$
+integrates to zero against $E-O$ by the projection argument of
+Theorem~\ref{lat:fixed}, now expanding in products of two binomial
+coefficients.
+
+\emph{Finite certificate.}
+There is a polynomial
+\[
+ Q(X,Y)=\sum_{i^2+9j\le81} A_{ij} T_i(X)T_j(Y)
+ \quad (i,j\ge0),\qquad Q(1,1)=1,\qquad |Q|\le1
+ \quad\text{on }[-1,1]^2,
+\]
+such that at $c=0.936$,
+\[
+ \sum_{n,m\ge0}
+ \frac{Q(\cos(2c\sqrt n/9),\cos(2c\sqrt{m/2}/9))}
+ {n!\,2^m m!}<-0.0009 .
+\]
+The accompanying \texttt{r25\_transposition.py} gives the 65
+coefficients as integers scaled by $10^8$ and checks both bounds
+over the rationals. On each axis subdivide at $\cos(k\pi/32)$
+rounded to thousandths, $0\le k\le32$. Of the $102400$
+Bernstein coefficients of bidegree $(9,9)$ on the rectangles,
+the corner at $(1,1)$ equals one and all others have modulus
+below $0.999991$. For the sum, separate each Chebyshev product
+into two cosine sums. Truncate each at count ten, with tail at
+most $2\lambda^{11}/11!$ for $\lambda=1,1/2$, and bound the
+cosines by their series through indices 19 and 20. By continuity
+fix $c<0.936$ with the sum still negative.
+
+\emph{Realizing the frequencies.}
+For each $i,j$ put $a=i/9$, $b=j/18$ and
+\[
+ l=\lfloor c\sqrt r\,b\rfloor,\qquad
+ k=\left\lfloor c\sqrt r\left(\sqrt{a^2+b^2}-b\right)\right\rfloor .
+\]
+Then $k+2l\le c\sqrt r$ since $a^2+2b\le1$.
+Use the polynomial
+\[
+ q(\sqrt x)(1-x)^l T_l\left(1-\frac{2y}{1-x}\right),
+ \quad
+ (1-u^2)q''-(4l+1)u q'+4k(k+2l)q=0,\qquad
+ q(0)=1,\quad q'(0)=0 .
+\]
+The even power series terminates at $2k$ by comparing coefficients.
+Clearing the displayed denominator gives weighted degree at most
+$k+2l$, including at $x=1$. With $t=\arcsin\sqrt x$ set
+$G(t)=(\cos t)^{2l}q(\sin t)$. Direct differentiation gives
+\[
+ G''+K G=0,\qquad K=4(k+l)^2-2l(2l-1)\sec^2 t .
+\]
+For bounded $z$, $K(z/\sqrt r)/r\to4c^2a^2$ uniformly.
+By continuous dependence with initial data $(1,0)$,
+$G(z/\sqrt r)\to\cos(2caz)$. Thus for fixed $n,m$ we obtain
+$\cos(2ca\sqrt n)\cos(4cb\sqrt{m/2})$.
+
+The factor $G$ is uniformly bounded for $x$ near zero and is
+$O(\sqrt r)$ globally. Indeed for $k=0$ or $l=0$ it is bounded
+by one. Otherwise $K$ decreases, and so does $G'^2+KG^2$.
+Near zero $K\gg r$ since $a>0$. Up to the zero of $K$ we have
+$|G'|\le\sqrt{K(0)}$, and beyond it $G^2$ is convex with endpoint
+value zero. The Chebyshev factor has modulus at most one throughout
+the simplex.
+
+\emph{Localization and normalization.}
+Combine the polynomials with coefficients $A_{ij}$ and multiply by
+$S_h(x)S_h(y)$, where $h=\lfloor\epsilon\sqrt r\rfloor$ and
+\[
+ S_h(x)=\left(\frac{\sin(h\arcsin\sqrt x)}{h\sqrt x}\right)^2
+ \le\min(1,1/(h^2x)),\qquad S_h(0)=1 .
+\]
+This is a polynomial of degree $h-1$ by the double-angle identity.
+Choose $\epsilon>0$ small with $c+3\epsilon<0.936$.
+The score is one at $(0,0)$ and tends to zero along any sequence
+with $n+m\to\infty$, by the preceding two bounds on $G$.
+At each other fixed pair the limiting modulus is strictly below
+one by the sine factors. Hence the upper bound one holds on the
+whole grid for large $r$, with lower bound $-1-o(1)$.
+
+The cycle counts converge to independent Poisson variables with
+means $1,1/2$. Indeed their joint falling factorial moments of
+orders $p,q$ are $2^{-q}$ for $p+2q\le r$ by counting disjoint
+cycles and zero otherwise, so the generating functions converge
+by dominated convergence. As $\epsilon\downarrow0$ the limiting
+mean tends to the certified sum at the chosen $c$ times $e^{-3/2}$.
+Fix $\epsilon$ sufficiently small for a strictly negative limit.
+The affine normalization of Theorem~\ref{lat:fixed} now absorbs
+the lower error and gives the required $U$.
+\end{proof}
+
+\subsection{The limiting cost of cycle scores}
+
+The parabolic boundary $a^2+2b=1$ in the preceding construction
+comes from two nested spheres. We give the corresponding frequency
+region for every number of lengths, including the converse. This
+identifies the cost of the score method with $V=0$. It does not
+give a necessary signed cutoff for the arithmetic problem.
+
+For $1\le J\le r$ let $d_{r,J}$ be the least weighted degree of a
+polynomial in the cycle counts $n_1,\ldots,n_J$ with weights
+$1,\ldots,J$, value one at zero, mean zero under the uniform law
+on $S_r$, and modulus at most one on all cycle lists of $S_r$.
+Write
+\[
+ B_J(\xi)=\sum_{i=1}^J\left(\sum_{j=i}^J \xi_j^2\right)^{1/2},
+ \qquad z(n)=(\sqrt{j n_j})_{j=1}^J .
+\]
+Let $c_J$ be the infimum of $c$ admitting a bounded continuous real
+function $F$ on $\mathbb R^J$, even in each coordinate, with
+distributional Fourier support in $B_J(\xi)\le2c$ (waves
+$e^{i\xi\cdot z}$), satisfying
+\[
+ F(0)=1,\qquad |F(z(n))|\le1\quad(n\in\mathbb Z_{\ge0}^J),
+ \qquad \mathbb E F(z(N))\le0 ,
+\]
+where the $N_j$ are independent Poisson variables of means $1/j$.
+
+\begin{theorem}[Limit over all cycle lengths]\label{lat:spectrum}
+For fixed $J$ we have $d_{r,J}/\sqrt r\to c_J$. Moreover
+\[
+ \lim_{r\to\infty}\frac{d_{r,r}}{\sqrt r}
+ =c_\infty:=\inf_J c_J,\qquad
+ 0\le c_J-c_\infty\le\frac6{\sqrt J},\qquad
+ \frac{\sqrt3}{\pi}\le c_\infty\le c_2<0.936 .
+\]
+The limits are unchanged if the norm bound is required on all
+positive unit lists with at most $r$ entries, counting entries
+$j/r$. Thus each $b>c_\infty$ gives the full curve under the
+hypotheses of Theorem~\ref{lat:fixed} for sufficiently large fixed
+$r$ and $\beta>b/\sqrt r$.
+\end{theorem}
+
+\begin{proof}
+\emph{Local limits.}
+Take polynomials in $J$ counts of weighted degree $d$ with
+$d/\sqrt r\to c$, normalized at zero and bounded by one whenever
+$\sum jn_j\le r-d-1$. In applying this statement we may take $d$
+to be an upper bound at least $J$, since the remaining letters
+then fit in a single ignored cycle. Substitute $n_j=z_j^2/j$
+and call the resulting polynomial $p_r$.
+For each fixed $0<\delta<1$, $p_r$ is uniformly bounded on
+$|z|^2\le R=(1-\delta)r$. Indeed in count coordinates we can
+cover this region by boxes with integer endpoints of side
+$\lfloor\delta r/(4J^2)\rfloor$ inside the larger simplex.
+Apply the interval bound of Lemma~\ref{lat:limit} successively.
+On a cube inside this ball with side comparable to $\sqrt r$
+the complex extension argument of the same lemma, one variable
+at a time, gives local compactness. Pass to a locally uniform
+limit $F$, bounded on the whole real space and satisfying the
+sample bounds.
+
+\emph{Necessity of the frequency region.}
+On the unit sphere in $\mathbb R^{J+1}$ put $z_j=\sqrt R\,u_j$
+for $1\le j\le J$. For $1\le i\le J$ consider the operators
+\[
+ L_i=-\sum_{i\le a<b\le J+1}
+ (u_a\partial_b-u_b\partial_a)^2 .
+\]
+They are symmetric for surface measure by rotation invariance.
+On polynomials independent of $u_{J+1}$ the formula is
+\[
+ L_i=E_i(E_i+J-i)-
+ (1-\textstyle\sum_{a<i}u_a^2)\Delta_i,\qquad
+ E_i=\sum_{a=i}^J u_a\partial_a,\quad
+ \Delta_i=\sum_{a=i}^J\partial_a^2 .
+\]
+On even monomials $u^{2k}$ ordered by increasing $\sum j k_j$
+the second term strictly lowers this weight. Thus orthogonalizing
+in that order gives a common eigenbasis, since every initial span
+is invariant and the operators are symmetric. The eigenvalues are
+$2K_i(2K_i+J-i)$, $K_i=\sum_{j\ge i}k_j$, with $\sum_i K_i\le d$.
+
+We detail why the eigenvalues constrain the Euclidean limit.
+On the $z$ chart each component $f$ of $p_r$ solves
+\[
+ (-\Delta_i+R^{-1}D_i)f=\lambda_i f,\qquad
+ D_i=E_i(E_i+J-i)+\left(\sum_{a<i}z_a^2\right)\Delta_i ,
+ \quad \lambda_i=2K_i(2K_i+J-i)/R ,
+\]
+now with derivatives in $z$. In particular
+$\sum_i\sqrt{\lambda_i}\le2d/\sqrt R+O_J(R^{-1/2})$.
+Take a Schwartz test $\phi$ with smooth compact Fourier support
+in $B_J>2c/\sqrt{1-\delta}$. Subdivide the support into finitely
+many sufficiently small patches. On each patch, for each component,
+some $i$ has $\left|\sum_{j\ge i}\xi_j^2-\lambda_i\right|$
+uniformly separated from zero by compactness and the strict gap.
+Divide the Fourier transform of the patch test by this multiplier
+to write the test as $(-\Delta_i-\lambda_i)\psi$ with uniformly
+bounded Schwartz seminorms.
+
+Pair against $f$ with a smooth cutoff equal to one for
+$|z|\le\sqrt R/4$ and zero for $|z|\ge\sqrt R/2$, scaled from
+a fixed function. Integration by parts replaces the test by
+$-R^{-1}D_i^*\psi$ with the same cutoff, up to errors smaller
+than any inverse power of $R$. Indeed cutoff derivatives occur
+only in the outer annulus, and each component has chart $L^2$
+norm $O_\delta(R^{J/4})$ there and throughout the cutoff ball by
+orthogonality and the surface Jacobian. The new test retains its
+Fourier support since $D_i$ has polynomial coefficients. Iteration
+gains arbitrarily many powers of $R^{-1}$, enough to sum over
+$O_J((1+d)^J)$ components. Passing to the limit against $\phi$
+and letting $\delta\downarrow0$ proves the asserted support bound.
+
+\emph{Sufficiency.}
+For any feasible $F$ and $b>c$, we construct polynomial scores
+of degree at most $b\sqrt r$ on the whole grid $\sum jn_j\le r$.
+First replace $F$ by $-1+A$, with $A=(1+F)|\widehat\psi|^2$,
+where $\psi$ is a smooth nonnegative probability density even
+in each coordinate, supported in a sufficiently small ball
+about zero. The Fourier support of $A$ lies in $B_J\le2c'$ for
+some $c'<b$ by convolution. Its transform is smooth and compactly
+supported. At the samples $0\le A\le2$, $A(0)=2$, and the new
+mean is strictly negative since $|\widehat\psi|<1$ off zero.
+Fourier inversion and coordinate reflections approximate $A$
+locally uniformly by finite sums of
+$\prod_j\cos(\xi_j z_j)$ in that region, with a common bound on
+the sum of absolute coefficients and value exactly two at zero.
+Use the signed integral on each small frequency cell as its weight.
+
+For each product put $s_i=|\xi_{\ge i}|/2$ (Euclidean norm),
+$s_{J+1}=0$, $k_i=\lfloor(s_i-s_{i+1})\sqrt r\rfloor$ and
+$l_i=\sum_{j>i}k_j$. Set $x_i=i n_i/r$,
+$w_i=x_i/(1-\sum_{a<i}x_a)$. Multiply the factors
+\[
+ (1-w_i)^{l_i}q_{k_i,l_i}(\sqrt{w_i}),\qquad 1\le i\le J ,
+\]
+where $q$ is the normalized polynomial of Theorem~\ref{lat:two}.
+These products extend polynomially over the boundary. Indeed
+the suffix starting at $i+1$ in its own simplex has ordinary degree
+at most $l_i$. Rescaling it divides every degree-$h$ monomial by
+$(1-w_i)^h$, so clearing denominators adds at most $l_i-h$
+powers of the earlier variable. Induction gives weighted degree
+at most $\sum i k_i\le c'\sqrt r$. The same differential equation
+as before gives limiting frequencies
+$2\sqrt{s_i^2-s_{i+1}^2}=|\xi_i|$ at fixed counts.
+
+For localization multiply the sum realizing $A$ by
+$\prod_i S_h(x_i)^J$ with $h=\lfloor\epsilon\sqrt r\rfloor$
+and $\epsilon$ small enough to fit the remaining degree, then
+subtract one. For each fixed finite sum this multiplier suppresses
+the product when $\max n_i\to\infty$. Indeed if $\max x_i$ stays
+away from zero the product before damping is $O(r^{J/2})$ and
+the multiplier is $O(r^{-J})$. If all $x_i\to0$ each factor is
+bounded and the multiplier tends to zero.
+
+To make the order of choices explicit, at fixed counts the limiting
+multiplier is $D(n)=\prod_i\operatorname{sinc}(\epsilon z_i)^{2J}$,
+where $\operatorname{sinc}(t)=\sin(t)/t$. The sequence
+$-1+D(n)A(z(n))$ has negative Poisson mean and a uniform upper
+margin below one off zero. After multiplication by $D$, the
+finite sums approximate $DA$ uniformly on the sample grid since
+$D$ vanishes at infinity and the coefficient sums are bounded.
+Fix an approximation with error smaller than one quarter of both
+the margin and the magnitude of the negative mean. The preceding
+localization and pointwise convergence give the same approximation
+with twice this error on the growing grids for large $r$.
+The cycle counts converge jointly to the stated Poisson law by
+the factorial moment argument of Theorem~\ref{lat:two}.
+Subtracting the cycle mean and dividing by one minus that mean
+therefore works as before. This proves the upper bound. For fixed
+$J$, the lower bound follows from the local limit argument since
+bounded scores of mean zero have limiting Poisson mean zero by
+tightness. This also gives $c_1=c_*$.
+
+\emph{Removing the truncation.}
+Take a subsequence with $d=d_{r,r}$ and $d/\sqrt r\to c$
+realizing the lower limit. Then $c\le1$ by Theorem~\ref{lat:fixed}.
+Set all counts past $J$ to zero in a minimizing score $P$,
+calling the result $P_J$. For evaluating expectations set $P_J=0$
+if $\sum_{j\le J} j n_j>r-d-1$. Otherwise a long cycle completes
+the list, so $|P_J|\le1$ for large $r$.
+Start the insertion argument of Proposition~\ref{lat:allcycles}
+after the first $J$ counts and bound changes in absolute value.
+With $S=\sum_{j\le d} jn_j$ it gives
+\[
+ (r-d-1)|P-P_J|\le
+ 2S+2\sum_{J<j\le d}jn_j\lfloor d/j\rfloor^2 .
+\]
+Taking expectations and passing to a local limit for $P_J$
+gives a function of frequency cost at most $c$ with Poisson mean
+at most $2c^2/J$.
+
+If this mean is positive and $J\ge36$, replace the limit $F$ by
+$-1+(1+F)\operatorname{sinc}^2(6z_1/\sqrt J)$.
+On $N_1\ge1$ the squared factor is at most $1-9/J$, since
+$\sup_{t\ge u}\operatorname{sinc}^2(t)\le1-u^2/4$
+for $0<u\le1$ by monotonicity up to $\pi$, the bound $1/t^2$
+thereafter, and $\operatorname{sinc}(u)\le1-19u^2/120$.
+On this event the integral of $1+F$ exceeds $1-2/e>1/4$.
+Thus the new mean is negative and the frequency cost increases by
+at most $6/\sqrt J$ by the interval Fourier representation of
+the sine quotient. Hence $c_J\le c+6/\sqrt J$, automatic for
+smaller $J$ by $c_J\le c_1<1$. The reverse upper limit follows
+by using any fixed $J$. Proposition~\ref{lat:allcycles} and
+Theorem~\ref{lat:two} give the numerical bounds, with strictness
+at the upper end from the slack in that construction.
+\end{proof}
+
+\begin{corollary}[Changing the fixed-point mean]\label{lat:tilt}
+The all-length score constant satisfies $0.801\le c_\infty<0.936$.
+\end{corollary}
+
+\begin{proof}
+Suppose $c_J<0.801$ for some $J$. Put $\sigma=1.602$. By the
+smoothing step in Theorem~\ref{lat:spectrum} we have a feasible
+$F$ with $1+F$ a Fourier integral with smooth density supported
+in $B_J\le\sigma$. For real $x$ put
+\[
+ H_w(x)=\mathbb E F(z(N)),\qquad
+ N_j\ \text{independent Poisson of means }w_j^2 x^2/j,\qquad
+ (w_1,w_2,\ldots)=(w,1,\ldots).
+\]
+Thus $H_w(0)=1$, $|H_w|\le1$ on the real axis and $H_1(1)\le0$.
+
+We claim $H_w$ is even entire with
+$|H_w(x)|\ll e^{\sigma d|\operatorname{Im}x|}$ for the triples
+\[
+ (w,q,d)=(1,0,1),\quad (0.8,0.192,0.824),\quad
+ (0.6,0.341,0.702).
+\]
+Indeed $\sum_j w_j|\xi_j|\le d B_J(\xi)$. Decompose the vector
+of speeds into the row $(w,q,q^2,\ldots)$ and, starting at
+each subsequent index, a row $(1-q)(1,q,q^2,\ldots)$, truncating
+at $J$. Each row has squared norm at most $d^2$, by the bounds
+$w^2+q^2/(1-q^2)\le d^2$ and $(1-q)/(1+q)\le d^2$.
+
+For each Fourier wave use evenness to take products of cosines.
+Expand $\mathbb E\cos(\xi_j\sqrt{jN_j})$ in powers of $\xi_j$.
+The moments of $N_j$ are polynomials with nonnegative coefficients
+in its mean, by expanding powers into falling factorials.
+At $|x|=R\ge1$ the resulting absolute series is bounded by
+$\mathbb E\exp(|\xi_j|\sqrt{jN_j})$ with real mean $w_j^2 R^2/j$.
+The tangent bound
+$\sqrt{jN_j}\le w_j R/2+jN_j/(2w_jR)$ and the Poisson exponential
+formula bound this by $\exp(|\xi_j|w_j R+O_J(1))$ uniformly on
+the frequency region. This proves local convergence and the radial
+bound $O(e^{\sigma d R})$ after multiplication and integration.
+To get the claimed bound in the first quadrant apply the maximum
+principle to
+$H_w(x)\exp(i\sigma d x-\epsilon(e^{-i\pi/4}x)^{3/2})$.
+The axes are bounded and the added damping dominates on large arcs.
+Let $\epsilon\downarrow0$ and use the symmetries.
+
+For $P=\pi/(\sigma d)$ and $0<x<P$ the residue calculation of
+Theorem~\ref{lat:curve} now gives
+\[
+ H_w(x)-\cos(\pi x/P)=
+ \sum_{k\ge1}\frac{2xP\sin(\pi x/P)}{\pi(k^2P^2-x^2)}
+ \left(1-(-1)^kH_w(kP)\right).
+\]
+Indeed integrate the difference divided by
+$(z^2-x^2)\sin(\pi z/P)$ on the same expanding squares.
+Every term is nonnegative. For $w=1$ comparison at $x=1$
+alone would give the lower bound $\pi/4$ on the cost. We now
+obtain a positive correction from the first term.
+
+Put $s=0.8$, $v=0.6$, $D=0.824$, $B=0.702$, $T=\pi/\sigma$,
+$U=T/D$ and $t=1.7$. First use the comparison for $H_v$ at $U$.
+Increasing the speed from $v$ to $s$ multiplies every fixed-point
+probability by at least $e^{-(s^2-v^2)U^2}$. Since $1+F\ge0$
+on the grid, retaining the first term for $H_s$ gives
+\[
+ \begin{aligned}
+ 1+H_s(U)&\ge h:=e^{-(s^2-v^2)U^2}(1+\cos(\pi B/D)),\\
+ 1+H_s(t)&\ge f:=1+\cos(\sigma D t)
+   +\frac{2tU\sin(\sigma D t)}{\pi(U^2-t^2)}h .
+ \end{aligned}
+\]
+From $s$ to one, every positive fixed-point count gains at least
+the zero-count ratio times $1/s^2$. Bounding the zero-count
+conditional mean of $1+F$ by two gives
+\[
+ 1+H_1(t)\ge g:=
+ \frac{e^{-(1-s^2)t^2} f-2(1-s^2)e^{-t^2}}{s^2}.
+\]
+In the residue formula with $P=T$ the coefficient ratio at
+$1$ and $t$ is smallest at $k=1$ since $1<t<T$. Therefore
+\[
+ H_1(1)\ge\cos\sigma+
+ \frac{\sin\sigma}{t\sin(\sigma t)}
+ \frac{T^2-t^2}{T^2-1}\bigl(g-1-\cos(\sigma t)\bigr)>0.0017 .
+\]
+This contradicts feasibility. The accompanying
+\texttt{r25\_poisson\_tilt.py} verifies the last inequality using
+Machin's formula and alternating Taylor sums through index 34
+with the next term bounding the error. Setting $h=0$ instead
+leaves the lower bound below $-0.0024$.
+\end{proof}

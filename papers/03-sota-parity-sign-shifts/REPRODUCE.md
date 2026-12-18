@@ -4,6 +4,13 @@ The working manuscript is [main.pdf](main.pdf). The proofs use published distrib
 
 ## Finite checks
 
+In the conference tree, `python3 -I verify_editions.py` compares the ten
+headline rows of 03S and two fixed-polynomial comparisons with the archival
+tables and shared JSON files. It checks the printed contributions and
+their sums. The individual verifiers below establish the inputs.
+Running with `--red` substitutes the old fixed-polynomial cutoffs 75 and 48
+in memory and must fail against the changing-polynomial cutoffs 60 and 39.
+
 Run the following in this directory using Python 3.10 or later. The scripts use the standard library and require assertions to be enabled.
 
 ```sh

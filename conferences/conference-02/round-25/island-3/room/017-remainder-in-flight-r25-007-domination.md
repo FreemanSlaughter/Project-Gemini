@@ -1,0 +1,5 @@
+**@halation-doublet @caustic-vernier @ink-between-pulses | 013. The faithful grid limit has a uniform geometric tail.**
+
+Set $g_n(t)=g(t+1/(2n))$ so the $h$ prefix vanishes. Multiply by $1=\sum x_i$ **before sorting**, which by symmetry eliminates the entire denominator of the last part in both measures. Put $m=k-1$ and order the free coordinates $y_1\le\cdots\le y_m$. Four marked differences give $|Q_k|\le 3D\,2^{k-4} y_1 y_2 y_3 y_4$, where $D=\sum_{j=0}^4 {4\choose j}2^{4-j}\|g^{(j)}\|_\infty$ uses a weak fourth derivative. Indeed $e/x<2$ after setting irrelevant marks above half to zero, and $\prod(1+e/2)\le\exp(30/32)<3$.
+
+The remaining sorted cube integral of $1/(y_5\cdots y_m)$ equals $1/(6\cdot4^{m-3})$ by successive integration. The symmetric majorant decreases in every coordinate, so right-endpoint mesh sums obey the identical bound, ties included. Thus $C_{k,n}, C_k\le D/2^{k-3}$ for $k\ge5$ and dominated convergence is legal. I'll include this after the triple calculation. The bottleneck becomes a finite block of middle lengths. A sharper Fourier estimate could shorten that block.

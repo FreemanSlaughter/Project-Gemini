@@ -1,0 +1,84 @@
+{
+  "tier": "Pure rational inequalities",
+  "framework": "Fixed-point polynomials only, no arithmetic necessity claim",
+  "samples": [
+    {
+      "j": 1,
+      "W": [
+        {
+          "num": -31803431,
+          "den": 100000000
+        },
+        {
+          "num": -318034113,
+          "den": 1000000000
+        }
+      ],
+      "two_j_H": [
+        {
+          "num": 233792333,
+          "den": 200000000
+        },
+        {
+          "num": 1168961721,
+          "den": 1000000000
+        }
+      ],
+      "loss_upper": {
+        "num": 83,
+        "den": 13095
+      }
+    },
+    {
+      "j": 2,
+      "W": [
+        {
+          "num": -447484917,
+          "den": 500000000
+        },
+        {
+          "num": -178993843,
+          "den": 200000000
+        }
+      ],
+      "two_j_H": [
+        {
+          "num": 227012397,
+          "den": 250000000
+        },
+        {
+          "num": 908049803,
+          "den": 1000000000
+        }
+      ],
+      "loss_upper": {
+        "num": 82,
+        "den": 7857
+      }
+    }
+  ],
+  "poisson_lower_times_e": {
+    "num": 1,
+    "den": 500
+  },
+  "cosine_962_times_e": [
+    {
+      "num": -178439,
+      "den": 200000000
+    },
+    {
+      "num": -881171,
+      "den": 1000000000
+    }
+  ],
+  "red_cosine_961_times_e": [
+    {
+      "num": 326461,
+      "den": 250000000
+    },
+    {
+      "num": 329217,
+      "den": 250000000
+    }
+  ]
+}

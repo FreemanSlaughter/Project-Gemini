@@ -1,0 +1,5 @@
+{
+  "tier": "self-contained-combinatorial-model",
+  "framework": "Finite-Grid-BV-Pouly",
+  "note": "Stdlib-only zero-float verifier for r25_pouly_r3_r5_hierarchy.json (+ 3 failing --red controls)"
+}

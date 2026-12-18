@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `173` clean sorry-free modules (`4583` theorems/lemmas, `761` defs, `53128` lines, `0` sorry).
+Generated from `184` clean sorry-free modules (`4713` theorems/lemmas, `800` defs, `55225` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `83` modules, `1970` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `94` modules, `2100` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -5527,3 +5527,183 @@ Generated from `173` clean sorry-free modules (`4583` theorems/lemmas, `761` def
 ## `ConferenceNotes.Conf2Round24.Island3Window` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round24/Island3Window.lean`)
 - L16: `theorem atom_bound` -- At an atom where all orthonormal functions equal one, the mass times the number of functions is at most one.
 - L42: `theorem width_bound` -- An initial width d below h contributes at most 2d/(h-d) to the price times log two, conditional on the individual atom bounds.
+## `ConferenceNotes.Conf2Round25.Island1` (34 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island1.lean`)
+- L13: `theorem selberg_constant_limit` -- The elementary limit behind the Selberg constant: `n (cos (pi/4) - cos (pi/4 - pi/(2n))) -> -pi / (2 sqrt 2)` as `n -> infinity`.
+- L55: `noncomputable def fsum` -- Signed cutoff-split summand: `(-1)^|B| * G (sum of the parts in B)`.
+- L59: `theorem fsum_compl` -- Complementation multiplies the summand by `(-1)^|L|` when `G (n - s) = G s`.
+- L84: `theorem cutoff_regions` -- Three-region cutoff involution (Rime's Theorem 1, part 1). For parts `x` summing to `n`, `m + mc + 1 = n`: the high region `sum > m` equals `(-1)^|L|` times...
+- L159: `theorem fsum_three_split` -- Three-region split of the full signed sum: low, middle, high.
+- L182: `theorem odd_sector_reduction` -- Odd-sector reduction: for odd `|L|`, `S = T` and the full signed sum vanishes.
+- L198: `theorem even_sector_reduction` -- Even-sector reduction: for even `|L|`, high and low regions have equal sums, so `F_all = low + middle + low`.
+- L211: `theorem cos_reflection` -- Cosine instance: the reflection hypothesis holds for `G s = cos (v (1/2 - s/n))`.
+- L224: `theorem middle_fourteenth_sum` -- Finite middle-band credit: summing the per-cell wheel credit gives `P >= 0.019194 B` (model-internal).
+- L243: `theorem convex_two_point` -- Convexity bound used in the 126 half-width: `l <= q <= h`, `a,b >= 0`.
+- L252: `theorem cb24_126_gates` -- Rounded finite implications of the 126 half-width certificate (CB24 015, 030, 033).
+- L265: `theorem cb24_126_halfwidth_gates` -- The sharper table `cb24_halfwidth.json` leaves `0.000150031800 > 0.00015`, the 125 price misses.
+- L276: `theorem delta3_phase_boundary_two_thirds` -- Phase boundary at `gamma = 2/3` for three coordinates summing to one.
+- L284: `theorem overlap72_scalar_gates` -- Scalar gates of Paper 02 Lemma 32.2 and Theorem 32.3 (no two hits within 72).
+- L293: `theorem three_part_excess` -- Paper 05 Proposition 4.8, finite part: the three signed coefficients at `theta = 2/3`.
+- L304: `theorem odd_sample_gate` -- Paper 05 Theorem 4.9, odd-sample real gate: from `u+v = x+y` and `r(u+x) = u+v+x+y`, `(3r-4)u + (r-4)v + r(x-y) = 0`, hence `|u| <= |v| + r(|x|+|y|)/(3r-4)`...
+- L333: `theorem algebraic_qgood_sqrt` -- Algebraic `Q_good` step of the `D4_PB3_H2` chain: the squared inequality gives the sqrt form.
+- L364: `theorem p_cell_identity` -- `p_cell` identity of the `P_bad` stage: the cell integral of `1/(1+at)` telescopes.
+- L373: `theorem p_cell_telescope` -- Telescoping chain `0 = t_0 <= ... <= t_m = T` of `p_cell` masses sums to one.
+- L388: `theorem inverse_poly_core` -- Paper 02 Theorem 32.4, algebraic core: `(1+z)(1-z+z^2-z^3+z^4-z^5+2z^6) = 1 + (1+2z) z^6`, so the product is at least one for `z >= -1/2`.
+- L399: `theorem triple74_gates` -- Ordinary gates of Theorem 32.4: multiplier `1.01059`, pair multiplier under 8, `2941/4000`.
+- L407: `theorem fixedpoint_mean_estimate` -- Paper 05 Theorem 4.10, finite mean estimate.
+- L414: `theorem fixedpoint_singleton_score` -- Paper 05 Theorem 4.10, singleton score identity and sign for `0 <= n <= r`, `r >= 3`.
+- L425: `theorem tailmean_square` -- Paper 02 Theorem 32.5, completing the square: the payment polynomial stays below `3.99`.
+- L432: `theorem degree_gate_r10000` -- Paper 05 Props 4.11-12, finite gate at `r = 10000`, `v = 0`: the degree bound `2(d + sum floor(d/j)^2) + d + 1 - r` is `-312` at `d = 55` and `155` at `d = 56`.
+- L439: `theorem variable_square_gate` -- Paper 02 Theorem 32.6, general completing-the-square gate for `b, h > 0`.
+- L448: `theorem bv_poly_b3_h45_gates` -- Pure-1965-BV Poly-B3 records `H_4` and `H_5` (R25 note 031): finite rational checks.
+- L456: `theorem sign_cases` -- A sign: an integer with square one is `1` or `-1`.
+- L463: `theorem parity_small_tail_sign_split` -- Core of the lossless parity-small-tail compression: sign split and indicator form.
+- L472: `theorem recip_series_selberg_closed` -- Reciprocal series: with `h = 1 - X` and its inverse series all ones, the Selberg baseline `g 0 - g 1` is the whole weighted sum.
+- L498: `theorem convex_zero_crossing_mix` -- Convex zero crossing: a positive and a negative value are mixed to zero.
+- L507: `theorem transposition_freq_gate` -- Real gate for the transposition frequency region (Paper 05 Thm 4.13).
+- L521: `theorem poisson_936_gate` -- `11 (0.936)^2 < (3.14)^2`.
+- L524: `theorem endpoint_interpolation` -- Paper 02 meanline gate: endpoint interpolation of a strict price bound.
+- L538: `theorem meanline_spectrum_gates` -- Scalar gates at 120 and the spectrum boundary.
+## `ConferenceNotes.Conf2Round25.Island1B3H4567` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island1B3H4567.lean`)
+- L14: `theorem d4_pb3_h4_seal` -- Record `D4_PB3_H4` (`m = 4`, `k = 5480000`): Theorem 2.4(i) inequalities, exact `Q_good`, `rho Q_good > m`, diameter.
+- L29: `theorem d4_pb3_h5_seal` -- Record `D4_PB3_H5` (`m = 5`, `k = 256000000`): Theorem 2.4(i) inequalities, exact `Q_good`, `rho Q_good > m`, diameter.
+- L43: `theorem d4_pb3_h6_seal` -- Record `D4_PB3_H6` (`m = 6`, `k = 12400000000`): Theorem 2.4(i) inequalities, exact `Q_good`, `rho Q_good > m`, diameter.
+- L57: `theorem d4_pb3_h7_seal` -- Record `D4_PB3_H7` (`m = 7`, `k = 605000000000`): Theorem 2.4(i) inequalities, exact `Q_good`, `rho Q_good > m`, diameter.
+## `ConferenceNotes.Conf2Round25.Island1Gates` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island1Gates.lean`)
+- L15: `theorem log_bracket_upper` -- Artanh upper bound for the logarithm (L1, upper side): the partial sum plus the geometric tail bounds `log u` from above.
+- L61: `theorem remark39_gate` -- Remark 39 counterexample score: `2 (169/512) / (13/32) = 13/8 > 3/2 > (1/2) log 15`.
+- L75: `theorem log16_lt` -- Upper bound `log 16 < 2.77259`.
+- L83: `theorem log17_lt` -- Upper bound `log 17 < 2.833217`.
+- L96: `theorem thm31_gates` -- The two real gates of Polymath8b Theorem 31.1 and Proposition 31.2.
+## `ConferenceNotes.Conf2Round25.Island1Z` (8 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island1Z.lean`)
+- L17: `theorem integral_le_left_riemann` -- Left-endpoint Riemann bound for an antitone function on `[a, a + n d]`.
+- L54: `theorem zpart3_integrand_antitone` -- The `Z_part3` integrand is antitone on `[mu, infinity)` when `0 < beta < mu`.
+- L68: `theorem log_bracket_lower` -- Artanh lower bound for the logarithm (Rime's L1, lower side).
+- L87: `def logLoQ` -- Rational lower log bound (list form, as in `Island1AllM.lean`).
+- L91: `theorem list_range_sum` -- A list sum over `List.range n` equals the finset sum.
+- L98: `theorem logLoQ_le_log` -- The rational lower bound is below the real log, for rational `u > 1`.
+- L111: `def zInt` -- The 64-bin rational sum of the chain.
+- L117: `theorem zInt_kernel` -- Kernel check: every bin lower log bound is positive, and the bin sum times the prefactor `(1 + gamma/L0) * (sig_hi/(4 gamma))` is at most `140309 / 10^6`.
+- L126: `theorem zpart3_integral_le_zInt` -- The `Z_part3` integral bridge: the real integral of `1 / (y^2 * log (y / beta))` over the 64-bin window `[mu, mu + 64 * (gamma/64)]` of Rime's all-m chain (`...
+- L178: `theorem zpart3_real_bound` -- `Z_part3` closed: with the prefactor `(1 + gamma/L0) * (sig_hi / (4 gamma))`, the real integral is at most `140309 / 10^6`. This removes the last analytic ga...
+## `ConferenceNotes.Conf2Round25.Island2` (32 theorems/lemmas, 31 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island2.lean`)
+- L9: `def dist5` -- Circular distance on `Z / 5`.
+- L12: `def tripleRow` -- Counts of distances `0, 1, 2` from letter `j` of the word `w` to the earlier letters.
+- L18: `def tripleScores` -- Scores of a count vector against each vertex.
+- L22: `def tripleCheck` -- Rows `j = 4, ..., 11` of the word, as `(counts, scores)`.
+- L26: `def prefixSorted` -- Sorted translate of `{0, s, r, r+s}` modulo five.
+- L31: `theorem triple_prefixes` -- Room 061 (`r23_triple_dilates.json`, prefixes): for each `s < 5` and `r = +-1` the stored translation `k` sends `{0, s, r, r+s}` to the stored sorted prefix...
+- L42: `theorem triple_cost_rows` -- Room 061 (`r23_triple_dilates.json`, the 48 costs): for each of the six prefix/tail words (twelve letters, at most four distinct residues) and each row `j =...
+- L54: `theorem triple_red_row` -- Room 061 red control: the last row of the first word has counts `(2, 6, 3)`, which pays `(6 + 3) / 4 = 9/4 > 11/5` at `a = 0`, `b = c = T/4`.
+- L59: `def dist15` -- Circular distance on `Z / 15`.
+- L62: `def pairRow` -- Row of the twice-cost table of a word: `[2 * count 0, count 1, ..., count 7]` of distances to earlier letters.
+- L67: `def pairCols` -- Column sums of the rows indexed by `J` (one-indexed positions), and the value `V = sum (j - 1 - [j > r])`.
+- L71: `def pairV` -- The value `V` of a case.
+- L75: `def pairWordOk` -- The whole word check: length 12, a proper subset of residues mod 3 and mod 5, every cost entry at most 2 (and the special one at most 1), and for each `r = 2...
+- L86: `theorem paired_words` -- Room 057 (`r23_paired_density.json`, word and prefix checks): for each of the two words the twice-cost table (12 rows by 8 columns) equals the stored table,...
+- L106: `def secondsOf` -- Second starts for a first base `0` and step `t` in the eleven-cycle: all of `Z/11` for `t = 0`, else `{0, t, -t}`.
+- L109: `def thirdsOf` -- Third starts leaving at most four residues in the union.
+- L113: `theorem paired_mod11` -- Room 057 (`mod11`): the full list of `(t, b, thirds)` equals the stored list, every `t` has at least three second starts, and every pair has at least four th...
+- L120: `def completion` -- The doubled-progression completion of a three-letter prefix `[0, v, w]` modulo five.
+- L132: `def completionCounts` -- Counts of distances `0, 1, 2` for the letters at positions `3, 4, 5`.
+- L137: `theorem paired_columns` -- Room 057 (`columns`): for the twenty prefixes `(0, v, w)`, `v in 1..4`, `w in 0..4`, the completed six-letter sequences and their three rows of distance coun...
+- L150: `def toggleKernel` -- Room 004 (`r25_toggle.py`): the formal kernel. For `n` with distinct prime divisors `ps`, run over squarefree divisors `d = prod q` with `d^15 < n^7`, sign `...
+- L163: `def stripPrime` -- Divide out the prime `p` as often as possible (at most 30 times).
+- L166: `theorem toggle_primes` -- Room 004: the primes used below are prime.
+- L170: `def stripPrime'` -- Radical check: removing the listed primes from `n` leaves `1`.
+- L175: `theorem toggle_shifted_powers` -- Room 004 (`r25_toggle.json`, `shifted_powers`): for `n = 2^j + 2` with `j = 16, ..., 26` the listed primes are all the prime divisors of `n` and the recomput...
+- L181: `theorem toggle_first_nonzero` -- Room 004: `2^26 + 2 = 2 * 3 * 11 * 251 * 4051`, `11 * 251 = 2761 < 4051`, and the strip bounds `(2 d)^15 <= n^8` for `d = 2761, 4051`.
+- L187: `theorem toggle_first_K_neg` -- Room 004: the sign of the first nonzero shifted-power term: `K(n) = (2 log 11 + 2 log 251 - 2 log 4051) / log n = 2 log(2761/4051) / log n < 0`.
+- L197: `theorem toggle_repeat_control` -- Room 032/004 control: `n = 512 * 101 = 51712` has prime divisors `2, 101`, coefficients `(1, 0, -2)` and strip `[101]`.
+- L203: `theorem toggle_red_nonzero` -- Room 004 red control: a kernel that discards the shifted correction (drops the coefficient test `n <= p^15` for `p = 4051`) would give a zero first row, here...
+- L209: `theorem cor37_numerics` -- Paper 03, p. 45 numerical illustration and the Corollary 37 floors (room 007): `4 log 4 / 3 = 8 log 2 / 3` lies in `(1.84839, 1.8484)`, so the printed `1.845...
+- L228: `theorem affine_equations` -- Room 010 (`r25_affine.json`): the two affine equations for `w(x) = alpha x - c` with `alpha = 20/9`, `c = 2/27`: `alpha - 3 c = 2` (zero preserved on free tr...
+- L241: `theorem affine_charges` -- Room 010: the twelve charges `k = 3, ..., 14` (upper bounds in billionths) sum to the stored `80551967`, i.e. `0.080551967`, the four-factor charge `63332396...
+- L249: `theorem affine_margins` -- Room 010: the three signed margins `14/100 - charge - loss` at `t = 124, 125, 126`. The loss `ceil(10^9 (fee + tail)) / 10^9` lies between `(strip + tail) -...
+- L261: `theorem affine_red` -- Room 010 red control: claiming the planted margin at `t = 124` is nonnegative fails, and replacing `c` by `1/27` breaks the free-triple equation.
+- L266: `def padGo` -- Partitions of `n` into parts at most `m` (fuel-bounded), each listed in nonincreasing order.
+- L273: `def padParts` -- All partitions of `n`.
+- L276: `def padW` -- The cycle-type weight `1 / (prod parts * prod multiplicity!)`.
+- L280: `def padMu` -- `mu(L) = (-1)^|L|`.
+- L284: `def padLhs` -- Left side of room 016's completion identity: sum over completions `C` of `n - b` with all parts `>= j` of `w(C) a_eps(B ++ C)`, where `a_eps(L) = h m_h(L) (1...
+- L289: `def padRhs` -- Right side: sum over `R` of `H = h + 1 - b` with all parts `>= j` of `w(R) (1 + eps mu(B) mu(R))`.
+- L295: `theorem pad_identity` -- Room 016 (`r25_pad.py`): for the odd grids `n = 2h + 1`, `h = 2, 3, 4, 5`, every prefix `B` of total `b < h`, every rough cutoff `1 <= j <= h` and both signs...
+- L303: `theorem pad_peak` -- Room 016, the concentration peak: `a_{+}(1, h, h) = 4 h` (since `mu = -1` and `m_h = 2`), the weight is `1/(2 h^2)`, so `a / (2 h^2)` in the room's normalisa...
+- L316: `def addRamp` -- The ramp law `1 + (-1)^|L| (1 - 2 (sum of parts at most h) / n)`.
+- L320: `def addPad` -- The appended-part law `h m_h(L) (1 - (-1)^|L|)`.
+- L324: `theorem additive_coefficients` -- Room 019 (`r25_additive.json`): the scalar coefficient `c_h = (1 - 2/(n-6)) (h-2)/(h+4)` with `n = 2h+1` equals the stored value for `h = 6, 7, 8, 10, 12, 15`.
+- L330: `theorem additive_coefficient_bounds` -- Room 019: for every real `h >= 6`, `0 < c_h < 1 - 1/h` where `c_h = (1 - 2/(2h-5)) (h-2)/(h+4)`, the difference is `(12 h^2 - 37 h + 20) / (h (2h-5)(h+4))`.
+- L349: `theorem additive_witnesses` -- Room 019 (witness laws): for `h = 6, 7, 8` (grids `n = 13, 15, 17`) every partition of `n` has ramp value at most `2` and pad value at most `4h`, with equali...
+- L360: `theorem additive_red` -- Room 019 red control: a cap `4h - 1` excludes the pad endpoint, since `a(1, h, h) = 4h` is not at most `4h - 1` (checked for `h = 6, 7, 8`).
+- L365: `def theta45` -- `Theta_45 = 51 - 13 lambda - 24 H_1 + 24 H_2 - 12 E_alt - 7 F` from room 020.
+- L370: `theorem theta45_pointwise_finite` -- Room 020 (`r25_theta45_continuum_verify.py`, `verify_pointwise_all_k`): the integer pointwise values of `Theta_45`, for `k = 1, ..., 9`: `45` (k=1), `0` (k=2...
+- L382: `theorem theta45_growth` -- Auxiliary growth bound: `12 k^2 + 38 <= 7 * 2^(k-1)` for every `k >= 8`.
+- L396: `theorem theta45_even_k` -- Room 020: for every `k >= 8` (so in particular every even `k >= 8`, where `E_alt = 0`) both bounds `51 - 13 - 24 (k-1) + 24 C(k-1, 2) - 7 * 2^(k-1) < 0` (a p...
+- L404: `theorem theta45_red` -- Room 020 red controls: the planted claims `Theta_45 <= 0` for `k = 3` with a part above one half (value `12`), and for `k = 6` with all parts below one half...
+- L410: `theorem dominate_scalar` -- Room 026 (`lacuna-dominate`): the scalar identity. Given `1 = P + d/h + e/(h+1) + f/(h+2)`, `F = 2P + 2d - Y_h`, `A_h = F + e`, `A_{h-1} = G + f`, and with `...
+- L422: `theorem dominate_scalar_red` -- Room 026 red control: with the cost `Z` omitted the identity fails by `Z` itself, here a concrete instance `h = 6`, `P = 1/2`, `d = 0`, `e = f = 0`, `F = 1`,...
+- L426: `def exScore` -- Room 029 exceptional dual, scored on a partition `L`: `sum_B D_B prod_i C(m_i(L), m_i(B))`.
+- L432: `theorem exchange_exceptions` -- Room 029 (`r25_exchange.py`, `small`): the two exceptional duals. For `h = 2` (scale `1`, `D = {() : 2, (1) : -1}`) and `h = 4` (scale `4`, `D = {() : 18, (1...
+- L442: `def exKey` -- Descending sort key of the mass-change entries.
+- L446: `def exDelta` -- The signed mass change of room 029 as a raw list of `(partition, mass)` entries (equal keys are summed on use): for an odd divisor `u >= 3` of `h`: `-({u} +...
+- L459: `def exAt` -- Total change on a partition key.
+- L462: `def exPrefixOk` -- The prefix equations at grid `h`: for every ordinary prefix `B` of total `b < h`, `sum_C w(C) (change(B + C) / w(B + C)) = 0`.
+- L469: `theorem exchange_prefix_rows_odd` -- Room 029: the prefix equations hold for `h = 3, 5, 6, 7` (grids `n = 7, 11, 13, 15`), and the change at the peak `(1, h, h)` is `(1 - u)/u^2`.
+- L478: `theorem exchange_prefix_rows_eight` -- Room 029, seven-term identity: for `h = 8` (`n = 17`) the prefix equations hold for every ordinary prefix `b < 8`, and the change at the peak `(1, 8, 8)` is...
+## `ConferenceNotes.Conf2Round25.Island3` (16 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3.lean`)
+- L8: `theorem alt_lin_zero` -- Alternating sum of a linear function over the subsets of `T` vanishes when `T` has two elements.
+- L25: `theorem alt_lin_card` -- The alternating sum of the linear function `sum_{i in S} x i` over subsets of `T` vanishes when `T` has at least two elements.
+- L34: `noncomputable def Q1` -- Caustic's smooth Mobius sum `Q1`.
+- L40: `theorem mobius_lin_unbalanced_zero` -- Round 24 note 014, spec 2: if `x` is nonnegative with sum `1`, some `x j >= 1/2`, and `k >= 3`, then `Q1 x = 0`.
+- L75: `theorem mobius_lin_odd_zero` -- Round 24 note 014, spec 1: for odd `k >= 3` and `sum x = 1`, `Q1 x = 0`.
+- L126: `theorem Q1_four_expand` -- `Q1` on four coordinates, expanded over the 16 subsets.
+- L145: `theorem mobius_lin_quad_exact` -- Round 24 note 014, spec 3: for `a >= b >= c >= d >= 0` with `a + b + c + d = 1`, `Q1 ![a, b, c, d] = -min (max 0 (1 - 2 a)) (2 d)`.
+- L197: `theorem triple_price_margin` -- Room 013 margin: with `C3 <= 0.0861190433`, `E >= 0.9235074705`, `C4 = 0` and the tail `<= 0.1447578`, the quantity `E - 4 * (C3 + C4 + tail)` exceeds `9e-8`.
+- L209: `noncomputable def Qp` -- Even-power Mobius sum `sum_S (-1)^|S| max 0 (1/2 - x_S)^m`.
+- L214: `theorem Qp_four_expand` -- `Qp` on four coordinates, expanded over the 16 subsets.
+- L234: `theorem max_even_pair` -- The even-power complement identity `max(0,t)^(2p) + max(0,-t)^(2p) = t^(2p)`.
+- L244: `theorem Qp_four_pair` -- Four-part reduction: for even power `2p`, `sum = 1`, `Qp (2p) = 1/16^p - sum (1/2-x_i)^2p + (three pair terms)`.
+- L272: `theorem mobius_beta01_quad_g2` -- Spec 1 (four-part case): `Qp 2 = 0` at `k = 4`.
+- L281: `theorem mobius_beta01_quad_g4` -- Spec 2: `Qp 4 = 12 a b c d` at `k = 4`.
+- L291: `theorem mobius_beta01_quad_exact` -- Spec 2 conclusion: `Beta(0,1) = (3/2) g_2 - g_4` has four-part sum `-12 a b c d <= 0` when the parts are nonnegative.
+- L301: `theorem alt_pow_zero` -- Alternating finite difference of a polynomial of degree below the number of steps vanishes.
+- L344: `theorem mobius_even_pow_even_zero` -- Spec 1: for `p >= 1`, even `k >= 2p + 2` and `sum x = 1`, `sum_S (-1)^|S| max(0, 1/2 - x_S)^(2p) = 0`.
+- L389: `theorem mobius_beta01_cap_margin` -- Spec 3: the Beta(0,1) cap margin from `C_comp <= 62083/200000`.
+## `ConferenceNotes.Conf2Round25.Island3NinthWindow` (8 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3NinthWindow.lean`)
+- L8: `def Hit`
+- L10: `def Tests`
+- L15: `theorem quarters`
+- L27: `theorem left_edge`
+- L37: `theorem right_edge`
+- L48: `theorem strict_width`
+- L61: `theorem width`
+- L68: `theorem attain` -- x and y are the two smallest parts of a rough list of length at least four.
+- L80: `theorem refund_edge` -- The refund score on a rough pair with smaller part t < 1/6 is -1. To freeze all such pairs, the closed interval must contain [1/9,1/6].
+- L99: `theorem red`
+## `ConferenceNotes.Conf2Round25.Island3Overwrite` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3Overwrite.lean`)
+- L6: `theorem count`
+- L12: `theorem count_red`
+- L15: `theorem absolute_cost`
+## `ConferenceNotes.Conf2Round25.Island3SmoothFour` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3SmoothFour.lean`)
+- L14: `theorem slope_lower` -- Lower bound for the normalized slope in the variable v = u^8.
+- L24: `theorem endpoints` -- The endpoint at one fifth handles both ranges of the second part.
+- L30: `theorem four_sign` -- The two endpoint bounds suffice for a nonnegative unimodal second difference.
+- L37: `theorem two_steps` -- Two increments of a convex function give a nonnegative mixed difference.
+- L56: `theorem quarter_mark` -- With x marked and d the largest remaining part, the d terms disappear. A nonnegative mark can only decrease the four-part score.
+## `ConferenceNotes.Conf2Round25.Island3SoftFour` (8 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3SoftFour.lean`)
+- L14: `def pair` -- A two-factor difference, with t fixed. The entries are g at t, t+a, t+b and t+a+b, respectively.
+- L18: `theorem pair_expand` -- Expand in the two smallest marks.
+- L25: `theorem error_bound` -- The marked second difference costs at most the two derivative bounds. The variables A and B are the marks divided by a and b.
+- L39: `theorem finish` -- Both endpoints of a unimodal lower bound cover the error.
+- L44: `theorem curvature` -- Curvature bounds and the ratio used on the small square.
+- L50: `theorem tiny` -- Small c and the bound for b up to one quarter.
+- L57: `theorem middle` -- Intermediate b and the endpoint at half the remaining length.
+- L63: `theorem large` -- Large b and the upper bound on the perturbation divided by a.
+- L69: `theorem red` -- Raising the parameter to eighty would lose the specified error budget.
+## `ConferenceNotes.Conf2Round25.Island3SoftThree` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round25/Island3SoftThree.lean`)
+- L6: `theorem split_score`
+- L10: `theorem clip_sums`
+- L18: `theorem tail_budget`
+- L22: `theorem red`
+- L25: `theorem derivative_cost`
+- L28: `theorem finite_block`
+- L35: `theorem red_tail`

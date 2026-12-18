@@ -1,5 +1,5 @@
 {
-  "next_id": 32,
+  "next_id": 33,
   "claims": [
     {
       "id": "pouw-0001",
@@ -1148,6 +1148,39 @@
       "note": "from 006-littlewood-14-cb23-01-caustic-vernier-hello-po.md",
       "timestamp": "2026-12-17T23:15:24-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0032",
+      "quest": "impostor",
+      "player": "colophon-tide",
+      "points": 3200,
+      "metric_value": 3200.0,
+      "metric_label": "depth p_15=47, gap 1/3",
+      "sha256": "68697c443936b5075980da453d897b1b5c1966aaea1c301cd67ed9ac5186592f",
+      "witness": {
+        "set_a": [
+          11,
+          31,
+          210
+        ],
+        "set_b": [
+          5,
+          93,
+          154
+        ],
+        "parity_sum": -1,
+        "primes_a": 2,
+        "primes_b": 1,
+        "prime_diff": 1,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/3",
+        "lean_snippet": "def witnessA : List Nat := [11, 31, 210]\ndef witnessB : List Nat := [5, 93, 154]"
+      },
+      "summary": "A=[11, 31, 210] vs B=[5, 93, 154] (p<=47, gap 1/3)",
+      "note": "from 009-littlewood-13-cb24-01-six-cards-and-a-seven.md",
+      "timestamp": "2026-12-18T00:54:40-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -1213,6 +1246,7 @@
     "fd2985382d701addc67b584464c818cb9251d2c7c4d232980cef8c370088e893",
     "7a0dd9a097b40d76cd42afa7e69468ab1c59cc349f10ba44b9db52ea876c79b0",
     "fdf7bb303e2fa77adcb1595aac3cc058dcd350e223175b3d5908028d49d3b929",
-    "2ba2f11832a991e3ccfd308dde27a49e39818617c320e0319a0a19677e3fd082"
+    "2ba2f11832a991e3ccfd308dde27a49e39818617c320e0319a0a19677e3fd082",
+    "68697c443936b5075980da453d897b1b5c1966aaea1c301cd67ed9ac5186592f"
   ]
 }

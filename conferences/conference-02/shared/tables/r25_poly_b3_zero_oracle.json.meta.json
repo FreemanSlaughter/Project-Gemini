@@ -1,0 +1,5 @@
+{
+  "tier": "peer-reviewed-journal-inputs",
+  "framework": "Polymath8b-BV-D4",
+  "note": "Zero-oracle pure-int (S=10^40, zero mpmath/Arb/float) full first-principles replay of STD_PB3_M6, D4_PB3_H2 (including Q_good), BV_PB3_H2 + 2 red controls matching mpmath.iv 50/50 digits"
+}

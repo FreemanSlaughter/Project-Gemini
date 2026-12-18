@@ -1,0 +1,415 @@
+\begin{lemma}[Four factors with multiplicative marks, @remainder-in-flight]\label{lem:soft-four}
+Put $h(u)=1-24u^8/19+2u^{48}/7-3u^{160}/133$ on $[0,1]$,
+extend it by zero to the right, and put $g(t)=\int_t^\infty h(2s)\,ds$.
+For $x=(a,b,c,d)$ with $0<a\le b\le c\le d$ and $\sum x_i=1$, let
+$0\le e_i\le64x_i^6$. Then
+\[
+ Q=\sum_{S\subseteq\{1,2,3,4\}}(-1)^{|S|}
+ g\Big(\sum_{i\in S}x_i\Big)\prod_{i\in S}(1+e_i)\le0.
+\]
+\end{lemma}
+\begin{proof}
+Write $D_u g(t)=g(t)-g(t+u)$ and $F=D_aD_b g$.
+The function $g''$ is nonnegative and unimodal. Indeed $h'(0)=h'(1)=h''(1)=0$.
+The three terms of $h''$ have signs $-,+,-$, so Descartes' rule and
+Rolle's theorem give exactly one root in $(0,1)$. Thus $-h'$ rises and
+then falls to zero. Integrating a unimodal function over a sliding interval
+preserves unimodality, since the difference of its endpoint values
+decreases while the interval straddles the mode. Applying this twice to
+$g''$ shows that $F$ is nonnegative and unimodal.
+
+Set $A=e_a/a$, $B=e_b/b$, $C=e_c$, and $D=1+e_d$ if $d<1/2$, $D=0$
+otherwise, using subscripts to denote positions even at ties.
+Terms containing both $c,d$ or both $b,d$ vanish. Expanding first in
+$e_a,e_b$ gives
+\[
+ Q\le F(0)-F(c)+ab E,\qquad
+ E=(A+B)C+AD+AB/2.                                      \tag{*}
+\]
+Indeed the constant term is $F(0)-(1+C)F(c)-DF(d)$. The coefficient of
+$e_a$ is $(1+C)D_b g(a+c)+D D_b g(a+d)-D_b g(a)\le b(C+D)$,
+since $D_b g$ decreases and lies in $[0,b]$. The coefficient of $e_b$
+is at most $aC$ by the same argument without the $d$ term. The mixed
+coefficient is at most $g(a+b)\le1/2$.
+
+Put $m=(1-a-b)/2\ge c$ and $p=16/57$. With $v=u^8$ we have
+\[
+ (1-v)^3\le h(u)\le 1-v,\qquad 1-h(u)\le24v/19
+ \quad(0\le u\le1).
+\]
+For the lower bound, division of $133(h(u)-(1-v)^3)$ by $(1-v)^3$
+gives a polynomial with nonnegative coefficients. For the upper bound
+use $38v^5-3v^{19}\le35$ by monotonicity.
+Let $P$ be $24/19$ times the average of $(2x)^8$ on $[b,b+a]$.
+Then $P\le p\min(1,(4b)^8)$. For $b\le1/4$ extend the interval to
+$[b,2b]$. For $b\ge1/4$ move its left endpoint to $(1-a)/3$ keeping
+its length, then increase $a$ to $1/4$. Both midpoint and radius increase,
+so the average increases by monotonicity and convexity. Direct integration
+on $[1/4,1/2]$ gives the stated bound.
+Consequently
+\[
+ F(0)/a\le P,\quad F(b)/a\ge\min(1,(4b)^8)-P,\quad
+ F(m)/a\ge h(1-b)/2 .
+\]
+The first two follow by integrating $h(2x)$ over intervals of length $a$
+and using $h(4b)$ for the last interval's upper bound. For the third,
+$m+b\ge1/2$ and the first half of $[m,m+a]$ ends at $(1-b)/2$.
+
+For $b\le1/4$ we have $E\le260b^5$ since $C\le1$, $D\le2$ and
+$A,B\le64b^5$. In particular
+\[
+ P+bE\le(p+260/4^6)(4b)^3
+ <\tfrac12(1-(3/4)^8)^3(4b)^3\le F(m)/a
+\]
+by concavity of $1-(1-b)^8$ on $[0,1/4]$. If $b\ge1/8$ in this range,
+$2p+260\cdot64/4^8<1$ gives $P+bE<F(b)/a$ as well.
+For $b\ge1/4$, use $a\le1-3b$, whence $ba^5\le4^{-6}$, and $b\le1/3$.
+Then
+\[
+ bE\le 64/729+(3+32/243)/64
+ <\min\{1-2p,\,(1-(24/19)(3/4)^8)/2-p\}.
+\]
+Thus for all $b\ge1/8$ the two endpoints $b,m$ suffice by unimodality.
+
+Finally suppose $b<1/8$. Direct differentiation gives
+$2500s^7\le g''(s)\le2600s^7$ on $0\le s\le3/8$.
+For $b\le t\le1/8$ integrate over the rectangle $[0,a]\times[0,b]$.
+Its coordinate sum $s$ satisfies $s/(s+t)\le2/3$, so
+$F(0)\le F(t)/10$. Jensen's inequality now gives
+\[
+ F(t)-F(0)\ge2250ab(t+b/2)^7 .
+\]
+If $c\le1/8$ then $D=0$ and $E\le8192c^{11}+2048c^{10}<2250c^7$.
+Take $t=c$. Otherwise use the endpoints $1/8,m$. At the first,
+$260b^5<2250(1/8+b/2)^7$ since the ratio of the left side to the
+right side increases up to $b=1/8$ and is less than one there.
+This proves $(*)$ has nonpositive right side in every case.
+\end{proof}
+
+\begingroup
+\tcbset{dmcaspine/.append style={breakable=false}}
+\begin{leanbox}[Four-factor estimates]{ConferenceNotes.Conf2Round25.Island3SoftFour}
+The expansion, error comparison and scalar endpoint checks are formalized
+in \texttt{Island3SoftFour.lean}. The polynomial lower bound is in
+\texttt{Island3SmoothFour.lean}. The integration and unimodality arguments
+are given above. The exact scalar checks replay with \texttt{r25\_soft\_four.py}.
+\end{leanbox}
+\endgroup
+
+\paragraph{A finite test for the smooth dual.}
+Use $g$ of Lemma~\ref{lem:soft-four} and $e(x)=60x^6$. For $k$ positive
+parts of sum one, write $Q_k$ for the same subset sum with these marks.
+Let
+\[
+ C_k=\frac1{k!}\int_{\sum x_i=1,\, x_i>0}
+ \frac{(Q_k)_+}{x_1\cdots x_k}\,dx_1\cdots dx_{k-1}.
+\]
+On the odd grid set $x_i=L_i/n$, and replace $g(t)$ by
+$g_n(t)=g(t+1/(2n))$ so that the prefix of size $(n-1)/2$ has zero
+coefficient. Write $Q_{k,n}$ for this score and
+$C_{k,n}=n\sum_{|L|=k}w(L)(Q_{k,n})_+$.
+
+\begin{proposition}[A sufficient middle-length bound]\label{prop:soft-middle}
+For this profile,
+\[
+ 0.0860976855\le C_3\le0.0861190433,\qquad C_4=0,\qquad
+ \sum_{k\ge34}C_k\le\frac{656291}{939524096}.
+\]
+If $\sum_{k=5}^{33}C_k\le0.144059$, then every sequence of laws in the
+full grid class with $0\le a\le4$ satisfies
+$\liminf_{n\to\infty}(\log 2)V>9\cdot10^{-8}$.
+The hypothesis on lengths $5$ through $33$ remains open.
+\end{proposition}
+
+\begin{proof}
+\emph{Uniform summability.}
+Multiply the integrand by $1=\sum_i x_i$. By symmetry this removes
+$x_k$ from the denominator and changes $1/k!$ to $1/(k-1)!$.
+The same operation works on the grid, since ordering the parts in
+all ways accounts for the multiplicity factorials in $w$.
+For $k\ge5$ sort just the $m=k-1$ free coordinates as
+$y_1\le\cdots\le y_m$. Then
+\[
+ |Q_{k,n}|,\ |Q_k|\ \le 3D\,2^{k-4}y_1y_2y_3y_4,\qquad
+ D=\sum_{j=0}^4\binom4j2^{4-j}\|g^{(j)}\|_\infty\le5250328/7 .
+\]
+Indeed the score applies commuting operators
+$I-(1+e(x))T_x=(I-T_x)-e(x)T_x$ to $g$ or $g_n$, with $T_x$ translation
+to the right. Set $e=0$ above $1/2$ without changing the score.
+Expand the four smallest free operators, using $e(x)\le2x$ and the
+fundamental theorem of calculus on the differences. The derivative
+bounds in order zero through four are
+$1/2,1,192/7,18048/7,5101056/7$, by separating positive and negative
+terms of each derivative. The fourth derivative is weak, since $g$ is
+$C^3$ at the cutoff. The remaining norm factors are at most
+$2^{k-4}\exp(30\sum_{x_i\le1/2} x_i^6)\le2^{k-4}\exp(30/32)$.
+
+After cancellation the majorant contains $1/(y_5\cdots y_m)$.
+On the unsorted cube this function of the order statistics decreases
+in every coordinate. Its value at the upper corner of each mesh cell
+is therefore at most its value anywhere in that cell.
+The sorted cube integral is
+\[
+ \int_{0<y_1<\cdots<y_m<1}\frac{dy_1\cdots dy_m}{y_5\cdots y_m}
+ =\frac{1}{6\cdot4^{m-3}},
+\]
+by successive integration. Thus $C_{k,n},C_k\le D/2^{k-3}$, including
+grid ties by using the unsorted cube first. For $k=3,4$ use differences
+in all free variables, giving a bounded majorant after cancellation.
+The grid step functions converge almost everywhere for each fixed
+length. Dominated convergence now gives
+$\lim_n\sum_{k\ge3} C_{k,n}=\sum_{k\ge3} C_k$, and summation from
+$34$ gives the displayed tail.
+
+\emph{Reference expectation.}
+Write $E_n=n\mathbf E_w Q_{|L|,n}$. Summing by selected sublist in the
+prefix equations gives $E_n=n\mathbf E_w[a Q_{|L|,n}]$.
+In the reference sum the unused parts have total weight one at any
+given remaining size. Hence the coefficient of $n g_n(s/n)$ is
+\[
+ [z^s](1-z)\exp\Big(-60\sum_{j\ge1}(j/n)^6 z^j/j\Big).
+\]
+Move $1-z$ onto $g_n$ by differencing, and write $H$ for the function
+called $h$ in Lemma~\ref{lem:soft-four}. The differences
+$n(g_n(t)-g_n(t+1/n))$ converge uniformly to $H(2t)$.
+The exponential series is uniformly absolutely dominated after
+restricting to $j\le n/2$, since $\sum_{j\le n/2}60(j/n)^6/j\le60$.
+At order $\ell\ge1$ the Riemann integral has density
+$\prod_{i=1}^{\ell} x_i^5$ times $H(2\sum x_i)$. Integrating at
+fixed sum by repeated beta integrals gives
+\[
+ E=\lim E_n=1+\sum_{\ell\ge1}
+ \frac{(-7200)^\ell}{2^{6\ell}\ell!(6\ell-1)!}
+ \int_0^1 u^{6\ell-1}H(u)\,du .
+\]
+The magnitudes decrease for $\ell\ge1$ by the factorial ratios and $H\ge0$.
+Stopping at orders three and two gives
+$0.9235074705\le E\le0.9235074706$.
+
+\emph{Triple integral.}
+Put $G(r)=g(r/2)$, $\eta=15/16$ and
+$f(r)=G(0)(1-r)-(1+\eta r^6)G(r)$. When each part is at most $1/2$,
+the score is $\sum_i f(2x_i)$. All degree-$167$ Bernstein coefficients
+of $f$ are nonnegative, checked by replacing $r^j$ at index $i$ by
+$\binom ij/\binom{167}j$. Integrating one coordinate out gives
+\[
+ \int_0^1 \frac{f(r)}{r}\frac{-\log(1-r)}{1-r/2}\,dr
+ \ \in [0.0596729491,0.0596729492].
+\]
+Here and below, truncate $1/(1-r/2)$ after degree $40$, multiplying
+the upper estimate by $1+2^{-40}$. The log moments of $r^{j-1}$ are
+$(1+1/2+\cdots+1/j)/j$ for $j\ge1$.
+
+Otherwise call the two small parts $x,y$ and set $r=2(x+y)$,
+$u=x/(x+y)$, $v=1-u$. With $A(t)=1+\eta t^6$ the remaining integral is
+\[
+ \frac12\int_{[0,1]^2}\frac{P(r,u)_+}{1-r/2}\,du\,dr,\qquad
+ P=\frac{G(0)-A(ru)G(ru)-A(rv)G(rv)+A(ru)A(rv)G(r)}{ruv}.
+\]
+The numerator vanishes at $r=0$, $u=0$ and $u=1$, so $P$ is polynomial.
+For the lower bound integrate the signed polynomial times the truncated
+series on $32$ by $64$ equal rectangles in $(u,r)$ and discard negative
+cell integrals. For the upper bound expand $P$ in the tensor Bernstein
+basis of degrees $(240,384)$, discard negative coefficients, and integrate
+against the same series. Both inequalities follow from positivity of the
+integration weights and of the basis functions. This gives
+$[0.0264247363,0.0264460942]$ for the remaining integral.
+The exact calculations are in \texttt{r25\_soft\_three.py}.
+
+Finally the singleton contributes zero under the law. A pair with
+smaller part $x$ has score at most $g_n(0)-g_n(x)\le x$.
+Thus $(\log 2)V\ge E_n-4\sum_{k\ge3}C_{k,n}$.
+Use Lemma~\ref{lem:soft-four} in the limit and insert the bounds above.
+\end{proof}
+
+\begingroup
+\tcbset{dmcaspine/.append style={breakable=false}}
+\begin{leanbox}[Triple and tail estimates]{ConferenceNotes.Conf2Round25.Island3SoftThree}
+Lean checks the mixed term, clipping inequality, scalar cost and final
+implication. The quadrature and limit argument are external. Exact
+replays are \texttt{r25\_soft\_three.py} and \texttt{r25\_soft\_tail.py}.
+\end{leanbox}
+\endgroup
+
+\begin{lemma}[Grid transfer for a quadratic cutoff]\label{lem:quadratic-transfer}
+Suppose $g$ is $C^1$ on $[0,\infty)$, vanishes for $t\ge1/2$ and has
+weak second derivative of bounded variation. Use the same grid shift as
+in Proposition~\ref{prop:soft-middle}. Allow any fixed continuous mark
+$0\le e(x)\le c x$ on $[0,1]$, including $e=0$. Then
+\[
+ \sup_n\sum_{k\ge1}(5/4)^k C_{k,n}<\infty,\qquad
+ \lim_{n\to\infty}\sum_{k\ge3} C_{k,n}=\sum_{k\ge3} C_k .
+\]
+In particular this applies to $g(t)=3(1/2-t)_+^2/2-(1/2-t)_+^4$.
+For this unmarked profile $(\log 2)\liminf V\ge1-M\sum_{k\ge3} C_k$
+for grid laws with cap $M$.
+\end{lemma}
+\begin{proof}
+Extend $g$ to the left with compact support matching its value and first
+derivative at zero. Its third distributional derivative is a finite
+measure, so $|\widehat g(\xi)|\ll(1+|\xi|)^{-3}$. Translation changes
+only the phase. Fourier inversion factors the subset sum into terms
+$1-(1+e(x))\exp(2\pi i\xi x)$ of modulus at most
+$2|\sin(\pi\xi x)|+cx$. As above use $\sum x_i=1$ to eliminate the
+last denominator. Bound the last factor by $2+c$ and extend each free
+sum to all $1\le j\le n$. With $z=5/4$ this yields
+\[
+ \sum_{k\ge1}z^k C_{k,n}
+ \le z(2+c)e^{zc}\int_{\mathbb R}|\widehat g(\xi)| e^{z I_n(\xi)}\,d\xi,
+ \qquad I_n(\xi)=\sum_{j=1}^n\frac{2|\sin(\pi j\xi/n)|}{j}.
+\]
+Put $\rho=\operatorname{dist}(\xi/n,\mathbb Z)$. The terms with
+$j\rho\le1$ sum to at most $2\pi$. On the rest use
+$2|\sin t|\le3/2-\cos(2t)$ by completing a square.
+Partial geometric sums are $O(1/\rho)$, so summation by parts bounds
+the weighted cosine tail by an absolute constant. Thus
+$I_n(\xi)\le(3/2)\log(1+|\xi|)+O(1)$ uniformly. Since $3z/2<2$,
+the integral converges. For each fixed $k\ge3$ the two smallest free
+differences suffice in the cube argument above, since $g''$ is bounded
+and $e(x)\le cx$. This proves convergence at fixed length and the
+exponential bound controls the remaining lengths uniformly.
+For the indicated unmarked profile $-g'(0)=1$ and $0\le-g'\le1$,
+so the reference tends to one by first differencing and each pair
+costs at most its smaller part.
+\end{proof}
+
+\paragraph{How many smallest parts can a dual use?}
+The soft product above reads every part of the prefix. In contrast,
+recording just a short list of its smallest parts can confer only
+a vanishing advantage on interior prefixes of fixed length.
+
+\begin{proposition}[Erasing order statistics]\label{prop:erase-statistics}
+For odd $n=2h+1$ let $F$ vanish on prefixes of sum at least $h$, and put
+$Q(L)=\sum_{A\subseteq L}(-1)^{|A|}F(A)$ with labelled occurrences.
+Suppose $Q(i,n-i)\le i/n$ for $1\le i\le h$ and
+\[
+ n\mathbf E_w Q-Mn\mathbf E_w[(Q)_+\mathbf1_{|L|\ge3}]\ge0,\qquad M\ge2.
+\]
+If $F$ depends only on sum, length and the $r=o(\log n)$ smallest parts
+(or all parts when shorter), then for fixed $d\ge1$ and $\delta>0$,
+\[
+ \sum_{\substack{B=(b_1,\ldots,b_d),\ b_i\ge\delta n\\
+                  s=\sum b_i\le h-\delta n}}
+ \frac{|F(B)-F((s))|}{b_1\cdots b_d}
+ = O_{d,\delta}\left(\frac{r+1}{\log n}\right).
+\]
+The sum is over ordered tuples. This leaves open the effect of growing
+prefix lengths and of the boundary on the optimal price.
+\end{proposition}
+\begin{proof}
+First $J=n\mathbf E_w |Q|\le51$ for $n\ge215$, without any restriction
+on the labels. Write $A=F(\emptyset)=Q((n))$. The positive pair
+contribution is at most $\sum_{i\le h}1/(n-i)<1$. Thus negative pairs
+in absolute value and all lists of length at least three together cost
+at most $A+1$. On triples with all parts below $h$ the score equals
+$\sum_i Q(i,n-i)-2A\le1-2A$, summing over the three parts.
+Taking deficits from $h-1$ gives $\binom{h-2}2$ ordered triples.
+By the arithmetic-geometric mean inequality their total $nw$ mass
+is at least $9(n-5)(n-7)/(16n^2)\ge17/32$.
+Thus $(17/32)(2A-1)\le A+1$, whence $A\le49/2$ and
+$J\le |A|+A+2\le51$.
+
+For a list $S$ of sum $s<h$, put $q(S)=Q(S\uplus\{n-s\})$.
+The last part is too large to enter the prefix. Subset inversion and
+the weight of the unique large completion give
+\[
+ F(B)=\sum_{S\subseteq B}(-1)^{|S|}q(S),\qquad
+ \sum_{\substack{|S|=l,\ \sum S<h\\ S\ {\rm ordered}}}
+ \frac{|q(S)|}{\prod_{i\in S}i}\le l!\,J .
+\]
+Here $n/(n-s)\ge1$, and ordering accounts for repetitions.
+
+Draw independently $r$ integers up to $n^{1/5}$, $d-1$ integers in
+$[n^{1/3},n^{1/2}]$, and one integer $z$ in $[n^{2/3},n^{3/4}]$,
+each with probability proportional to the reciprocal on its range.
+Append all draws to $(s)$. To $B$ append the first $r$ draws and
+$z$ plus the sum of the middle $d-1$ draws as one part. Both lists
+now have the same labels and remain below $h$ for large $n$.
+In either insertion list $T$, any $j$ specified positions have joint
+point mass at $(t_1,\ldots,t_j)$ at most
+$(c/\log n)^j/\prod_i t_i$ for an absolute $c$. Indeed the shift of
+$z$ is $o(z)$ even after conditioning on all middle draws.
+
+In the inversion formula for $F(B\uplus T)-F(B)$ every term uses
+at least one insert. Integrating out unused original positions costs
+$O_{d,\delta}(1)$ in harmonic measure. The same holds on the singleton
+side since the total weight of tuples of sum $s$ is at most
+$n^{d-1}(\delta n)^{-d}\le\delta^{-d}/s$.
+Using the ordered bound for $q$ on the remaining positions, the sum
+of both mean absolute changes is at most a constant depending on
+$d,\delta$ times
+\[
+ J\sum_{j=1}^{r+d}\binom{r+d}{j}(d+j)!(c/\log n)^j .
+\]
+Successive terms have ratio at most $(d+1)(r+d)c/\log n=o(1)$.
+The first term gives the claim by the triangle inequality.
+The scalar estimates are checked in \texttt{Island3Overwrite.lean}
+and \texttt{r25\_overwrite.py}.
+\end{proof}
+
+\begin{corollary}[A continuum upper bound for the whole gain]\label{cor:erase-gain}
+Under Proposition~\ref{prop:erase-statistics}, fix $M\ge2$ and denote
+the nonnegative expression in its hypothesis by $D_n$.
+There is a measurable $g$ vanishing on $[1/2,\infty)$, with $A=g(0)$
+and $q(x)=A-g(x)\le x$ almost everywhere on $(0,1/2)$, such that
+\[
+ \limsup_n D_n\le A+\int_0^{1/2}\frac{q(x)}{x(1-x)}\,dx
+   -\sum_{k\ge3}\int \mathcal L_M(Q_g)\,d\mu_k .
+\]
+Here $\mathcal L_M(t)=(M-1)t_++(-t)_+$,
+$Q_g(x)=\sum_S(-1)^{|S|}g(\sum_{i\in S}x_i)$ and
+$d\mu_k=dx_1\cdots dx_{k-1}/(k!\prod_i x_i)$ on the unit simplex.
+All terms are absolutely summable. This gives a necessary condition
+for positive limiting gain. It leaves approximation of arbitrary
+measurable profiles by feasible grid duals open.
+\end{corollary}
+\begin{proof}
+Pass to a subsequence attaining the upper limit on which
+$A_n=F(\emptyset)\to A$. Write $q_i=Q(i,n-i)$ for $1\le i\le h$.
+The proof above gives $\sum |q_i|/i\le J\le51$.
+We first prove local $L^1$ precompactness of the step functions with
+value $q_i$ on $((i-1)/n,i/n]$.
+
+Fix a closed interval $I$ inside $(0,1/2)$. For small fixed $\epsilon>0$
+take $i/n\in I$ and $\epsilon^2\le j/n\le\epsilon$, so that $(i+j)/n$
+stays in a compact subinterval of $(0,1/2)$. Then
+\[
+ Q(i,j,n-i-j)=q_i+q_j-q_{i+j}+F((i,j))-F((i+j)).
+\]
+The last difference tends to zero in the $1/(ij)$ weighted sum by
+Proposition~\ref{prop:erase-statistics}. The ordered estimate for two
+parts bounds the absolute triple term in that sum by $2J$. Hence
+\[
+ \sum_{i,j}\frac{|q_{i+j}-q_i|}{nj}\le 3J+o(1).
+\]
+Normalize the weights $1/j$ to sum to one on this range.
+The distance in $L^1(I)$ to the resulting moving average is at most
+$(153+o(1))/(\log(1/\epsilon)+o(1))$, enlarging $I$ slightly first
+to cover end cells. For fixed $\epsilon$ the normalized weights,
+extended by zero, have total variation $O_\epsilon(1/n)$.
+Since $\sum |q_i|\le nJ$, the moving averages have uniformly bounded
+variation and bounded $L^1$ norm. Their averages on equal subintervals
+approximate them in $L^1$ with error at most the mesh times the variation.
+This gives total boundedness first for the moving averages, then for
+the original family by taking $\epsilon$ small. Extract a local $L^1$
+limit $q$ by a diagonal subsequence and put $g=A-q$ on $(0,1/2)$.
+
+At fixed $k$ restrict to parts at least $\delta$ and all proper
+nonempty subset sums at distance at least $\delta$ from $1/2$.
+For a subset of size $d$ the other coordinates have at most
+$n^{k-d-1}$ choices. Thus the preceding proposition replaces its
+prefix value below half by the singleton value at the same sum with
+$o(1)$ absolute error in the normalized grid integral.
+Each possible sum has at most $n^{k-2}$ preimages. Consequently local
+$L^1$ convergence suffices for convergence of the score integrals
+and of their Lipschitz transforms on this region. Indeed, approximate
+$q$ by a continuous function in local $L^1$, use its uniform continuity
+on each mesh cell and then apply ordinary Riemann summation.
+The weights here are bounded multiples of $n^{1-k}$ on ordered tuples.
+
+Exhausting these regions and lengths gives absolute summability by
+the bound on $J$. Every discarded composite contributes a nonpositive
+amount to $D_n$. The discarded pairs near zero and half can contribute
+at most $O(\delta+1/n)$ in the positive direction since $q_i\le i/n$.
+Taking the upper limit before exhaustion gives the inequality.
+\end{proof}

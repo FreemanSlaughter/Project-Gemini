@@ -1,0 +1,740 @@
+\section{A limitation of direct pair penalties}\label{sec:backwards}
+
+We now use the affine range to construct a probability law with the
+same individual scores as an ordinary Bombieri--Vinogradov trial.
+It excludes every pair through distance 70, extended below to 72 and
+74. A continuous refinement gives distances 82, 108, 116, 120 and 122 with
+larger pair bounds, still below the direct trace price.
+The obstruction concerns
+which conclusions follow from the scores for one trial.
+
+\begin{theorem}\label{thm:gap70}
+Let $h_1<\cdots<h_k$ be admissible integer shifts, so their residues
+omit a class modulo every prime. Take $R=1/4$, extend any nonzero
+$F\in L^2(R\Delta_k)$ by zero to $[0,R]^k$, and put
+\[
+ J_T=\left\|\int F\,dt_T\right\|_2^2/\|F\|_2^2
+ \qquad(\varnothing\ne T\subseteq\{1,\ldots,k\}).
+\]
+There is a random set $S$ of indices such that
+\[
+ \Pr(i\in S)=J_{\{i\}},\qquad
+ \Pr(T\subseteq S)\le1.01\cdot4^{|T|-1}J_T,
+ \qquad |h_i-h_j|>70\quad(i\ne j\text{ in }S).
+\]
+\end{theorem}
+
+In particular the pair probabilities are at most $4.04J_{\{i,j\}}$.
+The direct trace of Section~\ref{sec:direct}, in the original
+coordinates at limiting pair radius $1/2$, uses the multiplier
+$2/(1/2-v)^2\ge8$ at residual sum $v$.
+Thus full singleton scores and those upper bounds alone cannot
+force a shorter pair, even with arbitrary nonnegative pair penalties.
+The law may depend on $F$. This argument does not handle enlarged
+supports or additional signed information.
+
+\begin{proof}
+\emph{Revealing the coordinates.}
+Let $P_i$ average in coordinate $i$ on the cube. These commuting
+orthogonal projections define random bits $A_i$. For a given bit
+string apply $P_i$ at ones and $1-P_i$ at zeros to $F$. Assign the
+string probability equal to the squared norm of the result divided by
+$\|F\|_2^2$. Orthogonality permits omitting any unspecified coordinates,
+so that
+\[
+ \Pr(A_j=1\text{ for all }j\in T)=R^{-|T|}J_T.
+\]
+Let $\mathcal F_i$ record the bits through $i$. Conditional on any
+prefix of positive probability, normalize the projected function
+to have norm one. Its remaining coordinates still have total at most
+$R$ because the prefix projections act in other variables.
+Thus for any $q$ later indices $U$, freezing the other coordinates
+and scaling lengths by $1/R$ gives
+\[
+ \mathbb E\left[\sum_{j\in U} A_j\mid\mathcal F_i\right]\le M_q.
+\]
+By \cite[Corollary~37]{Polymath8b}, $M_q\le q\log q/(q-1)$ for
+$q\ge2$. This increasing bound gives $M_q<2.96$ through $q=16$
+and $M_{17}<3.0103$.
+
+\emph{Exceptional windows.}
+Put $U_i=\{j>i:h_j-h_i\le70\}$. We have $|U_i|\le17$.
+When equality holds call $i$ exceptional. The windows $\{i\}\cup U_i$
+for exceptional starts are disjoint. Indeed the only admissible
+18-point patterns in $[0,70]$ containing zero are
+\[
+\begin{array}{rrrrrrrrrrrrrrrrrr}
+0&4&6&10&16&18&24&28&30&34&40&46&48&54&58&60&66&70\\
+0&4&10&12&16&22&24&30&36&40&42&46&52&54&60&64&66&70
+\end{array}
+\]
+as verified by the following finite enumeration. Start with all
+integers in the interval, retaining zero. Visit primes in order.
+If every class occurs, branch by deleting one nonzero residue class,
+trying every choice. Otherwise leave the set unchanged.
+Every admissible candidate containing zero survives on some branch.
+Discard sets smaller than 18 and stop when the next prime exceeds
+the current cardinality. After parity there are at most 36 entries,
+so primes through 31 suffice. The surviving sets all have size 18.
+Of the $2\cdot2\cdot17$ possible unions obtained by starting a second
+pattern at a nonzero entry of the first, the first full residue system
+occurs modulo $3,5,7$ in $36,24,8$ cases respectively.
+
+\emph{Redistributing the conditional probabilities.}
+Fix the bits strictly before an exceptional $i$. In the unit cube let
+$G$ be the corresponding rescaled function of norm one and put
+\[
+ p=\|P_iG\|^2,\qquad
+ X_j=\|P_jP_iG\|^2,\qquad Y_j=\|P_j(1-P_i)G\|^2
+ \quad(j\in U_i).
+\]
+Thus $X_j,Y_j$ give the conditional probabilities of $A_j=1$
+jointly with $A_i=1,0$ respectively. We claim that
+\begin{equation}\label{eq:prefix-transfer}
+ \sum_{j\in U_i}(X_j-z_j)\le3p,\qquad
+ z_j=.01\min(X_j,Y_j).
+\end{equation}
+It suffices to treat $p>0$ and $L=\sum_j X_j/p>3$.
+We have $L\le M_{17}$. Let $r_j$ be the sum of coordinates indexed
+by $U_i\setminus\{j\}$. At fixed other coordinates $P_jG$ vanishes
+when $t_i>1-r_j$. Cauchy in $i$ therefore gives
+\[
+ Y_j=\|P_jG\|^2-X_j\ge
+ \int_{r_j<1}\frac{r_j}{1-r_j}|P_jP_iG|^2 .
+\]
+Replacing the multiplier by its minimum with one makes the right side
+a lower bound for $\min(X_j,Y_j)$. For $0<c\le1/2$, freeze the
+variables outside $U_i$ in $P_iG$. The unit simplex with residual
+cutoff $c$ has squared line norm $c\|T_{1/c}\|^2=1+cC_{17}$
+by Proposition~\ref{prop:affine-line}. Consequently
+\[
+ \sum_j\int_{r_j\le c}|P_jP_iG|^2\le (1+cM_{16})p .
+\]
+Integrate the complementary bound at $c=t/(1+t)$ for $0<t<1$.
+This integrates the indicators of $r_j>c$ to the truncated multiplier,
+so
+\[
+ \frac1p\sum_j\min(X_j,Y_j)
+ \ge L-1-M_{16}(1-\log2)>2-2.96\cdot.307=1.09128.
+\]
+Now $3.0103-.01\cdot1.09128<3$, proving~\eqref{eq:prefix-transfer}.
+
+\emph{Choosing from right to left.}
+For $j\in U_i$ at an exceptional start set $q_j=1-z_j/X_j$
+if $A_i=1$ and $q_j=1+z_j/Y_j$ otherwise, interpreting $0/0$ as
+zero in these fractions. Set $q_j=1$ elsewhere. The windows are
+disjoint, so this is unambiguous, $q_i=1$ at every exceptional start,
+and each $q_j$ is measurable before bit $j$. Conditional on the prefix
+before $i$, the two changes cancel as $X_j-z_j+Y_j+z_j=X_j+Y_j$.
+
+Draw all bits. Process $i=k,\ldots,1$ with the requirement
+$\Pr(i\in S\mid\mathcal F_i)=A_i q_i/4$. Let $u_i$ be the probability
+conditional on $\mathcal F_i$ that the already chosen indices avoid
+$U_i$. By the union bound and iterated conditioning,
+$4u_i\ge4-\sum_{j\in U_i}\mathbb E[A_jq_j\mid\mathcal F_i]$.
+At ordinary starts the sum plus $q_i$ is at most
+$1.01(1+2.96)<4$. At exceptional starts with $A_i=1$ it is at most
+$1+\sum_j(X_j-z_j)/p\le4$. Thus whenever $A_i=1$ and the window
+is clear, select $i$ by an independent coin with bias $q_i/(4u_i)$.
+Otherwise skip it. This gives the prescribed conditional probabilities
+and the cancellation above preserves the singleton scores.
+
+Finally for $j=\max T$ all bits of $T$ are known at $\mathcal F_j$.
+Since a selected index must be active,
+\[
+ \Pr(T\subseteq S)\le
+ \Pr(j\in S,\ A_i=1\text{ for all }i\in T)
+ \le \frac{1.01}{4}R^{-|T|}J_T .
+\]
+This proves the assertion.
+\end{proof}
+
+The file \texttt{r24\_transfer.py} checks the enumeration and the
+scalar inequalities by rational arithmetic, reproducing
+\texttt{r24\_transfer.json} (SHA-256 prefix \texttt{bd832dfe}).
+At span 72 the \texttt{--red} test finds four overlapping placements.
+That failure concerns the disjointness argument only.
+
+\subsection{Two overlapping windows}
+
+\begin{lemma}\label{lem:pair17}
+On the ordinary unit simplex, $M_{17}\le3.0077$.
+\end{lemma}
+\begin{proof}
+Put $d=17$, $B=3.0077$ and $D(x,y)=2+(d-2)(x+y)$.
+We give a positive decreasing function $f$ on $[0,1]$ satisfying
+\[
+ H(x)=d\int_0^{1-x}\frac{f(x)+f(y)}{D(x,y)}\,dy\le Bf(x).
+\]
+To see why this suffices, use $(f(x)+f(y))/D(x,y)$ as the weight in
+Cauchy's inequality along each line in the unit triangle. The sum of
+the two squared line norms of a trial $g$ is at most
+$(B/d)\int D|g|^2$, since the two numerators $f(x),f(y)$ add.
+Freeze all coordinates except a pair $i,j$ in the simplex. Rescaling
+the triangle replaces $D$ by $2(1-S)+d(t_i+t_j)$, with $S=\sum t_i$.
+These factors sum to $d(d-1)$ over pairs, and each line norm occurs
+$d-1$ times. This gives the claim.
+
+Here are the construction and the error bound for $f$. Use linear
+interpolation of nodal values $f_i$ at $i/n$, $n=384$. On each
+mesh interval the integrand is convex in $y$, since its numerator
+is positive affine decreasing and its denominator positive affine
+increasing. At node $i$, bound $H$ by the composite trapezoid rule.
+For $x$ in the open cell $i$ we have
+\[
+ H''(x)\ge f'(1-x)=-n(f_{n-i-1}-f_{n-i}).
+\]
+Indeed the integral of the second partial derivative is nonnegative.
+The moving endpoint contributes $f'(1-x)-2f'(x)$ plus a nonnegative
+term from the denominator. Hence $H$ exceeds its chord by at most
+$(f_{n-i-1}-f_{n-i})/(8n)$. Add this allowance at both nodes,
+taking the larger of adjacent allowances at a shared node.
+
+Call the resulting upper values $V_i(f)$. Round each trapezoid
+coefficient $d/(2(2n+(d-2)(i+j)))$ upwards to a multiple of
+$1/Q$, $Q=10^{16}$, before doubling interior coefficients.
+Start all $f_i$ at $Q$ and replace them simultaneously 95 times
+by the nearest integers to $QV_i(f)/V_0(f)$, rounding ties up.
+Only the final vector needs verification. It is positive and
+decreasing and the exact maximum of $V_i(f)/f_i$ is
+$482857475119757/160544130760704<B$.
+\end{proof}
+
+\begin{theorem}\label{thm:gap72}
+Theorem~\ref{thm:gap70} holds with separation strictly greater than
+72 and the same probability bounds.
+\end{theorem}
+\begin{proof}
+Use 72 in the definition of $U_i$. The preceding enumeration, now
+through prime 37, gives 14 patterns of size 18 and none larger.
+Of the $14^2\cdot17$ placements, the counts first excluded at primes
+$3,5,7,11,13,17$ are $1668,1267,360,25,4,4$. In all four remaining
+placements the second start is the next shift, at distance 4 or 6.
+Three successive overlapping windows are impossible, since the outer
+two would overlap too, with an intervening shift.
+
+We need a larger transfer per unit increase in the zero branch.
+First, $C_{17}\le2.281$. Indeed on $\Delta_{16}$ use line weights
+$(1-S+23t_i)/16$. Their reciprocal integrates to $16\log(23)/22$,
+and they sum to $1+7S/16$. Thus Proposition~\ref{prop:affine-line}
+gives the bound since $16\log(23)/22<2.281$ and $7\log(23)/22<1$.
+For $0<c<1$ the same proposition gives
+$c\|T_{1/c}\|^2\le1+cC_{17}$ by monotonicity of the cross terms.
+In the layer integral above truncate at seven, obtaining for $p>0$
+\[
+ p^{-1}\sum_j\min(7X_j,Y_j)\ge
+ D_*(L):=7(L-1)-2.281(7-\log8).
+\]
+
+Initialize every $q_j=1$. At each exceptional start add
+$-z_j/X_j$ in the one branch and $z_j/Y_j$ in the zero branch
+to each later $q_j$ in its window, where
+$z_j=b\min(7X_j,Y_j)$. Use $b=.0028$ for an isolated or first
+start and $b=.007$ for a second start. Each change in $A_j q_j$
+has conditional mean zero given the bits before its start, hence
+also given any earlier prefix. In particular a later change does
+not affect the first start's conditional sum. Every $q_j$ lies
+between $1-7(.0028+.007)$ and $1+.0028+.007<1.01$.
+
+At an exceptional start with $A_i=1$, bound the previous increments
+from above by $a=0$ for a first or isolated start and $a=.0028$
+for a second. Then
+\[
+ q_i+\sum_{j\in U_i}\mathbb E[A_jq_j\mid\mathcal F_i]
+ \le (1+a)(1+L)-bD_*(L).
+\]
+This increases in $L$ up to $B=3.0077$ by Lemma~\ref{lem:pair17}.
+Since $D_*(B)>D_*(3)>2.77$, the respective upper bounds are
+$4.0077-.0028\cdot2.77<4$ and
+$1.0028\cdot4.0077-.007\cdot2.77<4$.
+Ordinary starts retain the previous estimate. The same right-to-left
+selection therefore works.
+\end{proof}
+
+The integer verifier \texttt{r25\_overlap.py} reproduces
+\texttt{r25\_overlap.json} (SHA-256 prefix \texttt{c2f005ee}).
+Its \texttt{--red} control finds three overlapping starts at span 74.
+
+\subsection{Pricing the transfer inside the line integral}
+
+\begin{theorem}\label{thm:gap74}
+In Theorem~\ref{thm:gap70} one may replace $70$ by $74$ and
+$1.01$ by $1.01059$.
+\end{theorem}
+\begin{proof}
+For span 74 the enumeration through prime 37 gives 22 patterns
+of size 18 and none larger. Group the eight admissible overlapping
+placements by their first pattern. The nonempty lists of possible
+offsets for the second start are
+\[
+ (6),\quad(8,12),\quad(4,10),\quad(4),\quad(4),\quad(6).
+\]
+Every chain of successive overlapping exceptional windows has at
+most three starts. Indeed the first four would all be within 36
+of the first, requiring three offsets in one list.
+
+For the first, second and third starts of a chain use respectively
+$10^5 b=186,318,555$, and let $a$ be the sum of the preceding
+values of $b$ in the chain. Use the additive transfers of
+Theorem~\ref{thm:gap72} with $z_j=b\min(25X_j,Y_j)$.
+Thus $1-25\cdot.01059\le q_j\le1.01059$ and the ordinary windows
+pass since $1.01059(1+16\log(16)/15)<4$.
+
+At an exceptional start with $A_i=1$ it suffices to prove
+\[
+ \sum_{j\in U_i}((1+a)X_j-z_j)\le (3-a)p,
+\]
+since $q_i\le1+a$ and subsequent changes cancel in conditional mean.
+The bound for $Y_j$ in Theorem~\ref{thm:gap70} allows us to majorize
+the left side by the sum of squared line integrals of $P_iG$ with
+line multiplier
+\[
+ m(r)=1+a-b\min(25,r/(1-r)),\qquad r=r_j.
+\]
+This keeps the cost and the transfer on the same line.
+
+Freeze variables outside $U_i$ and write $S$ for the total of its
+17 coordinates. Use the Cauchy weights
+\[
+ W_j=\frac{1-S+17t_j+(1-S)(17t_j-S)P(S)}{17}.
+\]
+They sum to one. In order of the three starts the coefficients
+of $10^8P$ in ascending powers are
+\[
+ \begin{array}{rrrrr}
+ 30604854&-205637337&529005148&-599549604&256405460\\
+ 51057492&-343083604&883280483&-1001897512&428950949\\
+ 81659135&-550156949&1423237237&-1621706686&698016606
+ \end{array}
+\]
+Set $t=t_j/(1-r)$, $v=1+16t$ and
+$u=(1-t)(17t_j-S)P(S)$. Then $17W_j=(1-r)(v+u)$.
+We have $P(S)\ge-1/2$ and $SP(S)\le1/2$ on $[0,1]$, as checked
+below. Since $-S\le17t_j-S\le16t$, these imply $u/v\ge-1/2$.
+In particular the weights are positive almost everywhere.
+The three rows satisfy, for $0\le r<1$,
+\[
+ m(r)\int_0^{1-r}\frac{dt_j}{W_j}
+ =m(r)\frac{17}{16}\int_1^{17}\frac{dv}{v+u}
+ \le 3-a-10^{-4}.
+\]
+Cauchy's inequality now gives the desired bound by summation,
+since $\|P_iG\|^2=p$. Right-to-left selection finishes the proof.
+
+Here are details of the rational verification. Substitute
+$16S=-1+17r+(1-r)v$ and $16u=(17-v)((1-r)v-1)P(S)$.
+For $z=u/v\ge-1/2$ majorize $1/(1+z)$ by
+$\sum_{j=0}^5(-z)^j+2z^6$. Divide by $v$ and integrate each
+Laurent monomial. Enclose $\log17=4\log2+\log(17/16)$ by summing
+the arctanh series through power 95, with tail at most
+ $2x^{97}/(97(1-x^2))$ for $x=(y-1)/(y+1)$ in $\log y$.
+Round each coefficient of the integral upwards using these endpoints.
+Subtract the resulting upper bound including $17m(r)/16$ from
+$3-a-10^{-4}$, multiplying the difference by $1-r$ on
+$[0,25/26]$. The other interval uses the constant multiplier.
+On each interval bisect until all Bernstein coefficients at the
+polynomial's degree are positive. For the two guards on $P$ and
+the two differences, respectively, the numbers of terminal intervals
+are $(1,1,3,1),(1,1,4,1),(2,1,3,1)$.
+\end{proof}
+
+The file \texttt{r25\_triple.py} reproduces \texttt{r25\_triple.json}
+(SHA-256 prefix \texttt{75d870b1}). With \texttt{--red}, an admissible
+19-point set of span 76 violates the window size hypothesis.
+
+\subsection{Recording the length consumed by an inactive coordinate}
+
+The binary projection discards information about the remaining
+simplex. We now resolve its zero outcome into a continuum. This
+allows overlapping windows of arbitrary multiplicity subject to a
+degree bound.
+
+\begin{theorem}\label{thm:tailmean}
+In the trial of Theorem~\ref{thm:gap70}, take any ordered simple
+graph on the coordinates with at most 19 earlier and 19 later
+neighbors per vertex. There exists a random independent set with
+\[
+ \Pr(i\in S)=J_{\{i\}},\qquad
+ \Pr(T\subseteq S)\le1.7438\cdot4^{|T|-1}J_T .
+\]
+In particular one can exclude all distances through 82 on admissible
+integer shifts. The pair multiplier is $6.9752<8$.
+\end{theorem}
+\begin{proof}
+Work on the rescaled unit cube. In a single coordinate write
+\[
+ m(y)=\frac1{1-y}\int_y^1 f(t)\,dt,\qquad Hf(y)=f(y)-m(y).
+\]
+Under reflection, $H$ is $I-C_1$ for the finite continuous
+Ces\`aro operator, the adjoint of the isometry in
+\cite[Theorem~4]{BrownHalmosShields}.
+The map $f\mapsto (m(0),Hf)$ is an isometry into
+$\mathbb R\oplus L^2[0,1]$. Indeed
+$((1-y)m(y)^2)'=|Hf(y)|^2-|f(y)|^2$ and the boundary term
+vanishes at one by Cauchy. The same calculation uses squared
+moduli for complex trials. For $f$ supported in $[0,1-r]$, $r>0$,
+the function $Hf$ has the same support restriction and
+\[
+ m(0)=\int_0^{1-r}\frac{Hf(y)}{1-y}\,dy
+\]
+by differentiation of the mean.
+
+Apply the isometry in each coordinate, sampling with probability
+given by the normalized squared amplitude against the product of
+unit atom plus Lebesgue measure. The atom denotes $A_i=1$, while a
+continuous outcome $y$ denotes $A_i=0$. The joint active probabilities
+are unchanged by isometry. Record the continuous values too in the
+prefix filtration. Conditional on the prefix before $i$, the
+normalized remaining function $G$ is supported on the simplex of
+size $s=1-\sum y$, summing the preceding continuous outcomes. This
+follows inductively from support preservation. All conditional
+statements are almost sure.
+
+Write $U_i$ for the later neighbors and let $p,X_j$ be as before.
+For $j\in U_i$ write $Y_j(y)=\|P_j(H_iG)(y)\|^2$ for the joint
+density of the continuous outcome at $i$ and activity at $j$.
+Set $a=.0002$, $b=.74$, $w(y)=a+by$. Applying the mean identity to
+$P_jG$ in coordinate $i$, with $r=r_j$ the sum of coordinates in
+$U_i\setminus\{j\}$ divided by $s$, gives
+\[
+ D_j:=\int_0^1 w(y)Y_j(y)\,dy
+ \ \ge\int \frac{|P_jP_iG|^2}{I(r_j)},\qquad
+ I(r)=\int_0^{1-r}\frac{dy}{(1-y)^2w(y)}
+ =\frac{b}{(a+b)^2}\log\frac{a+b(1-r)}{ar}
+  +\frac{1/r-1}{a+b}.
+\]
+Here Cauchy applies at fixed other coordinates, since the support
+ends by $s(1-r_j)\le1-r_j$. Set $1/I(0)=0$ and disregard null boundaries.
+
+Initialize all factors $q_j=1$ and process starts in increasing order.
+At $i$, for each $j\in U_i$ let $q_j^-$ be its factor so far and
+$z_j=\min(q_j^-X_j,D_j)$. Add $-z_j/X_j$ on the atom and
+$w(y)z_j/D_j$ on the continuous branch, with zero quotients at
+zero denominators. These changes preserve nonnegativity and the
+conditional mean of $A_jq_j$ before $i$. Moreover
+\[
+ q_i,\ q_j^-\le Q(s):=1+19a+b(1-s)=A-bs,\qquad A=1.7438,
+\]
+since only earlier continuous outcomes increase a factor.
+
+Define $h_0=0$ and
+\[
+ 1000(h_1,\ldots,h_8)=(38,54,64,73,80,87,94,104),\quad
+ K(r)=\sum_{\ell=1}^8(h_\ell-h_{\ell-1}){\bf1}_{r>\ell/10}.
+\]
+Direct substitution gives $h_\ell I(\ell/10)<1$. Thus $K\le1/I$
+by monotonicity and $K\le Q(s)$. On the atom the contribution of
+$j$, multiplied by $p$, is bounded by
+\[
+ q_j^-X_j-z_j=(q_j^-X_j-D_j)_+
+ \le \int (Q(s)-K(r_j))|P_jP_iG|^2 .
+\]
+Subsequent changes vanish in this conditional expectation.
+
+Put $M=3.109$, $C=2.42$. We have $\sum_j X_j\le sMp$
+by $19\log(19)/18<M$. Also for $0<c<1$,
+\[
+ \sum_j\int_{r_j\le c}|P_jP_iG|^2\le s(1+cC)p.
+\]
+Indeed, rescale to the unit simplex and apply
+Proposition~\ref{prop:affine-line} as in Theorem~\ref{thm:gap72}.
+For $2\le d\le19$ one has $C_d\le C$ using weights
+$(1-S+25t_j)/18$ in dimension $d-1$. Their sum is at most
+$1+7S/18$ and the line integral of the reciprocal is
+$18\log(25)/24<C$, with $7\log(25)/24<1$. Zero or one later
+neighbor is immediate.
+
+Write $T_0=\sum_{\ell=1}^8(\ell/10)(h_\ell-h_{\ell-1})=.0342$.
+Using $Q(s)-h_8>0$, the required sum on the atom is bounded by
+\[
+\begin{aligned}
+ q_i+\sum_{j\in U_i}\mathbb E[A_jq_j\mid\mathcal F_i]
+ &\le Q(s)+(Q(s)-h_8)sM+s(h_8+CT_0)\\
+ &= A+Bs-bMs^2\le A+B^2/(4bM)<3.99,
+\end{aligned}
+\]
+where $B=AM-b-h_8(M-1)+CT_0=4.5449022$.
+Thus the same reverse selection applies to this filtration,
+with final factors bounded by $A$.
+
+Finally, the residue enumeration in $[0,82]$ retaining zero and
+discarding branches with fewer than 21 entries leaves no survivors
+after primes through 41. Translating or reflecting around any vertex
+gives the required bounds on earlier and later neighbors.
+\end{proof}
+The rational checks and enumeration are in \texttt{r25\_tailmean.py},
+reproducing \texttt{r25\_tailmean.json} (SHA-256 prefix
+\texttt{08322763}). The \texttt{--red} control gives a vertex with
+20 later neighbors at span 84.
+
+\subsection{Combining the two refinements}
+
+\begin{theorem}\label{thm:gap108}
+Theorem~\ref{thm:tailmean} holds with 23 neighbors on each side and
+factor $1.81035$ in place of $1.7438$. In particular the singleton
+scores of an ordinary simplex trial and the direct upper bounds on
+pairs admit a law excluding every pair at distance at most 108.
+\end{theorem}
+\begin{proof}
+In the continuous construction take $d=23$, $a=.00045$, $b=.8$,
+$A=1+da+b$ and $Q(s)=A-bs$. Write $K(r)=\min(1/2,1/I(r))$,
+where $I$ uses these new constants. As before, on an atom at $i$
+the cost of the later neighbors times $p$ is at most
+\[
+ \sum_{j\in U_i}\int (Q(s)-K(r_j))|P_jP_iG|^2.
+\]
+Rescale their coordinates by $1/s$ and freeze the others.
+Apply the perturbed line weights of Theorem~\ref{thm:gap74}, now
+with $d$ in place of 17 and
+\[
+ P(S)=(3747-7816S+6313S^2)/10000.
+\]
+The discriminant and endpoint values give $0<P<1/2$ on $[0,1]$.
+For fewer than $d$ coordinates, pad the point with zeros in the
+weight formula. The omitted weights are nonnegative, so the weights
+used sum to at most one.
+
+Write $H(r)$ for the integral of the reciprocal weight on a unit
+simplex line at residual sum $r$. With $v=1+22t$ as in the earlier
+change of variable, we have
+\[
+ 22S=-1+23r+(1-r)v,\qquad
+ 22u=(23-v)((1-r)v-1)P(S),\qquad
+ H(r)=\frac{23}{22}\int_1^{23}\frac{dv}{v+u}.
+\]
+The length rescaling contributes a factor $s$. Thus Cauchy bounds
+the total cost, including $q_i$, by the supremum over $r$ of
+\[
+ Q(s)+s(Q(s)-K(r))H(r).
+\]
+For an interval with bounds $H(r)\le h$ and $K(r)\ge k$, this is
+at most
+\[
+ A+\frac{(h(A-k)-b)^2}{4bh}<3.997 .
+\]
+The first inequality is completion of the square. For the strict
+bound we give the following reproducible rational certificate.
+
+Use the same sixth-degree reciprocal majorant as in
+Theorem~\ref{thm:gap74}, since $u/v\ge-1/2$. This yields a polynomial
+upper bound of degree at most 18 in $r$, using powers through 95
+in the log enclosures for $\log 23=4\log 2+\log(23/16)$.
+Starting with $[0,1]$, take $h$ to be the largest degree-18 Bernstein
+coefficient on the interval rounded up to a multiple of $10^{-6}$.
+For $k$, use the left endpoint by monotonicity, rounding down to the
+same grid. For the logarithm in $I$, remove powers of two to reduce
+the argument to $[1,2]$ and use the upper series enclosure through
+power 19 with its geometric tail. Bisect whenever the strict bound
+fails. The resulting 144 intervals have minimum length $1/1024$.
+This proves the required conditional bound, and $4A=7.2414<8$.
+
+The residue enumeration through prime 53 in $[0,108]$ leaves no
+branch of size at least 25. This gives the separation claim as in
+Theorem~\ref{thm:tailmean}.
+\end{proof}
+The verifier \texttt{r25\_joint.py} reproduces the intervals in
+\texttt{r25\_joint.json} (SHA-256 prefix \texttt{f9eff0ed}).
+The \texttt{--red} control exhibits 24 later neighbors at span 110.
+
+\begin{corollary}\label{cor:gap116}
+For admissible integer shifts Theorem~\ref{thm:gap70} holds with
+distance 116 and factor $1.812$ in place of $1.01$.
+\end{corollary}
+\begin{proof}
+The residue enumeration retaining zero in $[0,116]$ has no branch
+of size 27 after primes through 53. For each start $i$ take
+$d_i=\max(21,|U_i|)$ with $U_i$ defined at span 116. Use
+$w_i(y)=a_{d_i}+.8y$ at that start. The following table gives
+$a_d$ and the ascending coefficients of $P_d$, all multiplied by
+$10^6$. The final column counts intervals.
+\[
+\begin{array}{c|r|rrr|r}
+ d&10^6 a_d&\multicolumn{3}{c|}{10^6 P_d}&\#\\ \hline
+ 21&70&311379&-670756&503966&40\\
+ 22&210&345759&-732308&571538&96\\
+ 23&500&379288&-789335&640634&156\\
+ 24&980&410514&-839738&708186&171\\
+ 25&1650&438669&-882433&771504&191
+\end{array}
+\]
+The key constraint at every vertex $j$ is
+\[
+ \sum_{i:\ j\in U_i}a_{d_i}\le .012 .
+\]
+To verify it translate the vertex to zero. Run the same deletion
+procedure on $[-116,116]$, retaining zero. At each node compute
+for every surviving $x<0$ the number of surviving shifts in
+$(x,x+116]$. Clip this number to $[21,25]$ and read off the
+corresponding $a_d$. Stop if the largest 25 charges (or all if fewer)
+sum to at most $.012$. This is an upper bound since true degrees
+are at most 25 on either side, and both deletion and clipping
+preserve the comparison. All relevant intervals are inside the
+enumerated range. The numbers of nodes entering the test at depths
+zero through eight are $1,1,2,8,48,480,5604,8685,810$.
+All branches stop by depth eight.
+
+Consequently $Q(s)=1.812-.8s$ bounds every current factor.
+Apply the proof of Theorem~\ref{thm:gap108} at each start with
+the indicated $d_i,a_{d_i},P_{d_i}$. All five quadratics satisfy
+$0<P_d<1/2$ on the unit interval. The same rational subdivision
+with stopping threshold $3.999$ gives the counts above. This
+proves the conditional bound with pair multiplier $7.248<8$.
+\end{proof}
+The computations in \texttt{r25\_variable.py} reproduce
+\texttt{r25\_variable.json} (SHA-256 prefix \texttt{7b464695}).
+Its \texttt{--red} example at span 118 has incoming sum $.01269$,
+exceeding the allocation used here.
+
+\subsection{Averaging payments over the lines they reach}
+
+\begin{theorem}\label{thm:gap120}
+For admissible integer shifts Theorem~\ref{thm:gap70} holds with
+distance 120 and factor $1.853731$ in place of $1.01$.
+In particular the pair multiplier is $7.414924<8$.
+\end{theorem}
+\begin{proof}
+An earlier start that reaches $i$ need not reach all of $U_i$.
+We exploit this variation through a second polynomial in the
+line weights. We also keep the exact support endpoint $s(1-r)$
+in Theorem~\ref{thm:tailmean}, replacing $K(r)$ by
+\[
+ K_s(r)=\min(1/2,1/I(1-s(1-r))).
+\]
+At $s(1-r)=0$ take $K_s(r)=1/2$. The argument of $I$ here is the
+complement of the support endpoint.
+
+Use span 120, $b=.84$ and $d_i=\max(21,|U_i|)$. The deletion
+test through prime 61 in $[0,120]$ leaves no set of size 28.
+For $d=d_i$ the following rows give $a_d,V_d,M_d^*$ and ascending
+coefficients of two quadratics $P_d,L_d$, all scaled by $10^6$.
+\begingroup\small
+\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{r|rrr|rrr|rrr}
+d&a_d&V_d&M_d^*&\multicolumn{3}{c|}{P_d}&\multicolumn{3}{c}{L_d}\\ \hline
+21&46&13731&9887&304061&-681155&512587&3956534&-1224438&633577\\
+22&150&13731&9584&343733&-761946&594465&4043137&-1290208&621466\\
+23&365&13630&9308&381335&-836979&676695&4082612&-1217208&498776\\
+24&670&12960&8791&412208&-897898&748643&4025507&-856970&161832\\
+25&1050&11373&7885&437009&-941965&806315&4122980&-980578&185621\\
+26&1500&9919&6519&460448&-985713&864644&3918164&-122906&-546519
+\end{array}
+\]
+\endgroup
+Fix $i$ and abbreviate $V=V_d$, $M=M_d^*$. Let
+$v_i=\sum_{x:\,i\in U_x}a_{d_x}$ and for $j\in U_i$ put
+$e_j=\sum_{x<i:\,j\in U_x}a_{d_x}$. Thus $e_j\le v_i$ by ordering.
+The two bounds we use are
+\[
+ v_i\le V,\qquad \sum_{j\in U_i}e_j\le dM .
+\]
+To check them translate $h_i$ to zero and repeat the two-sided
+deletion procedure on $[-120,120]$. At each node test every
+possible $d$ from 21 through the clipped positive count in $[21,26]$.
+For each negative point $x$, let $p_x$ be its charge as in
+Corollary~\ref{cor:gap116}, now clipping to $[21,26]$. Let $k_x$
+count surviving positive points up to $x+120$. Take the largest
+26 terms separately from $p_x$ and $p_x\min(k_x,d)$, or all terms
+if fewer. Their sums bound the two left sides for this $d$,
+since $x$ can reach at most $\min(k_x,d)$ actual later neighbors
+of zero. Stop when all tests pass. The node counts by depth are
+$1,1,2,8,48,480,5688,14976,4015,264$.
+
+Use $w_i(y)=a_d+by$ and set $\delta_j=e_j-M$, padding with
+$e_j=0$ to length $d$. Thus $\sum\delta_j\le0$.
+In rescaled simplex coordinates use
+\[
+ dW_j=1-S+dt_j+(1-S)\big((dt_j-S)P_d(S)+\delta_j L_d(S)\big).
+\]
+The weights sum to at most one since $L_d\ge0$. For $0\le e_j\le V$
+we have $|\delta_j|\le.01$, $0<P_d$, $SP_d\le.34$ and
+$0\le L_d\le6.5$ by the discriminant and the Bernstein coefficients
+of $SP_d,L_d$. Thus the weights are positive almost everywhere.
+
+Before the transfer at $i$, $q_i\le1+V+b(1-s)$ and
+$q_j^-\le1+e_j+b(1-s)$. For a single line put $e=e_j$ and
+write $H_e(r)=\int W_j^{-1}\,dt_j$ on its unit simplex interval.
+As in Theorem~\ref{thm:gap108}, it suffices to prove
+\[
+ 1+V+b(1-s)+s(1+e+b(1-s)-K_s(r))H_e(r)<3.999 .
+\]
+It suffices to check $e=0,V$. Indeed $1/H_e$ is concave in $e$,
+being the infimum of $\int W_j g^2$ over functions on the line
+with integral one, by Cauchy with equality at $g=W_j^{-1}/H_e$.
+Divide the displayed inequality by $H_e$ after moving the
+terms independent of $e$ to the right. The left side is affine
+and the right side is a positive multiple of $1/H_e$.
+
+For reproducibility, in the reciprocal calculation substitute
+\[
+ (d-1)u=(d-v)\big(((1-r)v-1)P_d(S)+(e-M)L_d(S)\big),
+ \qquad v=1+(d-1)t.
+\]
+The bounds above give $u/v\ge-.405$, so the same sixth-degree
+majorant and degree-18 Bernstein calculation apply. On a rectangle
+in $(r,s)$ bound $H_e$ above as before and $K_s$ below at the
+smallest $r$ and largest $s$, with the same outward rounding.
+Maximize the resulting quadratic in $s$ on its interval by clipping
+its vertex. Start with the unit square. On failure bisect in $s$
+unless the upper endpoint already fails or the $s$-width is at
+most $1/1024$. In either of those cases bisect the $r$-interval
+and restart both halves at full $s$-width. The numbers of final
+rectangles at $e=0,V$ in row order are
+\[
+ (472,491),\ (765,742),\ (819,809),\ (1126,1134),\
+ (1943,1963),\ (2167,2208).
+\]
+This gives the conditional inequality. The final factors are bounded
+by $1+b+\max_d V_d$, so reverse selection proves the theorem.
+\end{proof}
+The verifier \texttt{r25\_meanline.py} reproduces
+\texttt{r25\_meanline.json} (SHA-256 prefix \texttt{f6e6b7ba}).
+With \texttt{--red}, a span-122 configuration gives
+$v_i=.013845>V_{21}=.013731$.
+
+\begin{corollary}\label{cor:gap122}
+For admissible integer shifts Theorem~\ref{thm:gap70} holds with
+distance 122 and factor $1.853216$ in place of $1.01$.
+Thus for a single ordinary simplex trial, even all singleton scores
+and the direct pair upper bounds together admit a law avoiding every
+pair at distance at most 122.
+\end{corollary}
+\begin{proof}
+Reduce the slope to $b=.835$. This leaves room for larger incoming
+charges while slightly lowering the pair multiplier to $7.412864$.
+Use the following replacements in Theorem~\ref{thm:gap120}, again
+in millionths with coefficients in ascending order.
+\begingroup\small
+\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{r|rrr|rrr|rrr}
+d&a_d&V_d&M_d^*&\multicolumn{3}{c|}{P_d}&\multicolumn{3}{c}{L_d}\\ \hline
+21&62&18216&12309&314468&-701831&531273&3954250&-1193684&601940\\
+22&190&18216&11949&353969&-781676&613858&4040906&-1256193&584086\\
+23&427&18216&11463&390300&-853713&693498&3944469&-758335&146688\\
+24&772&17526&10928&421548&-915039&767041&3910182&-455744&-157683\\
+25&1177&15258&9854&446547&-961995&828004&3810934&45353&-615014\\
+26&1660&13850&8382&468036&-997879&879942&3956105&-200846&-509360
+\end{array}
+\]
+\endgroup
+The one-sided enumeration on $[0,122]$ through prime 61 excludes
+size 28. The two-sided enumeration on $[-122,122]$ gives node counts
+$1,1,2,8,48,480,5736,15180,3726,220$.
+Here $|\delta_j|\le .014$, $P_d>0$, $SP_d\le .37$ and
+$0\le L_d\le7$, so $u/v\ge-.37-.014\cdot7> -1/2$.
+Keep the sixth-degree majorant. With threshold $3.99999$ and
+the width for switching from $s$ to $r$ reduced to $1/65536$,
+the counts of final rectangles at $e=0,V$ are
+\[
+\begin{aligned}
+ &(2422,2325),\quad(3727,3613),\quad(4204,3883),\\
+ &(9073,8711),\quad(11288,11813),\quad(10879,10488).
+\end{aligned}
+\]
+Thus the conditional bound is strictly below four in every row.
+\end{proof}
+The verifier \texttt{r25\_balance.py} reproduces
+\texttt{r25\_balance.json} (SHA-256 prefix \texttt{ee88b609}).
+Its \texttt{--red} control gives a span-124 test with
+$v_i=.019311>V_{24}=.017526$. This tests the chosen constants only.

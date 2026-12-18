@@ -1,0 +1,97 @@
+{
+  "tier": "Finite exact examples only",
+  "framework": "Deletion weights on positive partitions of 36",
+  "rows": [
+    {
+      "K": 2,
+      "b": {
+        "num": 2,
+        "den": 5
+      },
+      "delta": {
+        "num": 1,
+        "den": 10
+      },
+      "mesh": 36,
+      "counts": [
+        1,
+        18
+      ]
+    },
+    {
+      "K": 3,
+      "b": {
+        "num": 2,
+        "den": 7
+      },
+      "delta": {
+        "num": 1,
+        "den": 21
+      },
+      "mesh": 36,
+      "counts": [
+        1,
+        18,
+        108
+      ]
+    },
+    {
+      "K": 4,
+      "b": {
+        "num": 2,
+        "den": 9
+      },
+      "delta": {
+        "num": 1,
+        "den": 36
+      },
+      "mesh": 36,
+      "counts": [
+        1,
+        18,
+        108,
+        351
+      ]
+    },
+    {
+      "K": 5,
+      "b": {
+        "num": 2,
+        "den": 11
+      },
+      "delta": {
+        "num": 1,
+        "den": 55
+      },
+      "mesh": 36,
+      "counts": [
+        1,
+        18,
+        108,
+        351,
+        748
+      ]
+    },
+    {
+      "K": 6,
+      "b": {
+        "num": 2,
+        "den": 13
+      },
+      "delta": {
+        "num": 1,
+        "den": 78
+      },
+      "mesh": 36,
+      "counts": [
+        1,
+        18,
+        108,
+        351,
+        748,
+        1206
+      ]
+    }
+  ],
+  "red": "--red uses b=0.34 on (1/3,1/3,1/3), score -5 vs +1"
+}

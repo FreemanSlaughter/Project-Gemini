@@ -1,0 +1,5 @@
+{
+  "tier": "self-contained",
+  "framework": "Partition factor-size model (Type I without middle-band Type II)",
+  "note": "Standalone zero-float pure-Fraction verifier for r25_rime_parity_tail_quotient.json with 4 red controls"
+}

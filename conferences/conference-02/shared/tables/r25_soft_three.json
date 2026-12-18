@@ -1,0 +1,57 @@
+{
+  "reference": [
+    {
+      "num": 1847014941,
+      "den": 2000000000
+    },
+    {
+      "num": 4617537353,
+      "den": 5000000000
+    }
+  ],
+  "sufficient_tail": {
+    "num": 723789,
+    "den": 5000000
+  },
+  "framework": "Q3 positive part with marks 1+60x^6 and density dx dy/(6xyz)",
+  "red": "deleting the mixed mark fails the direct identity",
+  "bernstein_degrees": [
+    240,
+    384
+  ],
+  "cells": [
+    32,
+    64
+  ],
+  "geometric_degree": 40,
+  "balanced": [
+    {
+      "num": 596729491,
+      "den": 10000000000
+    },
+    {
+      "num": 149182373,
+      "den": 2500000000
+    }
+  ],
+  "unbalanced": [
+    {
+      "num": 264247363,
+      "den": 10000000000
+    },
+    {
+      "num": 132230471,
+      "den": 5000000000
+    }
+  ],
+  "total": [
+    {
+      "num": 172195371,
+      "den": 2000000000
+    },
+    {
+      "num": 861190433,
+      "den": 10000000000
+    }
+  ]
+}

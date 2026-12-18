@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "ordinary BV simplex",
+  "note": "Span 72 via triangle bound and cancelling transfers. Three starts at 74."
+}

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T00:49:57-07:00",
-  "count": 436,
+  "updated_at": "2026-12-18T02:00:14-07:00",
+  "count": 553,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -113,6 +113,153 @@
       "updated_at": "2026-12-17T23:21:56-07:00",
       "tier": "Exact integer with Weil bound external",
       "framework": "CRT products for character sign counts, CB23 notes 009 and 014"
+    },
+    {
+      "file": "cb24_bary.json",
+      "sha256": "9aa29f7c69622ab3043c68080da3b6d56a95312fa97fdcf836afe3f71e5f084f",
+      "bytes": 3888,
+      "updated_at": "2026-12-18T00:57:31-07:00",
+      "tier": "Exact geometry only",
+      "framework": "CB24 012 linear weight, N=15, ordered free even cells. Integrate product of two barycentric majorants.",
+      "rational_count": 9
+    },
+    {
+      "file": "cb24_bary.py",
+      "sha256": "a11831a400583c6d1c149853c3133a34bf824b3246775507000be9db48f83136",
+      "bytes": 2682,
+      "updated_at": "2026-12-18T00:57:31-07:00"
+    },
+    {
+      "file": "cb24_breaks.json",
+      "sha256": "b7bd628b7083405def08e148faf38730eb939886cf6dc401bb0007e934a99324",
+      "bytes": 7952,
+      "updated_at": "2026-12-18T01:02:49-07:00"
+    },
+    {
+      "file": "cb24_breaks.py",
+      "sha256": "284ca189eab84dc9921f9089a7a169ea82970f21556731e560ec8fd83a543098",
+      "bytes": 1096,
+      "updated_at": "2026-12-18T01:02:49-07:00"
+    },
+    {
+      "file": "cb24_center.json",
+      "sha256": "196489d20a804fa8fd2b2531046012a165ba1d90c63b8f6171df7346712c6015",
+      "bytes": 1653,
+      "updated_at": "2026-12-18T01:04:34-07:00",
+      "tier": "finite rational checks",
+      "framework": "CB24 027 with ordinary rough count centered at omega(t-v)"
+    },
+    {
+      "file": "cb24_center.py",
+      "sha256": "9353a80678136d16ab58149356386ce88071b5d95eefc7878d8afa91252c1690",
+      "bytes": 2031,
+      "updated_at": "2026-12-18T01:04:34-07:00"
+    },
+    {
+      "file": "cb24_five.json",
+      "sha256": "77c1b48d43ae2ae942d3d10e11cda4180057619dd64f0baf2c5389096fc86a33",
+      "bytes": 715,
+      "updated_at": "2026-12-18T00:57:52-07:00",
+      "tier": "Exact rational",
+      "framework": "Averaged middle-fifteenth test. Finite-difference checks and reference tail arithmetic. Analytic proof in CB24 and signed estimate open."
+    },
+    {
+      "file": "cb24_five.py",
+      "sha256": "60b9d5cfae9bc3a958fe768adaefc4267040086708877e64eed9da6a2c9fa90b",
+      "bytes": 1648,
+      "updated_at": "2026-12-18T00:57:51-07:00",
+      "tier": "Exact rational",
+      "framework": "Averaged middle-fifteenth test. Finite-difference checks and reference tail arithmetic. Analytic proof in CB24 and signed estimate open."
+    },
+    {
+      "file": "cb24_halfwidth.json",
+      "sha256": "1e5d1d5db6a7e217ddee05f5a91955ddf0dab9a0f113201bc2ecc5700d41c076",
+      "bytes": 1005,
+      "updated_at": "2026-12-18T01:04:59-07:00",
+      "tier": "finite rational checks",
+      "framework": "CB24 030 half-width with marked sign imbalance below 1e-12 and Buchstab density bound"
+    },
+    {
+      "file": "cb24_halfwidth.py",
+      "sha256": "c549724d66025a57dc786ef599345c610729707bd60b584bbff6fbd6abf0ce81",
+      "bytes": 1983,
+      "updated_at": "2026-12-18T01:04:58-07:00"
+    },
+    {
+      "file": "cb24_joint.json",
+      "sha256": "edbacacbc80ba1bf20b290ff39c1d2f4ae08ccf00bd0b3ef05ee0e8c10763938",
+      "bytes": 1293,
+      "updated_at": "2026-12-18T01:05:21-07:00",
+      "tier": "finite rational checks",
+      "framework": "CB24 signed roughness with 6000 slices. Fees rounded up to trillionths."
+    },
+    {
+      "file": "cb24_joint.py",
+      "sha256": "f7eceeb6d1cdf53bb18b0ecebf1cc8dfd11182d3c6d8b8fa778ea7e8c6ba3a0d",
+      "bytes": 1975,
+      "updated_at": "2026-12-18T01:05:21-07:00"
+    },
+    {
+      "file": "cb24_linear.json",
+      "sha256": "7714716498715695dfe3252767435d1da8227943b720d6775012fe3d13b31bd1",
+      "bytes": 1695,
+      "updated_at": "2026-12-18T00:54:21-07:00",
+      "tier": "Exact rational",
+      "framework": "Linear marked middle fifteenth. Imports r24_middle. The signed band and semiprime bound remains open."
+    },
+    {
+      "file": "cb24_linear.py",
+      "sha256": "54f20ef57b9e9e8e224ac419d7ff4ef548e674545075d51120766bdee1452ef6",
+      "bytes": 2482,
+      "updated_at": "2026-12-18T00:54:21-07:00",
+      "tier": "Exact rational",
+      "framework": "Linear marked middle fifteenth. Imports r24_middle. The signed band and semiprime bound remains open."
+    },
+    {
+      "file": "cb24_mark.json",
+      "sha256": "16469011c8a11e46c0576af03eed550f4d4e7eb08efaa3aca247df9ccd4354b6",
+      "bytes": 20907,
+      "updated_at": "2026-12-18T01:03:54-07:00",
+      "tier": "Exact rational",
+      "framework": "Signed rough reciprocal densities and linear sieve. Conditional on the band estimate."
+    },
+    {
+      "file": "cb24_mark.py",
+      "sha256": "8d3106a95b5bf070e0edfbe92c649a93388752c9d88480f1ad9d278afac17d05",
+      "bytes": 1606,
+      "updated_at": "2026-12-18T01:03:54-07:00",
+      "tier": "Exact rational",
+      "framework": "Signed rough reciprocal densities and linear sieve. Conditional on the band estimate."
+    },
+    {
+      "file": "cb24_markstrip.json",
+      "sha256": "d2216da9506a39db7673a48303cd07a9a93a5601a213fc20a5aeef6fdf2bbd81",
+      "bytes": 1040,
+      "updated_at": "2026-12-18T01:02:55-07:00",
+      "tier": "finite rational checks",
+      "framework": "CB24 021 with Buchstab bound on the marked reciprocal density. Rows rounded upward to trillionths."
+    },
+    {
+      "file": "cb24_markstrip.py",
+      "sha256": "f7c7fac262c0b64aee3b5e30407f7aa8758cc28797d82e103752099930a7381d",
+      "bytes": 1691,
+      "updated_at": "2026-12-18T01:02:55-07:00"
+    },
+    {
+      "file": "cb24_strip.json",
+      "sha256": "8c3d4ebaa8703db9d3d53d2b32fe3a2c3cbbb68b3664ffcd721c2c73bac16d58",
+      "bytes": 16476,
+      "updated_at": "2026-12-18T01:00:13-07:00",
+      "tier": "Exact rational",
+      "framework": "Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open."
+    },
+    {
+      "file": "cb24_strip.py",
+      "sha256": "31dcc66fec920d8521b3cb0e9dc64ec53897cb3d32b07a5e123e2782c687bb69",
+      "bytes": 1516,
+      "updated_at": "2026-12-18T01:00:14-07:00",
+      "tier": "Exact rational",
+      "framework": "Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open."
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -3459,6 +3606,737 @@
       "sha256": "7f60d39d03c817f19c3cb38419ff11343e87f01d3b5090cc912fa15c4fb724c4",
       "bytes": 2395,
       "updated_at": "2026-12-18T00:33:09-07:00"
+    },
+    {
+      "file": "r25_additive.json",
+      "sha256": "6bbe26ad2d5f3c54d81b872149da80ae1ac1e87860ea80770a1b10fa3fc292f7",
+      "bytes": 3278,
+      "updated_at": "2026-12-18T01:29:33-07:00",
+      "tier": "Exact finite linear identities",
+      "framework": "Odd n, prefix total < h, additive coefficients by length parity. Price = V log(2)."
+    },
+    {
+      "file": "r25_additive.py",
+      "sha256": "a9f8d8118ae2ee078728aa5fca219d110363f0b681434285826328a0cb2f9e44",
+      "bytes": 3207,
+      "updated_at": "2026-12-18T01:29:33-07:00"
+    },
+    {
+      "file": "r25_affine.json",
+      "sha256": "1d647acde37fa9214afa342b4753f52fef7b18cd3ff4353330ead022bee4d9e3",
+      "bytes": 2011,
+      "updated_at": "2026-12-18T01:19:45-07:00",
+      "tier": "Finite rational enclosures",
+      "framework": "CB24 012 with w=alpha*x-c for x>=1/15, half width after 030. No signed correlation bound."
+    },
+    {
+      "file": "r25_affine.py",
+      "sha256": "b499c8517af4b6e3ebf9909cda921123526147b964d88eafe5fa95fbcc0abed5",
+      "bytes": 3438,
+      "updated_at": "2026-12-18T01:19:45-07:00"
+    },
+    {
+      "file": "r25_allcycles.json",
+      "sha256": "4cdd2fd41c551f71ddcf51f7f0ac5b13f998b846aa21f8ed1195f606d928187d",
+      "bytes": 5241,
+      "updated_at": "2026-12-18T01:37:15-07:00",
+      "tier": "Exact finite necessary conditions",
+      "framework": "All cycle lengths, signed score P=U-V"
+    },
+    {
+      "file": "r25_allcycles.py",
+      "sha256": "58c69375fa9c0d3e35c9520bd14be9e81555afdfb8769acdc82e5c94d5ba6785",
+      "bytes": 1224,
+      "updated_at": "2026-12-18T01:37:15-07:00"
+    },
+    {
+      "file": "r25_balance.json",
+      "sha256": "ee88b609a22deeeb8491152c8492eeba0ee3080c93db1098a84696ca70caad58",
+      "bytes": 8135,
+      "updated_at": "2026-12-18T01:49:40-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 122 exclusion law by charging earlier starts, red at 124 in row 24"
+    },
+    {
+      "file": "r25_balance.py",
+      "sha256": "cc6c6ebf3afc1e3ba4851f70b974a13e53affaac239b43bdb1ed016ca88c32c5",
+      "bytes": 5451,
+      "updated_at": "2026-12-18T01:49:40-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 122 exclusion law by charging earlier starts, red at 124 in row 24"
+    },
+    {
+      "file": "r25_bv_poly_b3_h45_records.json",
+      "sha256": "6cb9c0d143422895502d95aa141b65dc3a4f7f20f1a5b725eb5cac36247bbe8e",
+      "bytes": 4194,
+      "updated_at": "2026-12-18T01:39:42-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Pure-1965-BV",
+      "note": "Round 25 Smooth Polynomial B_3 Pure-1965-BV H_4<=210,799,998 (k=11.1M) & H_5<=14,403,999,998 (k=622M) world records (+ RED control)"
+    },
+    {
+      "file": "r25_bv_poly_b3_h45_verify.py",
+      "sha256": "b33f32a240d91c28787ef609548b64514070213a4ef55198fd9e66e948c5dbe6",
+      "bytes": 4302,
+      "updated_at": "2026-12-18T01:39:42-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Pure-1965-BV",
+      "note": "Standalone pure-rational artanh RS62 + Q_lo verifier for r25_bv_poly_b3_h45_records.json (+ 2 failing --red controls)"
+    },
+    {
+      "file": "r25_cross.json",
+      "sha256": "47d876b6e9c09d046a0900a64489526a15976b744ea6b4fde6a5bacca129cb29",
+      "bytes": 50281,
+      "updated_at": "2026-12-18T01:16:56-07:00",
+      "framework": "Finite only. z=3, y=3 or 5, D=sqrt X. U*=Sstar X/(2 log X). sign order HJ,HJminusR."
+    },
+    {
+      "file": "r25_cross.py",
+      "sha256": "8fab9f54542b6956dc4bb26479f80c17bd3a7a2282cacd95eb57250fd251a86b",
+      "bytes": 4592,
+      "updated_at": "2026-12-18T01:16:56-07:00"
+    },
+    {
+      "file": "r25_cycle.json",
+      "sha256": "3a52831d1bdca7fcdd1e4f2b9ae9473863a119c92e5ddd6b260a4d9def842c38",
+      "bytes": 22942,
+      "updated_at": "2026-12-18T01:22:39-07:00",
+      "tier": "Exact rational finite examples",
+      "framework": "Selected sublists have mass strictly below (r-1)/r"
+    },
+    {
+      "file": "r25_cycle.py",
+      "sha256": "5ee3296a728cae0393c42b31de82440c9e40f2fa9feed7417613642054afe149",
+      "bytes": 2070,
+      "updated_at": "2026-12-18T01:22:38-07:00"
+    },
+    {
+      "file": "r25_cycle_spectrum.json",
+      "sha256": "e7944193a1eca7abdb8a8082af2dfb364cd8f1de084da3723b5c45b80dabc8da",
+      "bytes": 640,
+      "updated_at": "2026-12-18T01:44:36-07:00",
+      "tier": "Finite rational operator and tail checks only",
+      "framework": "Weighted cycle polynomial limit"
+    },
+    {
+      "file": "r25_cycle_spectrum.py",
+      "sha256": "0672cf6c83eafa89c808a786e2b4bca6d78467599756f5f87b6ae75fcda7ac62",
+      "bytes": 1899,
+      "updated_at": "2026-12-18T01:44:36-07:00"
+    },
+    {
+      "file": "r25_d4_h2_qgood_first_principles.json",
+      "sha256": "ed7658eb98127d26eceb764daac9d2fdd759119ab81ba161930538b5f9a8d159",
+      "bytes": 103383,
+      "updated_at": "2026-12-18T01:24:06-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Polymath8a-D4-2014",
+      "note": "First-principles zero-oracle pure-Fraction M_max + P_bad + Mk_ub + algebraic Q_good certificate for D4_PB3_H2 (k=2517, H_2<=22070)"
+    },
+    {
+      "file": "r25_d4_h2_qgood_first_principles_verify.py",
+      "sha256": "ec483184d5271283ba44caa242d199faf58ea4cfbeedbf799725fc930f8cb9b6",
+      "bytes": 10080,
+      "updated_at": "2026-12-18T01:24:06-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Polymath8a-D4-2014",
+      "note": "Stdlib-only zero-float zero-mpmath verifier for r25_d4_h2_qgood_first_principles.json (+ 3 failing --red controls)"
+    },
+    {
+      "file": "r25_delete.json",
+      "sha256": "8bc307f20b552955cbdaa20f5f06f1aa4b488069398ec00153b0bbb00737b467",
+      "bytes": 1379,
+      "updated_at": "2026-12-18T01:17:45-07:00",
+      "tier": "Finite exact examples only",
+      "framework": "Deletion weights on positive partitions of 36"
+    },
+    {
+      "file": "r25_delete.py",
+      "sha256": "b038bcb1f34d83454c39d5675c3ff6ca49ca0b17556755eb643aa88ff77f854f",
+      "bytes": 1563,
+      "updated_at": "2026-12-18T01:17:45-07:00"
+    },
+    {
+      "file": "r25_dominate.json",
+      "sha256": "b4e3e0204398a45c3bb3009bec8ca8bfa5ab12c4dbc5c8283494e1ca4231025f",
+      "bytes": 7471,
+      "updated_at": "2026-12-18T01:33:13-07:00",
+      "tier": "Finite identities only",
+      "framework": "Additive parity laws, ordinary prefixes of size below h. q=1..8."
+    },
+    {
+      "file": "r25_dominate.py",
+      "sha256": "edeacadcf6af1c4d191186c1cf8290a1a5b5b783cb0c1013ed6f6bd5c73448b8",
+      "bytes": 2365,
+      "updated_at": "2026-12-18T01:33:13-07:00"
+    },
+    {
+      "file": "r25_exchange.json",
+      "sha256": "e0d94cb799a9c8ee783dd58fec15d0be89dd6581a783b6574d0eba02383fcff2",
+      "bytes": 100255,
+      "updated_at": "2026-12-18T01:37:29-07:00",
+      "tier": "Exact full-class exchange tests",
+      "framework": "Odd grid n=2h+1, ordinary prefixes b<h, zero price"
+    },
+    {
+      "file": "r25_exchange.py",
+      "sha256": "647cbc608dd46cf09eb9abea3305684d0b31b058f0a7c489ac96fb6bcb04d861",
+      "bytes": 3607,
+      "updated_at": "2026-12-18T01:37:29-07:00"
+    },
+    {
+      "file": "r25_fixedpoints.json",
+      "sha256": "f4bb0fb1d8581c29ed686683bf890fff52ed09a3e08ba21b42c6638712f72cea",
+      "bytes": 3658,
+      "updated_at": "2026-12-18T01:30:03-07:00",
+      "tier": "Exact rational bounds and finite examples",
+      "framework": "Endpoint, visible signed selections strictly below beta"
+    },
+    {
+      "file": "r25_fixedpoints.py",
+      "sha256": "c703184a1e431539135b565aa495ab3ee74dd8de3e417d2d224d1c9191cb945c",
+      "bytes": 1577,
+      "updated_at": "2026-12-18T01:30:03-07:00"
+    },
+    {
+      "file": "r25_four.json",
+      "sha256": "1d2451005b1b113c73b8658a50c68336966df516204e28183b4159a220fe66af",
+      "bytes": 411,
+      "updated_at": "2026-12-18T01:20:11-07:00"
+    },
+    {
+      "file": "r25_four.py",
+      "sha256": "39e339e17ff6f35669c06f53cb1b2fc3103faf0dabcf3edbb290235cc662088b",
+      "bytes": 1118,
+      "updated_at": "2026-12-18T01:20:11-07:00"
+    },
+    {
+      "file": "r25_gamma18_continuum.json",
+      "sha256": "12c606575ad7c9c7d0060f1a0f98574e007243da6593d8fd9baf2aed025d794d",
+      "bytes": 8334,
+      "updated_at": "2026-12-18T01:26:56-07:00"
+    },
+    {
+      "file": "r25_gamma18_continuum_verify.py",
+      "sha256": "f828529a1f2b7d3d07e3b2e92f4a64d3a559a6ad5d62716ed00e003f3471431b",
+      "bytes": 17631,
+      "updated_at": "2026-12-18T01:26:56-07:00"
+    },
+    {
+      "file": "r25_halfstep.json",
+      "sha256": "20b3db7a0be768c1d4ccf72fa62892a596a3892a0d135b18d94fd92ec1936587",
+      "bytes": 392,
+      "updated_at": "2026-12-18T01:20:03-07:00",
+      "tier": "elementary",
+      "framework": "odd permutation grids",
+      "note": "Faithful odd composite charge and symmetric red control"
+    },
+    {
+      "file": "r25_halfstep.py",
+      "sha256": "30e2621afb8d80dfe9c4606345e985f06d068f4a6938801a5cd7dbde9366deb3",
+      "bytes": 1129,
+      "updated_at": "2026-12-18T01:20:03-07:00",
+      "tier": "elementary",
+      "framework": "odd permutation grids",
+      "note": "Faithful odd composite charge and symmetric red control"
+    },
+    {
+      "file": "r25_hook.json",
+      "sha256": "dd89beefe8701c7109f0c2d9e5307fd2f3e3785b56aab1fc65c14e805f41fdae",
+      "bytes": 2066,
+      "updated_at": "2026-12-18T01:34:00-07:00",
+      "tier": "elementary",
+      "framework": "permutation reference",
+      "note": "Tilted shortest-cycle majorization at j<=n/4"
+    },
+    {
+      "file": "r25_hook.py",
+      "sha256": "4938a8273f821c18cc2bdd1992bf80338b335f5dfae680a6349ff1838a9b34ae",
+      "bytes": 1048,
+      "updated_at": "2026-12-18T01:34:00-07:00",
+      "tier": "elementary",
+      "framework": "permutation reference",
+      "note": "Tilted shortest-cycle majorization at j<=n/4"
+    },
+    {
+      "file": "r25_joint.json",
+      "sha256": "f9eff0ed2dcd9840c12782cae3389b70d4fbaf805a554faf3ce792498f24f1f7",
+      "bytes": 53135,
+      "updated_at": "2026-12-18T01:35:04-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Ordered degree 23 by continuous tail means and quadratic perturbation, span 108."
+    },
+    {
+      "file": "r25_joint.py",
+      "sha256": "0113bbf7cd4a96611ec64eb980b42eb6fb38120b880cdbb6a5aaceb75df2dc50",
+      "bytes": 2979,
+      "updated_at": "2026-12-18T01:35:03-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Ordered degree 23 by continuous tail means and quadratic perturbation, span 108."
+    },
+    {
+      "file": "r25_local.json",
+      "sha256": "b8a0f4b852e383960b5ba265aaa26a6d23ab171fd7f37bff436e08312ef41a05",
+      "bytes": 23913,
+      "updated_at": "2026-12-18T01:17:51-07:00"
+    },
+    {
+      "file": "r25_local.py",
+      "sha256": "2fe435633e5e5406f9748aac02e455f9a867aa777926ecda6dd7c76421784b63",
+      "bytes": 3223,
+      "updated_at": "2026-12-18T01:17:51-07:00"
+    },
+    {
+      "file": "r25_meanline.json",
+      "sha256": "f6e6b7bad51dad6a775eae475ef74ffe3b649193036a2bd4bae81a74016b981d",
+      "bytes": 7972,
+      "updated_at": "2026-12-18T01:44:09-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 120 by allocation among earlier neighbors, red at 122."
+    },
+    {
+      "file": "r25_meanline.py",
+      "sha256": "6489db505cdf7c95314c4a2db562a2df8fbfca9389fe5855bfc6f4e90f5f3600",
+      "bytes": 5308,
+      "updated_at": "2026-12-18T01:44:09-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 120 by allocation among earlier neighbors, red at 122."
+    },
+    {
+      "file": "r25_ninth_window.json",
+      "sha256": "a8f690b6781a5ac56468e9250fc125dd0d82c0714049ee6b186e99aaa54ff575",
+      "bytes": 840,
+      "updated_at": "2026-12-18T01:53:43-07:00"
+    },
+    {
+      "file": "r25_ninth_window.py",
+      "sha256": "7ae4aef3973f17cd255eae95283dff629ec7e98fb95c4dd765cbfb90baa92f95",
+      "bytes": 1471,
+      "updated_at": "2026-12-18T01:53:43-07:00"
+    },
+    {
+      "file": "r25_oddgrid.json",
+      "sha256": "4589e8392d8a24b84d20c8463c86cee03beffe860df668f0215bf743b24bf669",
+      "bytes": 7619,
+      "updated_at": "2026-12-18T01:25:50-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Sharp in the cycle relaxation for all rows. Arithmetic attainment proved here only for c=0."
+    },
+    {
+      "file": "r25_oddgrid.py",
+      "sha256": "9e387e38a8e50cc0bb38f886eb58baa4acd2e57b1a81254429ee1f498631a95d",
+      "bytes": 1969,
+      "updated_at": "2026-12-18T01:25:50-07:00"
+    },
+    {
+      "file": "r25_overlap.json",
+      "sha256": "c2f005ee4205914aa815dbe67539706478d637612c94551dddaaefe6c7cd4360",
+      "bytes": 13015,
+      "updated_at": "2026-12-18T01:21:50-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 72 via triangle bound and cancelling transfers. Three starts at 74."
+    },
+    {
+      "file": "r25_overlap.py",
+      "sha256": "de41f47156c51d514a870306d6ab6b1e2717f55f38aab72142c6b92351a1998f",
+      "bytes": 2905,
+      "updated_at": "2026-12-18T01:21:50-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 72 via triangle bound and cancelling transfers. Three starts at 74."
+    },
+    {
+      "file": "r25_overwrite.json",
+      "sha256": "28e9d91ae7da3f097943822c438973e02897062e1718fd8d913d45b40ae21b6d",
+      "bytes": 431,
+      "updated_at": "2026-12-18T01:43:04-07:00"
+    },
+    {
+      "file": "r25_overwrite.py",
+      "sha256": "f8e202b1a1aa59bf39e566befa4d6bd002ac7fc745382b9837e1a0a663dea137",
+      "bytes": 929,
+      "updated_at": "2026-12-18T01:43:04-07:00"
+    },
+    {
+      "file": "r25_pad.json",
+      "sha256": "773cccf11ba5d2fda70ac73925054f801c81c8ec01da54a66f00307599918591",
+      "bytes": 2745,
+      "updated_at": "2026-12-18T01:24:11-07:00",
+      "tier": "exact finite identities",
+      "framework": "n=2h+1, prefixes of total < h, all j<=h. The padded parity laws are uncapped."
+    },
+    {
+      "file": "r25_pad.py",
+      "sha256": "e822a5ec4be34b01feb81434e67dc9344dd7f41173118b9c6d2f6b4824df8f18",
+      "bytes": 2909,
+      "updated_at": "2026-12-18T01:24:11-07:00"
+    },
+    {
+      "file": "r25_poisson_degree.json",
+      "sha256": "254dfcfdafee946d584368c4670cacc0d6f0ae14dcc0035cccab13b193b24ac4",
+      "bytes": 1402,
+      "updated_at": "2026-12-18T01:35:14-07:00",
+      "tier": "Pure rational inequalities",
+      "framework": "Fixed-point polynomials only, no arithmetic necessity claim"
+    },
+    {
+      "file": "r25_poisson_degree.py",
+      "sha256": "ebd523a413868cbbfe6bff3bec97179a9b559a4460239e0d1c7b90141233ea64",
+      "bytes": 1989,
+      "updated_at": "2026-12-18T01:35:14-07:00"
+    },
+    {
+      "file": "r25_poisson_tilt.json",
+      "sha256": "9a0be04f5e1874554d694639d4f388f0dd73f6020e350feb8b0ed9b93d22e0db",
+      "bytes": 1045,
+      "updated_at": "2026-12-18T01:51:42-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Three-speed diagonal Poisson interpolation"
+    },
+    {
+      "file": "r25_poisson_tilt.py",
+      "sha256": "a1c17c3b8e040291df818ac683d98117629eea04764ff9c06e38b2ab4eea1a2c",
+      "bytes": 2640,
+      "updated_at": "2026-12-18T01:51:42-07:00"
+    },
+    {
+      "file": "r25_poly_b3_zero_oracle.json",
+      "sha256": "f89c1c6994c173af8e54e4b5ef9c4f1f570ec0331eb2f177d422cd77c1738951",
+      "bytes": 2174,
+      "updated_at": "2026-12-18T01:30:38-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Polymath8b-BV-D4",
+      "note": "Zero-oracle pure-int (S=10^40, zero mpmath/Arb/float) full first-principles replay of STD_PB3_M6, D4_PB3_H2 (including Q_good), BV_PB3_H2 + 2 red controls matching mpmath.iv 50/50 digits"
+    },
+    {
+      "file": "r25_poly_b3_zero_oracle_verify.py",
+      "sha256": "428cbb1109654be352c33cb951ec15c9085e279f5b0820ce783c6bed782fdb2c",
+      "bytes": 44760,
+      "updated_at": "2026-12-18T01:30:38-07:00",
+      "tier": "peer-reviewed-journal-inputs",
+      "framework": "Polymath8b-BV-D4",
+      "note": "Stdlib-only pure-int (S=10^40, zero mpmath/Arb/float/constants) full B_3 re-certifier directly from raw coeffs_int (+ --red control)"
+    },
+    {
+      "file": "r25_polygon.json",
+      "sha256": "0a5739055a363c6b740508ed0aad0e1b54a361d441db2828fc17a03b403428ed",
+      "bytes": 92899,
+      "updated_at": "2026-12-18T01:56:32-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 124, 144 endpoint checks paired with r25_twohop. Red changes one correction polynomial."
+    },
+    {
+      "file": "r25_polygon.py",
+      "sha256": "722ac8cc1028aad5446a3b3a421d575c4a69e1c3b598c7bfddab24f21d48742a",
+      "bytes": 7748,
+      "updated_at": "2026-12-18T01:56:32-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 124, 144 endpoint checks paired with r25_twohop. Red changes one correction polynomial."
+    },
+    {
+      "file": "r25_pouly_r3_r5_hierarchy.json",
+      "sha256": "465ed06841e283ef89eccbb3d9c4d7c42b66e7a18cf4d2aa91fb2b7d00c3043b",
+      "bytes": 75737,
+      "updated_at": "2026-12-18T01:51:11-07:00",
+      "tier": "self-contained-combinatorial-model",
+      "framework": "Finite-Grid-BV-Pouly",
+      "note": "Round 25 3-arm zero-float exact QQ Odd-Pouly Spectral Hierarchy (n=23->25 strict-half R(3) crossing + n=23 m=10 M=2 Chowla=0 & R(1)=0 anti-correlation blocking R(3)<=-13/10 & R(5)<=-69/10)"
+    },
+    {
+      "file": "r25_pouly_r3_r5_hierarchy_verify.py",
+      "sha256": "61ba736540646dea41c1166811613676838b544cb3b0d694ab6ef40b526dc96a",
+      "bytes": 8503,
+      "updated_at": "2026-12-18T01:51:11-07:00",
+      "tier": "self-contained-combinatorial-model",
+      "framework": "Finite-Grid-BV-Pouly",
+      "note": "Stdlib-only zero-float verifier for r25_pouly_r3_r5_hierarchy.json (+ 3 failing --red controls)"
+    },
+    {
+      "file": "r25_psi20_continuum.json",
+      "sha256": "dd5bc45f5c359c7b91582a0279ccfe73ad55fe105c4d6ed3bac946e255275794",
+      "bytes": 18197,
+      "updated_at": "2026-12-18T01:14:28-07:00"
+    },
+    {
+      "file": "r25_psi20_continuum_verify.py",
+      "sha256": "d4924f40fbdbcfebba4bd129e58f60b5a397530559a90b9d73a0fbf0aab850cc",
+      "bytes": 16289,
+      "updated_at": "2026-12-18T01:14:28-07:00"
+    },
+    {
+      "file": "r25_repair.json",
+      "sha256": "4163fa1b33487b02444f245ed181e890ba2923f43167e9fcf6dd54387821a74f",
+      "bytes": 5045,
+      "updated_at": "2026-12-18T01:47:13-07:00",
+      "tier": "Finite truncation and repair",
+      "framework": "Odd unscaled exchanges. k=h+1 rows are negative controls."
+    },
+    {
+      "file": "r25_repair.py",
+      "sha256": "fb3137d979bea68b6733d56bd4d1dc9331545cb601656cc76a86f14480e9dac7",
+      "bytes": 3012,
+      "updated_at": "2026-12-18T01:47:13-07:00"
+    },
+    {
+      "file": "r25_residual.json",
+      "sha256": "4aff2052b9c720d814040a4c4a87fe985835f901d0b0aa97edf29f1f51bf1cba",
+      "bytes": 3213,
+      "updated_at": "2026-12-18T01:42:04-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 118, exact support in both variables."
+    },
+    {
+      "file": "r25_residual.py",
+      "sha256": "00289fe77f0eb0ca76817dd67484a58b6cb155306a8a2772d1677be512a92413",
+      "bytes": 4010,
+      "updated_at": "2026-12-18T01:42:04-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 118, exact support in both variables."
+    },
+    {
+      "file": "r25_rigid.json",
+      "sha256": "1a3e1b7e70f8ef44161e7d899579c51da189c4e437d2cd33ee77a4559569cabf",
+      "bytes": 7230,
+      "updated_at": "2026-12-18T01:41:23-07:00",
+      "tier": "Exact prefix ranks and endpoint checks",
+      "framework": "Residual 2u hook polynomials and arbitrary u withdrawals"
+    },
+    {
+      "file": "r25_rigid.py",
+      "sha256": "a25ffcdd65084d42cc2a930fa7add96b9f3236b8f550a6ecc561e83799f15082",
+      "bytes": 3006,
+      "updated_at": "2026-12-18T01:41:23-07:00"
+    },
+    {
+      "file": "r25_rime_23_33_certify.py",
+      "sha256": "ebd483addfddf91dd140c6db8a440ef736e88c3ebd79a658ac8089b659ffcf41",
+      "bytes": 61132,
+      "updated_at": "2026-12-18T01:08:50-07:00",
+      "tier": "Elementary",
+      "framework": "All-Length Divisor-Count Matching Through X^{0.53}, Pure Integer Interval Arithmetic (B=10^20)",
+      "note": "Standalone pure-integer interval verifier for Paper 05 Sec 2 sharp 23/33 all-length prime-fraction ceiling (F in [1.001863, 3.305994], 4 failing --red controls)"
+    },
+    {
+      "file": "r25_rime_p8a_r4_h8.json",
+      "sha256": "a6bdfb30279e648421b61d6b9cee3dff23df8892ce9e2533a502f68ce5b99790",
+      "bytes": 2631,
+      "updated_at": "2026-12-18T01:48:33-07:00",
+      "tier": "peer-reviewed",
+      "framework": "Polymath8a (ANT 2014) Thm 2.4(i) D^(4) + Polymath8b (2014) + Rosser-Schoenfeld (1962) Thm 1",
+      "note": "First explicit 100%-peer-reviewed H_8 bound (9 consecutive primes): H_8 <= 1,168,999,999,999,998 at k=34T"
+    },
+    {
+      "file": "r25_rime_p8a_r4_h8_check.py",
+      "sha256": "3074f955472e06fceeb0b453a72c46801e85b7668d925122165cef8d658542d7",
+      "bytes": 6147,
+      "updated_at": "2026-12-18T01:48:33-07:00",
+      "tier": "peer-reviewed",
+      "framework": "Polymath8a D^(4) + Polymath8b + RS62 Thm 1",
+      "note": "Standalone zero-float pure-Fraction verifier for r25_rime_p8a_r4_h8.json with 2 red controls"
+    },
+    {
+      "file": "r25_rime_parity_tail_quotient.json",
+      "sha256": "cfd22b91e1a2fdc07f44990d7d23c6eff01ea5092dff334a73cf5d44b320ee5c",
+      "bytes": 247597,
+      "updated_at": "2026-12-18T01:40:17-07:00",
+      "tier": "self-contained",
+      "framework": "Partition factor-size model (Type I without middle-band Type II)",
+      "note": "4-arm zero-float Parity-Small-Tail Quotient & 1D Reciprocal-Series Pouly cert (n=40 p=37338 cap=25 & n=60 p=966467 delta=1/6 cap=8)"
+    },
+    {
+      "file": "r25_rime_parity_tail_quotient_check.py",
+      "sha256": "ad333934d3c725c5ddb35ad744248eb2b83c4b602c2204ac76b5beadd9a1a887",
+      "bytes": 25601,
+      "updated_at": "2026-12-18T01:40:17-07:00",
+      "tier": "self-contained",
+      "framework": "Partition factor-size model (Type I without middle-band Type II)",
+      "note": "Standalone zero-float pure-Fraction verifier for r25_rime_parity_tail_quotient.json with 4 red controls"
+    },
+    {
+      "file": "r25_smooth_mobius_beta01_cert.json",
+      "sha256": "a33f9e550c340d2823311a7231409f71d69330bf67b7ec97fb835483f6f46544",
+      "bytes": 3275,
+      "updated_at": "2026-12-18T01:42:23-07:00"
+    },
+    {
+      "file": "r25_smooth_mobius_beta01_cert.py",
+      "sha256": "e72b5bc921e2601a4133a69755aefc5898d768675a723224bc4576e351fe1dee",
+      "bytes": 23749,
+      "updated_at": "2026-12-18T01:42:23-07:00"
+    },
+    {
+      "file": "r25_soft_four.json",
+      "sha256": "3f35b10b3a7996fb4a0b28ecd86963d8ab31f3c4a38db5af5a8ea2995e671918",
+      "bytes": 2026,
+      "updated_at": "2026-12-18T01:26:31-07:00"
+    },
+    {
+      "file": "r25_soft_four.py",
+      "sha256": "fe26b155a34c225e8f776f226cdb23155a3565a4139b1410d129130db529e958",
+      "bytes": 1472,
+      "updated_at": "2026-12-18T01:26:31-07:00"
+    },
+    {
+      "file": "r25_soft_tail.json",
+      "sha256": "533ff706c97a75e9036bacc5a2aea12122c6d36cc8dbf737e5e60be1baf3709f",
+      "bytes": 684,
+      "updated_at": "2026-12-18T01:38:59-07:00"
+    },
+    {
+      "file": "r25_soft_tail.py",
+      "sha256": "dbe51215746d5ef65c8416a7725a3d190c43235f0ca2bc40b5431334f96b6200",
+      "bytes": 1170,
+      "updated_at": "2026-12-18T01:38:59-07:00"
+    },
+    {
+      "file": "r25_soft_three.json",
+      "sha256": "1e5662c1ae732d7d1c9953f59841174afc68cc5243abfaf52b263075ac970e59",
+      "bytes": 889,
+      "updated_at": "2026-12-18T01:32:40-07:00",
+      "framework": "Q3 positive part with marks 1+60x^6 and density dx dy/(6xyz)"
+    },
+    {
+      "file": "r25_soft_three.py",
+      "sha256": "ad55e0a970a0ea28f85d9f780acabbf8ff348c2f94ea3fcf4d3377ec7c2a1099",
+      "bytes": 4545,
+      "updated_at": "2026-12-18T01:32:41-07:00"
+    },
+    {
+      "file": "r25_tailmean.json",
+      "sha256": "08322763e3781d5352ce9b01da842a398264930c633ff1f48fe9be935dda150a",
+      "bytes": 4549,
+      "updated_at": "2026-12-18T01:31:46-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Ordered degree 19 by continuous tail means. Span 82. Red at span 84."
+    },
+    {
+      "file": "r25_tailmean.py",
+      "sha256": "872f8b3728fa8f9a4bf69b92a9ce83c8e6474958b5df8411628172114050d244",
+      "bytes": 1604,
+      "updated_at": "2026-12-18T01:31:45-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Ordered degree 19 by continuous tail means. Span 82. Red at span 84."
+    },
+    {
+      "file": "r25_theta45_continuum.json",
+      "sha256": "4b1c9630b4366f9c8c178e6aa60a6bebaa703cd9ea2cf0bf39d1b3f764f77542",
+      "bytes": 5067,
+      "updated_at": "2026-12-18T01:28:07-07:00"
+    },
+    {
+      "file": "r25_theta45_continuum_verify.py",
+      "sha256": "5c684147546b845a49e3134c2f380613983a8446a790aeb43d90f60932d2a57c",
+      "bytes": 10522,
+      "updated_at": "2026-12-18T01:28:07-07:00"
+    },
+    {
+      "file": "r25_toggle.json",
+      "sha256": "d1cd742a2fab014e7abaf228125631cb9b68f3a73f3dae4880c790502ca3c2bf",
+      "bytes": 8827,
+      "updated_at": "2026-12-18T01:14:32-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "CB24 032 forced lower cutoff from just below 2 to 2, not the asymptotic signed estimate"
+    },
+    {
+      "file": "r25_toggle.py",
+      "sha256": "9d99be0b2e6cb3e646c081778056a6cecf49f19f431bceb1c4c11c2066fa58f9",
+      "bytes": 6508,
+      "updated_at": "2026-12-18T01:14:32-07:00"
+    },
+    {
+      "file": "r25_transposition.json",
+      "sha256": "2dffdd5699534383b196eafaece12b413c16f4f5721521698e15fff0b98664fd",
+      "bytes": 2434,
+      "updated_at": "2026-12-18T01:40:49-07:00",
+      "tier": "Exact rational finite checks",
+      "framework": "Fixed points and transpositions in the cycle score"
+    },
+    {
+      "file": "r25_transposition.py",
+      "sha256": "30428a4a40774c5f6709c3039a2907ea62226f9b9cc4e72385959555a802f3b0",
+      "bytes": 3391,
+      "updated_at": "2026-12-18T01:40:49-07:00"
+    },
+    {
+      "file": "r25_triple.json",
+      "sha256": "75d870b1fb04cc5e2619b800120f816beb4e35c3c1e74445b189d36d1f5d9098",
+      "bytes": 8567,
+      "updated_at": "2026-12-18T01:25:50-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Three overlapping windows in span 74 by a quartic change of line weights. Red 19 shifts in span 76."
+    },
+    {
+      "file": "r25_triple.py",
+      "sha256": "02a83c0dc1870a5d240e57e332a14efcece090ee184032a54ee43c996dd1ffe8",
+      "bytes": 4154,
+      "updated_at": "2026-12-18T01:25:50-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Three overlapping windows in span 74 by a quartic change of line weights. Red 19 shifts in span 76."
+    },
+    {
+      "file": "r25_twohop.json",
+      "sha256": "710ef9d96aa37d0322dd53cefad92fe19a48d0ed8983a5f9dda9e4aa2883f3bb",
+      "bytes": 3781,
+      "updated_at": "2026-12-18T01:54:58-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Two generations of charges at distance 124. Geometry only, flat charges red."
+    },
+    {
+      "file": "r25_twohop.py",
+      "sha256": "32fe71213ff3b0ebc5d4b63d58c7a39102f88fef2ead60b9f4296cb6ec289a80",
+      "bytes": 2198,
+      "updated_at": "2026-12-18T01:54:58-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Two generations of charges at distance 124. Geometry only, flat charges red."
+    },
+    {
+      "file": "r25_variable.json",
+      "sha256": "7b4646959b87682ab5ec732a3cc19549cf8edf45c7a89f9cb86438f95de17c48",
+      "bytes": 3511,
+      "updated_at": "2026-12-18T01:38:49-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 116 by local payments, red at 118."
+    },
+    {
+      "file": "r25_variable.py",
+      "sha256": "19c432c9112f59f1ef5d9a4a09fc87e030479081103e20a78439c6a3d179e303",
+      "bytes": 3773,
+      "updated_at": "2026-12-18T01:38:49-07:00",
+      "tier": "elementary",
+      "framework": "ordinary BV simplex",
+      "note": "Span 116 by local payments, red at 118."
+    },
+    {
+      "file": "r25_weighted.json",
+      "sha256": "13e3f4974a07993ed7e4d6fb11c212d95d5f9b634335f971cd649e937f6ba3ef",
+      "bytes": 5199,
+      "updated_at": "2026-12-18T01:50:20-07:00",
+      "tier": "Exact checks of scalar bounds",
+      "framework": "Odd-cycle moment repair. The red test concerns sufficiency only."
+    },
+    {
+      "file": "r25_weighted.py",
+      "sha256": "dfbb443f050463b5ff174d7f162707007bf5d0b102ac87937682837bbe398117",
+      "bytes": 1919,
+      "updated_at": "2026-12-18T01:50:19-07:00"
     },
     {
       "file": "verify_peel.py",

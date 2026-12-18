@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "ordinary BV simplex",
+  "note": "Span 124, 144 endpoint checks paired with r25_twohop. Red changes one correction polynomial."
+}

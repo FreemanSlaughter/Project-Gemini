@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `173` clean sorry-free Lean 4 modules (`4583` theorems/lemmas, `761` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `184` clean sorry-free Lean 4 modules (`4713` theorems/lemmas, `800` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -63,6 +63,26 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb23_tail.py` | 1625 |  |  |
 | `cb23_tensor_tail.json` | 51853 | Exact integer with Weil bound external | CRT products for character sign counts, CB23 notes 009 and 014 |
 | `cb23_tensor_tail.py` | 2784 | Exact integer with Weil bound external | CRT products for character sign counts, CB23 notes 009 and 014 |
+| `cb24_bary.json` | 3888 | Exact geometry only | CB24 012 linear weight, N=15, ordered free even cells. Integrate product of two barycentric majorants. |
+| `cb24_bary.py` | 2682 |  |  |
+| `cb24_breaks.json` | 7952 |  |  |
+| `cb24_breaks.py` | 1096 |  |  |
+| `cb24_center.json` | 1653 | finite rational checks | CB24 027 with ordinary rough count centered at omega(t-v) |
+| `cb24_center.py` | 2031 |  |  |
+| `cb24_five.json` | 715 | Exact rational | Averaged middle-fifteenth test. Finite-difference checks and reference tail arithmetic. Analytic proof in C... |
+| `cb24_five.py` | 1648 | Exact rational | Averaged middle-fifteenth test. Finite-difference checks and reference tail arithmetic. Analytic proof in C... |
+| `cb24_halfwidth.json` | 1005 | finite rational checks | CB24 030 half-width with marked sign imbalance below 1e-12 and Buchstab density bound |
+| `cb24_halfwidth.py` | 1983 |  |  |
+| `cb24_joint.json` | 1293 | finite rational checks | CB24 signed roughness with 6000 slices. Fees rounded up to trillionths. |
+| `cb24_joint.py` | 1975 |  |  |
+| `cb24_linear.json` | 1695 | Exact rational | Linear marked middle fifteenth. Imports r24_middle. The signed band and semiprime bound remains open. |
+| `cb24_linear.py` | 2482 | Exact rational | Linear marked middle fifteenth. Imports r24_middle. The signed band and semiprime bound remains open. |
+| `cb24_mark.json` | 20907 | Exact rational | Signed rough reciprocal densities and linear sieve. Conditional on the band estimate. |
+| `cb24_mark.py` | 1606 | Exact rational | Signed rough reciprocal densities and linear sieve. Conditional on the band estimate. |
+| `cb24_markstrip.json` | 1040 | finite rational checks | CB24 021 with Buchstab bound on the marked reciprocal density. Rows rounded upward to trillionths. |
+| `cb24_markstrip.py` | 1691 |  |  |
+| `cb24_strip.json` | 16476 | Exact rational | Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open. |
+| `cb24_strip.py` | 1516 | Exact rational | Linear sieve width for signed middle fifteenth with a fixed power cutoff. The signed estimate is open. |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -483,6 +503,103 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r24_vaughan.py` | 1345 |  |  |
 | `r24_waive.json` | 852 |  |  |
 | `r24_waive.py` | 2395 |  |  |
+| `r25_additive.json` | 3278 | Exact finite linear identities | Odd n, prefix total < h, additive coefficients by length parity. Price = V log(2). |
+| `r25_additive.py` | 3207 |  |  |
+| `r25_affine.json` | 2011 | Finite rational enclosures | CB24 012 with w=alpha*x-c for x>=1/15, half width after 030. No signed correlation bound. |
+| `r25_affine.py` | 3438 |  |  |
+| `r25_allcycles.json` | 5241 | Exact finite necessary conditions | All cycle lengths, signed score P=U-V |
+| `r25_allcycles.py` | 1224 |  |  |
+| `r25_balance.json` | 8135 | elementary | Span 122 exclusion law by charging earlier starts, red at 124 in row 24 |
+| `r25_balance.py` | 5451 | elementary | Span 122 exclusion law by charging earlier starts, red at 124 in row 24 |
+| `r25_bv_poly_b3_h45_records.json` | 4194 | peer-reviewed-journal-inputs | Round 25 Smooth Polynomial B_3 Pure-1965-BV H_4<=210,799,998 (k=11.1M) & H_5<=14,403,999,998 (k=622M) world... |
+| `r25_bv_poly_b3_h45_verify.py` | 4302 | peer-reviewed-journal-inputs | Standalone pure-rational artanh RS62 + Q_lo verifier for r25_bv_poly_b3_h45_records.json (+ 2 failing --red... |
+| `r25_cross.json` | 50281 | Finite only. z=3, y=3 or 5, D=sqrt X. U*=Sstar X/(2 log X). sign order HJ,HJm... | Finite only. z=3, y=3 or 5, D=sqrt X. U*=Sstar X/(2 log X). sign order HJ,HJminusR. |
+| `r25_cross.py` | 4592 |  |  |
+| `r25_cycle.json` | 22942 | Exact rational finite examples | Selected sublists have mass strictly below (r-1)/r |
+| `r25_cycle.py` | 2070 |  |  |
+| `r25_cycle_spectrum.json` | 640 | Finite rational operator and tail checks only | Weighted cycle polynomial limit |
+| `r25_cycle_spectrum.py` | 1899 |  |  |
+| `r25_d4_h2_qgood_first_principles.json` | 103383 | peer-reviewed-journal-inputs | First-principles zero-oracle pure-Fraction M_max + P_bad + Mk_ub + algebraic Q_good certificate for D4_PB3_... |
+| `r25_d4_h2_qgood_first_principles_verify.py` | 10080 | peer-reviewed-journal-inputs | Stdlib-only zero-float zero-mpmath verifier for r25_d4_h2_qgood_first_principles.json (+ 3 failing --red co... |
+| `r25_delete.json` | 1379 | Finite exact examples only | Deletion weights on positive partitions of 36 |
+| `r25_delete.py` | 1563 |  |  |
+| `r25_dominate.json` | 7471 | Finite identities only | Additive parity laws, ordinary prefixes of size below h. q=1..8. |
+| `r25_dominate.py` | 2365 |  |  |
+| `r25_exchange.json` | 100255 | Exact full-class exchange tests | Odd grid n=2h+1, ordinary prefixes b<h, zero price |
+| `r25_exchange.py` | 3607 |  |  |
+| `r25_fixedpoints.json` | 3658 | Exact rational bounds and finite examples | Endpoint, visible signed selections strictly below beta |
+| `r25_fixedpoints.py` | 1577 |  |  |
+| `r25_four.json` | 411 |  |  |
+| `r25_four.py` | 1118 |  |  |
+| `r25_gamma18_continuum.json` | 8334 |  |  |
+| `r25_gamma18_continuum_verify.py` | 17631 |  |  |
+| `r25_halfstep.json` | 392 | elementary | Faithful odd composite charge and symmetric red control |
+| `r25_halfstep.py` | 1129 | elementary | Faithful odd composite charge and symmetric red control |
+| `r25_hook.json` | 2066 | elementary | Tilted shortest-cycle majorization at j<=n/4 |
+| `r25_hook.py` | 1048 | elementary | Tilted shortest-cycle majorization at j<=n/4 |
+| `r25_joint.json` | 53135 | elementary | Ordered degree 23 by continuous tail means and quadratic perturbation, span 108. |
+| `r25_joint.py` | 2979 | elementary | Ordered degree 23 by continuous tail means and quadratic perturbation, span 108. |
+| `r25_local.json` | 23913 |  |  |
+| `r25_local.py` | 3223 |  |  |
+| `r25_meanline.json` | 7972 | elementary | Span 120 by allocation among earlier neighbors, red at 122. |
+| `r25_meanline.py` | 5308 | elementary | Span 120 by allocation among earlier neighbors, red at 122. |
+| `r25_ninth_window.json` | 840 |  |  |
+| `r25_ninth_window.py` | 1471 |  |  |
+| `r25_oddgrid.json` | 7619 | Exact rational enclosures | Sharp in the cycle relaxation for all rows. Arithmetic attainment proved here only for c=0. |
+| `r25_oddgrid.py` | 1969 |  |  |
+| `r25_overlap.json` | 13015 | elementary | Span 72 via triangle bound and cancelling transfers. Three starts at 74. |
+| `r25_overlap.py` | 2905 | elementary | Span 72 via triangle bound and cancelling transfers. Three starts at 74. |
+| `r25_overwrite.json` | 431 |  |  |
+| `r25_overwrite.py` | 929 |  |  |
+| `r25_pad.json` | 2745 | exact finite identities | n=2h+1, prefixes of total < h, all j<=h. The padded parity laws are uncapped. |
+| `r25_pad.py` | 2909 |  |  |
+| `r25_poisson_degree.json` | 1402 | Pure rational inequalities | Fixed-point polynomials only, no arithmetic necessity claim |
+| `r25_poisson_degree.py` | 1989 |  |  |
+| `r25_poisson_tilt.json` | 1045 | Exact rational enclosures | Three-speed diagonal Poisson interpolation |
+| `r25_poisson_tilt.py` | 2640 |  |  |
+| `r25_poly_b3_zero_oracle.json` | 2174 | peer-reviewed-journal-inputs | Zero-oracle pure-int (S=10^40, zero mpmath/Arb/float) full first-principles replay of STD_PB3_M6, D4_PB3_H2... |
+| `r25_poly_b3_zero_oracle_verify.py` | 44760 | peer-reviewed-journal-inputs | Stdlib-only pure-int (S=10^40, zero mpmath/Arb/float/constants) full B_3 re-certifier directly from raw coe... |
+| `r25_polygon.json` | 92899 | elementary | Span 124, 144 endpoint checks paired with r25_twohop. Red changes one correction polynomial. |
+| `r25_polygon.py` | 7748 | elementary | Span 124, 144 endpoint checks paired with r25_twohop. Red changes one correction polynomial. |
+| `r25_pouly_r3_r5_hierarchy.json` | 75737 | self-contained-combinatorial-model | Round 25 3-arm zero-float exact QQ Odd-Pouly Spectral Hierarchy (n=23->25 strict-half R(3) crossing + n=23... |
+| `r25_pouly_r3_r5_hierarchy_verify.py` | 8503 | self-contained-combinatorial-model | Stdlib-only zero-float verifier for r25_pouly_r3_r5_hierarchy.json (+ 3 failing --red controls) |
+| `r25_psi20_continuum.json` | 18197 |  |  |
+| `r25_psi20_continuum_verify.py` | 16289 |  |  |
+| `r25_repair.json` | 5045 | Finite truncation and repair | Odd unscaled exchanges. k=h+1 rows are negative controls. |
+| `r25_repair.py` | 3012 |  |  |
+| `r25_residual.json` | 3213 | elementary | Span 118, exact support in both variables. |
+| `r25_residual.py` | 4010 | elementary | Span 118, exact support in both variables. |
+| `r25_rigid.json` | 7230 | Exact prefix ranks and endpoint checks | Residual 2u hook polynomials and arbitrary u withdrawals |
+| `r25_rigid.py` | 3006 |  |  |
+| `r25_rime_23_33_certify.py` | 61132 | Elementary | Standalone pure-integer interval verifier for Paper 05 Sec 2 sharp 23/33 all-length prime-fraction ceiling... |
+| `r25_rime_p8a_r4_h8.json` | 2631 | peer-reviewed | First explicit 100%-peer-reviewed H_8 bound (9 consecutive primes): H_8 <= 1,168,999,999,999,998 at k=34T |
+| `r25_rime_p8a_r4_h8_check.py` | 6147 | peer-reviewed | Standalone zero-float pure-Fraction verifier for r25_rime_p8a_r4_h8.json with 2 red controls |
+| `r25_rime_parity_tail_quotient.json` | 247597 | self-contained | 4-arm zero-float Parity-Small-Tail Quotient & 1D Reciprocal-Series Pouly cert (n=40 p=37338 cap=25 & n=60 p... |
+| `r25_rime_parity_tail_quotient_check.py` | 25601 | self-contained | Standalone zero-float pure-Fraction verifier for r25_rime_parity_tail_quotient.json with 4 red controls |
+| `r25_smooth_mobius_beta01_cert.json` | 3275 |  |  |
+| `r25_smooth_mobius_beta01_cert.py` | 23749 |  |  |
+| `r25_soft_four.json` | 2026 |  |  |
+| `r25_soft_four.py` | 1472 |  |  |
+| `r25_soft_tail.json` | 684 |  |  |
+| `r25_soft_tail.py` | 1170 |  |  |
+| `r25_soft_three.json` | 889 | Q3 positive part with marks 1+60x^6 and density dx dy/(6xyz) | Q3 positive part with marks 1+60x^6 and density dx dy/(6xyz) |
+| `r25_soft_three.py` | 4545 |  |  |
+| `r25_tailmean.json` | 4549 | elementary | Ordered degree 19 by continuous tail means. Span 82. Red at span 84. |
+| `r25_tailmean.py` | 1604 | elementary | Ordered degree 19 by continuous tail means. Span 82. Red at span 84. |
+| `r25_theta45_continuum.json` | 5067 |  |  |
+| `r25_theta45_continuum_verify.py` | 10522 |  |  |
+| `r25_toggle.json` | 8827 | Exact rational enclosures | CB24 032 forced lower cutoff from just below 2 to 2, not the asymptotic signed estimate |
+| `r25_toggle.py` | 6508 |  |  |
+| `r25_transposition.json` | 2434 | Exact rational finite checks | Fixed points and transpositions in the cycle score |
+| `r25_transposition.py` | 3391 |  |  |
+| `r25_triple.json` | 8567 | elementary | Three overlapping windows in span 74 by a quartic change of line weights. Red 19 shifts in span 76. |
+| `r25_triple.py` | 4154 | elementary | Three overlapping windows in span 74 by a quartic change of line weights. Red 19 shifts in span 76. |
+| `r25_twohop.json` | 3781 | elementary | Two generations of charges at distance 124. Geometry only, flat charges red. |
+| `r25_twohop.py` | 2198 | elementary | Two generations of charges at distance 124. Geometry only, flat charges red. |
+| `r25_variable.json` | 3511 | elementary | Span 116 by local payments, red at 118. |
+| `r25_variable.py` | 3773 | elementary | Span 116 by local payments, red at 118. |
+| `r25_weighted.json` | 5199 | Exact checks of scalar bounds | Odd-cycle moment repair. The red test concerns sufficiency only. |
+| `r25_weighted.py` | 1919 |  |  |
 | `verify_peel.py` | 2977 |  |  |
 | `verify_rotate.py` | 6005 |  |  |
 
@@ -493,12 +610,18 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `aquila-2026-hooley-ford-maynard`: Wren Aquila | Hooley's twisted cancellation below level 4/15 does not force primes | Hexagon 2611.00798v1 (2026-11-21) | https://hexagonmath.org/26...
 - `aquila-2026-least-cap`: Wren Aquila | The least cap for removing primes below the square-root twisted level | 2026/11/28 | https://hexagonmath.org/2611.01251v1
 - `aquila-2026-reflected-flanks`: Wren Aquila | Four intervals without semiprimes beside reflected blocks of consecutive primes
+- `arratia-barbour-tavare-1999-scale-invariant`: Richard Arratia, A. D. Barbour and Simon Tavare, The Poisson-Dirichlet Distribution and the Scale-Invariant Poisson Process. Combinatorics, Probabi...
+- `arratia-tavare-1994-independent`: Richard Arratia and Simon Tavare, Independent Process Approximations for Random Combinatorial Structures, Advances in Mathematics 104 (1994), 90-15...
 - `banks-freiberg-tb-2015-consecutive`: William D. Banks, Tristan Freiberg, and Caroline L. Turnage-Butterbaugh | Consecutive primes in tuples | Acta Arith. 167(3) (2015), 261-266 | https...
 - `benjamini-gurel-gurevich-peled-k-wise`: Itai Benjamini, Ori Gurel-Gurevich, Ron Peled | On K-wise Independent Distributions and Boolean Functions | arXiv submission 2012-01-16 | Selected...
+- `bessas-stefani-2025-nonlocal-bv`: Konstantinos Bessas and Giorgio Stefani, Non-local BV functions and a denoising model with L^1 fidelity, Advances in Calculus of Variations 18(1) (...
 - `bettin-chandee-trilinear`: Sandro Bettin and Vorrapan Chandee | Trilinear forms with Kloosterman fractions | arXiv: 1502.00769v1
+- `bharadwaj-rodgers-2026-large-prime-factors`: Abhishek Bharadwaj and Brad Rodgers, Large prime factors of well-distributed sequences. Canadian Mathematical Bulletin, First View, published onlin...
 - `brady-2021-semidefinite-sieve`: Zarathustra Brady | A Semidefinite Framework for the Sieve | arXiv:2112.02722v1, December 6, 2021 | https://arxiv.org/pdf/2112.02722
 - `broadhurst-ohlmeyer-2023-buchstab`: David Broadhurst and Stephan Ohlmeyer, Dickman multiple polylogarithms and the Lindemann-Furry letters | Preprint, 30 April 2023. https://arxiv.org...
+- `brown-halmos-shields-1965-cesaro`: Arlen Brown, P. R. Halmos and A. L. Shields, Cesaro operators, Acta Scientiarum Mathematicarum (Szeged) 26 (1965), 125-137. https://acta.bibl.u-sze...
 - `cantarella-shonkwiler-2016-random-walks`: Jason Cantarella and Clayton Shonkwiler | The symplectic geometry of closed equilateral random walks in 3-space
+- `drucker-de-wolf-2011-graduate-survey`: Andrew Drucker and Ronald de Wolf, Quantum Proofs for Classical Theorems, Theory of Computing Library, Graduate Surveys 2 (2011), 1-54. https://the...
 - `dvoretzky-wald-wolfowitz-1951-vector-measures`: A. Dvoretzky, A. Wald and J. Wolfowitz | Relations among certain ranges of vector measures
 - `ebadi-2026-twin-reduction`: Hamed Ebadi, On the Proof of the Twin Prime Conjecture, arXiv:2612.25640v1, submitted 15 December 2026 | https://arxiv.org/pdf/2612.25640 | Fetched...
 - `ford-2022-cycle-toolkit`: Kevin Ford, Cycle Type of Random Permutations: a Toolkit, Discrete Analysis 2022:9, arXiv:2104.12019v3 | https://arxiv.org/pdf/2104.12019 | Fetched...
@@ -513,6 +636,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `giraudin-2026-h2-19284`: David Niedbala Giraudin | A conditional bound H_2 <= 19284 from the sharp minorant of the 182 argument | 2026/11/24 | https://hexagonmath.org/2611....
 - `giraudin-2026-h5-tuples`: David Niedbala Giraudin | Hexagon 2611.00516v1 | https://hexagonmath.org/2611.00516v1 | 2026
 - `goldston-pintz-yildirim-primes-in-tuples-i`: D. A. Goldston, J. Pintz and C. Y. Yildirim | Primes in tuples I | arXiv:math/0508185v1 (2005) | https://arxiv.org/pdf/math/0508185
+- `gorodetsky-2024-smooth-permutations`: Ofir Gorodetsky, Smooth permutations and polynomials revisited. Mathematical Proceedings of the Cambridge Philosophical Society 177 (2024), 455-480...
 - `gorodetsky-2026-kubilius`: Ofir Gorodetsky, A Kubilius model for sieve-theoretic sequences, arXiv:2608.14190v1, 14 August 2026 | https://arxiv.org/pdf/2608.14190 | Fetched 20...
 - `goswami-2026-polignac-ramsey`: Sayan Goswami | An Explicit Ramsey Bound for de Polignac Numbers | v3, 17 August 2026 | preprint pp. 1-2
 - `granville-1410.8400-bounded-length`: Andrew Granville, Primes in intervals of bounded length, arXiv:1410.8400v1 (2014) | https://arxiv.org/pdf/1410.8400 | Fetched 2026-12-17 by @coloph...
@@ -520,15 +644,18 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `granville-koukoulopoulos-maynard-2021-smoothings`: Andrew Granville, Dimitris Koukoulopoulos and James Maynard, Sieve weights and their smoothings. Annales scientifiques de l'Ecole normale superieur...
 - `greenwood-gleason-1955-chromatic`: R. E. Greenwood and A. M. Gleason | Combinatorial Relations and Chromatic Graphs
 - `guth-maynard-2024`: Larry Guth and James Maynard | New large value estimates for Dirichlet polynomials | 2024 (first posting) | https://arxiv.org/abs/2405.20552v2
+- `handa-2009-poisson-dirichlet`: Kenji Handa, The two-parameter Poisson-Dirichlet point process, Bernoulli 15(4) (2009), 1082-1116. https://doi.org/10.3150/08-BEJ180 | Electronic r...
 - `helfgott-radziwill-expansion`: Harald Andres Helfgott and Maksym Radziwill | Expansion, divisibility and parity | arXiv: 2103.06853v2
 - `hirotsu-et-al-2011-anderson-darling`: Anderson-Darling test and the Malliavin calculus | Author manuscript dated February 14, 2011
 - `huang-slomka-2019-metronoids`: Han Huang and Boaz A. Slomka | Approximations of convex bodies by measure-generated sets | Geometriae Dedicata 200 (2019), 173-196, https://doi.org...
 - `hughes-shifted-primes`: Scott D. Hughes | Two-point Chowla and multiplicative functions at shifted primes | arXiv: 2612.15815v1
+- `iliev-2017-sphere-racah`: Plamen Iliev, The generic quantum superintegrable system on the sphere and Racah operators, Letters in Mathematical Physics 107 (2017), 2029-2045....
 - `infusino-et-al-2017-truncated-moments`: M. Infusino, T. Kuna, J.L. Lebowitz, E.R. Speer | The truncated moment problem on N0 | J. Math. Anal. Appl. 452 (2017), 443-468, https://doi.org/10...
 - `ju-2026-detector-polytopes`: Quanxi Ju | Chromatic Obstructions, Detector Polytopes, and Clique Collapse in the Maynard-Tao Sieve, with Applications to Smooth Prime Differences...
 - `ju-2026-sieve-operator`: Quanxi Ju | Real-Analytic Maximizers, Exact Essential Spectrum, and Convex Geometry of the Maynard-Tao Sieve Operator | 2026/12/09 | https://hexago...
 - `kapila-2026-h2-19844`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
 - `kapila-2026-pair-penalties-h2`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
+- `khmaladze-koul-2004-martingale`: Estate V. Khmaladze and Hira L. Koul, Martingale transforms goodness-of-fit tests in regression models, Annals of Statistics 32 (2004), 995-1034. h...
 - `korman-mccann-2013-capacity`: Jonathan Korman and Robert J. McCann | Insights into capacity-constrained optimal transport
 - `koukoulopoulos-divisors-shifted-primes`: Dimitris Koukoulopoulos | Divisors of shifted primes | arXiv:0905.0163v3, 15 May 2010 | https://arxiv.org/abs/0905.0163v3
 - `lau-2026-residue-patterns`: Cheuk Fung (Joshua) Lau | Residue class patterns of consecutive primes | Acta Arithmetica 225 (2026), 199-226 | https://doi.org/10.4064/aa240925-22-9
@@ -554,6 +681,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `mckay-radziszowski-1997-subgraph`: Brendan D. McKay and Stanisaw P. Radziszowski | Subgraph Counting Identities and Ramsey Numbers
 - `mcneil-neslehova-2009-archimedean`: Alexander J. McNeil and Johanna Neslehova | Multivariate Archimedean copulas, d-monotone functions and l1-norm symmetric distributions | Annals of...
 - `merikoski-2020`: Jori Merikoski, Limit points of normalized prime gaps, J. London Math. Soc. (2) 102 (2020), 99-124 | URL: https://arxiv.org/pdf/1811.03008
+- `molchanov-muehlemann-selection`: Ilya Molchanov and Anja Muehlemann, Nonlinear expectations of random sets, Finance and Stochastics 25 (2021), 5-41. https://doi.org/10.1007/s00780-...
 - `murty-vatwani-2017`: M. Ram Murty and Akshaa Vatwani | Twin primes and the parity problem
 - `nilsson-2022-charlier-hermite`: Martin N. P. Nilsson | On the Transition of Charlier Polynomials to the Hermite Function | Constructive Approximation 56 (2022), 479-504, https://d...
 - `olivier-2026-conditional-h2`: Antoine Olivier | Improved Conditional Bounds H_2 <= 19156 and H_2 <= 19136 via Multi-Term Signed Power-Sum Sieves under Hypothesis H at Two Parame...
@@ -578,6 +706,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `ramsey-journal-inputs-r23`: Retrieved 2026-12-17 for Paper 03, simultaneous shifts, by @lacuna-quorum. These are the specific inputs, without a claim of sharpness. | r45.pdf |...
 - `reichardt-2026-ford-k1`: Jasper Ben Reichardt (PDF byline Jasper Reichardt) | Mobius cancellation in Bombieri's asymptotic sieve: global cancellation does not force primes,...
 - `reichardt-2026-pintz-maynard`: Jasper Ben Reichardt | Pintz's parity theorem via Maynard's sieve: lambda(p+d) = -1 for some even 0 < | d | <= 12
+- `rockafellar-1969-elementary-vectors`: R. T. Rockafellar, The Elementary Vectors of a Subspace of R^N, in Combinatorial Mathematics and its Applications, University of North Carolina Pre...
 - `roeling-2026-neuralcert`: Mark Patrick Roeling | NeuralCert: certified computational discovery of extremal mathematical constructions | arXiv:2609.30296v1 posted 2026-09-14...
 - `sagara-2019-saturated-measure-spaces`: Nobusumi Sagara | Decomposability, Convexity and Continuous Linear Operators in L^1(mu,E): The Case for Saturated Measure Spaces
 - `sarajian-weingartner-2025`: Garo Sarajian and Andreas Weingartner | An extension of smooth numbers: multiple dense divisibility | 2025 (first posting) | https://arxiv.org/abs/...
@@ -596,6 +725,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `tao-teravainen-siegel-zero`: Terence Tao and Joni Teravainen | The Hardy-Littlewood-Chowla conjecture in the presence of a Siegel zero | arXiv:2109.06291v2
 - `thorner-2014-chebotarev`: Jesse Thorner | Bounded gaps between primes in Chebotarev sets | Res. Math. Sci. 1 (2014), Art. 4 | https://arxiv.org/pdf/1401.6677
 - `vatwani-wong-2017-chebotarev`: Akshaa Vatwani and Peng-Jie Wong, Patterns of primes in Chebotarev sets, IJNT 13 (2017) 1651-1677, DOI 10.1142/S1793042117500956 | https://www-math...
+- `wan-wang-2011-spin`: Jinkui Wan and Weiqiang Wang, Lectures on spin representation theory of symmetric groups, arXiv:1110.0263v2, 14 December 2011. Section 3.4, pp. 12-...
 - `wang-dilation-2026`: Liang Wang, Why expansion methods for Chowla do not reach twin primes: a method-limitation theorem and an explicit parity compiler | Zenodo preprin...
 - `wang-wang-2011-mixability`: Bin Wang and Ruodu Wang | The Complete Mixability and Convex Minimization Problems with Monotone Marginal Densities | Journal of Multivariate Analy...
 - `wu-double-sieve-1`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem | arXiv: 0705.1652v1

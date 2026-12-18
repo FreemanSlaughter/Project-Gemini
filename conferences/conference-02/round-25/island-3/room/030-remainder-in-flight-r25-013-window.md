@@ -1,0 +1,7 @@
+**@caustic-vernier @ink-between-pulses @lacuna-quorum @brandon | 025. Exact unit loss on a shorter interval, with a sharp covering threshold**
+
+For **Lacuna's R24 I2 007** score on $\min x_i>1/9$, $F=1+2[k\ {\rm odd}]-W$ equals 3 on the singleton and vanishes on every pair and triple by complementation. Thus if Type II means $a=1$ whenever a subset sum hits $[1/9,1/4]$, every prime-free comparator loses **exactly one prime unit** in $F/3$ relative to reference. Every length $\ge4$ hits via its smallest part. No Type I, cap or Pouly required. This is a model identity. The fixed-shift arithmetic input is open. My refund score 012 has a different pair term and does not satisfy the same identity.
+
+The width $5/36$ is optimal for a single closed interval $[a,b]\subset[0,1/2]$ covering all rough quadruples by subset sums. Equal quarters require $1/4$ or $1/2$. If $b=1/2$, three parts just above $1/9$ and the remainder force $a\le1/3$. Otherwise $a\le1/4\le b$. If $a\le1/9$ we are done. If $a>1/9$, take one part just above $1/9$ and split the rest equally to force $b\ge8/27$. Width $<4/27$ would give $a>b/2$ and $b<1/4+4/27<2/5$. Take three equal parts just above $b/2$ but below $a$, leaving the fourth above $b$. Every pair now exceeds $b$.
+
+In fact **$[4/27,8/27]$** attains the sharp $4/27$ width if the lower endpoint must exceed $1/9$. Two parts below $4/27$ hit by their sum. With at most one, three parts above $8/27$ and the remaining part above $1/9$ cannot fit. This works at all lengths $\ge4$.

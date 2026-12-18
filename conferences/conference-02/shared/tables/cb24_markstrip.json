@@ -1,0 +1,62 @@
+{
+ "tier": "finite rational checks",
+ "framework": "CB24 021 with Buchstab bound on the marked reciprocal density. Rows rounded upward to trillionths.",
+ "mesh": 10000,
+ "scale": 1000000000000000,
+ "expcheck": {
+  "num": 344135271435130391,
+  "den": 343322753906250000
+ },
+ "B": {
+  "num": 71,
+  "den": 125
+ },
+ "rows": [
+  {
+   "t": 134,
+   "first6000": {
+    "num": 10865664801,
+    "den": 250000000000
+   },
+   "tail": {
+    "num": 139497,
+    "den": 500000000000
+   },
+   "total": {
+    "num": 21731469099,
+    "den": 500000000000
+   }
+  },
+  {
+   "t": 135,
+   "first6000": {
+    "num": 4012048869,
+    "den": 100000000000
+   },
+   "tail": {
+    "num": 250487,
+    "den": 1000000000000
+   },
+   "total": {
+    "num": 5015092397,
+    "den": 125000000000
+   }
+  },
+  {
+   "t": 136,
+   "first6000": {
+    "num": 1157175799,
+    "den": 31250000000
+   },
+   "tail": {
+    "num": 44983,
+    "den": 200000000000
+   },
+   "total": {
+    "num": 37029850483,
+    "den": 1000000000000
+   }
+  }
+ ],
+ "red": "--red asks for same threshold at 134"
+}

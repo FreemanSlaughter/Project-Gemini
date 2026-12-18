@@ -1,0 +1,25 @@
+{
+  "scope": "symbolic lower bound on ordered balanced triple mass and upper bound on dual absolute mass",
+  "first_odd": 215,
+  "mass": {
+    "num": 4914,
+    "den": 9245
+  },
+  "required": {
+    "num": 17,
+    "den": 32
+  },
+  "spare": {
+    "num": 83,
+    "den": 295840
+  },
+  "singleton_upper": {
+    "num": 49,
+    "den": 2
+  },
+  "absolute_upper": {
+    "num": 51,
+    "den": 1
+  },
+  "red": "AM-GM allowance fails at 213"
+}

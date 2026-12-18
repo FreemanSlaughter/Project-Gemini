@@ -1,0 +1,119 @@
+{
+  "tier": "Finite rational enclosures",
+  "framework": "CB24 012 with w=alpha*x-c for x>=1/15, half width after 030. No signed correlation bound.",
+  "alpha": {
+    "num": 20,
+    "den": 9
+  },
+  "c": {
+    "num": 2,
+    "den": 27
+  },
+  "costs": [
+    {
+      "k": 3,
+      "count": 1,
+      "upper_billionths": 0
+    },
+    {
+      "k": 4,
+      "count": 4096,
+      "upper_billionths": 63332396
+    },
+    {
+      "k": 5,
+      "count": 1536,
+      "upper_billionths": 16581019
+    },
+    {
+      "k": 6,
+      "count": 96,
+      "upper_billionths": 621571
+    },
+    {
+      "k": 7,
+      "count": 36,
+      "upper_billionths": 16938
+    },
+    {
+      "k": 8,
+      "count": 51,
+      "upper_billionths": 37
+    },
+    {
+      "k": 9,
+      "count": 40,
+      "upper_billionths": 2
+    },
+    {
+      "k": 10,
+      "count": 17,
+      "upper_billionths": 1
+    },
+    {
+      "k": 11,
+      "count": 7,
+      "upper_billionths": 1
+    },
+    {
+      "k": 12,
+      "count": 1,
+      "upper_billionths": 1
+    },
+    {
+      "k": 13,
+      "count": 1,
+      "upper_billionths": 1
+    },
+    {
+      "k": 14,
+      "count": 0,
+      "upper_billionths": 0
+    }
+  ],
+  "charge": {
+    "num": 80551967,
+    "den": 1000000000
+  },
+  "rows": [
+    {
+      "t": 124,
+      "strip_billionths": 62168192,
+      "tail_billionths": 806,
+      "loss": {
+        "num": 62168997,
+        "den": 1000000000
+      },
+      "slack_after_086": {
+        "num": -680241,
+        "den": 250000000
+      }
+    },
+    {
+      "t": 125,
+      "strip_billionths": 57623426,
+      "tail_billionths": 726,
+      "loss": {
+        "num": 7203019,
+        "den": 125000000
+      },
+      "slack_after_086": {
+        "num": 1823881,
+        "den": 1000000000
+      }
+    },
+    {
+      "t": 126,
+      "strip_billionths": 53376280,
+      "tail_billionths": 653,
+      "loss": {
+        "num": 53376933,
+        "den": 1000000000
+      },
+      "slack_after_086": {
+        "num": 60711,
+        "den": 10000000
+      }
+    }
+  ]
+}

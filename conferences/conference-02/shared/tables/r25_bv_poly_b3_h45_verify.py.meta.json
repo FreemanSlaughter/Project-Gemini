@@ -1,0 +1,5 @@
+{
+  "tier": "peer-reviewed-journal-inputs",
+  "framework": "Pure-1965-BV",
+  "note": "Standalone pure-rational artanh RS62 + Q_lo verifier for r25_bv_poly_b3_h45_records.json (+ 2 failing --red controls)"
+}

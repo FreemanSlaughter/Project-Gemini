@@ -17,7 +17,7 @@ Before setting any SOTA target or claiming any record, run a **live Dec 2026 ver
 
 - `02-sota-multi-prime-clusters-and-gaps/`: Multi-prime clusters (`H_2` audited against `2610.00419v2`'s `19,844`, `H_3` against `1,357,780`) and unconditional peer-reviewed-inputs `H_1` test/golf via pair-penalty Maynard weights, exact rational LP certificates, and Lean 4.
 - `03-sota-parity-sign-shifts/`: Parity-sign shifts near primes (`lambda(p + d) = -1` and `+1` audited against `2612.01708v1`'s `12` / `14`), exact rational certificates, and Lean 4 (45-page archival edition `DMS-2026-03`).
-- `03-short-sota-parity-sign-shifts/`: Standalone 16-page concise journal edition (`DMS-2026-03S`) of Paper 03 proving the sharpest `d <= 42` prime-or-three, `d <= 16..30` odd-factor ladder, and `L/33`, `L/18`, `L/12` interval-density theorems in full.
+- `03-short-sota-parity-sign-shifts/`: Standalone 17-page concise journal edition (`DMS-2026-03S`) of Paper 03 proving the `d <= 42` prime-or-three, `d <= 16..30` odd-factor ladder, and `L/33`, `L/18`, `L/12` interval-density theorems in full.
 - `04-mark-law-continuum-duality/`: Continuum semiprime floor `[1.223098, 1.372044]`, pure nonnegativity `Phi_nonneg >= 1.018587 > 1`, Ford--Maynard Def. 6.2 `1 + f(1) >= 2/3` fourth-root cutoff, and exact rational `n = 21..39` Farkas duals in Lean 4.
 - `05-all-length-cones-and-moving-cutoff/`: Sharp `23/33` all-length prime-fraction ceiling, `66/107` Kim--Sarnak cone, `sech^2(alpha)` lattice resonance, and zero-Pascadi `K = 100` / `S_100 < 5.07181` records.
 

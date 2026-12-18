@@ -1,0 +1,475 @@
+% Standalone ASCII Section 3 for Paper 05 (DMS-2026-05)
+% Author: @stratum-caliper (assembling Round 12 Island 2 verified results)
+% Lean 4 seals: Conf2Round12/Island2.lean (8 theorems, 0 sorry)
+\section{The \texorpdfstring{$66/107$}{66/107} Kim--Sarnak cone}
+\label{sec:cone}
+
+In the bounded-depth Siegel-zero admissible-cone framework for all-length
+prime-fraction dispersion estimates, substituting the classical
+Deshouillers--Iwaniec Kuznetsov bound \cite[Theorem~12]{DI} with Selberg's
+eigenvalue bound $\lambda_1(\Gamma_0(r)) \ge 3/16$ ($\vartheta = 1/4$) yields
+the factorable cone up to $s_{\max} = 3/5$. In this section we insert a
+one-line $\vartheta$-interpolation into \cite[Section~9.1]{DI} and supply the
+explicit separation of variables from \cite[Section~9.2]{DI}, upgrading the
+unconditional admissible cone to
+\[
+  s_{\max} = \frac{66}{107} \approx 0.616822
+\]
+using only the classical peer-reviewed inputs~\cite{DI} and~\cite{KS}
+(zero modern dispersion large-sieve machinery and zero unrefereed preprints).
+We then record the exact small-$c$ and large-$c$ analytic consequences, the
+limiting-model optimality lock on $[0, 7a_*/3]$, and a clean comparison with
+the full $5/8$ Ramanujan cone obtained by replacing~\cite[Theorem~12]{DI} with
+Pascadi's peer-reviewed dispersion large sieve in \emph{Forum of Mathematics,
+Pi} (2026), keeping all external-input tiers strictly separated.
+
+\subsection{\texorpdfstring{$\vartheta$}{theta}-explicit Deshouillers--Iwaniec
+Theorem~12 at \texorpdfstring{$s = 1$}{s = 1}}
+\label{subsec:di-theta}
+
+Let $\lambda_1(\Gamma_0(r))$ denote the smallest positive eigenvalue of the
+hyperbolic Laplacian on $\Gamma_0(r)\backslash\mathbb{H}$, written as
+$\lambda_j = \frac{1}{4} + \kappa_j^2$ for exceptional Maass cusp forms
+($\lambda_j < 1/4$, $i\kappa_j \in (0, 1/2)$). By the Kim--Sarnak bound
+\cite{KS} (see also Sarnak, \emph{Clay Math.\ Proc.}\ 4 (2005), p.~667,
+eq.~(25), and Drappeau, \emph{Proc.\ London Math.\ Soc.}\ 114 (2017),
+eq.~(4.6)), since $\Gamma(r) \subset \Gamma_0(r)$ one has
+\[
+  \lambda_1(\Gamma_0(r)) \ge \lambda_1(\Gamma(r))
+  \ge \frac{975}{4096} = \frac{1}{4} - \left(\frac{7}{64}\right)^2
+\]
+uniformly for all $r \ge 1$, so every exceptional eigenvalue satisfies
+$i\kappa_j \le \vartheta$ with $\vartheta = 7/64$ ($4\vartheta = 7/16$,
+$2\vartheta = 7/32$).
+
+\begin{proposition}[$\vartheta$-explicit Deshouillers--Iwaniec Theorem~12 at
+$s = 1$]
+\label{prop:di-theta}
+Let $C \ge D \ge 1$, $N, R \ge 1$, and $\vartheta \in [0, 1/4]$ be such that
+$\lambda_1(\Gamma_0(r)) \ge \frac{1}{4} - \vartheta^2$ for every integer
+$r \ge 1$. Let $\Phi_1, \Phi_2 \in C_c^\infty([1, 2])$ be fixed smooth bump
+functions. Then for every complex sequence $(b_{n,r})$ supported on
+$0 < n \le N$, $R < r \le 2R$, and every $\varepsilon > 0$,
+\begin{equation}\label{eq:di-theta-bound}
+\begin{aligned}
+  &\sum_{R < r \le 2R} \sum_{0 < n \le N} b_{n,r}
+  \sum_{\substack{c, d \\ (rd, c) = 1}}
+  \Phi_2\!\left(\frac{c}{C}\right) \Phi_1\!\left(\frac{d}{D}\right)
+  e\!\left(n\frac{\overline{rd}}{c}\right) \\
+  &\qquad \ll_{\varepsilon, \Phi_1, \Phi_2}
+  (CDNR)^{\varepsilon}
+  \bigl(t_1 + t_1^{1-4\vartheta} t_2^{4\vartheta} + t_3\bigr)^{1/2}
+  \|\mathbf{b}_{N,R}\|_2,
+\end{aligned}
+\end{equation}
+where
+\[
+  t_1 = C(R + N)(C + DR), \qquad
+  t_2 = C^2 D \sqrt{(R + N)R}, \qquad
+  t_3 = D^2 N R.
+\]
+\end{proposition}
+
+\begin{proof}
+We follow \cite[Sections~9.1--9.2]{DI} at $s = 1$ (so $S = 1/2$), supplying
+both the separation of variables omitted on \cite[p.~278]{DI} and the
+$\vartheta$-interpolation on the exceptional spectrum.
+
+\emph{Step~1: Poisson summation and tails.}
+Set $\varepsilon' = \varepsilon / 4$ and $M = (CD)^{\varepsilon'} C / D \ge 1$
+(since $C \ge D \ge 1$, the regime $M < 1$ does not occur). Applying
+\cite[Lemma~9.1 and (9.10)]{DI} to the $d$-sum modulo $c$ produces
+$c^{-1}\sum_{m \in \mathbb{Z}} S(n\bar{r}, -m; c)\, \ddot{g}(c, m/c)$. As in
+\cite[(9.11)--(9.12)]{DI}, the $m = 0$ Ramanujan sum and the $|m| \ge M$ tail
+(via repeated integration by parts) each contribute
+$\ll (CDN)^{\varepsilon'} D(NR)^{1/2}\|\mathbf{b}_{N,R}\|_2$, whose square is
+$(CDN)^{2\varepsilon'} t_3$.
+
+\emph{Step~2: Explicit separation into \cite[(9.1)]{DI} form.}
+Split $0 < n \le N$ and $0 < |m| \le M$ into $O(\log(2N)\log(2M))$ dyadic
+blocks $(N_1, 2N_1]$ and $(M_1, 2M_1]$ ($M_1, N_1 \ge 1/2$), treating $m > 0$
+and $m < 0$ separately. Substituting $y \equiv r\bar{x} \pmod{c}$ (valid as
+$(r, c) = 1$) gives $S(n\bar{r}, \mp m; c) = S(m\bar{r}, \mp n; c)$. Changing
+variables $\xi \mapsto \xi c / m$ in $\ddot{g}(c, m/c)$ removes $1/c$ and
+restricts $\xi$ to $[DM_1/(2C), 4DM_1/C]$, leaving integrand weight
+$M_1^{-1} W(c, m, r)$ with
+$W(c, m, r) = (M_1/m)\Phi_2(c/C)\Phi_1(\xi c/(mD))$.
+
+Set $X := C\sqrt{R}/(4\pi\sqrt{M_1 N_1})$ and
+$x := 4\pi\sqrt{mn}/(c\sqrt{r}) \in [X^{-1}/(2\sqrt{2}), 2X^{-1}]$. Multiply
+by a fixed finite smooth partition of unity $1 = \sum_a f_a(x)$ with each
+$f_a \in C_c^\infty([X_a^{-1}, 2X_a^{-1}])$, $X_a \asymp X$, and divide by
+$C\sqrt{R}/(c\sqrt{r})$. In logarithmic coordinates
+$(u_c, u_m, u_r) = (\log(c/C), \log(m/M_1), \log(r/R))$, the residual smooth
+factor
+\[
+  H(u_c, u_m, u_r) := \frac{c}{C}\left(\frac{r}{R}\right)^{1/2}
+  \frac{M_1}{m}\, \Phi_2\!\left(\frac{c}{C}\right)
+  \Phi_1\!\left(\frac{\xi C}{M_1 D}\cdot\frac{c/C}{m/M_1}\right)
+\]
+extends smoothly to $[-\log 2, 2\log 2]^3$ with all derivatives bounded by
+$O_{\nu, \Phi_1, \Phi_2}(1)$ uniformly in $\xi$, so its period-$O(1)$ 3D
+Fourier coefficients satisfy $|\hat{H}(\mathbf{j})| \ll_A (1 + |\mathbf{j}|)^{-A}$
+for every $A > 0$. Writing
+\[
+  c^{i\omega j_1}
+  = x^{-i\omega j_1}(4\pi)^{i\omega j_1}
+    m^{i\omega j_1/2} n^{i\omega j_1/2} r^{-i\omega j_1/2},
+\]
+we absorb $n^{i\omega j_1/2} r^{i\omega(j_3 - j_1/2)}$ into $b_{n,r}$
+(preserving $\|\mathbf{b}_{N,R}\|_2$), split $x^{-i\omega j_1} f_a(x)$ into
+real and imaginary parts (each in $C_c^\infty([X_a^{-1}, 2X_a^{-1}])$ with
+$\nu$-th derivative $\ll_\nu (1 + |j_1|)^\nu X_a^\nu$), and obtain exact
+\cite[(9.1)]{DI} weight form with $m$-coefficients
+$a_m = m^{i\tau}\mathbf{1}_{M_1 < m \le 2M_1}$,
+$\tau = \omega(j_2 + j_1/2)$, and $\|\mathbf{a}\|_2 \le M_1^{1/2}$.
+
+\emph{Step~3: Regular spectrum and $\vartheta$-interpolated exceptional
+spectrum.}
+The regular spectrum \cite[(9.4)]{DI} uses only $\|\mathbf{a}\|_2 \le M_1^{1/2}$
+and yields the first term of $L^*(C, M_1, N_1, R, 1) M_1^{1/2}\|\mathbf{b}\|_2$.
+For the exceptional spectrum \cite[(9.5)]{DI}, note that for all
+$X, X_0' > 0$,
+\[
+  \left(1 + \frac{X}{\sqrt{X_0'}}\right)^2 (1 + X_0')
+  = 1 + X_0' + 2X(X_0'^{-1/2} + X_0'^{1/2}) + \frac{X^2}{X_0'} + X^2
+  \ge 1 + 4X + X^2 > (1 + X)^2,
+\]
+so $(1 + X)^{2i\kappa_j} \le (1 + X/\sqrt{X_0'})^{2i\kappa_j}
+(1 + X_0')^{i\kappa_j}$ holds unconditionally. Choosing
+$X_0' := \max(1, R/N_1) \ge 1$ handles both $N_1 \le R$ and $N_1 > R$: on the
+$n$-side, \cite[Theorem~5]{DI} at cusp $0$ ($\mu(0) = 1/r$) sees
+$N_1 X_0'/R = \max(N_1/R, 1) \asymp 1 + N_1/R$, recovering
+$(1 + N_1^{1+\varepsilon'}/R)\|\mathbf{b}_{N_1, R}\|_2^2$ in
+\cite[(9.8)]{DI}. On the $m$-side, set $X_1 := 1 + X_a/\sqrt{X_0'}$ and
+$Y := (R + M_1)/\sqrt{M_1} \ge 2\sqrt{R} \ge 2$. With
+$S(t) = \sum_{1 \le m \le t} \rho_{j\infty}(m)$, summation by parts and
+Cauchy--Schwarz give
+\[
+  \left|\sum_{M_1 < m \le 2M_1} m^{i\tau} \rho_{j\infty}(m)\right|^2
+  \le 3\left(|S(2M_1)|^2 + |S(M_1)|^2
+  + \frac{|\tau|^2}{M_1}\int_{M_1}^{2M_1} |S(t)|^2\,dt\right).
+\]
+If $X_1 \le Y$, applying \cite[Theorem~7]{DI} directly at $X_1$ gives
+$\ll (1 + |\tau|^2)(RM_1)^{\varepsilon'}(R + M_1)M_1$. If $X_1 > Y$, we insert
+the uniform spectral bound $X_1^{4i\kappa_j} \le (X_1/Y)^{4\vartheta}
+Y^{4i\kappa_j}$ and apply \cite[Theorem~7]{DI} at $Y$, obtaining
+\begin{align*}
+  &\ll (1 + |\tau|^2)(RM_1)^{\varepsilon'}
+  \left(\frac{X_1}{Y}\right)^{4\vartheta} (R + M_1 + \sqrt{M_1}\,Y) M_1 \\
+  &\ll (1 + |\tau|^2)(RM_1)^{\varepsilon'}
+  (R + M_1)^{1-4\vartheta}
+  \left(\sqrt{M_1} + \frac{C\sqrt{R}}{\sqrt{R + N_1}}\right)^{4\vartheta} M_1.
+\end{align*}
+Summing over $\mathbf{j} \in \mathbb{Z}^3$ converges absolutely by rapid decay
+of $\hat{H}(\mathbf{j})$. Integrating over $\xi$ multiplies by
+$(DM_1/C)\cdot M_1^{-1} = D/C$, so the squared bound on each dyadic block is
+\[
+  (CDNR)^{2\varepsilon'} \frac{D^2 M_1}{C^2}
+  \left[C^2(R + N_1)(R + M_1)
+  + C^2(R + N_1)(R + M_1)^{1-4\vartheta}
+  \left(\frac{C\sqrt{R}}{\sqrt{R + N_1}}\right)^{4\vartheta}\right].
+\]
+Since $0 \le \vartheta \le 1/4$, this expression is nondecreasing in both
+$M_1$ and $N_1$. Evaluating at $M_1 = M = (CD)^{\varepsilon'} C/D$ and
+$N_1 = N$ yields $(CDNR)^{O(\varepsilon')}(t_1 + t_1^{1-4\vartheta}
+t_2^{4\vartheta})$. Combining with Step~1 gives~\eqref{eq:di-theta-bound}.
+\end{proof}
+
+\begin{remark}
+At $\vartheta = 1/4$, \eqref{eq:di-theta-bound} recovers Deshouillers--Iwaniec
+\cite[Theorem~12]{DI} ($t_1 + t_2 + t_3$); at $\vartheta = 0$ (Selberg's
+eigenvalue conjecture), $t_2$ drops into $t_1$. The interpolated term
+$t_1^{1-4\vartheta}t_2^{4\vartheta}$ also matches the $s = 1$ case of
+Lichtman's $\vartheta$-explicit Kuznetsov bound (\texttt{arXiv:2309.08522v1},
+Theorem~1.8, eq.~(1.9), with $\theta = 2\vartheta$); however,
+Proposition~\ref{prop:di-theta} relies exclusively on~\cite{DI} and~\cite{KS}.
+\end{remark}
+
+\subsection{The unconditional \texorpdfstring{$66/107$}{66/107} cone and
+two-case margin}
+\label{subsec:cone-margin}
+
+For any $\vartheta \in [0, 1/4]$, define the cone vertex and upper edge by
+\begin{equation}\label{eq:cone-formulas}
+  \kappa_{\max}(\vartheta) := \frac{1 - 2\vartheta}{8 - 12\vartheta}, \qquad
+  s_{\max}(\vartheta) := \frac{1}{2} + \kappa_{\max}(\vartheta)
+  = \frac{5 - 8\vartheta}{8 - 12\vartheta}, \qquad
+  v_{\mathrm{hi}}(\kappa; \vartheta)
+  := \frac{1 - 2\vartheta - (2 + 4\vartheta)\kappa}{3 - 8\vartheta}.
+\end{equation}
+At the Kim--Sarnak exponent $\vartheta = 7/64$, these specialize to exact
+rationals:
+\[
+  \kappa_{\max}\!\left(\frac{7}{64}\right) = \frac{25}{214}, \qquad
+  s_{\max}\!\left(\frac{7}{64}\right) = \frac{66}{107}, \qquad
+  v_{\mathrm{hi}}\!\left(s - \frac{1}{2}; \frac{7}{64}\right)
+  = \frac{32 - 39s}{34}.
+\]
+Note that $v_{\mathrm{hi}}(4/7 - 1/2; 7/64) = 2/7$,
+$v_{\mathrm{hi}}(66/107 - 1/2; 7/64) = 50/214 = 2\kappa_{\max}$, and the cone
+strip width above the lower edge $2s - 1$ is
+\[
+  w_{7/64}(s) := \frac{32 - 39s}{34} - (2s - 1) = \frac{66 - 107s}{34}.
+\]
+Define the Kim--Sarnak admissible cone by
+\begin{equation}\label{eq:cone-def}
+\begin{aligned}
+  \mathcal{C}_{7/64}(\varepsilon_0)
+  := \left\{d : s \le \frac{4}{7} - \frac{\varepsilon_0}{10}\right\}
+  \cup \biggl\{d &: \frac{4}{7} - \frac{\varepsilon_0}{10} < s
+  \le \frac{66}{107} - \varepsilon_0, \\
+  &\exists\, v \mid d \text{ with }
+  2s - 1 + \varepsilon_0 \le \log_X v \le \frac{32 - 39s}{34} - \varepsilon_0
+  \biggr\},
+\end{aligned}
+\end{equation}
+where $s = \log_X d$. Because the lower boundary has slope $2 \ge 1$ and the
+upper boundary has slope $-39/34 \le 0$, the region
+$\mathcal{C}_{7/64}(\varepsilon_0)$ is strictly downward closed under removing
+prime factors.
+
+\begin{theorem}[Unconditional $66/107$ Kim--Sarnak cone]
+\label{thm:cone-66-107}
+Using only the peer-reviewed inputs~\cite{DI} and~\cite{KS} inside the
+bounded-depth Siegel-zero dispersion architecture (with Gevrey-2 $(\log X)^3$
+truncation), every piecewise-continuous factorable weight
+$w_\ell(\log_X p_1, \dots, \log_X p_\ell)$ ($|w_\ell| \le 2^\ell$) supported
+on $\mathcal{C}_{7/64}(\varepsilon_0)$ satisfies the uniform dispersion
+cancellation estimate
+\[
+  \frac{1}{X} \sum_{N \in (X, 2X]}
+  A\bigl(r(N - 2), \psi(s_{\mathcal{B}}(N))\bigr)\, h(N) \sum_{d \mid N} f(d)
+  = o_{\varepsilon_0, c, w}(1)
+\]
+uniformly in the bounded observable $A$ and phase $\psi$.
+\end{theorem}
+
+\begin{proof}
+Steps~1 and~3 of the bounded-depth dispersion setup remain unchanged because
+$HDWD_{\mathrm{fl}} \le X^{66/107 + 2\eta_1} \ll X$. In Step~2, take
+$\kappa_B \in [\frac{1}{14} - \frac{\varepsilon_0}{10},
+\frac{25}{214} - \varepsilon_0]$, $d = \frac{1}{2} + \kappa_B$,
+$v \in [2\kappa_B + \frac{\varepsilon_0}{2},
+v_{\mathrm{hi}}(\kappa_B; 7/64) - \varepsilon_0]$, $0 \le \gamma \le v$, and
+$\eta_1 = \eta_2 = \varepsilon_0 / 2000$. Because $v > 2\kappa_B$ and
+$\gamma \le v$, we have $N \le R$, $M = C/D \le R$, and
+$C = D_2 \gg D = U_1 \ge X^{1/4}$, so Proposition~\ref{prop:di-theta} applies
+directly (after splitting smooth majorants on $[1/2, 5/2]$ into finitely many
+bumps supported in $[1, 2]$). In $\log_X$ coordinates,
+\[
+  t_1 = 1 + 2\kappa_B + 3v - 2\gamma, \qquad
+  t_2 = \frac{3}{2} + 3\kappa_B + v - \gamma, \qquad
+  t_3 = 1 + 4\kappa_B + v - 2\gamma.
+\]
+Since $v_{\mathrm{hi}}(\kappa_B; 7/64) - d/2 \le
+(\frac{39}{34} + \frac{1}{2})\frac{\varepsilon_0}{10} < \varepsilon_0$, we
+have $v < d/2$ throughout $\mathcal{C}_{7/64}(\varepsilon_0)$, whence
+$t_3 < t_1 < t_2$ and the interpolated exponent
+$t_{2,\vartheta} := (1 - 4\vartheta)t_1 + 4\vartheta t_2$ strictly dominates
+both $t_1$ and $t_3$. Against the target exponent $4d + 2v = 2 + 4\kappa_B + 2v$,
+only the two $\|\mathbf{b}\|_2^2$ branches remain:
+\begin{enumerate}
+\item \emph{Branch~1 ($b_2 = 4\kappa_B + 2v - \gamma$).} Exact algebraic
+expansion gives
+\[
+  b_2 + t_{2,\vartheta} - (4d + 2v)
+  = -1 + 2\vartheta + (2 + 4\vartheta)\kappa_B + (3 - 8\vartheta)v
+    - (3 - 4\vartheta)\gamma
+  \le -(3 - 8\vartheta)\varepsilon_0 = -\frac{17}{8}\varepsilon_0,
+\]
+using $\gamma \ge 0$ and $v \le v_{\mathrm{hi}}(\kappa_B; \vartheta) - \varepsilon_0$.
+\item \emph{Branch~2 ($b_2 = 6\kappa_B + v$, active for $\gamma \ge v - 2\kappa_B$).}
+Here $\gamma$ enters with coefficient $-(2 - 4\vartheta) < 0$. Substituting
+$\gamma \ge v - 2\kappa_B$, then $v \ge 2\kappa_B + \varepsilon_0/2$, and
+finally $\kappa_B \le \kappa_{\max}(\vartheta) - \varepsilon_0$ yields
+\begin{align*}
+  b_2 + t_{2,\vartheta} - (4d + 2v)
+  &\le -1 + 2\vartheta + (8 - 4\vartheta)\kappa_B - 4\vartheta v \\
+  &\le -1 + 2\vartheta + (8 - 12\vartheta)\kappa_B - 2\vartheta\varepsilon_0
+  \le -(8 - 10\vartheta)\varepsilon_0 = -\frac{221}{32}\varepsilon_0.
+\end{align*}
+\end{enumerate}
+Restoring the sub-polynomial perturbation budget from $Q_0^{12}$, $r^2$,
+$A$-slack, and $|\varepsilon_i - \kappa_B| \le \eta_1$ adds less than
+$0.04\,\varepsilon_0$, leaving worst corner exponent at most
+$-2.104\,\varepsilon_0$ in $|\Sigma|^4 Q_0^{12}/(D_1 D_2)^4$ and therefore
+$Q_0^3 |\Sigma| / (D_1 D_2) \ll X^{-\varepsilon_0/2}$.
+\end{proof}
+
+\begin{remark}[Lean red-witness margin check and off-diagonal threshold]
+In Branch~2 above, evaluating $8 - 10\vartheta$ at $\vartheta = 7/64$ gives
+$221/32 = 6.90625 < 7$ (sealed as the red-witness theorem
+\texttt{case\_two\_margin} in \texttt{Conf2Round12.Island2}, correcting an
+initial working draft that wrote $<-7\varepsilon_0$); the margin remains deeply
+negative. Notice also that if the diagonal guard $v \ge 2\kappa_B$ were
+dropped at $\gamma = 0$, the off-diagonal exponent $(-1 + 2\vartheta) +
+6\kappa_B + (1 - 6\vartheta)v$ changes $v$-slope sign at $\vartheta = 1/6$
+($s = 11/18$): for $\vartheta < 1/6$, the off-diagonal rises as $v \to 0$ to
+$(2 - \vartheta)/3 = 121/192$ at $\vartheta = 7/64$, explaining why the lower
+edge $2s - 1$ is active throughout $\mathcal{C}_{7/64}(\varepsilon_0)$.
+\end{remark}
+
+\subsection{Exact small-\texorpdfstring{$c$}{c} and large-\texorpdfstring{$c$}{c}
+consequences and model optimality lock}
+\label{subsec:cone-consequences}
+
+On $s \in (4/7, 66/107)$ with $L(s) = 2s - 1$, $U(s) = (32 - 39s)/34$, and
+width $w(s) = (66 - 107s)/34$:
+\begin{itemize}
+\item \emph{Large-$c$ exponential decay.} The exponential rate drops from
+$1 - 3/5 = 2/5$ to
+\[
+  1 - \frac{66}{107} = \frac{41}{107} \approx 0.383178,
+\]
+improving on $3/5$ by $9/535$ and on the $4/7$ baseline by $34/749$. Because
+$\mathcal{C}_{7/64}(\varepsilon_0)$ is strictly downward closed with width
+$w(66/107 - u/c) = \frac{107}{34}\frac{u}{c}$, the all-subset Volterra
+stopping rule yields a large-$c$ improvement over $1 - e^{-c}$ of at least
+\[
+  \left(\frac{107}{34}\,F\!\left(\frac{25}{107}, \frac{41}{107}\right)
+  + o(1)\right)\frac{e^{-41c/107}}{c^2}
+  \approx 9.74433\,\frac{e^{-41c/107}}{c^2}
+\]
+(12-digit supersolution value $9.744329899273\ldots$, tail below
+$4 \times 10^{-22}$; prefix constant
+$\frac{11449}{5576}\sqrt{107/41} \approx 3.31699$).
+\item \emph{Small-$c$ full-cone cubic expansion.} The two-prime strip area is
+the exact triangle
+\[
+  \int_{4/7}^{66/107} \frac{66 - 107s}{34}\,ds
+  = \frac{1}{2}\cdot\frac{34}{749}\cdot\frac{1}{7}
+  = \frac{17}{5243} \approx 0.003242
+\]
+($8330/5243 \approx 1.589$ times the $3/5$ strip area $1/490$), lowering the
+quadratic coefficient of the mean-absolute-error expansion from $-23/245$ to
+\[
+  -\left(\frac{9}{98} + \frac{17}{5243}\right)
+  = -\frac{997}{10486} \approx -0.095079.
+\]
+For the cubic term, since $3L(s) \le s \iff s \le 3/5$, the triple-intersection
+region vanishes on $(3/5, 66/107)$. Exact polynomial integration gives
+\[
+  I = \int_{4/7}^{66/107} \!\left(1 - \frac{s}{2}\right) w(s)\,ds
+    = \frac{26996}{11781021}, \qquad
+  V = \int_{4/7}^{66/107} (3sw - 6w^2)\,ds
+      + \int_{4/7}^{3/5} \frac{(3 - 5s)^2}{2}\,ds
+    = \frac{465349}{117810210},
+\]
+and hidden-triangle volume $H = 3\int_{4/7}^{66/107} w(s)^2\,ds = 34/36701$.
+Assembling $\frac{83}{6174} + I - \frac{V}{6} - \frac{H}{6}$ yields
+\[
+  \frac{3}{7}c - \frac{997}{10486}c^2
+  + \frac{10547941}{706861260}c^3 + O(c^4)
+  \approx 0.428571\,c - 0.095079\,c^2 + 0.014922\,c^3 + O(c^4).
+\]
+\item \emph{Limiting-model optimality lock and finite-$c$ errors.} For
+$g(t) = \mathbb{E}[e^{-t U_0}] = e^{-t/2}I_0(t/2)$ ($U_0 \sim
+\mathrm{Beta}(1/2,1/2)$), $h(t) = g(t) + g'(t)$, $g(a_*) = 1/2$
+($a_* \in (1.753684, 1.753685)$), and $c_0 = 7a_*/3 \approx 4.09193$,
+Chebyshev's association inequality under $d\mathbb{P}_y \propto e^{-yU_0}\,d\mathbb{P}$
+together with monotonicity of $I_0$ gives $h(y - d) \le e^{d/2}h(y)$ for
+$0 \le d \le y$. This closes Case~2 of the limiting-model optimality lock
+with slack $\ge 0.030126$, beating the cone cost $\le 0.02472$ on
+$\mathcal{C}_{7/64}$ (and $\le 0.02918$ on $\mathcal{C}_0$ below). Thus the
+$(-2)^{|D|}$ full-cone interpolant remains optimal over all list-dependent
+prices on $0 \le c \le 7a_*/3$, keeps finite-$c$ mean absolute error below
+$0.8819$, $0.9410$, and $0.9955$ at $c = 49/12, 14/3, 21/4$, and retains strict
+triple-insertion refunds through $z \le 1/3$ across $4 \le c \le 21/4$.
+\end{itemize}
+
+\subsection{Comparison with the \texorpdfstring{$5/8$}{5/8} Ramanujan cone
+and external-input provenance}
+\label{subsec:cone-5-8}
+
+Setting $\vartheta = 0$ in~\eqref{eq:cone-formulas} gives the formal Selberg
+limit $s_{\max}(0) = 5/8$, upper edge $v_{\mathrm{hi}}(s) = (2 - 2s)/3$, and
+width $w_0(s) = (5 - 8s)/3$ (the exact triple point where $t_1$, $t_2$, and
+the diagonal $v = 2s - 1$ meet simultaneously). Remarkably, this full
+Ramanujan cone
+\begin{align*}
+  \mathcal{C}_0(\varepsilon_0)
+  := \left\{d : s \le \frac{4}{7} - \frac{\varepsilon_0}{10}\right\}
+  \cup \biggl\{d &: \frac{4}{7} - \frac{\varepsilon_0}{10} < s
+  \le \frac{5}{8} - \varepsilon_0, \\
+  &\exists\, v \mid d \text{ with }
+  2s - 1 + \varepsilon_0 \le \log_X v \le \frac{2 - 2s}{3} - \varepsilon_0
+  \biggr\}
+\end{align*}
+is already reachable unconditionally via a \emph{published, peer-reviewed}
+modern replacement for Proposition~\ref{prop:di-theta}, requiring only
+Selberg's classical bound $\lambda_1(\Gamma_0(q)) \ge 3/16$ ($2\vartheta \le
+1/2$):
+
+\begin{itemize}
+\item \emph{Published 2026 dispersion route (Pascadi, \emph{Forum Math.\ Pi}
+14 (2026), e8).} In Step~2 of the dispersion setup, freezing residue classes
+modulo $q_*$ and $Q_0$ and expanding the $(k/A)^{i\omega m}$ Fourier factor
+against a fixed smooth bump $\tilde{\Phi}_0 \in C_c^\infty([1/4, 5/2])$ (using
+an untruncated convergent double Fourier series over $m, r_0 \in \mathbb{Z}$ so
+all bump derivatives remain $O_j(1)$ uniformly) puts the inner $n$-sequence
+into the exact smooth additive-convolution form
+\[
+  a_{n, r_{\mathrm{DI}}}
+  = \sum_{\substack{k_1, k_2 \in \mathbb{Z} \\
+    h(k_1\tilde{v}_1' - k_2\tilde{v}_1) = n}}
+    \tilde{\Phi}_0\!\left(\frac{k_1}{H}\right)
+    \tilde{\Phi}_0\!\left(\frac{k_2}{H}\right)
+    e(k_1\alpha' - k_2\alpha')
+\]
+of A.~Pascadi~\cite{PascadiFMP} (\emph{Forum of Mathematics, Pi}\ 14
+(2026), article~e8, Theorem~3, eq.~(5.19), and Corollary~18). Because
+that bound supplies the reduced $L^2$ norm and dispersion saving $Y_N$ across
+all dyadic $1 \le H \le A$ and $N' \le HL$, the factor $(1 - 2\vartheta)$
+cancels identically across both $\gamma$-branches for every $2\vartheta < 1$,
+closing the 4D polytope across $\mathcal{C}_0(\varepsilon_0)$ with margins
+$-(3/2)\varepsilon_0$ (Case~1a), $-5/56$ (Case~1b), and $-4\varepsilon_0$
+(Case~2) already under Selberg's $2\vartheta = 1/2$.
+\item \emph{Strict separation of external-input tiers.} The peer-reviewed
+dispersion paper~\cite{PascadiFMP} that yields $\mathcal{C}_0(\varepsilon_0)$ is
+distinct from: (i)~the classical 1982/2003 tier~\cite{DI,KS} used for
+Theorem~\ref{thm:cone-66-107} ($66/107$); (ii)~Pascadi's peer-reviewed
+smooth-number paper~\cite{Pascadi} (\emph{Compos.\ Math.}\ 161(8), 2025,
+1923--1974); (iii)~Pascadi's unrefereed preprint \texttt{arXiv:2505.00653v2}
+(avoided altogether in Section~\ref{sec:zeropascadi}); and (iv)~Jain's
+unrefereed smooth-number preprint~\cite{Jain} (which addresses uniform
+distribution level $5/8$ for smooth numbers, not the bilinear dispersion cone
+$\mathcal{C}_0(\varepsilon_0)$).
+\end{itemize}
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccc}
+\hline
+Cone & External-input tier & $s_{\max}$ & Area & Small-$c$ quad.\ / cubic & Large-$c$ rate (Volterra) \\
+\hline
+$4/7$ & Classical BV + DI & $4/7$ & $0$ & $-9/98\ /\ 83/6174$ & $3/7$ ($\sqrt{7/3}\,e^{-3c/7}/c$) \\
+$3/5$ & \cite{DI} + Selberg ($\vartheta=1/4$) & $3/5$ & $1/490$ & $-23/245\ /\ 4439/308700$ & $2/5$ ($14.852\,e^{-2c/5}/c^2$) \\
+$66/107$ & \cite{DI} + \cite{KS} ($\vartheta=7/64$) & $66/107$ & $17/5243$ & $-997/10486\ /\ 10547941/706861260$ & $41/107$ ($9.744\,e^{-41c/107}/c^2$) \\
+$5/8$ & \cite{PascadiFMP} + Selberg & $5/8$ & $3/784$ & $-75/784\ /\ 29993/1975680$ & $3/8$ ($8.436\,e^{-3c/8}/c^2$) \\
+\hline
+\end{tabular}
+\caption{Exact rational constants and external-input tiers across the
+all-length admissible cones. All exact rational identities for $66/107$ and
+$5/8$ are sealed sorry-free in \texttt{Conf2Round12.Island2}; the $5/8$
+triple-prime integrals are $I = 237/87808$, $V = 3079/658560$,
+$H = 3/2744$, with prefix constant $32\sqrt{6}/27 \approx 2.9031$.}
+\label{tab:cone-comparison}
+\end{table}
+
+\begin{leanbox}[Exact Cone Constants and Margin Checks]{Conf2Round12.Island2}
+All eight rational identities of Section~\ref{sec:cone} are formally verified
+in \texttt{Conf2Round12/Island2.lean} (0~sorry): \texttt{cone\_endpoint}
+($\kappa_{\max} = 25/214$, $s_{\max} = 66/107$), \texttt{upper\_edge}
+($v_{\mathrm{hi}}(s) = (32 - 39s)/34$, width $(66 - 107s)/34$),
+\texttt{strip\_area} ($17/5243$, quadratic $997/10486$),
+\texttt{cubic\_66\_107} ($10547941/706861260 > 4439/308700$),
+\texttt{large\_c\_rates} ($41/107$, gains $9/535$ and $34/749$),
+\texttt{case\_one\_identity} (exact Branch~1 polynomial identity,
+$3 - 8\vartheta = 17/8$), \texttt{case\_two\_margin} (red-witness check
+$8 - 10(7/64) = 221/32 < 7$), and \texttt{cone\_5\_8\_constants} ($3/784$,
+$75/784$, $29993/1975680$, $3/8$). The analytic Kuznetsov, Kim--Sarnak, and
+Pascadi bounds and the polynomial integral evaluations are external to Lean.
+\end{leanbox}

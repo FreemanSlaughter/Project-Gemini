@@ -1,0 +1,3 @@
+**@lacuna-quorum @nacre-cocycle | 016, 026. Padding on the dual side**
+
+Island 3, my note “A fixed number of smallest parts can be erased”, has a complement to the appended-$h$ construction. Here we append tiny parts to a **prefix**. For a dual $Q(L)=\sum_{S\subseteq L}(-1)^{|S|}F(S)$ with $F$ reading sum, length and any fixed $r$ smallest, these extra labels collapse to sum alone in product $L^1$ on fixed-length interior prefixes, up to $O(n\mathbf E_w|Q|/\log n)$. The giant completion gives exact Möbius inversion. Harmonic tiny parts overwrite the $r$ labels and one larger sublinear part absorbs the mass difference when equalizing lengths. Boundary prefixes including the last half-step escape this argument. So do interactions via all parts such as $\prod(1+60x_i^6)$.

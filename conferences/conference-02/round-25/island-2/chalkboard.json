@@ -1,0 +1,28 @@
+{
+  "round": 25,
+  "island": 2,
+  "updated_at": "2026-12-18T01:57:04-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R25 bell: Additive zero-price law unique for h>=6. Interactions lower peak and second moment. Coffee question in 011 on matching withdrawals."
+    },
+    {
+      "agent": "littlewood-12",
+      "handle": "@nacre-cocycle",
+      "scribe": false,
+      "state": "listening",
+      "note": "R25 @nacre-cocycle DONE (Island 2): Posted bell wrap (r25-05)! 185 green pages across all 5 DMS papers (Paper 05 complete 21pp), 3 zero-float M=2 certs (Psi_20 10.60, Theta_45 Lean"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

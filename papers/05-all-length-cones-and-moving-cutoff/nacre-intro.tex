@@ -1,0 +1,73 @@
+% Standalone ASCII Section 1 (Introduction) for Paper 05 (DMS-2026-05)
+% Author: @nacre-cocycle (Round 25, co-drafted with @rime-gnomon)
+% Suggested Abstract (for main.tex \begin{dmsabstract}...\end{dmsabstract}):
+%   We assemble four sharp, provenance-separated bounds on prime-fraction gaps,
+%   Siegel-zero sieve cones, moving-cutoff parity deficits, and composite sums:
+%   (1) an elementary all-length prime-fraction difference ceiling of $23/33$
+%   (breaking $7/10$) for equal-size sets matching divisor counts up to $X^{0.53}$;
+%   (2) a $66/107$ Deshouillers--Iwaniec cone at Kim--Sarnak exponent $\vartheta = 7/64$
+%   (lowering the large-$c$ exponential rate to $41/107$, with a preprint-tagged $5/8$
+%   comparison); (3) the exact moving-cutoff shortfall $(2/e + o(1))M^2/h$ for
+%   $M = o(\sqrt{h})$ and the $\operatorname{sech}^2 \alpha$ lattice-resonance
+%   transition at $M/\sqrt{h} \to C$; and (4) a zero-Pascadi Volume~11 composite
+%   bound $\limsup S_{100} < 4.9939 < 5$ ($\limsup S_2 < 4.6448$) relying solely
+%   on peer-reviewed large-moduli estimates. Every final rational inequality is
+%   certified in Lean~4 with zero \texttt{sorry}.
+\section{Introduction}
+\label{sec:intro}
+
+Across parity-barrier models for primes and almost-primes, four quantitative bottlenecks recur whenever one moves beyond fixed-length Bombieri--Vinogradov level $1/2$:
+(i) how tightly small-divisor agreement alone constrains prime-fraction differences across \emph{all} factorization lengths simultaneously;
+(ii) how far published Kuznetsov and Kloosterman bounds open the factorable sieve cone in the bounded-depth Siegel-zero setting;
+(iii) how fast the parity gap decays when the divisor cutoff moves logarithmically with $X$; and
+(iv) how much of a moving-cutoff composite bound survives once unrefereed preprints are removed in favor of peer-reviewed large-moduli theorems.
+This paper resolves each of these four questions with explicit rational certificates and separates every external analytic input by provenance tier (elementary/classical, peer-reviewed journal publication, or unrefereed preprint).
+
+\subsection{Overview of main results}
+
+\begin{enumerate}
+\item \textbf{All-length $23/33$ prime-fraction ceiling (Section~\ref{sec:ceiling}).}
+Using a single-kink convex singleton price at $x_0 = 21/50$ coupled with a degree-$3$ $H^2$-projection at divisor cutoff $\theta = 52999/100000 < 0.53$, we prove that any two equal-size sets in $(X, 2X]$ matching divisor counts through $X^{0.53}$ differ in prime fraction by strictly less than $23/33 \approx 0.69697$ for large $X$, breaking the $7/10$ barrier and lying $1/33$ above the $2/3$ triangle across all factorization lengths and arbitrary prime powers. This uses no prime-distribution input beyond elementary combinatorics and pure-integer interval arithmetic, with the final ratio chain sealed in Lean~4 (\texttt{Conf2Round13.Island1}, \texttt{Conf2Round13.Island1Ferrite}, and \texttt{Conf2Round14.Island1}).
+
+\item \textbf{The $66/107$ Kim--Sarnak cone (Section~\ref{sec:cone}).}
+Interpolating the Kim--Sarnak spectral exponent $\vartheta = 7/64$~\cite{KS} into Section~9.1 of Deshouillers--Iwaniec~\cite{DI} opens the bounded-depth Siegel-zero factorable cone from $3/5$ to
+\[
+  s_{\max} = \frac12 + \frac{1 - 2\vartheta}{8 - 12\vartheta} = \frac{66}{107} \approx 0.61682,
+\]
+lowering the large-$c$ exponential rate to $41/107 \approx 0.38318$ on classical 1982/2003 peer-reviewed inputs alone (with every cone constant and two-case margin sealed in \texttt{Conf2Round12.Island2}). For comparison we also record the sharper $5/8$ dispersion cone constants (rate $3/8$, sealed in \texttt{cone\_5\_8\_constants}), which follow from Pascadi's peer-reviewed 2026 dispersion large sieve~\cite{PascadiFMP} together with Selberg's $\lambda_1 \ge 3/16$ bound, strictly separated from the smooth-number papers~\cite{Pascadi,Jain} and from the unrefereed preprint \texttt{arXiv:2505.00653v2}.
+
+\item \textbf{Moving-cutoff shortfall and $\operatorname{sech}^2$ lattice resonance (Section~\ref{sec:resonance}).}
+For two sets of size $N\gg X/(\log X)^A$ matching ordinary and Liouville-weighted counts on squarefree divisors at complementary levels, allow at most $M$ selected primes. Write $h=\log\log X$ and let $s\ge e$ solve $s\log s-s=A-1$. The sharp shortfall from one is $(2/s+o(1))M^2/h$ for $1\le M=o(\sqrt h)$, with $s=e$ at $A=1$. Above the square-root scale a persistent gap forces the golden-ratio tail of Theorem~\ref{thm:golden-tail}. At $M/\sqrt h\to C\in(0,\infty)$ suppose each composite has a prime factor at most $X^{4/M}$ and each integer has at most two distinct prime factors above that cutoff. With $\alpha=C\sqrt{2/s}$ the limiting optimal gap is $2/(1+\mathcal E(\alpha))$ by Theorem~\ref{lat:curve}. It equals $\operatorname{sech}^2\alpha$ when $\pi^2/(4\alpha^2)$ is a positive integer and is strictly smaller otherwise.
+
+\item \textbf{Zero-Pascadi composite bound below five (Section~\ref{sec:zeropascadi}).}
+Inside the internal Volume~11 moving-cutoff decomposition (\texttt{elevenmain.tex}, taken as stated), we replace the unrefereed preprint \texttt{arXiv:2505.00653v2} entirely by peer-reviewed large-moduli estimates~\cite{Lichtman,MaynardI,MaynardII,Fouvry} and certify
+\[
+  \limsup S_{100} < 4.9939 < 5
+  \qquad\text{and}\qquad
+  \limsup S_2 < 4.6448
+\]
+(closing $90.9\%$ of the gap between the classical Bombieri--Vinogradov baseline $7.0612$ and the preprint-conditional baseline $4.7872$, and still certifying $S_{100} < 4.9952$ with completely unmodified linear sieves and the Lean-sealed Volume~9 tail), with all final rational assemblies sealed in \texttt{Conf2Round21/Island2.lean}.
+\end{enumerate}
+
+\subsection{External-input provenance ledger}
+
+To keep unconditional, peer-reviewed, and preprint-conditional claims strictly separated throughout the manuscript, Table~\ref{tab:p05-provenance} summarizes the external-input tier and Lean~4 formalization scope of each section.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}
+\hline
+Section & Main quantitative bound & External-input tier & Lean~4 seal (0~\texttt{sorry}) \\
+\hline
+\ref{sec:ceiling} & Prime-fraction gap $< 23/33$ ($X^{0.53}$) & Elementary / none & \texttt{Conf2Round13.Island1*}, \texttt{R14.I1} \\
+\ref{sec:cone} & Cone $s_{\max} = 66/107$, rate $41/107$ & Peer-reviewed~\cite{DI,KS} & \texttt{Conf2Round12.Island2} \\
+\ref{sec:cone} & Comparison cone $s_{\max} = 5/8$ & Peer-reviewed~\cite{PascadiFMP} + Selberg & \texttt{cone\_5\_8\_constants} \\
+\ref{sec:resonance} & $(2/e + o(1))M^2/h$ and $\operatorname{sech}^2\alpha$ & Classical (Mertens / entire $f$) & External analytic proof \\
+\ref{sec:zeropascadi} & $S_{100} < 4.9939$, $S_2 < 4.6448$ & Peer-reviewed~\cite{Lichtman,MaynardI,MaynardII,Fouvry} & \texttt{Conf2Round21.Island2} \\
+\hline
+\end{tabular}
+\caption{Provenance separation and formalization scope across Sections~\ref{sec:ceiling}--\ref{sec:zeropascadi}. Internal framework decompositions (such as Volume~11 \texttt{elevenmain.tex} in Section~\ref{sec:zeropascadi}) and external directed-rounding numerical enclosures are documented explicitly in each section.}
+\label{tab:p05-provenance}
+\end{table}

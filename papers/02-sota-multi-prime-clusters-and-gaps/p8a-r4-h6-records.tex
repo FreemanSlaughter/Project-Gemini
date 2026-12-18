@@ -1,4 +1,4 @@
-\section{Quadruply densely divisible equidistribution, explicit \texorpdfstring{$H_2,\ldots,H_7$}{H2..H7}, and the first explicit all-\texorpdfstring{$m$}{m} bound below rate \texorpdfstring{$4$}{4}}
+\section{Quadruply densely divisible equidistribution, explicit \texorpdfstring{$H_2,\ldots,H_8$}{H2..H8}, and the first explicit all-\texorpdfstring{$m$}{m} bound below rate \texorpdfstring{$4$}{4}}
 \label{sec:p8a-r4-h6}
 
 Section~\ref{sec:p8a-r2} used the doubly densely divisible equidistribution
@@ -19,20 +19,21 @@ $1/4+7/600 = 0.261667$) with zero $2026$ preprints. Combining our $35$-digit
 with the shortened admissible windows of Propositions~\ref{prop:wheel},
 \ref{prop:shifts}, and~\ref{prop:triplewheel} sharpens every peer-reviewed-inputs
 bound for $H_2,\ldots,H_5$ and establishes the first explicit certified upper
-bounds for $H_6$ and $H_7$.
+bounds for $H_6$, $H_7$, and $H_8$.
 
 \begin{theorem}\label{thm:p8a-r4-h6}
 Using only peer-reviewed external theorems (\cite{Polymath8a},
 \cite{Bombieri1965,Vinogradov1965}, \cite{Polymath8b}, and
-\cite[Theorem~1]{RosserSchoenfeld1962} for standalone $H_5,H_6,H_7$ diameters),
+\cite[Theorem~1]{RosserSchoenfeld1962} for standalone $H_5,\ldots,H_8$ diameters),
 the following Dickson--Hardy--Littlewood statements hold unconditionally:
 \begin{gather*}
   \mathrm{DHL}[2{,}520,3], \qquad
   \mathrm{DHL}[121{,}000,4], \qquad
-  \mathrm{DHL}[5{,}660{,}000,5], \\
-  \mathrm{DHL}[268{,}000{,}000,6], \qquad
+  \mathrm{DHL}[5{,}660{,}000,5], \qquad
+  \mathrm{DHL}[268{,}000{,}000,6], \\
   \mathrm{DHL}[13{,}600{,}000{,}000,7], \qquad
-  \mathrm{DHL}[656{,}000{,}000{,}000,8].
+  \mathrm{DHL}[656{,}000{,}000{,}000,8], \qquad
+  \mathrm{DHL}[34{,}000{,}000{,}000{,}000,9].
 \end{gather*}
 Consequently, standalone positive-prime and Rosser--Schoenfeld certificates
 yield
@@ -42,8 +43,13 @@ yield
   H_4 &\le 99{,}678{,}546, \\
   H_5 &\le 5{,}973{,}999{,}998, &
   H_6 &\le 358{,}299{,}999{,}998, &
-  H_7 &\le 19{,}903{,}999{,}999{,}998.
+  H_7 &\le 19{,}903{,}999{,}999{,}998,
 \end{align*}
+together with the first explicit peer-reviewed-inputs nine-prime cluster bound
+\[
+  H_8 \;\le\; 1{,}168{,}999{,}999{,}999{,}998
+  \qquad (\text{at } k=34\times 10^{12},\; Q=1.203\times 10^{15}).
+\]
 Combining the same six $\mathrm{DHL}[k,m+1]$ theorems with the finite
 admissible sets of Propositions~\ref{prop:wheel}, \ref{prop:shifts},
 and~\ref{prop:triplewheel} yields the sharper unconditional
@@ -94,12 +100,16 @@ overestimation.
 
 \subsection{Certified parameters and Lean 4 verification}
 
-Table~\ref{tab:p8a-r4-h6} lists all six exact rational enclosures recorded in
-\texttt{r23\_rime\_p8a\_r4\_records.json} (SHA-256 prefix \texttt{2070cde9})
-and \texttt{r23\_rime\_h7\_and\_allm\_stadlmann.json} (SHA-256 prefix
-\texttt{f54d0e5b}), verified with failing red controls at $m+1/20$ by
-\texttt{r23\_rime\_p8a\_r4\_check.py} and
-\texttt{r23\_rime\_h7\_and\_allm\_check.py}. Notice that even on
+Table~\ref{tab:p8a-r4-h6} lists all seven exact rational enclosures. The
+certificates are stored in \texttt{r23\_rime\_p8a\_r4\_records.json} (SHA-256
+prefix \texttt{2070cde9}), the $H_7$ file
+\texttt{r23\_rime\_h7\_and\_allm\_stadlmann.json} (prefix \texttt{f54d0e5b}),
+and \texttt{r25\_rime\_p8a\_r4\_h8.json} (prefix \texttt{a6bdfb30}), each
+checked with failing red controls at $m+1/20$ (plus smaller-$k$ and tight-$Q$
+red controls for $H_8$) by \texttt{r23\_rime\_p8a\_r4\_check.py},
+\texttt{r23\_rime\_h7\_and\_allm\_check.py}, and the zero-float pure-rational
+script \texttt{r25\_rime\_p8a\_r4\_h8\_check.py} (prefix \texttt{3074f955}).
+Notice that even on
 $H_2,\ldots,H_5$, all four bounds improve substantially on the peer-reviewed
 $\mathcal{D}^{(2)}$ bounds of Section~\ref{sec:p8a-r2} and
 Proposition~\ref{prop:windows}, and beat \cite{Stadlmann2025} by factors of
@@ -116,7 +126,8 @@ $3$ & $121{,}000$ & $0.2616506$ & $11.48558744$ & $2.35\cdot 10^{-5}$ & $1{,}640
 $4$ & $5{,}660{,}000$ & $0.2616596$ & $15.29270368$ & $5.63\cdot 10^{-6}$ & $99{,}678{,}546$ & $\mathbf{93{,}366{,}706}$ \\
 $5$ & $268{,}000{,}000$ & $0.2616596$ & $19.11725031$ & $1.71\cdot 10^{-6}$ & $5{,}973{,}999{,}998$ & $\mathbf{5{,}675{,}557{,}918}$ \\
 $6$ & $13{,}600{,}000{,}000$ & $0.2616596$ & $22.94330708$ & $8.89\cdot 10^{-6}$ & $358{,}299{,}999{,}998$ & $\mathbf{348{,}441{,}374{,}458}$ \\
-$7$ & $656{,}000{,}000{,}000$ & $0.2616596$ & $26.76888358$ & $1.08\cdot 10^{-5}$ & $19{,}903{,}999{,}999{,}998$ & $\mathbf{19{,}578{,}686{,}782{,}334}$
+$7$ & $656{,}000{,}000{,}000$ & $0.2616596$ & $26.76888358$ & $1.08\cdot 10^{-5}$ & $19{,}903{,}999{,}999{,}998$ & $\mathbf{19{,}578{,}686{,}782{,}334}$ \\
+$8$ & $34{,}000{,}000{,}000{,}000$ & $0.2616612$ & $30.65902104$ & $2.08\cdot 10^{-5}$ & $\mathbf{1{,}168{,}999{,}999{,}999{,}998}$ & ---
 \end{tabular}
 \caption{Certified $100\%$-peer-reviewed-inputs bounds from Polymath8a
 \cite{Polymath8a} $\mathcal{D}^{(4)}(X^\delta)$ ($600\varpi+180\delta<7$).
@@ -135,7 +146,8 @@ with $m<\rho(Q^--L^+)<m+1/20$), all three standalone Rosser--Schoenfeld brackets
 (\texttt{rime\_rs62\_h5\_k268M}, \texttt{rime\_rs62\_h6\_k13600M},
 \texttt{rime\_rs62\_h7\_k656B}), and the all-$m$ rational assembly
 (\texttt{stadlmann\_allm\_97}) are machine-checked with zero \texttt{sorry} in
-\texttt{Conf2Round23/Island1.lean} (SHA-256 prefix \texttt{7690b210}), together
+\texttt{Conf2Round23/Island1.lean} (final bundle $66$ theorems, SHA-256 prefix
+\texttt{24fc712d}), together
 with the finite cover arithmetic of Propositions~\ref{prop:wheel},
 \ref{prop:shifts}, and~\ref{prop:centerwheel}
 (\texttt{shifts\_integer\_targets}, \texttt{d4\_q8\_and\_center\_gap}). The
@@ -145,23 +157,27 @@ Lean kernel.
 \end{leanbox}
 
 \begin{proof}[Proof of Theorem~\ref{thm:p8a-r4-h6}]
-For each $m\in\{2,\dots,7\}$, the JSON certificates store exact rational
+For each $m\in\{2,\dots,8\}$, the JSON certificates store exact rational
 parameters $(\varpi,\delta,c,T,h_0,\dots,h_{47})$ together with $35$-digit
 \texttt{mpmath.iv}-certified endpoints $Q^-$ and $L^+$ satisfying
-$600\varpi+180\delta=6.99936<7$ (and the remaining three Polymath8a linear
+$600\varpi+180\delta\le 6.99972<7$ (and the remaining three Polymath8a linear
 inequalities) and $\rho(Q^--L^+)>m$, proving $\mathrm{DHL}[k,m+1]$.
 For $m=2,3,4$, an exact prime sieve verifies that the first $k$ positive primes
 exceeding $k$ lie in $[2{,}521,\,26{,}267]$, $[121{,}001,\,1{,}761{,}601]$, and
 $[5{,}660{,}003,\,105{,}338{,}549]$, giving the standalone diameters.
-For $m=5,6,7$, $40$-digit \texttt{mpmath.iv} evaluation of
+For $m=5,6,7,8$, $40$-digit \texttt{mpmath.iv} (and pure-rational
+$\operatorname{artanh}$ for $m=8$) evaluation of
 \cite[Theorem~1]{RosserSchoenfeld1962} certifies
 $\pi(6{,}242{,}000{,}000) > 268{,}000{,}000 + \pi(268{,}000{,}000)$ (slack
 $8{,}969.72$),
 $\pi(371{,}900{,}000{,}000) > 13{,}600{,}000{,}000 + \pi(13{,}600{,}000{,}000)$
-(slack $871{,}588.13$), and
+(slack $871{,}588.13$),
 $\pi(20{,}560{,}000{,}000{,}000) > 656{,}000{,}000{,}000 + \pi(656{,}000{,}000{,}000)$
-(slack $205{,}127{,}097.43$), giving standalone diameters
-$5{,}973{,}999{,}998$, $358{,}299{,}999{,}998$, and $19{,}903{,}999{,}999{,}998$.
+(slack $205{,}127{,}097.43$), and
+$\pi(1{,}203{,}000{,}000{,}000{,}000) > 34{,}000{,}000{,}000{,}000 + \pi(34{,}000{,}000{,}000{,}000)$
+(pure-rational slack $130{,}029{,}711.1$), giving standalone diameters
+$5{,}973{,}999{,}998$, $358{,}299{,}999{,}998$, $19{,}903{,}999{,}999{,}998$,
+and $1{,}168{,}999{,}999{,}999{,}998$.
 Substituting Propositions~\ref{prop:wheel}, \ref{prop:shifts},
 and~\ref{prop:triplewheel} yields the joint bounds.
 \end{proof}
@@ -258,8 +274,12 @@ proving the three \texttt{Real.exp} bounds from Mathlib),
 proving the general \texttt{Real.log} bracket for all real $u>1$ and $n$), and
 \texttt{Island1Riemann.lean} ($2$ theorems, SHA-256 prefix \texttt{09f6cf35},
 proving \texttt{zpart3\_integrand\_antitone} and \texttt{integral\_le\_left\_riemann}
-with a failing right-endpoint red control). Only the final per-bin assembly
-combining the three real lemmas with the prefactor and the published theorems
-of \cite{Stadlmann2025,Polymath8b,RosserSchoenfeld1962} remain outside the Lean
-kernel.
+with a failing right-endpoint red control). Furthermore,
+\texttt{Conf2Round24/Island1.lean} (SHA-256 prefix \texttt{46f9e89b}) closes the
+continuous \texttt{Z\_part3} real-integral bridge directly in Mathlib
+\texttt{Real} (\texttt{zpart3\_integral\_le\_zInt} and
+\texttt{zpart3\_real\_bound}, failing red control at $140308/10^6$), removing
+the last analytic gap in the $Z_{\mathrm{part3}}$ step. Only the published
+external theorems of \cite{Stadlmann2025,Polymath8b,RosserSchoenfeld1962}
+remain outside the Lean kernel.
 \end{leanbox}

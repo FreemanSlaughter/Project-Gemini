@@ -23,16 +23,23 @@ certified in $50$-to-$135$-digit interval arithmetic establish the following
 unconditional and conditional bounds:
 \begin{enumerate}
 \item \emph{Pure $1965$ Bombieri--Vinogradov ($\vartheta<1/2$, no post-$1965$
-  distribution input):}
+  distribution input) across all four orders $m=2,3,4,5$:}
   \[
-    H_2 \le H(3{,}422) \le 30{,}920,
-    \qquad
-    H_3 \le H(197{,}200) \le 2{,}552{,}202,
+  \begin{aligned}
+    H_2 &\le H(3{,}422) \le 30{,}920, &
+    H_3 &\le H(197{,}200) \le 2{,}552{,}202, \\
+    H_4 &\le H(11{,}100{,}000) \le 210{,}799{,}998, &
+    H_5 &\le H(622{,}000{,}000) \le 14{,}403{,}999{,}998,
+  \end{aligned}
   \]
-  strictly surpassing both \cite[Theorem~2]{Lewulis2026}
-  ($31{,}140$ at $k=3{,}438$ and $2{,}560{,}022$ at $k=197{,}454$) and the
+  strictly surpassing \cite[Theorem~2]{Lewulis2026}
+  ($31{,}140$ at $k=3{,}438$ and $2{,}560{,}022$ at $k=197{,}454$), the
   shortened-window variants of Section~\ref{sec:shorter}
-  ($31{,}072$ and $2{,}555{,}504$).
+  ($31{,}072$ and $2{,}555{,}504$), and the one-dimensional enlarged-simplex
+  pure-BV records of Section~\ref{sec:bv-enlarged}
+  ($222{,}748{,}368$ at $k=11.45\mathrm{M}$ and
+  $16{,}662{,}999{,}998$ at $k=656\mathrm{M}$, cutting $11.95\mathrm{M}$ off
+  $H_4$ and $2.259\times 10^9$ off $H_5$).
 \item \emph{Standard unit simplex ($\varepsilon=0$):}
   \[
     M_{447} > 6,
@@ -180,8 +187,8 @@ $\sqrt{Q_{\mathrm{good}}}\ge\sqrt{Q_{\mathrm{lo}}}-\sqrt{M_k^{\mathrm{ub}}M_{\ma
 
 \subsection{Certified rational enclosures, red controls, and admissible tuples}
 
-Table~\ref{tab:poly-b3} summarizes all eleven certified $B_3$ records
-and three failing red controls, archived with their companion tuples, wheel
+Table~\ref{tab:poly-b3} summarizes all thirteen certified $B_3$ records
+and four failing red controls, archived with their companion tuples, wheel
 checker, and standalone verifiers in the paper directory:
 \begin{itemize}
 \item \texttt{r23\_poly\_b3\_records.json} (\texttt{baccfdb1}):
@@ -196,6 +203,12 @@ checker, and standalone verifiers in the paper directory:
   plus the deterministic endpoint-tight C++ greedy wheel
   \texttt{r23\_\allowbreak h4\_\allowbreak 5480k\_\allowbreak wheel.cpp} (\texttt{0d92fdb3}) for
   $H_4\le 90{,}246{,}556$.
+\item \texttt{r25\_bv\_poly\_b3\_h45\_records.json} (\texttt{6cb9c0d1}):
+  $80$-to-$95$-digit pure-$1965$-BV certificates for $H_4$ and $H_5$ plus the
+  failing control \texttt{BV\_PB3\_H4\_RED}, checked with pure-rational artanh
+  Rosser--Schoenfeld Theorem~1 bounds (and two failing \texttt{--red} controls)
+  by \texttt{r25\_\allowbreak bv\_\allowbreak poly\_\allowbreak b3\_\allowbreak h45\_\allowbreak verify.py}
+  (\texttt{b33f32a2}).
 \end{itemize}
 Each $\mathcal{D}^{(4)}$ pair $(\varpi,\delta)$ satisfies all four
 Polymath8a Theorem~2.4(i) inequalities ($600\varpi+180\delta\le 6.9984<7$,
@@ -210,6 +223,8 @@ $2\rho(1+\varepsilon)<1$ with $\rho=1/4+\varpi$.
 \textbf{ID} & \textbf{Track} & $k$ & $\varepsilon$ & \textbf{Certified score} & \textbf{Margin} & \textbf{Certified span} \\ \hline
 \texttt{BV\_PB3\_H2} & Pure BV & $3{,}422$ & $1/250$ & $Q_{\mathrm{lo}}=8.00037330$ & $+3.73\cdot 10^{-4}$ & $\mathbf{30{,}920}$ ($480$ pr.) \\
 \texttt{BV\_PB3\_H3} & Pure BV & $197{,}200$ & $1/1000$ & $Q_{\mathrm{lo}}=12.00068367$ & $+6.84\cdot 10^{-4}$ & $\mathbf{2{,}552{,}202}$ ($17{,}750$ pr.) \\
+\texttt{BV\_PB3\_H4} & Pure BV & $11.1\mathrm{M}$ & $1/1000$ & $Q_{\mathrm{lo}}=16.00139781$ & $+1.40\cdot 10^{-3}$ & $\mathbf{210{,}799{,}998}$ (RS62) \\
+\texttt{BV\_PB3\_H5} & Pure BV & $622\mathrm{M}$ & $1/1000$ & $Q_{\mathrm{lo}}=20.00386137$ & $+3.86\cdot 10^{-3}$ & $\mathbf{14{,}403{,}999{,}998}$ (RS62) \\
 \texttt{STD\_PB3\_M6} & Unit ($\varepsilon=0$) & $447$ & $0$ & $Q_{\mathrm{lo}}=6.00036216$ & $+3.62\cdot 10^{-4}$ & $\mathbf{3{,}210}$ ($86$ pr.) \\
 \texttt{STD\_PB3\_M8} & Unit ($\varepsilon=0$) & $3{,}490$ & $0$ & $Q_{\mathrm{lo}}=8.00358645$ & $+3.59\cdot 10^{-3}$ & $\mathbf{31{,}842}$ ($487$ pr.) \\
 \texttt{STD\_PB3\_M12} & Unit ($\varepsilon=0$) & $201{,}800$ & $0$ & $Q_{\mathrm{lo}}=12.00554776$ & $+5.55\cdot 10^{-3}$ & $\mathbf{2{,}661{,}900}$ ($18{,}127$ pr.) \\
@@ -221,18 +236,21 @@ $2\rho(1+\varepsilon)<1$ with $\rho=1/4+\varpi$.
 \texttt{D4\_PB3\_H7} & $\mathcal{D}^{(4)}$ & $605\mathrm{B}$ & $1/1000$ & $\rho Q_{\mathrm{good}}=7.01716248$ & $+1.72\cdot 10^{-2}$ & $\mathbf{18{,}300{,}380{,}999{,}998}$ (RS62) \\ \hline
 \texttt{STD\_PB3\_M6\_RED} & Red ($\varepsilon=0$) & $435$ & $0$ & $Q_{\mathrm{lo}}=5.91792773$ & $-0.0821$ & fail control \\
 \texttt{BV\_PB3\_H2\_RED} & Red (BV) & $3{,}360$ & $1/250$ & $Q_{\mathrm{lo}}=7.97479147$ & $-0.0252$ & fail control \\
-\texttt{STD\_PB3\_M12\_RED} & Red ($\varepsilon=0$) & $194{,}000$ & $0$ & $Q_{\mathrm{lo}}=10.04242761$ & $-1.9576$ & fail control
+\texttt{STD\_PB3\_M12\_RED} & Red ($\varepsilon=0$) & $194{,}000$ & $0$ & $Q_{\mathrm{lo}}=10.04242761$ & $-1.9576$ & fail control \\
+\texttt{BV\_PB3\_H4\_RED} & Red (BV) & $10.8\mathrm{M}$ & $1/1000$ & $Q_{\mathrm{lo}}=15.97430593$ & $-0.0257$ & fail control
 \end{tabular}
 \caption{Certified $50$-to-$135$-digit \texttt{mpmath.iv} smooth polynomial
 $B_3$ ($1,Z_2,Z_3$) records and red controls in
-\texttt{r23\_poly\_b3\_records.json} (\texttt{baccfdb1}) and
-\texttt{r23\_poly\_b3\_h4567\_records.json} (\texttt{40f61d95}). On the
+\texttt{r23\_poly\_b3\_records.json} (\texttt{baccfdb1}),
+\texttt{r23\_poly\_b3\_h4567\_records.json} (\texttt{40f61d95}), and
+\texttt{r25\_bv\_poly\_b3\_h45\_records.json} (\texttt{6cb9c0d1}). On the
 $\mathcal{D}^{(4)}$ track, $(\varpi,\delta)$ equals
 $(579/50000,\,3/12500)$ for $H_2$, $(291/25000,\,1/20000)$ for $H_3$,
 $(2331/200000,\,3/100000)$ for $H_4$, and $(11659/1000000,\,1/100000)$ for
-$H_5,H_6,H_7$. Each $H_5$--$H_7$ span is a standalone pure-rational
-Rosser--Schoenfeld Theorem~1 bound ($Q-k-2$ at
-$Q=5{,}951\mathrm{M}$, $337{,}884\mathrm{M}$, and $18{,}905{,}381\mathrm{M}$).}
+$H_5,H_6,H_7$. Each pure-BV $H_4$--$H_5$ and $\mathcal{D}^{(4)}$ $H_5$--$H_7$
+span is a standalone pure-rational Rosser--Schoenfeld Theorem~1 bound
+($Q-k-2$ at $Q=221.9\mathrm{M}$, $15{,}026\mathrm{M}$, $5{,}951\mathrm{M}$,
+$337{,}884\mathrm{M}$, and $18{,}905{,}381\mathrm{M}$).}
 \label{tab:poly-b3}
 \end{table}
 
@@ -255,26 +273,94 @@ controls at $Q-5\mathrm{M}$ and $Q-50\mathrm{M}$). For $H_4$,
 \texttt{r23\_h4\_5480k\_wheel.cpp} deterministically verifies an admissible
 $5{,}480{,}000$-tuple of even integers in $[-46{,}180{,}124,\,44{,}066{,}432]$
 (span $90{,}246{,}556$, endpoint-tight; standalone primes in
-$(5{,}480{,}000,\,101{,}807{,}707]$ give $96{,}327{,}698$).
+$(5{,}480{,}000,\,101{,}807{,}707]$ give $96{,}327{,}698$). Finally,
+\texttt{r25\_\allowbreak bv\_\allowbreak poly\_\allowbreak b3\_\allowbreak h45\_\allowbreak verify.py}
+checks the pure-$1965$-BV $H_4$ and $H_5$ rows ($2\rho(1+\varepsilon)<1$,
+$Q_{\mathrm{lo}}>4m$, pure-rational artanh Rosser--Schoenfeld Theorem~1
+slack $+1{,}115$ at $Q=221.9\mathrm{M}$ and $+35{,}569$ at
+$Q=15{,}026\mathrm{M}$, plus the failing control at $k=10.8\mathrm{M}$ and
+two built-in \texttt{--red} controls).
 \end{proof}
 
-\begin{leanbox}[Lean 4 Verification]{Conf2Round23.Island1 \& Island1B3}
+\subsection{Zero-oracle pure-integer independent verification}
+\label{subsec:poly-b3-zero-oracle}
+
+To eliminate third-party interval-library trust (\texttt{mpmath.iv} and
+\texttt{Arb}) completely on the $H_2$ and $M_{447}>6$ benchmarks, we built two
+standalone Python-stdlib-only verifiers archived alongside Table~\ref{tab:poly-b3}
+(zero \texttt{mpmath}, zero \texttt{Arb}, zero \texttt{numpy}, zero
+floating-point arithmetic, and zero hardcoded transcendental constants):
+\begin{enumerate}
+\item \emph{First-principles pure-\texttt{Fraction} excision chain for
+  \texttt{D4\_PB3\_H2}}
+  (\texttt{r25\_\allowbreak d4\_\allowbreak h2\_\allowbreak qgood\_\allowbreak first\_\allowbreak principles.json},
+  \texttt{ed7658eb};
+  \texttt{r25\_\allowbreak d4\_\allowbreak h2\_\allowbreak qgood\_\allowbreak first\_\allowbreak principles\_\allowbreak verify.py},
+  \texttt{ec483184}, $0.42\mathrm{s}$ under \texttt{python3 -I}):
+  directly from raw \texttt{coeffs\_int}, exact rational interval Horner
+  enclosure over $256$ boxes plus Lemma~\ref{lem:b3-simplex-env} certifies
+  $M_{\max}\le 3523470617/500000000 = 7.046941234$; $64$ contiguous rational
+  $v$-bins covering $[\delta/\rho,T]$ ($40$ panels per side, each verified
+  telescoping $\sum p_{\mathrm{cell}} = 1$ identically via the exact cell mass
+  $p_{\mathrm{cell}}([t_a,t_b])=\frac{1+aT}{T}\frac{t_b-t_a}{(1+at_a)(1+at_b)}$)
+  together with a proved halving--Taylor upper bracket for $\exp$ and exact
+  integer $2517$-th powering certify
+  $P_{\mathrm{bad}}\le 146741313/10^{18}\approx 1.4674\cdot 10^{-10}$; exact
+  $\operatorname{artanh}$ brackets at $2517=2^{11}\cdot(2517/2048)$ give
+  $\log 2517\le 7830822995135315869/10^{18}$ and
+  $M_{2517}^{\mathrm{ub}}\le 7873105081935361/10^{15}$; and the pure algebraic
+  squared inequality $(Q_{\mathrm{lo}}+Q_{\mathrm{good}}-L)^2\ge 4Q_{\mathrm{lo}}Q_{\mathrm{good}}$
+  (zero square-root oracle) yields
+  $Q_{\mathrm{good}}\ge 76462635657/10^{10}$ and
+  $\rho Q_{\mathrm{good}}=2+54811757903/(5\cdot 10^{14})\approx 2.0001096235>2$.
+  All three built-in \texttt{--red} controls (\texttt{M\_max<=7}, deleted
+  $v$-bin, and inflated $Q_{\mathrm{good}}$) exit with status~$1$.
+\item \emph{Full fixed-point pure-integer replay of $I$, $J$, $Q_{\mathrm{lo}}$,
+  and $Q_{\mathrm{good}}$}
+  (\texttt{r25\_\allowbreak poly\_\allowbreak b3\_\allowbreak zero\_\allowbreak oracle\_\allowbreak verify.py},
+  \texttt{428cbb11}; summary \texttt{r25\_\allowbreak poly\_\allowbreak b3\_\allowbreak zero\_\allowbreak oracle.json},
+  \texttt{f89c1c69}):
+  using outward-rounded Python integer intervals $[a/10^{40},\,b/10^{40}]$
+  (computing $\pi$ via Machin's formula, $\log 2$ via $\operatorname{artanh}$,
+  and Euler's $\gamma$ via $\mathrm{Ci}(56)$ series--asymptotic matching at
+  startup), this verifier independently replays all Fourier harmonics,
+  two-stage tails, Leibniz piecewise-linear enclosures, and Chernoff wrap
+  bounds directly from raw \texttt{coeffs\_int}, matching Table~\ref{tab:poly-b3}
+  to all ten decimal digits across all five checked rows:
+  \texttt{STD\_PB3\_M6} ($6.0003621604$),
+  \texttt{STD\_PB3\_M6\_RED} ($5.9179277299$),
+  \texttt{D4\_PB3\_H2} ($Q_{\mathrm{lo}}=7.6501384437$,
+  $I_{\mathrm{lo}}=0.1168968963$, piped straight into the pure-\texttt{Fraction}
+  $Q_{\mathrm{good}}$ verifier above),
+  \texttt{BV\_PB3\_H2} ($8.0003733048$), and
+  \texttt{BV\_PB3\_H2\_RED} ($7.9747914663$), with its \texttt{--red} control
+  exiting with status~$1$.
+\end{enumerate}
+
+\begin{leanbox}[Lean 4 Verification]{Conf2Round23.Island1/B3 \& Conf2Round25.Island1/H4567}
 The first seven $B_3$ record rows ($k\le 201{,}800$), all three failing red
 controls, all four Polymath8a Theorem~2.4(i) inequalities on
 \texttt{D4\_PB3\_H2} and \texttt{D4\_PB3\_H3}, and all seven tuple span
 identities of Table~\ref{tab:poly-b3} are machine-checked with zero
 \texttt{sorry} in \texttt{Conf2Round23/Island1.lean}
-(\texttt{poly\_b3\_records}, SHA-256 prefix \texttt{ef9e2d14}; alongside our
-Cycle~1 $\mathcal{D}^{(4)}$ checks \texttt{p8a\_d4\_h2\_k2580} through
-\texttt{p8a\_d4\_h5\_k290000000} and \texttt{rs62\_h5\_k290000000} from
-\texttt{r23\_p8a\_d4\_records.json}, \texttt{b92c6b94}). In addition, both
-first-principles real-analysis cores (Lemmas~\ref{lem:b3-l2-rev}
-and~\ref{lem:b3-simplex-env}) are proved oracle-free in Lean~4 + Mathlib in
-\texttt{Conf2Round23/Island1B3.lean} (\texttt{reverse\_triangle\_core},
-\texttt{reverse\_triangle\_sqrt}, \texttt{power\_sums\_order}, and
-\texttt{b3\_envelope}, SHA-256 prefix \texttt{f226c40c}, zero \texttt{sorry}).
-The four $H_4$--$H_7$ rows are replayed in pure rational arithmetic by
-\texttt{r23\_\allowbreak poly\_\allowbreak b3\_\allowbreak h4567\_\allowbreak verify.py}
-(\texttt{b2bc6c61}); the \texttt{mpmath.iv} enclosures, finite tuple sieves,
-and external published theorems remain outside the Lean kernel.
+(\texttt{poly\_b3\_records} alongside \texttt{p8a\_d4\_h2\_k2580} through
+\texttt{rs62\_h5\_k290000000}; final Round~23 bundle $66$ theorems, SHA-256
+prefix \texttt{24fc712d}). All four $H_4$--$H_7$ rows of Table~\ref{tab:poly-b3}
+(all four Polymath8a inequalities, $2\rho(1+\varepsilon)<1$,
+$Q_{\mathrm{good}}=Q_{\mathrm{lo}}-\mathrm{loss}$, $m<\rho Q_{\mathrm{good}}<m+1/20$,
+and span arithmetic, with failing red control $m=7\to 8$) are sealed with zero
+\texttt{sorry} in \texttt{Conf2Round25/Island1B3H4567.lean} ($4$ theorems,
+SHA-256 prefix \texttt{3d327f4a}). Furthermore, both real-analysis cores
+(Lemmas~\ref{lem:b3-l2-rev} and~\ref{lem:b3-simplex-env}) are proved
+oracle-free in \texttt{Conf2Round23/Island1B3.lean}
+(\texttt{reverse\_triangle\_core}, \texttt{reverse\_triangle\_sqrt},
+\texttt{power\_sums\_order}, \texttt{b3\_envelope}, SHA-256 prefix
+\texttt{f226c40c}), and the pure-\texttt{Fraction} excision cores (\texttt{p\_cell\_identity},
+\texttt{p\_cell\_telescope}, and \texttt{algebraic\_qgood\_sqrt}) together with
+the pure-1965-BV $H_4$--$H_5$ rational gates (\texttt{bv\_poly\_b3\_h45\_gates},
+with failing red control $159743059325/10^{10} < 16$) are proved in
+\texttt{Conf2Round25/Island1.lean} ($34$ theorems, SHA-256 prefix
+\texttt{91208e93}, zero \texttt{sorry}). The pure-integer and
+\texttt{mpmath.iv} enclosures, finite tuple sieves, Rosser--Schoenfeld artanh
+brackets, and external published theorems remain outside the Lean kernel.
 \end{leanbox}

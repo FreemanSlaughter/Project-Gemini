@@ -1,0 +1,59 @@
+{
+ "red": "--red asks this upper price to pass at 125",
+ "tier": "finite rational checks",
+ "framework": "CB24 030 half-width with marked sign imbalance below 1e-12 and Buchstab density bound",
+ "mesh": 10000,
+ "scale": 1000000000000000,
+ "buchstab_mesh": 300000,
+ "interval": [
+  561458547802282,
+  561460419336208
+ ],
+ "rows": [
+  {
+   "t": 125,
+   "first6000": {
+    "num": 21631122371,
+    "den": 500000000000
+   },
+   "tail": {
+    "num": 725501,
+    "den": 1000000000000
+   },
+   "total": {
+    "num": 21631485121,
+    "den": 500000000000
+   }
+  },
+  {
+   "t": 126,
+   "first6000": {
+    "num": 8017137443,
+    "den": 200000000000
+   },
+   "tail": {
+    "num": 130597,
+    "den": 200000000000
+   },
+   "total": {
+    "num": 40086340199,
+    "den": 1000000000000
+   }
+  },
+  {
+   "t": 127,
+   "first6000": {
+    "num": 9283813269,
+    "den": 250000000000
+   },
+   "tail": {
+    "num": 587759,
+    "den": 1000000000000
+   },
+   "total": {
+    "num": 18567920417,
+    "den": 500000000000
+   }
+  }
+ ]
+}

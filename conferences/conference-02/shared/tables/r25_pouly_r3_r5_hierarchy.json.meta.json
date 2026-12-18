@@ -1,0 +1,5 @@
+{
+  "tier": "self-contained-combinatorial-model",
+  "framework": "Finite-Grid-BV-Pouly",
+  "note": "Round 25 3-arm zero-float exact QQ Odd-Pouly Spectral Hierarchy (n=23->25 strict-half R(3) crossing + n=23 m=10 M=2 Chowla=0 & R(1)=0 anti-correlation blocking R(3)<=-13/10 & R(5)<=-69/10)"
+}

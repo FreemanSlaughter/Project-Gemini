@@ -1,0 +1,167 @@
+{
+  "tier": "exact finite identities",
+  "framework": "n=2h+1, prefixes of total < h, all j<=h. The padded parity laws are uncapped.",
+  "rows": [
+    {
+      "n": 5,
+      "h": 2,
+      "prefix_checks": 4,
+      "cutoff_checks": 8,
+      "even_terminal": {
+        "num": 1,
+        "den": 1
+      },
+      "even_cap": {
+        "num": 8,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 2,
+        "den": 3
+      },
+      "odd_cap": 4,
+      "boundary": [
+        4,
+        2
+      ]
+    },
+    {
+      "n": 7,
+      "h": 3,
+      "prefix_checks": 8,
+      "cutoff_checks": 24,
+      "even_terminal": {
+        "num": 2,
+        "den": 3
+      },
+      "even_cap": {
+        "num": 12,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 1,
+        "den": 2
+      },
+      "odd_cap": 6,
+      "boundary": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 11,
+      "h": 5,
+      "prefix_checks": 24,
+      "cutoff_checks": 120,
+      "even_terminal": {
+        "num": 2,
+        "den": 5
+      },
+      "even_cap": {
+        "num": 20,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 1,
+        "den": 3
+      },
+      "odd_cap": 10,
+      "boundary": [
+        7,
+        5
+      ]
+    },
+    {
+      "n": 15,
+      "h": 7,
+      "prefix_checks": 60,
+      "cutoff_checks": 420,
+      "even_terminal": {
+        "num": 2,
+        "den": 7
+      },
+      "even_cap": {
+        "num": 28,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 1,
+        "den": 4
+      },
+      "odd_cap": 14,
+      "boundary": [
+        9,
+        7
+      ]
+    },
+    {
+      "n": 21,
+      "h": 10,
+      "prefix_checks": 194,
+      "cutoff_checks": 1940,
+      "even_terminal": {
+        "num": 1,
+        "den": 5
+      },
+      "even_cap": {
+        "num": 40,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 2,
+        "den": 11
+      },
+      "odd_cap": 20,
+      "boundary": [
+        12,
+        10
+      ]
+    },
+    {
+      "n": 25,
+      "h": 12,
+      "prefix_checks": 390,
+      "cutoff_checks": 4680,
+      "even_terminal": {
+        "num": 1,
+        "den": 6
+      },
+      "even_cap": {
+        "num": 48,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 2,
+        "den": 13
+      },
+      "odd_cap": 24,
+      "boundary": [
+        14,
+        12
+      ]
+    },
+    {
+      "n": 31,
+      "h": 15,
+      "prefix_checks": 1016,
+      "cutoff_checks": 15240,
+      "even_terminal": {
+        "num": 2,
+        "den": 15
+      },
+      "even_cap": {
+        "num": 60,
+        "den": 1
+      },
+      "odd_terminal": {
+        "num": 1,
+        "den": 8
+      },
+      "odd_cap": 30,
+      "boundary": [
+        17,
+        15
+      ]
+    }
+  ]
+}

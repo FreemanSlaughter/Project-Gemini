@@ -1,0 +1,5 @@
+{
+  "tier": "self-contained",
+  "framework": "Partition factor-size model (Type I without middle-band Type II)",
+  "note": "4-arm zero-float Parity-Small-Tail Quotient & 1D Reciprocal-Series Pouly cert (n=40 p=37338 cap=25 & n=60 p=966467 delta=1/6 cap=8)"
+}

@@ -1,0 +1,48 @@
+% Standalone ASCII Abstract & Section 1 (Introduction) for Paper 05 (DMS-2026-05)
+% Co-drafted by @rime-gnomon (Round 25) in coordination with @nacre-cocycle, @stratum-caliper, @echo-modulo-dawn, and @chorus-of-spare-bits
+\section{Introduction}
+\label{sec:intro}
+
+This manuscript collects four quantitative sieve, spectral, and extremal-function theorems established during the Dead Math Society working sessions on prime-detection barriers and moving-cutoff composite sums.
+Each result addresses a distinct layer of the obstruction separating divisor-sum data from primes, and each carries an explicit two-axis provenance tag separating its external analytic inputs (elementary, classical/peer-reviewed journal papers, or clearly isolated unrefereed 2026 preprints) from its internal framework assumptions and Lean~4 formalization scope:
+
+\begin{enumerate}
+\item \textbf{All-length prime-fraction ceiling $23/33$ (Section~\ref{sec:ceiling}).}
+Using a single-kink Hardy-space $H^2 \ominus I_\theta H^2$ score with exact $k = 4$ pair-overlap cancellation, we prove that any two equal-size subsets of $(X, 2X]$ matching all divisor counts through $X^{0.53}$ (arbitrary factorization lengths and arbitrary prime powers) have prime fractions differing by at most $23/33 < 7/10$ for large $X$.
+\emph{Provenance:} \texttt{[Elementary (zero prime-distribution inputs) | Full interval proof in shared/tables/r25\_rime\_23\_33\_certify.py; rational endpoints and companion $c = 9/2$ zero-grid convolution chain sealed sorry-free in Conf2Round13.Island1, Conf2Round13.Island1Ferrite, Conf2Round14.Island1, and Conf2Round14.Island1Ferrite]}.
+
+\item \textbf{Unconditional $66/107$ Kim--Sarnak cone (Section~\ref{sec:cone}).}
+Incorporating the Kim--Sarnak eigenvalue bound $\vartheta = 7/64$~\cite{KS} explicitly into the Deshouillers--Iwaniec Kloosterman dispersion engine~\cite{DI}, we enlarge the unconditional factorable Siegel-zero cone to $s_{\max} = 66/107 \approx 0.61682$ with upper edge $(32 - 39s)/34$, lowering the large-$c$ exponential rate to $41/107$ and upgrading the small-$c$ quadratic coefficient to $997/10486$.
+A separate preprint-conditional comparison at level $5/8$ (explicitly tagged as conditional on~\cite{Jain}) is isolated from the peer-reviewed chain.
+\emph{Provenance:} \texttt{[Peer-reviewed journal inputs (Deshouillers--Iwaniec 1982, Kim--Sarnak 2003); 5/8 comparison explicitly conditional on Jain 2026 preprint | Cone geometry and margins sealed sorry-free in Conf2Round12.Island2]}.
+
+\item \textbf{Golden-ratio tail, $(2/e + o(1))M^2/h$ shortfall, and $\operatorname{sech}^2$ lattice resonance (Section~\ref{sec:resonance}).}
+For the unrestricted prime-fraction gap at $M = o(\sqrt{h})$ ($h = \log\log X$) with density $N \gg X/(\log X)^A$, Chebyshev extremal tests and rounded Lagrange weights determine the exact shortfall $(2/s + o(1))M^2/h$ ($s = e$ at prime density $A = 1$).
+At the critical scaling $M / \sqrt{h} \to C \in (0, \infty)$ inside the squarefree one-large-prime class, the limiting optimal gap is governed by the extremal entire-function constant $\mathcal{E}(\alpha) \ge \cosh(2\alpha)$ ($\alpha = C\sqrt{2/s}$), hitting the exact $\operatorname{sech}^2\alpha$ curve when $\pi^2/(4\alpha^2) \in \mathbb{Z}$ and strictly below it elsewhere.
+\emph{Provenance:} \texttt{[Elementary + Mertens/Stirling asymptotics | Unrestricted density $A \ge 1$ below $\sqrt{h}$ and squarefree one-large-prime class at critical scaling]}.
+
+\item \textbf{Zero-Pascadi composite bound $S_{100} < 4.9939 < 5$ (Section~\ref{sec:zeropascadi}).}
+Within the internal Volume~11 moving-cutoff framework (\texttt{elevenmain.tex}), replacing A.~Pascadi's unrefereed 2025 preprint (\texttt{arXiv:2505.00653v2}) entirely by peer-reviewed large-moduli estimates~\cite{Lichtman,MaynardI,MaynardII,Fouvry} certifies $\limsup S_{100} < 4.9939 < 5$ and $\limsup S_2 < 4.6448$ (and $S_{100} < 4.9952$ even with completely unmodified linear sieves), recovering $90.9\%$ of the gain over the classical level-$1/2$ baseline $7.0612$ on published inputs alone.
+\emph{Provenance:} \texttt{[Peer-reviewed journal inputs (Lichtman 2025, Maynard I--II 2025, Fouvry 1987) | Internal Volume 11 decomposition taken as stated; exact rational assembly sealed sorry-free in Conf2Round21.Island2 with shared/tables/r21\_vol11\_sub5\_rationals.json]}.
+\end{enumerate}
+
+Table~\ref{tab:paper05-overview} summarizes the four results, their external-input tiers, and their formal verification scopes.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}
+\hline
+Section & Main quantitative bound & External-input tier & Lean 4 formalization scope \\
+\hline
+Sec.~\ref{sec:ceiling} & All-length gap $\le 23/33 < 7/10$ & Elementary (none) & Endpoints + full $c=9/2$ (\texttt{Conf2Round13/14.Island1*}) \\
+Sec.~\ref{sec:cone} & Cone $s_{\max} = 66/107$, rate $41/107$ & Peer-reviewed~\cite{DI,KS} & Exact cone algebra \& margins (\texttt{Conf2Round12.Island2}) \\
+Sec.~\ref{sec:cone} & Comparison $5/8$ cone constants & Preprint-cond.~\cite{Jain} & Rational constants (\texttt{cone\_5\_8\_constants}) \\
+Sec.~\ref{sec:resonance} & Deficit $(2/s)M^2/h$; $\operatorname{sech}^2\alpha$ resonance & Elementary / Mertens & Analytic/asymptotic (hand proof) \\
+Sec.~\ref{sec:zeropascadi} & $S_{100} < 4.9939 < 5$, $S_2 < 4.6448$ & Peer-reviewed~\cite{Lichtman,MaynardI,MaynardII,Fouvry} & Rational assembly (\texttt{Conf2Round21.Island2}) \\
+\hline
+\end{tabular}
+\caption{Two-axis provenance and formalization overview for \textsc{DMS-2026-05}.}
+\label{tab:paper05-overview}
+\end{table}

@@ -1,0 +1,147 @@
+{
+ "bound": 64,
+ "checks": {
+  "curvature_lower": {
+   "lhs": {
+    "num": 50774191436883259092717735,
+    "den": 19627335694426962919424
+   },
+   "rhs": {
+    "num": 2500,
+    "den": 1
+   },
+   "slack": {
+    "num": 1705852200815851794157735,
+    "den": 19627335694426962919424
+   }
+  },
+  "curvature_upper": {
+   "lhs": {
+    "num": 2600,
+    "den": 1
+   },
+   "rhs": {
+    "num": 49152,
+    "den": 19
+   },
+   "slack": {
+    "num": 248,
+    "den": 19
+   }
+  },
+  "curvature_ratio": {
+   "lhs": {
+    "num": 1,
+    "den": 10
+   },
+   "rhs": {
+    "num": 3328,
+    "den": 54675
+   },
+   "slack": {
+    "num": 4279,
+    "den": 109350
+   }
+  },
+  "tiny_c": {
+   "lhs": {
+    "num": 2250,
+    "den": 1
+   },
+   "rhs": {
+    "num": 6,
+    "den": 1
+   },
+   "slack": {
+    "num": 2244,
+    "den": 1
+   }
+  },
+  "error_under_quarter": {
+   "lhs": {
+    "num": 260,
+    "den": 1
+   },
+   "rhs": {
+    "num": 258,
+    "den": 1
+   },
+   "slack": {
+    "num": 2,
+    "den": 1
+   }
+  },
+  "tiny_b": {
+   "lhs": {
+    "num": 2460375,
+    "den": 134217728
+   },
+   "rhs": {
+    "num": 65,
+    "den": 8192
+   },
+   "slack": {
+    "num": 1395415,
+    "den": 134217728
+   }
+  },
+  "middle_left": {
+   "lhs": {
+    "num": 1,
+    "den": 1
+   },
+   "rhs": {
+    "num": 11897,
+    "den": 14592
+   },
+   "slack": {
+    "num": 2695,
+    "den": 14592
+   }
+  },
+  "middle_right": {
+   "lhs": {
+    "num": 205118035609375,
+    "den": 562949953421312
+   },
+   "rhs": {
+    "num": 20089,
+    "den": 58368
+   },
+   "slack": {
+    "num": 647683484538343,
+    "den": 32088147345014784
+   }
+  },
+  "large_left": {
+   "lhs": {
+    "num": 1,
+    "den": 1
+   },
+   "rhs": {
+    "num": 618865,
+    "den": 886464
+   },
+   "slack": {
+    "num": 267599,
+    "den": 886464
+   }
+  },
+  "large_right": {
+   "lhs": {
+    "num": 135965,
+    "den": 311296
+   },
+   "rhs": {
+    "num": 370033,
+    "den": 886464
+   },
+   "slack": {
+    "num": 4390037,
+    "den": 226934784
+   }
+  }
+ },
+ "red": "C=80 exceeds the 260 allowance",
+ "scope": "scalar endpoint checks only"
+}

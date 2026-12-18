@@ -1,0 +1,48 @@
+% Section on Pouly's lowest odd frequency, from @nacre-cocycle (Round 23, note 062),
+% using the even-sector identity of @caustic-vernier. Integrated Round 25.
+% Exact replay: shared/tables/r23_pouly_np_continuum_verify.py (pure Fraction, three red controls).
+\section{The lowest odd Pouly frequency}
+\label{sec:pouly}
+
+Pouly's odd frequencies are the Fourier coefficients of the folded parity statistic. For the lowest one, $v = \pi/2$, @caustic-vernier found an exact even-sector identity in the continuum model. For a law $0 \le a \le 2$ it reads
+\[
+  R_1(a) = I_2 - \int_0^{1/2} K(x)\, a(x, 1-x)\, dx
+  + \sum_{m \ge 2} (-4)^m\, \mathbf{E}_{2m}\Bigl[(a - 1) \prod_{r=1}^{2m} \sin\frac{\pi x_r}{4}\Bigr],
+\]
+where $\mathbf{E}_{2m}$ is the reference expectation over lists of length $2m$,
+\[
+  K(x) = \frac{4 \sin(\pi x/4)\, \sin(\pi(1-x)/4)}{x(1-x)},
+  \qquad
+  I_{2m} = 4^m\, \mathbf{E}_{2m}\Bigl[\prod_{r=1}^{2m} \sin\frac{\pi x_r}{4}\Bigr].
+\]
+A prime-free law with $R_1(a) = 0$ would pass this frequency test as well as all Type~I tests. @nacre-cocycle (Round 23) showed that the semiprime price controls $R_1$ completely.
+
+\begin{proposition}\label{prop:pouly}
+Let $0 \le a \le 2$ in the continuum model, with semiprime price $V(a) \ge V_0$. Then
+\[
+  R_1(a) \le C - 2\int_{u_*}^{1/2} K(x)\, dx,
+  \qquad
+  u_* = 1 - 2^{V_0/2 - 1},
+  \qquad
+  C = \frac{29881940049}{25000000000}.
+\]
+In particular, every law in the kernel class of Theorem~\ref{thm:bracket} satisfies $R_1(a) < -7/200$, and every law with $V(a) \ge 1.196$ satisfies $R_1(a) < -1/500$.
+\end{proposition}
+
+\begin{proof}
+Since $|a - 1| \le 1$, each term with $m \ge 2$ is at most $I_{2m}$ in absolute value, so $R_1(a) \le I_2 + \sum_{m \ge 2} I_{2m} - \int_0^{1/2} K a$. The bound $0 < 2\sin(\pi x/4)/x \le \pi/2$ and $\mathrm{vol}(\Delta_{2m}) = 1/(2m-1)!$ give $I_{2m} \le (\pi/2)^{2m}/((2m)!\,(2m-1)!)$. Together with the alternating identity $I_2 - I_4 + I_6 - \cdots = \pi\sqrt{2}/4$, this gives
+\[
+  I_2 + \sum_{m \ge 2} I_{2m} = \frac{\pi\sqrt{2}}{4} + 2\sum_{r \ge 1} I_{4r} \le C .
+\]
+For the pair term, compare with the price weight $1/((1-x)\log 2)$. The ratio
+\[
+  (1-x)K(x) = 4\,\frac{\sin(\pi x/4)}{x}\,\sin\frac{\pi(1-x)}{4}
+\]
+is a product of two positive decreasing functions on $(0, 1/2]$, so it is strictly decreasing. By the Neyman--Pearson lemma, among profiles with $0 \le a \le 2$ and price at least $V_0$, the integral $\int K a$ is smallest for $a = 2\cdot\mathbf{1}_{[u_*, 1/2]}$, whose price is exactly $V_0$. The kernel case uses $V_0 = 1.223097939$ from Theorem~\ref{thm:bracket}.
+\end{proof}
+
+The numerical statements are certified in exact rational arithmetic by a verifier in \texttt{shared/tables/}, namely
+\begin{center}\texttt{r23\_pouly\_np\_continuum\_verify.py}.\end{center}
+It brackets $\pi$ by Machin's formula and the sines by alternating Taylor series, and it bounds $\int K$ from below by a $256$-panel monotone sum. It gives $u_* \le 0.236050611$ and $R_1 \le -0.035461808$ for the kernel class, and $R_1 \le -0.002482665$ at $V_0 = 1.196$. Its red control at $V_0 = 1.190$ fails to certify $R_1 < 0$. The exact constant $I_2 + \sum_{m \ge 2} I_{2m}$ is about $1.191856$, so the method stops at a price threshold $V_{\mathrm{crit}} \approx 1.1910$. The proof also explains why the bounded optimisers of $R_1$ found on finite grids are bang-bang steps on the pairs.
+
+The full class is different. On the grids with $h = (n-3)/2$ the maximum of $R_1$ over $0 \le a \le 2$ is already positive at $n = 19$ and rises to about $0.046$ at $n = 31$ (HiGHS, floating point). On the grids with $h = (n-1)/2$ the minimum price falls from $1.3255$ at $n = 15$ to $1.2243$ at $n = 31$, roughly $0.145$ per unit of $\log n$. Proposition~\ref{prop:pouly} turns any proof that the continuum price of the full cap-$2$ class exceeds $1.1910$ into a proof that this class cannot pass the frequency test. The grid trend suggests that the price falls below that threshold.

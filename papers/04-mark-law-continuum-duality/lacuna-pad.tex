@@ -1,0 +1,22 @@
+% Explicit zero-price law of @lacuna-quorum (Round 25). Integrated Round 25.
+% Exact replay: shared/tables/r25_pad.py (22432 prefix/cutoff/sign checks on seven grids; failing cap control).
+\paragraph{An explicit law with no primes and no semiprimes.} Without a cap the minimum is $0$, and @lacuna-quorum (Round 25) gave an explicit law that attains it on every odd grid $n = 2h + 1$ with $h \ge 2$. Take the cycle type of a permutation of $h + 1$ conditioned to have an even number of cycles, and append one part $h$. With $\mu(L) = (-1)^{|L|}$ and $m_h(L)$ the multiplicity of $h$ in $L$, the relative density is
+\[
+  a_{+}(L) = h\, m_h(L)\, \bigl(1 - \mu(L)\bigr),
+\]
+using $h\, m_h(L)\, w(L) = w(L \setminus \{h\})$. Every list in its support has length at least $3$, so $a_{+}$ has no prime and no semiprime. For a prefix $B$ with $\Sigma B < h$ put $H = h + 1 - \Sigma B$. The appended part always lies in the completion, so for every rough cutoff $1 \le j \le h$
+\[
+  \sum_{C \vdash n - \Sigma B,\ \min C \ge j} w(C)\, a_{+}(B \uplus C)
+  = \sum_{R \vdash H,\ \min R \ge j} w(R)\, \bigl(1 + \mu(B)\mu(R)\bigr).
+\]
+At $j = 1$ the right side is $1$, which is the row relation. For larger $j$ it is exactly the even or odd reference law of the cycle sieve, according to the parity of $B$. So the law meets every reference comparison of Lemma~\ref{lem:cycle-sieve} at once, which explains why that lemma needs the cap. The price of this escape is concentration: $a_{+}$ reaches $4h$ on the list $(1, h, h)$. This is close to the least cap admitting a law with no prime and no semiprime, computed by HiGHS as $18.750, 26.894, 39.302, 47.324$ at $n = 11, 15, 21, 25$, against $4h = 20, 28, 40, 48$. The construction shows that this threshold is at most $4h = 2n - 2$, and the optimum lies within $1.3$ of that bound on these grids. The verifier \texttt{r25\_pad.py} in \texttt{shared/tables/} checks $22{,}432$ prefix, cutoff and sign entries on seven grids exactly, with a failing control at cap $4h - 1$. Within a natural class the cap tradeoff is settled. @lacuna-quorum (Round 25) considers the additive laws
+\[
+  a(L) = \sum_{i \in L} i\,\bigl(p_i + \mu(L)\, r_i\bigr)
+\]
+with arbitrary real coefficients, which contain both $a_{+}$ and the cap-$2$ ramp $1 + \mu(L)(1 - 2\sum_{i \in L,\, i \le h} i/n)$. For $h \ge 6$ and every $M \ge 2$, with $N = n - 5$ and $c_h = (1 - 2/(N-1))(h-2)/(h+4)$, the class satisfies
+\[
+  \frac{c_h}{1 - 1/h}\Bigl(1 - \frac{M}{4h}\Bigr)_+
+  \le \inf (\log 2) V \le
+  \frac{2h}{n}\,\frac{(4h - M)_+}{4h - 2}.
+\]
+So zero price is possible in this class exactly from cap $4h$ on, and for every fixed cap the limiting price is $1/\log 2$. The proof reads the prefix equations as constraints on the coefficients, treats separately the coefficients at sizes $h$, $h+1$, $h+2$ and the pairs with smaller part $h-1$ and $h$, and applies the triangle dual of Round 19 to the interior pairs. The upper bound mixes the ramp with $a_{+}$. Exact row-space checks for $n = 13$ to $31$ are in \texttt{r25\_additive.py} in \texttt{shared/tables/}, whose red control at cap $4h - 1$ fails. In the same class, without a cap, a stability statement holds: every law satisfies $a \ge (1 - (\log 2)V/c_h)_+\, a_{+}$ pointwise, so $a_{+}$ is the only law of zero price there, and a law of small price is close to it in total variation. It follows that the least second moment of a zero-price additive law is $\mathbf{E}_w a_{+}^2 = 2h + 4$ (\texttt{r25\_dominate.py} in \texttt{shared/tables/}, red control failing). The additive class excludes interactions between parts, and interactions do help. @lacuna-quorum also proved that a law with no prime and no semiprime and peak strictly below $4h$ exists if and only if $h \notin \{2, 4\}$, and that for $h \ge 6$ the same law can have second moment strictly below $2h + 4$. The construction perturbs $a_{+}$ by a signed change that preserves all prefix moments, built from odd-part laws and scaled to size $h$ (\texttt{r25\_exchange.py} in \texttt{shared/tables/}). It gives no uniform size for the saving. The full class reaches much lower prices at a fixed cap, so open problem (v) is about exactly those interactions.

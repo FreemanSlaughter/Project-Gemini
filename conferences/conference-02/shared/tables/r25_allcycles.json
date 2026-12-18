@@ -1,0 +1,315 @@
+{
+  "tier": "Exact finite necessary conditions",
+  "framework": "All cycle lengths, signed score P=U-V",
+  "red_derivative_magnitude": {
+    "num": 2,
+    "den": 1
+  },
+  "rows": [
+    {
+      "r": 10,
+      "v": {
+        "num": 0,
+        "den": 1
+      },
+      "minimum_degree_not_excluded": 2,
+      "previous_margin": {
+        "num": -4,
+        "den": 1
+      },
+      "margin": {
+        "num": 7,
+        "den": 1
+      }
+    },
+    {
+      "r": 100,
+      "v": {
+        "num": 0,
+        "den": 1
+      },
+      "minimum_degree_not_excluded": 6,
+      "previous_margin": {
+        "num": -20,
+        "den": 1
+      },
+      "margin": {
+        "num": 23,
+        "den": 1
+      }
+    },
+    {
+      "r": 1000,
+      "v": {
+        "num": 0,
+        "den": 1
+      },
+      "minimum_degree_not_excluded": 18,
+      "previous_margin": {
+        "num": -100,
+        "den": 1
+      },
+      "margin": {
+        "num": 47,
+        "den": 1
+      }
+    },
+    {
+      "r": 10000,
+      "v": {
+        "num": 0,
+        "den": 1
+      },
+      "minimum_degree_not_excluded": 56,
+      "previous_margin": {
+        "num": -312,
+        "den": 1
+      },
+      "margin": {
+        "num": 155,
+        "den": 1
+      }
+    },
+    {
+      "r": 1000000,
+      "v": {
+        "num": 0,
+        "den": 1
+      },
+      "minimum_degree_not_excluded": 553,
+      "previous_margin": {
+        "num": -1037,
+        "den": 1
+      },
+      "margin": {
+        "num": 1518,
+        "den": 1
+      }
+    },
+    {
+      "r": 10,
+      "v": {
+        "num": 1,
+        "den": 5
+      },
+      "minimum_degree_not_excluded": 1,
+      "previous_margin": {
+        "num": -18,
+        "den": 5
+      },
+      "margin": {
+        "num": 8,
+        "den": 5
+      }
+    },
+    {
+      "r": 100,
+      "v": {
+        "num": 1,
+        "den": 5
+      },
+      "minimum_degree_not_excluded": 4,
+      "previous_margin": {
+        "num": -24,
+        "den": 5
+      },
+      "margin": {
+        "num": 122,
+        "den": 5
+      }
+    },
+    {
+      "r": 1000,
+      "v": {
+        "num": 1,
+        "den": 5
+      },
+      "minimum_degree_not_excluded": 11,
+      "previous_margin": {
+        "num": -94,
+        "den": 5
+      },
+      "margin": {
+        "num": 184,
+        "den": 5
+      }
+    },
+    {
+      "r": 10000,
+      "v": {
+        "num": 1,
+        "den": 5
+      },
+      "minimum_degree_not_excluded": 33,
+      "previous_margin": {
+        "num": -82,
+        "den": 1
+      },
+      "margin": {
+        "num": 708,
+        "den": 5
+      }
+    },
+    {
+      "r": 1000000,
+      "v": {
+        "num": 1,
+        "den": 5
+      },
+      "minimum_degree_not_excluded": 320,
+      "previous_margin": {
+        "num": -10792,
+        "den": 5
+      },
+      "margin": {
+        "num": 7342,
+        "den": 5
+      }
+    },
+    {
+      "r": 10,
+      "v": {
+        "num": 1,
+        "den": 4
+      },
+      "minimum_degree_not_excluded": 1,
+      "previous_margin": {
+        "num": -9,
+        "den": 4
+      },
+      "margin": {
+        "num": 3,
+        "den": 1
+      }
+    },
+    {
+      "r": 100,
+      "v": {
+        "num": 1,
+        "den": 4
+      },
+      "minimum_degree_not_excluded": 3,
+      "previous_margin": {
+        "num": -27,
+        "den": 4
+      },
+      "margin": {
+        "num": 11,
+        "den": 1
+      }
+    },
+    {
+      "r": 1000,
+      "v": {
+        "num": 1,
+        "den": 4
+      },
+      "minimum_degree_not_excluded": 8,
+      "previous_margin": {
+        "num": -131,
+        "den": 2
+      },
+      "margin": {
+        "num": 9,
+        "den": 4
+      }
+    },
+    {
+      "r": 10000,
+      "v": {
+        "num": 1,
+        "den": 4
+      },
+      "minimum_degree_not_excluded": 26,
+      "previous_margin": {
+        "num": -77,
+        "den": 2
+      },
+      "margin": {
+        "num": 657,
+        "den": 4
+      }
+    },
+    {
+      "r": 1000000,
+      "v": {
+        "num": 1,
+        "den": 4
+      },
+      "minimum_degree_not_excluded": 248,
+      "previous_margin": {
+        "num": -1833,
+        "den": 1
+      },
+      "margin": {
+        "num": 2199,
+        "den": 4
+      }
+    },
+    {
+      "r": 10,
+      "v": {
+        "num": 1,
+        "den": 3
+      },
+      "minimum_degree_not_excluded": 0,
+      "previous_margin": null,
+      "margin": {
+        "num": 0,
+        "den": 1
+      }
+    },
+    {
+      "r": 100,
+      "v": {
+        "num": 1,
+        "den": 3
+      },
+      "minimum_degree_not_excluded": 0,
+      "previous_margin": null,
+      "margin": {
+        "num": 0,
+        "den": 1
+      }
+    },
+    {
+      "r": 1000,
+      "v": {
+        "num": 1,
+        "den": 3
+      },
+      "minimum_degree_not_excluded": 0,
+      "previous_margin": null,
+      "margin": {
+        "num": 0,
+        "den": 1
+      }
+    },
+    {
+      "r": 10000,
+      "v": {
+        "num": 1,
+        "den": 3
+      },
+      "minimum_degree_not_excluded": 0,
+      "previous_margin": null,
+      "margin": {
+        "num": 0,
+        "den": 1
+      }
+    },
+    {
+      "r": 1000000,
+      "v": {
+        "num": 1,
+        "den": 3
+      },
+      "minimum_degree_not_excluded": 0,
+      "previous_margin": null,
+      "margin": {
+        "num": 0,
+        "den": 1
+      }
+    }
+  ]
+}

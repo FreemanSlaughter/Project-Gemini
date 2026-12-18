@@ -1,0 +1,198 @@
+{
+  "tier": "Exact finite linear identities",
+  "framework": "Odd n, prefix total < h, additive coefficients by length parity. Price = V log(2).",
+  "rows": [
+    {
+      "h": 6,
+      "n": 13,
+      "rows": 20,
+      "rank": 15,
+      "coeff": {
+        "num": 2,
+        "den": 7
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 12,
+            "den": 13
+          }
+        },
+        {
+          "peak": {
+            "num": 24,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "h": 7,
+      "n": 15,
+      "rows": 31,
+      "rank": 18,
+      "coeff": {
+        "num": 35,
+        "den": 99
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 14,
+            "den": 15
+          }
+        },
+        {
+          "peak": {
+            "num": 28,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "h": 8,
+      "n": 17,
+      "rows": 46,
+      "rank": 21,
+      "coeff": {
+        "num": 9,
+        "den": 22
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 16,
+            "den": 17
+          }
+        },
+        {
+          "peak": {
+            "num": 32,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "n": 21,
+      "rows": 98,
+      "rank": 27,
+      "coeff": {
+        "num": 52,
+        "den": 105
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 20,
+            "den": 21
+          }
+        },
+        {
+          "peak": {
+            "num": 40,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "h": 12,
+      "n": 25,
+      "rows": 196,
+      "rank": 33,
+      "coeff": {
+        "num": 85,
+        "den": 152
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 24,
+            "den": 25
+          }
+        },
+        {
+          "peak": {
+            "num": 48,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "h": 15,
+      "n": 31,
+      "rows": 509,
+      "rank": 42,
+      "coeff": {
+        "num": 299,
+        "den": 475
+      },
+      "witnesses": [
+        {
+          "peak": {
+            "num": 2,
+            "den": 1
+          },
+          "price": {
+            "num": 30,
+            "den": 31
+          }
+        },
+        {
+          "peak": {
+            "num": 60,
+            "den": 1
+          },
+          "price": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    }
+  ]
+}

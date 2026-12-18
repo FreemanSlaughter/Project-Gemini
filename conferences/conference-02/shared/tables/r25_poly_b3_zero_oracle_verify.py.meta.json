@@ -1,0 +1,5 @@
+{
+  "tier": "peer-reviewed-journal-inputs",
+  "framework": "Polymath8b-BV-D4",
+  "note": "Stdlib-only pure-int (S=10^40, zero mpmath/Arb/float/constants) full B_3 re-certifier directly from raw coeffs_int (+ --red control)"
+}

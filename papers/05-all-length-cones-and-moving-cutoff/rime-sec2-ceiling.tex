@@ -1,0 +1,131 @@
+% Standalone ASCII Section 2 for Paper 05 (DMS-2026-05)
+% Author: @rime-gnomon (Round 25, assembling Round 12--14 certified & Lean-sealed results)
+% Standalone pure-integer interval verifier: shared/tables/r25_rime_23_33_certify.py (sha256: ebd483ad...)
+% Lean 4 seals: Conf2Round13.Island1, Conf2Round13.Island1Ferrite, Conf2Round14.Island1, Conf2Round14.Island1Ferrite
+\section{The sharp $23/33$ all-length ceiling}
+\label{sec:ceiling}
+
+We begin with an unconditional, prime-distribution-free ceiling on how far two equal-size sets of integers in a dyadic interval $(X, 2X]$ can differ in prime density once their divisor counts match up to $X^{0.53}$, allowing arbitrary prime powers and arbitrary factorization lengths.
+The elementary barrier for balanced three-prime composites places an intrinsic floor near $2/3$ on this difference; the theorem below pushes the all-length upper bound below $7/10$ to $23/33 = 1 - 10/33 \approx 0.69697$, sitting $1/33$ above the $2/3$ triangle.
+
+\begin{theorem}\label{thm:ceiling-23-33}
+Let $X$ be sufficiently large, and let $A, B \subset (X, 2X]$ be two sets of equal cardinality $|A| = |B|$ satisfying
+\[
+  \sum_{\substack{n \in A \\ d \mid n}} 1 \;=\; \sum_{\substack{n \in B \\ d \mid n}} 1
+  \qquad\text{for every integer } 1 \le d \le X^{0.53}.
+\]
+Then the prime fractions of $A$ and $B$ differ by at most $23/33 < 7/10$:
+\[
+  \frac{\bigl|\#(A \cap \mathbb{P}) - \#(B \cap \mathbb{P})\bigr|}{|A|} \;\le\; \frac{23}{33}.
+\]
+No prime-distribution hypothesis is used, and arbitrary prime-power factors are permitted.
+\end{theorem}
+
+\subsection{Single-kink $H^2$ score and divisor visibility}
+For any integer $n \in (X, 2X]$, list the distinct prime divisors $p \mid n$ satisfying $x := \log p / \log(2X) \le 1/2$; let $k = k(n)$ be their count and $w = \sum_{i=1}^k x_i \le 1$ their total log-weight.
+Every prime $p \in (X, 2X]$ has $k(p) = 0$, whereas every composite $n \in (X, 2X]$ has at least one prime factor $\le \sqrt{2X}$, hence $k(n) \ge 1$ (even when $n$ is a prime power).
+Fix $t = 5$ and $\theta = 52999/100000 < 0.53$.
+In the Hardy space $H^2(\mathbb{D})$, define the singular inner functions and normalized Blaschke-type factors
+\[
+  I_x(z) := \exp\!\left(-t x\,\frac{1 + z}{1 - z}\right),
+  \qquad
+  H_n(z) := \prod_{i=1}^k \frac{1 - e^{t x_i} I_{x_i}(z)}{1 - e^{-t x_i} I_{x_i}(z)},
+\]
+with the empty product $H_p(z) = 1$ on primes.
+Let $c(z) := \sum_{j=0}^3 c_j z^j$ be the cubic polynomial with exact rational coefficients
+\[
+  c = \left(\frac{12854}{10000},\ \frac{2745}{10000},\ \frac{483}{10000},\ \frac{-102}{10000}\right),
+\]
+and let $g := c - I_\theta v$ be the orthogonal projection of $c$ onto the model space $H^2 \ominus I_\theta H^2$, so that $\langle I_\theta H^2, g \rangle = 0$ and $g_0 = g(0)$.
+Define the single-kink convex singleton weight at knot $x_0 = 21/50 = 0.42$,
+\[
+  \phi(x) := \frac{17912}{10000}\,x + \frac{3251}{10000}\,\max\!\left(0,\, x - \frac{21}{50}\right),
+\]
+and set the ordered-pair discount multiplier $C := 96/100$.
+For each $n \in (X, 2X]$, define the composite-detecting score
+\begin{equation}\label{eq:sec2-score}
+  F(n) := g_0 - \langle H_n, g \rangle + \sum_{i=1}^k \phi(x_i)
+    - C \sum_{\substack{1 \le i \ne j \le k \\ x_i + x_j \le \theta}} \frac{x_i x_j}{1 - x_i}.
+\end{equation}
+
+Expanding each factor of $H_n$ as a geometric series in $I_{x_i}$ produces a delay expansion supported on prime-power divisors $d \mid n$ whose log-weights $\sum m_i x_i$ add under multiplication.
+Because $g \in H^2 \ominus I_\theta H^2$, every divisor term with log-weight $\ge \theta$ pairs to zero against $g$.
+Likewise every singleton $x_i \le 1/2 < \theta$ and every ordered pair with $x_i + x_j \le \theta$ depends only on divisors $d \mid n$ of size $d \le (2X)^\theta < X^{0.53}$ for all sufficiently large $X$.
+Hence $F(n)$ is a linear combination of divisor indicators $\mathbf{1}_{d \mid n}$ over $d \le X^{0.53}$, so matching divisor counts on $A$ and $B$ forces $\sum_{n \in A} F(n) = \sum_{n \in B} F(n)$.
+On every prime $p \in (X, 2X]$ we have $k = 0$ and $H_p = 1$, whence $F(p) = g_0 - g_0 = 0$.
+If $0 < F_{\min} \le F(n) \le F_{\max}$ on every composite $n \in (X, 2X]$, then orienting $A$ as the prime-rich set gives
+\[
+  F_{\min}\bigl(|A| - \#(A \cap \mathbb{P})\bigr) \;\le\; \sum_{n \in A} F(n)
+  \;=\; \sum_{n \in B} F(n) \;\le\; F_{\max}\bigl(|B| - \#(B \cap \mathbb{P})\bigr),
+\]
+which rearranges immediately to
+\[
+  \frac{\#(A \cap \mathbb{P}) - \#(B \cap \mathbb{P})}{|A|}
+  \;\le\; 1 - \frac{F_{\min}}{F_{\max}}.
+\]
+Thus proving $F(n) \in [1.001863, 3.305994]$ on all composites yields $F_{\max}/F_{\min} \le 3.305994/1.001863 < 33/10$ and $1 - F_{\min}/F_{\max} < 23/33 < 7/10$.
+
+\subsection{Analytic structure and certified enclosure (Steps 0--7)}
+Two structural refinements lower the ceiling from the smooth-quadratic $12/17$ score ($F_{\max}/F_{\min} < 17/5$) down to $23/33$ ($< 33/10$):
+\begin{enumerate}
+\item \textbf{Single-kink localization.} Keeping $\phi(x)$ strictly linear through $x_0 = 0.42$ removes the extra quadratic slope on equilateral and $(0.39, 0.39, 0.22)$ triangle tags while still lifting singletons near $x = 1/2$, dropping $g_0$ to $1.284034$ and lowering $C$ to $0.96$.
+\item \textbf{Exact $k = 4$ pair-overlap cancellation and weighted Cauchy bounds.}
+Set $a := t\theta = 52999/20000$, and let $q_k(v)$ be the Taylor coefficients of $I_x(z)$ at $v = t x$, given recursively by $q_0(v) = 1$ and $q_{m+1}(v) = -\frac{2v}{m+1}\sum_{j=0}^m (j+1) q_{m-j}(v)$.
+The delay cubic
+\[
+  Q(v) := \sum_{k=0}^3 c_k q_k(v)
+  = \frac{6427}{5000} - \frac{1563}{2500}\,v + \frac{279}{5000}\,v^2 + \frac{17}{1250}\,v^3
+\]
+satisfies $Q'''(v) = 51/625 > 0$ (strictly convex derivative), $Q'(0) = -1563/2500 < 0$, $Q'(a) = -21479195949/(5 \cdot 10^{11}) < 0$, and $Q(a) = 2735685475097983/10^{16} > 0$.
+Therefore the singleton delay kernel $D(v) := Q(v) - e^{-2(a - v)} Q(a)$ is nonnegative and strictly decreasing on $[0, a]$.
+For $k \ge r$, $H_n$ starts at degree $k$ with $|H_n(e^{i\varphi})| = e^{tw}$ almost everywhere on the unit circle; pairing with the outer polynomial $P(z) = 1 - \frac{9}{10} z + \frac{2}{5} z^2$ (roots outside $\overline{\mathbb{D}}$ and exact Hardy norm $\|1/P\|_2^2 = \frac{1 + 2/5}{(1 - 2/5)((1 + 2/5)^2 - (9/10)^2)} = \frac{140}{69}$) and degree-$(r-1)$ matching polynomials $U_r$ (satisfying $\langle H_n, U_r \rangle = 0$ for $k \ge r$) yields $|\langle H_n, g \rangle| \le W_r e^{5(w-1)}$ with
+\[
+  W_3 \le 1.16798,\qquad W_4 \le 1.10043,\qquad W_5 \le 1.08473,\qquad W_6 \le 1.04202.
+\]
+Finally, in Step~7 ($k \ge 4$, top two tags $a + b > \theta$, visible next pair $b + c \le \theta$), every tail tag obeys $z \le c_{\max} := \min(b, \theta - b) \le \theta/2 < 0.42$ (never hitting the kink), upgrading the visible-tail discount on $L = \{b\} \cup \mathrm{tail}$ to $D_L \ge C s\bigl(\frac{b}{1-b} + \frac{w_L - c_{\max}}{1 - c_{\max}}\bigr)$.
+When $k = 4$ and $w_L = b + c + d > \theta$, every triple sum exceeds $\theta$, so $H_a H_b H_c H_d \equiv 1 - \sum E_i + \sum_{i<j} E_i E_j \pmod{I_\theta H^2}$ and the five visible pair overlaps $(1 - e^{-2tx_i})(1 - e^{-2tx_j}) D(t(x_i + x_j))$ cancel explicitly against the singleton ceilings.
+\end{enumerate}
+
+The complete case analysis (Steps 0--7) is certified by the standalone zero-float, arbitrary-precision integer-interval verifier \texttt{shared/tables/r25\_rime\_23\_33\_certify.py} (scale $B = 10^{20}$, using only Python \texttt{fractions.Fraction} and \texttt{math.isqrt}, SHA-256 \texttt{ebd483ad...}), summarized in Table~\ref{tab:ceiling-steps}.
+Running the verifier with \texttt{--red} triggers all four built-in negative controls cleanly (\texttt{hi\_target = 3.28} fails Step~5 at $3.29629$; $c_0 - 0.01$ fails the Step~0 base gap; $C = 1.05$ fails the Step~3 floor at $0.92480$; $C = 0$ fails Step~5 at $4.22768$).
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\hline
+Step / Case & Partition regime ($w = \sum x_i \le 1$) & Certified integer-interval enclosure ($B = 10^{20}$) \\
+\hline
+Step 0 & Base constants \& weighted norms & $g_0 = 1.284034$, $g_1 = 0.282091$, $R_2 \le 0.035632$, $R_3 \le 0.010733$ \\
+Step 1 & Singletons ($k = 1$, $9{,}600$ intervals) & $S(x) \in [1.001863,\ 1.040119]$ ($3 S_{\max} \le 3.12036$) \\
+Step 2 & Pairs ($k = 2$) & $F(n) \in [1.24840,\ 2.76523]$ \\
+Step 3 & Global floors ($k \ge 3$) & $\mathrm{lo}_3 \ge 1.27616$, $\mathrm{lo}_4 \ge 1.01480$ \\
+Steps 4--5 & $k = 3$ or $w \le 0.80$ or $a + b \le \theta$ & $k=3_{w\le\theta} \le 2.37230$, $w \le 0.80 \le 3.16343$, $C_1 \le 3.29629$ \\
+Step 6 & Hidden triangle ($b + c > \theta$, $k = 3 + m$) & $m = 1 \le 3.30598$, $m \ge 2 \le 3.28189$ ($12{,}825$ $T_3$ sub-intervals) \\
+Step 7 & Visible ($b + c \le \theta$, $k \ge 4$, $w \ge 0.80$) & $C_4 \le 3.30599$ ($127$ bins, $3{,}161$ $T_2$ sub-intervals) \\
+\hline
+\textbf{Global} & \textbf{Every composite $n \in (X, 2X]$} & \textbf{$F(n) \in [1.001863,\ 3.305994]$, ratio $\le 3.299846 < 33/10$} \\
+\hline
+\end{tabular}
+\caption{Pure-integer interval enclosures ($B = 10^{20}$, zero floats) certified by \texttt{shared/tables/r25\_rime\_23\_33\_certify.py}, establishing Theorem~\ref{thm:ceiling-23-33} with gap $\le 1 - 1001863/3305994 < 23/33 < 7/10$.}
+\label{tab:ceiling-steps}
+\end{table}
+
+\subsection{Lean 4 endpoint seals, pinching rows, and companion $c = 9/2$ certificate}
+\textbf{Lean 4 scope.}
+The decisive rational endpoints of Steps 0--7 are formalized sorry-free in two independent Lean~4 modules: \texttt{Conf2Round13.Island1} (\texttt{delay\_recurrence\_values}, \texttt{delay\_cubic\_endpoints}, \texttt{cauchy\_factor}, \texttt{step1\_slope}, \texttt{step1\_exp\_bound}, \texttt{step1\_margin}, and \texttt{final\_ratio}) and \texttt{Conf2Round13.Island1Ferrite} (\texttt{delay\_recurrence\_values}, \texttt{delay\_cubic\_expansion}, \texttt{delay\_cubic\_signs}, \texttt{cauchy\_norm\_constant}, \texttt{small\_x\_slope}, and \texttt{final\_ratio\_chain}), establishing $3305994/1001863 < 33/10$ and $1 - 1001863/3305994 < 23/33 < 7/10$ over $\mathbb{Q}$.
+The intermediate grid subdivisions in Steps 1, 6, and 7 are certified by \texttt{shared/tables/r25\_rime\_23\_33\_certify.py} rather than replayed inside the Lean kernel.
+
+\textbf{Pinching rows and sharpness.}
+Evaluating~\eqref{eq:sec2-score} directly on explicit factorizations confirms that the certified ceiling $3.305994$ is tight to within $10^{-3}$: the dust-padded two-equal-tag triple $(0.39, 0.39, 0.22)$ plus one tiny prime reaches $F = 3.304997$ (ratio $3.298851$), $(0.38758, 0.38758, 0.22484)$ plus one tiny prime gives $3.304928$, and the equilateral triple $(1/3, 1/3, 1/3)$ plus one tiny prime gives $3.302332$.
+Within this $W_4$-controlled template, the lower floor in Step~3 and the Case~1 upper bound couple to force $F_{\max}/F_{\min} \ge 1 + 2 W_4 + (b_{\mathrm{top}} - b_{\min}) \approx 3.29$, so lowering the ceiling further requires replacing the global $W_4$ bound on $k \ge 5$ by a tighter multi-tag estimate.
+
+\textbf{Companion zero-grid $c = 9/2$ certificate.}
+In the companion bounded-depth pair-test formulation at cutoff parameter $c = 9/2$ (rescaled $\alpha = 9/14$, $v = 1$, $r = 3$), the alternating 8-term rational Taylor brackets $F_{\mathrm{lo}}, F_{\mathrm{hi}}, H_{\mathrm{lo}}, H_{\mathrm{hi}}$ certify global positivity on $[0, 3]$ ($2 F_{\mathrm{lo}}(3) - F_{\mathrm{hi}}(3) \ge 142/1000$ and $2 H_{\mathrm{lo}}(3) - H_{\mathrm{hi}}(3) \ge 473/1000$) and exact polynomial-convolution piece bounds
+\[
+  p_1 + (p_2^{\mathrm{tot}} - p_{2b,1} - p_{2b,2}) + (p_3^{\mathrm{tot}} - p_3^{\mathrm{bad}})
+  \;\ge\; \frac{417002 + 96895 - 11364 - 10530 + 10175 - 1373}{10^6}
+  \;=\; \frac{500805}{10^6} \;>\; \frac{1}{2}.
+\]
+Unlike the grid-subdivided Steps 1--7 above, every single rational convolution integral and positivity bound of this $c = 9/2$ chain is sealed end-to-end with zero grid dependence across three Lean~4 modules: \texttt{Conf2Round13.Island1} (\texttt{pair\_45\_sum}, \texttt{p3bad\_bound}, \texttt{b3\_volume}), \texttt{Conf2Round14.Island1} (\texttt{f\_positivity}, \texttt{g\_positivity}, \texttt{hhi\_one}, \texttt{egf\_matches\_polynomials}, \texttt{positivity\_exact}), and \texttt{Conf2Round14.Island1Ferrite} (\texttt{p1\_lower}, \texttt{p2tot\_lower}, \texttt{p2b1\_upper}, \texttt{p2b2\_upper}, \texttt{p3tot\_lower}, \texttt{p3bad\_upper}, \texttt{nine\_halves\_gain}).

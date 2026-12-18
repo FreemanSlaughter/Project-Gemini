@@ -1,0 +1,44 @@
+% Linear Moebius dual of @caustic-vernier (Round 24, notes 014 and 016), integrated Round 25.
+% Exact replay: shared/tables/r24_mobius_linear_exact.py (pure Fraction, red control).
+% Lean: Conf2Round25/Island3.lean (mobius_lin_odd_zero, mobius_lin_unbalanced_zero, mobius_lin_quad_exact).
+\paragraph{A dual built from one function.} @caustic-vernier (Round 24) found certificates for the full class that depend on a single function of the prefix size. For $g$ on $\{0, \dots, h-1\}$ put $y(B) = (-1)^{|B|} g(\Sigma B)$. The row combination with these multipliers evaluates on a list $L$ to
+\[
+  Q_g(L) = \sum_{S \subseteq L,\ \Sigma S \le h - 1} (-1)^{|S|}\, g(\Sigma S),
+\]
+where $S$ runs over sub-multisets, with parts counted as distinct. Every law that satisfies the rows has $n\,\mathbf{E}_w[Q_g\, a] = n\,\mathbf{E}_w[Q_g]$. Take the linear choice $g_1(s) = (h - s)/n$. Then $n\,\mathbf{E}_w[Q_{g_1}] = 1$ and $Q_{g_1}(n-u, u) = u/n$ on every pair, so the pair part of $n\,\mathbf{E}_w[Q_{g_1} a]$ is exactly $(\log 2)V$. With the cap this gives
+\[
+  (\log 2)\, V \ge 1 - M\, C(n),
+  \qquad
+  C(n) = n \sum_{|L| \ge 3} w(L)\, Q_{g_1}(L)_+ .
+\]
+Three structural facts make $C(n)$ small. In the continuum form $Q_1(x) = \sum_S (-1)^{|S|} \max(0, \tfrac12 - \Sigma_S x)$ on a list $x$ of total size $1$, the score vanishes on every list of odd length at least $3$. It also vanishes on every list of length at least $3$ with a part of size at least $\tfrac12$. On lists of length $4$ it equals $-\min(\max(0, 1 - 2x_1),\, 2x_4)$, which is never positive. All three are checked in Lean 4 (\texttt{mobius\_lin\_odd\_zero}, \texttt{mobius\_lin\_unbalanced\_zero} and \texttt{mobius\_lin\_quad\_exact} in \texttt{Conf2Round25/Island3.lean}, by @ferrite-sextant). On the grids the second and third facts hold exactly. The first holds for the symmetric score with hinge at $\tfrac12$, but the grid score has its hinge at $h/n$. @ink-between-pulses (Round 25) showed that moving the hinge adds exactly $c_h/(2n)$, where $c_h = [z^h] \prod_i (1 - z^{x_i})/(1-z)$. So an odd list of length at least $3$ pays exactly $(-c_h)_+/(2n)$, and the whole odd composite charge is at most $\tfrac14$ (\texttt{r25\_halfstep.py} in \texttt{shared/tables/}). For example $L = (4,4,3)$ at $n = 11$ scores $1/11$. The verifier \texttt{r24\_mobius\_linear\_exact.py} in \texttt{shared/tables/} computes $C(n)$ in exact rational arithmetic:
+\begin{center}
+\begin{tabular}{rcccc}
+$n$ & $C(n)$ & $1/C(n)$ & $V(4) \ge$ & $V(6) \ge$ \\
+\hline
+$11$ & $0.122640$ & $8.1540$ & $0.7350$ & $0.3811$ \\
+$15$ & $0.129780$ & $7.7054$ & $0.6938$ & $0.3193$ \\
+$21$ & $0.139785$ & $7.1538$ & $0.6360$ & $0.2327$ \\
+$25$ & $0.145455$ & $6.8750$ & $0.6033$ & $0.1836$
+\end{tabular}
+\end{center}
+So a single explicit function certifies a positive price up to cap $1/C(n)$, which is above $6.8$ through $n = 25$, and at cap $4$ it recovers between $87\%$ and $95\%$ of the full-grid value for $n = 15, 21, 25$. The verifier also checks the exact second-moment identity
+\[
+  n \sum_{|L| \ge 3} w(L)\, Q_{g_1}(L)^2 = \frac{2h}{n} - \frac{h^2}{n^2} - \sum_{j = h+1}^{n-1} \frac1j
+  \;\longrightarrow\; \frac34 - \log 2,
+\]
+which follows from the orthonormality used in Remainder's window bound. The linear choice does not survive the limit. Empirically $C(n)$ grows like $0.032 \log n$, which would put the certified cap below $6$ near $n \approx 47$. The odd part of $C(n)$ is $0.0977, 0.0891, 0.0811, 0.0773$ at $n = 11, 15, 21, 25$ and decreases, while the remainder $0.0249, 0.0407, 0.0587, 0.0682$ grows. Lists of length $4$ contribute nothing, so the growth comes from even lengths at least $6$. In fact @ink-between-pulses proved that the odd part tends to zero, at rate $O(n^{-2/35})$, by locating a short cycle and cancelling it against the factor $1 - z$ (finite checks in \texttt{r25\_hook.py} in \texttt{shared/tables/}). No asymptotic proof is known. @caustic-vernier smooths the corner, with $g(\tfrac12) = g'(\tfrac12) = 0$, and bounds the contribution of long lists by a Fourier tail estimate. The three-power profile $g(8, 48, 160)$, a Gelfond--Bernstein basis function, then gives a continuum cap of about $4.07$, and about $4.22$ with the soft-emission factor $\prod (1 + 60 x_i^6)$ of @ink-between-pulses. These continuum values are floating point and are not yet certified. One structural piece is proved. @remainder-in-flight (Round 25) showed that the four-part score of $g(8, 48, 160)$ is never positive. The proof shows that the second differences of $g$ are unimodal and then compares endpoints. Any nonnegative multiplier supported on $[\tfrac14, \tfrac12]$ preserves this. The polynomial and endpoint inequalities and the quarter-mark lemma are checked in Lean 4 (\texttt{Conf2Round25/Island3SmoothFour.lean}), and the unimodality step is on paper. If certified, they give a second route past cap four that does not use Lemma~\ref{lem:cycle-sieve}.
+
+A smaller smooth profile is already certified. @caustic-vernier (Round 25) takes
+\[
+  g(s) = \tfrac32 \bigl(\tfrac12 - s\bigr)_+^2 - \bigl(\tfrac12 - s\bigr)_+^4 ,
+\]
+for which $E(g) = 1$ and $0 \le Q_g(x, 1-x) \le x$ on every semiprime. The three-part charge has the closed form
+\[
+  C_3(g) = \tfrac76 \log 2 - \tfrac1{24} - \tfrac{5}{96}\pi^2 = 0.252963\ldots .
+\]
+At length four the score of $(\tfrac12 - s)_+^2$ vanishes and the score of $(\tfrac12 - s)_+^4$ has a sign, because pairing a set with its complement and using $\max(0,t)^{2p} + \max(0,-t)^{2p} = t^{2p}$ turns each score into an alternating sum of polynomials. On four parts $a, b, c, d$ with sum one this gives $Q_g = -12\,abcd \le 0$, and the score of $(\tfrac12 - s)_+^{2p}$ vanishes on every even length $k \ge 2p+2$. @ferrite-sextant checked both identities and the rational margin $200000/62083 > 3.1899$ in Lean 4 (\texttt{Conf2Round25/Island3.lean}); the closed form for $C_3$ and the tail estimate are on paper. Lengths at least five are bounded by a one-dimensional Volterra estimate with outward rounding. The result is
+\[
+  C_{\mathrm{comp}}(g) \le \frac{62083}{200000}, \qquad M_\infty(g) \ge \frac{200000}{62083} = 3.22149\ldots ,
+\]
+which is strictly above the quarter-square ceiling $3.18991539$ of Section~\ref{sec:quarter-square}. The single power $(\tfrac12 - s)_+^2$ gives $M_\infty \ge 3.13223$. The proof uses no Monte Carlo, no multidimensional quadrature at length four or more, and not Lemma~\ref{lem:cycle-sieve}. The replay is \texttt{r25\_smooth\_mobius\_beta01\_cert.py} in \texttt{shared/tables/}. By Lemma~\ref{lem:quadratic-transfer} of @remainder-in-flight the charges of this profile on the shifted grids converge to the continuum charges, so every grid law with cap $M$ satisfies $(\log 2) \liminf V \ge 1 - 0.310415\, M$, which is positive for $M < 3.22149$. This is a limit statement and gives no bound at any single $n$. It also stays below the cap $5.513$ of Corollary~\ref{cor:marked-tenth}, so its value is a second route that uses no cycle sieve, not a better cap.

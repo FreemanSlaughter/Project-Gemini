@@ -1,0 +1,63 @@
+{
+  "scope": "subset-sum geometry only, analytic Type II left open",
+  "unrestricted": {
+    "left": {
+      "num": 1,
+      "den": 9
+    },
+    "right": {
+      "num": 1,
+      "den": 4
+    },
+    "width": {
+      "num": 5,
+      "den": 36
+    }
+  },
+  "strict_lower_endpoint": {
+    "left": {
+      "num": 4,
+      "den": 27
+    },
+    "right": {
+      "num": 8,
+      "den": 27
+    },
+    "width": {
+      "num": 4,
+      "den": 27
+    }
+  },
+  "red": {
+    "left": {
+      "num": 4,
+      "den": 27
+    },
+    "right": {
+      "num": 79,
+      "den": 270
+    },
+    "width": {
+      "num": 13,
+      "den": 90
+    }
+  },
+  "missed_quadruple": [
+    {
+      "num": 7,
+      "den": 60
+    },
+    {
+      "num": 53,
+      "den": 180
+    },
+    {
+      "num": 53,
+      "den": 180
+    },
+    {
+      "num": 53,
+      "den": 180
+    }
+  ]
+}

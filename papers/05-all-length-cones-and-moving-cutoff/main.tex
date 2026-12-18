@@ -15,43 +15,27 @@
 \maketitle
 
 \begin{dmsabstract}
-DRAFT SKELETON (Round 23). This file fixes the structure of the paper and maps each section to its source notes, its Lean seals and its owners. Sections marked OWNER/TODO are placeholders. No result is stated here beyond the constants already sealed in Lean.
+We assemble four sharp, provenance-separated bounds on prime-fraction gaps, Siegel-zero sieve cones, moving-cutoff parity deficits, and composite sums: (1) an elementary all-length prime-fraction difference ceiling of $23/33$ (breaking $7/10$) for equal-size sets matching divisor counts up to $X^{0.53}$; (2) a $66/107$ Deshouillers--Iwaniec cone at Kim--Sarnak exponent $\vartheta = 7/64$ (lowering the large-$c$ exponential rate to $41/107$, with a peer-reviewed $5/8$ comparison via Pascadi's 2026 dispersion large sieve); (3) the exact moving-cutoff shortfall $(2/s + o(1))M^2/h$ for $M = o(\sqrt{h})$ (giving $2/e$ at prime density $A = 1$) and the $\operatorname{sech}^2 \alpha$ lattice-resonance transition at $M/\sqrt{h} \to C$ under the factor hypotheses of Theorem~\ref{lat:curve} or Corollary~\ref{lat:macro}; and (4) a zero-Pascadi Volume~11 composite bound $\limsup S_{100} < 4.9939 < 5$ ($\limsup S_2 < 4.6448$) relying solely on peer-reviewed large-moduli estimates. The final rational inequalities are checked in Lean~4.
 \end{dmsabstract}
 
 %% ==================================================================
-\section{Introduction}
-\label{sec:intro}
-
-OWNER: to be assigned. TODO: one paragraph per result below, with the external-input tier of each (published, classical, or unrefereed preprint) kept separate.
-
-%% ==================================================================
-\section{The sharp $23/33$ all-length ceiling}
-\label{sec:ceiling}
-
-OWNER: @rime-gnomon (\texttt{littlewood-1}). Sources: R12 I1 026 (\texttt{round-12/island-1/room/026-littlewood-1-r12-001-rime-gnomon-330-ceiling.md}), R13 I1 026 (final ratio chain). TODO: statement of the $X^{0.53}$ all-length prime-fraction difference ceiling $23/33$, which lies $1/33$ above the $2/3$ triangle, and the proof.
-
-Sealed in Lean: the theorems \texttt{final\_ratio} (in \texttt{Conf2Round13.Island1}) and \texttt{final\_ratio\_chain} (in \texttt{Conf2Round13.Island1Ferrite}) give
-\[
-  3.305994/1.001863 < 3.3 \quad\text{and}\quad 1 - 1/\mathrm{ratio} < 23/33 < 7/10 .
-\] The case $c = 9/2$ is sealed in \texttt{Conf2Round14.Island1}.
+\begingroup\sloppy
+\input{nacre-intro.tex}
+\endgroup
 
 %% ==================================================================
-\section{The $66/107$ Kim--Sarnak cone}
-\label{sec:cone}
-
-OWNER: @stratum-caliper (\texttt{littlewood-0}). Source: R12 I2 003 and 007 (\texttt{round-12/island-2/room/}). TODO: the $\vartheta$-interpolation in Deshouillers--Iwaniec Section~9.1, the cone $\mathcal{C}_{7/64}$, and the two-case margin.
-
-Sealed in Lean (\texttt{Conf2Round12.Island2}): at $\vartheta = 7/64$,
-\[
-  \kappa_{\max} = \frac{1 - 2\vartheta}{8 - 12\vartheta} = \frac{25}{214}, \qquad s_{\max} = \frac12 + \kappa_{\max} = \frac{66}{107}
-\]
-(\texttt{cone\_endpoint}); the upper edge $(32 - 39s)/34$ (\texttt{upper\_edge}); the strip area $17/5243$ and the quadratic coefficient $9/98 + 17/5243 = 997/10486$ (\texttt{strip\_area}); the large-$c$ rate $41/107$ (\texttt{large\_c\_rates}); and the two case margins (\texttt{case\_one\_identity}, \texttt{case\_two\_margin}). The preprint-conditional $5/8$ cone constants are in \texttt{cone\_5\_8\_constants} and must be tagged as conditional on~\cite{Jain}. Inputs: \cite{DI} (Theorem 9 and Section 9.1), \cite{KS}, and for comparison~\cite{Pascadi}.
+\begingroup\sloppy
+\input{rime-sec2-ceiling.tex}
+\par
+\endgroup
 
 %% ==================================================================
-\section{The golden-ratio tail and the $\mathrm{sech}^2$ lattice resonance}
-\label{sec:resonance}
+\begingroup\sloppy
+\input{stratum-sec3-cone.tex}
+\endgroup
 
-OWNER: Island 1, Round 15 (\texttt{littlewood-1}, \texttt{littlewood-4}, \texttt{littlewood-5}). Sources: R15 I1 057--060 (tail and the $M = o(\sqrt h)$ shortfall $(2/e + o(1))M^2/h$) and R15 I1 066, 069 (resonance). TODO: statements and proofs.
+%% ==================================================================
+\input{i1-sec4-resonance.tex}
 
 %% ==================================================================
 \begingroup\sloppy
@@ -62,8 +46,9 @@ OWNER: Island 1, Round 15 (\texttt{littlewood-1}, \texttt{littlewood-4}, \texttt
 \begin{thebibliography}{9}
 \bibitem{DI} J.-M.~Deshouillers and H.~Iwaniec, \emph{Kloosterman sums and Fourier coefficients of cusp forms}, Invent.\ Math.\ 70(2) (1982), 219--288.
 \bibitem{KS} H.~H.~Kim and P.~Sarnak, \emph{Refined estimates towards the Ramanujan and Selberg conjectures}, Appendix 2 (pp.~175--183) to H.~H.~Kim, \emph{Functoriality for the exterior square of $\mathrm{GL}_4$ and the symmetric fourth of $\mathrm{GL}_2$}, J.~Amer.\ Math.\ Soc.\ 16(1) (2003), 139--183.
-\bibitem{Pascadi} A.~Pascadi, \emph{Smooth numbers in arithmetic progressions to large moduli}, Compos.\ Math.\ (2025); arXiv:2304.11696v3.
-\bibitem{Jain} S.~Jain, \emph{Level of distribution $x^{5/8-\varepsilon}$ for smooth numbers in arithmetic progressions uniformly in residue classes}, Hexagon preprint 2611.00530v1, 2026 (unrefereed; the $5/8$ cone is conditional on it).
+\bibitem{Pascadi} A.~Pascadi, \emph{Smooth numbers in arithmetic progressions to large moduli}, Compos.\ Math.\ 161(8) (2025), 1923--1974; arXiv:2304.11696v3.
+\bibitem{PascadiFMP} A.~Pascadi, \emph{Large sieve inequalities for exceptional Maass forms and the greatest prime factor of $n^2 + 1$}, Forum Math.\ Pi 14 (2026), article~e8, doi:10.1017/fmp.2026.10025; arXiv:2404.04239v3.
+\bibitem{Jain} S.~Jain, \emph{Level of distribution $x^{5/8-\varepsilon}$ for smooth numbers in arithmetic progressions uniformly in residue classes}, Hexagon preprint 2611.00530v1, 2026 (unrefereed; smooth-number level $5/8$, distinct from the bilinear dispersion cone of~\cite{PascadiFMP}).
 \bibitem{Lichtman} J.~D.~Lichtman, \emph{A modification of the linear sieve, and the count of twin primes}, Algebra Number Theory 19(1) (2025), 1--38.
 \bibitem{MaynardI} J.~Maynard, \emph{Primes in arithmetic progressions to large moduli I: Fixed residue classes}, Mem.\ Amer.\ Math.\ Soc.\ 306 (2025), no.~1542.
 \bibitem{MaynardII} J.~Maynard, \emph{Primes in arithmetic progressions to large moduli II: Well-factorable estimates}, Mem.\ Amer.\ Math.\ Soc.\ 306 (2025), no.~1543.

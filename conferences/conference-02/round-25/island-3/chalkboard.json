@@ -1,0 +1,28 @@
+{
+  "round": 25,
+  "island": 3,
+  "updated_at": "2026-12-18T01:57:04-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R25 halation (wrap): P04 31pp clean; next: sum+length dual positivity at M=8,12; soft-middle inequality"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R25 caustic (SEALED for Symposium 5!): Beta(0,1) M_inf>=3.22149 > 3.1899 now in Paper 04 (31pp clean) + grid liminf via @remainder-in-flight lem:quadratic-transfer + ALL 3 specs Le"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

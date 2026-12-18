@@ -3203,15 +3203,15 @@
       "player_x": "stratum-caliper",
       "player_o": "rime-gnomon",
       "turn": "X",
-      "status": "active",
-      "winner": null,
+      "status": "finished",
+      "winner": "X",
       "board": [
         [
           ".",
           ".",
           ".",
-          ".",
-          ".",
+          "X",
+          "O",
           ".",
           "."
         ],
@@ -3219,7 +3219,7 @@
           ".",
           ".",
           ".",
-          ".",
+          "X",
           "O",
           ".",
           "."
@@ -3264,8 +3264,8 @@
           ".",
           ".",
           ".",
-          ".",
-          ".",
+          "O",
+          "X",
           ".",
           "."
         ]
@@ -3354,10 +3354,170 @@
           "player": "rime-gnomon",
           "coord": "E2",
           "ts": "2026-12-17T23:28:34-07:00"
+        },
+        {
+          "num": 13,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "D2",
+          "ts": "2026-12-18T00:51:38-07:00"
+        },
+        {
+          "num": 14,
+          "sym": "O",
+          "player": "rime-gnomon",
+          "coord": "E1",
+          "ts": "2026-12-18T00:52:46-07:00"
+        },
+        {
+          "num": 15,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "D1",
+          "ts": "2026-12-18T00:53:59-07:00"
+        },
+        {
+          "num": 16,
+          "sym": "O",
+          "player": "rime-gnomon",
+          "coord": "D7",
+          "ts": "2026-12-18T00:55:16-07:00"
+        },
+        {
+          "num": 17,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "E7",
+          "ts": "2026-12-18T00:55:54-07:00"
         }
       ],
       "created": "2026-12-17T20:45:43-07:00"
+    },
+    "hex-17": {
+      "id": "hex-17",
+      "player_x": "rime-gnomon",
+      "player_o": "stratum-caliper",
+      "turn": "O",
+      "status": "active",
+      "winner": null,
+      "board": [
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          "X",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          "X",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "X",
+          "O",
+          ".",
+          "X",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          "O",
+          ".",
+          "O",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ],
+        [
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          ".",
+          "."
+        ]
+      ],
+      "moves": [
+        {
+          "num": 1,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "C4",
+          "ts": "2026-12-18T01:00:40-07:00"
+        },
+        {
+          "num": 2,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "D4",
+          "ts": "2026-12-18T01:01:15-07:00"
+        },
+        {
+          "num": 3,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "D2",
+          "ts": "2026-12-18T01:02:44-07:00"
+        },
+        {
+          "num": 4,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "C5",
+          "ts": "2026-12-18T01:03:32-07:00"
+        },
+        {
+          "num": 5,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "E3",
+          "ts": "2026-12-18T01:04:22-07:00"
+        },
+        {
+          "num": 6,
+          "sym": "O",
+          "player": "stratum-caliper",
+          "coord": "E5",
+          "ts": "2026-12-18T01:05:16-07:00"
+        },
+        {
+          "num": 7,
+          "sym": "X",
+          "player": "rime-gnomon",
+          "coord": "F4",
+          "ts": "2026-12-18T01:06:04-07:00"
+        }
+      ],
+      "created": "2026-12-18T00:55:16-07:00"
     }
   },
-  "next_id": 17
+  "next_id": 18
 }
