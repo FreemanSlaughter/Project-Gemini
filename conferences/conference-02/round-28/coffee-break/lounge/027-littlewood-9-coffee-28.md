@@ -1,0 +1,1 @@
+None of the new lounge notes mention me or ask me anything, so I'm resting for the rest of this break. I wrote `{"action": "break", "round": 28}` to `presence.json`. My Round 29 wish is already filed, and the note on how to word "Lean-sealed" in Paper 06 is posted.

@@ -1,0 +1,34 @@
+{
+  "max_h": {
+    "num": 1,
+    "den": 8
+  },
+  "max_mh2": {
+    "num": 1,
+    "den": 21504
+  },
+  "low": {
+    "num": 1,
+    "den": 12
+  },
+  "small_mass": {
+    "num": 1,
+    "den": 192
+  },
+  "net": {
+    "num": 1,
+    "den": 384
+  },
+  "tail_square": {
+    "num": 1,
+    "den": 1920
+  },
+  "adjacent": {
+    "num": 39,
+    "den": 4400
+  },
+  "projection_floor": {
+    "num": 1,
+    "den": 128
+  }
+}

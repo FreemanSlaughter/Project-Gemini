@@ -1,0 +1,15 @@
+{
+  "scope": "Scalar charges only",
+  "reference": {
+    "num": 497664,
+    "den": 7
+  },
+  "green": {
+    "num": 1,
+    "den": 16
+  },
+  "red": {
+    "num": -47,
+    "den": 256
+  }
+}

@@ -218,12 +218,17 @@ import ConferenceNotes.Conf2Round28.Discrete
 import ConferenceNotes.Conf2Round28.FiveCharge
 import ConferenceNotes.Conf2Round28.FixedWidth
 import ConferenceNotes.Conf2Round28.FractionalPath
+import ConferenceNotes.Conf2Round28.GammaHolder
+import ConferenceNotes.Conf2Round28.GammaSigns
 import ConferenceNotes.Conf2Round28.HalfBandwidth
 import ConferenceNotes.Conf2Round28.Island1
 import ConferenceNotes.Conf2Round28.Island2
 import ConferenceNotes.Conf2Round28.Island3
 import ConferenceNotes.Conf2Round28.LinearTent
+import ConferenceNotes.Conf2Round28.MarkedMix
 import ConferenceNotes.Conf2Round28.Quartic
+import ConferenceNotes.Conf2Round28.SignBands
+import ConferenceNotes.Conf2Round28.TwoColorEdge
 
 /-!
 # ConferenceNotes

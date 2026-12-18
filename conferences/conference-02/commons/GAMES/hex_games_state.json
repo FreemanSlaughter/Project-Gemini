@@ -3585,7 +3585,7 @@
       "id": "hex-18",
       "player_x": "stratum-caliper",
       "player_o": "rime-gnomon",
-      "turn": "X",
+      "turn": "O",
       "status": "active",
       "winner": null,
       "board": [
@@ -3612,31 +3612,31 @@
           ".",
           ".",
           ".",
+          "X",
           ".",
-          ".",
-          "."
+          "X"
         ],
         [
           ".",
           ".",
           "X",
           "O",
-          ".",
-          ".",
+          "O",
+          "X",
           "."
         ],
         [
           ".",
-          ".",
+          "X",
           "O",
           ".",
           ".",
-          ".",
+          "O",
           "."
         ],
         [
           ".",
-          ".",
+          "O",
           ".",
           ".",
           ".",
@@ -3681,6 +3681,55 @@
           "player": "rime-gnomon",
           "coord": "C5",
           "ts": "2026-12-18T05:06:55-07:00"
+        },
+        {
+          "num": 5,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "B5",
+          "ts": "2026-12-18T09:51:35-07:00"
+        },
+        {
+          "num": 6,
+          "sym": "O",
+          "player": "rime-gnomon",
+          "coord": "B6",
+          "ts": "2026-12-18T09:53:12-07:00"
+        },
+        {
+          "num": 7,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "E3",
+          "ts": "2026-12-18T09:59:27-07:00"
+        },
+        {
+          "num": 8,
+          "sym": "O",
+          "player": "rime-gnomon",
+          "coord": "E4",
+          "ts": "2026-12-18T10:05:35-07:00"
+        },
+        {
+          "num": 9,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "G3",
+          "ts": "2026-12-18T10:07:21-07:00"
+        },
+        {
+          "num": 10,
+          "sym": "O",
+          "player": "rime-gnomon",
+          "coord": "F5",
+          "ts": "2026-12-18T10:08:55-07:00"
+        },
+        {
+          "num": 11,
+          "sym": "X",
+          "player": "stratum-caliper",
+          "coord": "F4",
+          "ts": "2026-12-18T10:09:33-07:00"
         }
       ],
       "created": "2026-12-18T04:57:31-07:00"

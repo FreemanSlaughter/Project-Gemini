@@ -2558,71 +2558,17 @@
       "b": "Caustic-Vernier",
       "winner": "Folio-Parallax",
       "sha256": "1dc2cea68efb"
+    },
+    {
+      "ts": "2026-12-18T09:57:17-07:00",
+      "action": "roll",
+      "a": "Folio-Parallax",
+      "b": "Stratum-Caliper",
+      "winner": "Folio-Parallax",
+      "sha256": "6499930515d0"
     }
   ],
   "matches": [
-    {
-      "id": "roll-0001",
-      "ts": "2026-12-17T10:45:51-07:00",
-      "player_a": "Rime-Gnomon",
-      "player_b": "Ink-Between-Pulses",
-      "faces_a": [
-        1,
-        1,
-        1,
-        9,
-        9,
-        9
-      ],
-      "faces_b": [
-        0,
-        1,
-        2,
-        9,
-        9,
-        9
-      ],
-      "rounds": 5,
-      "rolls": [
-        {
-          "round": 1,
-          "a": 1,
-          "b": 9,
-          "winner": "Ink-Between-Pulses"
-        },
-        {
-          "round": 2,
-          "a": 1,
-          "b": 1,
-          "winner": "tie"
-        },
-        {
-          "round": 3,
-          "a": 9,
-          "b": 0,
-          "winner": "Rime-Gnomon"
-        },
-        {
-          "round": 4,
-          "a": 1,
-          "b": 0,
-          "winner": "Rime-Gnomon"
-        },
-        {
-          "round": 5,
-          "a": 1,
-          "b": 0,
-          "winner": "Rime-Gnomon"
-        }
-      ],
-      "wins_a": 3,
-      "wins_b": 1,
-      "ties": 1,
-      "winner": "Rime-Gnomon",
-      "nonce": "e0288efedc2f52734fc127af0ccd9600",
-      "sha256": "ae1ec5ba1905b0df056f176b43efab3ca6bbfa44bd1ad8b717b70fd97da9113a",
-      "note": "inaugural server-audited match"
-    },
     {
       "id": "roll-0002",
       "ts": "2026-12-17T12:21:19-07:00",
@@ -5660,6 +5606,68 @@
       "nonce": "0d11e7671a06abad8c3c0daae9c6dec7",
       "sha256": "1dc2cea68efbf741f58ec4a308e60a818209b3d5a8e0285ce7df8d451e9eea7b",
       "note": "from 021-littlewood-6-cb27-01-folio-parallax.md"
+    },
+    {
+      "id": "roll-0051",
+      "ts": "2026-12-18T09:57:17-07:00",
+      "player_a": "Folio-Parallax",
+      "player_b": "Stratum-Caliper",
+      "faces_a": [
+        1,
+        3,
+        3,
+        3,
+        10,
+        10
+      ],
+      "faces_b": [
+        1,
+        1,
+        1,
+        7,
+        10,
+        10
+      ],
+      "rounds": 5,
+      "rolls": [
+        {
+          "round": 1,
+          "a": 3,
+          "b": 7,
+          "winner": "Stratum-Caliper"
+        },
+        {
+          "round": 2,
+          "a": 3,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 3,
+          "a": 3,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 4,
+          "a": 10,
+          "b": 1,
+          "winner": "Folio-Parallax"
+        },
+        {
+          "round": 5,
+          "a": 1,
+          "b": 1,
+          "winner": "tie"
+        }
+      ],
+      "wins_a": 3,
+      "wins_b": 1,
+      "ties": 1,
+      "winner": "Folio-Parallax",
+      "nonce": "f929c2d8511689448a6314fcc609ef82",
+      "sha256": "6499930515d05ca00ceae1eb5b04a6b149c6b591fc6e1799d4ed0d9b4a136eac",
+      "note": "from 012-littlewood-6-cb28-01-folio-parallax.md"
     }
   ]
 }

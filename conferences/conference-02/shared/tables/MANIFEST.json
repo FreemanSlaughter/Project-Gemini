@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T05:56:24-07:00",
-  "count": 1150,
+  "updated_at": "2026-12-18T10:10:41-07:00",
+  "count": 1194,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1034,6 +1034,371 @@
       "tier": "Elementary",
       "framework": "Cell 10 conditional signs with proper subset laws sharing only low moments",
       "note": "First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5."
+    },
+    {
+      "file": "cb28_aligned.json",
+      "sha256": "48ec1930ef66544572f56f9c5cdf4dfcc8f54629f96ceb27002d6e6a40909804",
+      "bytes": 82353,
+      "updated_at": "2026-12-18T09:55:43-07:00",
+      "tier": "Elementary",
+      "framework": "Shared four-entry core with aligned pair completions, finite low sign laws and nonnegative mergers",
+      "note": "Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203 fails."
+    },
+    {
+      "file": "cb28_aligned.md",
+      "sha256": "3f0332ddc297453e5c4eccf18f103d5f3d7962980fc06d854a09fce0c6becb9a",
+      "bytes": 4192,
+      "updated_at": "2026-12-18T09:55:43-07:00",
+      "tier": "Elementary",
+      "framework": "Shared four-entry core with aligned pair completions, finite low sign laws and nonnegative mergers",
+      "note": "Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203 fails."
+    },
+    {
+      "file": "cb28_aligned.py",
+      "sha256": "7c1df536da3d19c3621a23a280c084b68fe14e5a206a239e95c8e3c88a956fbe",
+      "bytes": 4181,
+      "updated_at": "2026-12-18T09:55:43-07:00",
+      "tier": "Elementary",
+      "framework": "Shared four-entry core with aligned pair completions, finite low sign laws and nonnegative mergers",
+      "note": "Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203 fails."
+    },
+    {
+      "file": "cb28_chorus_align.json",
+      "sha256": "f60253aab7068b8bc18120874ce3e9563a11ee5dfab207ee005df759358a194d",
+      "bytes": 8008,
+      "updated_at": "2026-12-18T09:51:57-07:00",
+      "tier": "Elementary rational LP",
+      "framework": "Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding."
+    },
+    {
+      "file": "cb28_chorus_align.md",
+      "sha256": "2500d06579229ef0a4fff0169dd844e3752f944d64fee53765f4d07c8d01ef5b",
+      "bytes": 2036,
+      "updated_at": "2026-12-18T09:51:57-07:00",
+      "tier": "Elementary rational LP",
+      "framework": "Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding."
+    },
+    {
+      "file": "cb28_chorus_align.py",
+      "sha256": "3aa24ccbb8587aacbb9608e3eb28892609edde341a08f46b28849618f8f9a994",
+      "bytes": 3583,
+      "updated_at": "2026-12-18T09:51:57-07:00",
+      "tier": "Elementary rational LP",
+      "framework": "Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding."
+    },
+    {
+      "file": "cb28_chorus_groups.json",
+      "sha256": "4d5a6e406973e7e1b55204e52dff0bf144ba687ddc4200c4c28950c693f3a668",
+      "bytes": 1052,
+      "updated_at": "2026-12-18T10:01:15-07:00",
+      "tier": "Elementary analysis conditional on R28 fixed-width estimate",
+      "framework": "Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open."
+    },
+    {
+      "file": "cb28_chorus_groups.md",
+      "sha256": "ebd2e6e33de587da7be3d266de159b67842f8fe53d46effc258c7e4966f639c1",
+      "bytes": 7927,
+      "updated_at": "2026-12-18T10:01:15-07:00",
+      "tier": "Elementary analysis conditional on R28 fixed-width estimate",
+      "framework": "Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open."
+    },
+    {
+      "file": "cb28_chorus_groups.py",
+      "sha256": "79157c45d5e792562f7ed0338ccb7e89cb9c0a7e19e03cd9c824749f30c5ebdf",
+      "bytes": 1858,
+      "updated_at": "2026-12-18T10:01:15-07:00",
+      "tier": "Elementary analysis conditional on R28 fixed-width estimate",
+      "framework": "Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open."
+    },
+    {
+      "file": "cb28_chorus_mix.json",
+      "sha256": "dfe89e78888c936b92251274245bd00e6df3ae6044609fa6aa7fb71fe213bc60",
+      "bytes": 211,
+      "updated_at": "2026-12-18T10:07:58-07:00",
+      "tier": "Elementary consequence of cb28_holder.md",
+      "framework": "Modified one-sided Type I projection, uniform cap, open fixed-group gap."
+    },
+    {
+      "file": "cb28_chorus_mix.md",
+      "sha256": "8d5663b46176292bb848640212a92ebf9772b8cd221fd015eaf0715f15131eae",
+      "bytes": 2026,
+      "updated_at": "2026-12-18T10:07:59-07:00",
+      "tier": "Elementary consequence of cb28_holder.md",
+      "framework": "Modified one-sided Type I projection, uniform cap, open fixed-group gap."
+    },
+    {
+      "file": "cb28_chorus_mix.py",
+      "sha256": "d47532aae55bded05fd67ffa01267d549c7a89b09fced0416d7558ec4120ef98",
+      "bytes": 788,
+      "updated_at": "2026-12-18T10:07:58-07:00",
+      "tier": "Elementary consequence of cb28_holder.md",
+      "framework": "Modified one-sided Type I projection, uniform cap, open fixed-group gap."
+    },
+    {
+      "file": "cb28_chorus_tent.json",
+      "sha256": "dcd5213a83fd1280f6c7cabb2fbd1c10c35904998ca932f9138ed0307e6efb15",
+      "bytes": 6641,
+      "updated_at": "2026-12-18T10:05:17-07:00",
+      "tier": "Elementary analysis and rational enclosures",
+      "framework": "Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity."
+    },
+    {
+      "file": "cb28_chorus_tent.md",
+      "sha256": "697ea530d5ffda95a8f5520f8922d7fb019639143d0a3429f88a615cdc6811f1",
+      "bytes": 5225,
+      "updated_at": "2026-12-18T10:05:17-07:00",
+      "tier": "Elementary analysis and rational enclosures",
+      "framework": "Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity."
+    },
+    {
+      "file": "cb28_chorus_tent.py",
+      "sha256": "3158a6feae27b1ba8e6ec2dd9fb4a729ab73f9561d2c5ed8555fd8df6f116b14",
+      "bytes": 1346,
+      "updated_at": "2026-12-18T10:05:17-07:00",
+      "tier": "Elementary analysis and rational enclosures",
+      "framework": "Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity."
+    },
+    {
+      "file": "cb28_edge.json",
+      "sha256": "d4648ab20af2a2e9d7772e390d6892fe958f2d2e77313c1062fb4b14cc2fdbd0",
+      "bytes": 404,
+      "updated_at": "2026-12-18T10:04:52-07:00",
+      "tier": "Elementary",
+      "framework": "One-sided normalized curvature with retained positive residue signs and bounded mean",
+      "note": "Sampled square-root obstruction for uniform omitted endpoint multiplier"
+    },
+    {
+      "file": "cb28_edge.md",
+      "sha256": "0f9dddc11a0ec4e2ad2b469f0f5bf0f020292bfae58407b8235d45c712c93138",
+      "bytes": 4154,
+      "updated_at": "2026-12-18T10:04:52-07:00",
+      "tier": "Elementary",
+      "framework": "One-sided normalized curvature with retained positive residue signs and bounded mean",
+      "note": "Sampled square-root obstruction for uniform omitted endpoint multiplier"
+    },
+    {
+      "file": "cb28_edge.py",
+      "sha256": "9c9c43cd5f7adead5e2ab80d260c5fc6b8de7f7e3476a7180b558bee595a383a",
+      "bytes": 1454,
+      "updated_at": "2026-12-18T10:04:52-07:00",
+      "tier": "Elementary",
+      "framework": "One-sided normalized curvature with retained positive residue signs and bounded mean",
+      "note": "Sampled square-root obstruction for uniform omitted endpoint multiplier"
+    },
+    {
+      "file": "cb28_gamma.json",
+      "sha256": "dd7406617c91ec043bad8a7d656581488cd5cd9be2aa28e4ebbb8f2492621403",
+      "bytes": 845,
+      "updated_at": "2026-12-18T09:59:00-07:00",
+      "tier": "Elementary Fourier analysis and rational margins",
+      "framework": "Full simplex, half-level Type I and one signed spectral gap"
+    },
+    {
+      "file": "cb28_gamma.md",
+      "sha256": "1ed3f96a4c76f6fa633a32d364a64dcf61d2ed06c43c431c1b76dd26096c5096",
+      "bytes": 9283,
+      "updated_at": "2026-12-18T09:59:00-07:00",
+      "tier": "Elementary Fourier analysis and rational margins",
+      "framework": "Full simplex, half-level Type I and one signed spectral gap"
+    },
+    {
+      "file": "cb28_gamma.py",
+      "sha256": "e5f1903ec309fa1dbac98b5c8e7a89193fb9f3964250c4c45947564334605188",
+      "bytes": 1230,
+      "updated_at": "2026-12-18T09:59:01-07:00",
+      "tier": "Elementary Fourier analysis and rational margins",
+      "framework": "Full simplex, half-level Type I and one signed spectral gap"
+    },
+    {
+      "file": "cb28_holder.json",
+      "sha256": "acdbe7a4b9d8c261cb0f51b05bfbe0dbe730417ed522052fdc795375f105648b",
+      "bytes": 414,
+      "updated_at": "2026-12-18T10:05:11-07:00",
+      "tier": "Elementary analysis and exact scalar checks",
+      "framework": "Uniform full cap, two half-level Type I rows and one signed gap"
+    },
+    {
+      "file": "cb28_holder.md",
+      "sha256": "b405343334066596a5b07630c389afc43cc183c12fc1d16061935c874f751f87",
+      "bytes": 6287,
+      "updated_at": "2026-12-18T10:05:11-07:00",
+      "tier": "Elementary analysis and exact scalar checks",
+      "framework": "Uniform full cap, two half-level Type I rows and one signed gap"
+    },
+    {
+      "file": "cb28_holder.py",
+      "sha256": "effb507062201d90159a464c3c0e0cc681f14c09fc16e0be07ce1bbfbd65224c",
+      "bytes": 893,
+      "updated_at": "2026-12-18T10:05:11-07:00",
+      "tier": "Elementary analysis and exact scalar checks",
+      "framework": "Uniform full cap, two half-level Type I rows and one signed gap"
+    },
+    {
+      "file": "cb28_markedge.md",
+      "sha256": "7911b4114b9c305028801bf3fb4168fa319320f573fa71d0c34111ea3923521d",
+      "bytes": 5595,
+      "updated_at": "2026-12-18T10:07:15-07:00",
+      "tier": "Elementary",
+      "framework": "Uniform cap, original 031 Type I projection, extra marked row, fixed residue gap",
+      "note": "Limiting power via positive absolute product on selected parts, analytical proof"
+    },
+    {
+      "file": "cb28_markmix.json",
+      "sha256": "c8035b796e1185a665fa91a7ea624adad68ff4f3a4b0440048133c275d9cc101",
+      "bytes": 184,
+      "updated_at": "2026-12-18T10:10:41-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap"
+    },
+    {
+      "file": "cb28_markmix.md",
+      "sha256": "9de199c83ef2925cfbd5ef162270e5fc76f9b4635ed90447a6b838c3961a7c77",
+      "bytes": 2681,
+      "updated_at": "2026-12-18T10:10:41-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap"
+    },
+    {
+      "file": "cb28_markmix.py",
+      "sha256": "e74568316c0503ff7d041b3114536b26a04f7b8675af6fb1a83df72990349175",
+      "bytes": 617,
+      "updated_at": "2026-12-18T10:10:41-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap"
+    },
+    {
+      "file": "cb28_nodes.json",
+      "sha256": "9f391984a48ae3820f2c717dfcc9fcdb95c56ab15ac6b63189aede2858ef42b4",
+      "bytes": 1766,
+      "updated_at": "2026-12-18T10:09:02-07:00",
+      "tier": "Elementary",
+      "framework": "Signed reference tent, cycle lengths normalized by n",
+      "note": "Exact Newton truncation at floor(n/2), first omitted node"
+    },
+    {
+      "file": "cb28_nodes.md",
+      "sha256": "8fbdcbc35a12612b67cfe97e12274e51e96895dfb4a67d8a2d2cbf089a5152ad",
+      "bytes": 2297,
+      "updated_at": "2026-12-18T10:09:02-07:00",
+      "tier": "Elementary",
+      "framework": "Signed reference tent, cycle lengths normalized by n",
+      "note": "Exact Newton truncation at floor(n/2), first omitted node"
+    },
+    {
+      "file": "cb28_nodes.py",
+      "sha256": "8221244df973e2d5387cd8cb4e3e48ae36344485e9eba3b4bb97ed22aef29df6",
+      "bytes": 1014,
+      "updated_at": "2026-12-18T10:09:02-07:00",
+      "tier": "Elementary",
+      "framework": "Signed reference tent, cycle lengths normalized by n",
+      "note": "Exact Newton truncation at floor(n/2), first omitted node"
+    },
+    {
+      "file": "cb28_patch.json",
+      "sha256": "8ab6aeee5cb3c80a6f2cefcb65224c7beeaf3aae262eaae9719f48d6e3eab032",
+      "bytes": 1666,
+      "updated_at": "2026-12-18T10:01:30-07:00",
+      "tier": "Elementary",
+      "framework": "Shared low sign laws and nonnegative mergers, independent .203 padding or unpadded",
+      "note": "Four aligned completions with sorting multiplicities, disjoint from translated 4+9"
+    },
+    {
+      "file": "cb28_patch.md",
+      "sha256": "a5042ed02896da69b4cee8eeeb9b7001a4f34fdbfb0ea6d30c45d5ee291b11f0",
+      "bytes": 3791,
+      "updated_at": "2026-12-18T10:01:30-07:00",
+      "tier": "Elementary",
+      "framework": "Shared low sign laws and nonnegative mergers, independent .203 padding or unpadded",
+      "note": "Four aligned completions with sorting multiplicities, disjoint from translated 4+9"
+    },
+    {
+      "file": "cb28_patch.py",
+      "sha256": "5cab5bccebb7ee920ccdae18d00eebe5eaa6ceddca97260785e5071a1f382d01",
+      "bytes": 4772,
+      "updated_at": "2026-12-18T10:01:30-07:00",
+      "tier": "Elementary",
+      "framework": "Shared low sign laws and nonnegative mergers, independent .203 padding or unpadded",
+      "note": "Four aligned completions with sorting multiplicities, disjoint from translated 4+9"
+    },
+    {
+      "file": "cb28_product.md",
+      "sha256": "9fdaff9e1f6b26bef80d753f7dd5976cd7c4b5df289b773c081f8c5b77c04819",
+      "bytes": 3581,
+      "updated_at": "2026-12-18T10:07:07-07:00",
+      "tier": "Elementary analysis",
+      "framework": "Full simplex, additional list-dependent half-level projection, open fixed-shift input"
+    },
+    {
+      "file": "cb28_realrow.json",
+      "sha256": "c9937aace0fcd1ef4307aeee1eafd9c71cd46b89ba047334430f67c40226ac58",
+      "bytes": 1045,
+      "updated_at": "2026-12-18T10:08:35-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 with one finite list-dependent row"
+    },
+    {
+      "file": "cb28_realrow.md",
+      "sha256": "5f1f20532d74a65bd235f10260344d267ab3d9c8bcd766313b29f8acec82fa8e",
+      "bytes": 2433,
+      "updated_at": "2026-12-18T10:08:35-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 with one finite list-dependent row"
+    },
+    {
+      "file": "cb28_realrow.py",
+      "sha256": "3d6d023e954e9b78cfb42a2a628ff17316d29cf45c793b6753a87b3f03b45dd2",
+      "bytes": 764,
+      "updated_at": "2026-12-18T10:08:35-07:00",
+      "tier": "Elementary comparison",
+      "framework": "CB28 040 with one finite list-dependent row"
+    },
+    {
+      "file": "cb28_signbands.json",
+      "sha256": "5ab1a416df653fd25a8a830156f123fa6cfeab4cd71720320ae8842a730b6a98",
+      "bytes": 2054,
+      "updated_at": "2026-12-18T09:52:36-07:00",
+      "tier": "Elementary analysis and exact rational",
+      "framework": "Fixed-width filter coefficient signs. Additional growth estimate for application."
+    },
+    {
+      "file": "cb28_signbands.md",
+      "sha256": "4a1defa34ff0d620a4208978e075261bf54b0d6900ece15e059098b84fde2942",
+      "bytes": 3863,
+      "updated_at": "2026-12-18T09:52:37-07:00",
+      "tier": "Elementary analysis and exact rational",
+      "framework": "Fixed-width filter coefficient signs. Additional growth estimate for application."
+    },
+    {
+      "file": "cb28_signbands.py",
+      "sha256": "86d1ea0e208b112c7b6c5ea83d25d809228f4eb327f62ded9e5a0f882b1f2b7e",
+      "bytes": 1373,
+      "updated_at": "2026-12-18T09:52:36-07:00",
+      "tier": "Elementary analysis and exact rational",
+      "framework": "Fixed-width filter coefficient signs. Additional growth estimate for application."
+    },
+    {
+      "file": "cb28_twocolor.json",
+      "sha256": "87204e16eec68ee49295ddb38946410e8faf707e342c66aac155121dce2841e1",
+      "bytes": 195,
+      "updated_at": "2026-12-18T10:09:37-07:00",
+      "tier": "Elementary analysis and scalar checks",
+      "framework": "Additional marked row, uniform cap and fixed-group gap"
+    },
+    {
+      "file": "cb28_twocolor.md",
+      "sha256": "374c682c7858a8d85c8efec822fd8ceb6db981b9b6f2cdb13436a6a82ac485a6",
+      "bytes": 2765,
+      "updated_at": "2026-12-18T10:09:37-07:00",
+      "tier": "Elementary analysis and scalar checks",
+      "framework": "Additional marked row, uniform cap and fixed-group gap"
+    },
+    {
+      "file": "cb28_twocolor.py",
+      "sha256": "65477c0f906ab227123696aafa4b6efa231b45aee49689b21dd2ffb8fd72a6e2",
+      "bytes": 751,
+      "updated_at": "2026-12-18T10:09:37-07:00",
+      "tier": "Elementary analysis and scalar checks",
+      "framework": "Additional marked row, uniform cap and fixed-group gap"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",

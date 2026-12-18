@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Signed reference tent, cycle lengths normalized by n",
+  "note": "Exact Newton truncation at floor(n/2), first omitted node"
+}

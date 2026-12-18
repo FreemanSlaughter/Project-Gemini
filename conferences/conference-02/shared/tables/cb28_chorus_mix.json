@@ -1,0 +1,18 @@
+{
+  "ratio_upper": {
+    "num": 6,
+    "den": 7
+  },
+  "coefficient": {
+    "num": 1,
+    "den": 256
+  },
+  "fixed_loss": {
+    "num": 1,
+    "den": 8
+  },
+  "square_margin": {
+    "num": 1,
+    "den": 16
+  }
+}

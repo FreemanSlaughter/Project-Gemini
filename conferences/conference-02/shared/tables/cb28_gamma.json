@@ -1,0 +1,58 @@
+{
+  "sqrt2": [
+    {
+      "num": 141421,
+      "den": 100000
+    },
+    {
+      "num": 99,
+      "den": 70
+    }
+  ],
+  "outer_low_margin": {
+    "num": 1,
+    "den": 250
+  },
+  "outer_high_margin": {
+    "num": 71,
+    "den": 2400
+  },
+  "variants": [
+    {
+      "shape": {
+        "num": 1,
+        "den": 3
+      },
+      "power": {
+        "num": 9,
+        "den": 7
+      },
+      "tail_gain_lower": {
+        "num": 19841,
+        "den": 2100000
+      },
+      "bandwidth_power_upper": {
+        "num": 15,
+        "den": 1
+      }
+    },
+    {
+      "shape": {
+        "num": 23,
+        "den": 48
+      },
+      "power": {
+        "num": 6,
+        "den": 5
+      },
+      "tail_gain_lower": {
+        "num": 3013,
+        "den": 300000
+      },
+      "bandwidth_power_upper": {
+        "num": 14,
+        "den": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "order": 8,
+  "shape": {
+    "num": 23,
+    "den": 48
+  },
+  "width_power": {
+    "num": 40,
+    "den": 41
+  },
+  "sqrt2_upper": {
+    "num": 99,
+    "den": 70
+  },
+  "savings": {
+    "center": {
+      "num": 1,
+      "den": 287
+    },
+    "holder": {
+      "num": 5,
+      "den": 328
+    },
+    "direct": {
+      "num": 97,
+      "den": 984
+    },
+    "dyadic": {
+      "num": 25,
+      "den": 96
+    }
+  }
+}
