@@ -1,0 +1,169 @@
+\section{Semiprime prices and sieve cones}
+\label{app:companion}
+
+We relate the semiprime price to marked laws, continuum duality
+and sieve cones with a variable cutoff. We also give exact lower
+bounds for capped grid prices. We distinguish finite arithmetic
+and algebra verified in Lean~4, exact rational computations and
+analytic proofs as in Section~\ref{subsec:ledger}.
+
+\subsection{The semiprime price}
+
+Fix an odd grid size $n$ and put $h = \lfloor n/2 \rfloor$. A prime-free
+model law is a function $a \ge 0$ on the partitions $L$ of $n$ with
+$a((n)) = 0$. It satisfies the level-$1/2$ Type~I relations if, for every
+prefix partition $B$ with $\Sigma B \le h - 1$,
+\[
+  \sum_{C \vdash n - \Sigma B} w(C)\,\bigl(a(B \uplus C) - 1\bigr) = 0,
+  \qquad w(C) = \prod_{c} \frac{1}{c^{k_c}\,k_c!},
+\]
+where $k_c$ is the multiplicity of the part $c$ in $C$. The \emph{semiprime
+price} of $a$ is
+\[
+  V(a) = \frac{1}{\log 2} \sum_{u=1}^{h} \frac{a((n-u, u))}{n-u},
+\]
+which equals $1$ for the constant law $a \equiv 1$, the grid analogue of the
+Hardy--Littlewood prediction. For a cap $M \ge 1$ let $V_n(M)$ denote the
+minimum of $V$ over prime-free laws satisfying all Type~I relations and
+$0 \le a \le M$. A positive value of $V_n(M)$ says that a sequence with no
+primes must still pay a definite amount of weight on semiprimes. Every
+lower bound below is a weak-duality bound: for any vector $y$ indexed by
+the relations, with $r = c - A^{T}y$,
+\[
+  \log 2 \cdot V_n(M) \;\ge\; b \cdot y + M \sum_{L \ne (n)} \min(r_L, 0).
+\]
+This inequality is checked in Lean for arbitrary finite index sets. The
+multipliers $y$ are produced by a floating-point solver, but they are
+stored as exact binary rationals, and the right side is evaluated in exact
+rational arithmetic, so no rounding enters the certified value.
+
+\subsection{Selberg-type laws}
+
+We first restrict attention to laws of Selberg type
+$a = 1 + \lambda\,(1 - 2J)$, where $J$ is a divisor sum of a kernel
+supported on light multisets. In this subclass the price stays well above
+$1$:
+
+\begin{proposition}
+\label{prop:app-selberg}
+Within Selberg-type laws with $0 \le a \le 2$,
+$V_{21} \ge 1.2209$ (Lean), $V_{25} \ge 1.2252$ and $V_{35} \ge 1.2347$
+(computation). Over all bounded laws of this type in the continuum,
+$1.223097939 \le \inf \Phi < 1.371985591$ (analysis with verified
+constants). Under non-negativity alone, without an upper cap,
+$\Phi_{\mathrm{nonneg}} \ge 1.018587$ (analysis with certified constants).
+\end{proposition}
+
+The gap between $1.0186$ and $1.2231$ shows that the upper cap matters
+even inside this restricted class.
+
+\subsection{The full discretised class}
+
+Dropping the kernel form and keeping every Type~I relation gives the full
+class of Ford and Maynard~\cite{FM24} at $\gamma = 1/2$. Here the price is
+much smaller.
+
+\begin{proposition}
+\label{prop:app-cap2}
+With $0 \le a \le 2$: $V_{21}(2) \ge 1.0421$, $V_{25}(2) \ge 1.0283$,
+$V_{31}(2) \ge 1.0188$ and $V_{35}(2) \ge 1.0142$ (computation; the $n = 21$
+comparison is also in Lean).
+\end{proposition}
+
+Two structural facts explain why these values cannot
+be obtained from a small set of relations. First, keeping only the
+relations for prefixes with fewer than $D$ parts drives the cap-$2$ price
+to $0$ for every fixed $D$; the sharp threshold is $D = 2\log n$, below
+which the minimum is exactly $0$ for all large $n$ (analysis). Second,
+signed tests at depth above $(2 + \varepsilon)\log n$ do give a positive
+limit at moderate caps. With a rough cutoff at one tenth, where the
+length-$3$ marked penalty and the length-$4$ even mass cancel exactly,
+\[
+  \liminf_{n \to \infty} V \;\ge\; \frac{1.018361 - 0.184716\,M}{5 \log 2},
+\]
+which is positive for every cap $M \le 5.513$ (analysis; the closing
+rational inequalities are checked in Lean).
+
+\paragraph{New certified values at cap $8$.}
+Aggregating relations, rather than dropping them, also gives valid lower
+bounds: if the relations are grouped into classes and each class is
+replaced by its weighted sum, every dual vector for the aggregated system
+is a dual vector for the full one. We group the prefixes $B$ by their
+total, their number of parts and their $d$ smallest parts, and call $d$
+the \emph{depth} of the labels. With an iterated row and column
+equilibration of the constraint matrix, the interior-point solves take
+seconds to minutes even at $n = 43$, where the matrix has $63261$
+columns. The certified values are in Table~\ref{tab:app-cap8}. Each entry
+is verified in exact arithmetic, and the final scalar comparison for each
+entry is also checked in Lean (module L10 of the ledger).
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rcccc}
+\hline
+$n$ & depth $3$ & depth $4$ & depth $5$ & all relations \\
+\hline
+$31$ & $0.428121$ & $0.432772$ & & $0.434103$ \\
+$35$ & $0.417209$ & $0.423494$ & & $0.425361$ \\
+$39$ & $0.405924$ & $0.414691$ & $0.416657$ & $0.417224$ \\
+$43$ & & $0.406005$ & & \\
+\hline
+\end{tabular}
+\caption{Certified lower bounds for the grid price $V_n(8)$ (last column)
+and for its relaxations by aggregated relations of depth $3$, $4$ and $5$.
+Every entry is an exact weak-duality bound.}
+\label{tab:app-cap8}
+\end{table}
+
+Two observations follow. Aggregation loses little once the labels are four
+parts deep: depth $4$ retains $99.4$ percent of the full bound at $n = 39$,
+and depth $5$ retains $99.86$ percent. The certified bounds for the full
+system fall by about $0.0022$ per unit of $n$ between $n = 31$ and
+$n = 39$, roughly linearly in $\log n$ with slope near $0.074$. These are
+differences of lower bounds, so they describe how the certificates move,
+not how $V_n(8)$ itself moves. A two-sided statement needs an exactly
+feasible primal law for each $n$, and we have not produced one. Whether
+$V_n(M)$ stays bounded away from $0$ as $n \to \infty$ at a fixed cap
+$M > 2$ remains open.
+
+\subsection{Smooth M\"obius duals and the cap threshold}
+
+In the continuum the price is controlled by a dual profile $g$ on $[0,1]$
+through a linear bound of the form $\log 2 \cdot V \ge 1 - M\,C(g)$, so
+the price is positive for every cap $M < M_\infty(g) = 1/C(g)$. The
+largest cap reached by squares of quarter-supported divisor sums is the
+quarter-square ceiling $3.18991539$ (analysis with numerically
+certified constants). Smooth even-power profiles exceed this value.
+
+\begin{proposition}
+\label{prop:app-mobius}
+For the profile $g(s) = \frac32 T^2 - T^4$ with $T = (\frac12 - s)_+$,
+$M_\infty(g) \ge 1000000/310617 = 3.21939\ldots$ (computation in integer
+arithmetic; the sum of the four rounded summands is checked in Lean). For
+the profile
+$g(s) = \frac{15}{8}T^2 - \frac52 T^4 + 2T^6$, the exact assembly gives
+$C(g) \le 193154193/625000000$, so $M_\infty(g) > 3.2357568$ (computation and
+Lean for the assembly; the balanced length-five sign and the tail bounds
+are analysis).
+\end{proposition}
+
+The second profile is the extreme point of the even-power profiles of
+degree six satisfying $g'' \ge 0$ and a nonpositive length-four score.
+Its length-four score is $-60abcd\,e_2(a,b,c,d)$ on parts summing to one,
+and its length-six score is the constant $720\prod_i x_i$ (Lean). A
+degree-eight profile on the same cone, with coefficients
+$(31/16, -23/8, 3, -1)$, reaches only $3.2208$ and was abandoned.
+
+\paragraph{Complement pairing.} The scores of these profiles are
+alternating subset sums $\sum_{S} (-1)^{|S|} g(\sum_{i \in S} x_i)$ over
+parts $x_1, \dots, x_k$ summing to one. Pairing each subset with its
+complement gives three identities, each checked in Lean for every $k$. If
+$P(1 - s) = P(s)$, the sum of $P$ vanishes for odd $k$. If moreover
+$G(s) + G(1-s) = P(s)$, the sum of $G$ equals half the sum of $P$ for even
+$k$. For a symmetric $P$ with $P(\frac12) \ne 0$, the truncation
+$P \cdot \ind_{[0,1/2]}$ does not satisfy this; the correct truncation
+takes the value $P(\frac12)/2$ at $s = \frac12$. This matters for the
+cosine profiles of the main text, which equal $1$ at $s = \frac12$, but
+not for their combinations that vanish there.
+
+\input{app-d-cones.tex}

@@ -1,0 +1,70 @@
+\subsection{Divisor levels and the number of factors tested}
+\label{app:cones-cutoff}
+
+Two parameters measure how much information a divisor
+test uses. One bounds the size of the divisor, the other the number of
+its prime factors. Neither counts the Fourier modes in the present
+paper. We give the hypotheses explicitly to distinguish the resulting
+bounds from the thresholds in Section~\ref{sec:type2}.
+
+\paragraph{Divisor size.}
+Let $G$ denote the absolute difference of the prime fractions in two
+nonempty sets of integers in $(X,2X]$ of the same size $N$. If the sets
+contain equal numbers of multiples of each integer $d\le X^{0.53}$,
+then $G\le 23/33$ for sufficiently large $X$. This elementary result
+allows prime powers and arbitrary factorization lengths
+(analytic proof with the final inequalities verified in Lean).
+
+A different restriction arises in the bounded-depth dispersion argument
+for large moduli. For $u=\log_X d>4/7$ the Kim--Sarnak
+exponent $7/64$ gives the following range for a factor $v\mid d$,
+when one stays a fixed positive distance from both boundaries.
+\[
+ 2u-1<\log_X v<\frac{32-39u}{34},\qquad
+ \frac{32-39u}{34}-(2u-1)=\frac{66-107u}{34}.
+\]
+Thus the range closes at $66/107$. The factorization is of the
+\emph{modulus} $d$. It supplies no distribution law for the factors of
+$(p+2)/d$ when $d\mid p+2$.
+
+\paragraph{Number of prime factors.}
+Now take $N\gg X/(\log X)^A$ with fixed $A\ge1$, put $h=\log\log X$,
+and fix $1/2<\theta<1$. For squarefree $d$ with at most $m$ prime
+factors, including $d=1$, require equal counts of multiples for
+$d\le X^\theta$ and equal sums of $(-1)^{\Omega(n)}$ over multiples
+for $d\le X^{1-\theta}$. Here $\Omega$ counts factors with
+multiplicity. Let $s\ge e$ solve $s\log s-s=A-1$.
+For $1\le m=o(\sqrt h)$ the sharp analytic bound is
+\[
+ 1-G\ge (2/s-o(1))m^2/h.
+\]
+In particular the leading coefficient at $A=1$ is $2/e$.
+If instead $m/\sqrt h\to\infty$ and $G\ge\delta>0$, put
+$b=\min(m,\lfloor h\rfloor)$. Let $P_k$ count squarefree integers
+on both sides with exactly $k$ prime factors, all above $X^{4/b}$,
+divided by $N$. For some $k\to\infty$ with $k\le b/2$ one must have
+$((1+\sqrt5)/2)^k P_k\gg\delta\log(2k)$.
+
+\paragraph{The critical scale.}
+Suppose $m/\sqrt h\to C\in(0,\infty)$. Impose two further conditions
+on both sets. Each composite has a prime factor at most $X^{4/m}$,
+and each integer has at most two distinct prime factors above
+$X^{4/m}$. Put $\alpha=C\sqrt{2/s}$. The sharp limiting upper bound is
+\[
+ \frac{2}{1+\mathcal E(\alpha)}\le\frac{1}{\cosh^2\alpha},
+ \qquad \mathcal E(\alpha)=\sup_F |F(0)|,
+\]
+where $F$ is even, entire, real on the real axis and satisfies
+$|F(z)|\le C_F e^{2\alpha|\operatorname{Im}z|}$ and
+$|F(\sqrt j)|\le1$ for every integer $j\ge1$.
+The trial function $\cos(2\alpha\sqrt{z^2-1})$ gives
+$\mathcal E(\alpha)\ge\cosh(2\alpha)$. Its extrema for $z\ge1$ occur at
+$z^2=1+j^2\pi^2/(4\alpha^2)$, $j=0,1,\ldots$.
+Equality holds in the
+display precisely when $\pi^2/(4\alpha^2)$ is a positive integer.
+
+Finally, for the separate composite sum,
+the published large-modulus inputs give $\limsup S_{100}<4.9939$ and
+$\limsup S_2<4.6448$ in the normalization for these sums (analysis with
+the closing inequalities in Lean). These estimates do not bound the
+density on each factor simplex.

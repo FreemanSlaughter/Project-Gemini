@@ -1,0 +1,115 @@
+\subsection{Sparse frequencies and curvature bounds in rough sectors}
+\label{subsec:sparse-nyquist}
+
+Theorem~\ref{thm:rough-linear} proves that every finite rough sector
+$\Delta^{(t)}$ admits an uncapped ($M = \infty$) finite-mode certificate,
+but for moderate $t \le 12$ one can certify $M_{\mathrm{crit}}(t) = \infty$
+with fewer modes by minimizing a curvature bound.
+In numerical linear-programming searches restricted to the lowest $J$
+\emph{consecutive} odd harmonics $\mathcal{F} = \{1, 3, \dots, 2J - 1\}$,
+our feasible candidates required $J = 3$ for $t \in \{5, 6, 7\}$, $J = 5$
+for $t \in \{8, 9, 10\}$, $J = 7$ at $t = 11$, and $J = 8$ at $t = 12$.
+For $t>10$ the curvature bound grows rapidly. With $g(0)=1$, the
+second-derivative bound $L_g = \frac{\pi^2}{4}\sum f^2 |c_f|$ rises from
+$33$ at $t = 7$ and $2{,}145$ at $(t, J) = (10, 5)$ to $67{,}395$ at
+$(11, 7)$ and $107{,}519$ at $(12, 8)$.
+
+Allowing sparse frequencies up to the rough-sector Nyquist scale
+$f \le 2t - 1$ and minimizing $L_g$ via a scale-invariant homogeneous linear
+program eliminates intermediate harmonics and reduces $L_g$ by factors of
+$17$ at $t = 10$ and $250$--$430$ at $t \in \{11, 12\}$.
+To establish the required inequalities on
+all odd composite simplices $\Delta_k^{(t)}$, we combine exact integer grid
+enumeration with deterministic pipage rounding~\cite{HarveyOlver14} (and
+the randomized dependent-rounding counterpart~\cite{GKPS06}).
+
+\begin{lemma}[Deterministic pipage-rounding simplex bound]
+\label{lem:pipage}
+Let $g(s) = \sum_{f \in \mathcal{F}} c_f \cos(\frac{f\pi}{4}(1 - 2s))$ satisfy
+$\sum_{f \in \mathcal{F}} c_f = 0$, and let $L_g = \frac{\pi^2}{4}\sum_{f \in \mathcal{F}}
+f^2 |c_f|$.  For every odd integer $k = 2m + 1 \ge 3$ and every integer
+mesh $N = t q$ divisible by $t$, let $\mathcal{G}_{k,N}^{(t)} = \{y \in
+\mathbb{Z}^k : y_1 \ge \dots \ge y_k \ge q,\; \sum_{i=1}^k y_i = N\}$.  Then
+\begin{equation}\label{eq:pipage-bound}
+  \sup_{x \in \Delta_k^{(t)}} Q_g(x)
+  \;\le\; \max_{y \in \mathcal{G}_{k,N}^{(t)}} Q_g(y/N)
+          + \frac{(k^2 - 1)\, 2^{k-3}\, L_g}{8 k N^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}[Proof sketch]
+On any unit cell of the scaled grid $N \Delta_k^{(t)}$, write
+$p_i = N x_i - \lfloor N x_i \rfloor \in [0, 1]$ (with integer sum
+$m_0 = \sum_{i=1}^k p_i$) and set $A = 2^{k-3} L_g$.  Along every exchange
+line $e_i - e_j$, exactly $2^{k-2}$ complementary subset pairs separate $i$
+and $j$; since $h_g \in C^{1,1}([0,1])$ with $|h_g''| \le L_g$, we have
+$Q_g'' \ge -2^{k-2} L_g$ along $e_i - e_j$, so
+$Q_g(x) - \frac{A}{2 N^2}\sum_{i=1}^k p_i(1 - p_i)$ is convex along every
+feasible exchange segment (including across $1/2$, by continuity of $h_g'$).
+Iteratively pushing pairs of fractional coordinates to an integral endpoint
+(deterministic pipage rounding~\cite[Theorem~3.1(ii)]{HarveyOlver14}) reaches
+a grid vertex $y/N$ without decreasing the penalized objective.  Finally,
+Cauchy--Schwarz yields $\sum_{i=1}^k p_i(1 - p_i) \le m_0(k - m_0)/k \le
+(k^2 - 1)/(4k)$ for odd $k$ and integer $m_0$, giving~\eqref{eq:pipage-bound}.
+\end{proof}
+
+Applying Lemma~\ref{lem:pipage} together with exact $O(h^2)$ trapezoidal
+Buchstab--Volterra quadrature for $E_{\mathrm{odd}}(t; g)$ certifies the
+following bounds for $t\le12$ without a density cap.
+
+\begin{theorem}[Uncapped bounds in rough sectors]
+\label{thm:sparse-ladder}
+Assume~\eqref{eq:type1} on $\Delta^{(t)}$ and the one-sided Pouly condition
+$\int_{\Delta^{(t)}} (a - 1)\sum_{f \in \mathcal{F}} c_f R_f\, d\mu \le
+\varepsilon$ with $a \ge 0$ (no upper density cap, $M = \infty$).  For each
+polynomial in Table~\ref{tab:sparse-ladder}, $Q_g(x) < 0$ everywhere on
+every odd composite simplex $\Delta_k^{(t)}$ ($3 \le k < t$ odd), whence
+$M_{\mathrm{crit}}(t; g) = \infty$ and $a((1)) \ge P_{\min}(t) > 0$ at
+$\varepsilon = 0$ (remaining positive for all $\varepsilon < \varepsilon_{\max}$).
+\end{theorem}
+
+\begin{table}[htb]
+\centering
+\scriptsize
+\caption{Uncapped bounds ($M_{\mathrm{crit}}(t)=\infty$, $a\ge0$)
+through $t=12$. Each entry uses exact arithmetic with four negative
+test cases. Lean~4 verifies the finite arithmetic and algebraic steps.
+For comparison, the three-mode polynomial $g_3$ also achieves a finite
+joint-overlap bound $M_{\mathrm{crit}}(9) > 1{,}006.50$ at $t = 9$.}
+\label{tab:sparse-ladder}
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Sector $t$ & Modes $\mathcal{F}$ (coefficients $c_f$) & $J$ & $P_{\min}(t)$ & $\varepsilon_{\max}$ & Odd lengths \\
+\midrule
+$t = 5, 6, 7$
+  & $(1,3,5)$: $(2,-1,-1)$ ($g_3$)
+  & $3$ & $\ge 0.7006$ ($t=7$) & $\ge 3.963$ & $3, 5$ \\
+$t = 9$
+  & $(1,3,5,7,9)$: $(-11,30,-32,18,-5)$ ($g_5^*$)
+  & $5$ & $\ge 0.348982$ & $\ge 1.974144$ & $3, 5, 7$ \\
+$t = 9, 10$
+  & $(3,5,9,11)$: $(19,-23,11,-7)$ ($h_4^*$)
+  & $4$ & $\ge 0.268378$ ($t=10$) & $\ge 8.349987$ & $3, 5, 7, 9$ \\
+  & \quad (automatic at $t=9$ via $\Delta_k^{(9)} \subset \Delta_k^{(10)}$)
+  &     & $\ge 0.461813$ ($t=9$) & $\ge 14.368278$ & $3, 5, 7$ \\
+$t = 11, 12$
+  & $(1,3,5,9,13,19,23)$: $(61,-11,-52,16,-13,5,-6)$ ($h_7^*$)
+  & $7$ & $\ge 0.092657$ ($t=12$) & $\ge 18.607227$ & $3, 5, 7, 9, 11$ \\
+  & \quad (automatic at $t=11$ via $\Delta_k^{(11)} \subset \Delta_k^{(12)}$)
+  &     & $\ge 0.294045$ ($t=11$) & $\ge 59.049750$ & $3, 5, 7, 9$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two structural features of Table~\ref{tab:sparse-ladder} stand out.  First,
+dropping $f = 1$ and $f = 7$ in $h_4^*$ achieves $M_{\mathrm{crit}}(10) =
+\infty$ across four odd simplices with \emph{four} modes while simultaneously
+raising the $t = 9$ prime lower bound by $+32\%$ over the five-mode
+consecutive polynomial $g_5^*$ ($0.461813$ versus $0.348982$).  Second,
+dropping five intermediate frequencies in $h_7^*$ annihilates all five odd
+composite simplices $\Delta_3, \dots, \Delta_{11}$ at $t = 12$ using only
+$52{,}979$ total sorted grid tuples (just $42$ tuples on $\Delta_{11}^{(12)}$
+at $N = 120$), lifting the $t=12$ threshold from finite $4.0576$ (two
+modes) and $6.1543$ (three modes) to $M_{\mathrm{crit}}(12) =
+\infty$.  Full simplex tables of maximizers, exact $O(h^2)$ Volterra decay bounds,
+and curvature comparisons are collected in the supporting appendix.

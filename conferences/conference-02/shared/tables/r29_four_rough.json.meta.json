@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary arithmetic",
+  "framework": "Paper 06 four-length rough restriction, min share > 1/180",
+  "note": "Input 1.18, 0.70604 from four lengths. Negative control 1/179 fails rounded budget."
+}

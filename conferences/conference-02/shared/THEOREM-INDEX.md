@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `225` clean sorry-free modules (`5254` theorems/lemmas, `917` defs, `62152` lines, `0` sorry).
+Generated from `233` clean sorry-free modules (`5316` theorems/lemmas, `917` defs, `62700` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `135` modules, `2641` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `143` modules, `2703` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -6232,6 +6232,23 @@ Generated from `225` clean sorry-free modules (`5254` theorems/lemmas, `917` def
 - L501: `theorem negative` -- A depressed endpoint survives the entire alternating error on every odd composite.
 - L507: `theorem reference` -- Odd reference mass at most t and d*t at most one quarter suffice.
 - L512: `theorem truncation` -- After normalization by d the error is 7/16. The multiplier seven loses strictness.
+## `ConferenceNotes.Conf2Round28.GammaHolder` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/GammaHolder.lean`)
+- L12: `theorem entry` -- Dotting a positive row with a mass bound controls every individual entry.
+- L16: `theorem mark` -- Marking one coordinate cancels the adjacent factorial.
+- L24: `theorem small` -- For small coordinates the eighth power pays for seven denominators.
+- L34: `theorem middle` -- Upper estimate for the marked position in the transition range.
+- L42: `theorem center` -- Center saving, using a rational upper bound on sqrt two.
+- L50: `theorem rates` -- Positive savings on the geometric sum, Holder blocks and direct remainder.
+- L57: `theorem prime` -- Two real quantities charged by a gap of two and an error of one eighth.
+## `ConferenceNotes.Conf2Round28.GammaSigns` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/GammaSigns.lean`)
+- L12: `theorem low` -- Signed low-band margin before the vanishing cutoff error.
+- L17: `theorem peak` -- Lower bound on exp(1) required by the peak of the center multiplier.
+- L20: `theorem phase` -- Gap to a right angle, and an exponential lower sum at the split.
+- L27: `theorem high` -- High-band margin after removing the common positive weight.
+- L32: `theorem propagate` -- Propagate a tail advantage at one to every larger length base.
+- L37: `theorem rates` -- Two sufficient bandwidths, with a failed exponent 13 for the sharper rate.
+- L49: `theorem groups` -- The group masses follow from centering and normalization.
+- L58: `theorem atom` -- With probability weights in each group a gap of two leaves a positive atom.
 ## `ConferenceNotes.Conf2Round28.HalfBandwidth` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/HalfBandwidth.lean`)
 - L10: `theorem base_mass` -- The larger group size satisfies this bound on the base interval.
 - L14: `theorem tangent` -- Combine a tangent line with the rational logarithm estimate at 5/3.
@@ -6381,6 +6398,9 @@ Generated from `225` clean sorry-free modules (`5254` theorems/lemmas, `917` def
 - L34: `theorem sign_mass` -- The two signs have equal total magnitude, fixed by the endpoint value.
 - L41: `theorem gap_two` -- Transfer the integrated test using the worst difference of mode errors.
 - L48: `theorem price` -- Positive margin at twelve and failure of this bound at eleven.
+## `ConferenceNotes.Conf2Round28.MarkedMix` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/MarkedMix.lean`)
+- L10: `theorem reference` -- Reference and cutoff prices after the two geometric sums.
+- L16: `theorem absorb` -- One signed projection absorbs the unknown positive product charge.
 ## `ConferenceNotes.Conf2Round28.Quartic` (15 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Conf2Round28/Quartic.lean`)
 - L14: `def poly` -- Evaluate a quartic in the number of tiny parts.
 - L17: `theorem bound` -- The signed rows need no double merger. The common error is per list.
@@ -6406,3 +6426,53 @@ Generated from `225` clean sorry-free modules (`5254` theorems/lemmas, `917` def
 - L212: `theorem affine_37` -- Signed observation bound with a common per-list error through count 37.
 - L230: `def signs5` -- Exact witness for 3 polynomial rows through count 37.
 - L240: `theorem affine_37_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+## `ConferenceNotes.Conf2Round28.SignBands` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/SignBands.lean`)
+- L9: `theorem centerCost` -- Basic estimates for the centering correction.
+- L16: `theorem reversedMargin` -- At odd multiples of pi, even the smaller magnitude exceeds two after centering.
+- L20: `theorem restoredMargin` -- Both signs revert at the second bandwidth for residues one and three.
+- L26: `theorem rate` -- Sufficient spectral growth to retain the original rate at a bounded cap.
+## `ConferenceNotes.Conf2Round28.TwoColorEdge` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/TwoColorEdge.lean`)
+- L10: `theorem short` -- On the short interval use a chord twice.
+- L17: `theorem long` -- On the long interval the exponential deficit is covered by the surplus.
+- L22: `theorem partial_fraction` -- Cleared rational Laplace identity including the empty atom.
+- L27: `theorem price` -- At positive total the two correction terms are nonpositive.
+## `ConferenceNotes.Conf2Round29.Island1` (13 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round29/Island1.lean`)
+- L12: `theorem ledger_total_count` -- The module theorem counts listed in the verification ledger add up to the stated total.
+- L18: `theorem shift_two_ordinary_term_positive` -- Shift-two ordinary-term gate: `E >= 20236/15625`, `C <= 258143/106`, `P >= E - 4C - r/2 - v - u` and `r/2 + v + u < 65633/250000` give `0 < P`. The numbers a...
+- L24: `theorem marked_bias_quartic_lower` -- Marked-bias lemma 1: `u - u2 + u3/2 - u4/6 >= 19/64` on `[1/2, 3/4]`.
+- L33: `theorem marked_bias_pair_gate` -- Marked-bias lemma 2: for `P0, P1 in [0, 2025/4096]`, `1 - P0 - P1 > 0` and `|P1 - P0| <= 1 - P0 - P1`.
+- L42: `theorem marked_tent_binomial_gates` -- Tent replay counts at `n = 8192`: `C(4098,3) = 11461636096 < 3^22` and `4096 * C(4098,3) < 3^29`, with `3^21` and `3^28` below the same quantities, which giv...
+- L49: `theorem track2_decimal_floors` -- Decimal floors quoted in the paper for the two `[1/4, 7/20]` bounds: `1295104/258143 > 5.017002` and `6597711/1153084 > 5.721795` (and not above `5.7218`).
+- L55: `theorem chord_third_turn_length` -- A chord of the unit circle over a third of a turn has length `2 sin (pi/3) = sqrt3`.
+- L59: `theorem chord_exponent_bounds` -- The exponent `beta = 2 - 4/pi` lies strictly between `0.72` and `0.74`, hence in `(0, 1)`.
+- L71: `theorem triple_regions_rational_gates` -- Rational gates for the three small positive components of the triple-wave diagram: `1/17 < (14/11)(.048 - .0483/3)` and `(200/157)(.049) < 1/16`.
+- L79: `theorem seven_lengths_shift_two` -- Seven-lengths shift-two gate: `A <= .11905`, `S <= .01745`, `C <= .258143`, `E >= 2.221`, `T <= .91` and `P >= E - T - 4C - 2(A+S) - 1/100000` give `P >= 270...
+- L87: `theorem four_lengths_shift_two` -- Four-lengths shift-two gate: `E >= 2.221`, `T <= 1.18`, `six <= .194`, `A <= .366`, `S <= .054` and `P >= E - T - six - 2(A+S) - .00001` give `P >= 699/10000...
+- L95: `theorem detached_regions_ratio_gates` -- Rational gates for the detached-regions mixture: `16771883091/7871492461 > 2.1307119` and `5553603600/2598153973 > 2.1375190`.
+- L102: `theorem four_rough_cutoff_gates` -- Fixed-rough-cutoff gates: `L <= 1.08 + 4c/180` with `c <= 9/2` gives `L <= 1.18` (exactly), and `R <= .70604 + d/180` with `d <= 63` gives `R < 1.06`.
+## `ConferenceNotes.Conf2Round29.Island2` (17 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round29/Island2.lean`)
+- L8: `theorem linear_n_bounds` -- If `n` is the largest even integer below `6t + 1/2` and `t >= 3`, then `n >= 18` and `t / n <= 13/72`.
+- L20: `theorem linear_scalar_gates` -- The three rational checks of room note: `26/(31/10)^2 + 14/3 < 37/5`, `2 (3/5)(37/5)(13/72)^2 = 6253/21600 < 7/24`, and `4^2 (13/4)/(31/10)^2 < (7/3)^2`.
+- L29: `theorem refine8_n_bounds` -- The `8t` refinement: for real `t >= 3` and `n` the largest even integer below `4t + 1/2`, `12 <= n` and `32 t <= 9 n`.
+- L39: `theorem refine8_ratio` -- For `n >= 12`, `(2n+3) / ((2n3+n)/3) <= (27/8)/n2`.
+- L47: `theorem refine8_scalar_gates` -- The five rational checks of the `8t` refinement at `p = 31/10`.
+- L58: `theorem refine3_n_bounds` -- One-sided corollary for `t >= 6`: `n` the largest even integer below `3t + 1/2` gives `18 <= n` and `36 t <= 13 n`.
+- L69: `theorem refine4_n_bounds` -- One-sided corollary for `t >= 6`: `n` the largest even integer below `4t + 1/2` gives `24 <= n` and `64 t <= 17 n`.
+- L80: `theorem refine3_scalar_gates` -- The rational checks of the one-sided corollary at `p = 31/10`. The variant with `27/p2` instead of `26/p2` is slightly over `28/5`, see `refine3_27_fails`.
+- L89: `theorem refine3_27_fails` -- With `27/p2` the inequality fails: `27/p2 + (12/5)(7/6) > 28/5` at `p = 31/10`.
+- L95: `theorem fullsimplex_fixedsign_gates` -- Full-simplex fixed-sign scalar gates at `s = 233/20`, `a = 499/500`, `d = 23/48`: the base `26/17 - 1/(s a)` is positive with 17th power above `2^9`, `s d (1...
+- L103: `theorem fullsimplex_fixedsign_88_fails` -- Red control: `1/88` in place of `1/96` fails in the second inequality.
+- L111: `theorem limit_exponent_gates` -- Limiting-exponent example (room 014), `p = 9/8` (so `r = 9/17`), `s = 581/50`, `beta = 9999/10000`: the base `26/17 - 1/(s beta)` is positive and its 17th po...
+- L120: `theorem limit_exponent_moment_gate` -- Moment gate of the limiting example (`s = 581/50`, `d = 23/48`, `beta = 9999/10000`): `s d (1-beta) > 1/2048`, and `(s-6)^2 < 32`.
+- L125: `theorem limit_exponent_moment_1024_fails` -- Red control: with `m = 1024` the inequality `s d (1-beta) > 1/1024` fails.
+- L132: `theorem limit_exponent_margin_exact` -- Exact margin of the moment-2048 gate stated in room note 019: `s d (1-beta) - 1/2048 = 6577/96000000` at `s = 581/50`, `d = 23/48`, `beta = 9999/10000`.
+- L139: `theorem oddrates_scalar_gates` -- Scalar gates for the odd-rate appendix: the product `> 5/4`, the truncated exponential sum `Sigma_{j=0}^{12} (64/5)^j / j! > 48*9*33`, and the consecutive-ra...
+- L149: `theorem central_binomial_step` -- Central binomial recurrence step: `(2n+1)^2 (n+2) <= 4 (n+1)^3` for every real `n >= 0` (the difference is `3n + 2`).
+## `ConferenceNotes.Conf2Round29.Island3` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round29/Island3.lean`)
+- L15: `theorem b7plus_rows` -- The six absolute-charge rows (lengths 7, 9, 11, 13, 15 to 49, and 51 up) sum to `8.512049`, the JSON's `B_lo2000_ub`.
+- L21: `theorem b7plus_total` -- The cutoff `u = 2000` charge plus the Laplace tail above it is `8.939672 = 1117459/125000`.
+- L26: `theorem b7plus_below_threshold` -- The cutoff charge lies below the threshold `8.695621` of the Laplace tail at `u = 2000`.
+- L31: `theorem continuous_assembly` -- Assembly: `C = C3+ + C5+ + (B7+ + S7)/2 = 13792223/10^6`, and `27.768018 / C = 27768018/13792223 > 2.013309`.
+- L39: `theorem continuous_gate` -- Monotone form: any absolute tail `B <= 1117459/125000` keeps the ratio above `2.013309`.
+- L49: `theorem continuous_at_two` -- Prime floor at `M = 2`: if `g(0) p + 2 C >= E` with `g(0) <= 17 * 1.414213562374` and `C = 13792223/10^6`, `E = 27768018/10^6`, then `p > 0.007635`.
+- L58: `theorem surplus_244` -- The surplus of the harmonic-244 route at `M = 2`: `E - 2 C = 1.68670751`, with `E = 27.768018` and `C = 2608131049/200000000 = 13.040655245`.

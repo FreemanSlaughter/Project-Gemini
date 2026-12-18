@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Two-mode C.9, full simplex, two retained lengths at reference mean, independent cap-four prices",
+  "note": "Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish."
+}

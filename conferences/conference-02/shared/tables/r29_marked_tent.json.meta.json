@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Finite permutation grid, signed counts by size and length",
+  "note": "Paper 06 Appendix A.5, half tent and centered Gram identity through n=16, logarithmic upper bounds at n=8192"
+}

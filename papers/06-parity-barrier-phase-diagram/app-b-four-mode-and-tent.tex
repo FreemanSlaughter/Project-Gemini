@@ -1,0 +1,234 @@
+\section{The four-mode dual and the smoothed tent}
+\label{app:fourmode}
+
+We give the estimates used in Sections~\ref{sec:fourmode}
+and~\ref{sec:phasediagram}. Subsection~\ref{app:b-cont} compares two
+quadratures for the continuous Fourier integral. We then bound the
+contributions from small numbers of factors, evaluate the signed
+moments and estimate the period-$2$ Fourier sum and its Laplace tail.
+The final subsections treat approximation at prescribed width and
+the smoothed tent with prescribed coefficient signs.
+
+\subsection{Integer bounds for the continuous Fourier integral}
+\label{app:b-cont}
+
+For the four-mode vector $c = (19,-21,4,-2)$ on $f = (1,3,5,7)$, the odd
+extension $\operatorname{sgn}(t)p(2t)$ ($t = 1/2 - s$, supported on $[-2,2]$)
+vanishes at $t = 0$ and $t = \pm 2$. Sine inversion on $(0,\infty)$ yields
+the continuous representation \eqref{eq:cont-kernel} with kernel
+\[
+ K_g(u) = \frac{32 u \cos^2(2\pi u)}{\pi}\sum_{j=1}^{4}\frac{c_j}{16 u^2 - f_j^2}
+ = \sum_{j=1}^{4} c_j \bigl(K_{f_j}^{-}(u) + K_{f_j}^{+}(u)\bigr),
+ \qquad
+ K_f^{\pm}(u) = \frac{\cos^2(2\pi u)}{\pi (u \pm f/4)}.
+\]
+
+\begin{lemma}[Global and far-field derivative bounds on $K_g$]
+\label{lem:appb-kg-deriv}
+For all $u \ge 0$, $|K_g'(u)| \le 910$ and $|K_g''(u)| \le 9800$. Moreover,
+for $u \ge 5/2$ (where $16 u^2 - 49 \ge 51$), writing
+$K_g(u) = C(u)F(u)$ with $C(u) = \cos^2(2\pi u)/\pi$ and
+$F(u) = \sum_{j=1}^4 2c_j u/(u^2 - f_j^2/16)$, we have
+\[
+ |F(u)| \le \frac{168 + 9022/(16u^2 - 49)}{8u^3},
+ \quad
+ |F'(u)| \le \frac{609}{4(u^2 - 49/16)^2},
+ \quad
+ |F''(u)| \le \frac{609 u}{(u^2 - 49/16)^3},
+\]
+and hence
+$|K_g'(u)| \le \tfrac{1}{3}|F'(u)| + 2|F(u)|$ and
+$|K_g''(u)| \le \tfrac{1}{3}|F''(u)| + 4|F'(u)| + 26|F(u)|$.
+\end{lemma}
+
+\begin{proof}
+Because every $f_j$ is odd, $\cos^2(2\pi u) = \sin^2(2\pi(u \pm f_j/4))$.
+Setting $w = 2\pi(u \pm f_j/4)$ gives
+\[
+ K_{f_j}^{\pm}(u) = 2\,\frac{\sin^2 w}{w} = 2\int_0^1 \sin(2 w t)\,dt.
+\]
+Differentiating $m$ times under the integral sign yields
+$|(K_{f_j}^{\pm})^{(m)}(u)| \le 2(2\pi)^m \int_0^1 (2t)^m\,dt = 2(4\pi)^m/(m+1)$
+for all $u \in \RR$. Summing over both signs and $\|c\|_1 = 46$ gives
+$|K_g''(u)| \le 46 \cdot \frac{64\pi^2}{3} < 9686 < 9800$. For $m = 1$ on
+$u \ge 0$, the non-singular term $K_{f_j}^{+}(u) = C(u)/(u + f_j/4)$ also
+obeys $|(K_{f_j}^{+})'(u)| \le \frac{8}{f_j} + \frac{16}{\pi f_j^2}$ (using
+$|C| \le 1/\pi$ and $|C'| \le 2$). Combining the global bound $4\pi$ on
+$K_{f_j}^{-}$ with $\min(4\pi, \frac{8}{f_j} + \frac{16}{\pi f_j^2})$ on
+$K_{f_j}^{+}$ gives
+\[
+ |K_g'(u)| \le 46\cdot 4\pi + 19\cdot 4\pi
+ + 21\Bigl(\frac{8}{3}+\frac{16}{9\pi}\Bigr)
+ + 4\Bigl(\frac{8}{5}+\frac{16}{25\pi}\Bigr)
+ + 2\Bigl(\frac{8}{7}+\frac{16}{49\pi}\Bigr) < 895 < 910.
+\]
+For $u \ge 5/2$, using $\sum c_j = 0$ and $a_j = f_j^2/16$ gives
+$F(u) = \sum_j \frac{2 c_j a_j}{u(u^2 - a_j)}$. Expanding one more step
+using $\sum c_j f_j^2 = -168$ and $\sum |c_j|f_j^4 = 9022$ proves the bound
+on $|F(u)|$ (verified symbolically in Lean~4, module~L10). Differentiating
+$1/(u(u^2 - a_j))$ twice gives magnitudes bounded by $3/(u^2 - a_j)^2$ and
+$12u/(u^2 - a_j)^3$; summing with $\sum |c_j|f_j^2 = 406$ yields constants
+$\frac{6}{16}\cdot 406 = \frac{609}{4}$ and
+$\frac{24}{16}\cdot 406 = 609$. Finally, $|C| \le 1/\pi < 1/3$,
+$|C'| \le 2$, and $|C''| \le 8\pi < 26$ give the stated Leibniz bounds.
+\end{proof}
+
+\begin{lemma}[Linear interpolation and the Peano remainder]
+\label{lem:appb-peano}
+Fix $x \in \Delta_k$ and an interval $[a,b] \subset [0,\infty)$
+of width $h = b - a$. Put $P_k(u,x) = \prod_{j=1}^k (2\sin(\pi u x_j))$
+and define the linear
+hat weights
+\[
+ w_L = \int_a^b \frac{b - u}{h}\,K_g(u)\,du,
+ \qquad
+ w_R = \int_a^b \frac{u - a}{h}\,K_g(u)\,du.
+\]
+Then
+\begin{multline}\label{eq:appb-peano}
+ \int_{\Delta_k}\left|\int_a^b K_g(u) P_k(u,x)\,du
+ - w_L P_k(a,x) - w_R P_k(b,x)\right| d\mu_k(x) \\
+ \le \left(\int_a^b |K_g(u)|\,\frac{(u-a)(b-u)}{2}\,du\right)
+ \max_{v \in [a,b]} \bigl(\pi^2 p_k(v) + 4\pi^2 J_{k-2}(v)\bigr),
+\end{multline}
+where $p_k(v) = v A^{*k}(v)/k!$ with $A(v) = 2|\sin(\pi v)|/v$, and
+\[
+ J_{k-2}(v)
+ = \int_{\Delta_k} \sum_{i<j} 4 x_i x_j
+   \prod_{\ell\neq i,j} |2\sin(\pi v x_\ell)|\,d\mu_k(x)
+ \le p_{k-2}(v).
+\]
+\end{lemma}
+
+\begin{proof}
+For each fixed $x \in \Delta_k$, the Peano error of linear interpolation of
+$u \mapsto P_k(u,x)$ at $a, b$ satisfies
+$|P_k(u,x) - \frac{b-u}{h}P_k(a,x) - \frac{u-a}{h}P_k(b,x)| \le \frac{1}{2}(u-a)(b-u)\max_{v\in[a,b]} |\partial_u^2 P_k(v,x)|$.
+Differentiating $P_k(v,x)$ twice gives
+\[
+ \partial_v^2 P_k(v,x) = -\pi^2\Bigl(\sum_{j=1}^k x_j^2\Bigr) P_k(v,x)
+ + 2\pi^2\sum_{i\neq j} x_i x_j (2\cos(\pi v x_i))(2\cos(\pi v x_j))
+ \prod_{\ell\neq i,j} 2\sin(\pi v x_\ell).
+\]
+Since $\sum x_j^2 \le (\sum x_j)^2 = 1$ and $|2\cos| \le 2$, integrating
+over $\Delta_k$ yields
+$\int_{\Delta_k} |\partial_v^2 P_k(v,x)|\,d\mu_k \le \pi^2 p_k(v) + 4\pi^2 J_{k-2}(v)$,
+and integrating the pair $(x_i,x_j)$ out of $J_{k-2}$ against
+$4 x_i x_j/(x_i x_j) = 4$ bounds $J_{k-2}(v)$ directly by the lower-length
+envelope $p_{k-2}(v)$ (evaluated on the Sturm--Liouville grid).
+\end{proof}
+
+Because $w_L$ and $w_R$ depend linearly on $K_g$, no sign-change root
+finding is needed. On each bin $[a,b]$ subdivided into $Q$ equal subpanels
+of width $h_{\mathrm{sub}} = h/Q$, composite trapezoid quadrature on
+$\frac{b-u}{h}K_g(u)$ and $\frac{u-a}{h}K_g(u)$ has total quadrature error
+bounded by $\frac{h h_{\mathrm{sub}}^2}{12}(K_2 + \frac{2}{h}K_1)$ via
+Lemma~\ref{lem:appb-kg-deriv}; each error $|\Delta W_j|$ is absorbed
+outward as $\sum_j |\Delta W_j| p_k(u_j)$.
+
+\paragraph{Pure-integer Kronecker Sturm--Liouville envelope.}
+For $P_k(u) = A^{*k}(u)/k! = p_k(u)/u$, the distributional inequality
+$p_k'' + \pi^2 p_k \ge 0$ implies on every grid cell $[jd, (j+1)d]$
+($j \ge 1$, step $d = 1/M_p < 1$, $c_d = (1 - \pi^2 d^2/6)^{-1}$) that
+\[
+ P_k((j+\tau)d) \le c_d\Bigl((1-\tau)P_k(jd) + \tau P_k((j+1)d)
+ + \frac{1}{4j}\bigl(P_k((j+1)d) - P_k(jd)\bigr)_+\Bigr),
+ \qquad \tau \in [0,1].
+\]
+Convolving this piecewise-linear upper bound against the linear upper
+envelope of $p_1(v) = 2|\sin(\pi v)|$ requires three terms
+$a * W_R + b * W_L + c * (W_R + W_L)$, which algebraically merge to only
+two nonnegative linear convolutions $(a + c) * W_R + (b + c) * W_L$. Each
+convolution is evaluated in exact integer arithmetic by
+Kronecker byte-packing (packing scaled integer vectors into two big
+integers, multiplying once, and unpacking with zero rounding loss).
+
+\paragraph{Sparse $1$D-lookup Poisson--Bromwich $L^2$ bound.}
+Assembling the lattice weights $W_j$ over the active nodes
+$u_j \in h_0\mathbb{Z} \cap (0, U_0]$ reduces the low-band integral to
+$Y_k(x) = \sum_j W_j P_k(u_j, x)$. Cauchy--Schwarz against the simplex
+weight $\prod x_i^{\beta}$ ($\beta = 0$ for $k = 7$, $\beta = 1/2$ for
+$k = 9, 11, 13$) and period-$2$ Poisson summation on the Bromwich contour
+$\sigma + 2\pi i \xi$ ($\sigma_0 = 2.8$, $\sigma_{1/2} = 5.0$) gives
+\[
+ \int_{\Delta_k} |Y_k(x)|\,d\mu_k
+ \le \left(\frac{I_{k,\beta}\,e^{\sigma}}{2 (k!)^2}
+ \sum_{n \in \mathbb{Z}} (-1)^n \sum_{i,j} W_i W_j
+ \Re\bigl(L_{\beta}(u_i, u_j; \sigma + \pi i n)^k\bigr)\right)^{1/2},
+\]
+where $I_{7,0} = 1/6!$ and
+$I_{k,1/2} = (2\pi)^{(k-1)/2}/(k-2)!!$. Setting $a_+ = \pi(u+v)$ and
+$a_- = \pi|u-v|$, the kernels are
+$L_0(u,v;\lambda) = g_0(a_-,\lambda) - g_0(a_+,\lambda)$
+(with $g_0(a,\lambda) = (\lambda+ia)\log(\lambda+ia) + (\lambda-ia)\log(\lambda-ia)$)
+and
+$L_{1/2}(u,v;\lambda) = 2\sqrt{\pi}\bigl(\sqrt{\lambda+ia_+}+\sqrt{\lambda-ia_+}-\sqrt{\lambda+ia_-}-\sqrt{\lambda-ia_-}\bigr)$.
+Because every pair $|u_i - u_j|$ and $u_i + u_j$ lies in a sparse $1$D
+lattice subset ($1807$ indices for $k = 7$ at $U_0 = 56$, $3521$ indices
+for $k = 9,11,13$ at $U_0 = 112$), transcendental evaluations are performed
+once per $n$ in directed-rounding integer arithmetic (scale $10^{28}$ for
+$\pi,\ln,\operatorname{atan}$, $10^{24}$/$10^{26}$ for $L_\beta$), and the
+exact per-$n$ entry bound $\max_{i,j}(|\Re L_{ij}| + |\Im L_{ij}|)$
+propagates a fixed-point rounding error below $10^{-10}$ relative.
+
+\paragraph{Comparison of continuous quadratures.}
+Table~\ref{tab:appb-cont-summands} compares the rational summands
+obtained by integer arithmetic with those obtained by directed
+floating-point rounding. Leaving $k = 5$ inside the Fourier sum
+($B_5 \le 8.796701$, $C_3^+ \le 6.886367$, $S_{5+} \le -2.666240$) gives
+$C_{\mathrm{odd}} \le 5505799/400000 = 13.7644975$ and
+$M_{\mathrm{crit}} > 55536036/27528995 > 2.017365$ without any five-simplex
+chamber computation; combining its $B_{7+} \le 7.625800$ with the Bernstein
+bounds $C_3^+ < 6.906942$, $C_5^+ < 2.078156$, and $S_{7+} < 0.674578$
+gives $C_{\mathrm{odd}} \le 13135287/10^6$ and
+$M_{\mathrm{crit}} > 9256006/4378429 > 2.114001$. Both rational assembly
+inequalities are checked in Lean module~L10; the pure-integer
+$U = 2000$ assembly ($27768018/13792223 > 2.013309$ and cap-$2$ floor
+$a_1 > 0.007635$) is checked in Lean module~L14.
+
+As numerical evidence (not a theorem), optimizing $C^1$ cosine vectors
+($\sum c_j = 0$) with $J = 2$ ($f = 1,3$) and $J = 3$ ($f = 1,3,5$) reaches
+$M_{\mathrm{crit}} \approx 1.640$ and $1.761$, while imposing $C^3$
+vanishing ($\sum c_j f_j^2 = 0$) stays below $2$ through $J = 16$ ($1.362$
+at $J = 4$, $1.591$ at $J = 6$, $1.711$ at $J = 8$, $1.882$ at $J = 16$).
+Conversely, optimizing $C^1$ vectors for $J \in \{4,6,8,10,12\}$ against
+exact $C_3^+ + C_5^+$ plus fixed-exponent $L^2$ bounds ($\beta = 0$ on
+$k = 7$, $\beta = 1/2$ on $k = 9,11$) lowers $C_3^+/E_{\mathrm{odd}}$ from
+$0.245$ to $0.128$ (pushing $E_{\mathrm{odd}}/(C_3^+ + C_5^+)$ from $3.12$
+to $3.71$ at $J = 6$, $4.10$ at $J = 8$, and $4.42$ at $J = 12$), yet
+Cauchy--Schwarz inflation on $B_7$ grows from $1.33\times$ to $1.58\times$
+its true $L^1$ norm, creating a hard plateau near $M \approx 2.42$
+($\approx 2.87$ even with exact $C_7^+$).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Exact rational summands for the continuous-Fourier routes:
+floating-point directed-rounding cross-check ($U_{\max}=16000$) and
+integer calculation ($U_{\max}=2000$ plus Laplace tail).}
+\label{tab:appb-cont-summands}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Summand & Cont.\ cross-check ($U_{\max}=16000$) & Integer bound\ ($U_{\max}=2000$) \\
+\midrule
+$B_5$ & $8796701/1000000 = 8.796701$ & --- (uses $C_5^+ < 2.078156$) \\
+$B_7$ & $156473/40000 = 3.911825$ & $281391/62500 = 4.502256$ \\
+$B_9$ & $59559/31250 = 1.905888$ & $70323/31250 = 2.250336$ \\
+$B_{11}$ & $25617/31250 = 0.819744$ & $494587/500000 = 0.989174$ \\
+$B_{13}$ & $44707/100000 = 0.447070$ & $486141/1000000 = 0.486141$ \\
+$B_{15}$ / $B_{15..49}$ & $14079/62500 = 0.225264$ & $11317/40000 = 0.282925$ \\
+$B_{17..63}$ / $B_{\ge 51}([0,2000])$ & $115677/1000000 = 0.115677$ & $1217/1000000 = 0.001217$ \\
+$B_{\ge 65}([0,16000])$ & $1/1000000 = 0.000001$ & (included above) \\
+Far tail ($u > U_{\max}$) & $200331/1000000 = 0.200331$ & $427623/1000000 = 0.427623$ (Laplace) \\
+\midrule
+Total $B_{7+}$ & $7625800/1000000 = 7.625800$ & $1117459/125000 = 8.939672$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{app-b-discrete.tex}
+\input{app-b-fixedwidth.tex}
+\input{app-b-gamma.tex}
+\input{app-b-mix.tex}
+\input{app-b-interpolate.tex}
+\input{app-b-odd-rates.tex}

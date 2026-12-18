@@ -1,0 +1,34 @@
+\paragraph{A single inequality for the lower bound.}
+The endpoint estimate also gives a one-sided variant. Write
+$E(V)=\int(a-1)V\,d\mu$, let $H$ denote the bracket in
+\eqref{eq:gamma-mark}, and let $H_0$ replace each $T$ there by $F$.
+For the normalized filter with $\delta=A/N$ put
+\[
+ T_g(x)=\sum_{x_S<1/2}(-1)^{|S|}g(x_S),\qquad
+ Y=\int(a+1)H_0\,d\mu .
+\]
+There is an absolute $\tau>0$ for which the single hypothesis
+$E(T_g-\tau H)\ge0$ can replace both \eqref{eq:type1} and
+\eqref{eq:gamma-mark} in the implication from $D(c)\le2$ to
+$P(\nu)>1/8$. This test still depends on the individual selected
+parts. We retain the cap and the bandwidth $N\ge C'M^{6+4\sqrt2}$.
+
+Indeed, $Y\ge0$ and $E(H)\ge Y-K$ for an absolute $K>0$.
+The difference is bounded by twice the reference integral of $H_0$
+plus the exponentially small cutoff error, since $M\le N$.
+Before using either projection, the preceding endpoint estimate
+with $Y$ left unevaluated gives
+\[
+ |E(Q_g)-P(\nu)+1|
+ \le C_A MN^{-\alpha}+C A^{-d}Y .
+\]
+Here the left side contains only odd composites, since the prime
+coefficient is one. The normalization factor is bounded by two
+for large $N$. Take $\tau=1/(16(1+K))$, choose $A$ so that
+$CA^{-d}\le\tau$, and then choose $C'$ so that the first term
+is at most $1/16$. By \eqref{eq:Qg-def},
+$E(Q_g)=E(T_g)-D(c)/(2\sqrt2)$. Consequently
+\[
+ P(\nu)\ge 1-1/\sqrt2+\tau(Y-K)-1/16-\tau Y
+ \ge 7/8-1/\sqrt2>1/8 .
+\]

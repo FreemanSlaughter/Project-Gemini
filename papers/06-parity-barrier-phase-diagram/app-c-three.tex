@@ -1,0 +1,53 @@
+\subsection{Restricting the arithmetic estimate to three lengths}
+\label{app:three-lengths}
+
+Retain the ordinary divisor sum $D$ for $g_2$ and put
+$Z=D\,\ind_{\{2\le k\le4\}}$. Dropping length five raises the
+reference integral substantially, since $d_5<-.505$. The bounds
+in Proposition~\ref{prop:four-lengths} leave insufficient room for
+this increase. We estimate the positive part at five separately
+and extend the finite harmonic sum at four higher lengths.
+
+\begin{proposition}\label{prop:three-lengths}
+The reference integral satisfies
+$1.21125374\le\int Z\,d\mu\le1.21125377$.
+The following implication leaves the estimate on $Z$ open.
+\[
+ \limsup_{X\to\infty} L_X(Z)\le1.215
+ \quad\Longrightarrow\quad
+ \sqrt2\liminf_{X\to\infty}L_X(\ind_{\Delta_1})\ge0.00272006 .
+\]
+\end{proposition}
+
+\begin{proof}
+Add $d_2,d_3,d_4$ from Section~\ref{app:four-lengths} for the
+reference integral. For $C_5^+$ use the seven cells of
+Section~\ref{app:b-disc} with Taylor and Bernstein degrees both $24$.
+Only the cell with a share above half requires a nonzero majorant
+before adding the Taylor error. This gives $C_5^+\le.002849$.
+
+Retain the bound $.16043964$ at length seven for the first 180
+harmonics. At lengths $9,11,13,15$ use 244 harmonics, giving
+$.06626245,.02168186,.00844679,.00306880$, respectively. For the
+remaining harmonics through 6000 use the sampled convolution estimate
+with $b_i=-32i/((4i^2-1)(4i^2-9))$ directly. This costs $.06945248$
+including the length tail. For $u_i>3000$ use
+$|b_i|\le1.001/(4u_i^3)$ and $(1/2400)^{.726}<.00352$ in the
+infinite sample estimate, giving at most $.01685140$.
+Thus the absolute integral on odd lengths from seven on is at most
+$.34620342$. Their signed sum is at most $.05340517$ by the formula
+in Section~\ref{app:four-lengths}. With $4d_6\le.19309576$ and the
+same even tail bound as before, the lower bound follows from
+\[
+ 2.221439-1.215-4(.002849)-.19309576
+ -2(.34620342+.05340517)-.00001=.00272006 .
+\]
+\end{proof}
+
+One can also impose $\min x_i>1/10000$ in $Z$ and keep the same
+open upper bound $1.215$. Indeed the proof of
+Corollary~\ref{cor:four-rough} through length four bounds the omitted
+positive and negative integrals by $4.1/10000$ and $35/10000$.
+The restricted reference mean is therefore below $1.214754$ and
+the conclusion still holds with $.00272006$ replaced by
+$.00272006-4(.00041)=.00108006$.

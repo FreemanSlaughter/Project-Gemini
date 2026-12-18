@@ -1,0 +1,152 @@
+\subsection{The positive components on triples}
+\label{app:triple-regions}
+
+The four-mode profile of Section~\ref{sec:fourmode} gives exactly four
+connected components of $\{Q_g>0\}$ on the open labelled triangle
+$x+y+z=1$.  One contains the centre.  The other three are separated
+from the vertices and disappear on imposing $\min(x,y,z)>1/16$,
+but all three meet $\min(x,y,z)>1/17$.  The two-mode profile with
+coefficients $(1,-1)$ at frequencies $(1,3)$ has only the central
+component.  These statements concern the kernel before any Type~II
+restrictions.  In particular the small positive components arise at
+finite distance from the vertices, whereas the preceding derivative
+argument concerns arbitrarily small parts at growing odd lengths.
+
+\paragraph{The central triangle.}
+Normalize each $g$ to $g(0)=1$.  If every share is at most half, set
+$a_i=1-2x_i$, so $a_i\ge0$ and $\sum a_i=1$.  Then
+$Q_g=1-\sum_i p(a_i)$ with $p(a)=g((1-a)/2)$.
+For four modes put $r=\sin(\pi a/4)/\sqrt2$.  Direct expansion gives
+\[
+ 68p'(a)/\pi=R(r)=168r-1272r^3+4992r^5-7168r^7 .
+\]
+On $[0,.17]$ we have $R'>0$ and on $[.17,.5]$ we have $3R>68$.
+Thus $p'(a)-1$ changes sign exactly once from negative to positive.
+Since $p(0)=0$ and $p(1)=1$, we have $p(a)<a$ for $0<a<1$.
+
+For two modes $p(a)=2\sqrt2\sin^2(\pi a/4)\cos(\pi a/4)
+\le (7/4)a^2\cos(\pi a/4)$.  This is less than $a$ on $(0,.6]$
+by $\cos b\le1-b^2/3$ there and monotonicity of $a(1-3a^2/16)$.
+If one $a_i=A>.6$, then on $[A,1]$ we have $.3<r\le .5$ and
+$4p'(a)/\pi=8r-24r^3\ge1$.  Hence
+$1-p(A)\ge(\pi/4)(1-A)>(7/4)(1-A)^2$,
+which exceeds the sum of the other two terms.  This proves strict
+positivity throughout the central triangle in both cases.
+
+\paragraph{A vertex sector.}
+Suppose $x+y<1/2$.  Write
+\[
+ b=\tan(\pi x/4),\quad d=\tan(\pi y/4),\quad
+ t=b+d,\quad v=bd/t^2,\qquad 0<v\le1/4 .
+\]
+At a fixed ratio $b/d$, the outer boundary is
+$t/(1-vt^2)=\sqrt2-1$, so its $t$ lies between $.32$ and $.415$.
+For $N=34$ in the four-mode case and $N=2$ in the two-mode case set
+\[
+ P(t,v)=\frac{N(1+b^2)^7(1+d^2)^7}{bd}
+          \bigl(1-g(x)-g(y)+g(x+y)\bigr).
+\]
+The expression in parentheses is $Q_g$.  The identity
+$e^{i\pi x/2}=(1+ib)^2/(1+b^2)$ and its analogue for $y$
+clear all trigonometric denominators.  The numerator vanishes on
+both axes.  After division by $bd$ it is symmetric, hence a polynomial
+in $t$ and $vt^2$.
+
+For four modes the following signs hold uniformly for $0\le v\le1/4$.
+\[
+\begin{array}{c|ccccc}
+ t &[0,.04]&[.04,.10]&[.10,.25]&[.25,.30]&[.30,.415]\\ \hline
+ &P<0&P_v>0,\ P_{tt}<0&P<0&P_t>0&P>0
+\end{array}
+\]
+In the second interval $P(t,0)<0$, while
+$P(.096,1/4)>0>P(.098,1/4)$.  Thus positivity on the diagonal
+$b=d$ cuts out one interval there.  Increasing $v$ to $1/4$ at
+fixed $t$ connects each positive point in this strip to that interval.
+The negative ends and the strict inequality at $v=0$ separate this
+component from the rest of the triangle and from its edges.
+Its supremum of $\min(x,y)$ occurs in the limit at the right endpoint
+of the diagonal interval, since $\min(b,d)\le t/2$.  It lies between
+$(4/\pi)\arctan(.048)$ and $(4/\pi)\arctan(.049)$, giving the
+stated cutoffs.  The final crossing is unique at each fixed ratio,
+and the positive points beyond it connect to the central triangle.
+For two modes we have $P<0$ up to $.29$, $P_t>0$ on $[.29,.32]$
+and $P>0$ on $[.32,.415]$, giving just this last crossing.
+
+\paragraph{Rational verification.}
+For each sign test on $[l,h]$ in either variable of degree $m$,
+substitute $(l+hX)/(1+X)$ and multiply by $(1+X)^m$.  All coefficients
+have the indicated strict sign, except that the non-strict two-mode
+slope bound allows equality. The computation in Appendix~E
+performs these integer comparisons after clearing denominators.
+It also brackets the transition in the second interval.  By strict
+concavity in $t$ and strict increase in $v$, the maximum there crosses
+zero at a unique $v_*$, with
+\[
+ .01717558<v_*<.01717559 .
+\]
+Indeed at $T=.0609023127$ the upper endpoint gives $P(T,v)>0$,
+whereas at the lower endpoint the tangent bound
+$P(T,v)+|P_t(T,v)|/25$ is negative.
+
+\subsection{Removing the three small components}
+\label{app:triple-birth}
+
+The detached components are unnecessary for a threshold above two.
+Let $G_4,G_2$ denote the original, unnormalized profiles with
+coefficients $(19,-21,4,-2)$ and $(1,-1,0,0)$, respectively. For
+$g_\rho=\rho G_4+G_2$, $\rho\ge0$, the positive set on triples has
+one component for $\rho\le\rho_*$ and four for $\rho>\rho_*$, where
+\[
+ 6.221381888<\rho_*<6.221381889 .
+\]
+Under the projection hypothesis of Section~\ref{sec:fourmode} with
+zero error for the chosen profile, $M_{\mathrm{crit}}>2.1307119$
+for every $\rho\ge6$. In particular this bound holds on both sides
+of the change in connectivity.
+
+\paragraph{Locating the transition.}
+The central triangle stays positive by linearity. In a vertex sector
+write $L_\rho=\rho P_4+P_2$ using the two polynomials above.
+Both $P_j$ increase in $t$ on $[.25,.32]$ and are positive thereafter
+up to $.415$. The preceding tests therefore leave only the strip
+$.04\le t\le .10$ to consider before the final crossing.
+Here $L_6<0$, as the coefficient test shows on subdivision at
+$.055,.065,.075$. Since $P_2<0$, positivity anywhere requires
+$P_4>0$ and then persists as $\rho$ increases. For $\rho\ge6$
+the polynomial increases strictly in $v$ and is strictly concave
+in $t$, by testing $L_6$ and $P_4$ separately. Thus the transition
+occurs when $\max_t L_\rho(t,1/4)=0$. At the lower stated endpoint
+the derivative changes sign between $T-10^{-6}$ and $T+10^{-6}$
+for $T=.0697344194696$. The tangent at $T$ gives an upper bound
+of $-1.40\cdot10^{-10}$ there. At the upper endpoint the value
+at $T$ exceeds $5\cdot10^{-9}$. The same diagonal argument as
+before gives one detached component per vertex above the transition.
+
+\paragraph{A comparison at equal degree.}
+Use the notation and estimates of Appendix~\ref{app:b-disc}.
+Keep $(D,N)=(32,256)$ on triples and raise both degrees to $40$
+on five parts. The resulting upper bounds are
+\[
+\begin{array}{c|rrrrr}
+ & C_3^+ & C_5^+ & B_{7+} & S_{7+} & C_{\rm odd}\\ \hline
+ g_6 &41.61857051&12.12739763&45.83705328&4.10085966&78.71492461\\
+ G_4 &6.87074156&2.02827062&7.50893737&.674578&12.990769865
+\end{array}
+\]
+For $g_6$ the signed integral calculation gives $S_3>38.68212654$
+and $S_5>-20.72815220$. Subtract these and the prime term $103\sqrt2$
+from $151\pi/(2\sqrt2)$ to bound $S_{7+}$.
+For $B_{7+}$ take six times the $G_4$ bound plus the corresponding
+bound for $G_2$. The latter has
+$b_i=-32i/((4i^2-1)(4i^2-9))$.
+Sample with mesh $1/16$ up to $U=400$ through odd length $71$.
+This costs at most $.71006455$, with at most $10^{-8}$ more from
+higher lengths since $\int_0^U A<16$. Beyond $U$ use
+$|b_i|\le1.001/(4u_i^3)$ and $(5/(4U))^{.726}<.0153$
+in the infinite sample bound, giving at most $.07336450$.
+Dividing the respective reference means by the last column gives
+lower bounds $2.1307119$ and $2.1375190$. Finally
+$g_\rho=g_6+(\rho-6)G_4$ for $\rho\ge6$. The reference mean is
+linear and the positive charge subadditive, so the smaller bound
+persists with just the single projection for $g_\rho$.

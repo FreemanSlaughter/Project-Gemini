@@ -20,6 +20,7 @@ Before setting any SOTA target or claiming any record, run a **live Dec 2026 ver
 - `03-short-sota-parity-sign-shifts/`: Standalone 17-page concise journal edition (`DMS-2026-03S`) of Paper 03 proving the `d <= 42` prime-or-three, `d <= 16..30` odd-factor ladder, and `L/33`, `L/18`, `L/12` interval-density theorems in full.
 - `04-mark-law-continuum-duality/`: Continuum semiprime floor `[1.223098, 1.372044]`, pure nonnegativity `Phi_nonneg >= 1.018587 > 1`, Ford--Maynard Def. 6.2 `1 + f(1) >= 2/3` fourth-root cutoff, and exact rational `n = 21..39` Farkas duals in Lean 4.
 - `05-all-length-cones-and-moving-cutoff/`: Sharp `23/33` all-length prime-fraction ceiling, `66/107` Kim--Sarnak cone, `sech^2(alpha)` lattice resonance, and zero-Pascadi `K = 100` / `S_100 < 5.07181` records.
+- `06-parity-barrier-phase-diagram/`: Consolidated journal edition (`DMS-2026-06`, 16-page main body + 1-page Works Cited + toggleable 50-page optional Appendices A--E via `\ifincludeappendices`) establishing the `2x2` `(t, M, J)` finite-mode parity-barrier phase diagram, four-mode `M_crit > 2.1293` full-continuum parity break, sparse-Nyquist rough-sector `M_crit = inf`, middle-band Type II fusion, negative obstructions, and 3-tier verification ledger.
 
 ## Template and Headless Compile Command
 

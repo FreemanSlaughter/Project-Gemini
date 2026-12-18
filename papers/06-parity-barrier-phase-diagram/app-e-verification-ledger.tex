@@ -1,0 +1,375 @@
+\section{Verification of finite calculations and numerical bounds}
+\label{app:ledger}
+
+This appendix lists the Lean~4 modules that back the finite arithmetic and
+algebra quoted in the paper.  Each module was re-checked in a single session
+with Lean~4 and Mathlib, using a checker with an 8~GiB memory cap and a
+240-second limit.  Every module compiled with return code zero and contains no
+\texttt{sorry}.  The counts below are counts of top-level \texttt{theorem}
+declarations, and the digest is the SHA-256 of the module text.
+
+\subsection*{Module manifest}
+\providecommand{\lname}[1]{\texttt{\detokenize{#1}}}
+\begingroup\small
+\begin{tabular}{@{}llp{4.1in}@{}}
+\hline
+Label & Theorems & SHA-256 of module text\\
+\hline
+L1 & 66 & {\scriptsize\texttt{24fc712d4c2ee613af7b786b091a6f8c8e1a9313a41640d14c515d46598177c7}}\\
+L2 & 38 & {\scriptsize\texttt{46f9e89b9b3bb8e12eccae081c05f70c3fb40fca9beb2d3c07b812b30533c7fa}}\\
+L3 & 34 & {\scriptsize\texttt{91208e933870cd3daf4a47f2a48d063c91189991b1bac1fc14648224120984bb}}\\
+L4 & 8 & {\scriptsize\texttt{cfb9a5f2b2fcefc296cabd5b04e354d558801636743582b19171e6375e519eb0}}\\
+L5 & 5 & {\scriptsize\texttt{c4b1b973a7b67cf2c50f2e3b744e7956fc29809e414e4ccf3ba0cd140aacc085}}\\
+L6 & 4 & {\scriptsize\texttt{3d327f4ab5db6f32c218588362e843b46cc290ab40e521c90819fe5a09dacd8e}}\\
+L7 & 32 & {\scriptsize\texttt{515e59d528eda6f0defd9a659f2e7aa0a4f29c8aeed99a4e3d5c9e52a41847c3}}\\
+L8 & 32 & {\scriptsize\texttt{0cacea9d0cd5357568fa0b6b08b324870ad0cca7461d624297d75115863f213b}}\\
+L9 & 52 & {\scriptsize\texttt{309522fadfe72cdf9deb742c46001a2c40e26d789087b50666040ed36e5708bc}}\\
+\hline
+Total & 271 & \\
+\hline
+\end{tabular}
+\endgroup
+
+\medskip
+Modules L1 to L9 are listed in the order in which they were written.  The
+labels refer to the manifest that accompanies this paper.
+
+\subsection*{Theorems used in the main text}
+The following declarations in L8 and L9, with one addition from L19,
+concern finite sums, finite products,
+formal power series, or explicit rational numbers.
+
+\begingroup\small
+\begin{tabular}{@{}p{2.45in}>{\raggedright\arraybackslash}p{3.55in}@{}}
+\hline
+Declaration & Content\\
+\hline
+\lname{pouly_complex_identity} & For a finite index set, $\sum_{S}(-1)^{|S|}e^{i\theta(T-2\sum_S x)}=\prod_i 2i\sin(\theta x_i)$, with $T=\sum x_i$.\\[2pt]
+\lname{even_length_pouly_cos_product} & For $2m$ weights summing to $1$, the signed cosine sum equals $(-4)^m\prod_i\sin(\theta x_i)$.\\[2pt]
+\lname{odd_length_pouly_cos_zero} & For $2m+1$ weights summing to $1$, the signed cosine sum is $0$.\\[2pt]
+\lname{odd_length_pouly_sin_full} & For $2m+1$ weights summing to $1$, the signed sine sum over all subsets is $2(-4)^m\prod_i\sin(\theta x_i)$.\\[2pt]
+\lname{odd_length_pouly_sin_half} & The same sum over subsets with $\sum_S x<1/2$ equals $(-4)^m\prod_i\sin(\theta x_i)$, by complement pairing.\\[2pt]
+\lname{odd_length_linear_mobius_zero} & For an odd number of weights summing to $1$, a signed linear sum over subsets with $\sum_S x<1/2$ vanishes.\\[2pt]
+\lname{dickman_pouly_coeff_identity} & The degree-$(n+1)$ coefficient of $(1-\bar w t)/(1-wt)$ with $w=e^{i\theta}$ is $2i\sin\theta\,e^{in\theta}$.\\[2pt]
+\lname{dickman_pouly_coeff_re} & Its real part is $-2\sin\theta\sin(n\theta)$.\\[2pt]
+\lname{dickman_prime_budget_gf} & The degree-$(n+1)$ coefficient of $(1-zt)\sum_k t^k$ is $1-z$.\\[2pt]
+\lname{dickman_parity_cancel_gf} & The degree-$(n+1)$ coefficient of $(1-t)\sum_k z^kt^k$ is $z^{n+1}-z^n$.\\[2pt]
+\lname{g2_g3_slope_at_zero_cutoff} & The slope term is positive exactly when $\alpha<1/2$.\\[2pt]
+\lname{four_cos_sin_sq_2t_identity} & $2\cos t-\cos 3t-\cos 5t=4\cos t\sin^2 2t=16\cos^3t\sin^2t$.\\[2pt]
+\lname{rough7_center_triple_neg} & $5\sqrt2-3\sqrt6<0$.\\[2pt]
+\lname{g761_monotone_poly_pos} & $20u^2-43u+18>0$ for $u\le 1/2$.\\[2pt]
+\lname{g2_unb_global_sine_ratio_gate} & $(39/1000)(24/10)(29/10)^3>228/100>1$.\\[2pt]
+\lname{a6_small_tail_bounds} & For ordered parts $x_2\ge\cdots\ge x_6$ with $x_2+x_3+s_T<1/4$ and $x_4+x_5+x_6>b$, one has $3s_T<3/4-2b$.\\[2pt]
+\lname{r28_track2_continuum_rational_gates} & The exact numerator and charge sums for the two $[1/4,7/20]$ bounds, and the ratios $1295104/258143>5$ and $6597711/1153084>5.72$.\\[2pt]
+\lname{track2_decimal_floors} & In a later module that is not counted in the total: $1295104/258143>5.017002$, $6597711/1153084>5.721795$, and the latter is not above $5.7218$.\\[2pt]
+\lname{perm_sign_sum_zero} & On a finite set with at least two elements the signs of all permutations sum to $0$.\\[2pt]
+\hline
+\end{tabular}
+\endgroup
+
+\medskip
+Further declarations used in the text come from earlier modules.  Each name
+below was found as a top-level theorem in the stated module.
+
+\begingroup\small
+\begin{tabular}{@{}lp{5.3in}@{}}
+\hline
+Module & Declarations\\
+\hline
+L2 & \raggedright\arraybackslash
+\lname{rank1_parity_lift_bounds}, \lname{rank1_parity_lift_prime_slice},
+\lname{rank1_parity_lift_joint_type1}, \lname{rank1_parity_lift_two_point_spectral},
+\lname{k3_hypercube_lift_breakdown}, \lname{convex_zero_crossing_bounds},
+\lname{composite_composite_conservation}, \lname{zero_sign_flip_weak_duality_max_f}\\[3pt]
+L7 & \raggedright\arraybackslash
+\lname{box_cap_point}, \lname{box_cap_weak_duality},
+\lname{quotient_fiber_inflation}, \lname{k2_split_collapse}\\[3pt]
+L8 & \raggedright\arraybackslash
+\lname{signed_linear_sum_zero}, \lname{rough7_unbounded_prime_gate},
+\lname{rough9_delta7_measure_gate}, \lname{rough9_cap_prime_gate}\\[3pt]
+L9 & \raggedright\arraybackslash
+\lname{ink_D_chord_le}, \lname{ink_D_exact_moments}, \lname{ink_D_tangent_ge},
+\lname{rough7_rough9_v2_rational_assembly}, \lname{rough9_joint_layer_v2_assembly}\\
+\hline
+\end{tabular}
+\endgroup
+
+\subsection*{Modules behind the four-mode accounting}
+Five further modules back the four-mode full-continuum figures.  They are
+listed separately from L1 to L9 and are not included in the total above.  Each
+compiled with return code zero and contains no \texttt{sorry}.
+
+\begingroup\small
+\begin{tabular}{@{}llp{4.1in}@{}}
+\hline
+Label & Theorems & SHA-256 of module text\\
+\hline
+L10 & 32 & {\scriptsize\texttt{551a0bcb19632ad7320e81f5a862b818c681de1bf60cc00d4eb1ab442b7961a6}}\\
+L11 & 11 & {\scriptsize\texttt{c5c2c9cf9b56d849dea544a3f8281c4ac4e2936c2eb063578769524f198b595b}}\\
+L12 & 11 & {\scriptsize\texttt{f9988558a40c759e34cd9c8b93ca9608cbd816aa9bf8051dac6c9f2b0c8b5730}}\\
+L13 & 13 & {\scriptsize\texttt{d26b06c871f4e6f317844ebe42cfaf20776228cd3b69d1cb886aff679e96cbcb}}\\
+L14 & 7 & {\scriptsize\texttt{394b432451f8320c3b3b6944e0747eec716ccb4214141cf5dd5d0a52b22a9342}}\\
+\hline
+\end{tabular}
+\endgroup
+
+\medskip
+L10 (\texttt{Island3.lean}) verifies scalar inequalities for the
+semiprime price and the first three ratios in the table below. L11
+(\texttt{DilationEnergy.lean}) verifies the tail, charge and ratio
+for the refined discrete estimate and the implication for the prime
+weight at cap two. L12 holds the interpolation and Laplace
+truncation inequalities of the discrete route.  L13 holds the arithmetic of the
+positive five-part charge.  L14 holds the assembly of the continuous
+figure at the cutoff $u=2000$ and the surplus $1.68670751$ of the
+harmonic-244 route at cap two.
+
+The digests identify the unmodified source files.
+
+\subsection*{Scope of each four-mode figure}
+Applications to shifted primes require the hypothesis in Section~1.
+For each bound the table distinguishes the final arithmetic implication
+verified in Lean from the numerical or analytic estimates it assumes.
+
+\begingroup\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.0in}>{\raggedright\arraybackslash}p{2.3in}>{\raggedright\arraybackslash}p{2.45in}@{}}
+\hline
+Figure & Checked in Lean & Supplied by computation or analysis\\
+\hline
+$2.0173$ standalone
+ & Sum of the nine absolute-charge rows ($16.422501$), the charge
+   $5505799/400000$, and the ratio $55536036/27528995$ (L10).
+ & The rows themselves, the low-length charge, and the signed terms.\\[3pt]
+$2.1140$ joint
+ & Charge $13135287/10^6$, ratio $9256006/4378429$, and the threshold
+   $B<9.123244$ for any ratio above $2$ (L10, with the five-part sum in L13).
+ & The absolute tail from length seven up ($7.6258$), the triangle
+   majorants, and the Mellin values of the signed terms.\\[3pt]
+$2.1080$ discrete
+ & Tail rows sum to $7.70003432$, charge $41163763/3125000$, ratio
+   $347100225/164655052$ (L10), and the interpolation steps (L12).
+ & The three tail rows and the Poisson bundle behind the first.\\[3pt]
+$2.1293$ discrete, refined
+ & Tail sum $7.50893737$, charge $2608131049/200000000$, ratio
+   $5553603600/2608131049$, and the prime weight bound $0.0701577$ at cap two
+   as an implication (L11).
+ & The tail enclosures at the two cutoffs (180 and 244 harmonics).  The
+   prime weight estimate is an implication from the stated inequality, not a
+   computation of the density.\\[3pt]
+$2.0133$ continuous
+ & Six absolute-charge rows sum to $8.512049$, which lies below the threshold
+   $8.695621$; with the Laplace tail the total is $1117459/125000$, the charge
+   is $13792223/10^6$, the ratio is $27768018/13792223$, and the prime weight bound at
+   cap two is $0.007635$, as an implication (L14).
+ & The continuous high-tail enclosure behind each row, the Laplace tail
+   above $u=2000$, and the low-length charges are integer computation or analysis.\\
+\hline
+\end{tabular}
+\endgroup
+
+\medskip
+The weak-duality values $V_n(8)$ for $n=31$ to $43$ are checked in L10 as
+scalar inequalities only.  Each inequality takes the dual value from the verified
+certificate as a hypothesis.  The tables of these values compare lower bounds,
+so differences between them do not describe the decay of the true value.
+
+\subsection*{Modules behind the rough-sector and tent claims}
+Four more modules, again listed separately from L1 to L14, back the rough-sector
+certificates, the tent and corner-ray algebra, the dilation exponents, and the
+real-$t$ linear cutoff.  Each compiled with return code zero and contains no
+\texttt{sorry}.
+
+\begingroup\small
+\begin{tabular}{@{}llp{4.1in}@{}}
+\hline
+Label & Theorems & SHA-256 of module text\\
+\hline
+L15 & 35 & {\scriptsize\texttt{c34afd68bd4994e3e0a43b6b84461a937fbce21ed38d17a585589e4d75e5562c}}\\
+L16 & 16 & {\scriptsize\texttt{ac05714aad2a2406f1ff89cbb3044622aa1964435a772c322767af91f01658ee}}\\
+L17 & 44 & {\scriptsize\texttt{7a67df04781ec8f1a172fb3ce34d23cdfcc9516ea37b86ba6633dda25e8fca68}}\\
+L18 & 17 & {\scriptsize\texttt{d993b62ebf5779a366c1682498b3bfd2169d8d760fbc654cc6ea890dcf226a62}}\\
+\hline
+\end{tabular}
+\endgroup
+
+\medskip
+L15 and L16 hold the finite inequalities for the cosine functionals on the rough
+sector, the unbalanced $k=3$ bound, and the two- and three-mode cases.  L17
+holds the coefficient checks and the simplex and sector inequalities of the sparse
+certificates for $t=9,10,12$, the grid-rounding bound $(k^2-1)/(4k)$, the
+partition counts $12241$ and $42$, the Volterra decay bound, the vanishing of
+the $2m$-th difference of an affine profile, $\cos^2(F\pi/4)=1/2$, the corner
+derivative step, the algebra giving $\|c\|_1=\sqrt2$, and the dilation exponents
+$1/12$ and $3/35$ with the margin $17/24-1/\sqrt2>0$.  L18 holds the rational
+inequalities for the linear cutoff at real $t\ge3$, including the refined cutoffs with $n<4t+1/2$ and $n<3t+1/2$, and the scalar inequalities for the fixed-sign full-simplex exponent.  The quadratures, the grid maxima,
+and the Fourier series of the tent are not in these modules.
+
+\subsection*{Marked bias}
+Exact rational arithmetic at $n=8192$ and $q=1$ gives zero bias for
+the empty mark and $0.02379571\ldots$ for a single size-one mark.
+The calculation rejects perturbations of the empty bias and of the mark. Lean verifies two
+real inequalities. In particular, \lname{marked_bias_quartic_lower} states $u-u^2+u^3/2-u^4/6\ge 19/64$ on
+$[1/2,3/4]$, and \lname{marked_bias_pair_gate} states that for
+$P_0,P_1\in[0,2025/4096]$ one has $1-P_0-P_1>0$ and
+$|P_1-P_0|\le 1-P_0-P_1$.
+
+\subsection*{The marked tent}
+The rational Gram calculation covers $911$ lists and $1862$ entries.
+It rejects both doubling the last odd coefficient and omitting the
+centering. At $n=8192$, L19 verifies that
+$\binom{4098}{3}=11461636096<3^{22}$ and
+$4096\binom{4098}{3}<3^{29}$, with $3^{21}$ and $3^{28}$ below the same two
+quantities, so the bounds on the exponent are $21$ and $28$.  The general
+argument is analytic and is not part of the machine-checked step.
+
+\subsection*{Sign regions for three factors}
+The rational calculation verifies fourteen sign conditions and one
+threshold. It rejects changes to the count or the threshold.
+Lean verifies two inequalities for the small components in
+\lname{triple_regions_rational_gates}: $1/17<(14/11)(0.048-0.048^3/3)$ and
+$(200/157)(0.049)<1/16$.  The monotonicity and concavity arguments that locate
+the threshold are analytic and are not part of the machine-checked step.
+
+\subsection*{Seven lengths}
+The rational calculation gives a margin of $2709/500000$ and rejects
+the negative test case. Lean verifies the following implication in
+\lname{seven_lengths_shift_two}. If
+$A\le 0.11905$, $S\le 0.01745$, $C\le 0.258143$, $E\ge 2.221$, $T\le 0.91$ and
+$P\ge E-T-4C-2(A+S)-1/100000$, then $P\ge 2709/500000>1/200$.  The bounds on
+$A$, $S$, $C$, $E$ and $T$ are supplied by the computation and by analysis.
+
+\subsection*{Four lengths and the separate regions}
+The rational calculation gives a margin of $699/100000$ and rejects
+the negative test case. For four lengths, L19 verifies
+that if $E\ge 2.221$, $T\le 1.18$,
+the six-prime term is at most $0.194$, $A\le 0.366$, $S\le 0.054$ and
+$P\ge E-T-\mathrm{six}-2(A+S)-0.00001$, then $P\ge 699/100000>0.006$.
+
+Both rational calculations for the separate regions reject the
+negative test cases. Lean verifies the two divisions in
+\lname{detached_regions_ratio_gates}, namely
+$16771883091/7871492461>2.1307119$ and $5553603600/2598153973>2.1375190$.  The
+location of the threshold in the mixture parameter is analytic and is not part
+of the machine-checked step.
+
+\subsection*{A fixed rough cutoff}
+The rational calculation rejects the negative test case.
+Module L19 verifies two implications for the cutoff.
+If $L\le 1.08+4c/180$ and
+$c\le 9/2$ then $L\le 1.18$, and if $R\le 0.70604+d/180$ and $d\le 63$ then
+$R<1.06$.  The first bound is exact.
+
+\subsection*{Additional arithmetic inequalities}
+Module L19 contains the following declarations and is counted separately.
+
+\begingroup\small
+\begin{tabular}{@{}p{5.9in}@{}}
+\raggedright
+\lname{shift_two_ordinary_term_positive}, \lname{marked_bias_quartic_lower},
+\lname{marked_bias_pair_gate}, \lname{marked_tent_binomial_gates},
+\lname{track2_decimal_floors}, \lname{chord_third_turn_length},
+\lname{chord_exponent_bounds}, \lname{triple_regions_rational_gates},
+\lname{seven_lengths_shift_two}, \lname{four_lengths_shift_two},
+\lname{detached_regions_ratio_gates}, \lname{four_rough_cutoff_gates},
+\lname{ledger_total_count}\\
+\end{tabular}
+\endgroup
+
+\medskip
+\begingroup\small
+\begin{tabular}{@{}llp{4.1in}@{}}
+\hline
+Label & Theorems & SHA-256 of module text\\
+\hline
+L19 & 13 & {\scriptsize\texttt{aec88c1a8b3d3e33ed6fe32d8732bb082d5612bd940afff71595a99a52f901b4}}\\
+\hline
+\end{tabular}
+\endgroup
+
+\subsection*{What the Lean modules do and do not certify}
+The modules certify exactly the displayed arithmetic and the stated algebra,
+under the hypotheses written in each declaration.  They do not certify any
+linear-programming optimum, any numerical enclosure of a trigonometric
+integral, any Monte Carlo or enumeration result, or any sieve input taken from
+the literature.  Those inputs are verified in exact rational arithmetic by
+separate scripts, or are cited, and the main text marks each bound accordingly.
+
+Several formal proofs establish one-sided inequalities used in longer
+arguments. Verification of an individual inequality does
+not establish the whole theorem. Each
+published rational certificate is paired with a negative test case, in which one
+displayed quantity is altered so that the check must fail.  The sieve
+inputs of Maynard, Polymath, Lichtman, and Stadlmann, and the shift-2 analytic
+estimates, remain outside the machine-checked part.
+
+\subsection*{Numerical computations}
+The table gives digest prefixes for the computations and their
+outputs. The original output for the second separate region is
+listed separately.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Calculation & Program & Output\\
+\midrule
+Marked bias & 23a37ddd & cf5d4243\\
+Marked tent & 363fbcbf & 51b77df6\\
+Three-factor regions & 1e2725d3 & 817685e5\\
+Seven lengths & d14a1f74 & 9012e83a\\
+Four lengths & 61ff2d12 & b33ea8af\\
+First separate region & ff00b04b & bc9f3b59\\
+Second separate region & e149424e & d2b9f41c\\
+Original output & & e6f275ee\\
+Fixed rough cutoff & 5b2d441a & 1fcfb702\\
+Continuous integral, integer arithmetic & & e28e7120\\
+Continuous integral, directed rounding & & 8fcc29fe\\
+Type~II, narrower interval & 253e27f4 & f08b1d06\\
+Type~II, two and three modes & 19c4f835 & 9e5885e1\\
+Discrete dual bounds & c0eeefb0 & 77acf88b\\
+\bottomrule
+\end{tabular}
+\end{center}
+\paragraph{Reproducing the discrete bounds.}
+The two columns below give the first twelve hexadecimal digits of
+each SHA-256 digest. They identify unique entries in the accompanying
+\texttt{MANIFEST.json}, which gives file names and full digests.
+Keep the original file names in one directory and run
+\texttt{python3 -I} on each script in order. The scripts compare
+their computed rationals with the paired JSON files. The two
+assembly scripts read earlier results, so running the final script
+alone omits the integral checks. Adding \texttt{--red} requests a
+deliberately false comparison. For the two assemblies these tests
+demand ratios above $2.10805$ and $2.12935$, respectively.
+\begin{center}
+\small
+\begin{tabular}{@{}l>{\ttfamily}l>{\ttfamily}l@{}}
+\toprule
+Calculation & Script & JSON \\
+\midrule
+Three parts, degree 72 & 9a747d07a64f & cc0cc0be31cc \\
+Five parts & d227376ffb09 & 153987116737 \\
+Signed moments & aa70aafc72f4 & d462e3f2d624 \\
+First 180 harmonics & 747273d38950 & 60911f42f0b3 \\
+Remaining samples & 73aa9315c69d & a41f6c67f71a \\
+Laplace bounds & a2ec8df485e4 & 635413700f20 \\
+First assembly & 190506af9f5c & f4af7cdbb766 \\
+\midrule
+Three parts, degree 256 & 4a6f5784a65b & 5e0b412e1c1b \\
+Extended harmonics & 79e316d277a9 & 15fc808da962 \\
+Remaining samples by length & 0aa83efb08e3 & ab0f0e5d4e36 \\
+Second assembly & 213380c322f0 & 8ed7bb0c6861 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\paragraph{Reproduction.}
+After the four-length calculation, run the Python scripts with prefix
+\texttt{r29\_three\_} in the following order, each beside its
+corresponding JSON file. The entries give SHA-256 prefixes.
+\[
+\begin{array}{c|ccccc}
+ &\texttt{fifth}&\texttt{more}&\texttt{split}&\texttt{lengths}&\texttt{cut}\\ \hline
+ \text{Python}&\texttt{70ac35b6}&\texttt{55e1b648}&\texttt{69fb8a8b}&
+ \texttt{126a0d62}&\texttt{e1dd3fd2}\\
+ \text{JSON}&\texttt{2803dcf7}&\texttt{0b74eede}&\texttt{5ddeaabc}&
+ \texttt{94ce9551}&\texttt{2b01bfac}
+\end{array}
+\]

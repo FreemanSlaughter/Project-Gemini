@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:10:41-07:00",
-  "count": 1194,
+  "updated_at": "2026-12-18T11:08:33-07:00",
+  "count": 1256,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -9431,6 +9431,561 @@
       "tier": "Elementary",
       "framework": "Nonnegative half projection, decreasing nonnegative p and conditional variance on tiny low lists with restricted weight ratios",
       "note": "Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio"
+    },
+    {
+      "file": "r29_ballot.json",
+      "sha256": "91786b935b546014f26a49914b930be629d0d5fcf857bc53253b349a545c85de",
+      "bytes": 7513,
+      "updated_at": "2026-12-18T10:59:32-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Uniform finite-bin proxy for the first-maximum deletion argument",
+      "note": "Checks deletion and integration of a small-coordinate envelope at J=1..7 and m=1..8. Continuous bounds in r29-ballot.md."
+    },
+    {
+      "file": "r29_ballot.py",
+      "sha256": "6b3e6a62d80866dbf0895daafb47ff8d88366833112f0efe6f09e51ba35b408c",
+      "bytes": 2600,
+      "updated_at": "2026-12-18T10:59:32-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Uniform finite-bin proxy for the first-maximum deletion argument",
+      "note": "Checks deletion and integration of a small-coordinate envelope at J=1..7 and m=1..8. Continuous bounds in r29-ballot.md."
+    },
+    {
+      "file": "r29_detached.json",
+      "sha256": "bc9f3b59d845d3b0d139474b00a6461b3aad5c06c3dcda4382816baea5a10a22",
+      "bytes": 6005,
+      "updated_at": "2026-12-18T10:56:49-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_detached.md",
+      "sha256": "afd5f5dea167bdb298c09bfb58048dee2e58330f52fbad49dfb5a660064d1889",
+      "bytes": 4166,
+      "updated_at": "2026-12-18T10:56:49-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_detached.py",
+      "sha256": "ff00b04b42921e3521dd8158f3d4d2e98154e0a7a2ac4ebc08fb6f3bcc455c8d",
+      "bytes": 6534,
+      "updated_at": "2026-12-18T10:56:50-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_detached_c5.json",
+      "sha256": "d2b9f41cd5aefa8c68b8bd2e104bf302c9b4dba883271c67e9acdfe119937ea3",
+      "bytes": 1846,
+      "updated_at": "2026-12-18T10:56:50-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_detached_c5.py",
+      "sha256": "e149424efcf5a432bdd105b2812d7c1afb471377d3a0642e39be3bb451c9766c",
+      "bytes": 1461,
+      "updated_at": "2026-12-18T10:56:50-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_detached_c5_original.json",
+      "sha256": "e6f275ee73125892fa5085db41a88f76066726f7ce980ed939d146968817c9f9",
+      "bytes": 1831,
+      "updated_at": "2026-12-18T10:56:50-07:00",
+      "tier": "Elementary",
+      "framework": "Full continuum, one nonnegative projected deviation, odd composite cap, no Type II",
+      "note": "Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.1307119 and 2.1375190."
+    },
+    {
+      "file": "r29_doubleballot.json",
+      "sha256": "1304a9f2805afc70130ed75e8f6e6ddbf5a2e116e935d64cf90cdf4cefe523b8",
+      "bytes": 27921,
+      "updated_at": "2026-12-18T11:02:12-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Signed finite bin masses and the deficit-conditioned multinomial sum",
+      "note": "72 finite checks of the second bridge comparison. General integral argument in r29-doubleballot.md."
+    },
+    {
+      "file": "r29_doubleballot.py",
+      "sha256": "43d0fd26e0a13538ae124234ae98146e1e99a114b0ff46c4c375e422a9c59a4a",
+      "bytes": 3008,
+      "updated_at": "2026-12-18T11:02:12-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Signed finite bin masses and the deficit-conditioned multinomial sum",
+      "note": "72 finite checks of the second bridge comparison. General integral argument in r29-doubleballot.md."
+    },
+    {
+      "file": "r29_drop.json",
+      "sha256": "3891c1422baa210ed4871d4511b9c0f0852bf686638381f6ac7f9da29d0f119a",
+      "bytes": 316,
+      "updated_at": "2026-12-18T11:06:55-07:00",
+      "tier": "Elementary",
+      "framework": "Two-mode C.9, full simplex, two retained lengths at reference mean, independent cap-four prices",
+      "note": "Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish."
+    },
+    {
+      "file": "r29_drop.md",
+      "sha256": "dd2d69ddda132b4132dfbeaa81b6ecbbfa8a8a2a69f123ff351638034e82186b",
+      "bytes": 2243,
+      "updated_at": "2026-12-18T11:06:56-07:00",
+      "tier": "Elementary",
+      "framework": "Two-mode C.9, full simplex, two retained lengths at reference mean, independent cap-four prices",
+      "note": "Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish."
+    },
+    {
+      "file": "r29_drop.py",
+      "sha256": "91486f4d31102210618005e7677dcdce9e0183d6f16726d7bf8c39430386a2f8",
+      "bytes": 1915,
+      "updated_at": "2026-12-18T11:06:55-07:00",
+      "tier": "Elementary",
+      "framework": "Two-mode C.9, full simplex, two retained lengths at reference mean, independent cap-four prices",
+      "note": "Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish."
+    },
+    {
+      "file": "r29_eight.json",
+      "sha256": "67e34bbf69cf8177c90f56c4886fbd0ae31ef4f85f5e0255df8c9c38bd0b2912",
+      "bytes": 530,
+      "updated_at": "2026-12-18T10:34:09-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Signed Type I, one unsigned weighted count, one spectral gap",
+      "note": "Rational margins for f<8t. Omitting the parity pairing fails the bound."
+    },
+    {
+      "file": "r29_eight.py",
+      "sha256": "03d97b09efc79c5d4d833b6162bc3af627b0c54e204ae6e6b8e77db34a062c0b",
+      "bytes": 1993,
+      "updated_at": "2026-12-18T10:34:09-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Signed Type I, one unsigned weighted count, one spectral gap",
+      "note": "Rational margins for f<8t. Omitting the parity pairing fails the bound."
+    },
+    {
+      "file": "r29_four_lengths.json",
+      "sha256": "b33ea8afa04e86d452cb460fec35a4b076d864ac0c6ee22e4ad230bebd478318",
+      "bytes": 1438,
+      "updated_at": "2026-12-18T10:58:22-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06, four-length sufficient test on shifted primes",
+      "note": "Two-mode signed and square-mean replay. Inputs from r28_discrete.py. --red raises 1.18 to 1.19."
+    },
+    {
+      "file": "r29_four_lengths.py",
+      "sha256": "61ff2d121c250a5a46bf595e5ae3c3d74ebdc2fe3218355f071da3e8d2bd0757",
+      "bytes": 7758,
+      "updated_at": "2026-12-18T10:58:22-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06, four-length sufficient test on shifted primes",
+      "note": "Two-mode signed and square-mean replay. Inputs from r28_discrete.py. --red raises 1.18 to 1.19."
+    },
+    {
+      "file": "r29_four_rough.json",
+      "sha256": "1fcfb702312c0f5ad25047504e715e642b6baef5755e9c85a5a02499506ca5c7",
+      "bytes": 570,
+      "updated_at": "2026-12-18T11:01:20-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06 four-length rough restriction, min share > 1/180",
+      "note": "Input 1.18, 0.70604 from four lengths. Negative control 1/179 fails rounded budget."
+    },
+    {
+      "file": "r29_four_rough.py",
+      "sha256": "5b2d441ad996bcd7eac4cf2c6a615392a81486faebf3c65056b4051b97cc8c13",
+      "bytes": 1843,
+      "updated_at": "2026-12-18T11:01:20-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06 four-length rough restriction, min share > 1/180",
+      "note": "Input 1.18, 0.70604 from four lengths. Negative control 1/179 fails rounded budget."
+    },
+    {
+      "file": "r29_interpolate.json",
+      "sha256": "b9c22edf64a6a2f70853215b303f6fcb1a814e2a1e7984a19be24d1fbbb7db85",
+      "bytes": 782,
+      "updated_at": "2026-12-18T10:42:55-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex uniform cap and Type I, fixed residue signs",
+      "note": "Power 233/20 with two subset-sum projections and gap two. Scalar checks only."
+    },
+    {
+      "file": "r29_interpolate.py",
+      "sha256": "659f8239d0efdc849335e99466819b0fa3854630e57c3a202ec7702c096f68b5",
+      "bytes": 1951,
+      "updated_at": "2026-12-18T10:42:56-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex uniform cap and Type I, fixed residue signs",
+      "note": "Power 233/20 with two subset-sum projections and gap two. Scalar checks only."
+    },
+    {
+      "file": "r29_isolate.json",
+      "sha256": "40050043be6bca16fd6dc5dc3c74969cbffd35808fc96ba93af0a22702d52c10",
+      "bytes": 11636,
+      "updated_at": "2026-12-18T11:04:56-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Finite labelled occupancy excursions and normalized two-observation correction",
+      "note": "Sampled odd sizes through 101, rational two-row corner checks. General lower bound in r29-isolate.md."
+    },
+    {
+      "file": "r29_isolate.py",
+      "sha256": "911ae04f07fa8c7735060e005e0ae43118c73a33788e2aaccad53f929e35f39e",
+      "bytes": 2371,
+      "updated_at": "2026-12-18T11:04:56-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Finite labelled occupancy excursions and normalized two-observation correction",
+      "note": "Sampled odd sizes through 101, rational two-row corner checks. General lower bound in r29-isolate.md."
+    },
+    {
+      "file": "r29_lengths.json",
+      "sha256": "4f60a4a1ce9dfab64a4ac552b846612d64a8ff1d39a4a472fdccb00c70772439",
+      "bytes": 913,
+      "updated_at": "2026-12-18T10:49:47-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex uniform cap, sum-only Type I and fixed frequency signs",
+      "note": "B.5 separated-length exponents at r=9/17, s=581/50. Integral bounds and optimization on paper."
+    },
+    {
+      "file": "r29_lengths.py",
+      "sha256": "05fb93e713cfbe97604bf8125a8c04e94457a3efeefcab24ed1becfd9eefbf0d",
+      "bytes": 1934,
+      "updated_at": "2026-12-18T10:49:46-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex uniform cap, sum-only Type I and fixed frequency signs",
+      "note": "B.5 separated-length exponents at r=9/17, s=581/50. Integral bounds and optimization on paper."
+    },
+    {
+      "file": "r29_marked_bias.json",
+      "sha256": "cf5d4243835d13b83fad8e9a9fe1c1d747148723e4f8a1d30bc5b45ce5f6163d",
+      "bytes": 2387,
+      "updated_at": "2026-12-18T10:33:49-07:00",
+      "tier": "Elementary",
+      "framework": "Finite permutation grid, dyadic light marks and conditional Liouville mean",
+      "note": "Paper 06 Appendix A.5, dyadic triple scalar checks and exact n=8192 construction"
+    },
+    {
+      "file": "r29_marked_bias.py",
+      "sha256": "23a37ddd53aee3cd7d86d968fc0e357cc326a8a04b32b347f7ca193a7f84e9c2",
+      "bytes": 2941,
+      "updated_at": "2026-12-18T10:33:48-07:00",
+      "tier": "Elementary",
+      "framework": "Finite permutation grid, dyadic light marks and conditional Liouville mean",
+      "note": "Paper 06 Appendix A.5, dyadic triple scalar checks and exact n=8192 construction"
+    },
+    {
+      "file": "r29_marked_tent.json",
+      "sha256": "51b77df63f800d23d1fee17ead30a452ebfb9f007536564b508b0e06e5c235ff",
+      "bytes": 15185,
+      "updated_at": "2026-12-18T10:37:39-07:00",
+      "tier": "Elementary",
+      "framework": "Finite permutation grid, signed counts by size and length",
+      "note": "Paper 06 Appendix A.5, half tent and centered Gram identity through n=16, logarithmic upper bounds at n=8192"
+    },
+    {
+      "file": "r29_marked_tent.py",
+      "sha256": "363fbcbf7ef0f5bf0c3bdc547cb0bc4fdda9608080371df54666f14e941df099",
+      "bytes": 2932,
+      "updated_at": "2026-12-18T10:37:38-07:00",
+      "tier": "Elementary",
+      "framework": "Finite permutation grid, signed counts by size and length",
+      "note": "Paper 06 Appendix A.5, half tent and centered Gram identity through n=16, logarithmic upper bounds at n=8192"
+    },
+    {
+      "file": "r29_minimum.json",
+      "sha256": "292858154a64b6fb4b68915df5d3104cc556ecdd136ba195f176af16f9040550",
+      "bytes": 633,
+      "updated_at": "2026-12-18T10:37:32-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "t>=6, finite rough model, one lower estimate and gap two",
+      "note": "Complementary masses. The unrestricted reference density fails the same estimate."
+    },
+    {
+      "file": "r29_minimum.py",
+      "sha256": "88903d723687a42dfaa6dfa95bda4559c6d00adb1416f23d6bc508a4d7c70736",
+      "bytes": 1771,
+      "updated_at": "2026-12-18T10:37:33-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "t>=6, finite rough model, one lower estimate and gap two",
+      "note": "Complementary masses. The unrestricted reference density fails the same estimate."
+    },
+    {
+      "file": "r29_oddrates.json",
+      "sha256": "2d2e4a8f1a89ca1cc0a22043dc89e5c73051b794e73d4ac1133cd51216ed000a",
+      "bytes": 4247,
+      "updated_at": "2026-12-18T10:52:59-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex, uniform cap, fixed residue signs and subset-sum Type I",
+      "note": "Appendix B.6. Exact sign margins and finite odd-rate partial fractions through n=32. General proof and integrals on paper."
+    },
+    {
+      "file": "r29_oddrates.py",
+      "sha256": "b1d8b31791767b4cabc91bbd0fadebf516258eda9ef4f246fc59f173cd7c4548",
+      "bytes": 1901,
+      "updated_at": "2026-12-18T10:52:59-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex, uniform cap, fixed residue signs and subset-sum Type I",
+      "note": "Appendix B.6. Exact sign margins and finite odd-rate partial fractions through n=32. General proof and integrals on paper."
+    },
+    {
+      "file": "r29_quotient.json",
+      "sha256": "1a317172aff8394e3f4daf7ebe6f8abdb6ca42f967055ad9d7e44ffefdfd3fc2",
+      "bytes": 655,
+      "updated_at": "2026-12-18T10:46:13-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex endpoint quotient in the fixed-sign proof",
+      "note": "Binomial mean and decay threshold only. Matching integral bounds on paper."
+    },
+    {
+      "file": "r29_quotient.py",
+      "sha256": "f2a045892b257ca7339c94190e4e305a1b2b7cb795f0c455b1bcab34d67be6cb",
+      "bytes": 1659,
+      "updated_at": "2026-12-18T10:46:12-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Full simplex endpoint quotient in the fixed-sign proof",
+      "note": "Binomial mean and decay threshold only. Matching integral bounds on paper."
+    },
+    {
+      "file": "r29_screen.json",
+      "sha256": "51a79ed9b80340d185ca64a69b86cbe47e984ab3a546188cf8fd300d550b1e14",
+      "bytes": 926,
+      "updated_at": "2026-12-18T11:06:55-07:00",
+      "tier": "Elementary",
+      "framework": "Appendix B.2 Laplace tail, two-mode shift-two model"
+    },
+    {
+      "file": "r29_screen.md",
+      "sha256": "f9c97681439999cdf5dbb521bbbfb6fd7935b9c632a19ff436429f03ad3fce48",
+      "bytes": 3939,
+      "updated_at": "2026-12-18T11:06:55-07:00",
+      "tier": "Elementary",
+      "framework": "Appendix B.2 Laplace tail, two-mode shift-two model"
+    },
+    {
+      "file": "r29_screen.py",
+      "sha256": "1e89756790859a2db8636eb7c64c5fb853f63ce86a8958e5067603c0cfde6744",
+      "bytes": 3901,
+      "updated_at": "2026-12-18T11:06:55-07:00",
+      "tier": "Elementary",
+      "framework": "Appendix B.2 Laplace tail, two-mode shift-two model"
+    },
+    {
+      "file": "r29_seven_lengths.json",
+      "sha256": "9012e83aad1e7011fea4a6b4e3fec400400e3ba6c16e81cc892b4dd0cdd035fe",
+      "bytes": 995,
+      "updated_at": "2026-12-18T10:52:13-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06 seven-length shift-two sufficient condition",
+      "note": "Motohashi and analytic estimates on paper. Imports free C <= 0.258143. --red .92 fails."
+    },
+    {
+      "file": "r29_seven_lengths.py",
+      "sha256": "d14a1f747cfd4321fc6010fd6d82228373fb02843427ab3dea69f7c2875705a7",
+      "bytes": 2460,
+      "updated_at": "2026-12-18T10:52:12-07:00",
+      "tier": "Elementary arithmetic",
+      "framework": "Paper 06 seven-length shift-two sufficient condition",
+      "note": "Motohashi and analytic estimates on paper. Imports free C <= 0.258143. --red .92 fails."
+    },
+    {
+      "file": "r29_strip.json",
+      "sha256": "cad1e195f9992d3a035f92f34c6d5ed6e6df0822be2f99770bbb1db6643a04d5",
+      "bytes": 277,
+      "updated_at": "2026-12-18T10:56:22-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Signed real exponential mixtures and a small endpoint budget",
+      "note": "Checks constants only for the strip width obstruction. Analytic estimates in draft r29-strip.md."
+    },
+    {
+      "file": "r29_strip.py",
+      "sha256": "a06fcb8f18a06e8c367ddcd432ee49c05cf3dd0d688618e4aca05aa22703f054",
+      "bytes": 1589,
+      "updated_at": "2026-12-18T10:56:21-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Signed real exponential mixtures and a small endpoint budget",
+      "note": "Checks constants only for the strip width obstruction. Analytic estimates in draft r29-strip.md."
+    },
+    {
+      "file": "r29_three_cut.json",
+      "sha256": "2b01bfac32a49b4aee6e88c6948092dfad9e971285ce48fc0c35854091dba443",
+      "bytes": 232,
+      "updated_at": "2026-12-18T11:03:30-07:00",
+      "tier": "Elementary",
+      "framework": "Fixed strip, Paper 06 Cor. four-rough through length 4 and one open bound on Z",
+      "note": "Optional cutoff 1/10000 on lengths 2,3,4. Conditional margin .00108006."
+    },
+    {
+      "file": "r29_three_cut.py",
+      "sha256": "e1dd3fd261d3e1be8cbf76f3e8b8f8f5715f317419061a3c56d9862fdd0b66d5",
+      "bytes": 913,
+      "updated_at": "2026-12-18T11:03:30-07:00",
+      "tier": "Elementary",
+      "framework": "Fixed strip, Paper 06 Cor. four-rough through length 4 and one open bound on Z",
+      "note": "Optional cutoff 1/10000 on lengths 2,3,4. Conditional margin .00108006."
+    },
+    {
+      "file": "r29_three_fifth.json",
+      "sha256": "2803dcf72db149d737a192e6e63b92d840fa79c93852431da66b555c63d2c095",
+      "bytes": 1391,
+      "updated_at": "2026-12-18T11:02:19-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_fifth.py",
+      "sha256": "70ac35b6ea8e430b332c6ecf3e1e5061716af81d4aa657c90f7735d094733ab9",
+      "bytes": 1021,
+      "updated_at": "2026-12-18T11:02:19-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_lengths.json",
+      "sha256": "94ce95518dfe113299b8473a2d0ab88aaa760ab99919e27459f913fcafb8220f",
+      "bytes": 534,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_lengths.md",
+      "sha256": "5ee711ae7c22aba015a72908c5fdbb413d715b00f7ec0504252e89386b99b925",
+      "bytes": 3595,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_lengths.py",
+      "sha256": "126a0d62161372cdc2ec852b544c328b71152bade4b8d31b704575ac7235b3d9",
+      "bytes": 2011,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_more.json",
+      "sha256": "0b74eedef5efcc1ad1ef4246b1877d149ba6f891c2511953bb0204138678c3c9",
+      "bytes": 3334,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_more.py",
+      "sha256": "55e1b6480230ef2fd8b5a595b74005e808f23f5b525ab553b2208a773ef1e1fa",
+      "bytes": 999,
+      "updated_at": "2026-12-18T11:02:19-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_rough.json",
+      "sha256": "acdec9d2c272eb78f9238dcca61a385a98c977db2602cbddd7e9af1552553fa3",
+      "bytes": 1646,
+      "updated_at": "2026-12-18T11:06:10-07:00",
+      "tier": "Elementary enclosures and Paper 06 shifted composite bound",
+      "framework": "Three-length test with one open signed shift-two estimate",
+      "note": "Cutoff 1/4000 and obstruction at 1/3750 under independent cap four."
+    },
+    {
+      "file": "r29_three_rough.md",
+      "sha256": "1524b5d3e4090142a14b94e47e20f4825ebf19a4b5de0bd6b364f29dd1b5c068",
+      "bytes": 4480,
+      "updated_at": "2026-12-18T11:06:10-07:00",
+      "tier": "Elementary enclosures and Paper 06 shifted composite bound",
+      "framework": "Three-length test with one open signed shift-two estimate",
+      "note": "Cutoff 1/4000 and obstruction at 1/3750 under independent cap four."
+    },
+    {
+      "file": "r29_three_rough.py",
+      "sha256": "62d27fcae33c95342000f2fef19724e811147753c6d24fcdb91105190233a6d9",
+      "bytes": 2851,
+      "updated_at": "2026-12-18T11:06:10-07:00",
+      "tier": "Elementary enclosures and Paper 06 shifted composite bound",
+      "framework": "Three-length test with one open signed shift-two estimate",
+      "note": "Cutoff 1/4000 and obstruction at 1/3750 under independent cap four."
+    },
+    {
+      "file": "r29_three_split.json",
+      "sha256": "5ddeaabc82183d486e2b4cbec61310a5e38171b2a0791efc8c87e68cf18b79ca",
+      "bytes": 4486,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_three_split.py",
+      "sha256": "69fb8a8bcc6d9686f5b2bbd71bba5dc274e42e2fa4150ca3db9d134e9e0055f8",
+      "bytes": 1554,
+      "updated_at": "2026-12-18T11:02:20-07:00",
+      "tier": "Elementary",
+      "framework": "Paper 06 shift-two composite bound and one OPEN signed inequality on lengths 2 through 4",
+      "note": "Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006."
+    },
+    {
+      "file": "r29_triple_regions.json",
+      "sha256": "817685e5cce39597915f2ab13ac184a3d876aceccf85e71a4fdd3a26664c772f",
+      "bytes": 17300,
+      "updated_at": "2026-12-18T10:47:29-07:00",
+      "tier": "Elementary",
+      "framework": "Two and four modes, unpinned open labelled three-share simplex",
+      "note": "DMS-2026-06 Appendix A. Strict polynomial signs for one central positive component, plus three detached components at four modes. Exact split threshold and rough cuts."
+    },
+    {
+      "file": "r29_triple_regions.py",
+      "sha256": "1e2725d3b59e860836131559c38a61785eff0395a4344ee279d7214db788044d",
+      "bytes": 5163,
+      "updated_at": "2026-12-18T10:47:29-07:00",
+      "tier": "Elementary",
+      "framework": "Two and four modes, unpinned open labelled three-share simplex",
+      "note": "DMS-2026-06 Appendix A. Strict polynomial signs for one central positive component, plus three detached components at four modes. Exact split threshold and rough cuts."
+    },
+    {
+      "file": "r29_triple_wave.html",
+      "sha256": "eadec437f48f9da0e744ae30181cfebc9d799a3d5f91fdfd69df0c35f6337854",
+      "bytes": 14084,
+      "updated_at": "2026-12-18T10:43:15-07:00",
+      "tier": "Elementary",
+      "framework": "Four cosine modes on factor-share triples",
+      "note": "Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted decimals are numerical."
+    },
+    {
+      "file": "r29_triple_wave.json",
+      "sha256": "6b63168ac8bab7fbad91d227b367a8ba15fe99969e13f147a4819361d6e85a92",
+      "bytes": 1422,
+      "updated_at": "2026-12-18T10:43:15-07:00",
+      "tier": "Elementary",
+      "framework": "Four cosine modes on factor-share triples",
+      "note": "Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted decimals are numerical."
+    },
+    {
+      "file": "r29_triple_wave.png",
+      "sha256": "f220b17012dafe458aa4e6d6bdc17c1bb726915183e18ba99581112224f6932a",
+      "bytes": 173644,
+      "updated_at": "2026-12-18T10:43:42-07:00",
+      "tier": "Elementary",
+      "framework": "Numerical illustration of three factor shares",
+      "note": "Opening view of the r29_triple_wave.html companion to DMS-2026-06"
+    },
+    {
+      "file": "r29_triple_wave.py",
+      "sha256": "5989d7e7d908cc9c4f8aa28738b5b7295568a4b37f7e1a3dffc79e8c0b54ee3d",
+      "bytes": 2401,
+      "updated_at": "2026-12-18T10:43:15-07:00",
+      "tier": "Elementary",
+      "framework": "Four cosine modes on factor-share triples",
+      "note": "Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted decimals are numerical."
     },
     {
       "file": "s5_colophon_reference.json",

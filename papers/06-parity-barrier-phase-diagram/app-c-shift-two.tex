@@ -1,0 +1,689 @@
+\subsection{The ordinary divisor estimate for shifted primes}
+\label{app:shift-two-divisors}
+
+We prove the Type~I assertion of Section~\ref{subsec:shift-two-transfer}
+with the actual prime factors of $p+2$, counted with multiplicity.
+Let $F$ be $C^1$ on $[0,\infty)$ and zero on $[1/2,\infty)$, with
+$F(u)=O((1/2-u)^2)$ as $u$ tends to $1/2$ from below. Write
+$D_F(x)=\sum_{S\subseteq[k]}(-1)^{|S|}F(x_S)$. Then
+\[
+ L_X(D_F)=-F'(0^+)+o(1).
+\]
+Taking $F=g$ below $1/2$ and zero elsewhere gives the claimed estimate.
+
+\paragraph{Repeated prime factors.}
+Write $\operatorname{rad}(e)$ for the product of distinct primes in $e$.
+For $d\mid e$ with $\operatorname{rad}(d)=\operatorname{rad}(e)$ put
+\[
+ b(e,d)=(-1)^{\Omega(d)}
+ \prod_{q^j\parallel e}\binom{j-1}{v_q(d)-1},
+ \qquad w(e)=\sum_d|b(e,d)|=\prod_{q^j\parallel e}2^{j-1}.
+\]
+The inner sums over $d$ below have this restriction. For $n>1$,
+\[
+ D_F(x(n))=\sum_{e\mid n}\sum_d b(e,d)F(\log d/\log n).
+\]
+Indeed, a choice of $i\ge1$ of the $a$ copies of $q$ has multiplicity
+$\binom ai=\sum_{j=i}^a\binom{j-1}{i-1}$. Omitting $q$ corresponds to
+omitting it from both $d$ and $e$.
+
+\paragraph{The end of the divisor range.}
+Put $L=\log X$ and write each odd $e=ar$ with $a$ squarefree,
+$(a,r)=1$, and every prime in $r$ occurring at least twice. Then
+\[
+ \sum_{r\ {\rm odd\ and\ powerful}}
+ \frac{w(r)r^{1/5}}{\varphi(r)}<\infty .
+\]
+Indeed the local tail starts at $O(q^{-8/5})$ and has ratio
+$2q^{-4/5}<1$ even at $q=3$. Since $a\mid d$ and $d\le\sqrt{2X+2}$
+on the support, the terms with $r>L^{30}$ contribute
+$O(XL^{-5})$ to the unnormalized sum. Here we counted at most
+$O(X/e)$ multiples for $e\le 2X+2$ and used
+$\sum_{a\le Y}1/\varphi(a)\ll\log(2Y)$.
+The same bound holds for the corresponding main terms with
+$1/\varphi(e)$ in place of $1/e$, even without the bound on $e$.
+
+For $r\le L^{30}$ and $e>\sqrt X/L^B$, with $B$ fixed, we have
+$\sqrt X/L^{B+30}<a\le d\le\sqrt{2X+2}$.
+Thus $F(\log d/\log(p+2))\ll_B(\log L/L)^2$.
+The Brun--Titchmarsh inequality~\cite[Lemma~2.4]{Kouk10}
+bounds the count of primes by $O(X/(\varphi(e)L))$ since
+$e\le L^{30}\sqrt{2X+2}$. Summing over $a$ costs $O_B(\log L)$
+by dyadic subdivision and $\sum_{Y<a\le2Y}1/\varphi(a)\ll1$,
+which follows by expanding $a/\varphi(a)=\sum_{h\mid a}\mu^2(h)/\varphi(h)$.
+Both this range and its main term therefore cost
+$O_B(X(\log L)^3/L^3)=o(H_X)$.
+
+\paragraph{Averaging the remaining progressions.}
+For $r\le L^{30}$ we have $w(e)\le L^{30}$. Use Bombieri--Vinogradov
+in the form of~\cite[(1.3)]{GPY05}, with saving
+$(\log X)^{-40}$ and $B$ sufficiently large. Partial summation in the
+class $-2\bmod e$ uses the weight $F(\log d/\log(t+2))/\log t$,
+of size $O(1/L)$ and derivative $O(1/(XL^2))$ on $[X,2X]$.
+One may sum the absolute progression errors at each $t$ before
+integrating. Restoring the discarded main terms gives
+\[
+ \sum_{X<p\le 2X} D_F(x(p+2))=
+ \int_X^{2X}\sum_d A_d F(\log d/\log(t+2))\,\frac{dt}{\log t}
+ +o(H_X),\qquad
+ A_d=\sum_{e\ {\rm odd}}\frac{b(e,d)}{\varphi(e)},
+\]
+where inadmissible pairs have coefficient zero and the outer $d$ sum
+is unrestricted.
+
+\paragraph{The leading constant.}
+For $\operatorname{Re}z>0$, write
+$\sum A_d d^{-z}=B(z)/\zeta(1+z)$. At odd primes the local factor
+before removing $1/\zeta(1+z)$ is
+\[
+ 1+\sum_{j\ge1}\frac{-q^{-z}(1-q^{-z})^{j-1}}{\varphi(q^j)}.
+\]
+Its first two terms (the constant and $j=1$) differ from
+$1-q^{-1-z}$ by $O(q^{-2})$ in absolute coefficient sum at $z=0$.
+The remaining terms have the same bound by the estimate for $w$.
+Hence $B(z)=\sum B_m m^{-z}$ has absolutely summable coefficients and
+\[
+ B(0)=2\prod_{q>2\ {\rm prime}}\frac{1-1/(q-1)}{1-1/q}
+     =H_X L^2/X .
+\]
+By the classical prime number theorem with remainder for the
+M\"obius function, $T(v)=\sum_{a\le e^v}\mu(a)/a$ is integrable on
+$[0,\infty)$ and $\int_0^\infty T(v)\,dv=1$, by taking $z\downarrow0$
+in $1/(z\zeta(1+z))$. Here $\mu(a)$ denotes the arithmetic M\"obius
+function. For $Y=\log(t+2)$, partial summation gives
+\[
+ Y\sum_d A_d F(\log d/Y)=
+ -\sum_m B_m\int_0^\infty T(v)F'((v+\log m)/Y)\,dv
+ \longrightarrow -B(0)F'(0^+).
+\]
+Dominated convergence applies since $F'$ is bounded. Integration over
+$[X,2X]$ and division by $H_X$ finish the proof.
+
+\subsection{Removing a lower cutoff on the factor shares}
+\label{app:shift-two-tail}
+
+For the fixed profiles of Section~\ref{subsec:shift-two-transfer} we have
+\[
+ \limsup_{X\to\infty}
+ L_X\bigl(\ind_{\min x_i\le\delta}(|D|+|R|+|Q_g|)\bigr)
+ \ll_g \delta^{2-4/\pi}\qquad (0<\delta<1/40).
+\]
+This bound concerns actual shifted primes. No cap on a limiting density
+is assumed. The exponent comes from the mean of $|1-e^{iv}|$, as in
+the two-frequency estimate of \cite[Lemma~2.1]{Pouly26}. We give the
+sieve argument because here every copy of a repeated prime contributes
+a factor and the Fourier integral extends over all frequencies.
+
+\paragraph{A multiplicative estimate.}
+Write $L=\log X$. Let $w$ be completely multiplicative on odd integers
+with $0\le w(q)\le2$ for odd primes $q$, and put
+$S(y)=\sum_{2<q\le y}w(q)/q$ over primes. Uniformly in these weights,
+\begin{equation}\label{eq:small-factor-sieve}
+ \frac{1}{H_X}\sum_{\substack{X<p\le2X\\
+             \Pmin(p+2)\le X^{2\delta}}}w(p+2)
+ \ll e^{S(X^{1/10})}\min(1,S(X^{2\delta}))+o(1).
+\end{equation}
+Here $\Pmin$ denotes the least prime factor. To see this, first note that
+for odd $d\le X^{1/5}$ and $3\le z\le X^{1/10}$, the number of
+$m\le3X/d$ with $m(dm-2)$ free of primes below $z$ is
+\[
+ \ll \frac{X}{\varphi(d)(\log z)^2}.
+\]
+Indeed, the proportion of forbidden classes modulo a prime $q<z$
+is $\rho(q)=2/q$ except at $q\mid 2d$, where it is $1/q$.
+Extend $\rho$ and $h(q)=\rho(q)/(1-\rho(q))$ multiplicatively on
+squarefree integers. Put $G=\sum_{a<z}h(a)$, with indices restricted
+to squarefree integers throughout this calculation. Take weights
+$\lambda_a$ supported on $a<z$ determined by
+$\sum_{a:\,r\mid a}\lambda_a\rho(a)=\mu(r)h(r)/G$ for $r<z$.
+Inversion gives $\lambda_1=1$ and
+\[
+ |\lambda_a|=\frac{\prod_{q\mid a}(1+h(q))}{G}
+             \sum_{\substack{b<z/a\\(b,a)=1}}h(b)\le1,
+\]
+by expanding the product. Summing
+$(\sum_{a\mid m(dm-2)}\lambda_a)^2$ gives a main term $3X/(dG)$
+by $1/\rho((a,b))=\sum_{r\mid(a,b)}1/h(r)$, and error
+$O(z^4)$ by counting at most $[a,b]$ classes per pair.
+For sufficiently small fixed $\eta>0$, at least half the weight in
+$\prod_{q<z^\eta}(1+h(q))$ has index below $z$, since the weighted
+mean of the logarithm of the index is
+$\sum_{q<z^\eta}\rho(q)\log q\le 2\eta\log z+O(1)$.
+Mertens' product estimate therefore gives
+$G\gg(\log z)^2\varphi(d)/d$, proving the bound.
+
+Order the prime factors of $p+2$ increasingly with multiplicities.
+Form $d$ from the initial factors at most $X^{1/10}$, stopping when
+$d\ge X^{1/10}$ or those factors run out. Thus $d\le X^{1/5}$ and
+the prescribed small prime divides $d$. If $d<X^{1/10}$, the remaining
+factor $m$ has bounded length and the preceding sieve with $z=X^{1/10}$
+applies. Sum over $d$ using
+\[
+ \sum_{\substack{d\ {\rm odd},\ P^+(d)\le Y\\
+                  \Pmin(d)\le X^{2\delta}}}
+       \frac{w(d)}{\varphi(d)}
+ \ll e^{S(Y)}\min(1,S(X^{2\delta})),
+\]
+where $P^+$ denotes the largest prime factor. This follows by the Euler
+product, marking one small prime for the second bound. Each local sum
+over positive powers is $w(q)/q+O(w(q)/q^2)$ since $q\ge3$.
+
+Otherwise group $d$ by $\sqrt Y<P^+(d)\le Y$, where
+$Y=X^{1/(10\cdot 2^j)}$, $j=0,1,\ldots$. For $\log Y\ge1000$ put
+$b=L/\log Y$. The sieve applies with $z=\sqrt Y$, and
+$w(m)\le 2^{4b}$ since $m\le3X$. In the last display insert
+$(d/X^{1/10})^{100/\log Y}\ge1$ on this range.
+The factor $X^{-10/\log Y}=e^{-10b}$ pays for both $2^{4b}$ and the
+sieve loss $4b^2$, summably over $j$. Indeed the modified local ratios
+are at most $2q^{-9/10}<1$, the terms of degree at least two still
+sum to $O(1)$ over primes, and
+\[
+ \sum_{q\le Y,\ q>2}\frac{w(q)}q(q^{100/\log Y}-1)
+ \ll \frac1{\log Y}\sum_{q\le Y}\frac{\log q}{q}\ll1.
+\]
+Marking a small prime costs at most a constant times its former weight.
+Finally, for $P^+(d)\le e^{1000}$, $d\ge X^{1/10}$, discard primality.
+The sum of $2^{\Omega(m)}$ over odd $m\le Z$ is
+$O(Z\log^2(2Z))$ by an Euler product. Since
+$\sum_{d\ {\rm odd},\,P^+(d)\le e^{1000}}2^{\Omega(d)}d^{-9/10}$
+converges, this last contribution is $O(X^{99/100}L^2)$ before
+normalization. This proves~\eqref{eq:small-factor-sieve}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+  \begin{scope}[shift={(0,1.1)}]
+    \draw[dmslate] (0,0) circle (0.91);
+    \draw[dmslate] (120:0.91)--(0,0)--(0.91,0);
+    \draw[dmslate,->] (0.39,0) arc (0:120:0.39);
+    \node at (60:0.185) {$v$};
+    \draw[dmoxblood,line width=1.1pt] (0.91,0)--(120:0.91);
+    \fill[dmoxblood] (0.91,0) circle (1.5pt) (120:0.91) circle (1.5pt);
+    \node[right] at (0.91,0) {$1$};
+    \node[above left,inner sep=1pt] at (120:0.91) {$e^{iv}$};
+  \end{scope}
+  \begin{scope}[xshift=2.05cm,x=0.62cm,y=1cm]
+    \draw[dmslate,->] (0,0)--(6.7,0) node[right] {$v$};
+    \draw[dmslate,->] (0,0)--(0,2.36);
+    \node[above] at (3.14,2.04) {$|1-e^{iv}|$};
+    \draw[dmslate,dashed] (0,1.27324)--(6.28,1.27324);
+    \node[left] at (0,1.27324) {$4/\pi$};
+    \node[left] at (0,2) {$2$};
+    \draw[dmoxblood,line width=1.05pt] plot[domain=0:6.283185,samples=65]
+        (\x,{2*sin(deg(\x/2))});
+    \draw[dmslate,dotted] (2.0944,0)--(2.0944,1.73205);
+    \fill[dmoxblood] (2.0944,1.73205) circle (1.6pt);
+    \node[below] at (0,0) {$0$};
+    \node[below] at (2.0944,0) {$2\pi/3$};
+    \node[below] at (6.283,0) {$2\pi$};
+  \end{scope}
+  \begin{scope}[xshift=7.75cm,x=0.45cm,y=1cm]
+    \draw[dmslate,->] (1,0)--(14.3,0);
+    \draw[dmslate,->] (1,0)--(1,2.36) node[right] {$W_\delta(T)$};
+    \node[left] at (1,2) {$0.05$};
+    \node[left] at (1,1) {$0.025$};
+    \draw[dmrule] (1,1)--(13,1) (1,2)--(13,2);
+    \foreach \j in {1,6,9,13}{
+      \draw[dmslate] (\j,0)--(\j,-0.06) node[below] {$\j$};
+    }
+    \node[right] at (14.3,0) {$\log_2 T$};
+    \pgfmathsetmacro{\cutbeta}{2-4/pi}
+    \foreach \j in {6,9}{
+      \draw[dmslate,dotted] (\j,0)--(\j,{40*2^(-\j*\cutbeta)});
+      \fill[dmoxblood] (\j,{40*2^(-\j*\cutbeta)}) circle (1.55pt);
+    }
+    \draw[dmoxblood,line width=1pt] plot[domain=1:13,samples=97]
+       (\x,{40*2^(-\x*\cutbeta)*min(1,2^(\x-6))});
+    \draw[dmslate,dashed,line width=0.9pt] plot[domain=1:9,samples=65]
+       (\x,{40*2^(-\x*\cutbeta)*2^(\x-9)});
+    \node[right,dmoxblood] at (6.4,1.8) {$\delta=1/64$};
+    \node[right] at (9.15,0.65) {$\delta=1/512$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The chord at $v=2\pi/3$ has length $\sqrt3$. The dashed
+horizontal line gives the mean over one turn. At right, the two
+envelopes coincide from $T=512$ onwards. The curves give the
+integrand of the upper bound per unit of log frequency.}
+\label{fig:chord-cutoff}
+\end{figure}
+
+\paragraph{Integration over frequencies.}
+Both $D$ and $R$ are alternating subset sums of functions admitting
+compactly supported extensions with Fourier transform
+$O_g((1+|\xi|)^{-3})$. For $D$ this uses the double zero at half
+and piecewise smoothness. Inverting and changing variables separately
+for each $n=p+2$ by $\xi=t\log n/L$ bounds the absolute sum at $n$ by
+\[
+ \ll_g\int_{\mathbb R}(1+|t|)^{-3} w_t(n)\,dt,\qquad
+ w_t(q)=f(t\log q/L),\quad f(v)=|1-e^{iv}|,
+\]
+with complete multiplicativity. The change of variables has bounded
+Jacobian and $\min x_i\le\delta$ implies $\Pmin(n)\le X^{2\delta}$.
+
+Write $T=2+|t|$ and $S_t$ for the prime sum of $w_t$.
+Uniformly in $X,t$, $S_t(X^{1/10})\le(7/4)\log T+O(1)$.
+Indeed $\log q\le L/T$ costs $O(1)$ by $f(v)\le |v|$.
+Of the remaining primes those with $\log q\le T^{1/8}$ cost at most
+$(1/4)\log T+O(1)$ by Mertens' estimate. On the rest use
+$f(v)\le(3-\cos v)/2$. Their reciprocal sum is at most $\log T+O(1)$,
+and their cosine sum with weight $1/q$ is bounded. To see the latter,
+put $a=\max(L/T,T^{1/8})$. When $a<L/10$, partial summation with the
+prime number theorem in the form
+$\pi(y)=\operatorname{li}(y)+O(y/\log^{20}y)$ gives
+\[
+ \sum_{a<\log q\le L/10}\frac{\cos(t\log q/L)}q
+ =\int_a^{L/10}\cos(tv/L)\,\frac{dv}{v}
+   +O((1+|t|/L)a^{-19})=O(1),
+\]
+since $|t|a/L\ge |t|/T$ and the range requires $T>10$.
+
+Thus the integrated majorant in~\eqref{eq:small-factor-sieve} is
+dominated by a constant times $T^{-5/4}$. For fixed $t$, however,
+Mertens' estimate and $f(v)\le|v|$ at zero give
+\[
+ S_t(X^{1/10})\longrightarrow
+ \int_0^{1/10} f(tv)\,\frac{dv}{v}
+ \le (4/\pi)\log T+O(1),\qquad
+ S_t(X^{2\delta})\ll |t|\delta .
+\]
+The first inequality uses the bounded primitive of $f-4/\pi$.
+Taking the limit superior under the integrable majorant leaves
+$O_g(\int_2^\infty T^{4/\pi-3}\min(1,T\delta)\,dT)
+=O_g(\delta^{2-4/\pi})$. Since $Q_g=D-R/2$, this proves the assertion.
+
+The two powers in the integral have a simple interpretation. Put
+$\beta=2-4/\pi$ and measure frequency on the scale $d\log T$.
+The integrand then becomes $W_\delta(T)=T^{-\beta}\min(1,T\delta)$.
+It rises as $T^{1-\beta}$ up to $T=1/\delta$ and falls as $T^{-\beta}$
+thereafter. Figure~\ref{fig:chord-cutoff} shows why the maximum
+$\delta^\beta$ also gives the order of the integral. Replacing $\delta$
+by $\delta/8$ shifts the peak three octaves to the right and reduces
+its height by a factor of $8^\beta$.
+
+\subsection{An upper bound on composite factorization regions}
+\label{app:shift-two-composites}
+
+\begin{proposition}\label{prop:shift-two-composites}
+Fix $k\ge2$ and $\delta>0$. Let $F$ be bounded, nonnegative, symmetric
+and Riemann integrable on $\Delta_k$, vanishing for $\min x_i<\delta$.
+Extend it by zero to other lengths. Then
+\[
+ \limsup_{X\to\infty}L_X(F)\le 4\int_{\Delta_k} F\,d\mu .
+\]
+The same conclusion holds on the union of all composite lengths,
+without a lower cutoff, for $F=(\pm Q_g)_+$ restricted to $U$ or $V$
+of Section~\ref{subsec:shift-two-transfer}.
+\end{proposition}
+
+\begin{proof}
+We sieve the number two less than a product of primes. Write
+$L=\log X$, $\mathfrak S=H_XL^2/X$ and fix $0<\theta<1/2$.
+Partition the ordered tuples of primes $(q_1,\ldots,q_k)$ into
+product boxes using half-open intervals of ratio $1+L^{-2}$.
+Keep boxes meeting $X+2<\prod q_i\le2X+2$ and $\min x_i\ge\delta$.
+There are $O_k(L^{3k})$ such boxes, and throughout them $q_i\ge
+X^{\delta/2}$ for large $X$.
+
+In a box let $B(n)$ count tuples of product $n$ and put $W=\sum_n B(n)$.
+For odd $d$ define
+\[
+ E_d=\sum_{n\equiv2\bmod d} B(n)
+      -\frac{1}{\varphi(d)}\sum_{(n,d)=1}B(n).
+\]
+We claim $\sum_{d\le X^\theta,\ d\ {\rm odd}}|E_d|\ll_A XL^{-A}$
+for every fixed $A$, uniformly in the box. Apply Motohashi's
+generalized Bombieri--Vinogradov theorem at any exponent strictly
+between $\theta$ and $1/2$, in the formulation
+of~\cite[Claim~12 and Theorem~14]{Polymath14}.
+Indeed $B$ is the convolution of the counts
+of products of the first $k-1$ entries and the indicator of primes
+in the final interval. Both supports lie in dyadic intervals of
+scales between $X^{\delta/3}$ and $X^{1-\delta/3}$ whose product
+is comparable to $X$. The first sequence is bounded by $(k-1)!$.
+The last satisfies the required Siegel--Walfisz estimate by subtraction
+at the endpoints for moduli up to any fixed power of $L$, and by
+trivial counting above a sufficiently large such power. Excluding
+primes dividing an auxiliary integer $r$ costs at most the divisor
+count $\tau(r)$.
+
+The same estimate with weight $3^{\omega(d)}$ follows by
+Cauchy--Schwarz from the trivial bound and the Euler product estimate
+\[
+ |E_d|\ll_k X\tau(d)/d,\qquad
+ \sum_{d\le X}9^{\omega(d)}\tau(d)/d\ll L^{O(1)}.
+\]
+We may also replace the coprime sum by $W$ with the same error bound.
+Indeed, for each product $n$, summing $3^{\omega(d)}/\varphi(d)$
+over $d\le X^\theta$ sharing a prime with $n$ costs
+$\ll L^{O(1)}\sum_{q\mid n,\ q\ {\rm prime}}1/q
+\ll_k L^{O(1)}X^{-\delta/2}$.
+
+Use the Selberg square of Section~\ref{app:shift-two-tail} on $n-2$,
+with odd squarefree indices below $z=X^{\theta/2}$ and
+$\rho(q)=1/(q-1)$ at odd primes. Each prime $n-2$ contributes weight
+one. At most $3^{\omega(d)}$ pairs have least common multiple $d$,
+so the preceding estimates give
+\[
+ \sum_{n-2\ {\rm prime}}B(n)\le\frac{W}{G(z)}+O_A(XL^{-A}),
+ \qquad G(z)=\sum_{\substack{d<z\\d\ {\rm odd,\ squarefree}}}
+              \prod_{q\mid d}\frac1{q-2}
+          \sim\frac{\log z}{\mathfrak S}.
+\]
+Here products over $q$ are over primes. Dividing the Dirichlet series
+by $\zeta(1+s)$ leaves absolutely summable coefficients at zero with
+sum $\frac12\prod_{q>2}(1-1/q)(1+1/(q-2))=1/\mathfrak S$.
+Convolution with the harmonic sum gives the asymptotic.
+
+Multiply by the supremum of $F$ on each box in share coordinates,
+sum and divide by $k!$. Repeated factors in the original range cost
+$o(H_X)$ separately, since $O(\sum_{m\ge X^\delta}X/m^2)$ integers
+there are divisible by some $m^2$ with $m\ge X^\delta$. For distinct factors the
+division counts each product once. By the prime number theorem with
+remainder, $W$ is uniformly asymptotic to the box integral of
+$\prod_i dt_i/\log t_i$. With $y=\prod_i t_i$ and $x_i=\log t_i/\log y$,
+\[
+ \prod_i\frac{dt_i}{\log t_i}
+ =\frac{dy}{\log y}\frac{dx_1\cdots dx_{k-1}}{\prod_i x_i}.
+\]
+The extra length at the ends of the $y$ interval is $O_k(XL^{-2})$.
+The share diameters tend uniformly to zero and the shares stay away
+from zero, so the upper sums converge after normalization. Thus the
+limiting multiplier is at most $2/\theta$. Let $\theta\uparrow1/2$.
+For the last assertion first impose $\min x_i>\delta$. Only finitely
+many lengths occur, and the band boundaries lie in finitely many
+hyperplanes at each length. Section~\ref{app:shift-two-tail} permits
+$\delta\downarrow0$ after the limit superior in $X$.
+\end{proof}
+
+\paragraph{A test without Type~II.}
+Take the profiles of Theorem~\ref{thm:full-width} at $b=1$ and normalize
+each by its value at zero. Write $g_N$ for the result and $R_N^*$ for
+the corresponding linear combination of even-sector modes.
+The dilation estimate in the proof gives, for $\alpha=3/2-\sqrt2$,
+$\int |Q_{g_N}-\ind_{\Delta_1}|\,d\mu\ll N^{-\alpha}$,
+since the unnormalized value at zero is $1+O(N^{-\alpha})$.
+Hence~\eqref{eq:prime-budget} gives $-g_N'(0)=2+O(N^{-\alpha})$.
+Applying the proposition to both signs on all odd composites and using
+the ordinary divisor estimate gives
+\[
+ \limsup_{X\to\infty}
+ \left|L_X(\ind_{\Delta_1})-2+\tfrac12 L_X(R_N^*)\right|
+ \ll N^{-\alpha}.
+\]
+In particular the outer limit exists and
+\[
+ \lim_{N\to\infty}\limsup_{X\to\infty} L_X(R_N^*)
+ =4-2\liminf_{X\to\infty} L_X(\ind_{\Delta_1}).
+\]
+Thus a fixed saving below four for arbitrarily large fixed widths
+is equivalent to a positive lower limit for the normalized count of
+twin pairs in dyadic intervals. The argument supplies no such saving
+and makes no assertion uniform in $N$ at finite $X$.
+
+\subsection{A single arithmetic estimate on seven lengths}
+\label{app:seven-lengths}
+
+The two-mode test admits a version in which the open estimate concerns
+only products of two through nine primes, with length eight omitted.
+In this subsection take $g=g_2$, $I=[1/4,7/20]$ and $U,V,D$ as in
+Section~\ref{subsec:shift-two-transfer}. Define
+\[
+ W(x)=D(x)\left(\ind_{\{k=2,4,6\}}+
+                 \ind_V(x)\ind_{\{k=3,5,7,9\}}\right),
+ \qquad x\in\Delta_k .
+\]
+
+\begin{proposition}\label{prop:seven-lengths}
+If $\limsup_{X\to\infty}L_X(W)\le0.91$, then
+$\sqrt2\liminf_{X\to\infty}L_X(\ind_{\Delta_1})>1/200$.
+\end{proposition}
+
+The hypothesis is open. It requires only a weighted sum, with its
+signs retained. No pointwise pinning assumption is made.
+
+\begin{proof}
+On even lengths $D=(R_1-R_3)/2$. Since
+$0\le\sin y\le\sin(3y)$ for $0\le y\le\pi/4$,
+length eight contributes nonpositively by~\eqref{eq:Rf-def}.
+On the remaining even lengths use $\sin y\le y$ and cancel the shares
+against the density. Proposition~\ref{prop:shift-two-composites},
+first on fixed rough sectors and then by Section~\ref{app:shift-two-tail},
+bounds their contribution to the limit superior by
+\[
+ 2\sum_{k\ge10}\frac{(3\pi/2)^k}{k!(k-1)!}<10^{-5}.
+\]
+On odd lengths $D=Q_g$. Put $J=\bigcup_{k\ge11,\ k\ {\rm odd}}\Delta_k$.
+We shall show
+\begin{equation}\label{eq:seven-tail}
+ \int_J |Q_g|\,d\mu\le0.11905,\qquad
+ \left|\int_J Q_g\,d\mu\right|\le0.01745 .
+\end{equation}
+Indeed the omitted odd terms are bounded above by the positive part on
+$U$ and the positive part on $J$, allowing overlap. Apply
+Proposition~\ref{prop:shift-two-composites} and use
+$2(Q_g)_+=|Q_g|+Q_g$. Since $L_X(D)=\pi/\sqrt2+o(1)$, the free
+integral of Theorem~\ref{thm:type2-fusion} then gives
+\[
+ \sqrt2\liminf_X L_X(\ind_{\Delta_1})
+ \ge 2.221-0.91-4(0.258143)-2(0.11905+0.01745)-10^{-5}
+ =\frac{2709}{500000}.
+\]
+
+\paragraph{The length tail.}
+Use~\eqref{eq:cont-kernel} with coefficients $(1,-1)$ at $(1,3)$.
+Its kernel and the approximation used here are
+\[
+ K(u)=\frac{-256u\cos^2(2\pi u)}{\pi(16u^2-1)(16u^2-9)},\qquad
+ K_0(u)=-\frac{\cos^2(2\pi u)}{\pi u^3}.
+\]
+For the absolute estimate put $A(x)=2|\sin(\pi x)|/x$ on $x>0$.
+For the signed one take $A(x)=2\sin(\pi x)/x$ instead. In each case
+write $a(z)=\int_0^\infty e^{-zx}A(x)\,dx$ for $\Re z>0$.
+With the kernel $K_0$, the bound in either case is
+\[
+ \frac1{2\pi}\int_0^\infty t\left(T(|a(t)|)+T(|a(t-4\pi i)|)\right)dt,
+ \qquad T(v)=\sum_{k\ge11,\ k\ {\rm odd}}\frac{v^k}{k!}.
+\]
+Indeed the integrated product at length $k$ is $u A^{*k}(u)/k!$.
+Insert $u^{-2}=\int_0^\infty t e^{-tu}\,dt$ and expand the cosine
+square. For the signed estimate take absolute values only after
+transforming each convolution. The absolute calculation below
+justifies the interchanges.
+
+For $0<t\le1$ the unmodulated absolute transform satisfies
+\[
+ a(t)\le\frac4\pi\left(\log(1/t)+2.34\right).
+\]
+In fact the cosine series of $2|\sin(\pi x)|$ has terms
+$(4/\pi)\,2(1-\cos(2\pi jx))/(4j^2-1)$ for $j\ge1$.
+Integration against $e^{-tx}/x$ replaces the parenthesis by
+$\tfrac12\log(1+(2\pi j/t)^2)$. Summation by parts bounds the
+constant inside the parentheses by
+\[
+ \log(2\pi)+\sum_{j=1}^{64}\frac{\log(1+1/j)}{2j+1}
+ +\frac1{128}+\frac1{8\pi^2}<2.34.
+\]
+Extending the integral after $v=\log(1/t)+2.34$ down to $v=0$
+therefore bounds $\int_0^1 tT(a(t))\,dt$ by
+$M_0=54(2/\pi)^{11}/(1-(2/\pi)^2)$, since $e^{4.68}<108$.
+
+The other three transforms on $0<t\le1$ are bounded in modulus by
+$\pi+0.1\log(1/t)$. For the signed kernel use
+$a(z)=2\arctan(\pi/z)$, with the power series when $z=t-4\pi i$.
+For the modulated absolute kernel the interval $[0,1]$ costs at most
+one by integration by parts against the decreasing $e^{-tx}A(x)$.
+On $[1,\infty)$ the periodic numerator $2|\sin(\pi x)|e^{4\pi i x}$
+has mean $-4/(15\pi)$. Its centered primitive starting at one is
+bounded by $4/\pi+4/(15\pi)$ by periodicity. Integrate by parts
+against $e^{-tx}/x$ and charge the mean at most $0.1(1+\log(1/t))$.
+
+For all four transforms use the bound $\pi$ on $1\le t\le2$
+by the absolute estimate at one, and $2\pi/t$ thereafter.
+Put $B(v)=\sum_{k\ge11}v^k/k!$. Since $B'/B\le1+11/v$ for $v>0$,
+$B(\pi+0.1\log(1/t))\le t^{-1/2}B(\pi)$ for $0<t\le1$.
+Thus each of the other three integrals, and also the first integral
+over $t\ge1$, costs at most
+\[
+ W_0=\left(\frac23+\frac32+\frac49\right)
+      \frac{\pi^{11}}{11!(1-\pi/12)} .
+\]
+Here the last term integrates $t(2/t)^{11}$ from two onwards.
+Consequently the two bounds for $K_0$ are
+$(M_0+2W_0)/(2\pi)<0.110$ and $W_0/\pi<0.0084$.
+
+\paragraph{Restoring the kernel.}
+For $u\ge3$, $|K-K_0|\le(3/40)|K_0|$. For $1\le u\le3$ the
+bound is $3/(2\pi u^5)$ by the same rational formula. Below one use
+$|K|\le8$ by the defining sine integral
+$2\int_0^2 g(1/2-y)\sin(2\pi uy)\,dy$.
+For $0<u\le3$ the sum of integrated absolute products is at most
+\[
+ P(u)=\frac{(2\pi u)^{11}}{11!\,10!}\frac1{1-2\pi u/132}
+\]
+by the simplex volume. Using $P(u)\le(u/v)^{11}P(v)$ for $u\le v$,
+the error below three is at most
+$(8/12+1/(9\pi))P(1)+3P(3)/(14\pi\,3^4)<0.0008$.
+Adding $0.0008+(3/40)0.110$ to both bounds proves~\eqref{eq:seven-tail}.
+Appendix~E records the rational verification of these inequalities.
+\end{proof}
+
+\subsection{Four lengths without a band restriction}
+\label{app:four-lengths}
+
+The preceding test uses a selected set of odd composites. By using
+all triples and all five-factor products we can remove every length
+above five from the open estimate. Retain $g=g_2$ and write
+$Y=D\,\ind_{\{2\le k\le5\}}$. The signs of $D$ matter here.
+For example, the reference integral at length four is less than $-1$.
+
+\begin{proposition}\label{prop:four-lengths}
+We have $0.70603<\int Y\,d\mu<0.70604$. The open estimate
+$\limsup_{X\to\infty}L_X(Y)\le1.18$ would imply
+$\sqrt2\liminf_{X\to\infty}L_X(\ind_{\Delta_1})\ge699/100000$.
+\end{proposition}
+
+\begin{proof}
+Write $d_k=\int_{\Delta_k}D\,d\mu$. The enclosures used below are
+\[
+\begin{array}{c|rrrrr}
+k&2&3&4&5&6\\ \hline
+\lfloor 10^8 d_k\rfloor&220633333&14832305&-114340264&-50522104&4827393 .
+\end{array}
+\]
+For $k=3,5$ use the signed integrals of Section~\ref{app:b-disc}
+with coefficients $(1,-1)$ at frequencies $(1,3)$.
+For even $k$, put $a_f=f\pi/4$ and
+\[
+ I_k(a)=\frac{(2a)^k}{k!}\sum_{j\ge0}
+ \frac{(-a^2)^j}{(k+2j-1)!}
+ \sum_{\substack{m_1+\cdots+m_k=j\\m_i\ge0}}
+ \prod_{i=1}^k\frac{1}{2m_i+1}.
+\]
+Expanding the sine products in~\eqref{eq:Rf-def} and integrating
+monomials gives $2d_k=(-1)^{k/2}(I_k(a_1)-I_k(a_3))$.
+The inner sum grows by at most a factor $k$ per step, by incrementing
+one index. Thus the magnitudes decrease from $j=1$ onwards, and
+truncations through $12$ and $13$ enclose the series. This gives the
+reference interval and, by nonnegativity at length six, an upper
+bound $4d_6<0.194$ on its arithmetic contribution as in
+Proposition~\ref{prop:seven-lengths}.
+
+For odd $k\ge7$ the sum of the $d_k$ is
+$\pi/(2\sqrt2)-\sqrt2-d_3-d_5<0.054$ by~\eqref{eq:prime-budget}.
+To bound the absolute integral, repeat the finite harmonic estimate
+of Section~\ref{app:b-disc} with $N=180$ and the two-mode coefficients.
+The upper bounds at $k=7,9,11,13$, respectively, are
+\[
+ 0.16043964,\quad 0.06609726,\quad 0.02095381,\quad 0.00739670 .
+\]
+The remaining absolute estimates transfer directly. Indeed for
+$y=4i^2$ the ratio of the four-mode coefficient in
+\eqref{eq:disc-harmonics} to its two-mode counterpart is
+\[
+ 21+\frac{288(y-9)}{(y-49)(y-25)} .
+\]
+Its modulus exceeds $19$ for $i=1,2,3$, and it exceeds $21$ for
+$i\ge4$. Thus the omitted samples, including the higher lengths,
+cost at most $(1.75450632+0.35389779)/19$ by the first column of
+the discrete calculation. The entire absolute integral at odd
+lengths from seven on is therefore less than $0.366$.
+
+Applying Proposition~\ref{prop:shift-two-composites} to the positive
+part on these lengths, with the cutoff removed as above, costs at most
+$2(0.366+0.054)$. Retaining the even tail estimate from
+Proposition~\ref{prop:seven-lengths} now gives
+\[
+ \sqrt2\liminf_X L_X(\ind_{\Delta_1})
+ \ge 2.221-1.18-0.194-2(0.366+0.054)-10^{-5}
+ =\frac{699}{100000}.
+\]
+Appendix~E identifies the computation of these enclosures.
+\end{proof}
+
+\begin{corollary}[A fixed lower cutoff]\label{cor:four-rough}
+Set $\delta=1/180$ and $Y_\delta=Y\ind_{\{\min_i x_i>\delta\}}$.
+Then $\int Y_\delta\,d\mu<1.06$. The open estimate
+$\limsup_{X\to\infty}L_X(Y_\delta)\le1.08$ suffices for the conclusion
+of Proposition~\ref{prop:four-lengths}.
+\end{corollary}
+
+\begin{proof}
+On the strip $\min x_i\le\delta$ we bound the integrals of $Y_+$
+and $(-Y)_+$ by $4.5\delta$ and $63\delta$, respectively.
+Only the first incurs the factor four in
+Proposition~\ref{prop:shift-two-composites}, applied first away from zero
+and then using Section~\ref{app:shift-two-tail}. Indeed
+\[
+ 1.08+4(4.5)\delta=1.18,\qquad 0.70604+63\delta<1.06 .
+\]
+Work in an ordered simplex, cancelling the factorial, and fix the
+least share $a\le\delta$. We give bounds per unit $da$.
+
+Write $h=h_{g_2}$. On $[0,1/2]$, $h'=g_2'$ first decreases then
+increases to zero, since $4g_2''/\pi^2=36z^3-28z$ with
+$z=\cos(\pi(1-2s)/4)$. Thus $h'\le0$, $|h''|\le2\pi^2$ almost
+everywhere by reflection, and $-h'(s)\le\pi/\sqrt2+2\pi^2\delta<2.34$
+on $[0,\delta]$. At length two the nonnegative contribution is at most
+$2.34/(1-a)<2.4$. At length three write $a\le b\le c$ and use
+\[
+ D=\int_0^a(h'(b+t)-h'(t))\,dt .
+\]
+Since $h'(1/3)<-2.34$, positivity requires $b>1/3-a$.
+Integrating $2.34/(bc)$ from there to $(1-a)/2$ costs at most
+$2.34\log(2/(1-3a))/(1-a)<1.7$. The negative part costs at most
+$2\pi^2\log2<14$ by $|D|\le2\pi^2 ab$. At length four $D\le0$,
+and the sine product gives a cost at most $(3\pi/2)^4/24<21$
+using the ordered area $(1-a)^2/12$.
+
+At length five order the other shares $b\ge c\ge d\ge e$.
+The balanced sign and unbalanced formula in the proof of
+Proposition~\ref{prop:app-c5b2} use only the largest share for
+this split. For $b\le1/2$ the positive part vanishes. For $b>1/2$,
+bounding the sines by their arguments gives
+\[
+ \frac{D_+}{abcde}\le
+ \frac{(\pi/2)^4+(3\pi/2)^4(3\pi/4)(b-2/3)_+}{b}.
+\]
+The ordered area at fixed $b$ is at most $(1-b)^2/12$.
+Using $1/b\le2$ in the first term and $1/b\le3/2$ in the second
+gives an integral less than $0.2$.
+
+For the negative part use the same five-step projection formula,
+valid for every choice of lengths. The term involving $\phi^{(4)}$
+costs at most $16\cdot82(\pi/4)^4/36<14$, since
+$\EE[1/R]\le1/b\le4/(1-a)$ by averaging over the longest step and
+the ordered volume is $(1-a)^3/144$.
+For the other term, if $p$ is the density of the sum of the three
+uniform projections with lengths $d,e,a$, differentiation gives
+\[
+ -p_Z''(0)=\frac{p(b-c)-p(b+c)}{2bc}\le\frac{1}{4bcd}.
+\]
+This vanishes for $b>1/2$. Put $(u,v,w)=(c,d,e)/b$.
+The volume element divided by $bcd$ becomes
+$du\,dv\,dw/((1+u+v+w)uv)$. On $b\le1/2$ the first denominator
+factor is at least $2(1-a)$ and $u\ge(1-2a)/3$.
+Integrating over $0<w<v<u<1$ with this lower bound on $u$ costs
+at most $4\pi^2(1-(1-2a)/3)/(2(1-a))<14$ after multiplication
+by $8\phi''(0)$. Summing proves both bounds. The scalar estimates
+are verified in exact arithmetic (Appendix~E).
+\end{proof}

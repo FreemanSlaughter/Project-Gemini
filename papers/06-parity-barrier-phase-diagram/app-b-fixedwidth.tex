@@ -1,0 +1,205 @@
+\subsection{The reference integral and approximation at a prescribed width}
+\label{app:fixedwidth}
+
+Put $z_S=1-2x_S$ and $H(z)=h_g((1-z)/2)$ for $|z|\le1$.
+Then $Q_g=\tfrac12\sum_S(-1)^{|S|}H(z_S)$. We first prove
+\eqref{eq:tent-slope}, then give the construction for
+Theorem~\ref{thm:full-width}.
+
+\paragraph{Sine harmonics.}
+For $H(z)=\sin(wz)$ and odd $k$ the sum before division by two
+is $(-1)^{(k-1)/2}\prod_i 2\sin(wx_i)$, by expanding the product
+of complex exponentials. On replacing the total one by $y>0$,
+use $z_S=y-2x_S$ and the same reciprocal density on $\sum x_i=y$,
+with mass $1/y$ for $k=1$. The Laplace transform in $y$ of the
+integral of the half sum, for $p>0$, equals
+\[
+ \frac12\sin\left(\int_0^\infty 2e^{-px}\sin(wx)\,\frac{dx}{x}\right)
+ =\frac12\sin(2\arctan(w/p))=\frac{wp}{p^2+w^2}.
+\]
+Indeed the exponential series with absolute values converges by
+$|\sin(wx)|\le\min(1,|w|x)$. This bound also gives uniform
+convergence on compact $y$ intervals by the simplex volume
+$y^{k-1}/(k-1)!$. Uniqueness of the Laplace transform gives
+$w\cos(wy)$, hence $H'(1)$ at $y=1$.
+
+For the stated regularity extend $H$ oddly to a period-four
+$C^1$ function, piecewise $C^3$, by polynomial continuation
+and a smooth cutoff near $\pm2$. Three integrations by parts,
+including the jumps in the second derivative, give sine coefficients
+$O(j^{-3})$ at $w=\pi j/2$. To justify summation, insert
+$1=\sum_i x_i$ in the absolute integral, eliminate the chosen part
+at cost at most $2b$, and enlarge the remaining region to a cube.
+The sum over lengths, weighted by $b^k$, is bounded by
+\[
+ 2b\exp\left(b\int_0^1 2|\sin(wx)|\,\frac{dx}{x}\right)
+ \ll_b (1+|w|)^{4b/\pi}.
+\]
+Subtracting the period mean $4/\pi$ from $2|\sin v|$ leaves a
+function with bounded primitive on $v\ge1$. The bound is summable
+against $j^{-3}$ for $1\le b\le3/(2\sqrt2)$. Thus at $b=1$ we get
+$H'(1)=-g'(0)/2$. The product estimate applies also to $R_f$,
+so the finite projected tests in~\eqref{eq:Qg-def} are integrable
+under the same envelopes.
+
+\paragraph{An estimate for dilations.}
+Let $\|V\|_b=\sum_{k\ {\rm odd}} b^k\int_{\Delta_k}|V|\,d\mu$
+and $\alpha=3/2-\sqrt2 b$, allowing $\alpha=0$.
+Suppose $r$ is odd and continuously differentiable, and both $r(u)$
+and $ur'(u)$ have sine representations with densities bounded by
+$C(1+\xi)^{-3}$ on $\xi\ge0$. For $0<\delta<1$ set
+\[
+ D_y(r)=\sum_S(-1)^{|S|}r(yz_S/\delta).
+ \qquad\text{We claim}\qquad
+ \delta\|D_1(r)\|_b\ll_b C\delta^\alpha .
+\]
+By homogeneity take $C=1$. First integrate the norm over
+$1\le y\le2$ against $dy/y$. Split the frequency integral into
+$[0,1]$ and dyadic intervals $[L,2L]$, $L\ge1$. On scaling by
+$L$ the density is $O(L^{-2})$ on $[1,2]$ and the new width
+is $h=\delta/L$. The first interval uses $L=1$ without scaling.
+
+For one interval change variables to $X_i=yx_i$. The joint measure
+becomes $\prod_i(dX_i/X_i)/k!$. Enlarge to the box $0<X_i<2$
+after taking absolute values of the frequency integral. Apply
+Cauchy--Schwarz across all odd lengths with
+$w(X)=c\min(1,X/h)$, $c=\sqrt2/b$. The integral of the square
+of the first factor $\prod_i b\sqrt{w(X_i)}$ is bounded by
+$\exp(b^2\int_0^2 w(X)\,dX/X)\ll_b h^{-b^2c}$.
+For the other factor expand the square of the frequency integral,
+divided by $\prod_i w(X_i)$. The sum over odd lengths gives the
+hyperbolic sine of
+\[
+ I(\xi,\eta)=\int_0^2
+ \frac{4\sin(\xi X/h)\sin(\eta X/h)}{w(X)}\,\frac{dX}{X}.
+\]
+Absolute interchanges at fixed $h$ follow by bounding the integrand
+before $dX/X$ by $O_b(\min(1,X/h))$. The part below $h$ costs
+$O_b(1)$. Above $h$ use the difference of cosines and
+\[
+ \int_1^{2/h}\cos(au)\,\frac{du}{u}
+ =\log^+\frac{1}{h+|a|}+O(1),
+\]
+by splitting at $1/|a|$ and integrating by parts on the tail.
+Since $|\xi-\eta|\le\xi+\eta$, it follows that
+$|I|\le O_b(1)+(2/c)\log^+(1/(h+|\xi-\eta|))$.
+Thus the second squared norm is at most a constant times
+\[
+ L^{-4}\int_0^2\int_0^2
+ \big(1+(h+|\xi-\eta|)^{-2/c}\big)\,d\xi\,d\eta
+ \ll_b L^{-4}h^{1-2/c}.
+\]
+Taking roots and restoring $\delta$ gives
+$O_b(\delta L^{-2} h^{\alpha-1})=O_b(\delta^\alpha L^{-1-\alpha})$,
+summable over the intervals. Finally, for each list the value at
+$y=1$ is bounded in absolute value by the normalized logarithmic
+average of $|D_y(r)|$ plus the integral of $|D_y(ur')|$ against
+$dy/y$, by the fundamental theorem of calculus. The two average
+estimates give the claim.
+
+\paragraph{Explicit coefficients.}
+Let $e=N^{-1/2}$, $\delta=N^{-1}$, $\chi(v)=(1-v^2)_+^{16}$
+and $w_f=\chi(f/N)$. On $0\le z\le2$ use
+\[
+ F(z)=z-4(z-1-e)_++2(z-1-2e)_+.
+\]
+Extend evenly and reverse sign under translation by four. The two
+displaced corners preserve $F(z)=|z|$ up to $|z|=1+e$ and recover
+the original extended tent for $1+2e\le z\le2$. Integrating the
+slopes gives the odd cosine coefficients $p_f$. Define $c_f$ by
+\[
+ p_f=\frac{16}{\pi^2 f^2}
+ \big(4\cos(f\beta(1+e))-2\cos(f\beta(1+2e))-1\big),
+ \qquad
+ c_f=w_f\left(p_f-\frac{\sum_j w_jp_j}{\sum_j w_j}\right),
+\]
+where $\beta=\pi/4$ and indices are positive and odd.
+The change in the extended tent has integral in absolute value
+$O(e^2)$ per period. Hence $|p_f-c_f^0|\ll\min(e^2,f^{-2})$,
+with sum $O(e)$. Smoothing costs $O(N^{-1})$ in coefficient norm
+by $1-w_f\ll(f/N)^2$ below $N$. Centering costs at most as much
+since $F(0)=0$. This proves the norm assertion and $\sum c_f=0$.
+
+\paragraph{The rescaled error.}
+Write $G(z)=\sum_f c_f\cos(f\beta z)$ and define
+\[
+ r_N(u)=\operatorname{sgn}(u)NG(u/N)-u\qquad (|u|\le N).
+\]
+We verify the hypotheses
+of the dilation estimate with an absolute constant.
+Let $K$ have Fourier transform
+$\int K(u)e^{-i\xi u}\,du=\chi(\xi/\beta)$. It is even with
+$\int K=1$, $K(0)>0$ and $K^{(j)}(u)\ll_j(1+|u|)^{-16}$
+by integration by parts. Before centering, the rescaled series
+is $K*(NF(\cdot/N))$. On $|u|\le N+\sqrt N/2$ this equals
+$K*|\cdot|(u)+O(N^{-7})$ through four derivatives. Indeed the
+inputs agree through $N+\sqrt N$ in absolute argument and have
+bounded slopes, so the error is bounded by a constant times
+$\int_{\sqrt N/2}^\infty v(1+v)^{-16}\,dv$.
+
+By Fourier expansion of the periodization, the normalized centering
+function is
+\[
+ \frac{\sum_f w_f\cos(f\beta u/N)}{\sum_f w_f}
+ =\frac{\sum_{m\in\mathbb Z}(-1)^mK(u-4Nm)}
+        {\sum_{m\in\mathbb Z}(-1)^mK(-4Nm)}
+ =\frac{K(u)}{K(0)}+O(N^{-16})
+\]
+on the same interval through four derivatives. Its multiplier is
+the value of the rescaled convolution at zero, which is bounded.
+Subtracting the affine continuation of the appropriate branch of
+$|u|$ in the convolution gives
+$NG(u/N)-|u|=O((1+|u|)^{-14}+N^{-7})$ through four one-sided
+derivatives, by the same tail estimate starting at $|u|$.
+
+Extend the defining formula for $r_N$ to this larger interval and
+multiply by a smooth even cutoff decreasing from one to zero on
+$[N,N+\sqrt N/2]$ by rescaling a fixed smooth step.
+At zero, $r_N(u)=-u+O(u|u|)$ by centering and evenness.
+Both $r_N$ and $ur_N'$ are continuously differentiable with
+uniformly bounded $L^1$ norms and uniformly bounded variation of
+their second derivatives, including the jump at zero. Indeed the
+preceding derivative bounds are integrable even after multiplication
+by $1+|u|$ on this interval. Three integrations by parts now give
+the required sine bounds.
+
+Affine cancellation gives
+$Q_g-\ind_{\{k=1\}}=\delta D_1(r_N)/2$ for $g(s)=G(1-2s)$.
+Both sides vanish at even lengths. Apply the dilation estimate and
+$|a-1|\le Mb^k$, then use~\eqref{eq:type1}. This proves the error
+estimate of Theorem~\ref{thm:full-width}. Taking $C_b$ large enough
+makes the error at most $1/8$ and $L\le3/2$, which gives the
+asserted prime weight.
+
+\paragraph{A weighted second moment on odd composites.}
+The same construction allows a density unbounded near small parts.
+For $1\le c<2$, put $w_h(x)=c\min(1,x/h)$ and assume
+\[
+ E(h)=\sum_{\substack{k\ge3\\k\ {\rm odd}}}
+ \int_{\Delta_k}|a-1|^2\prod_i w_h(x_i)\,d\mu_k
+ =o\big(h^{-(3-2/c)}\big)\qquad(h\downarrow0).
+\]
+Then $\int(a-1)Q_g\,d\mu=P(\nu)-1+o(1)$ for the preceding filters
+and each fixed finite prime weight. Only this projected integral
+is needed. Separate assertions about the even sector require
+their own integrability hypotheses.
+
+Indeed, in the dilation argument keep the first squared factor on
+$1\le y\le2$ and use $w_{2h}(X_i)\le w_h(x_i)$. Its integral is
+at most $(\log 2)E(h)$. For the second factor enlarge to the box as
+before. Replacing $h$ by $2h$ in the weight changes the logarithmic
+bound by $O_c(1)$. The interval at scale $L$ therefore costs
+\[
+ \ll_c \delta L^{-2} h^{1/2-1/c}\sqrt{E(h)}
+ =L^{-1}\sqrt{h^{3-2/c}E(h)},\qquad h=\delta/L.
+\]
+The same bound applies to the logarithmic derivative. Summing over
+dyadic $L$ gives $o(1)$ because $h\le\delta$ throughout.
+
+For example, if $|a-1|\le K(\min_i x_i)^{-q}$ with $0<q<1/2$,
+bound the square by $K^2\sum_i x_i^{-2q}$ and insert
+$1=\sum_j x_j$. The exceptional factor costs $O_{c,q}(h^{-2q})$
+by taking a supremum of $x^{-2q}w_h(x)$ when $i=j$, or integrating
+it against $dx/x$ otherwise. The remaining factors cost at most
+$\exp(\int_0^1w_h(x)\,dx/x)=e^c h^{-c}$. Taking $c=\sqrt2$
+gives the stated decay condition for $q<3/2-\sqrt2$.

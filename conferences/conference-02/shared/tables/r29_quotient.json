@@ -1,0 +1,44 @@
+{
+  "4": {
+    "mean": {
+      "num": 6,
+      "den": 1
+    },
+    "strict_threshold": {
+      "num": 4,
+      "den": 1
+    },
+    "least_integer": {
+      "num": 5,
+      "den": 1
+    }
+  },
+  "6": {
+    "mean": {
+      "num": 20,
+      "den": 1
+    },
+    "strict_threshold": {
+      "num": 6,
+      "den": 1
+    },
+    "least_integer": {
+      "num": 7,
+      "den": 1
+    }
+  },
+  "96": {
+    "mean": {
+      "num": 6435067013866298908421603100,
+      "den": 1
+    },
+    "strict_threshold": {
+      "num": 3217533506933149454210801693,
+      "den": 48
+    },
+    "least_integer": {
+      "num": 67031948061107280296058369,
+      "den": 1
+    }
+  }
+}

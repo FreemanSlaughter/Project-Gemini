@@ -1,0 +1,879 @@
+{
+  "small_grids": [
+    {
+      "n": 3,
+      "partitions": 3,
+      "gram_entries": 3,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 1,
+            "den": 1
+          },
+          "square": {
+            "num": 1,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "partitions": 5,
+      "gram_entries": 3,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 2,
+            "den": 1
+          },
+          "square": {
+            "num": 4,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "partitions": 7,
+      "gram_entries": 10,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 4,
+            "den": 1
+          },
+          "square": {
+            "num": 5,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 1,
+            "den": 2
+          },
+          "square": {
+            "num": 1,
+            "den": 2
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "partitions": 11,
+      "gram_entries": 10,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 6,
+            "den": 1
+          },
+          "square": {
+            "num": 8,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 1,
+            "den": 1
+          },
+          "square": {
+            "num": 2,
+            "den": 1
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "partitions": 15,
+      "gram_entries": 28,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 9,
+            "den": 1
+          },
+          "square": {
+            "num": 9,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 13,
+            "den": 6
+          },
+          "square": {
+            "num": 8,
+            "den": 3
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 1,
+            "den": 6
+          },
+          "square": {
+            "num": 1,
+            "den": 6
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "partitions": 22,
+      "gram_entries": 28,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 12,
+            "den": 1
+          },
+          "square": {
+            "num": 12,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 10,
+            "den": 3
+          },
+          "square": {
+            "num": 14,
+            "den": 3
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 1,
+            "den": 3
+          },
+          "square": {
+            "num": 2,
+            "den": 3
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "partitions": 30,
+      "gram_entries": 66,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 16,
+            "den": 1
+          },
+          "square": {
+            "num": 13,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 21,
+            "den": 4
+          },
+          "square": {
+            "num": 65,
+            "den": 12
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 19,
+            "den": 24
+          },
+          "square": {
+            "num": 23,
+            "den": 24
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 1,
+            "den": 24
+          },
+          "square": {
+            "num": 1,
+            "den": 24
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "partitions": 42,
+      "gram_entries": 66,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 20,
+            "den": 1
+          },
+          "square": {
+            "num": 16,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 43,
+            "den": 6
+          },
+          "square": {
+            "num": 23,
+            "den": 3
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 5,
+            "den": 4
+          },
+          "square": {
+            "num": 11,
+            "den": 6
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 1,
+            "den": 12
+          },
+          "square": {
+            "num": 1,
+            "den": 6
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "partitions": 56,
+      "gram_entries": 136,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 25,
+            "den": 1
+          },
+          "square": {
+            "num": 17,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 593,
+            "den": 60
+          },
+          "square": {
+            "num": 127,
+            "den": 15
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 251,
+            "den": 120
+          },
+          "square": {
+            "num": 133,
+            "den": 60
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 13,
+            "den": 60
+          },
+          "square": {
+            "num": 31,
+            "den": 120
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 1,
+            "den": 120
+          },
+          "square": {
+            "num": 1,
+            "den": 120
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "partitions": 77,
+      "gram_entries": 136,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 30,
+            "den": 1
+          },
+          "square": {
+            "num": 20,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 63,
+            "den": 5
+          },
+          "square": {
+            "num": 163,
+            "den": 15
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 44,
+            "den": 15
+          },
+          "square": {
+            "num": 101,
+            "den": 30
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 7,
+            "den": 20
+          },
+          "square": {
+            "num": 8,
+            "den": 15
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 1,
+            "den": 60
+          },
+          "square": {
+            "num": 1,
+            "den": 30
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "partitions": 101,
+      "gram_entries": 253,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 36,
+            "den": 1
+          },
+          "square": {
+            "num": 21,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 323,
+            "den": 20
+          },
+          "square": {
+            "num": 117,
+            "den": 10
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 761,
+            "den": 180
+          },
+          "square": {
+            "num": 275,
+            "den": 72
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 449,
+            "den": 720
+          },
+          "square": {
+            "num": 97,
+            "den": 144
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 17,
+            "den": 360
+          },
+          "square": {
+            "num": 1,
+            "den": 18
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 1,
+            "den": 720
+          },
+          "square": {
+            "num": 1,
+            "den": 720
+          }
+        },
+        {
+          "q": 7,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "partitions": 135,
+      "gram_entries": 253,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 42,
+            "den": 1
+          },
+          "square": {
+            "num": 24,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 197,
+            "den": 10
+          },
+          "square": {
+            "num": 71,
+            "den": 5
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 497,
+            "den": 90
+          },
+          "square": {
+            "num": 233,
+            "den": 45
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 323,
+            "den": 360
+          },
+          "square": {
+            "num": 197,
+            "den": 180
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 7,
+            "den": 90
+          },
+          "square": {
+            "num": 11,
+            "den": 90
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 1,
+            "den": 360
+          },
+          "square": {
+            "num": 1,
+            "den": 180
+          }
+        },
+        {
+          "q": 7,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "partitions": 176,
+      "gram_entries": 435,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 49,
+            "den": 1
+          },
+          "square": {
+            "num": 25,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 675,
+            "den": 28
+          },
+          "square": {
+            "num": 527,
+            "den": 35
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 769,
+            "den": 105
+          },
+          "square": {
+            "num": 7163,
+            "den": 1260
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 6833,
+            "den": 5040
+          },
+          "square": {
+            "num": 403,
+            "den": 315
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 743,
+            "den": 5040
+          },
+          "square": {
+            "num": 271,
+            "den": 1680
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 43,
+            "den": 5040
+          },
+          "square": {
+            "num": 5,
+            "den": 504
+          }
+        },
+        {
+          "q": 7,
+          "raw": {
+            "num": 1,
+            "den": 5040
+          },
+          "square": {
+            "num": 1,
+            "den": 5040
+          }
+        },
+        {
+          "q": 8,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "partitions": 231,
+      "gram_entries": 435,
+      "bounds": [
+        {
+          "q": 1,
+          "raw": {
+            "num": 56,
+            "den": 1
+          },
+          "square": {
+            "num": 28,
+            "den": 1
+          }
+        },
+        {
+          "q": 2,
+          "raw": {
+            "num": 998,
+            "den": 35
+          },
+          "square": {
+            "num": 617,
+            "den": 35
+          }
+        },
+        {
+          "q": 3,
+          "raw": {
+            "num": 5749,
+            "den": 630
+          },
+          "square": {
+            "num": 454,
+            "den": 63
+          }
+        },
+        {
+          "q": 4,
+          "raw": {
+            "num": 127,
+            "den": 70
+          },
+          "square": {
+            "num": 2311,
+            "den": 1260
+          }
+        },
+        {
+          "q": 5,
+          "raw": {
+            "num": 547,
+            "den": 2520
+          },
+          "square": {
+            "num": 39,
+            "den": 140
+          }
+        },
+        {
+          "q": 6,
+          "raw": {
+            "num": 1,
+            "den": 70
+          },
+          "square": {
+            "num": 29,
+            "den": 1260
+          }
+        },
+        {
+          "q": 7,
+          "raw": {
+            "num": 1,
+            "den": 2520
+          },
+          "square": {
+            "num": 1,
+            "den": 1260
+          }
+        },
+        {
+          "q": 8,
+          "raw": {
+            "num": 0,
+            "den": 1
+          },
+          "square": {
+            "num": 0,
+            "den": 1
+          }
+        }
+      ]
+    }
+  ],
+  "example": {
+    "n": 8192,
+    "h": 4095,
+    "mass": 11461636096,
+    "uncapped_q_max_bound": 28,
+    "cap_two_q_max_bound": 21
+  }
+}

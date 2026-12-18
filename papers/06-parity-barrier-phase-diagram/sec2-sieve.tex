@@ -1,0 +1,64 @@
+A large expected prime count need not determine a gap.  Even at a
+fixed gap, a divisor count leaves the cofactor unobserved.
+
+\subsection{From a count to a prescribed pair}
+
+Let $\mathcal S_k=\{t_i\ge0:\sum_i t_i\le1\}$.  For a nonzero Maynard
+trial $F\in L^2(R\mathcal S_k)$, extended by zero, write
+\[
+ J_T=\frac{\|\int F\,dt_T\|_2^2}{\|F\|_2^2},
+ \qquad M_k=\sup_{F\text{ on }\mathcal S_k}\sum_{i=1}^k J_{\{i\}} .
+\]
+For two shifts the mean $J_{\{1\}}+J_{\{2\}}\le 2R\log 2$ falls
+short of one even at $R=1/2$.  Enlarging the simplex restricts the
+eligible lines.  For $0\le\varepsilon<1$ their quotient satisfies
+$M_{2,\varepsilon}\le 1+\varepsilon+(1-\varepsilon)/(e-1)<2$.
+The proof of Polymath's Proposition~38 can omit negative weights
+in its final summation.  The bound survives this defect, but
+Remark~39 fails.  At $\varepsilon=7/8$ two rectangles give $13/8$
+against the proposed upper bound $(\log 15)/2$.
+
+Auxiliary shifts do not suffice if the only additional information
+consists of direct upper bounds for pair scores.  For any admissible
+integer tuple $(h_i)$ and any one trial at $R=1/4$, there is a random
+subset $S$ satisfying, for distinct $i,j$,
+\[
+ \Pr(i\in S)=J_{\{i\}},\qquad
+ \Pr(i,j\in S)\le 4J_{\{i,j\}},\qquad
+ |h_i-h_j|>68\quad(i,j\in S).
+\]
+Reveal coordinate projections from left to right and select indices
+from right to left.  The direct pair estimate allows at least
+$8J_{\{i,j\}}$, leaving room for this law. A refinement
+reaches distance $122$ with multiplier
+$7.412864$.  This obstruction concerns one trial at a time.
+
+\subsection{Which part of the factorization is observed?}
+
+Write $p+2=dm$.  Restricting the factors of $d$ may extend the
+distribution level for primes in the progression $-2\bmod d$.
+The count still gives no independent coefficient on $m$, so its
+Type~II width is zero.  In the cycle model of total size $n$, let
+$\lambda=(-1)^k$ on lists of length $k$.  The prime-free density
+$1+\lambda$ agrees with the reference density $1$ in every marked
+divisor count leaving at least two units unmarked.  This includes
+arbitrary linear combinations restricted by the factors of the mark.
+
+The squared $L^2$ distance of $\lambda(a-1)$ from the span of
+divisor counts below half vanishes for both densities since the
+empty mark supplies constants.  Nor does a bent sign on $2g$ bits
+help by flatness alone.  Its normalized Walsh coefficients have
+magnitude $2^{-g}$ and inversion by absolute bounds costs $2^g$.
+
+The obstructions can coexist.  For $q\ge1$ and $n\ge 2^{10+3q}$
+a single prime-free grid density in $[0,2]$ matches the half-level
+counts, has zero missing energy as above, and vanishes on semiprimes
+with smaller share at most $1/256$.  Its Liouville mean remains zero
+after marking any fewer than $q$ parts of total share at most half.
+This logarithmic order is optimal.  Even without a density cap,
+the same ordinary and signed counts force a positive prime density
+if $2\cdot3^q>n\binom{\lfloor(n-1)/2\rfloor+3}{3}$.
+
+A continuum construction also gives $Z(u)=a(u,1-u)=0$ throughout
+$0<u\le1/256$ while passing the Type~I cosine tests truncated at
+half with a double zero there.

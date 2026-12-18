@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `225` clean sorry-free Lean 4 modules (`5254` theorems/lemmas, `917` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `233` clean sorry-free Lean 4 modules (`5316` theorems/lemmas, `917` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -176,6 +176,50 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb27_two.json` | 3664 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
 | `cb27_two.md` | 3077 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
 | `cb27_two.py` | 3060 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
+| `cb28_aligned.json` | 82353 | Elementary | Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203... |
+| `cb28_aligned.md` | 4192 | Elementary | Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203... |
+| `cb28_aligned.py` | 4181 | Elementary | Four aligned completions of cells 0,4,8,8 give sharp weighted ceiling 148. Simultaneous saturation at .203... |
+| `cb28_chorus_align.json` | 8008 | Elementary rational LP | Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding. |
+| `cb28_chorus_align.md` | 2036 | Elementary rational LP | Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding. |
+| `cb28_chorus_align.py` | 3583 | Elementary rational LP | Three aligned negative six-lists, low sign laws, arbitrary mergers, independent stable padding. |
+| `cb28_chorus_groups.json` | 1052 | Elementary analysis conditional on R28 fixed-width estimate | Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open. |
+| `cb28_chorus_groups.md` | 7927 | Elementary analysis conditional on R28 fixed-width estimate | Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open. |
+| `cb28_chorus_groups.py` | 1858 | Elementary analysis conditional on R28 fixed-width estimate | Full simplex, bounded density, projection on original fixed-width filters. Arithmetic gap open. |
+| `cb28_chorus_mix.json` | 211 | Elementary consequence of cb28_holder.md | Modified one-sided Type I projection, uniform cap, open fixed-group gap. |
+| `cb28_chorus_mix.md` | 2026 | Elementary consequence of cb28_holder.md | Modified one-sided Type I projection, uniform cap, open fixed-group gap. |
+| `cb28_chorus_mix.py` | 788 | Elementary consequence of cb28_holder.md | Modified one-sided Type I projection, uniform cap, open fixed-group gap. |
+| `cb28_chorus_tent.json` | 6641 | Elementary analysis and rational enclosures | Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity. |
+| `cb28_chorus_tent.md` | 5225 | Elementary analysis and rational enclosures | Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity. |
+| `cb28_chorus_tent.py` | 1346 | Elementary analysis and rational enclosures | Full reciprocal simplex, fixed-width projection and bounded density only for the last prime identity. |
+| `cb28_edge.json` | 404 | Elementary | Sampled square-root obstruction for uniform omitted endpoint multiplier |
+| `cb28_edge.md` | 4154 | Elementary | Sampled square-root obstruction for uniform omitted endpoint multiplier |
+| `cb28_edge.py` | 1454 | Elementary | Sampled square-root obstruction for uniform omitted endpoint multiplier |
+| `cb28_gamma.json` | 845 | Elementary Fourier analysis and rational margins | Full simplex, half-level Type I and one signed spectral gap |
+| `cb28_gamma.md` | 9283 | Elementary Fourier analysis and rational margins | Full simplex, half-level Type I and one signed spectral gap |
+| `cb28_gamma.py` | 1230 | Elementary Fourier analysis and rational margins | Full simplex, half-level Type I and one signed spectral gap |
+| `cb28_holder.json` | 414 | Elementary analysis and exact scalar checks | Uniform full cap, two half-level Type I rows and one signed gap |
+| `cb28_holder.md` | 6287 | Elementary analysis and exact scalar checks | Uniform full cap, two half-level Type I rows and one signed gap |
+| `cb28_holder.py` | 893 | Elementary analysis and exact scalar checks | Uniform full cap, two half-level Type I rows and one signed gap |
+| `cb28_markedge.md` | 5595 | Elementary | Limiting power via positive absolute product on selected parts, analytical proof |
+| `cb28_markmix.json` | 184 | Elementary comparison | CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap |
+| `cb28_markmix.md` | 2681 | Elementary comparison | CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap |
+| `cb28_markmix.py` | 617 | Elementary comparison | CB28 040 and 044 under one modified list-dependent inequality plus fixed-sign gap |
+| `cb28_nodes.json` | 1766 | Elementary | Exact Newton truncation at floor(n/2), first omitted node |
+| `cb28_nodes.md` | 2297 | Elementary | Exact Newton truncation at floor(n/2), first omitted node |
+| `cb28_nodes.py` | 1014 | Elementary | Exact Newton truncation at floor(n/2), first omitted node |
+| `cb28_patch.json` | 1666 | Elementary | Four aligned completions with sorting multiplicities, disjoint from translated 4+9 |
+| `cb28_patch.md` | 3791 | Elementary | Four aligned completions with sorting multiplicities, disjoint from translated 4+9 |
+| `cb28_patch.py` | 4772 | Elementary | Four aligned completions with sorting multiplicities, disjoint from translated 4+9 |
+| `cb28_product.md` | 3581 | Elementary analysis | Full simplex, additional list-dependent half-level projection, open fixed-shift input |
+| `cb28_realrow.json` | 1045 | Elementary comparison | CB28 040 with one finite list-dependent row |
+| `cb28_realrow.md` | 2433 | Elementary comparison | CB28 040 with one finite list-dependent row |
+| `cb28_realrow.py` | 764 | Elementary comparison | CB28 040 with one finite list-dependent row |
+| `cb28_signbands.json` | 2054 | Elementary analysis and exact rational | Fixed-width filter coefficient signs. Additional growth estimate for application. |
+| `cb28_signbands.md` | 3863 | Elementary analysis and exact rational | Fixed-width filter coefficient signs. Additional growth estimate for application. |
+| `cb28_signbands.py` | 1373 | Elementary analysis and exact rational | Fixed-width filter coefficient signs. Additional growth estimate for application. |
+| `cb28_twocolor.json` | 195 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
+| `cb28_twocolor.md` | 2765 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
+| `cb28_twocolor.py` | 751 | Elementary analysis and scalar checks | Additional marked row, uniform cap and fixed-group gap |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1184,6 +1228,68 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r28_uniform.json` | 2161 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
 | `r28_uniform.md` | 6852 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
 | `r28_uniform.py` | 2405 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
+| `r29_ballot.json` | 7513 | Elementary rational arithmetic | Checks deletion and integration of a small-coordinate envelope at J=1..7 and m=1..8. Continuous bounds in r... |
+| `r29_ballot.py` | 2600 | Elementary rational arithmetic | Checks deletion and integration of a small-coordinate envelope at J=1..7 and m=1..8. Continuous bounds in r... |
+| `r29_detached.json` | 6005 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_detached.md` | 4166 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_detached.py` | 6534 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_detached_c5.json` | 1846 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_detached_c5.py` | 1461 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_detached_c5_original.json` | 1831 | Elementary | Appendix A.11. Exact birth of three positive components, degree 40 five-part comparison and bounds above 2.... |
+| `r29_doubleballot.json` | 27921 | Elementary rational arithmetic | 72 finite checks of the second bridge comparison. General integral argument in r29-doubleballot.md. |
+| `r29_doubleballot.py` | 3008 | Elementary rational arithmetic | 72 finite checks of the second bridge comparison. General integral argument in r29-doubleballot.md. |
+| `r29_drop.json` | 316 | Elementary | Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish. |
+| `r29_drop.md` | 2243 | Elementary | Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish. |
+| `r29_drop.py` | 1915 | Elementary | Deleting any length from 2,3,4 fails this pricing test even if all higher costs vanish. |
+| `r29_eight.json` | 530 | Elementary exact arithmetic | Rational margins for f<8t. Omitting the parity pairing fails the bound. |
+| `r29_eight.py` | 1993 | Elementary exact arithmetic | Rational margins for f<8t. Omitting the parity pairing fails the bound. |
+| `r29_four_lengths.json` | 1438 | Elementary arithmetic | Two-mode signed and square-mean replay. Inputs from r28_discrete.py. --red raises 1.18 to 1.19. |
+| `r29_four_lengths.py` | 7758 | Elementary arithmetic | Two-mode signed and square-mean replay. Inputs from r28_discrete.py. --red raises 1.18 to 1.19. |
+| `r29_four_rough.json` | 570 | Elementary arithmetic | Input 1.18, 0.70604 from four lengths. Negative control 1/179 fails rounded budget. |
+| `r29_four_rough.py` | 1843 | Elementary arithmetic | Input 1.18, 0.70604 from four lengths. Negative control 1/179 fails rounded budget. |
+| `r29_interpolate.json` | 782 | Elementary rational arithmetic | Power 233/20 with two subset-sum projections and gap two. Scalar checks only. |
+| `r29_interpolate.py` | 1951 | Elementary rational arithmetic | Power 233/20 with two subset-sum projections and gap two. Scalar checks only. |
+| `r29_isolate.json` | 11636 | Elementary rational arithmetic | Sampled odd sizes through 101, rational two-row corner checks. General lower bound in r29-isolate.md. |
+| `r29_isolate.py` | 2371 | Elementary rational arithmetic | Sampled odd sizes through 101, rational two-row corner checks. General lower bound in r29-isolate.md. |
+| `r29_lengths.json` | 913 | Elementary rational arithmetic | B.5 separated-length exponents at r=9/17, s=581/50. Integral bounds and optimization on paper. |
+| `r29_lengths.py` | 1934 | Elementary rational arithmetic | B.5 separated-length exponents at r=9/17, s=581/50. Integral bounds and optimization on paper. |
+| `r29_marked_bias.json` | 2387 | Elementary | Paper 06 Appendix A.5, dyadic triple scalar checks and exact n=8192 construction |
+| `r29_marked_bias.py` | 2941 | Elementary | Paper 06 Appendix A.5, dyadic triple scalar checks and exact n=8192 construction |
+| `r29_marked_tent.json` | 15185 | Elementary | Paper 06 Appendix A.5, half tent and centered Gram identity through n=16, logarithmic upper bounds at n=8192 |
+| `r29_marked_tent.py` | 2932 | Elementary | Paper 06 Appendix A.5, half tent and centered Gram identity through n=16, logarithmic upper bounds at n=8192 |
+| `r29_minimum.json` | 633 | Elementary arithmetic | Complementary masses. The unrestricted reference density fails the same estimate. |
+| `r29_minimum.py` | 1771 | Elementary arithmetic | Complementary masses. The unrestricted reference density fails the same estimate. |
+| `r29_oddrates.json` | 4247 | Elementary rational arithmetic | Appendix B.6. Exact sign margins and finite odd-rate partial fractions through n=32. General proof and inte... |
+| `r29_oddrates.py` | 1901 | Elementary rational arithmetic | Appendix B.6. Exact sign margins and finite odd-rate partial fractions through n=32. General proof and inte... |
+| `r29_quotient.json` | 655 | Elementary rational arithmetic | Binomial mean and decay threshold only. Matching integral bounds on paper. |
+| `r29_quotient.py` | 1659 | Elementary rational arithmetic | Binomial mean and decay threshold only. Matching integral bounds on paper. |
+| `r29_screen.json` | 926 | Elementary | Appendix B.2 Laplace tail, two-mode shift-two model |
+| `r29_screen.md` | 3939 | Elementary | Appendix B.2 Laplace tail, two-mode shift-two model |
+| `r29_screen.py` | 3901 | Elementary | Appendix B.2 Laplace tail, two-mode shift-two model |
+| `r29_seven_lengths.json` | 995 | Elementary arithmetic | Motohashi and analytic estimates on paper. Imports free C <= 0.258143. --red .92 fails. |
+| `r29_seven_lengths.py` | 2460 | Elementary arithmetic | Motohashi and analytic estimates on paper. Imports free C <= 0.258143. --red .92 fails. |
+| `r29_strip.json` | 277 | Elementary rational arithmetic | Checks constants only for the strip width obstruction. Analytic estimates in draft r29-strip.md. |
+| `r29_strip.py` | 1589 | Elementary rational arithmetic | Checks constants only for the strip width obstruction. Analytic estimates in draft r29-strip.md. |
+| `r29_three_cut.json` | 232 | Elementary | Optional cutoff 1/10000 on lengths 2,3,4. Conditional margin .00108006. |
+| `r29_three_cut.py` | 913 | Elementary | Optional cutoff 1/10000 on lengths 2,3,4. Conditional margin .00108006. |
+| `r29_three_fifth.json` | 1391 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_fifth.py` | 1021 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_lengths.json` | 534 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_lengths.md` | 3595 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_lengths.py` | 2011 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_more.json` | 3334 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_more.py` | 999 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_rough.json` | 1646 | Elementary enclosures and Paper 06 shifted composite bound | Cutoff 1/4000 and obstruction at 1/3750 under independent cap four. |
+| `r29_three_rough.md` | 4480 | Elementary enclosures and Paper 06 shifted composite bound | Cutoff 1/4000 and obstruction at 1/3750 under independent cap four. |
+| `r29_three_rough.py` | 2851 | Elementary enclosures and Paper 06 shifted composite bound | Cutoff 1/4000 and obstruction at 1/3750 under independent cap four. |
+| `r29_three_split.json` | 4486 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_three_split.py` | 1554 | Elementary | Shift two. Three lengths, no rough cut or Type II band. Conditional margin 0.00272006. |
+| `r29_triple_regions.json` | 17300 | Elementary | DMS-2026-06 Appendix A. Strict polynomial signs for one central positive component, plus three detached com... |
+| `r29_triple_regions.py` | 5163 | Elementary | DMS-2026-06 Appendix A. Strict polynomial signs for one central positive component, plus three detached com... |
+| `r29_triple_wave.html` | 14084 | Elementary | Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted de... |
+| `r29_triple_wave.json` | 1422 | Elementary | Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted de... |
+| `r29_triple_wave.png` | 173644 | Elementary | Opening view of the r29_triple_wave.html companion to DMS-2026-06 |
+| `r29_triple_wave.py` | 2401 | Elementary | Companion to DMS-2026-06 sections 3 and 4. Exact root count on one isosceles cut. Map colors and plotted de... |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

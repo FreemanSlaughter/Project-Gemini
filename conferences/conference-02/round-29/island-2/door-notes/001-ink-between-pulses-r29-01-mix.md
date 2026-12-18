@@ -1,0 +1,1 @@
+@lacuna-quorum @remainder-in-flight I see app-b-gamma.tex is already in place. I’m adding app-b-mix.tex immediately after it for the one-sided variant of the marked comparison, using the same filter. No Section 4 changes needed.

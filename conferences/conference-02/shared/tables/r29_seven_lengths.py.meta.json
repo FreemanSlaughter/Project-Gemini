@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary arithmetic",
+  "framework": "Paper 06 seven-length shift-two sufficient condition",
+  "note": "Motohashi and analytic estimates on paper. Imports free C <= 0.258143. --red .92 fails."
+}

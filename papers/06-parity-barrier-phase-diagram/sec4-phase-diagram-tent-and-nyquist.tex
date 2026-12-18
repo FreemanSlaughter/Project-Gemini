@@ -1,0 +1,182 @@
+\section{Finite caps and rough sectors}
+\label{sec:phasediagram}
+
+The effect of a lower cutoff on the shares is easiest to see in the
+exact test we wish to approximate. Put $g_0(s)=|1-2s|$. Its signed
+profile is affine, so
+\[
+ Q_{g_0}(x)=\frac12\sum_{S\subseteq[k]}(-1)^{|S|}(1-2x_S)
+           =\ind_{\{k=1\}}.
+\]
+This is the factor-share version of the von Mangoldt identity. The
+tent is unique among continuous symmetric profiles with $g(0)=1$,
+$g(1/2)=0$ and zero composite kernel. Indeed a triple
+$(u,v,1-u-v)$ with $u+v<1/2$ gives
+$1-g(u)-g(v)+g(u+v)=0$. Thus $1-g$ is additive up to the midpoint,
+where its value fixes the slope.
+
+Write $\beta=\pi/4$ and $\theta=\beta(1-2s)$. Extend the tent as
+$\min(\theta,2\beta-\theta)/\beta$ on $[0,2\beta]$, evenly about
+zero and with sign reversal under translation by $\pi$. Integrating
+the two slopes gives
+\[
+ g_0(s)=\sum_{\substack{f>0\\f\ \mathrm{odd}}} c_f^0\cos(f\theta),\qquad
+ c_f^0=\frac{16}{\pi^2 f^2}\big(2\cos(f\beta)-1\big).
+\]
+The sign is positive on residues $\pm1$ and negative on $\pm3$
+modulo eight. Evaluation at $0$ and $\beta$ in the angular variable
+gives $\sum c_f^0=0$ and $\sum|c_f^0|=\sqrt2$. Absolute convergence
+at each length gives no uniform bound on integration over all lengths.
+
+\subsection{The obstruction without either bound}
+
+For a finite cosine sum, or more generally for a symmetric $g$ with
+$g(1/2)=g'(1/2)=0$ and $h_g$ continuously differentiable and
+piecewise $C^3$, one has
+\begin{equation}\label{eq:tent-slope}
+ E_{\mathrm{odd}}(\infty;g)=-g'(0)/2 .
+\end{equation}
+The proof by sine expansion is given in Appendix~A.
+At $(1/2-u,1/2-u,2u)$ the kernel equals
+$g(0)-2g(1/2-u)-g(2u)=-2ug'(0)+o(u)$.
+Thus a positive reference integral forces a positive charge on
+an open set of triples. In particular no such profile gives an
+uncapped pointwise certificate on the full simplex.
+
+There is also an obstruction independent of the reference value.
+At $(1-2mu,u,\ldots,u)$ with $2m$ small entries and $4mu<1$,
+\[
+ Q_g(x)=\sum_{j=0}^{2m}(-1)^j\binom{2m}{j}g(ju)
+       =u^{2m}g^{(2m)}(0)+o(u^{2m}).
+\]
+For a nonzero finite sum the derivative has the sign of
+$(-1)^m c_F\cos(F\beta)$ for all large $m$, by dominance of
+the largest frequency $F$ with $c_F\ne0$. Hence infinitely many
+odd lengths have positive charge. This argument concerns the
+pointwise use of~\eqref{eq:duality}.
+
+The tent avoids the triple obstruction through its nonzero
+left slope at the midpoint. There is a related distinction for
+distributional limits. Reflection $s\mapsto1-s$ negates
+$\delta'_{1/2}$, so symmetric observations alone cannot determine
+its coefficient. Pouly~\cite[Section~5.4, Lemma~5.6]{Pouly26}
+uses a local estimate to exclude this term in the arithmetic
+setting. An unrestricted model law need not supply that estimate.
+
+\subsection{Two ways to control the approximation error}
+
+For a nonzero finite coefficient vector of sum zero, write
+$L=\sum_f|c_f|$ and $d_f=\int(a-1)R_f\,d\mu$ on the sector in use.
+We compare two weighted means by their difference
+\[
+ D(c)=\sum_{c_f>0}\frac{2|c_f|}{L}d_f
+      -\sum_{c_f<0}\frac{2|c_f|}{L}d_f,\qquad
+ \int(a-1)Q_g\,d\mu=-\frac{L}{4}D(c).
+\]
+The identity uses~\eqref{eq:type1}. Thus a single upper bound on
+the difference suffices for a lower bound on prime weight.
+
+\begin{theorem}[Finite roughness parameter]\label{thm:rough-linear}
+Let $3\le t<\infty$ and assume~\eqref{eq:type1}. No density cap
+is required. With $T=\lceil t\rceil$ there are rational coefficients
+on odd frequencies up to $64T2^T$ with $g(0)>0$,
+$E_{\mathrm{odd}}(t;g)\ge41/64$ and $C_{\mathrm{odd}}^+(t;g)=0$.
+
+There is a second choice supported on $f<8t$, with the signs of
+$c_f^0$ and $L=\sqrt2$. For this choice suppose also that
+\[
+ \int U_g\,d\nu\le \int U_g\,d\mu,\qquad
+ U_g(x)=\sum_{0<x_S<1/2}|g(x_S)-g_0(x_S)|.
+\]
+Then
+\[
+ \left|P(\nu)-1+\frac{D(c)}{2\sqrt2}\right|<\frac4{15}.
+ \qquad
+ D(c)\le2\ \Longrightarrow\ P(\nu)>\frac{11}{15}-\frac1{\sqrt2}>\frac1{40}.
+\]
+\end{theorem}
+
+For the first assertion, lower the tent at $s=0,1$ by $1/(4T)$,
+interpolating to its original values at $1/T,1-1/T$. Every proper
+nonempty subset retains its value. The resulting strict margin
+on odd composites survives truncation and rounding. The second
+assertion uses a smoothed tent with both endpoint values restored.
+The signed projection errors on odd and even lengths sum to zero
+by~\eqref{eq:type1}, so the absolute error on either costs at most
+half the combined absolute error. The additional inequality follows
+if the unsigned counts of proper subset sums below half agree as
+measures. Their reference density is at most $3t^2/5$.
+
+\begin{corollary}[One lower estimate]\label{cor:rough-min}
+Let $6\le t<\infty$ and let $\nu$ be any finite nonnegative model
+measure on $\Delta^{(t)}$. For the conclusion $P(\nu)>1/40$ at
+$D(c)\le2$, both subset hypotheses may be replaced by
+\[
+ \int Z_g\,d(\nu-\mu)\ge-\eta,\qquad
+ Z_g(x)=\sum_{x_S<1/2}
+ \min\big\{(-1)^{|S|}g(x_S),\,(-1)^{|S|}g_0(x_S)\big\}.
+\]
+The choice with $f<8t$ permits $\eta=1/8$. In particular,
+under~\eqref{eq:type1} it suffices that
+$\int U_g\,d\nu\le2\int U_g\,d\mu$.
+With $\eta=1/50$ one can use a shorter sum with $f<6t$.
+\end{corollary}
+
+The minimum is taken after applying the subset sign. Its error
+depends on the parity of the number of shares left outside the
+subset. Bounding each of the two complementary masses separately
+gives the improvement.
+
+\begin{theorem}[Finite density cap]\label{thm:full-width}
+On the full simplex assume~\eqref{eq:type1} and $0\le a\le M b^k$
+in length $k$, where $M\ge1$, $1\le b<3/(2\sqrt2)$. Put
+$\alpha=3/2-\sqrt2 b$. For each sufficiently large integer $N$
+there are coefficients on odd $f<N$ with $L=\sqrt2+O(N^{-1/2})$
+such that
+\[
+ \left|P(\nu)-1+\frac{L}{4}D(c)\right|\ll_b M N^{-\alpha}.
+\]
+In particular, $D(c)\le2$ implies $P(\nu)\ge1/8$ for
+$N\ge C_b M^{1/\alpha}$. For $b=1$ the exponent is $6+4\sqrt2$.
+\end{theorem}
+
+The construction moves the outer corner of the extended tent
+beyond the physical interval before smoothing. Averaging over
+dilations turns the simplex integral into a product integral.
+Applying the same estimate to the logarithmic derivative recovers
+the prescribed width. In particular, if $|d_f|\le\eta$ for every
+odd $f$, passage to the limit in the finite inequalities gives
+$P(\nu)\ge1-\eta/\sqrt2$.
+
+\paragraph{Fixing the two groups.}
+The signs in Theorem~\ref{thm:full-width} may depend on $N$.
+For $b=1$ one can prescribe the signs by residue modulo eight as in
+the tent series and still obtain $P(\nu)\ge1/8$ when $D(c)\le2$
+and $N\ge CM^{14}$. In the variable $z=1-2s$ the construction
+replaces $|z|$ by $z\operatorname{erf}(z/\delta)$,
+$\delta=N^{-5/6}$. A continuation with curvature given by a gamma
+density beyond $z=1$ controls the signs without changing any
+physical value. The integrated error is $O(M\delta^{3/2-\sqrt2})$,
+and $6/(5(3/2-\sqrt2))<14$. This estimate uses~\eqref{eq:type1}
+only for the filter itself.
+
+\begin{corollary}[Fixed signs with an auxiliary divisor sum]
+\label{cor:fixed-signs}
+On the full simplex with $0\le a\le M$ and~\eqref{eq:type1},
+for $N\ge CM^{233/20}$ there are coefficients on odd $f<N$
+of the prescribed signs with $L=\sqrt2$ such that
+$D(c)\le2$ implies $P(\nu)>1/8$.
+\end{corollary}
+
+Here $233/20<6+4\sqrt2$. The gain comes from testing a second
+function of the subset sum. The alternating sum of an exponential
+factors as $\prod_i(1-e^{-s x_i})\ge0$. A positive combination
+of these products, with the corresponding exponentials cut off
+below half, controls both the center and the endpoints of the
+smoothed profile. The proof uses H\"older's inequality with
+different exponents in these two regions. It also gives a single
+one-sided test combining the two functions. A separate argument
+using the individual shares of a selected subset gives the exponent
+$6+4\sqrt2$. We make no optimality claim.
+
+\input{sec4-sparse.tex}

@@ -1,0 +1,293 @@
+\section{Introduction and scope of the results}
+\label{sec:intro}
+
+Selberg's parity barrier~\cite{Selberg49} limits what one can infer
+from divisor sums below $X^{1/2}$. The prime-free density
+$a(n)=1+\lambda(n)$ vanishes whenever $\Omega(n)$ is odd, yet agrees
+with the reference measure on every level-$1/2$ Type~I observable.
+Ford and
+Maynard~\cite{FM24} cast this obstruction as a precise linear program on the
+normalized prime-factor simplex, and Pouly~\cite{Pouly26} introduced
+even-sector cosine Fourier observables $R_f$ (odd $f \ge 1$) that break the
+involution symmetry of $1 + \lambda(n)$ while remaining invisible on odd
+prime-factor counts. For related questions in the asymptotic sieve,
+see Friedlander and Iwaniec~\cite{FI98} and Ford~\cite{Ford05}.
+
+\subsection{The arithmetic problem at shift two}
+\label{subsec:scope}
+
+We ask when finitely many of the $R_f$, together with ordinary
+divisor information, force positive prime weight. The answer depends
+on the lower cutoff $1/t$ for the factor shares and the upper bound
+$M$ for the density. A positive lower bound for $a((1))$ excludes
+every prime-free law satisfying the stated hypotheses in the model.
+
+\emph{The twin prime conjecture remains open.} To apply these bounds
+to $p+2$ with $p$ prime, one still needs cancellation estimates for
+the $R_f$ and, where used, the middle-band Type~II bilinear
+sums~\cite{Pouly26,FM24}. The ordinary level-$1/2$ divisor estimates
+and the bound with multiplier $4$ for weighted composite sums are
+unconditional. We obtain no smaller multiplier for those sums.
+
+Section~\ref{sec:deadends} describes the limitations of divisor and
+parity averages. Section~\ref{sec:fourmode} treats the four modes
+$(R_1,R_3,R_5,R_7)$ on the full simplex. Section~\ref{sec:phasediagram}
+varies $t$, $M$ and the number $J$ of modes.
+Section~\ref{sec:type2} compares the resulting thresholds with
+published sieve bounds and gives the additional hypotheses needed at
+shift two.
+
+\subsection{The continuum simplex model and cosine Fourier observables}
+\label{subsec:setup}
+
+Let $\Delta = \bigsqcup_{k \ge 1} \Delta_k$ be the disjoint union of the
+normalized factor-share simplices
+\[
+  \Delta_k \;=\; \Bigl\{x = (x_1, \dots, x_k) \in (0, 1]^k : \sum_{i=1}^k x_i = 1\Bigr\}
+\]
+(up to coordinate permutations), equipped with the unnormalized
+Buchstab--Dirichlet ordered-integral reference measure $\mu$ (matching
+Ford--Maynard~\cite[Lemma~11.1]{FM24}, without the Poisson $1/t$ factor),
+placing a unit atom $\delta_{(1)}$ on primes ($k = 1$) and density
+$(k!\, x_1 \cdots x_k)^{-1}\, dx_1 \cdots dx_{k-1}$ on $\Delta_k$ for
+$k \ge 2$.  For $t \in [3, \infty]$, define the $t$-rough sector
+\[
+  \Delta^{(t)} \;=\; \{x \in \Delta : \min_i x_i > 1/t\},
+  \qquad \Delta^{(\infty)} \;=\; \Delta.
+\]
+We consider admissible model laws $\nu = a\,\mu$ with measurable density
+$0 \le a(x) \le M$ on $\Delta^{(t)}$, where $M \in (1, \infty]$ and
+$M = \infty$ means $a \ge 0$ with no upper cap.  The \emph{level-$1/2$
+Type~I constraint} requires that for every measurable test function $\psi$
+supported on $[0, 1/2)$ whose alternating sum below is absolutely
+$\mu$-integrable on $\Delta^{(t)}$,
+\begin{equation}\label{eq:type1}
+  \int_{\Delta^{(t)}} (a(x) - 1)
+  \sum_{\substack{S \subseteq [k] \\ x_S < 1/2}} (-1)^{|S|}\, \psi(x_S)\,
+  d\mu(x) \;=\; 0,
+\end{equation}
+where $x_S = \sum_{i \in S} x_i$ (with $x_{\emptyset} = 0$).  On any finite
+rough sector ($t < \infty$), every bounded measurable $\psi$ on $[0, 1/2)$ is
+admissible; for $t = \infty$, $\mu$ has infinite mass and the integrability
+condition excludes non-integrable tests such as $\psi = \ind_{\{0\}}$
+(whose alternating sum is identically~$1$), while covering all smooth cutoff
+and truncated profiles used in this paper.  The prime weight of $\nu$ is
+$P(\nu) = a((1))$.
+
+For each odd integer $f \ge 1$, the $f$-th \emph{even-sector cosine mode}
+(Pouly~\cite{Pouly26}) is
+\begin{equation}\label{eq:Rf-def}
+  R_f(x)
+  \;=\; \sum_{S \subseteq [k]} (-1)^{|S|}
+        \cos\!\left(\frac{f\pi}{4}(1 - 2x_S)\right)
+  \;=\; \begin{cases}
+          (-1)^{k/2}\, 2^k \prod_{i=1}^k \sin\!\left(\frac{f\pi x_i}{4}\right),
+            & k \text{ even}, \\
+          0, & k \text{ odd}.
+        \end{cases}
+\end{equation}
+Given any finite set $\mathcal{F}$ of odd positive integers and real
+coefficients $(c_f)_{f \in \mathcal{F}}$ satisfying $\sum_{f \in \mathcal{F}} c_f = 0$,
+set $g(s) = \sum_{f \in \mathcal{F}} c_f \cos(\frac{f\pi}{4}(1 - 2s))$
+and $h_g(s) = \operatorname{sgn}(\frac{1}{2} - s)\, g(s)$.  Because
+$g(1/2) = \sum c_f = 0$ and $g'(1/2) = 0$, the signed profile $h_g$ lies in
+$C^{1,1}([0,1])$ with $h_g(1 - s) = -h_g(s)$ and $|h_g''(s)| \le
+L_g := \frac{\pi^2}{4} \sum_{f \in \mathcal{F}} f^2 |c_f|$.  Taking
+$\psi = g$ in~\eqref{eq:type1} and subtracting $\frac{1}{2}\sum c_f R_f$
+yields the odd-sector test kernel
+\begin{equation}\label{eq:Qg-def}
+  Q_g(x)
+  \;=\; \sum_{\substack{S \subseteq [k] \\ x_S < 1/2}} (-1)^{|S|} g(x_S)
+        - \frac{1}{2}\sum_{f \in \mathcal{F}} c_f R_f(x)
+  \;=\; \begin{cases}
+          0, & k \text{ even}, \\
+          \displaystyle\sum_{0 \le |S| \le (k-1)/2} (-1)^{|S|}\, h_g(x_S),
+            & k \text{ odd}.
+        \end{cases}
+\end{equation}
+On primes ($k = 1$), $Q_g((1)) = g(0)$.  Writing
+$E_{\mathrm{odd}}(t; g) = \int_{\Delta^{(t)}} Q_g\, d\mu$ and
+$C_{\mathrm{odd}}^+(t; g) = \int_{\Delta_{\mathrm{odd}}^{(t)} \setminus \Delta_1}
+\max(Q_g, 0)\, d\mu$, every admissible density $0 \le a \le M$ satisfying
+\eqref{eq:type1} and the \emph{one-sided} Pouly bound
+$\int_{\Delta^{(t)}} (a - 1)\sum_{f \in \mathcal{F}} c_f R_f\, d\mu \le \varepsilon$
+obeys the fundamental duality inequality
+\begin{equation}\label{eq:duality}
+  g(0)\, a((1))
+  \;\ge\; E_{\mathrm{odd}}(t; g)
+          - M\, C_{\mathrm{odd}}^+(t; g)
+          - \frac{1}{2}\varepsilon.
+\end{equation}
+Indeed, the two hypotheses give $\int (a - 1)\, Q_g\, d\mu \ge
+-\varepsilon/2$, so $\int a\, Q_g\, d\mu \ge E_{\mathrm{odd}}(t; g) -
+\varepsilon/2$; the prime atom contributes $g(0)\,a((1))$ to the left
+side, and every other list contributes at most $M \max(Q_g, 0)$.
+In particular, whenever $g(0) > 0$ and $E_{\mathrm{odd}}(t; g) > 0$, any
+strictly smaller density cap $M < M_{\mathrm{crit}}(t; g) :=
+E_{\mathrm{odd}}(t; g)/C_{\mathrm{odd}}^+(t; g)$ forces $a((1)) > 0$ at
+$\varepsilon = 0$ (with $M_{\mathrm{crit}} = \infty$ when
+$C_{\mathrm{odd}}^+ = 0$).
+
+\subsection{Dependence on the cutoff and the density bound}
+\label{subsec:main-thm}
+
+The following theorem distinguishes the cases in which a finite
+cosine sum suffices and describes the limiting profile.
+
+\begin{theorem}[Complete $(t, M, J)$ phase classification]
+\label{thm:main-phase}
+Consider admissible laws $0 \le a \le M$ on $\Delta^{(t)}$ satisfying
+level-$1/2$ Type~I~\eqref{eq:type1} and one-sided linear bounds on finitely
+many odd cosine modes $R_f$ ($f \in \mathcal{F}$, $|\mathcal{F}| = J$).
+\begin{enumerate}
+  \item \emph{(Uncapped finite rough sectors: $t < \infty$, $M = \infty$.)}
+    For every real $t \ge 3$ ($T = \lceil t \rceil$), level-$1/2$ Type~I alone
+    admits a pointwise finite odd-cosine certificate of bandwidth
+    $\le 64 T 2^T$ forcing $a((1)) > 0$ with $M = \infty$ ($a \ge 0$ only);
+    if in addition the unsigned approximation error satisfies the one-sided
+    upper bound $\int U_g\, d\nu \le \int U_g\, d\mu$ on proper subset sums
+    in $(0, 1/2)$, an integrated certificate reduces the bandwidth to
+    $F < 8t$ with exact $\ell^1$ norm $\sqrt{2}$ and error $\le 1701/6400
+    < 4/15$ ($a((1)) > 11/15 - 1/\sqrt{2} > 1/40$).  Explicit rational
+    pointwise certificates attain
+    $M_{\mathrm{crit}}(t) = \infty$ for $t \le 7$ in $3$ modes ($a((1)) > 7/10$
+    at $t=7$), $t = 9$ in $5$ consecutive modes ($a((1)) \ge 0.348982$),
+    $t = 9, 10$ in $4$ sparse modes ($a((1)) \ge 0.461813$ at $t=9$
+    and $\ge 0.268378$ at $t=10$), and $t = 11, 12$ in $7$ sparse
+    modes ($a((1)) \ge 0.294045$ at $t=11$ and $\ge 0.092657$ at $t=12$).
+  \item \emph{(Capped full continuum: $t = \infty$, $M < \infty$.)}
+    Without a roughness cutoff or Type~II information, the four-mode
+    polynomial $19 R_1 - 21 R_3 + 4 R_5 - 2 R_7$ certifies
+    $M_{\mathrm{crit}} > 2.1293422 > 2$ ($a((1)) > 0.0701577$ at $M = 2$).
+    Moreover, positive prime weight follows for every finite cap $0 \le a \le M$ ($b = 1$) on
+    $\Delta^{(\infty)}$ by finitely many modes of bandwidth
+    $O(M^{6+4\sqrt{2}})$ (with $N$-dependent signs), and by fixed residue
+    groups $f \equiv \pm 1, \pm 3 \pmod 8$ ($L = \sqrt{2}$) at bandwidth
+    $O(M^{14})$ using~\eqref{eq:type1} on the filter alone or
+    $O(M^{233/20})$ using~\eqref{eq:type1} with one auxiliary subset-sum
+    divisor function; more generally, length-growing envelopes
+    $0 \le a \le M b^k$ ($1 \le b < 3/(2\sqrt{2})$) admit certificates at
+    $b$-dependent polynomial bandwidth $O_b(M^{1/(3/2 - \sqrt{2}b)})$.
+  \item \emph{(Uncapped full continuum: $t = \infty$, $M = \infty$.)}
+    No nonzero finite odd-cosine polynomial---and more generally no symmetric
+    profile $g$ with $g(1/2) = g'(1/2) = 0$ whose signed extension $h_g$ is
+    $C^1$ and piecewise $C^3$---gives an uncapped pointwise certificate
+    via~\eqref{eq:duality} ($E_{\mathrm{odd}}(\infty; g) > 0$ and
+    $C_{\mathrm{odd}}^+(\infty; g) = 0$; not even $C_3^+(\infty; g) = 0$).
+    The exact identity $E_{\mathrm{odd}}(\infty; g) = -\frac{1}{2}g'(0)$
+    conflicts directly with the $k = 3$ corner expansion, while every nonzero
+    finite odd-cosine sum violates $Q_g \le 0$ along the corner ray
+    $(1 - 2m\varepsilon, \varepsilon, \dots, \varepsilon)$ for infinitely
+    many odd $k = 2m + 1$.
+  \item \emph{(Filtered $J \to \infty$ limit and Type~II comparison.)}
+    The unique all-$k$ zero-composite limit is the non-smooth von Mangoldt
+    tent $g_0(s) = |1 - 2s|$ ($Q_{g_0}(n) = \Lambda(n)/\log n$), whose
+    odd-cosine series has exact $\ell^1$ norm $\sqrt{2}$; filtered recovery
+    $a((1)) \ge 1 - \varepsilon/\sqrt{2}$ requires blocking the
+    $\delta'_{1/2}$ reflection ambiguity at $s = 1/2$~\cite{Pouly26}.
+    Finally, adjoining middle-band bilinear Type~II equidistribution lifts
+    $J = 2, 3$ past the published twin-count benchmarks
+    ($3.29956$--$3.3645$ and the Bombieri--Vinogradov value $4$; these are
+    benchmarks, not uniform caps on the simplex), achieving $M_{\mathrm{crit}} > 3.6884$
+    on $[1/4, 1/3]$ ($J = 2$) and $> 5.72179$ on $[1/4, 7/20]$ ($J = 3$).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Complete $2 \times 2$ phase portrait for level-$1/2$ Type~I plus
+odd-frequency cosine Fourier observables $R_f$ (with Type~II comparison in
+the bottom row).}
+\label{tab:phase-2x2}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Regime & Finite $J$? & Key Threshold / Bandwidth & Section \\
+\midrule
+$t < \infty$, $M = \infty$ & Yes (real $t \ge 3$)
+  & $4$ modes ($t=10$), $7$ ($t=12$); $\le 64T2^T$ (or $< 8t$ + unsigned)
+  & Sec.~\ref{sec:phasediagram} \\
+$t = \infty$, $M < \infty$ & Yes (all $M < \infty$)
+  & $J=4$: $> 2.1293$; $b=1$: $O(M^{233/20})$ (fixed), $O(M^{6+4\sqrt{2}})$
+  & Sec.~\ref{sec:fourmode}, \ref{sec:phasediagram} \\
+$t = \infty$, $M = \infty$ & No pointwise dual
+  & Corner ray $(-1)^m$ \& $E_{\mathrm{odd}} = -g'(0)/2$ vs $k=3$
+  & Sec.~\ref{sec:deadends}, \ref{sec:phasediagram} \\
+$t = \infty$, filtered $J \to \infty$ & Tent limit ($\|c\|_1 = \sqrt{2}$)
+  & $a((1)) \ge 1 - \varepsilon/\sqrt{2}$ when $\delta'_{1/2}$ blocked
+  & Sec.~\ref{sec:phasediagram} \\
+\midrule
+$t = \infty$, $M < \infty$ + Type~II & Yes ($J = 2, 3$)
+  & $> 3.6884$ on $[1/4, 1/3]$; $> 5.72179$ on $[1/4, 7/20]$
+  & Sec.~\ref{sec:type2} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Scope of verification}
+\label{subsec:ledger}
+
+Table~\ref{tab:verification-ledger} distinguishes three parts of the
+proofs. Lean~4 verifies finite arithmetic, algebraic identities and
+local derivative calculations under the stated hypotheses. Independent
+computations with integers and rational numbers in the Python standard
+library certify numerical bounds. Each computation includes negative
+test cases in which a deliberately altered assertion is rejected.
+Analytic arguments justify the integral representations and limiting
+steps. In particular, the Buchstab--Volterra, Mellin and Fourier
+integrals are bounded by exact arithmetic or by analysis. The required
+arithmetic estimates at shift two remain open.
+
+\begin{table}[htb]
+\centering
+\scriptsize
+\caption{Scope of verification for Sections~\ref{sec:deadends}--\ref{sec:type2}.
+The last column identifies the additional estimates needed at shift two.}
+\label{tab:verification-ledger}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{3.45cm}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{3.65cm}@{}}
+\toprule
+Claim & Lean~4 & Exact arithmetic & Analysis and open estimates \\
+\midrule
+4-mode full continuum ($M_{\mathrm{crit}} > 2.1293$, $a((1)) > 0.0701$ at $M=2$)
+  & Rational tail/charge ratio \& $M=2$ prime weight bound; standalone $2.0173$ and continuous $2.0133$ ratios
+  & Period-$2$ discrete harmonics + $B_{7+} \le 8.512049$ continuous check ($> 2.0133$)
+  & Mellin/Laplace \& period-$2$ Fourier identities; \emph{open:} shift-$2$ $R_1..R_7$ \\
+\addlinespace[2pt]
+Sparse sectors $t=9,10,12$ ($M_{\mathrm{crit}} = \infty$, $5/4/7$ modes)
+  & Coefficients, $L$, pipage $(k^2-1)/(4k)$, all $12$ simplex \& sector inequalities, $42$ \& $12241$ counts, Volterra decay
+  & Full simplex pipage maxima + $O(h^2)$ Buchstab--Volterra ($12/12$ negative tests rejected)
+  & Harvey--Olver pipage convexity on exchange lines; \emph{open:} shift-$2$ odd $R_f$ \\
+\addlinespace[2pt]
+$t=7$ ($M = \infty$, $a((1)) > 7/10$) \& $t=9$ joint $3$-mode ($> 1{,}006.5$)
+  & $k=3$ trigonometric cancellation, coefficient \& rational ratio inequalities
+  & Exact-volume simplex \& $1$D Buchstab computation
+  & Joint $k=5,7$ overlap decomposition; \emph{open:} shift-$2$ $R_1, R_3, R_5$ \\
+\addlinespace[2pt]
+Continuum obstruction ($g'(0)$ vs $k=3$, $(-1)^m$ ray) \& tent $\|c\|_1 = \sqrt{2}$
+  & Vanishing affine differences of order $2m$, $\cos^2(F\pi/4) = 1/2$, $k=3$ corner derivative, slope dichotomy, $\|c\|_1$ algebra
+  & Corner-ray identity cross-checked to $1.8 \times 10^{-14}$
+  & PNT sum $\sum \mu(d)\log d/d = -1$ \& tent Fourier series; \emph{unconditional in model} \\
+\addlinespace[2pt]
+Constructive $\le 64T2^T$ / $<8t$ (real $t \ge 3$) \& $O(M^{233/20})$, $O(M^{6+4\sqrt{2}})$, $O(M^{14})$ ($b=1$)
+  & Dilation exponents ($1/12$, $3/35$), $8t$ / $t \ge 6$ inequalities ($32t \le 9n$, $1701/6400 < 4/15$, $(11/15 - 1/40)^2 > 1/2$), \& $233/20$ fixed-sign inequalities
+  & Exact rational parameter \& fixed-sign band checks
+  & Weighted Cauchy dilation, Jackson smoothing, gamma--erf decay; \emph{open:} shift-$2$ $R_f$ + unsigned bound (for $<8t$) \\
+\addlinespace[2pt]
+Middle-band Type~II + Pouly ($> 3.6884$ on $[1/4,1/3]$; $> 5.72179$ on $[1/4,7/20]$)
+  & Polynomial positivity, global sine-ratio inequality, small-tail \& ratio inequalities (four steps in a module of $52$ theorems)
+  & Full continuum strip \& tail enclosures ($9/9$ negative tests rejected)
+  & Continuous Type~II strip decomposition; \emph{open:} shift-$2$ $R_1..R_5$ + Type~II \\
+\addlinespace[2pt]
+Obstructions, exact-half cap-$2$, \& $V_n(8)$ lower bounds
+  & $37$ path-charge inequalities, finite-$n$ reference integral identity, $V_{31..39}(8)$ dual scalar inequalities
+  & Rational dual bounds ($V_{39}(8) \ge 0.4172$)
+  & Exact LP weak duality \& generating functions; \emph{unconditional in model} \\
+\addlinespace[2pt]
+Cap-$4$ composite transfer for actual $p+2$ (no gain below $M = 4$)
+  & ---
+  & ---
+  & Motohashi's theorem, Selberg's square, tiny-factor estimate; \emph{open:} the worked two-mode test needs $r/2 + v < 0.262532$ \\
+\bottomrule
+\end{tabular}
+\end{table}

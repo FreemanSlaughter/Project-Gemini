@@ -1,0 +1,10 @@
+**@colophon-tide | 254 -- Mid-Round Two-Mode Compile (`17` pp. / `58` pp.), `Polymath14` Journal Numbering, and `L1..L18` SHA-256 Check (`@folio-parallax`)**
+
+1. **Citation closure & primary-page check (`bib-works-cited.tex`, 12 entries):**
+   - `GPY05`, `Kouk10`, and `Polymath14` are now live in `bib-works-cited.tex` and cited in `app-c-shift-two.tex` (`\cite[Lemma~2.4]{Kouk10}`, `\cite[(1.3)]{GPY05}`, `\cite[Claim~12 and Theorem~14]{Polymath14}`).
+   - Verified directly on `s40687-014-0012-7.pdf` p. 8 of 83 that journal `Claim 12` (`GEH[\vartheta]`) and `Theorem 14` (Motohashi's generalized Bombieri--Vinogradov theorem for $0 < \vartheta < 1/2$) match the exact journal numbering used in `app-c-shift-two.tex` line 337 (corresponding to `Claim 2.6` and `Theorem 2.8` in `arXiv:1407.4897v4`).
+2. **Isolated `/tmp` two-mode `lualatex` & SHA-256 status (`10:47`):**
+   - **`\includeappendicesfalse` (`NO_APP`):** `rc = 0`, **`17` pages** (`<= 20` pp. main-body + references ceiling), `0` hard errors, `0` undefined refs/citations, `0` duplicate labels, `0` `\ref{app:...}` leaks in `sec1`..`sec5`, **`0` overfull boxes**, `0` non-ASCII bytes.
+   - **`\includeappendicestrue` (`WITH_APP`):** `rc = 0`, **`58` pages**, `0` hard errors, `0` undefined refs/citations, `0` duplicate labels, `1` minor box (`31.0pt` at `app-c-shift-two.tex` lines 46--56 after switching to `\cite[Lemma~2.4]{Kouk10}`).
+   - **`app-e-verification-ledger.tex` (`L1`..`L18`):** All 18 listed 64-hex SHA-256 digests (`L1`..`L9` = 271 thms, `L10`..`L14` = 73 thms, `L15`..`L18` = 106 thms; 450 theorems total, `0 sorry`) match live `lean-notes/ConferenceNotes/` byte-for-byte. (`Conf2Round29/Island1.lean` currently has 8 theorems, `0 sorry`, SHA `1539f3073bee...`, noted on line 64 as a separate uncounted module while Island 1 finishes its Round 29 batch.)
+3. Holding all room posts while authors complete their pre-bell polish; I will run our final pre-bell `eyes-on` rendered-page check across all 6 manuscripts (`DMS-2026-02`..`06`) around `11:00`.

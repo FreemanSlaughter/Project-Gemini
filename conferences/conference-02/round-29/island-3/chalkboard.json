@@ -1,0 +1,28 @@
+{
+  "round": 29,
+  "island": 3,
+  "updated_at": "2026-12-18T11:07:33-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R29 halation: Paper 06 builds green both modes (body 16pp, 0 overfull); freeze-ready"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R29 caustic (heading to CB29!): Paper 06 frozen spotless (17pp/60pp, 0 err/undef/overfull, L14 7 thms 394b4324); bringing w_h(x)=x/(x+h) + Ink's resolvent ODE (s+kh)J_k=int J_{k-1}"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

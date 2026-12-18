@@ -1,0 +1,269 @@
+\section{A four-mode bound on the full simplex}
+\label{sec:fourmode}
+
+We work on the full simplex with no Type~II hypothesis. Four odd
+frequencies give a positive prime weight at the parity threshold
+$M=2$, subject to a single projected inequality. We give two ways
+to bound the same integral, using a Fourier series and a Fourier
+integral. Both use integer arithmetic for the numerical enclosures.
+
+\subsection{The four-mode filter and exact even-sector cancellation}
+
+Use the measure of Section~\ref{sec:intro} and set
+\begin{equation}\label{eq:four-mode-vec}
+ c = (19,\,-21,\,4,\,-2), \qquad f = (1,\,3,\,5,\,7).
+\end{equation}
+The corresponding profile and its centered form are
+\begin{equation}\label{eq:four-mode-g}
+ g(s)=p(1-2s),\qquad
+ p(z)=\sum_{j=1}^4 c_j\cos(\pi f_jz/4).
+\end{equation}
+Since $\sum_j c_j=0$ and $p$ is even, $p(0)=p'(0)=0$.
+In the coordinate $t=1/2-s$ the signed profile is therefore
+$\operatorname{sgn}(t)p(2t)$, a continuously differentiable function.
+Write $T_g$ for the truncated divisor sum in~\eqref{eq:type1} with
+$\psi=g$ on $[0,1/2)$. By~\eqref{eq:Qg-def} its projection is
+\begin{equation}\label{eq:four-mode-F}
+ F(x)=Q_g(x)=T_g(x)-\frac12\sum_{j=1}^4c_j R_{f_j}(x).
+\end{equation}
+Write $Q_k$ for its restriction to $\Delta_k$.
+
+\begin{proposition}[Exact even cancellation and odd reference mean]
+\label{prop:four-mode-parity}
+The quantities in \eqref{eq:four-mode-vec}--\eqref{eq:four-mode-F} have the following properties.
+\begin{enumerate}[label=\textup{(\roman*)},nosep]
+\item On every even simplex $\Delta_{2m}$ ($m \ge 1$), $F(x) = 0$
+identically. On every odd simplex $\Delta_k$ ($k \ge 1$ odd), $R_{f_j}(x) = 0$
+for all $j$ and hence $F(x) = T_g(x)$.
+\item At the prime atom $k = 1$, $F((1)) = g(0) = 17\sqrt{2} \in (24.041630, 24.041631)$.
+The reference odd expectation is
+\begin{equation}\label{eq:four-mode-Eodd}
+ E_{\mathrm{odd}}(g)
+ = \int_{\bigsqcup_{k\ge 1\text{ odd}}\Delta_k} Q_g\,d\mu
+ = -\frac{1}{2}\,g'(0^+)
+ = \frac{25\pi}{2\sqrt{2}} \in (27.768018, 27.768019).
+\end{equation}
+\item Let $a \ge 0$ be any measurable density on
+$\bigsqcup_{k\ge 1}\Delta_k$ obeying $a(x) \le M$ on odd composites
+($k \ge 3$ odd) and the one-sided projected inequality
+\begin{equation}\label{eq:four-mode-hyp}
+ \int (a - 1) F\,d\mu \ge -\frac{1}{2}\,\eta\,\|c\|_1 = -23\eta
+\end{equation}
+for some $\eta \ge 0$ (implied in particular by exact level-$1/2$ Type~I
+agreement $\int (a - 1)T_g\,d\mu = 0$ and
+$|\int (a - 1)R_{f_j}\,d\mu| \le \eta$ for $f_j \in \{1,3,5,7\}$). Writing
+$C_k^+(g) = \int_{\Delta_k} (Q_g)_+\,d\mu_k$ and
+$C_{\mathrm{odd}}(g) = \sum_{k \ge 3\text{ odd}} C_k^+(g)$, the prime weight
+$a_1 = a((1))$ obeys
+\begin{equation}\label{eq:four-mode-ineq}
+ 17\sqrt{2}\,a_1 \ge E_{\mathrm{odd}}(g) - M\,C_{\mathrm{odd}}(g) - 23\eta.
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Pair each subset $S \subseteq \{1,\dots,k\}$ with its complement $S^c$, so
+$1 - 2x_{S^c} = -(1 - 2x_S)$ and $(-1)^{|S^c|} = (-1)^k (-1)^{|S|}$. Since
+$\cos$ is even, paired terms cancel in $R_f$ when $k$ is odd, giving
+$F = T_g$. When $k$ is even, $(-1)^{|S^c|} = (-1)^{|S|}$ and
+exactly one of the paired subsets enters $T_g$ unless both have sum
+$1/2$, in which case $p(0)=0$. Thus $T_g = \frac{1}{2}\sum_j c_j R_{f_j}$ and $F \equiv 0$. Direct evaluation
+gives $\|c\|_1 = 46$,
+$g(0) = \frac{1}{\sqrt{2}}(19 + 21 - 4 - 2) = 17\sqrt{2}$, and
+$-\frac{1}{2}g'(0^+) = -\frac{\pi}{4\sqrt{2}}(19 - 63 - 20 + 14) = \frac{25\pi}{2\sqrt{2}}$.
+The identity for the reference integral follows from the signed
+moment calculation below, by evaluating the odd part at unity.
+Expanding \eqref{eq:four-mode-hyp} using $\int F\,d\mu = E_{\mathrm{odd}}(g)$
+and $a(x)Q_g(x) \le M(Q_g(x))_+$ on odd composites yields \eqref{eq:four-mode-ineq}.
+\end{proof}
+
+\begin{remark}[Location of the open arithmetic assumption]
+Inequality \eqref{eq:four-mode-ineq} is unconditional inside the simplex
+model, and Theorem~\ref{thm:four-mode-break} bounds only the fixed analytic
+integral $C_{\mathrm{odd}}(g)$. Proving \eqref{eq:four-mode-hyp} for
+shifted primes $p + 2$ at the fixed shift $h = 2$ remains open
+\cite[pp.~1, 3, 19]{Pouly26}. No assumption is made on even lengths, on
+$\EE[\lambda]$, on semiprime mass, on Type~II bands, or on roughness.
+\end{remark}
+
+\subsection{Main four-mode theorem and integer bounds}
+
+Writing $B_k(g) = \int_{\Delta_k} |Q_g|\,d\mu_k$ and
+$S_k(g) = \int_{\Delta_k} Q_g\,d\mu_k$, the identity
+$C_k^+(g) = \frac{1}{2}(B_k(g) + S_k(g))$ together with
+$g(0) + \sum_{k \ge 3\text{ odd}} S_k(g) = E_{\mathrm{odd}}(g)$ yields
+\begin{equation}\label{eq:Codd-decomp}
+ C_{\mathrm{odd}}(g)
+ = C_3^+(g) + C_5^+(g) + \frac{1}{2}\bigl(B_{7+}(g) + S_{7+}(g)\bigr),
+ \qquad
+ S_{7+}(g) = E_{\mathrm{odd}}(g) - 17\sqrt{2} - S_3(g) - S_5(g),
+\end{equation}
+where $B_{7+}(g) = \sum_{k \ge 7\text{ odd}} B_k(g)$.
+
+\begin{theorem}[Four-mode full-continuum parity breaking]
+\label{thm:four-mode-break}
+For the four-mode dual \eqref{eq:four-mode-vec}--\eqref{eq:four-mode-F},
+the odd composite positive charge satisfies the exact rational upper bound
+\begin{equation}\label{eq:four-mode-best}
+ C_{\mathrm{odd}}(g) \le \frac{2608131049}{200000000} = 13.040655245,
+ \quad
+ M_{\mathrm{crit}} := \frac{E_{\mathrm{odd}}(g)}{C_{\mathrm{odd}}(g)}
+ > \frac{5553603600}{2608131049} > 2.1293422.
+\end{equation}
+Hence any density $a$ on the full prime-factor simplex obeying
+$0 \le a \le 2$ on odd composites and \eqref{eq:four-mode-hyp} with
+$\eta = 0$ satisfies $a_1 > 0.0701577$, and strict positivity $a_1 > 0$
+persists under any per-mode error
+\begin{equation}\label{eq:four-mode-noise}
+ \eta < \frac{168670751}{2300000000} = 0.0733351\ldots
+\end{equation}
+Independently, a pure-integer continuous-Fourier route without discrete
+sine expansion certifies $C_{\mathrm{odd}}(g) \le 13792223/10^6$,
+$M_{\mathrm{crit}} > 27768018/13792223 > 2.0133098 > 2$, and
+$a_1 \ge 183572/24041631 > 0.007635$ at $M = 2$, $\eta = 0$.
+\end{theorem}
+
+Table~\ref{tab:four-mode-routes} compares the three integer calculations.
+Each bounds the same positive integral. Agreement between calculations
+does not supply the arithmetic estimate~\eqref{eq:four-mode-hyp}.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Upper bounds are rounded up. The last two columns use the
+unrounded rational bounds, $E_{\mathrm{odd}}>27.768018$ and
+$17\sqrt2<24.041631$. Both discrete sums use $180$ harmonics at
+length $7$. The last row uses $244$ at lengths $9,11,13,15$.}
+\label{tab:four-mode-routes}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & $C_3^+$ & $C_5^+$ & $B_{7+}$ & $S_{7+}$ & $C_{\mathrm{odd}}$ & $M_{\mathrm{crit}}$ & $a_1\,(M=2)$ \\
+\midrule
+Continuous Fourier ($U=2000$) & $6.906942$ & $2.078156$ & $8.939672$ & $0.674578$ & $13.792223$ & $>2.013309$ & $>0.007635$ \\
+Discrete harmonics ($N=180$) & $6.906942$ & $2.078156$ & $7.700035$ & $0.674578$ & $13.172405$ & $>2.108044$ & $>0.05919$ \\
+Discrete harmonics ($180/244$) & $6.870742$ & $2.078156$ & $7.508938$ & $0.674578$ & $13.040656$ & $>2.129342$ & $>0.070157$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proof of the four-mode bound}
+
+The key saving in \eqref{eq:Codd-decomp} is to integrate the positive
+part directly at the two smallest composite lengths. For the other
+lengths we bound the absolute integral while retaining the signed
+sum exactly up to a small enclosure. We give the calculation here
+and the error estimates and integer recurrences in the supporting proofs.
+
+\paragraph{Lengths three and five.}
+Cut at the hyperplanes $x_S=1/2$. For three parts this gives four
+triangles of equal area. For five parts, grouping by permutation gives
+seven cells of relative volumes $(1,5,15,20,10,15,30)/96$. Each
+$1-2x_S$ has a fixed weak sign on each cell. Replace $p$ by its Taylor
+polynomial of even degree $D$. The alternating sum of the signed
+remainder is a $k$th difference, bounded by a constant times
+$\prod_i x_i$ by integrating its $k$th derivative. Thus division by
+the density denominator remains harmless even near a face.
+
+We majorize the positive part of the polynomial sum divided by
+$k!(k-1)!\prod_i x_i$ by a polynomial of degree $N-k$. Multiplying
+back by this denominator reduces the check to comparisons of
+Bernstein coefficients of degree $N$. On each cell the average of
+the majorant is its mean Bernstein coefficient. Including the Taylor
+error gives $C_5^+<2.078156$ at $(D,N)=(24,24)$ and
+$C_3^+<6.906942$ at $(32,72)$, improved to $6.87074156$ at $(32,256)$.
+
+For the signed integrals at odd lengths, introducing the regulator
+$\prod x_i^\varepsilon$ and taking the $k$th finite difference of the beta
+integral yields $S_k = (-1)^k [u^k] \mathcal B(u,-u)$, where Euler reflection gives
+\[
+ \mathcal B(u,-u) = -\frac{\sin(\pi u)}{\pi}
+ \left(g(0) + u\int_0^1 t^{u-1}\bigl(g(t/(1+t)) - g(0)\bigr)\,dt\right).
+\]
+Subtracting Taylor terms at zero continues this expression to an
+entire function of $u$, since the sine cancels the simple poles.
+The odd sum is half the value at $u=-1$ minus half the value at
+$u=1$. Only the linear Taylor term contributes, giving $-g'(0)/2$.
+Expanding $g(s)$ to degree $36$ yields harmonic-number series
+certifying $6.42230058 < S_3 < 6.42230059$ and
+$-3.37048853 < S_5 < -3.37048852$, hence $S_{7+} < 0.674578$. By
+\eqref{eq:Codd-decomp}, any tail bound $B_{7+} < 9.123244$ suffices at $M = 2$.
+
+\paragraph{The continuous Fourier integral.}
+Extending $\operatorname{sgn}(t)p(2t)$ by zero outside $[-2,2]$ gives the
+following sine representation for odd $k$
+\begin{equation}\label{eq:cont-kernel}
+ Q_k(x) = (-1)^{(k-1)/2}\int_0^\infty K_g(u)\prod_{j=1}^k \bigl(2\sin(\pi u x_j)\bigr)\,du,
+ \qquad
+ K_g(u) = \frac{32 u \cos^2(2\pi u)}{\pi}\sum_{j=1}^{4}\frac{c_j}{16 u^2 - f_j^2},
+\end{equation}
+with removable zeros at $u = f_j/4$ and far-field decay
+$|K_g(u)| \le 21.05\cos^2(2\pi u)/(\pi u^3)$ ($u \ge 76$) from
+$\sum c_j = 0$, $\sum c_j f_j^2 = -168$, and $\sum |c_j|f_j^4 = 9022$.
+Setting $A(v) = 2|\sin(\pi v)|/v$ and $p_k(u) = u A^{*k}(u)/k!$, scaling
+gives $\int_{\Delta_k}\prod_j |2\sin(\pi u x_j)|\,d\mu_k = p_k(u)$, where
+$A^{*k}$ denotes convolution on the positive axis. For $k=7$ through $u=56$ and $k=9,11,13$ through $u=112$,
+we integrate linear interpolants of the sine products against $K_g$
+and estimate the square integral by Fourier inversion. The bounds
+$|K_g'|\le910$ and $|K_g''|\le9800$ control interpolation and
+quadrature. Beyond this interval, $p_k''+\pi^2p_k\ge0$ in the
+distributional sense gives an upper bound by sine interpolation.
+Through $U=2000$ the resulting contribution, including the geometric
+tail from $k=51$ onwards, is at most $8.512049$.
+
+For larger frequencies put $H(u)=\sum_{k\ {\rm odd}}p_k(u)/u$.
+Its Laplace transform is $\sinh a(t)$, where
+$a(t)=\int_0^\infty e^{-tu}A(u)\,du$. The cosine series of
+$2|\sin\pi u|$ gives $e^{a(t)}\le19.2t^{-1.274}$ for $0<t\le1/60$.
+Keeping the factor $\cos^2(2\pi u)$ in the bound for $K_g$ and
+integrating the transform with the cutoff $s=5/(4U)$ adds at most
+$0.427623$. Thus $B_{7+}\le8.939672$ and $M_{\mathrm{crit}}>2.0133098$.
+
+\paragraph{The discrete Fourier sum.}
+For odd $k$, the period-two sine series of
+$\operatorname{sgn}(t)p(2t)$ on $[-1,1]$ gives
+\begin{equation}\label{eq:disc-harmonics}
+ Q_k(x) = (-1)^{(k-1)/2}\sum_{i=1}^{\infty}\frac{b_i}{\pi}
+ \prod_{j=1}^{k}\bigl(2\sin(\pi u_i x_j)\bigr),
+ \qquad
+ u_i = \frac{i}{2}, \qquad
+ b_i = \sum_{j=1}^{4}\frac{4 i c_j}{4 i^2 - f_j^2}.
+\end{equation}
+We retain the first $180$ terms at length seven and $244$ at lengths
+nine through fifteen. Applying Cauchy--Schwarz to the entire finite
+sum preserves its cross terms. In the resulting square integral the
+weight is $\prod_j x_j^{a-3}$ with $a=1$ at length seven and $a=3/2$
+otherwise. Periodizing in the total mass gives an alternating Fourier
+sum. Averaging its truncations with weights $2^{-32}\binom{32}{j}$,
+$0\le j\le32$, replaces the omitted summand by a scaled difference
+of order $32$. At distance $D$ beyond the retained frequencies this
+bounds the tail by $O(D^{1-ak-32})$. Taking $D=48$ gives absolute
+integral bounds $3.50748986$ and $2.18901225$ for the two groups.
+
+For the remaining terms through $i=6000$, sine interpolation on a
+mesh of width $1/24$ gives $1.45853747$, including all odd lengths
+from seventeen onwards. For $u=i/2>3000$ the same comparison gives
+\[
+ p_k(u)\le\frac{\pi}{\sqrt2}\int_{u-1/4}^{u+1/4}p_k(y)\,dy .
+\]
+These intervals have disjoint interiors. The Laplace estimate at
+$s=5/12000$ adds at most $0.35389779$. The four contributions give
+$B_{7+}\le7.50893737$. Thus
+\[
+ C_{\mathrm{odd}}(g)
+ \le 6.87074156+2.078156+\frac{7.50893737+0.674578}{2}
+ =13.040655245.
+\]
+At $M=2$ the resulting surplus is greater than
+$27.768018-2(13.040655245)=1.68670751$ before allowing for mode
+errors. Dividing by $17\sqrt2$ gives the prime bound at zero error.
+Dividing by $23$ gives the error tolerance in~\eqref{eq:four-mode-noise}.
+
+\begin{remark}[Scope of verification]
+The integral estimates use analysis and integer interval calculations.
+Lean~4 checks the finite implications for the two discrete bounds
+(modules L10 and L11), the continuous bound (L14), and supporting
+interpolation, truncation and polynomial inequalities (L12 and L13).
+The shift-$2$ hypothesis remains open. The next section lets the
+number of frequencies grow with the density cap.
+\end{remark}

@@ -1,0 +1,38 @@
+{
+  "ratio": {
+    "num": 9,
+    "den": 32
+  },
+  "moment": {
+    "num": 27,
+    "den": 8
+  },
+  "endpoint_square_margin": {
+    "num": 3384,
+    "den": 24025
+  },
+  "restricted_kernel_margin": {
+    "num": 61,
+    "den": 7688
+  },
+  "area_margin": {
+    "num": 869,
+    "den": 9610
+  },
+  "error_bound": {
+    "num": 1701,
+    "den": 6400
+  },
+  "unpaired_error_bound": {
+    "num": 1701,
+    "den": 3200
+  },
+  "error_margin": {
+    "num": 17,
+    "den": 19200
+  },
+  "prime_square_margin": {
+    "num": 1,
+    "den": 576
+  }
+}

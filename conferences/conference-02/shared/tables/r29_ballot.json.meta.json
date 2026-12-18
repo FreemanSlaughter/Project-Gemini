@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Uniform finite-bin proxy for the first-maximum deletion argument",
+  "note": "Checks deletion and integration of a small-coordinate envelope at J=1..7 and m=1..8. Continuous bounds in r29-ballot.md."
+}

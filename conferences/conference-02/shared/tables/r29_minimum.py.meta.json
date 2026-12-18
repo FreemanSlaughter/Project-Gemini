@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary arithmetic",
+  "framework": "t>=6, finite rough model, one lower estimate and gap two",
+  "note": "Complementary masses. The unrestricted reference density fails the same estimate."
+}

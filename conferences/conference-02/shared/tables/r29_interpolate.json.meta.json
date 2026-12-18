@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Full simplex uniform cap and Type I, fixed residue signs",
+  "note": "Power 233/20 with two subset-sum projections and gap two. Scalar checks only."
+}

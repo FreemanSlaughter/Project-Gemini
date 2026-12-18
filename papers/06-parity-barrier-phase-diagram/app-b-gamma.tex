@@ -1,0 +1,202 @@
+\subsection{Prescribing the signs of the two frequency groups}
+\label{app:gamma}
+
+We prove the fixed-sign assertion of Section~\ref{sec:phasediagram}.
+Throughout this subsection $0\le a\le M$ on the full simplex,
+$\alpha=3/2-\sqrt2$ and $d=23/48$. We give two estimates with
+different hypotheses. Using only~\eqref{eq:type1} for the constructed
+filter, we obtain
+\[
+ \left|P(\nu)-1+\frac{D(c)}{2\sqrt2}\right|
+ \ll M N^{-5\alpha/6}.
+\]
+With the additional inequality~\eqref{eq:gamma-mark} below, for
+each sufficiently large fixed $A$ we obtain another filter with
+error at most $C_A M N^{-\alpha}+C A^{-d}$, where $C$ is independent
+of $A$. In the second assertion take $M\le N$. In both cases
+$c_f$ has the sign of $\cos(\pi f/4)$ for every odd $0<f<N$.
+
+\paragraph{A continuation with one-sided curvature.}
+Write $z=1-2s$, and take $\delta=N^{-5/6}$ in the first assertion
+and $\delta=A/N$ in the second. Set $B=N\delta$. Let $\rho$
+be the gamma density of shape $d$ and scale $\delta/100$ on the
+positive axis. On $0\le z\le2$ define
+\[
+ G(z)=z\operatorname{erf}(z/\delta)
+       -a_\delta\int_0^{(z-1)_+}(z-1-u)\rho(u)\,du .
+\]
+Here $\operatorname{erf}(v)=2\pi^{-1/2}\int_0^v e^{-w^2}\,dw$.
+Choose $a_\delta$ so that $G(2)=0$. Then $a_\delta\to2$ since
+the first moment of $\rho$ is $d\delta/100$. Extend evenly and
+with sign reversal under translation by four. The integral changes
+no value on the physical interval $[-1,1]$.
+
+For $\omega=\pi f/4$, $f>0$ odd, and $v=\delta\omega$, twice
+integrating by parts gives the cosine coefficient $b_f$ as
+\[
+ \omega^2 b_f
+ =a_\delta\Re\{e^{\mathrm{i}\omega}(1-\mathrm{i}v/100)^{-d}\}
+ -(1+v^2/2)e^{-v^2/4}+O_J(\delta^J/(1+v)).
+\]
+Indeed $b_f=\int_0^2 G(z)\cos(\omega z)\,dz$. The second derivative
+is integrable. The two transforms are the gamma integral and the
+cosine integral of $4(1-w^2)e^{-w^2}/\sqrt\pi$ on the positive
+axis. After rescaling, the two discarded tails and their variations
+are $O_J(\delta^J)$ for every $J$, giving the stated error by
+one more integration by parts.
+
+Multiply by $\operatorname{sgn}\cos\omega$. Through $v=8$ the gamma
+transform differs from one by at most $dv/100\le1/25$ by its first
+moment. The signed outer term is at least
+$(19/10)(7/10-1/25)>5/4$ for small $\delta$, and the Gaussian term
+peaks at $2/\sqrt e<5/4$. For $v\ge8$ the phase moves by at most
+$23\pi/96$, leaving a signed cosine at least
+$\sin(\pi/96)\ge1/48$. The modulus is at least $(1+v)^{-d}$.
+The Gaussian term times $(1+v)^d$ is bounded by
+$(1+v)(1+v^2/2)e^{-v^2/4}$, decreasing from less than $1/100$
+at eight. Thus all the coefficients have the required signs.
+
+\paragraph{Smoothing and centering.}
+Multiply $b_f$ by $\chi(f/N)$, with $\chi$ smooth, even, one
+through $1/2$, positive on $(-1,1)$ and zero outside. This is
+convolution on the line with $NK(Nz)$, where the Fourier transform
+of $K$ in angular frequency is $\chi(4\xi/\pi)$. Thus $K$ is even
+and rapidly decreasing with unit integral and all moments
+of positive integer order zero. Subtract the value at zero times a normalized cosine sum with
+weights proportional to $\phi(f\delta)$, where $\phi$ is a fixed
+nonnegative smooth bump supported in $(1/4,1/2)$ with positive
+integral. We verify both the signs and the cost of this correction.
+
+On the center scale $u=z/\delta$ the smoothed first term is
+$\delta C_B(u)$, where
+\[
+ C_B= B K(B\,\cdot\,)*\big(u\operatorname{erf}(u)\big).
+\]
+Replacing the periodic continuation by the center formula and
+the two reflected integral terms on the line costs $O_J(N^{-J})$
+on $[-1,1]$ in every fixed derivative. Indeed the formulas agree
+through $|z|=2$ and grow at most linearly beyond. The functions
+$C_B(u)-|u|$ and all their one-sided derivatives decrease rapidly
+at infinity, uniformly for $B\ge1$. This follows by subtracting the
+affine branch before convolution and splitting at distance $|u|/2$.
+On compact sets all derivatives of $C_B$ are uniformly bounded
+by differentiation of the input. Taylor expansion at zero and
+the vanishing moments give $C_B(0)=O_J(B^{-J})$.
+
+The two integral terms after smoothing, on $|z|\le1$, have the form
+\[
+ -\frac{B^{-d}}{N}
+ \big[E_{N,B}(N(1-z))+E_{N,B}(N(1+z))\big],
+ \qquad |E_{N,B}^{(j)}(w)|\ll_{j,H}(1+w)^{-H}\quad(w\ge0).
+\]
+In fact at $z=1+u/N$ the unsmoothed integral is at most
+$C B^{-d}u^{1+d}/N$ by the density bound. Integrate this estimate
+against $|K^{(j)}(w+u)|$ for $u\ge0$. Localize each endpoint to
+distance at most $1/2$ from its end using a smooth cutoff equal to
+one up to distance $1/4$. The remainder is again rapidly small
+with all fixed derivatives.
+
+The value subtracted at zero is therefore
+$O_J(\delta B^{-J}+N^{-J})$. Each bump coefficient is $O(\delta)$
+after normalization, whereas $|b_f|\gg\delta^2$ on its support
+and $\chi=1$ there for $B$ large. Taking $B$ large first preserves
+every sign. The normalized bump and its derivatives in $u$ decrease
+faster than any power of $1+|u|$ on $|u|\le 3/(2\delta)$ by repeated
+summation by parts on the odd lattice. Finally divide by the value
+at $z=1$, which is $1+O(1/N)$ by $b_f=O(f^{-2})$ and the
+exponential approach of $G(1)$ to one. Normalization gives
+$\sum c_f=0$ and $\sum |c_f|=\sqrt2$ exactly.
+
+Before this last division, subtract $|z|$ from the centered profile
+with the localized endpoints removed. After multiplication by
+$\operatorname{sgn}(z)$ the difference is $\delta r(z/\delta)$.
+The bounds just proved permit a smooth taper outside $|z|\le1$,
+ending by $|z|=3/2$. At zero, exact centering and evenness give
+$r(u)=-u+O(u|u|)$. Both $r$ and $ur'(u)$ are continuously
+differentiable with integrable absolute values and second derivatives
+of bounded variation, uniformly in the scales. For the rapidly small
+remainder one can extend at $|z|=1$ by a polynomial matching four
+derivatives times the same cutoff. Three integrations by parts give
+the sine bounds in Appendix~\ref{app:fixedwidth}. Its dilation
+estimate therefore charges the center at most $O(M\delta^\alpha)$
+on odd composites, since the affine term cancels there.
+
+\paragraph{Endpoint estimates.}
+Write $v=x_S=(1-z_S)/2$. For the positive endpoint, split the
+range into $Nv\lesssim1$ and $Nv\asymp R$ for dyadic $R\ge1$
+by a smooth partition of unity. The first interval also uses $R=1$.
+After removing $B^{-d}/N$, each piece in $u=Nv/R$ has compact
+support and derivatives of every fixed order bounded by $O_H(R^{-H})$.
+Extend the first piece a bounded distance through zero by the same
+convolution formula and a cutoff. Multiply by $e^u$ and Fourier
+invert. The resulting expression for each original piece is a
+superposition of $e^{-(1-\mathrm{i}\xi)\lambda v}$ with
+$\lambda=N/R$ and density bounded by
+\[
+ C_H N^{-1} B^{-d} R^{-H}(1+|\xi|)^{-6}.
+\]
+By complement pairing the other endpoint has the same cost.
+The absolute subset transform of the exponential equals
+\[
+ F_{\lambda,\xi}(x)=\prod_i f_{\lambda,\xi}(x_i),\qquad
+ f_{\lambda,\xi}(x)=|1-e^{-(1-\mathrm{i}\xi)\lambda x}|.
+\]
+Marking one part as in Appendix~\ref{app:fixedwidth} bounds its
+reference integral by $C(1+\lambda)(1+|\xi|)^2$. Indeed for
+$y=\lambda x\le1$ use $\min(2,(1+|\xi|)y)$ and for $y>1$
+use $1+e^{-y}$ in the logarithmic integral. The cap now gives
+$O(MB^{-d})$ after summing the pieces. For $\delta=N^{-5/6}$
+we have $d/6>5\alpha/6$, so the center estimate suffices for
+the total cost. This proves the first assertion by~\eqref{eq:type1}
+and the definition of $D(c)$.
+
+\paragraph{An additional test on selected lists.}
+For $\delta=A/N$ one can remove the factor $M$ from the endpoint
+cost under a stronger assumption. Fix a smooth function $\psi$
+equal to one through $1/4$ and zero from $3/8$ onwards. Define
+\[
+ T_{\lambda,\xi}(x)=
+ \sum_S(-1)^{|S|}\psi(x_S)\prod_{i\in S}(1-f_{\lambda,\xi}(x_i)).
+\]
+Assume the single inequality
+\begin{equation}\label{eq:gamma-mark}
+ \int (a-1)
+ \left[\sum_{\substack{R=1,2,4,\ldots\\R\le\sqrt N}}
+ \frac{1}{NR^2}\int_{\mathbb R}
+ \frac{T_{N/R,\xi}}{(1+|\xi|)^6}\,d\xi\right]d\mu\le0 .
+\end{equation}
+This depends on the individual selected parts.
+Equation~\eqref{eq:type1} tests only their sum.
+
+Without $\psi$, the alternating sum is $F_{\lambda,\xi}$.
+For $\lambda\ge\sqrt N$, multiply $(1-\psi(v))e^{-\lambda v/2}$
+by a smooth cutoff beyond $v=1$, and extend by zero to $v<0$.
+Its Fourier density is $O(e^{-c\lambda}(1+|\eta|)^{-6})$ for an
+absolute $c>0$ by integration by parts. Restoring the exponential
+in the subset sum gives factors
+\[
+ \big|1-(1-f_{\lambda,\xi}(x))e^{(\lambda/2+\mathrm{i}\eta)x}\big|
+ \le 1+e^{-\lambda x/2},
+\]
+since $|1-f_{\lambda,\xi}(x)|\le e^{-\lambda x}$. For $\lambda x\le1$
+these factors are also $O((1+|\xi|+|\eta|)\lambda x)$ by subtraction
+at zero. The marked-part estimate and integration in $\eta$ therefore
+bound the reference integral of $|T_{\lambda,\xi}-F_{\lambda,\xi}|$
+by $O(\lambda(1+|\xi|)^2 e^{-c\lambda})$. Since $M\le N$,
+\eqref{eq:gamma-mark} and the reference bound for $F$ yield
+\[
+ \sum_{\substack{R=1,2,4,\ldots\\R\le\sqrt N}}
+ \frac1{NR^2}\int_{\mathbb R}
+ \frac{\int (a+1)F_{N/R,\xi}\,d\mu}{(1+|\xi|)^6}\,d\xi\ll1 .
+\]
+This pays for the endpoint pieces up to $\sqrt N$ at cost $O(A^{-d})$.
+The rest cost $O(MN^{-3})$ by the direct bound with $H=6$.
+Thus for some constants independent of $N,M$,
+\[
+ \left|P(\nu)-1+\frac{D(c)}{2\sqrt2}\right|
+ \le C_A MN^{-\alpha}+C A^{-d}.
+\]
+Choose $A$ first, then $N\ge C' M^{6+4\sqrt2}$, so the error is
+at most $1/8$. The gap bound $D(c)\le2$ gives
+$P(\nu)\ge 7/8-1/\sqrt2>1/8$. Both spectral and selected-list
+estimates for a fixed arithmetic shift remain open.

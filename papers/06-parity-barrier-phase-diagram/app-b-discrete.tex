@@ -1,0 +1,348 @@
+\subsection{The discrete four-mode certificate}
+\label{app:b-disc}
+
+All decimal bounds in this subsection are terminating rationals.
+Write $Q_k$ for the restriction of the projected kernel of
+Section~\ref{sec:fourmode} to odd length $k$, and put
+\[
+ S_k=\int Q_k\,d\mu_k,\qquad B_k=\int |Q_k|\,d\mu_k,\qquad
+ C_k^+=\int (Q_k)_+\,d\mu_k .
+\]
+We bound $C_k^+$ directly for $k=3,5$. At higher odd lengths we use
+$2C_k^+=B_k+S_k$. This keeps cancellation in the signed integral
+even where we estimate the absolute integral by a square mean.
+
+\paragraph{A polynomial bound on the two small simplices.}
+Put $p(z)=\sum_{j=1}^4c_j\cos(\pi f_j z/4)$ for the four coefficients
+and frequencies in Section~\ref{sec:fourmode}. Then
+\[
+ Q_k=\tfrac12\sum_S(-1)^{|S|}\operatorname{sgn}(z_S)p(z_S),
+ \qquad z_S=1-2x_S .
+\]
+Use uniform probability measure on the simplex, so the divisor in
+the integrand is $k!(k-1)!\prod_i x_i$. Replace $p$ by its Taylor
+polynomial of even degree $D$. The signed remainder has $k$ continuous
+derivatives across zero for $k\le D+1$. The alternating sum is an
+iterated difference with steps $2x_i$. Integrating the $k$th derivative
+over these steps and applying Taylor's theorem through degree $D+1$
+bounds the error after division by
+\[
+ e_{k,D}=\frac{2^{k-1}}{k!(k-1)!}
+ \sum_j\frac{|c_j|(11f_j/14)^{D+2}}{(D+2-k)!}.
+\]
+The same estimate holds after taking positive parts.
+
+Pair complements and retain $|S|\le(k-1)/2$ without the factor $1/2$.
+For triples cut at $x_i=1/2$, giving four triangles of equal area.
+For five parts use the following cells. Each string gives a vertex
+after division by its digit sum. The first six cells are in decreasing
+coordinate order and are permuted in all $120$ ways. In the last row
+choose the largest coordinate in five ways.
+\[
+\begin{array}{ccccc|r}
+\multicolumn{5}{c|}{\text{Vertices}} & 96\,\text{mass}\\ \hline
+11111&11110&22211&33222&21111&1\\
+11110&22211&11000&33222&21111&5\\
+11110&22211&11000&21111&21100&15\\
+11110&11000&21111&31110&21100&20\\
+11000&41111&21111&31110&21100&10\\
+11110&11100&22211&11000&21100&15\\
+20000&11000&10100&10010&10001&30
+\end{array}
+\]
+For each subset in use the vertex values of $z_S$ have one weak sign.
+The first six interiors have distinct patterns of pair signs and the
+last has a part above half. Their masses, obtained by absolute
+determinants of the normalized vertices with the indicated multiplicities,
+sum to one. This proves coverage up to null sets.
+
+Use barycentric coordinates $y$ on one cell. In the Bernstein basis
+$\binom{N}{a}y^a$, $|a|=N$, the coefficient of $(z\cdot y)^j$ is
+the elementary symmetric function of order $j$ on $a_i$ copies of
+$z_i$, divided by $\binom Nj$. Indeed condition $N$ independent
+draws with probabilities $y_i$ on their counts and use the first $j$
+draws. This gives outward coefficient bounds $q_a$ for the truncated
+kernel using the vertex signs. Write
+$\prod_i x_i=L^{-k}\sum_{|\gamma|=k}d_\gamma y^\gamma$ by clearing
+vertex denominators. A nonnegative Bernstein array $U$ of degree
+$N-k$ majorizes the normalized positive part if, for each $q_a>0$,
+\[
+ \sum_{\gamma\le a}d_\gamma\frac{a!}{(a-\gamma)!}U_{a-\gamma}
+ \ \ge\ \frac{L^k N!}{(N-k)!\,k!(k-1)!}\,q_a .
+\]
+Here multi-index factorials are products. This is coefficientwise
+comparison after multiplication by the divisor. The integral of the
+majorant is its mean coefficient. To reproduce the arrays, start at
+zero. Divide each row deficit by its row sum, rounding up to the
+next multiple of $10^{-10}$. Increment each entry by the largest
+such correction over incident rows, with a lower bound of minus the
+current entry. Update simultaneously. The final comparisons, after
+seven iterations for five parts and eight for triples, suffice for
+the certificate. With the error $e_{k,D}$ included the bounds are
+\[
+\begin{array}{c|rr|l}
+ k&D&N&\text{upper bound for } C_k^+\\ \hline
+ 3&32&72&6.906942\\
+ 3&32&256&6.87074156\\
+ 5&24&24&2.078156
+\end{array}
+\]
+
+\paragraph{Signed integrals.}
+Let $g(s)=p(1-2s)$ for $0\le s\le1/2$ and put $G(t)=g(t/(1+t))$.
+Multiply the measure by $\prod_i x_i^\epsilon$ for $\epsilon>0$.
+For fixed $k$, pairing across a smallest part gives
+$|Q_k|\ll_k\min_i x_i\le(\prod_i x_i)^{1/k}$, so dominated
+convergence applies. Group subsets by size and integrate the two
+blocks of the truncated sum $T_g$ by the Dirichlet integral. With the substitution
+$t=x_S/(1-x_S)$ the regularized integral is
+\[
+ \frac{\Gamma(1+\epsilon)^k}{k!\epsilon^k}
+ \sum_{j=0}^k(-1)^j\binom kj \mathcal B(j\epsilon,(k-j)\epsilon),
+ \quad \mathcal B(u,v)=
+ \frac{\int_0^1 t^{u-1}(1+t)^{-u-v}G(t)\,dt}{\Gamma(u)\Gamma(v)} .
+\]
+The pole $G(0)/u$ of the numerator cancels at zero, giving the empty
+and full subset terms by continuity. The difference extracts
+$S_k=(-1)^k[u^k]\mathcal B(u,-u)$. Reflection gives
+\[
+ \mathcal B(u,-u)=-\frac{\sin\pi u}{\pi}
+ \left[G(0)+u\int_0^1 t^{u-1}(G(t)-G(0))\,dt\right].
+\]
+Subtracting Taylor terms at zero continues the expression to an
+entire function, since the sine cancels all remaining poles.
+Thus the odd sum is $(\mathcal B(-1,1)-\mathcal B(1,-1))/2=-G'(0)/2$.
+Absolute integrability across lengths also follows from the harmonic
+bounds below. In particular
+\[
+\begin{aligned}
+ S_3&=-\pi^2G(0)/6+\int_0^1 (G(t)-G(0))\log t\,dt/t,\\
+ S_5&=\pi^4G(0)/120+
+ \int_0^1 (G(t)-G(0))(\log^3 t-\pi^2\log t)\,dt/(6t).
+\end{aligned}
+\]
+Expand $g$ through degree 36 at zero. The remainder divided by $t$
+is at most $\sum_j |c_j|(11f_j/7)^{37}/(37!\,2^{36})$ and each
+integral costs at most three times this bound. For each positive
+power $s^j$ expand $(1+t)^{-j}$ in $(1-t)/2$. The integral of term
+$n$ against $t^{j-1}$ is $2^{-j-n}/(j+n)$. For one or three factors
+of $-\log t$ multiply by $H_1$ or $H_1^3+3H_1H_2+2H_3$, respectively,
+where $H_r=\sum_{i=0}^n(j+i)^{-r}$, by beta differentiation.
+Omitting $n\ge80$ costs at most $9\cdot81^3/2^{80}$ per unit
+Taylor coefficient, using $H_r\le n+1$ and a geometric ratio below
+$2/3$. This yields
+\[
+ 6.42230058<S_3<6.42230059,\qquad
+ -3.37048853<S_5<-3.37048852.
+\]
+Subtracting these terms and $17\sqrt2$ from $25\pi/(2\sqrt2)$
+leaves $\sum_{k\ge7,\ k\ {\rm odd}}S_k<0.674578$.
+
+\paragraph{The finite harmonic sum.}
+Expand $\operatorname{sgn}(v)p(2v)$ on $[-1,1]$ with period two.
+Direct integration against $\sin(\pi i v)$, using
+$\cos(\pi(i\pm f_j/2))=0$, gives, for $u_i=i/2$,
+\[
+ Q_k=(-1)^{(k-1)/2}\sum_{i\ge1}\frac{b_i}{\pi}
+     \prod_{\ell=1}^k 2\sin(\pi u_i x_\ell),\qquad
+ b_i=\sum_{j=1}^4\frac{4i c_j}{4i^2-f_j^2}.
+\]
+The half in the subset formula cancels the factor two in the sine
+coefficient. Since $\sum c_j=0$, $b_i=O(i^{-3})$.
+
+For the prefix $Y$ through $N$ use $a=1$ at $k=7$ and $a=3/2$
+at the other lengths in the prefix calculation. Cauchy--Schwarz gives
+\[
+ \left(\int |Y|\,d\mu_k\right)^2\le
+ \frac{I_k}{(k!)^2}\int Y^2\prod_\ell x_\ell^{a-3}\,dx,\qquad
+ I_k=\int\prod_\ell x_\ell^{1-a}\,dx .
+\]
+Here $I_7=1/6!$ and otherwise $I_{2m+1}=(2\pi)^m/(2m-1)!!$.
+Allow the total to vary over $y>0$ in the last square integral.
+Multiply by $e^{-\pi ay}$, extend by zero to negative $y$, and
+periodize with period two. The translated terms at $y=1$ are
+nonnegative. Fourier inversion bounds the left side by
+\[
+ \frac{I_k e^{\pi a}\pi^{k-2}}{2(k!)^2}
+ \sum_{n\in\mathbb Z}(-1)^n
+ \sum_{i,j=1}^N b_i b_j\Re\bigl(Z_n(u_i,u_j)^k\bigr).
+\]
+With $z=a+\mathrm{i}n$, the normalized transform is
+\[
+\begin{aligned}
+ Z_n(u,v)&=\frac1\pi\int_0^\infty
+ 4\sin(\pi ux)\sin(\pi vx)x^{a-3}e^{-\pi zx}\,dx\\
+ &=c_a\int_{-u/2}^{u/2}\int_{-v/2}^{v/2}
+ (z-2\mathrm{i}(r+s))^{-a}\,ds\,dr,\qquad c_1=4,\quad c_{3/2}=2 .
+\end{aligned}
+\]
+The second formula follows by integrating exponentials over both
+frequency intervals. It gives absolute convergence of the Fourier
+series, and the convolutions are continuous at the points of evaluation.
+For $D(q)=F(z+\mathrm{i}q)+F(z-\mathrm{i}q)$ use $F(w)=w\log w$
+when $a=1$ and $F(w)=2\sqrt w$ otherwise, on the principal branches.
+Integration gives $D(u-v)-D(u+v)$ in the first case and its reversed
+difference in the second.
+
+Average symmetric truncations through $N+D_0+j$ with weights
+$2^{-r}\binom rj$, $D_0=48$, $r=32$. Reindexing each omitted
+alternating series at $N+D_0+1$ replaces the summand by its $r$th
+forward difference divided by $2^r$, up to sign. This difference
+averages the derivative over $r$ unit intervals. In the rectangle
+above, the imaginary part has modulus at least $n-N$ for $n>N$.
+Differentiating the $k$th power using the product rule gives the
+bound $(c_a uv)^k(ak)^{\overline r}(n-N)^{-ak-r}$, with rising
+factorial. Before the outside multiplier the two tails therefore
+cost at most
+\[
+ \frac{2c_a^k(ak)^{\overline r}
+       (\sum_{i=1}^N|b_i|u_i^k)^2}
+ {2^r(ak+r-1)D_0^{\lfloor ak+r-1\rfloor}} .
+\]
+
+\paragraph{Rounding the transforms.}
+Set $I=10^{60}$, $L=10^{48}$ at $N=180$ and $L=10^{52}$ at $N=244$.
+The arguments of $F$ are $a+\mathrm{i}b/2$ with $|b|\le880$ or
+$1136$, respectively. Only the square root is used at $N=244$.
+For $a=1$ reduce logarithms to at most 19 copies of $\log 2$ and a
+logarithm on $[1,2]$. Use the inverse hyperbolic tangent series
+through degree 133 at arguments at most $1/3$. For arctangents
+reduce by reflection and subtraction of $\pi/4$ to arguments at
+most $1/2$, then use 105 terms. With each term rounded down in
+units of $I^{-1}$, the geometric tails and rounding cost at most
+$135/I$ per reduced logarithm and $110/I$ per angle, using Machin's
+formula for $\pi$. After multiplication the error in $F$ is below
+$10^7/I$. For $a=3/2$ use nested integer roots of
+$\sqrt{9+b^2}\pm3$. The zero component is exact and other outer
+radicands exceed $0.16$. Thus flooring the inner root costs less
+than $2/I$ after the second root. Rounding components to $1/L$
+gives error below $10/L$ in each assembled $Z_n$.
+
+Both exact and rounded entries have modulus below 1000. Indeed
+Cauchy--Schwarz on the defining integral and a split at $1/(\pi u)$
+give diagonal bounds $8u$ and $(8/3+8)\sqrt{u/\pi}$, respectively.
+Since $|b_i|<99$ on these ranges, telescoping products bounds
+rounding in the double sum over all retained frequencies by
+\[
+ (2(N+D_0+r)+1)N^2(k+2)\frac{10}{L}\,100^2\,1000^{k-1}.
+\]
+The remaining powers are evaluated by integer multiplication,
+$e^{\pi a}$ by 40 Taylor terms and twice the next term, and the
+last square roots by upward rounding.
+
+\paragraph{The remaining half-integer samples.}
+For $A(u)=2|\sin\pi u|/u$ on $u>0$, write
+$P_k=A^{*k}/k!$ and $p_k(u)=uP_k(u)$. Rescaling the simplex
+gives $p_k(u)$ as the absolute product integral. Marking one part
+by $u=\sum_\ell ux_\ell$ gives $p_k=p_1*P_{k-1}$, with $P_0$
+the unit mass at zero. Extend by zero on the negative axis.
+Then $p_1''+\pi^2p_1$ is a positive atomic measure, so
+$p_k''+\pi^2p_k\ge0$. On intervals of length $h=1/24$ the
+Dirichlet Green kernel for $-d^2/du^2-\pi^2$ is positive. Hence
+$p_k$ is bounded above by sine interpolation and thus by ordinary
+linear interpolation times $c=(1-\pi^2h^2/6)^{-1}$.
+
+Write $u=(j+t)h$ with $0\le t\le1$. For $j\ge1$ divide by $u$.
+For endpoint bounds $l,r$ on $P_k$ this gives
+$c((1-t)l+tr+(r-l)_+/(4j))$, using $t(1-t)\le1/4$.
+On the initial interval use $(2\pi)^kh^{k-1}/(k!(k-1)!)$.
+To evaluate the next convolution at $ih$, put
+$z_b=2|\sin(\pi bh)|$ and $b=i-j$. Integrating the two linear
+bounds gives weights $c^2h(2z_b+z_{b-1})/6$ and
+$c^2h(z_b+2z_{b-1})/6$ on the corrected endpoints. Round nodes
+and weights up to multiples of $10^{-25}$, using the exact peak
+$z_{12}=2$ and upper Taylor bounds on the increasing quadrant.
+Sum through $i=6000$ in harmonic index, i.e., $u=3000$.
+Beyond length 71 use
+\[
+ p_k(u)\le 2\cdot18^{k-1}/(k-1)!,\qquad
+ \int_0^{3000}A(v)\,dv\le2\pi+(4/\pi)(1+\log3000)<18 ,
+\]
+by bounding each unit interval after the first by its periodic
+mean times the largest reciprocal. The resulting tail is geometric
+after replacing successive ratios by $18/72$.
+
+\paragraph{The infinite sample tail.}
+For $u=i/2>U=3000$ use $|b_i|/\pi\le21.05/(4\pi u^3)$ by
+$\sum c_j f_j^2=-168$ and $\sum |c_j| f_j^4=9022$.
+Sine interpolation at the midpoint gives
+$p_k(u+v)+p_k(u-v)\ge2\cos(\pi v)p_k(u)$ for $0\le v\le1/4$.
+Integrate in $v$ and use the disjoint interiors of the resulting
+intervals. With $H=\sum_{k\ {\rm odd}}P_k$ the cost is at most
+\[
+ \frac{21.05}{4\sqrt2}\left(1+\frac1{4U}\right)^3
+ \int_U^\infty H(y)y^{-2}\,dy .
+\]
+The Laplace transform of $H$ is $\sinh a(t)$, where for $0<t\le1/60$
+the cosine series of $2|\sin\pi x|$ gives
+\[
+ a(t)=\int_0^\infty e^{-tx}A(x)\,dx
+ =\frac4\pi\sum_{n\ge1}\frac{\log(1+(2\pi n/t)^2)}{4n^2-1}.
+\]
+Indeed integrate $1-\cos(2\pi nx)$ against $e^{-tx}/x$ by
+differentiation in frequency. Summation by parts gives the upper bound
+\[
+ \frac4\pi\left(\log(2\pi/t)+
+ \sum_{n\ge1}\frac{\log(1+1/n)}{2n+1}+\frac{t^2}{8\pi^2}\right).
+\]
+After 64 terms the remaining sum costs at most $1/128$ by integration.
+Bounding logs and exponentials by Taylor series with geometric
+remainders gives $e^{a(t)}\le19.2t^{-1.274}$.
+For $s=5/(4U)$,
+\[
+ \frac{\ind_{\{y\ge U\}}}{y^2}\le
+ \int_0^s t e^{-ty}\,dt+\frac9{4U^2}e^{-sy},
+\]
+since the omitted integral is $(1+sy)e^{-sy}/y^2$.
+Thus the integral against $H$ costs at most
+$9.6s^{363/500}(500/363+36/25)$, giving $0.35389779$
+after the prefactor.
+
+\paragraph{The oscillating integral beyond 2000.}
+For the continuous calculation of Section~\ref{sec:fourmode}, the
+same argument applies with $U=2000$ and the factor $\cos^2(2\pi u)$
+retained. The Laplace transform of $H(u)\cos^2(2\pi u)$ is
+\[
+ \tfrac12\big(\sinh a(t)+\Re\sinh a(t-4\pi\mathrm{i})\big)
+ \le\tfrac14(19.2t^{-1.274}+21t^{-1/10}).
+\]
+Indeed, in $\Re a(t-4\pi\mathrm{i})$ the first unit interval
+contributes at most $1/2$ in modulus by monotonicity of
+$e^{-tx}A(x)$ there and the bound $1/(4\pi)$ on the cosine primitive.
+On $x\ge1$ the periodic numerator $2|\sin\pi x|\cos(4\pi x)$ has
+mean $-4/(15\pi)$. Its centered primitive from one vanishes at each
+integer and is bounded by $2.1$. Integration by parts against
+$e^{-tx}/x$, splitting the mean integral at $1/t$, thus gives
+$|\Re a(t-4\pi\mathrm{i})|\le3+\log(1/t)/10$.
+Apply $|\Re\sinh z|\le e^{|\Re z|}/2$.
+With $s=5/(4U)$ the preceding cutoff now bounds the contribution by
+\[
+ \frac{21.05}{4\pi}\left[
+ 19.2s^{363/500}\left(\frac{500}{363}+\frac{36}{25}\right)
+ +21s^{19/10}\left(\frac{10}{19}+\frac{36}{25}\right)\right]
+ <0.427623.
+\]
+For each rational power $s^{p/q}$ the calculation takes the least
+multiple of $10^{-10}$ whose $q$th power is at least $s^p$.
+
+\paragraph{Assembly.}
+In the first calculation keep 180 harmonics at odd lengths 7 through
+13. In the second keep 180 at length 7 and 244 at odd lengths 9
+through 15. All remaining harmonics start at one for larger lengths.
+The following entries round upward.
+\[
+\begin{array}{lrr}
+ &\text{First}&\text{Second}\\ \hline
+ \text{Finite square means}&5.59163021&3.50748986+2.18901225\\
+ \text{Remaining samples through }6000&1.75450632&1.45853747\\
+ \text{Infinite sample tail}&0.35389779&0.35389779\\ \hline
+ B_{7+}&7.70003432&7.50893737\\
+ C_3^++C_5^++(B_{7+}+0.674578)/2&13.17240416&13.040655245
+\end{array}
+\]
+Dividing $27.768018$ by these last bounds gives
+$347100225/164655052$ and $5553603600/2608131049$, respectively.
+The latter gives $P(\nu)>0.0701577$ at $M=2$ with nonpositive
+signed mode deviation. These divisions check the numerical consequence
+of the assumed projection. They supply no estimate for its deviation
+at a fixed arithmetic shift.

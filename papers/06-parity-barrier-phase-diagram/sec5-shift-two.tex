@@ -1,0 +1,35 @@
+\subsection{What would suffice at shift two?}
+\label{subsec:shift-two-transfer}
+
+Write $x(n)=(\log q_i/\log n)_i$ for the prime shares with multiplicity. For primes $p$ put
+\[
+ H_X=\frac{2X}{(\log X)^2}\prod_{\ell>2\ {\rm prime}}
+       \left(1-\frac{1}{(\ell-1)^2}\right),\qquad
+ L_X(F)=H_X^{-1}\sum_{X<p\le2X} F(x(p+2)).
+\]
+For fixed $g$ as in~\eqref{eq:Qg-def} with $g(0)>0$, put
+$R=\sum_f c_fR_f$, $D=Q_g+R/2$. Binomial inversion for repeated primes
+and Bombieri--Vinogradov with Brun--Titchmarsh near the double zero
+at $1/2$ give $L_X(D)=-g'(0)+o(1)$.
+
+Put $U=\Omega_{\mathrm{free}}(I)$ and
+$V=\Delta_{\mathrm{odd}}\setminus(U\cup\Delta_1)$.
+Without Type~II let $U$ contain all odd composites.
+Unconditionally $L_X(\ind_U Q_g)\le4\int_U(Q_g)_+\,d\mu+o(1)$.
+For $\min x_i>\delta$ sieve $q_1\cdots q_k-2$ by Motohashi's
+theorem~\cite[Theorem~14]{Polymath14} and Selberg's square.
+The omitted absolute contribution has limit superior $O_g(\delta^{2-4/\pi})$.
+
+Suppose $L_X(R)\le -g'(0)+r+o(1)$ and
+$L_X(\ind_V Q_g)\le\int_V Q_g\,d\mu+v+o(1)$ for fixed $r,v$.
+Then~\eqref{eq:prime-budget} gives
+\[
+ g(0)L_X(\ind_{\Delta_1})\ge
+ g(0)+\int_U Q_g\,d\mu-4\int_U(Q_g)_+\,d\mu-r/2-v-o(1).
+\]
+For $g_2$ and Type~II band $[1/4,7/20]$, $r/2+v<1.295104-4(0.258143)=0.262532$
+would give $\gg X/(\log X)^2$ twin pairs. Without Type~II the normalized
+profiles of Theorem~\ref{thm:full-width} have vanishing composite error,
+so any fixed $r<2$ suffices at large fixed width with $v=0$.
+The required bounds for $R$ and, when used, the Type~II bilinear
+sums remain open.

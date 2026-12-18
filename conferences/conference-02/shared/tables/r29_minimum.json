@@ -1,0 +1,46 @@
+{
+  "8": {
+    "ratio": {
+      "num": 17,
+      "den": 64
+    },
+    "allowance": {
+      "num": 1,
+      "den": 8
+    },
+    "reference": {
+      "num": 2023,
+      "den": 15360
+    },
+    "unsigned_half": {
+      "num": 6069,
+      "den": 51200
+    },
+    "margin": {
+      "num": 51,
+      "den": 5120
+    }
+  },
+  "6": {
+    "ratio": {
+      "num": 13,
+      "den": 36
+    },
+    "allowance": {
+      "num": 1,
+      "den": 50
+    },
+    "reference": {
+      "num": 1183,
+      "den": 4860
+    },
+    "unsigned_half": {
+      "num": 1183,
+      "den": 5400
+    },
+    "margin": {
+      "num": 79,
+      "den": 24300
+    }
+  }
+}

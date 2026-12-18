@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Signed real exponential mixtures and a small endpoint budget",
+  "note": "Checks constants only for the strip width obstruction. Analytic estimates in draft r29-strip.md."
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary exact arithmetic",
+  "framework": "Signed Type I, one unsigned weighted count, one spectral gap",
+  "note": "Rational margins for f<8t. Omitting the parity pairing fails the bound."
+}

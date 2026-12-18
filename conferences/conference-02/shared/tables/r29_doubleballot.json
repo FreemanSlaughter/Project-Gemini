@@ -1,0 +1,2132 @@
+[
+  {
+    "k": 3,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 0,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": 1,
+      "den": 6
+    },
+    "envelope": {
+      "num": 7,
+      "den": 6
+    },
+    "probability": {
+      "num": 7,
+      "den": 8
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 1,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": -1,
+      "den": 6
+    },
+    "envelope": {
+      "num": 4,
+      "den": 3
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 2,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 4,
+      "den": 3
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 0,
+    "bridge_slack": 2,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 1,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 2,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": -1,
+      "den": 24
+    },
+    "envelope": {
+      "num": 67,
+      "den": 12
+    },
+    "probability": {
+      "num": 67,
+      "den": 128
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 3,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 1,
+      "den": 12
+    },
+    "envelope": {
+      "num": 235,
+      "den": 24
+    },
+    "probability": {
+      "num": 235,
+      "den": 256
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 4,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": -1,
+      "den": 48
+    },
+    "envelope": {
+      "num": 511,
+      "den": 48
+    },
+    "probability": {
+      "num": 511,
+      "den": 512
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 5,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": -1,
+      "den": 48
+    },
+    "envelope": {
+      "num": 32,
+      "den": 3
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 0,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 1,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 2,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 3,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 1,
+      "den": 24
+    },
+    "envelope": {
+      "num": 57,
+      "den": 8
+    },
+    "probability": {
+      "num": 171,
+      "den": 500
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 4,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 1,
+      "den": 6
+    },
+    "envelope": {
+      "num": 49,
+      "den": 3
+    },
+    "probability": {
+      "num": 98,
+      "den": 125
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 5,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": 9,
+      "den": 16
+    },
+    "envelope": {
+      "num": 973,
+      "den": 48
+    },
+    "probability": {
+      "num": 973,
+      "den": 1000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 6,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 9,
+      "den": 16
+    },
+    "envelope": {
+      "num": 125,
+      "den": 6
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 0,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 1,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 2,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 3,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 4,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": -25,
+      "den": 48
+    },
+    "envelope": {
+      "num": 637,
+      "den": 48
+    },
+    "probability": {
+      "num": 49,
+      "den": 169
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 5,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 5,
+      "den": 2
+    },
+    "envelope": {
+      "num": 1645,
+      "den": 48
+    },
+    "probability": {
+      "num": 1645,
+      "den": 2197
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 6,
+    "bridge_slack": 10,
+    "signed_kernel": {
+      "num": 23,
+      "den": 6
+    },
+    "envelope": {
+      "num": 711,
+      "den": 16
+    },
+    "probability": {
+      "num": 2133,
+      "den": 2197
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 3,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 7,
+    "bridge_slack": 11,
+    "signed_kernel": {
+      "num": 4,
+      "den": 3
+    },
+    "envelope": {
+      "num": 2197,
+      "den": 48
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 0,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 1,
+      "den": 120
+    },
+    "envelope": {
+      "num": 31,
+      "den": 120
+    },
+    "probability": {
+      "num": 31,
+      "den": 32
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 1,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": -1,
+      "den": 120
+    },
+    "envelope": {
+      "num": 4,
+      "den": 15
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 2,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 4,
+      "den": 15
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 0,
+    "bridge_slack": 2,
+    "signed_kernel": {
+      "num": 17,
+      "den": 1280
+    },
+    "envelope": {
+      "num": 627,
+      "den": 1280
+    },
+    "probability": {
+      "num": 1881,
+      "den": 32768
+    },
+    "uniform_bound": {
+      "num": 3078,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 1,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": -1,
+      "den": 32
+    },
+    "envelope": {
+      "num": 12211,
+      "den": 3840
+    },
+    "probability": {
+      "num": 12211,
+      "den": 32768
+    },
+    "uniform_bound": {
+      "num": 3124,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 2,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": 47,
+      "den": 3840
+    },
+    "envelope": {
+      "num": 7471,
+      "den": 960
+    },
+    "probability": {
+      "num": 7471,
+      "den": 8192
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 3,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 13,
+      "den": 1920
+    },
+    "envelope": {
+      "num": 1625,
+      "den": 192
+    },
+    "probability": {
+      "num": 8125,
+      "den": 8192
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 4,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": -1,
+      "den": 1280
+    },
+    "envelope": {
+      "num": 32767,
+      "den": 3840
+    },
+    "probability": {
+      "num": 32767,
+      "den": 32768
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 5,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": -1,
+      "den": 3840
+    },
+    "envelope": {
+      "num": 128,
+      "den": 15
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 0,
+    "bridge_slack": 1,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 2642,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 1,
+    "bridge_slack": 2,
+    "signed_kernel": {
+      "num": 13,
+      "den": 1920
+    },
+    "envelope": {
+      "num": 205,
+      "den": 48
+    },
+    "probability": {
+      "num": 41,
+      "den": 250
+    },
+    "uniform_bound": {
+      "num": 3078,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 2,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": 43,
+      "den": 1920
+    },
+    "envelope": {
+      "num": 273,
+      "den": 20
+    },
+    "probability": {
+      "num": 1638,
+      "den": 3125
+    },
+    "uniform_bound": {
+      "num": 3124,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 3,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": 7,
+      "den": 384
+    },
+    "envelope": {
+      "num": 13931,
+      "den": 640
+    },
+    "probability": {
+      "num": 41793,
+      "den": 50000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 4,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 97,
+      "den": 1920
+    },
+    "envelope": {
+      "num": 48461,
+      "den": 1920
+    },
+    "probability": {
+      "num": 48461,
+      "den": 50000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 5,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 27,
+      "den": 256
+    },
+    "envelope": {
+      "num": 99757,
+      "den": 3840
+    },
+    "probability": {
+      "num": 99757,
+      "den": 100000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 6,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 81,
+      "den": 1280
+    },
+    "envelope": {
+      "num": 625,
+      "den": 24
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 0,
+    "bridge_slack": 2,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 3078,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 1,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 0,
+      "den": 1
+    },
+    "probability": {
+      "num": 0,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 3124,
+      "den": 3125
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 2,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": -259,
+      "den": 640
+    },
+    "envelope": {
+      "num": 6183,
+      "den": 640
+    },
+    "probability": {
+      "num": 37098,
+      "den": 371293
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 3,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": -1981,
+      "den": 1920
+    },
+    "envelope": {
+      "num": 26201,
+      "den": 640
+    },
+    "probability": {
+      "num": 157206,
+      "den": 371293
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 4,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 5891,
+      "den": 3840
+    },
+    "envelope": {
+      "num": 95599,
+      "den": 1280
+    },
+    "probability": {
+      "num": 286797,
+      "den": 371293
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 5,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 125,
+      "den": 48
+    },
+    "envelope": {
+      "num": 354557,
+      "den": 3840
+    },
+    "probability": {
+      "num": 354557,
+      "den": 371293
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 6,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": 169,
+      "den": 120
+    },
+    "envelope": {
+      "num": 123423,
+      "den": 1280
+    },
+    "probability": {
+      "num": 370269,
+      "den": 371293
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 5,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 7,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 4,
+      "den": 15
+    },
+    "envelope": {
+      "num": 371293,
+      "den": 3840
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 0,
+    "bridge_slack": 11,
+    "signed_kernel": {
+      "num": 1,
+      "den": 5040
+    },
+    "envelope": {
+      "num": 127,
+      "den": 5040
+    },
+    "probability": {
+      "num": 127,
+      "den": 128
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 1,
+    "bridge_slack": 12,
+    "signed_kernel": {
+      "num": -1,
+      "den": 5040
+    },
+    "envelope": {
+      "num": 8,
+      "den": 315
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      -2,
+      0
+    ],
+    "a": 2,
+    "bridge_slack": 13,
+    "signed_kernel": {
+      "num": 0,
+      "den": 1
+    },
+    "envelope": {
+      "num": 8,
+      "den": 315
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 0,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": -13,
+      "den": 645120
+    },
+    "envelope": {
+      "num": 396467,
+      "den": 645120
+    },
+    "probability": {
+      "num": 396467,
+      "den": 2097152
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 1,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": -67,
+      "den": 92160
+    },
+    "envelope": {
+      "num": 603593,
+      "den": 322560
+    },
+    "probability": {
+      "num": 603593,
+      "den": 1048576
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 2,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": 23,
+      "den": 40320
+    },
+    "envelope": {
+      "num": 514963,
+      "den": 161280
+    },
+    "probability": {
+      "num": 514963,
+      "den": 524288
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 3,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 1,
+      "den": 5376
+    },
+    "envelope": {
+      "num": 23277,
+      "den": 7168
+    },
+    "probability": {
+      "num": 1047465,
+      "den": 1048576
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 4,
+    "bridge_slack": 10,
+    "signed_kernel": {
+      "num": -1,
+      "den": 129024
+    },
+    "envelope": {
+      "num": 299593,
+      "den": 92160
+    },
+    "probability": {
+      "num": 2097151,
+      "den": 2097152
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      1,
+      0,
+      -3,
+      1,
+      2,
+      -1
+    ],
+    "a": 5,
+    "bridge_slack": 11,
+    "signed_kernel": {
+      "num": -1,
+      "den": 645120
+    },
+    "envelope": {
+      "num": 1024,
+      "den": 315
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 0,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": -13,
+      "den": 26880
+    },
+    "envelope": {
+      "num": 10727,
+      "den": 2240
+    },
+    "probability": {
+      "num": 96543,
+      "den": 312500
+    },
+    "uniform_bound": {
+      "num": 823380,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 1,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 299,
+      "den": 43008
+    },
+    "envelope": {
+      "num": 141775,
+      "den": 14336
+    },
+    "probability": {
+      "num": 51039,
+      "den": 80000
+    },
+    "uniform_bound": {
+      "num": 823542,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 2,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 47,
+      "den": 14336
+    },
+    "envelope": {
+      "num": 120963,
+      "den": 8960
+    },
+    "probability": {
+      "num": 1088667,
+      "den": 1250000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 3,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": -17,
+      "den": 46080
+    },
+    "envelope": {
+      "num": 1618009,
+      "den": 107520
+    },
+    "probability": {
+      "num": 4854027,
+      "den": 5000000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 4,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": 761,
+      "den": 161280
+    },
+    "envelope": {
+      "num": 355789,
+      "den": 23040
+    },
+    "probability": {
+      "num": 2490523,
+      "den": 2500000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 5,
+    "bridge_slack": 9,
+    "signed_kernel": {
+      "num": 81,
+      "den": 10240
+    },
+    "envelope": {
+      "num": 1428259,
+      "den": 92160
+    },
+    "probability": {
+      "num": 9997813,
+      "den": 10000000
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      3,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      3
+    ],
+    "a": 6,
+    "bridge_slack": 10,
+    "signed_kernel": {
+      "num": 243,
+      "den": 71680
+    },
+    "envelope": {
+      "num": 15625,
+      "den": 1008
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 0,
+    "bridge_slack": 1,
+    "signed_kernel": {
+      "num": 3257,
+      "den": 80640
+    },
+    "envelope": {
+      "num": 46777,
+      "den": 26880
+    },
+    "probability": {
+      "num": 1122648,
+      "den": 62748517
+    },
+    "uniform_bound": {
+      "num": 604130,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 1,
+    "bridge_slack": 2,
+    "signed_kernel": {
+      "num": -3721,
+      "den": 46080
+    },
+    "envelope": {
+      "num": 1514903,
+      "den": 107520
+    },
+    "probability": {
+      "num": 699186,
+      "den": 4826809
+    },
+    "uniform_bound": {
+      "num": 777990,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 2,
+    "bridge_slack": 3,
+    "signed_kernel": {
+      "num": -145121,
+      "den": 322560
+    },
+    "envelope": {
+      "num": 12519,
+      "den": 280
+    },
+    "probability": {
+      "num": 2218752,
+      "den": 4826809
+    },
+    "uniform_bound": {
+      "num": 819060,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 3,
+    "bridge_slack": 4,
+    "signed_kernel": {
+      "num": 241,
+      "den": 17920
+    },
+    "envelope": {
+      "num": 8177149,
+      "den": 107520
+    },
+    "probability": {
+      "num": 49062894,
+      "den": 62748517
+    },
+    "uniform_bound": {
+      "num": 823380,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 4,
+    "bridge_slack": 5,
+    "signed_kernel": {
+      "num": 591179,
+      "den": 645120
+    },
+    "envelope": {
+      "num": 8446963,
+      "den": 92160
+    },
+    "probability": {
+      "num": 59128741,
+      "den": 62748517
+    },
+    "uniform_bound": {
+      "num": 823542,
+      "den": 823543
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 5,
+    "bridge_slack": 6,
+    "signed_kernel": {
+      "num": 59,
+      "den": 96
+    },
+    "envelope": {
+      "num": 988379,
+      "den": 10240
+    },
+    "probability": {
+      "num": 62267877,
+      "den": 62748517
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 6,
+    "bridge_slack": 7,
+    "signed_kernel": {
+      "num": 331,
+      "den": 1680
+    },
+    "envelope": {
+      "num": 6970237,
+      "den": 71680
+    },
+    "probability": {
+      "num": 62732133,
+      "den": 62748517
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  {
+    "k": 7,
+    "bins": [
+      2,
+      0,
+      -1,
+      3,
+      1,
+      0,
+      -2,
+      4
+    ],
+    "a": 7,
+    "bridge_slack": 8,
+    "signed_kernel": {
+      "num": 8,
+      "den": 315
+    },
+    "envelope": {
+      "num": 62748517,
+      "den": 645120
+    },
+    "probability": {
+      "num": 1,
+      "den": 1
+    },
+    "uniform_bound": {
+      "num": 1,
+      "den": 1
+    }
+  }
+]

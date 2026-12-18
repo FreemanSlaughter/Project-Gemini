@@ -1,0 +1,26 @@
+{
+  "floor": {
+    "num": 1,
+    "den": 27
+  },
+  "keep": {
+    "num": 1,
+    "den": 2
+  },
+  "phase": {
+    "num": 1,
+    "den": 48
+  },
+  "coef": {
+    "num": 1,
+    "den": 32
+  },
+  "count": {
+    "num": 1,
+    "den": 64
+  },
+  "tail": {
+    "num": 1,
+    "den": 2560
+  }
+}

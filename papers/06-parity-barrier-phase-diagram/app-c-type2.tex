@@ -1,0 +1,279 @@
+\subsection{Supporting proofs for middle-band Type~II bounds}
+\label{app:type2}
+
+This subsection records the complete analytic reductions, exact rational
+enclosure tables, discrete Farkas certificates, negative-control checks,
+and Lean~4 theorem correspondences underlying
+Theorem~\ref{thm:type2-fusion} in Section~\ref{sec:type2}.
+
+\subsubsection[The fifteen classes in the strip]{The $15$ classes in the strip $I = [1/4, b]$}
+Let $b \in \{1/3, 7/20\}$ and set $w := b - 1/4 \in \{1/12, 1/10\}$.  For
+any $x = (x_1, \dots, x_k) \in \Omega_{\mathrm{free}}(I)$ with $k \ge 3$
+odd, write $B = \{i : x_i > b\}$ for the big parts.  Because
+$x_S \notin [1/4, b]$ for every $S \subsetneq [k]$, we have $|B| \le 2$
+(for $b \ge 1/3$, three big parts cannot fit in $\Delta_k$ since $3b \ge 1$).
+When $|B| \le 1$, split the coordinates into the above-width set
+$A = \{i : x_i > w\}$ and the tiny tail $T = \{i : x_i \le w\}$ with tail
+sum $s_T = \sum_{i \in T} x_i$.  Every greedy prefix sum of $T$ takes jumps
+of size at most $w$, so it cannot hop over the interval $[1/4, b]$ of width
+$w$; hence whenever a subset $U \subseteq A$ satisfies $x_U < 1/4$, we have
+$x_U + s_T < 1/4$.  Partition $A$ into three disjoint sub-bands:
+\[
+  B = \{i \in A : x_i > b\}, \qquad
+  Q = \{i \in A : x_i \in (b/2, 1/4)\}, \qquad
+  R = \{i \in A : x_i \in (w, b/2]\},
+\]
+with sizes $(p, q, t) = (|B|, |Q|, |R|)$, so $|A| = p + q + t$ with
+$p \in \{0, 1\}$.  Every pair in $Q$ sums above $b$, whereas every pair in
+$R$ sums at most $b$ and must therefore sum below $1/4$.
+
+\begin{lemma}[$15$-class continuum classification]
+\label{lem:app-15class}
+For both $b = 1/3$ ($w = 1/12$) and $b = 7/20$ ($w = 1/10$), every
+$x \in \Omega_{\mathrm{free}}([1/4, b])$ with $|B| \le 1$ has
+$1 \le |A| \le 6$ and belongs to one of exactly $15$ continuum-feasible
+triples $(p, q, t)$:
+\begin{itemize}
+  \item $|A| = 1$ ($1$ class): $(1, 0, 0)$ (so $x_1 > 3/4$ and $s_T < 1/4$);
+  \item $|A| = 2$ ($2$ classes): $(1, 1, 0)$ and $(1, 0, 1)$ (so
+    $x_1 > 3/4$ and $x_2 + s_T < 1/4$);
+  \item $|A| = 3$ ($3$ classes): $(1, 2, 0)$, $(1, 1, 1)$, and $(1, 0, 2)$;
+  \item $|A| = 4$ ($4$ classes): $(1, 3, 0)$, $(1, 2, 1)$, $(1, 1, 2)$, and
+    $(1, 0, 3)$;
+  \item $|A| = 5$ ($4$ classes): the two $p = 0$ classes $(0, 5, 0)$ and
+    $(0, 4, 1)$ (with $4$-simplex Beta volume
+    $\mathrm{Vol}_4(s_T) = \frac{256}{24}(1/16 - s_T)^4$), together with
+    the two $p = 1$ classes $(1, 1, 3)$ and $(1, 0, 4)$;
+  \item $|A| = 6$ ($1$ class): the unique class $(1, 0, 5)$, where the five
+    ordered $R$-parts $x_2 \ge \dots \ge x_6$ satisfy
+    $x_2 + x_3 + s_T < 1/4$ and $x_4 + x_5 + x_6 > b$, forcing
+    $3 s_T < 3/4 - 2b$ (i.e., $s_T < 1/36$ at $b = 1/3$ and $s_T < 1/60$
+    at $b = 7/20$).
+\end{itemize}
+\end{lemma}
+
+The $|A| = 6$ tail bound $3 s_T < 3/4 - 2b$ (yielding $s_T < 1/36$ at
+$b = 1/3$ and $s_T < 1/60$ at $b = 7/20$) is certified over $\QQ$ in
+module~L9 of Appendix~\ref{app:ledger}.
+
+\subsubsection[Vanishing of the five-factor contribution for two large parts]{Proof of $C_{5,|B|=2}^+(g_2) = 0$ on $[1/4, 7/20]$}
+For $g_2(s) = \cos(\frac{\pi}{4}(1 - 2s)) - \cos(\frac{3\pi}{4}(1 - 2s))$,
+write $\phi(r) = g_2((1 - r)/2)$ on $[-1, 1]$, so $\phi(r) =
+\cos(\frac{\pi r}{4}) - \cos(\frac{3\pi r}{4})$.  For any $5$-tuple
+$x = (x_1, \dots, x_5) \in \Delta_5$ with $|B| = 2$ ($x_1 \ge x_2 > b$ and
+$x_3, x_4, x_5 < 1/4$, with $x_3 + x_4 + x_5 < 1 - 2b \le 1/3$), split
+into the balanced ($x_1 \le 1/2$) and unbalanced ($1/2 < x_1 < 1 - b$)
+regimes:
+
+\begin{proposition}[Vanishing of $C_{5,|B|=2}^+(g_2)$]
+\label{prop:app-c5b2}
+Let $x \in \Omega_{\mathrm{free}}([1/4, b]) \cap \Delta_5$ have $|B| = 2$.
+\begin{enumerate}
+  \item \emph{(Balanced case, $x_1 \le 1/2$, both $b = 1/3$ and $b = 7/20$.)}
+    Let $U_1, \dots, U_5$ be independent random variables uniformly
+    distributed on $[-1, 1]$, set $Z = \sum_{i=1}^5 x_i U_i$ and
+    $W = \sum_{i=2}^5 x_i U_i$, and let
+    $R = \bigl\|\sum_{i=1}^5 x_i u_i\bigr\|$ be the length of a five-step
+    isotropic three-dimensional random walk with independent unit steps
+    $u_i \in S^2$.  By the three-dimensional sphere-walk Radon projection
+    identity,
+    \[
+      Q_5(g_2; x)
+      \;=\; 32\Bigl(\prod_{i=1}^5 x_i\Bigr)\,\phi''(0)\, p_Z''(0)
+            + 16\Bigl(\prod_{i=1}^5 x_i\Bigr)\,\EE\!\left[\frac{\phi^{(4)}(R)}{R}\right],
+    \]
+    where $p_Z$ is the convolution of the five uniform densities on
+    $[-x_i, x_i]$ and $p_W$ is the convolution of the final four.  Since
+    $x_1 \le 1/2 \le \sum_{i=2}^5 x_i$, differentiating
+    $p_Z(z) = (2x_1)^{-1}\int_{z-x_1}^{z+x_1} p_W(w)\,dw$ twice at $0$ and
+    applying Wintner's unimodality theorem gives
+    $p_Z''(0) = p_W'(x_1)/x_1 \le 0$ (while $\phi''(0) = \frac{\pi^2}{2} > 0$),
+    so the first term is nonpositive.  For the second term, the
+    fourth-derivative majorant $\phi^{(4)}(R) < 29(-1 + 3R^2)$ on $[0, 1]$
+    (verified in Lean~4) reduces the
+    expectation by Archimedes's projection to
+    \[
+      \EE\!\left[-\frac{1}{R} + 3R\right]
+      \;=\; 2\bigl(3\,\EE[|Z|] - p_Z(0)\bigr) \;\le\; 0.
+    \]
+    Indeed, fixing the remaining three steps with resultant norm
+    $w \le 1 - c$ and varying any pair $(a, b)$ of fixed sum $c = a + b$,
+    the two-step norm $R_2 = \|a u_1 + b u_2\|$ has cumulative distribution
+    $F_{a,b}(r) = 1 - (c^2 - r^2)/(4ab)$ on $|a - b| \le r \le a + b$ (with
+    $0$ for $r < |a - b|$ and $1$ for $r > a + b$), which is Schur-concave in
+    $(a, b)$; thus $R_2$ increases stochastically under majorization.  By
+    Newton's shell theorem, $\EE_{u \in S^2}[-1/\|r_2 u + w\| + 3\|r_2 u + w\|]$
+    equals $-1/w + 3w + r_2^2/w$ for $r_2 \le w$ and $3r_2 - (1 - w^2)/r_2$
+    for $r_2 \ge w$, both strictly increasing in $r_2$ since $w \le 1$.
+    Consequently $\EE[-1/R + 3R]$ is Schur-convex on
+    $\{x \in \Delta_5 : x_i \le 1/2\}$ and attains its maximum at the extreme
+    balanced vertex $(1/2, 1/2, 0, 0, 0)$, where $p_Z(0) = 1$ and
+    $3\,\EE[|Z|] = 1$, yielding $Q_5(g_2; x) \le 0$ identically on all
+    balanced $5$-tuples.
+  \item \emph{(Unbalanced case, $1/2 < x_1 < 1 - b$.)}
+    Writing $x_1 > 1/2$ puts every $S$ containing $1$ above $1/2$, so
+    $Q_5(g_2; x) = \sum_{S \subseteq \{2, 3, 4, 5\}} (-1)^{|S|} g_2(x_S)
+    = \sum_{\varepsilon \in \{\pm 1\}^4} (\prod_{j=2}^5 \varepsilon_j)\,
+    \phi(x_1 + \sum_{j=2}^5 \varepsilon_j x_j)$, which factors directly via
+    product-to-sum identities
+    as
+    \[
+      Q_5(g_2; x)
+      \;=\; 16 \Bigl(\prod_{j=2}^5 \sin\tfrac{\pi x_j}{4}\Bigr)
+            \left[
+              \cos\tfrac{\pi x_1}{4}
+              - \cos\tfrac{3\pi x_1}{4}
+                \prod_{j=2}^5 \bigl(3 - 4\sin^2\tfrac{\pi x_j}{4}\bigr)
+            \right].
+    \]
+    On $I = [1/4, 7/20]$, every free unbalanced $|B| = 2$ tuple satisfies
+    $x_1 < 1 - 7/20 = 13/20$, $x_2 \in (7/20, 1/2)$, and
+    $x_3, x_4, x_5 < 1 - x_1 - x_2 < 3/20$, whence
+    \[
+      \cos\frac{39\pi}{80} \cdot (1 + \sqrt{2}) \cdot
+      \Bigl(3 - 4\sin^2\frac{3\pi}{80}\Bigr)^3
+      \;\ge\; \frac{96811}{40000} \;=\; 2.420275 \;>\; 1
+      \;\ge\; \cos\frac{\pi x_1}{4},
+    \]
+    forcing $Q_5(g_2; x) \le 0$ globally on $[1/4, 7/20]$ with zero
+    subdivision (hence $C_{5,|B|=2}^+(g_2) = 0$ exactly).  On the narrower
+    band $[1/4, 1/3]$, the same positivity holds across $x_1 \in [1/2, 33/50]$
+    via $16$ pure-integer subintervals (minimum margin $\ge 13701/50000$),
+    while the residual sliver $x_1 \in (33/50, 2/3)$ contributes at most
+    $10^{-8} < 10^{-6}$ to $C_{5,|B|=2}^+(g_2)$.
+\end{enumerate}
+\end{proposition}
+
+Module~L9 of Appendix~\ref{app:ledger} verifies the global sine-ratio
+inequality for unbalanced tuples on $[1/4,7/20]$ using the weaker
+elementary bound $228/100>1$. For the
+three-mode filter $g_{761} = 5 g_2 + g_3$, the $k = 5$ balanced contribution
+uses the $500$-slab fourth-derivative majorant $\phi_{761}^{(4)}(R) \le
+C_{\mathrm{maj}}(-1 + 3R^2) + D_{\mathrm{maj}}$ with $C_{\mathrm{maj}} = 214$,
+$D_{\mathrm{maj}} = 360$ (strict maximum excess $-141191/125000 < 0$ across
+all $500$ slabs) together with the exact $4$-simplex volume
+$\mathrm{Vol}_4(\Omega_{\mathrm{bal}}) = 107/5120000$ on $[1/4, 7/20]$ and
+$157/5971968$ on $[1/4, 1/3]$.
+
+\subsubsection{Coupled odd/even Buchstab--Volterra high-length tail}
+To bound all odd lengths $k \ge 7$ with $|B| = 2$ without floating-point
+arithmetic, write $H_{\mathrm{odd}}(u)$ and $H_{\mathrm{even}}(u)$ for the
+odd- and even-multiplicity total-variation densities of the remaining small
+parts summed to $1/u$.  On the discrete integer-cube grid
+$U_{\max} = 64$, $M_g = 48$, $U_1 = 216 = 6^3$, $M_h = 16$,
+$M_1 = 1728 = 12^3$, and $\theta = 4/3$, iterating the coupled odd/even
+Volterra integral inequalities in exact rational arithmetic yields
+certified endpoint bounds $H_{\mathrm{odd}}(U_1) \le 524793/10000$,
+$H_{\mathrm{even}}(U_1) \le 524909/10000$, and odd Gronwall envelope
+$B_{\mathrm{gron}}^{\mathrm{odd}} \le 863359/10000$.  This encloses the
+entire high-multiplicity tail of $g_2$ below $6399/10^6 = 0.006399$ on
+$[1/4, 7/20]$ and $6973/10^6 = 0.006973$ on $[1/4, 1/3]$ (and for
+$g_{761}$ below $57589/10^6 = 0.057589$ and $31377/500000 = 0.062754$,
+respectively).
+
+\subsubsection[Bounds for few modes without Type II]{Bounds for small $J$ without Type~II under a fixed $L^2$ estimate}
+We also record the numerical scan behind
+the small-$J$ plateau noted in Section~\ref{subsec:published-caps}.
+Extending $C^1$ odd-cosine filters anchored to $(19, -21, 4, -2)$ on the
+full continuum with zero Type~II input and fixed-exponent $L^2$ tail bounds
+($\beta = 0$ on $k = 7$, $\beta = 1/2$ on $k = 9, 11$) lowers
+$C_3^+ + C_5^+$ substantially---pushing $1/(C_3^+ + C_5^+)$ from $3.12$
+($J = 4$) to $3.71$ ($J = 6$), $4.10$ ($J = 8$), and $4.42$ ($J = 12$)---yet
+the fixed-exponent Cauchy--Schwarz majorant on $k = 7$ inflates by
+$1.40\times$ to $1.58\times$ above $L^1$ as $g$ sharpens near $s = 0$,
+holding the net threshold to a plateau near $2.42$ ($2.37$ at $J = 6$,
+$2.41$ at $J = 8$, $2.42$ at $J = 12$).  Simultaneously, naive truncation
+of the unshifted tent $\min(z, 2 - z)$ drives $E_{\mathrm{odd}} =
+-g'(0)/2 \to 0$.  This confirms that clearing $[3.36, 4]$ with zero Type~II
+input requires either the shifted-corner scale-matched weights of
+Section~\ref{sec:phasediagram} or direct higher-length quadrature.
+
+\subsubsection{Rational bounds and discrete estimates}
+Table~\ref{tab:app-type2-budgets} gives the contributions for the two
+intervals. The respective computations reject all four and all five
+negative test cases.
+Both ratios in Theorem~\ref{thm:type2-fusion}(2) are additionally checked in
+module~L9 of Appendix~\ref{app:ledger}. Lean~4 also verifies the
+polynomial inequality used to prove monotonicity for $g_{761}$.
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\caption{Rational bounds for the four cases of Theorem~\ref{thm:type2-fusion}.}
+\label{tab:app-type2-budgets}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Quantity & $g_2$, $[1/4, 1/3]$ & $g_{761}$, $[1/4, 1/3]$ & $g_2$, $[1/4, 7/20]$ & $g_{761}$, $[1/4, 7/20]$ \\
+\midrule
+$g(0)$ lower bound & $1414213/10^6$ & $4949747/500000$ & $1414213/10^6$ & $4949747/500000$ \\
+$I_{3,\mathrm{free}}$ lower & $6203/200000$ & $-1171477/500000$ & $119/12500$ & $-436997/200000$ \\
+$C_{3,\mathrm{free}}^+$ upper & $125771/500000$ & $741553/10^6$ & $54307/250000$ & $632059/10^6$ \\
+$C_{5,|B|=2}^+$ upper & $1/10^6$ & $113797/10^6$ & $0$ & $8899/100000$ \\
+$C_{\ge 7,|B|=2}^+$ upper & $18681/500000$ & $337473/10^6$ & $31019/10^6$ & $28003/100000$ \\
+$|B| \le 1$, $k \ge 7$ abs.\ upper & $5561/250000$ & $101913/500000$ & $1537/500000$ & $79/2500$ \\
+High-$m$ Volterra tail upper & $6973/10^6$ & $31377/500000$ & $6399/10^6$ & $57589/10^6$ \\
+\midrule
+$E_{\mathrm{free}}$ lower bound & $247393/200000$ & $46103/8000$ & $20236/15625$ & $6597711/10^6$ \\
+$C_{\mathrm{free}}^+$ upper bound & $67073/200000$ & $850007/500000$ & $258143/10^6$ & $288271/250000$ \\
+\textbf{$M_{\mathrm{crit}}^{\mathrm{cont}}$ lower bound}
+  & \textbf{$247393/67073$} & \textbf{$5762875/1700014$}
+  & \textbf{$1295104/258143$} & \textbf{$6597711/1153084$} \\
+Decimal floor & $> 3.688414$ & $> 3.389898$ & $> 5.017002$ & $> 5.721795$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Discrete grid cross-checks and uncapped two-mode estimates.}
+On discrete partition grids $\mathcal{P}_{60}$ and $\mathcal{P}_{48}$,
+exact all-$k$ sums provide a comparison with the continuum limits. On
+$\mathcal{P}_{60}$ with open pinning $(1/4, 7/20)$ ($1{,}704$ free odd
+partitions), $M_{\mathrm{crit}}$ reaches $10.751721$ for $g_{761}$
+($18.295752$ for $g_{431}$, $28.367959$ for $g_{321}$); on
+$\mathcal{P}_{60}$ with open pinning $(1/4, 1/3)$ ($2{,}183$ free odd
+partitions), $g_{761}$ reaches $9.144192$; and on $\mathcal{P}_{48}$ with
+single-bin pinning $[16, 16]$ ($2{,}040$ free odd partitions), $g_{761}$
+reaches $5.048502$.
+
+Finally, rational weak duality gives two discrete two-mode bounds
+without a cap ($M=\infty$). Every column satisfies the dual inequality,
+and the calculation rejects all four negative test cases.
+\begin{enumerate}
+  \item \emph{($n = 44$, $m = 22$, $k_{\min} = 2$, $r_{\mathrm{cut}} = 6$,
+    $469$ rows, $3{,}102$ active non-prime columns.)}
+    Two exact prime-free primal witnesses ($a((44)) = 0$, $0/469$ Type~I
+    residuals) achieve $R_1 \le -1.197615$ and $R_1 \ge +0.015894$, breaking
+    single-mode $R_1 = 0$ by convexity.  Adding $R_3$ with exact multipliers
+    $\alpha_1 = 30860533/10^8$, $\alpha_3 = -15981921/(5 \cdot 10^7)$
+    yields nonnegative reduced costs on all $3{,}102$ non-prime columns and
+    certifies $a((44)) > 0.376536 > 3/8$ for all $a \ge 0$ ($M = \infty$).
+  \item \emph{($n = 48$, $m = 24$, single-bin $[16, 16]$, $1{,}505$ rows,
+    $4{,}093$ non-prime columns.)}
+    Single-mode $R_1$ ($\alpha_1 = -787298109/(5 \cdot 10^8)$) certifies
+    $a((48)) > 0.086964 > 1/12$ at $M = \infty$, while two-mode $(R_1, R_3)$
+    ($\alpha_1 = 16615823/10^9$, $\alpha_3 = -135182129/(5 \cdot 10^8)$)
+    certifies $a((48)) > 0.463858 > 9/20$ at $M = \infty$ across all
+    $4{,}093$ non-prime columns.
+\end{enumerate}
+All $13$ negative test cases in the three calculations (altering $M$
+targets, $g(0)$ floors, Volterra tails, sine-ratio thresholds, primal
+residuals, or dual slacks) are rejected.
+
+\IfFileExists{fig-simplex-k3-waves.pdf}{%
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig-simplex-k3-waves.pdf}
+\caption{Three-part simplex wave-interference maps of $Q_g(x)/g(0)$ on
+$\Delta_3$ (blue negative, red positive, solid black contour $Q_g = 0$).
+(a)~Two-mode $g_2$: the veiled middle-band Type~II strips $[1/4, 7/20]$
+(and complements $[13/20, 3/4]$) slice directly across the positive central
+trefoil while the three corners ($x_i > 3/4$) stay negative, lifting
+$M_{\mathrm{crit}}^{\mathrm{cont}}$ past $5.017$.  (b)~Four-mode
+$g_{\mathrm{4m}}$ with zero pinning: the three small positive components are
+separated from both the center and the vertices (see
+Appendix~\ref{app:triple-regions}), while surrounding negative moats keep
+$M_{\mathrm{crit}} > 2.1293 > 2$.  (c)~Sparse
+$h_4^*$: the entire rough sub-triangle $\Delta_3^{(10)}$ (gold border) lies
+strictly in the negative region ($Q_3/g(0) \in [-0.9068, -0.0744]$),
+enforcing $M_{\mathrm{crit}}(10) = \infty$.}
+\label{fig:app-simplex-waves}
+\end{figure}}{}

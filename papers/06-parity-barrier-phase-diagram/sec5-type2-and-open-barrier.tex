@@ -1,0 +1,351 @@
+\section{Sieve bounds, Type~II information and shifted primes}
+\label{sec:type2}
+
+The four-mode threshold $M_{\mathrm{crit}} > 2.1293422$ of
+Section~\ref{sec:fourmode} breaks parity on the full continuum
+$\Delta^{(\infty)}$ using level-$1/2$ Type~I information~\eqref{eq:type1}
+and four odd cosine modes alone, with no roughness cutoff and no Type~II
+hypothesis. We compare this threshold with three sieve bounds.
+We then compute the effect of imposing an additional Type~II
+condition on the two- and three-mode estimates.
+
+\subsection{Comparison with published sieve bounds}
+\label{subsec:published-caps}
+
+In the simplex model, the upper cap $M$ measures the allowed excess density
+relative to the Hardy--Littlewood singular-series heuristic
+$\Pi(x) = 2x (\log x)^{-2} \prod_{p > 2} (1 - 2/p)(1 - 1/p)^{-2}$.  In
+shifted-prime sieve theory for $\{p + 2\}$, three distinct published
+numerical benchmarks provide scale references:
+\begin{itemize}
+  \item \emph{Level-$1/2$ linear / Selberg sieve ($4.00000$):} classical
+    Bombieri--Vinogradov ($\theta = 1/2$) gives the Bombieri--Davenport
+    multiplier $2/\theta = 4$; as proved unconditionally in
+    Subsection~\ref{subsec:shift-two-transfer}, this multiplier $4$ extends
+    directly to weighted composite sums
+    $L_X(\ind_U Q_g) \le 4\int_U (Q_g)_+\, d\mu + o(1)$.
+  \item \emph{Switched $k$-prime cells ($3.36447$):} under well-factorable
+    and modified linear-sieve equidistribution, the switched upper-bound
+    multiplier on specific pre-sieved $k$-prime cells drops from $7/2 = 3.5$
+    (level $4/7$, Bombieri--Friedlander--Iwaniec) and $24/7 \approx 3.42857$
+    (level $7/12$, Maynard) to $e^{-\gamma} G(1/5) \approx 3.36447$ via
+    \cite[Corollary~5.6 and~(6-19)]{Lichtman25}.
+  \item \emph{Asymptotic twin-prime upper bound ($3.29956$):}
+    \cite[Theorem~1.2]{Lichtman25} proves $\pi_2(x) \lesssim
+    3.29956\,\Pi(x)$ (improving Wu's $3.39951$).  This bounds only the total
+    twin-prime count, not composites across arbitrary lengths; it is listed
+    solely as a numerical scale reference.
+\end{itemize}
+The four-mode bound $M_{\mathrm{crit}}>2.1293422$ exceeds the parity
+threshold $M=2$. The certified value lies approximately $1.24$
+below the switched cell benchmark $3.36447$ and $1.87$ below $4$.  Although
+Theorem~\ref{thm:main-phase}(2) gives a certificate for every $M < \infty$
+on $\Delta^{(\infty)}$ by finitely many odd cosine modes without
+Type~II input, small-$J$ extensions ($J \le 12$) under fixed-exponent $L^2$
+tail estimates plateau near $2.42$ due to Cauchy--Schwarz inflation on
+$k \ge 7$; crossing the $[3.36, 4]$ range without Type~II therefore requires
+either the shifted-corner dilation weights of
+Section~\ref{sec:phasediagram} or direct higher-length quadrature.
+
+\subsection{Middle-band Type~II estimates on the full simplex}
+\label{subsec:type2-fusion}
+
+We retain the full simplex $\Delta^{(\infty)}$ and impose no condition
+on $\EE[\lambda]$. The additional assumption specifies the density on
+factorizations with a divisor in a given range.
+
+\begin{assumption}[Pointwise Type~II condition on $I$]
+\label{assump:type2-pin}
+Fix a closed interval $I = [1/4, b] \subset (0, 1/2)$ with
+$b \in \{1/3, 7/20\}$.  An admissible density $0 \le a \le M$ on
+$\Delta^{(\infty)}$ satisfies \emph{middle-band pinning on $I$} if
+$a(x) = 1$ for every composite $x \in \Delta \setminus \Delta_1$ possessing
+a proper subset $S \subsetneq [k]$ with factor-share sum $x_S \in I$.
+\end{assumption}
+
+Assumption~\ref{assump:type2-pin} captures the idealized bilinear-factor
+pinning model of~\cite{FM24}: classical Type~II equidistribution constrains
+aggregate divisor sums across $[X^{1/4}, X^b]$ rather than pointwise
+factorizations, so Assumption~\ref{assump:type2-pin} is strictly stronger
+than level-$1/2$ Type~I alone.  Under Assumption~\ref{assump:type2-pin},
+the unpinned (free) odd composite region is
+\[
+  \Omega_{\mathrm{free}}(I)
+  \;=\; \bigl\{x \in \Delta_{\mathrm{odd}} \setminus \Delta_1 :
+        x_S \notin I \text{ for all } S \subsetneq [k]\bigr\}.
+\]
+Since $(a(x) - 1) Q_g(x) = 0$ outside $\Delta_1 \cup
+\Omega_{\mathrm{free}}(I)$, the odd-sector identity of
+Section~\ref{sec:intro} yields
+\begin{equation}\label{eq:type2-duality}
+  g(0)\, a((1))
+  \;\ge\; E_{\mathrm{free}}(I; g)
+          - M\, C_{\mathrm{free}}^+(I; g)
+          - \frac{1}{2}\varepsilon,
+  \qquad
+  M_{\mathrm{crit}}^{\mathrm{cont}}(I; g)
+  \;:=\; \frac{E_{\mathrm{free}}(I; g)}{C_{\mathrm{free}}^+(I; g)},
+\end{equation}
+where $E_{\mathrm{free}}(I; g) = g(0) + \int_{\Omega_{\mathrm{free}}(I)}
+Q_g\, d\mu$ and $C_{\mathrm{free}}^+(I; g) = \int_{\Omega_{\mathrm{free}}(I)}
+\max(Q_g, 0)\, d\mu$.
+
+Consider the two-mode ($J = 2$) and three-mode ($J = 3$) filters defined
+with $t(s) = \frac{\pi}{4}(1 - 2s)$ by
+\begin{align}
+  g_2(s)   &\;=\; \cos t(s) - \cos 3t(s),
+    & g_2(0) &= \sqrt{2}, \label{eq:g2-def}\\
+  g_{761}(s) &\;=\; 5 g_2(s) + g_3(s)
+              \;=\; 7\cos t(s) - 6\cos 3t(s) - \cos 5t(s),
+    & g_{761}(0) &= 7\sqrt{2}, \label{eq:g761-def}
+\end{align}
+where $g_3(s) = 2\cos t(s) - \cos 3t(s) - \cos 5t(s)$.  Within the family
+$g_2 + \alpha g_3$, strict monotonicity on $[0, 1/2]$ holds if and only if
+$\alpha \le 1/2$: at $\alpha = 1/5$ ($g_{761}$), writing
+$u = \sin^2 t(s) \in [0, 1/2]$ gives
+$g'_{761}(s) = -2\pi\sin t(s)\,\bigl(20(u - 1/2)^2 + 23(1/2 - u) + 3/2\bigr)
+\le 0$.  By the full-continuum reference integral identity
+$E_{\mathrm{odd}}(\infty; g) = -\frac{1}{2}g'(0^+)$ of
+Section~\ref{sec:deadends}, this $\alpha < 1/2$ boundary explains why
+$g_{761}$ ($\alpha = 1/5$) retains a large reference integral and outperforms
+steeper choices such as $\alpha = 1/3$ or $\alpha = 1/2$.
+
+\begin{theorem}[Certified continuum Type~II bounds for $J = 2$ and $J = 3$]
+\label{thm:type2-fusion}
+Let $0 \le a \le M$ be an admissible density on the full continuum
+$\Delta^{(\infty)}$ satisfying level-$1/2$ Type~I~\eqref{eq:type1},
+middle-band Type~II pinning (Assumption~\ref{assump:type2-pin}) on
+$I = [1/4, b]$, and the one-sided odd cosine bound
+$\int_{\Delta} (a - 1)\sum_{f \in \mathcal{F}} c_f R_f\, d\mu \le 0$ for
+$g \in \{g_2, g_{761}\}$ (without a roughness cutoff and no $\EE[\lambda] = 0$
+hypothesis).  Then:
+\begin{enumerate}
+  \item \emph{(Narrower classical band $I = [1/4, 1/3]$, width $1/12$.)}
+    For $J = 2$ ($g_2$), $E_{\mathrm{free}} \ge 247393/200000 = 1.236965$
+    and $C_{\mathrm{free}}^+ \le 67073/200000 = 0.335365$, giving
+    \[
+      M_{\mathrm{crit}}^{\mathrm{cont}}([1/4, 1/3];\, g_2)
+      \;\ge\; \frac{247393}{67073}
+      \;>\; 3.688414
+      \;>\; 3.36447.
+    \]
+    For $J = 3$ ($g_{761}$), $E_{\mathrm{free}} \ge 46103/8000 = 5.762875$
+    and $C_{\mathrm{free}}^+ \le 850007/500000 = 1.700014$, giving
+    \[
+      M_{\mathrm{crit}}^{\mathrm{cont}}([1/4, 1/3];\, g_{761})
+      \;\ge\; \frac{5762875}{1700014}
+      \;>\; 3.389898
+      \;>\; 3.36447.
+    \]
+  \item \emph{(Wider band $I = [1/4, 7/20]$, width $1/10$.)}
+    For $J = 2$ ($g_2$), $E_{\mathrm{free}} \ge 20236/15625 = 1.295104$
+    and $C_{\mathrm{free}}^+ \le 258143/1000000 = 0.258143$, giving
+    \[
+      M_{\mathrm{crit}}^{\mathrm{cont}}([1/4, 7/20];\, g_2)
+      \;\ge\; \frac{1295104}{258143}
+      \;>\; 5.017002
+      \;>\; 5
+      \;>\; 4.
+    \]
+    For $J = 3$ ($g_{761}$), $E_{\mathrm{free}} \ge 6597711/1000000 = 6.597711$
+    and $C_{\mathrm{free}}^+ \le 288271/250000 = 1.153084$, giving
+    \[
+      M_{\mathrm{crit}}^{\mathrm{cont}}([1/4, 7/20];\, g_{761})
+      \;\ge\; \frac{6597711}{1153084}
+      \;>\; 5.721795
+      \;>\; 5.72
+      \;>\; 4.
+    \]
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Side-by-side comparison of full-continuum model thresholds against
+shifted-prime sieve benchmarks.  Every model row specifies explicitly
+whether middle-band Type~II pinning (Assumption~\ref{assump:type2-pin}) is
+imposed.  The level-$1/2$ multiplier $4$ holds unconditionally for weighted
+composites (Subsection~\ref{subsec:shift-two-transfer}), whereas the
+sharper benchmarks $3.29956$ and $3.36447$ are scale references only.}
+\label{tab:cap-type2-comparison}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Model / Sieve Reference & Extra Type~II Input & Modes $J$ & Threshold / Scale \\
+\midrule
+4-mode continuum (Sec.~\ref{sec:fourmode}) & None (zero Type~II) & $J = 4$ & $M_{\mathrm{crit}} > 2.129342$ \\
+\midrule
+Lichtman~\cite[Thm.~1.2]{Lichtman25} ($\pi_2$ upper) & Twin count only & --- & $3.29956$ \\
+Lichtman~\cite[Cor.~5.6]{Lichtman25} (switched) & Pre-sieved $k$-cells & --- & $3.36447$ \\
+Unconditional composite cap (Sec.~\ref{subsec:shift-two-transfer}) & Selberg + Motohashi & --- & $4.00000$ \\
+\midrule
+Theorem~\ref{thm:type2-fusion}(1), $g_2$ & Pinning on $[1/4, 1/3]$ & $J = 2$ & $M_{\mathrm{crit}} > 3.688414$ \\
+Theorem~\ref{thm:type2-fusion}(1), $g_{761}$ & Pinning on $[1/4, 1/3]$ & $J = 3$ & $M_{\mathrm{crit}} > 3.389898$ \\
+Theorem~\ref{thm:type2-fusion}(2), $g_2$ & Pinning on $[1/4, 7/20]$ & $J = 2$ & $M_{\mathrm{crit}} > 5.017002$ \\
+Theorem~\ref{thm:type2-fusion}(2), $g_{761}$ & Pinning on $[1/4, 7/20]$ & $J = 3$ & $M_{\mathrm{crit}} > 5.721795$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cap-type2-comparison} compares the four thresholds
+with the four-mode bound and the published sieve bounds.
+Figure~\ref{fig:waves-and-thresholds} also shows the normalized profiles
+$g(s)/g(0)$. On $[1/4,1/3]$ the bound for $g_2$ exceeds $3.36447$
+by more than $0.323$, whereas that for $g_{761}$ is only slightly larger
+than $3.36447$ owing to the curvature of $\cos 5t$ on the wider free
+tail. Increasing the band width by $1/60$ to give $[1/4,7/20]$ reverses
+the ordering. Both bounds exceed $4$ by more than one unit, and the
+bound for $g_{761}$ reaches $5.721795$.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm, y=1cm, >=stealth]
+  %% ---- Panel (a): Normalized odd-cosine profiles g(s)/g(0) ----
+  \begin{scope}[shift={(0,0)}]
+    \node[anchor=west, font=\sffamily\bfseries\fontsize{8}{10}\selectfont, color=dmink]
+      at (-0.25, 3.62) {(a) Wave profiles $g(s)/g(0)$ on $[0, 1/2]$};
+    %% Shaded bands: forbidden rough-10 strip (0,1/10) and Type II band [1/4, 7/20]
+    \fill[dmgold!16] (0.0, 0.0) rectangle (1.04, 3.00);
+    \fill[dmslate!12] (2.60, 0.0) rectangle (3.64, 3.00);
+    \draw[dmslate!70, densely dotted, line width=0.5pt] (3.467, 0.0) -- (3.467, 3.00);
+    \draw[dmgold!80!black, densely dotted, line width=0.55pt] (1.04, 0.0) -- (1.04, 3.00);
+    %% Axes
+    \draw[dmink!75, line width=0.55pt] (0,0) -- (5.35,0);
+    \draw[dmink!75, line width=0.55pt] (0,0) -- (0,3.10);
+    %% Ticks x: s in {0, 0.1, 0.25, 0.35, 0.5} (scale x = 10.4*s)
+    \foreach \xpos/\xlab in {0.00/{$0$}, 1.04/{$1/10$}, 2.60/{$1/4$}, 3.64/{$7/20$}, 5.20/{$1/2$}} {
+      \draw[dmink!75, line width=0.45pt] (\xpos, 0) -- (\xpos, -0.09);
+      \node[anchor=north, font=\fontsize{6.8}{8}\selectfont, color=dmslate] at (\xpos, -0.10) {\xlab};
+    }
+    %% Ticks y: g/g(0) in {0, 0.5, 1.0, 1.4} (scale y = 2.0*v)
+    \foreach \ypos/\ylab in {0.00/{$0$}, 1.00/{$0.5$}, 2.00/{$1.0$}, 2.80/{$1.4$}} {
+      \draw[dmink!75, line width=0.45pt] (0, \ypos) -- (-0.08, \ypos);
+      \node[anchor=east, font=\fontsize{6.8}{8}\selectfont, color=dmslate] at (-0.10, \ypos) {\ylab};
+    }
+    \node[anchor=north, font=\fontsize{6.4}{7.5}\selectfont, color=dmgold!75!black] at (0.52, 0.36) {$t=10$};
+    \node[anchor=north, font=\fontsize{6.4}{7.5}\selectfont, color=dmslate] at (3.12, 2.98) {Type~II};
+    %% Sharp von Mangoldt tent g_0(s) = 1 - 2s
+    \draw[dmink, dashed, line width=0.8pt] (0.00, 2.000) -- (5.20, 0.000);
+    %% g2 (slate-blue)
+    \draw[blue!45!dmslate, line width=0.95pt] plot coordinates {
+      (0.00,2.000) (0.21,1.932) (0.42,1.856) (0.62,1.771) (0.83,1.679)
+      (1.04,1.581) (1.25,1.478) (1.46,1.371) (1.66,1.262) (1.87,1.150)
+      (2.08,1.039) (2.29,0.928) (2.50,0.819) (2.70,0.713) (2.91,0.611)
+      (3.12,0.514) (3.33,0.423) (3.54,0.339) (3.74,0.263) (3.95,0.195)
+      (4.16,0.137) (4.37,0.088) (4.58,0.050) (4.78,0.022) (4.99,0.006) (5.20,0.000)
+    };
+    %% g761 (gold)
+    \draw[dmgold!90!black, line width=0.95pt] plot coordinates {
+      (0.00,2.000) (0.21,1.967) (0.42,1.922) (0.62,1.866) (0.83,1.798)
+      (1.04,1.721) (1.25,1.634) (1.46,1.538) (1.66,1.435) (1.87,1.327)
+      (2.08,1.213) (2.29,1.097) (2.50,0.979) (2.70,0.861) (2.91,0.745)
+      (3.12,0.632) (3.33,0.525) (3.54,0.424) (3.74,0.331) (3.95,0.247)
+      (4.16,0.174) (4.37,0.113) (4.58,0.064) (4.78,0.029) (4.99,0.007) (5.20,0.000)
+    };
+    %% 4-mode g4m (oxblood)
+    \draw[dmoxblood, line width=1.15pt] plot coordinates {
+      (0.00,2.000) (0.21,1.907) (0.42,1.815) (0.62,1.722) (0.83,1.630)
+      (1.04,1.537) (1.25,1.444) (1.46,1.351) (1.66,1.256) (1.87,1.161)
+      (2.08,1.064) (2.29,0.966) (2.50,0.868) (2.70,0.769) (2.91,0.671)
+      (3.12,0.574) (3.33,0.481) (3.54,0.391) (3.74,0.308) (3.95,0.232)
+      (4.16,0.164) (4.37,0.107) (4.58,0.061) (4.78,0.027) (4.99,0.007) (5.20,0.000)
+    };
+    %% Sparse h4* (charcoal dotted-dashed)
+    \draw[dmink!80, densely dashdotted, line width=1.05pt] plot coordinates {
+      (0.00,2.000) (0.21,2.458) (0.42,2.727) (0.62,2.823) (0.83,2.775)
+      (1.04,2.618) (1.25,2.390) (1.46,2.129) (1.66,1.865) (1.87,1.625)
+      (2.08,1.422) (2.29,1.265) (2.50,1.149) (2.70,1.066) (2.91,1.004)
+      (3.12,0.947) (3.33,0.883) (3.54,0.802) (3.74,0.701) (3.95,0.581)
+      (4.16,0.448) (4.37,0.312) (4.58,0.188) (4.78,0.088) (4.99,0.023) (5.20,0.000)
+    };
+    %% Compact inline legend in upper right
+    \draw[dmink, dashed, line width=0.8pt] (3.80, 2.86) -- (4.16, 2.86);
+    \node[anchor=west, font=\fontsize{6.6}{8}\selectfont] at (4.18, 2.86) {Tent $g_0$};
+    \draw[dmink!80, densely dashdotted, line width=1.0pt] (3.80, 2.52) -- (4.16, 2.52);
+    \node[anchor=west, font=\fontsize{6.6}{8}\selectfont] at (4.18, 2.52) {$h_4^*$ ($t=10$)};
+    \draw[dmoxblood, line width=1.15pt] (3.80, 2.18) -- (4.16, 2.18);
+    \node[anchor=west, font=\fontsize{6.6}{8}\selectfont] at (4.18, 2.18) {4-mode $g_{\mathrm{4m}}$};
+    \draw[dmgold!90!black, line width=0.95pt] (3.80, 1.84) -- (4.16, 1.84);
+    \node[anchor=west, font=\fontsize{6.6}{8}\selectfont] at (4.18, 1.84) {$g_{761}$ ($J=3$)};
+    \draw[blue!45!dmslate, line width=0.95pt] (3.80, 1.50) -- (4.16, 1.50);
+    \node[anchor=west, font=\fontsize{6.6}{8}\selectfont] at (4.18, 1.50) {$g_2$ ($J=2$)};
+  \end{scope}
+
+  %% ---- Panel (b): Threshold comparison vs published sieve scales ----
+  \begin{scope}[shift={(6.75,0)}]
+    \node[anchor=west, font=\sffamily\bfseries\fontsize{8}{10}\selectfont, color=dmink]
+      at (0.20, 3.62) {(b) Certified thresholds $M_{\mathrm{crit}}$ vs.\ scales};
+    %% Horizontal axis x = 0.90*M (M in [0, 6.2] -> x in [0, 5.58], shifted +2.55 for labels)
+    \begin{scope}[shift={(2.55,0)}]
+      %% Reference vertical lines at M = 2, 3.36447, 4.0
+      \draw[dmink!60, dashed, line width=0.6pt] (1.80, 0.0) -- (1.80, 3.00);
+      \draw[dmoxblood!75, densely dotted, line width=0.7pt] (3.028, 0.0) -- (3.028, 3.00);
+      \draw[dmslate!80, dashed, line width=0.6pt] (3.60, 0.0) -- (3.60, 3.00);
+      \node[anchor=south, font=\fontsize{6.3}{7.5}\selectfont, color=dmink!75] at (1.80, 2.98) {$M=2$};
+      \node[anchor=south, font=\fontsize{6.3}{7.5}\selectfont, color=dmoxblood] at (3.028, 2.98) {$3.36$};
+      \node[anchor=south, font=\fontsize{6.3}{7.5}\selectfont, color=dmslate] at (3.60, 2.98) {$4.0$};
+      %% Axis & ticks
+      \draw[dmink!75, line width=0.55pt] (0,0) -- (5.55,0);
+      \draw[dmink!75, line width=0.55pt] (0,0) -- (0,3.00);
+      \foreach \mval in {0, 1, 2, 3, 4, 5, 6} {
+        \pgfmathsetmacro{\mx}{0.90*\mval}
+        \draw[dmink!75, line width=0.45pt] (\mx, 0) -- (\mx, -0.09);
+        \node[anchor=north, font=\fontsize{6.8}{8}\selectfont, color=dmslate] at (\mx, -0.10) {$\mval$};
+      }
+      %% Bars (6 rows at y = 0.25, 0.72, 1.19, 1.66, 2.13, 2.60)
+      %% 1: 4-mode zero Type II: 2.1293
+      \fill[dmoxblood!85] (0, 2.48) rectangle (1.916, 2.76);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 2.62) {4-mode (zero T-II)};
+      \node[anchor=west, font=\fontsize{6.5}{8}\selectfont, color=dmoxblood, fill=white, inner sep=0.8pt] at (1.96, 2.62) {$2.129$};
+      %% 2: g761 + [1/4, 1/3]: 3.389898
+      \fill[dmgold!80] (0, 2.01) rectangle (3.051, 2.29);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 2.15) {$g_{761} + [1/4,1/3]$};
+      \node[anchor=west, font=\fontsize{6.5}{8}\selectfont, color=dmink, fill=white, inner sep=0.8pt] at (3.09, 2.15) {$3.389$};
+      %% 3: g2 + [1/4, 1/3]: 3.688414
+      \fill[blue!45!dmslate] (0, 1.54) rectangle (3.320, 1.82);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 1.68) {$g_2 + [1/4,1/3]$};
+      \node[anchor=west, font=\fontsize{6.5}{8}\selectfont, color=dmink, fill=white, inner sep=0.8pt] at (3.36, 1.68) {$3.688$};
+      %% 4: g2 + [1/4, 7/20]: 5.017002
+      \fill[blue!55!dmslate] (0, 1.07) rectangle (4.515, 1.35);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 1.21) {$g_2 + [1/4,7/20]$};
+      \node[anchor=west, font=\fontsize{6.5}{8}\selectfont, color=dmink, fill=white, inner sep=0.8pt] at (4.55, 1.21) {$5.017$};
+      %% 5: g761 + [1/4, 7/20]: 5.721795
+      \fill[dmgold!90!black] (0, 0.60) rectangle (5.150, 0.88);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 0.74) {$g_{761} + [1/4,7/20]$};
+      \node[anchor=west, font=\fontsize{6.5}{8}\selectfont, color=dmink, fill=white, inner sep=0.8pt] at (5.18, 0.74) {$5.721$};
+      %% 6: Sparse h4* (t=10): M = inf arrow
+      \draw[dmink, line width=1.6pt, ->] (0, 0.27) -- (5.38, 0.27);
+      \node[anchor=east, font=\fontsize{6.6}{8}\selectfont, color=dmink] at (-0.08, 0.27) {$h_4^*$ ($t=10$ rough)};
+      \node[anchor=west, font=\fontsize{6.8}{8}\selectfont, color=dmink] at (5.40, 0.27) {$\infty$};
+    \end{scope}
+  \end{scope}
+\end{tikzpicture}
+\caption{Wave geometry and threshold comparison.  (a)~Normalized profiles
+$g(s)/g(0)$ on $[0, 1/2]$: the four-mode profile $g_{\mathrm{4m}}$ tracks the
+sharp von Mangoldt tent $g_0(s) = 1 - 2s$ through $s \approx 1/4$ before
+flattening to its double zero at $s = 1/2$, while the sparse profile
+$h_4^*$ exceeds $1$ inside the excluded $t = 10$ strip
+$(0, 1/10)$ (giving $E_{\mathrm{odd}}(\infty) < 0$ yet
+$M_{\mathrm{crit}}(10) = \infty$).  (b)~Certified $M_{\mathrm{crit}}$
+thresholds compared against Selberg parity ($M = 2$), Lichtman's switched
+cell scale ($3.36447$), and Bombieri--Davenport ($4.0$).}
+\label{fig:waves-and-thresholds}
+\end{figure}
+
+\paragraph{Outline of the proof.}
+The proof of Theorem~\ref{thm:type2-fusion} in Appendix~C has three parts.
+(i)~We decompose the
+$|B| \le 1$ free strip into $15$ classes according to the parts $A = \{i : x_i > b - 1/4\}$
+exceeding the band width ($|A| \le 6$, unique $|A| = 6$ class satisfying
+tiny-tail sum $s_T < (3/4 - 2b)/3$); (ii)~We obtain
+$C_{5,|B|=2}^+(g_2) = 0$ on $[1/4, 7/20]$ (and $< 10^{-6}$ on $[1/4, 1/3]$),
+proved via the three-dimensional sphere-walk Radon identity, Wintner
+unimodality, Newton-shell Schur-convexity on balanced $5$-tuples, and a
+single global sine-ratio bound ($96811/40000 = 2.420275 > 1$) on unbalanced
+$5$-tuples; (iii)~We use coupled odd/even Buchstab--Volterra integer-cube
+enclosures covering all $k \ge 7$ (holding the high-multiplicity $g_2$ tail
+below $0.006399$ on $[1/4, 7/20]$ and $0.006973$ on $[1/4, 1/3]$).
+On the discrete grids, weak duality with $(R_1,R_3)$ and Type~II
+information gives positive lower bounds even when $M=\infty$.
+
+\input{sec5-shift-two.tex}

@@ -1,0 +1,483 @@
+\subsection{Proof of the rank-one parity lift and finite-grid witnesses}
+\label{app:subsec:rank1}
+
+\begin{proof}[Proof of Proposition~\ref{prop:rank1-lift}]
+Let $(\Omega, \mu)$ be a probability space with prime atom $p$, and set
+$a(L_1, L_2) = 1 - f_1(L_1)\,f_1(L_2)$ with $|f_1| \le 1$ and
+$f_1(p) = -1$.
+\begin{enumerate}
+  \item Since $|f_1(L_1)\,f_1(L_2)| \le 1$, we have
+        $0 \le 1 - f_1(L_1)\,f_1(L_2) \le 2$ everywhere.  For any scalar
+        rank-one lift $1 - c f_1 \otimes f_1$, the twin-free condition
+        $a(p, p) = 1 - c = 0$ forces $c = 1$, and diagonal nonnegativity
+        $a(L, L) = 1 - f_1(L)^2 \ge 0$ holds if and only if $|f_1(L)| \le 1$,
+        i.e., $0 \le a_1(L) \le 2$.  (At $f_1 = 3/2$, corresponding to cap
+        $M = 5/2$, $1 - f_1^2 = -5/4 < 0$.)
+  \item Evaluating at $L_1 = p$ gives $a(p, p) = 1 - (-1)^2 = 0$ and
+        $a(p, L_2) = 1 - (-1)\,f_1(L_2) = 1 + f_1(L_2) = a_1(L_2)$, and
+        similarly $a(L_1, p) = a_1(L_1)$.
+  \item For any two divisor marks $B_1, B_2$ with
+        $s(B_1) + s(B_2) \le 1$, we have $\min(s(B_1), s(B_2)) \le 1/2$,
+        so at least one of $\EE[f_1 \mid B_1]$ and $\EE[f_1 \mid B_2]$
+        vanishes by the half-level Type~I hypothesis on $a_1$.  By product
+        independence under $\mu \otimes \mu$,
+        \[
+          \EE\bigl[a(L_1, L_2) - 1 \mid B_1, B_2\bigr]
+          \;=\; -\EE[f_1 \mid B_1]\,\EE[f_1 \mid B_2] \;=\; 0.
+        \]
+  \item For any $\psi$ with $\EE[\psi] = 0$,
+        \[
+          \EE_a[\psi(L_1)\,\psi(L_2)]
+          \;=\; \EE[\psi]^2 - \bigl(\EE[f_1\,\psi]\bigr)^2
+          \;=\; -\bigl(\EE[f_1\,\psi]\bigr)^2 \;\le\; 0,
+        \]
+        which vanishes if and only if
+        $\EE_{a_1}[\psi] = \EE[(1 + f_1)\psi] = \EE[f_1\,\psi] = 0$.
+\end{enumerate}
+On the infinite-mass continuum space $\Delta^{(\infty)}$, replacing
+expectations by integrals against $\mu \otimes \mu$ on any integrable test
+product $\psi_1 \otimes \psi_2$ with $\int_{\Delta^{(\infty)}} \psi_j\,d\mu = 0$
+gives the identical factorization
+\[
+  \int_{\Delta^{(\infty)} \times \Delta^{(\infty)}}
+  (a - 1)\,\psi_1(x)\,\psi_2(y)\,d\mu(x)\,d\mu(y)
+  \;=\; -\Bigl(\int_{\Delta^{(\infty)}} f_1\,\psi_1\,d\mu\Bigr)
+         \Bigl(\int_{\Delta^{(\infty)}} f_1\,\psi_2\,d\mu\Bigr).
+\]
+For $k = 3$ shifts on $\{-1, +1\}^3$, the unique symmetric multilinear
+polynomial $P(x_1, x_2, x_3) = 1 + c_2 e_2 + c_3 e_3$ (zero linear term)
+vanishing whenever at least two coordinates equal $-1$ is
+$P(x_1, x_2, x_3) = 1 - (x_1 x_2 + x_1 x_3 + x_2 x_3) - 2 x_1 x_2 x_3$,
+which takes $P(1, 1, 1) = -4 < 0$.  More generally, any probability law on
+$\{-1, +1\}^k$ with unbiased marginals $\EE[x_i] = 0$ and no pair of $-1$'s
+obeys $k/2 = \EE[\#\{i : x_i = -1\}] \le 1$, forcing $k \le 2$.
+\end{proof}
+
+We also record the elementary four-cell conservation identity on
+$\Omega \times \Omega$: if a symmetric residual $g(i, j) = a(i, j) - 1$
+has zero total excess ($\sum_{i,j} w_i w_j g(i, j) = 0$) and zero prime
+marginal excess ($\sum_j w_j g(p, j) = \sum_i w_i g(i, p) = 0$), then
+splitting off the prime row and column $p$ yields
+\[
+  \sum_{i \ne p}\sum_{j \ne p} w_i w_j\, g(i, j) \;=\; w_p^2\, g(p, p).
+\]
+Controlling the composite-composite average to accuracy $o(w_p^2)$ is
+therefore algebraically equivalent to determining the twin-prime weight
+$a(p, p)$.
+
+\paragraph{Exact finite-grid witnesses.}
+Two exact rational certificates establish the sharpness of
+Proposition~\ref{prop:rank1-lift} on the cycle-type model $\mathcal{P}_n$:
+\begin{itemize}
+  \item \emph{Two-point Liouville cancellation on $\mathcal{P}_{10}$
+.} An explicit $42$-entry
+        rational vector $f_1$ on $\mathcal{P}_{10}$ ($m = 5$,
+        $f_1((10)) = -1$, $\max_{L \ne (10)} |f_1(L)| = 221/240 < 1$) lifts
+        to a symmetric law $0 \le a \le 19/10 < 2$ over all $1{,}764$ pairs
+        with $a((10), (10)) = 0$, all $19$ single-prime Type~I equations
+        zero, all $515$ symmetric joint Type~I equations
+        ($s(B_1) + s(B_2) \le 10$, plus all $1{,}102$ L-shaped pairs
+        $\min \le 5$) zero, and exact one- and two-point Liouville
+        cancellation $\EE[a_1\lambda] = \EE[a\lambda_1\lambda_2] = 0$.
+        In contrast, on $\mathcal{P}_8$ ($m = 4$), a $12$-entry rational
+        dual vector (maximum denominator $192$) certifies
+        $\EE[a_1\lambda] \ge 5/96 > 0$ for every prime-free $0 \le a_1 \le 2$
+        law, forcing $\EE[a\lambda_1\lambda_2] \le -25/9216 < 0$ for every
+        rank-one lift at $n = 8$.
+  \item \emph{Simultaneous Liouville and $R_1$ cancellation on
+        $\mathcal{P}_{23}$.}
+        On $\mathcal{P}_{23}$ ($m = 10$, $1{,}255$ partitions, $139$ Type~I
+        equations), two explicit exact-rational prime-free vertices
+        $f_+, f_- \in [-1, 1]$ satisfying all $139$ Type~I equations and
+        $\EE[f_\pm\lambda] = 0$ satisfy
+        $23 R_1(f_+) \ge +0.01317913 > +13/1000$ and
+        $23 R_1(f_-) \le -1.11000604 < -11/10$.  Setting
+        $t_* = R_1(f_+)/(R_1(f_+) - R_1(f_-)) \in (0, 1)$ gives
+        $f_* = (1 - t_*) f_+ + t_* f_- \in [-1, 1]$ with $R_1(f_*) = 0$,
+        whose rank-one lift $a_* = 1 - f_* \otimes f_*$ on
+        $\mathcal{P}_{23} \times \mathcal{P}_{23}$ ($1{,}575{,}025$ pairs)
+        simultaneously achieves $a_*((23),(23)) = 0$, $0 \le a_* \le 2$,
+        all joint Type~I constraints with $\min \le 10$,
+        $\EE_{a_1}[\lambda] = \EE_{a_*}[\lambda_1\lambda_2] = 0$, and
+        $R_1(a_1) = R_1^{(2)}(a_*) = 0$.  Two companion dual certificates
+        establish that $n = 23$ is the exact first odd crossing: on
+        $\mathcal{P}_{21}$ ($m = 9$, $792$ partitions),
+        $21 R_1 \le -0.00073961 < -1/2000$ on the $\EE[\lambda] = 0$ slice;
+        meanwhile on $\mathcal{P}_{23}$ ($m = 10$) itself, the next odd
+        mode stays blocked at $23 R_3 \le -1.12253122 < -11/10$.
+\end{itemize}
+
+\subsection{Finite grids, quotient bounds and counterexamples}
+\label{app:subsec:recoil-traps}
+
+Table~\ref{tab:recoil-full} gives the rational bounds obtained by
+weak duality for successive odd modes
+through $n = 39$ ($p(39) = 31{,}185$).  For any box cap $M \ge 1$
+($-1 \le f_i \le M - 1$) and linear equality constraints $\sum_i A_{bi} f_i = 0$
+with $f_p = -1$, every dual vector $y$ obeys the pointwise inequality
+$r_i f_i \le (M - 1)\max(r_i, 0) + \max(-r_i, 0)$ (where
+$r_i = c_i - \sum_b y_b A_{bi}$), certifying exact rational upper bounds on
+$\sum_i c_i f_i$ via integer/rational arithmetic alone (with outward-rounded
+Machin/Taylor enclosures for $\pi$ and $\sin$).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Rational bounds for odd modes on $\mathcal{P}_n$ ($n\le39$).
+Each calculation rejects three negative test cases.}
+\label{tab:recoil-full}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Grid $(n, m)$ & $p(n)$ & Modes & Ch & Cap $M$ & Certified rational bound \\
+\midrule
+$(21, 9)$ & $792$ & $R_1$ & $+$ & $2$ & $21 R_1 \le -0.00073961 < -1/2000$ \\
+$(23, 10)$ & $1{,}255$ & $R_3$ & $+$ & $2$ & $23 R_3 \le -1.12253122 < -11/10$ \\
+$(25, 12)$ & $1{,}958$ & $R_1, R_3$ & $+$ & $\infty$ & $25 R_3 \le -0.04277273 < -1/25$ \\
+$(27, 13)$ & $3{,}010$ & $R_1, R_3$ & $+$ & $6$ & $27 R_3 \le -0.07038719 < -7/100$ \\
+$(29, 14)$ & $4{,}565$ & $R_1, R_3$ & $+$ & $5$ & $29 R_3 \le -0.04765143 < -9/200$ \\
+$(29, 14)$ & $4{,}565$ & $R_1, R_3$ & $+$ & $3.3645$ & $29 R_3 \le -0.59934509 < -11/20$ \\
+$(31, 15)$ & $6{,}842$ & $R_1, R_3$ & $+$ & $4$ & $31 R_3 \le -0.14316034 < -1/10$ \\
+$(31, 15)$ & $6{,}842$ & $R_1, R_3$ & $+$ & $3.3645$ & $31 R_3 \le -0.45717256 < -9/20$ \\
+$(33, 16)$ & $10{,}143$ & $R_1, R_3$ & $+$ & $3.3645$ & $33 R_3 \le -0.32621110 < -3/10$ \\
+$(29, 13)$ & $4{,}565$ & $R_1, R_3$ (sub-half) & $+$ & $2$ & $29 R_3 \le -1.19706282 < -11/10$ \\
+$(29, 13)$ & $4{,}565$ & $R_1, R_3, R_5$ (sub-half) & $+$ & $2$ & $29 R_5 \le -6.33421047 < -63/10$ \\
+\midrule
+$(27, 13)$ & $3{,}010$ & $R_1, R_3, R_5$ & $+$ & $\infty$ & $27 R_5 \le -1.04088540 < -1$ \\
+$(27, 13)$ & $3{,}010$ & $R_1, R_3, R_5$ & $-$ & $\infty$ & $27 R_5 \le -1.04196351 < -1$ \\
+$(29, 14)$ & $4{,}565$ & $R_1, R_3, R_5$ & $-$ & $1000$ & $29 R_5 \le -0.67087606 < -13/20$ \\
+$(31, 15)$ & $6{,}842$ & $R_1, R_3, R_5$ & $-$ & $1000$ & $31 R_5 \le -0.43969960 < -2/5$ \\
+$(33, 16)$ & $10{,}143$ & $R_1, R_3, R_5$ & $-$ & $1000$ & $33 R_5 \le -0.20462686 < -1/6$ \\
+$(35, 17)$ & $14{,}883$ & $R_1, R_3, R_5$ & $+$ & $1000$ & $35 R_5 \le -0.13097775 < -1/8$ \\
+$(35, 17)$ & $14{,}883$ & $R_1, R_3, R_5$ & $-$ & $1000$ & $35 R_5 \le -0.03830634 < -1/30$ \\
+$(37, 18)$ & $21{,}637$ & $R_1, R_3, R_5$ & $+$ & $20$ & $37 R_5 \le -0.02319353 < -1/50$ \\
+\midrule
+$(37, 18)$ & $21{,}637$ & $R_1, R_3, R_5, R_7$ & $-$ & $10{,}000$ & $37 R_7 \le -0.82024925 < -4/5$ \\
+$(37, 18)$ & $21{,}637$ & $R_1, R_3, R_5, R_7$ & $+$ & $10{,}000$ & $37 R_7 \le -0.81983906 < -4/5$ \\
+$(39, 19)$ & $31{,}185$ & $R_1, R_3, R_5, R_7$ & $-$ & $10{,}000$ & $39 R_7 \le -0.56065349 < -1/2$ \\
+$(39, 19)$ & $31{,}185$ & $R_1, R_3, R_5, R_7$ & $+$ & $10{,}000$ & $39 R_7 \le -0.58660966 < -1/2$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Proof of quotient fiber inflation and vacuous $k = 2$ splits.}
+Let a partition of $\mathcal{P}_n \setminus \{(n)\}$ into fibers $q$ define
+a coarse quotient linear program in which all variables $f_i$ ($i \in q$) are equated.
+Given any quotient dual vector $y$, let $r_i$ be the reduced cost of
+partition $i \in q$, and set $P_q = \sum_{i \in q} \max(r_i, 0)$ and
+$N_q = \sum_{i \in q} \max(-r_i, 0)$.  The aggregated fiber reduced cost is
+$P_q - N_q$, so the quotient dual contributes
+$(M - 1)\max(P_q - N_q, 0) + \max(N_q - P_q, 0)$ on fiber $q$, whereas the
+unfolded full-grid dual contributes $(M - 1) P_q + N_q$.  Evaluating both
+cases $P_q \ge N_q$ and $P_q < N_q$ gives the exact algebraic identity
+\[
+  \bigl((M - 1) P_q + N_q\bigr)
+  - \bigl((M - 1)\max(P_q - N_q, 0) + \max(N_q - P_q, 0)\bigr)
+  \;=\; M \min(P_q, N_q) \;\ge\; 0.
+\]
+Thus lifting a quotient dual back to $\mathcal{P}_n$ inflates its upper
+bound by $M \sum_q \min(P_q, N_q)$, which is strictly positive whenever any
+fiber contains opposite-sign reduced costs.  In the exact certificate
+for $(n,m)=(29,13)$ with parity-tail
+cutoff $r = 5$ and $M = 3.3645$, the quotient falsely certifies
+$29 R_3 \le -0.292642 < -1/4$ (whereas full $\mathcal{P}_{29}$ attains
+$+0.3521 > 0$) and lifting inflates by $+48.221331$ across $379$ mixed-sign
+fibers; at $(n, m) = (35, 15)$ with $r = 6$, the single fiber containing
+$(30, 5)$ and $(30, 3, 1, 1)$ has opposite-sign reduced costs
+$r((30, 5)) \le -0.513766 < -1/2$ and
+$r((30, 3, 1, 1)) \ge +0.436090 > +2/5$.
+
+Moreover, splitting only $k = 2$ semiprimes $(n - s, s)$ ($3 \le s < r \le m$)
+out of a parity-small-tail quotient is algebraically vacuous: subtracting
+the $z(B)$-scaled Type~I equations for the two odd-length prefixes
+$B_1 = (s)$ and $B_2 = (s - 2, 1, 1)$ yields
+\[
+  \sum_{R \vdash (n - s)} \frac{1}{z(R)}\,
+  \bigl(f(B_1 \cup R) - f(B_2 \cup R)\bigr) \;=\; 0.
+\]
+For every composite complement $R \ne (n - s)$, both $B_1 \cup R$ and
+$B_2 \cup R$ have length at least $3$ and share the identical large-part
+profile and small-tail parity, so $f(B_1 \cup R) = f(B_2 \cup R)$ inside
+the quotient.  Only $R = (n - s)$ survives, forcing
+$f((n - s, s)) = f_o((n - s))$ identically.
+
+\paragraph{Limitations of $C^3$ smoothing, sub-half grids, and $1$-WL.}
+\begin{itemize}
+  \item \emph{$C^3$ smoothness penalty.}  Imposing $g''(1/2) = 0$
+        ($\sum_{f \in \mathcal{F}} f^2 c_f = 0$) in full-continuum odd-Pouly
+        LPs ($k = 3, \dots, 13$, zero roughness cutoff, zero Type~II) yields
+        $M_{\mathrm{crit}} = 1.363, 1.677, 1.907, 2.066, 2.196$ at
+        $J = 3, 6, 8, 10, 12$, respectively, versus unconstrained $C^1$
+        values $2.147, 2.913, 3.207, 3.425, 3.604$ (a consistent $\sim 40\%$
+        loss).
+  \item \emph{Sub-half breakdown.}  For $n \in \{27, 29, 31\}$ and
+        $\gamma = m/n \in [0.407, 0.452]$, once $3$-mode $R_5$ crosses zero
+        ($+1.38$ to $+2.33$), $4$-mode $R_7$ also turns positive
+        ($+0.56$ to $+1.30$ with $\EE[\lambda] = 0$, $+1.05$ to $+2.41$
+        without).
+  \item \emph{$1$-WL color-refinement discreteness.}  In any composite
+        partition $L \vdash n$ ($L \ne (n)$), at most one part can exceed
+        $m = (n - 1)/2$; thus the multiset of all size-$\le m$ sub-multisets
+        of $L$ determines all parts $\le m$, and hence the unique remaining
+        part (if any) by summing to $n$.  Exact integer $1$-WL refinement
+        confirms $C_r=N$
+        in $3$ iterations both unscaled and $z(B)$-scaled at
+        $n = 25$ ($272$ rows, $1{,}957$ columns), $n = 29$ ($508$ rows,
+        $4{,}564$ columns), and $n = 35$ ($1{,}212$ rows, $14{,}882$ columns).
+\end{itemize}
+
+\subsection{Generating functions, corner rays and absolute convergence}
+\label{app:subsec:budget-fubini}
+
+\begin{proof}[Proof of Proposition~\ref{prop:prime-budget}]
+Consider the bivariate cycle-index exponential generating function of the
+signed subset-sum indicator $z^{\sum_{i \in S} \ell_i}$ over all
+$L \vdash n$ and $S \subseteq L$.  Each cycle of length $m \ge 1$ may be
+either excluded (weight $u^m/m$) or included with a sign $-1$ (weight
+$-(zu)^m/m$).  By the exponential formula for symmetric-group cycle indices,
+\[
+  \sum_{n \ge 0} u^n \sum_{L \vdash n} \frac{1}{z(L)}
+  \sum_{S \subseteq L} (-1)^{|S|} z^{\sum_S \ell_i}
+  \;=\; \exp\!\left(\sum_{m \ge 1} \frac{u^m - (zu)^m}{m}\right)
+  \;=\; \frac{1 - zu}{1 - u}
+  \;=\; 1 + \sum_{n \ge 1} (1 - z)\,u^n.
+\]
+Comparing the coefficient of $u^n$ shows that for every function
+$g : \{0, 1, \dots, n\} \to \RR$,
+$\EE_{S_n}[\widetilde{Q}_g(L)] = g(0) - g(1/n)$ (writing $g$ in normalized
+coordinates $s = j/n$).  Multiplying every cycle by $-1$ introduces
+$\lambda(L) = (-1)^{|L|}$ and negates the exponent:
+\[
+  \sum_{n \ge 0} u^n \sum_{L \vdash n} \frac{(-1)^{|L|}}{z(L)}
+  \sum_{S \subseteq L} (-1)^{|S|} z^{\sum_S \ell_i}
+  \;=\; \exp\!\left(\sum_{m \ge 1} \frac{-u^m + (zu)^m}{m}\right)
+  \;=\; \frac{1 - u}{1 - zu}
+  \;=\; 1 + \sum_{n \ge 1} (z^n - z^{n-1})\,u^n.
+\]
+Hence $\EE_{S_n}[\lambda(L)\,\widetilde{Q}_g(L)] = g(1) - g((n-1)/n)$,
+which vanishes identically whenever $g((n-1)/n) = g(1) = 0$.  Adding and
+subtracting the two identities splits the even- and odd-length expectations
+equally:
+\[
+  n\,\EE_{S_n}\bigl[\widetilde{Q}_g(L)\,\ind_{|L|\text{ even}}\bigr]
+  \;=\; n\,\EE_{S_n}\bigl[\widetilde{Q}_g(L)\,\ind_{|L|\text{ odd}}\bigr]
+  \;=\; \frac{n}{2}\bigl(g(0) - g(1/n)\bigr).
+\]
+
+To prove~\eqref{eq:prime-budget} directly in the continuum with rigorous
+absolute integrability, let $g \in C^2([0, 1/2])$ have $g''$ of bounded
+variation and satisfy $g(1/2) = g'(1/2^-) = 0$, and form the antisymmetric
+remainder $r(s) = \operatorname{sgn}(\frac{1}{2} - s)\,g(s) - g(0)(1 - 2s)$
+on $[0, 1]$.  Then $r(0) = r(1/2) = r(1) = 0$, $r(1 - s) = -r(s)$, and
+$r'(1/2^-) = r'(1/2^+) = 2g(0)$, so the odd $2$-periodic extension of $r$
+lies in $C^{1,1}(\RR/2\mathbb{Z})$ with $r''$ of bounded variation.  Hence
+$r$ has the uniformly convergent sine series
+$r(s) = \sum_{m=1}^\infty a_m \sin(2m\pi s)$ ($a_m = 4\int_0^{1/2} r(s)\sin(2m\pi s)\,ds$),
+and integrating by parts twice (plus Stieltjes integration against $dr''$)
+yields $|a_m| = O(m^{-3})$.  For a finite odd-cosine combination
+$g(s) = \sum_{f \in \mathcal{F}} c_f \cos(\frac{f\pi}{4}(1 - 2s))$ with
+$\sum c_f = 0$, direct integration gives the closed form
+\[
+  a_m
+  \;=\; \frac{1}{2\pi m} \sum_{f \in \mathcal{F}}
+        \frac{c_f\,f^2\bigl(\cos(f\pi/4) - (-1)^m\bigr)}{4m^2 - f^2/4}
+  \;=\; O(m^{-3}).
+\]
+On every odd composite $x \in \Delta_{2j+1}$ ($j \ge 1$), the affine tent
+$g(0)(1 - 2s)$ has $Q_{1-2s}(x) = 0$ identically, while writing
+$\sin(2m\pi s) = -(-1)^m \sin(m\pi(1 - 2s))$ and applying the odd-length
+sine-product identity below (at $\theta = m\pi$) yields
+\[
+  Q_{\sin(2m\pi s)}(x)
+  \;=\; -(-1)^m (-4)^j \prod_{i=1}^{2j+1} \sin(m\pi x_i).
+\]
+To justify Fubini's theorem over $m \ge 1$, let
+$\Phi_+(t; m) = \sum_{k \ge 1} \frac{1}{k!} \int_{\sum x_i = t}
+\prod_{i=1}^k \frac{2|\sin(m\pi x_i)|}{x_i}\,dx_1\cdots dx_{k-1}$.
+Its Laplace transform satisfies
+$1 + \widehat{\Phi_+}(s; m) = \exp\!\left(\int_0^\infty \frac{2|\sin(m\pi u)|}{u} e^{-su}\,du\right)$,
+and differentiating in $s$ yields the Volterra identity
+$t\,\Phi_+(t; m) = 2|\sin(m\pi t)| + \int_0^t 2|\sin(m\pi u)|\,\Phi_+(t - u; m)\,du$.
+At $t = 1$, using $2|\sin(m\pi u)| \le 2$ and $1 \le e\cdot e^{-(1-u)}$ gives
+\[
+  \int_{\Delta_{\mathrm{odd}} \setminus \Delta_1}
+  \bigl|Q_{\sin(2m\pi s)}(x)\bigr|\,d\mu(x)
+  \;\le\; \frac{1}{2}\Phi_+(1; m)
+  \;\le\; e\,\widehat{\Phi_+}(1; m).
+\]
+Splitting the exponent of $\widehat{\Phi_+}(1; m)$ at $u = 1/m$ and bounding
+each half-period $[k/m, (k+1)/m]$ by $\frac{4}{\pi}\frac{e^{-k/m}}{k}$ yields
+\[
+  \int_0^\infty \frac{2|\sin(m\pi u)|}{u}\,e^{-u}\,du
+  \;\le\; 2\pi + \frac{4}{\pi}\sum_{k=1}^\infty \frac{e^{-k/m}}{k}
+  \;=\; 2\pi + \frac{4}{\pi}\log\!\left(\frac{1}{1 - e^{-1/m}}\right)
+  \;\le\; C_1 + \frac{4}{\pi}\log(m + 1),
+\]
+so $\Phi_+(1; m) \ll (m + 1)^{4/\pi}$.  Since $4/\pi - 3 \approx -1.727 < -1$,
+$\sum_{m=1}^\infty |a_m|\int_{\Delta_{\mathrm{odd}}\setminus\Delta_1}
+|Q_{\sin(2m\pi s)}|\,d\mu \ll \sum m^{4/\pi - 3} < \infty$: thus
+$Q_g \in L^1(\Delta^{(\infty)}, d\mu)$ and the sum over $m$ integrates
+term-by-term.
+
+Finally, for each fixed $m \ge 1$, set
+$\Psi_\pm(t) = \sum_{k \ge 1} \frac{(\pm 1)^k}{k!} \int_{\sum x_i = t}
+\prod_{i=1}^k \frac{2i\sin(m\pi x_i)}{x_i}\,dx_1\cdots dx_{k-1}$.
+Because $|2i\sin(m\pi u)/u| \le 2m\pi$, the $k$-th term is bounded by
+$(2m\pi)^k t^{k-1}/(k!(k-1)!)$, so $\Psi_\pm(t)$ converges uniformly on
+compacta and has Laplace transform
+\[
+  1 + \widehat{\Psi_\pm}(s)
+  \;=\; \exp\!\left(\pm \int_0^\infty \frac{2i\sin(m\pi u)}{u}\,e^{-su}\,du\right)
+  \;=\; \left(\frac{s + im\pi}{s - im\pi}\right)^{\pm 1}
+  \;=\; 1 \pm \frac{2im\pi}{s \mp im\pi} \qquad (s > 0).
+\]
+By uniqueness of Laplace transforms, $\Psi_\pm(t) = \pm 2im\pi e^{\pm im\pi t}$
+for all $t > 0$.  Evaluating at $t = 1$ (where the $k = 1$ term vanishes
+because $\sin(m\pi) = 0$) gives
+\[
+  \int_{\Delta_{\mathrm{odd}} \setminus \Delta_1} Q_{\sin(2m\pi s)}(x)\,d\mu(x)
+  \;=\; -(-1)^m\,\frac{\Psi_+(1) - \Psi_-(1)}{4i}
+  \;=\; -m\pi.
+\]
+Summing against $a_m$ and adding the prime atom $Q_g((1)) = g(0)$ yields
+\[
+  E_{\mathrm{odd}}(\infty; g)
+  \;=\; g(0) - \frac{1}{2}\sum_{m=1}^\infty 2m\pi a_m
+  \;=\; g(0) - \frac{1}{2}\,r'(0^+)
+  \;=\; -\frac{1}{2}\,g'(0^+),
+\]
+since $\sum 2m\pi |a_m| < \infty$ and $r'(0^+) = g'(0^+) + 2g(0)$.
+\end{proof}
+
+By the identical generating-function evaluation at $z = e^{-i\theta/n}$
+(taking the real part of $e^{i\theta/2}$ times the difference of the even
+and odd series), the exact finite-$n$ Dickman expectation of each cosine
+mode $R_f$ is
+\[
+  n\,R_f^{(n)}(\mathbf{1})
+  \;=\; -2n \sin\!\left(\frac{f\pi}{4n}\right)
+            \sin\!\left(\frac{(n - 1)f\pi}{4n}\right)
+  \;\xrightarrow{n \to \infty}\;
+  -\frac{f\pi}{2}\sin\!\left(\frac{f\pi}{4}\right),
+\]
+certified by direct partition summation across $n = 11, 15, 19$ and
+$f = 1, 3, 5, 7, 9$.
+Likewise, taking the imaginary part of
+$e^{i\theta} \prod_{j=1}^k (1 - e^{-2i\theta x_j}) = (2i)^k \prod_{j=1}^k \sin(\theta x_j)$
+on odd lengths $k = 2m + 1$ and pairing $S \leftrightarrow S^c$ yields the
+exact $O(k)$ odd-length sine-product identity
+\[
+  \sum_{\substack{S \subseteq [2m+1] \\ x_S < 1/2}} (-1)^{|S|}
+  \sin\bigl(\theta(1 - 2x_S)\bigr)
+  \;=\; (-4)^m \prod_{j=1}^{2m+1} \sin(\theta x_j).
+\]
+Evaluating $g'(0^+)$ directly on $g_2(s) = \cos t - \cos 3t = 4\cos t \sin^2 t$
+and $g_3(s) = 2\cos t - \cos 3t - \cos 5t = 4\cos t \sin^2(2t)$
+($t = \frac{\pi}{4}(1 - 2s)$) gives
+$g_2'(0^+) = -\pi\sqrt{2}/2$ and $g_3'(0^+) = +\pi\sqrt{2}$, so
+$E_{\mathrm{odd}}(\infty; g_2 + \alpha g_3) = \frac{\pi\sqrt{2}}{4}(1 - 2\alpha) > 0$
+if and only if $\alpha < 1/2$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:continuum-wall}]
+\emph{(1) $k = 3$ corner dichotomy.}  For $0 < \varepsilon < 1/6$, the
+subsets of $x = (1/2 - \varepsilon, 1/2 - \varepsilon, 2\varepsilon) \in \Delta_3$
+having sum strictly less than $1/2$ are $\emptyset$, $\{1\}$, $\{2\}$, and
+$\{3\}$.  Hence
+\[
+  \varphi(\varepsilon)
+  \;:=\; Q_g(1/2 - \varepsilon, 1/2 - \varepsilon, 2\varepsilon)
+  \;=\; g(0) - 2g(1/2 - \varepsilon) - g(2\varepsilon).
+\]
+Since $g(1/2) = 0$, we have $\varphi(0) = 0$ and
+$\varphi'(0^+) = 2g'(1/2^-) - 2g'(0^+)$.  Thus $\varphi(\varepsilon) \le 0$
+for small $\varepsilon > 0$ forces $g'(1/2^-) \le g'(0^+)$.  For any finite
+odd-cosine polynomial $g(s) = \sum_{f \in \mathcal{F}} c_f \cos(\frac{f\pi}{4}(1 - 2s))$
+with $\sum c_f = 0$, we have $g'(1/2^-) = 0$, forcing $g'(0^+) \ge 0$, which
+directly contradicts $E_{\mathrm{odd}}(\infty; g) = -\frac{1}{2} g'(0^+) > 0$.
+
+\emph{(2) Alternating corner ray.}  For $0 < \varepsilon < 1/(4m)$, a
+subset $S \subseteq [2m + 1]$ of
+$x^{(m)}(\varepsilon) = (1 - 2m\varepsilon, \varepsilon, \dots, \varepsilon) \in \Delta_{2m+1}$
+has $x_S < 1/2$ if and only if $1 \notin S$.  Summing over all $2^{2m}$
+subsets of the $2m$ equal coordinates $\varepsilon$ and applying the
+binomial theorem gives
+\begin{align*}
+  Q_g\bigl(x^{(m)}(\varepsilon)\bigr)
+  &\;=\; \sum_{j=0}^{2m} (-1)^j \binom{2m}{j} g(j\varepsilon)
+   \;=\; \operatorname{Re}\sum_{f \in \mathcal{F}}
+         c_f e^{if\pi/4} \bigl(1 - e^{-if\pi\varepsilon/2}\bigr)^{2m} \\
+  &\;=\; (-4)^m \sum_{f \in \mathcal{F}} c_f
+         \cos\!\left(\frac{f\pi}{4}(1 - 2m\varepsilon)\right)
+         \sin^{2m}\!\left(\frac{f\pi\varepsilon}{4}\right).
+\end{align*}
+As $\varepsilon \to 0^+$,
+$Q_g(x^{(m)}(\varepsilon)) = (-1)^m (\frac{\pi\varepsilon}{2})^{2m}
+(\sum_{f \in \mathcal{F}} c_f f^{2m} \cos(f\pi/4) + O(\varepsilon))$.
+For the maximal odd frequency $F = \max \mathcal{F}$ (with $c_F \ne 0$),
+$\cos^2(F\pi/4) = 1/2$, so $c_F \cos(F\pi/4) \ne 0$ strictly dominates all
+lower-frequency terms $f < F$ for all sufficiently large $m$.  The factor
+$(-1)^m$ therefore makes $Q_g(x^{(m)}(\varepsilon)) > 0$ for all
+sufficiently large $m$ of one parity and all sufficiently small
+$\varepsilon > 0$.  (By contrast, for the affine tent $g_0(s) = 1 - 2s$,
+the $2m$-th finite difference $\sum_{j=0}^{2m} (-1)^j \binom{2m}{j}(1 - 2j\varepsilon)$
+vanishes identically for every $m \ge 1$.)
+
+\emph{(3) $L^1$-Fubini impossibility.}  If $g$ is supported on $[0, 1/2)$
+with $g'(0^+) < 0$, its even extension $g(|s|)$ has a jump discontinuity of
+magnitude $-2g'(0^+) > 0$ in its first derivative at $s = 0$, so its
+odd-cosine Fourier coefficients decay no faster than $\Omega(f^{-2})$.  For
+the limiting tent $g_0(s) = 1 - 2s$ ($u = 1 - 2s \in [0, 1]$), integrating
+by parts yields the exact zero-sum odd-cosine expansion
+\[
+  g_0(s) \;=\; \sum_{\substack{f \ge 1 \\ f \text{ odd}}}
+               c_f \cos\!\left(\frac{f\pi}{4}(1 - 2s)\right),
+  \qquad c_f \;=\; \frac{16(\chi_8(f)\sqrt{2} - 1)}{\pi^2 f^2},
+  \qquad \sum_{\substack{f \ge 1 \\ f \text{ odd}}} |c_f| \;=\; \sqrt{2},
+\]
+where $\chi_8(f) = +1$ for $f \equiv \pm 1 \pmod 8$ and $-1$ for
+$f \equiv \pm 3 \pmod 8$.  On the other hand, split the unsigned
+even/odd convolutions as
+$\phi_{\mathrm{even}}(T) = \sum_{j \ge 1} \frac{1}{(2j)!}
+\int_{\sum u_i = T} \prod_{i=1}^{2j} \frac{K(u_i)}{u_i}\,du_1\cdots du_{2j-1}$
+and $\phi_{\mathrm{odd}}(T) = \sum_{j \ge 0} \frac{1}{(2j+1)!}
+\int_{\sum u_i = T} \prod_{i=1}^{2j+1} \frac{K(u_i)}{u_i}\,du_1\cdots du_{2j}$,
+where $K(u) = 2|\sin(\pi u/4)|$.  By scaling $u_i = f x_i$, we have
+$\int_{\Delta} |R_f|\,d\mu = f\,\phi_{\mathrm{even}}(f)$.  The Laplace
+transform of $\delta_0 + \phi_{\mathrm{even}}$ is
+\[
+  1 + \widehat{\phi_{\mathrm{even}}}(\sigma)
+  \;=\; \cosh\!\left(\int_0^\infty \frac{K(u)}{u}\,e^{-\sigma u}\,du\right)
+  \;\sim\; \frac{e^{C_0}}{2}\,\sigma^{-4/\pi} \qquad (\sigma \to 0^+),
+\]
+because $K$ has period $4$ and mean $4/\pi$.  Since
+$\phi_{\mathrm{even}} \ge 0$, Karamata's Tauberian theorem gives
+$\int_0^T \phi_{\mathrm{even}}(z)\,dz \sim \frac{e^{C_0}}{2\Gamma(1 + 4/\pi)} T^{4/\pi}$.
+Furthermore, differentiating $\widehat{\phi_{\mathrm{even}}}$ and
+$\widehat{\phi_{\mathrm{odd}}}$ yields the coupled Volterra system
+$T\,\phi_{\mathrm{even}}(T) = \int_0^T K(T - y)\,\phi_{\mathrm{odd}}(y)\,dy$
+and $y\,\phi_{\mathrm{odd}}(y) \ge \int_0^y K(y - z)\,\phi_{\mathrm{even}}(z)\,dz$.
+Because $K(u) \ge 1$ on $[2/3, 10/3] \pmod 4$ (length $8/3$ per period $4$),
+for any shift $v$ the overlap where both $K(u) \ge 1$ and $K(v - u) \ge 1$
+has measure at least $8/3 + 8/3 - 4 = 4/3$ per period, so
+$\int_a^{a+4} K(T - y) K(y - z)\,dy \ge 4/3$ for all $a, T, z$.  Iterating
+the coupled Volterra inequalities once for $T = f \ge 16$ gives
+\begin{align*}
+  \int_{\Delta} |R_f|\,d\mu
+  \;=\; f\,\phi_{\mathrm{even}}(f)
+  &\;\ge\; \frac{1}{f} \int_0^{f/2} \phi_{\mathrm{even}}(z)
+           \left(\int_{f/2}^f K(f - y)\,K(y - z)\,dy\right) dz \\
+  &\;\ge\; \frac{1}{f} \cdot \frac{4}{3}\lfloor f/8 \rfloor
+           \int_0^{f/2} \phi_{\mathrm{even}}(z)\,dz
+   \;\ge\; \frac{1}{12} \int_0^{f/2} \phi_{\mathrm{even}}(z)\,dz
+   \;\gg\; f^{4/\pi}.
+\end{align*}
+Combined with the elementary upper bound
+$\int_{\Delta} |R_f|\,d\mu \ll f^{4/\pi}$ (by the same half-period Laplace
+estimate as in Proposition~\ref{prop:prime-budget}), we conclude that
+$\int_{\Delta} |R_f|\,d\mu = \Theta(f^{4/\pi})$ and
+$\sum |c_f| \int_{\Delta} |R_f|\,d\mu \asymp \sum f^{4/\pi - 2}$ diverges
+because $4/\pi - 2 \approx -0.7268 > -1$.  Pure-rational interval dynamic
+programming at $n = 61$
+independently certifies the exact finite-$n$ lower bounds
+$61\,\EE_{S_{61}}[|R_f|] > 29/25, 77/10, 62/5, 51/2, 105/2$ at
+$f = 1, 3, 5, 9, 17$ (values $1.1698, 7.7116, 12.4121, 25.5527, 52.5764$).
+\end{proof}

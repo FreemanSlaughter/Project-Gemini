@@ -1,0 +1,337 @@
+\subsection{Line integrals and the enlarged simplex}
+
+We give the argument needed for two shifts and record the precise
+scope of the correction to D.~H.~J.~Polymath, \emph{Variants of the
+Selberg sieve, and bounded intervals containing many primes},
+Res.\ Math.\ Sci.\ \textbf{1} (2014), article 12, pp.~45--46.
+Write $s=\sum t_i$ and $r_i=s-t_i$.  On $\mathcal S_k$ use the weights
+$w_i=1-s+kt_i$.  For almost every fixed choice of the other variables,
+\[
+ \int_0^{1-r_i}\frac{dt_i}{w_i}=\frac{\log k}{k-1}\quad(k\ge2).
+\]
+Cauchy's inequality followed by summation uses $\sum_i w_i=k$.
+This proves $M_k\le k\log k/(k-1)$, and dilation multiplies each
+singleton score by $R$.
+
+For $M_{k,\varepsilon}$ support the trial on
+$(1+\varepsilon)\mathcal S_k$ and count only lines with
+$r_i\le1-\varepsilon$.  In Proposition~38 the final summation
+requires the sum of the eligible weights to be at most $k$.  At
+$k=2$, $\varepsilon=1/2$, $t=(1.46,0.02)$ the first weight is
+$2.44$, the second $-0.44$, and only the first enters.  These strict
+inequalities persist on a neighborhood. The bound
+$k\log(2k-1)/(k-1)$ for $0\le\varepsilon<1$ admits a proof
+using nonnegative weights.
+
+For a direct proof in dimension two put $b=1-\varepsilon$ and
+$B=(1+\varepsilon)/b$.  After dilation, the operator integrating
+along the eligible lines maps $L^2(B\mathcal S_2)$ to two copies of
+$L^2[0,1]$.  Its adjoint sends $(f,g)$ to $f(x)+g(y)$ on the
+triangle, extending both functions by zero.  Replacing them by their
+absolute values and enlarging the cross integral to the unit square
+bounds the squared norm by
+\[
+ \sum_{h=f,g}\left\{\int_0^1(B-x)|h(x)|^2\,dx+
+                  \left(\int_0^1 |h(x)|\,dx\right)^2\right\}.
+\]
+For $c=1/(e-1)$ we have $\int_0^1(c+x)^{-1}\,dx=1$.
+Cauchy's inequality with weight $c+x$ bounds the last display by
+$(B+c)(\|f\|_2^2+\|g\|_2^2)$.  Scaling back gives
+$M_{2,\varepsilon}\le b(B+c)$, with equality for $B\ge2$ by
+$f(x)=g(x)=(c+x)^{-1}$.
+
+Remark~39 proposes, for $(1+\varepsilon)^{-1}<a<(1-\varepsilon)^{-1}$,
+the upper bound
+\[
+ \frac{k}{a(k-1)}
+ \log\left(k+\frac{(a(1+\varepsilon)-1)(k-1)}{1-a(1-\varepsilon)}\right).
+\]
+Take $(k,\varepsilon,a)=(2,7/8,4)$.  The indicator of the union of
+$[0,1/8]\times[1/8,14/8]$ and its transpose has squared norm $13/32$.
+Each eligible direction contributes $(1/8)(13/8)^2=169/512$ to the
+numerator.  Their quotient $13/8$ exceeds $(\log 15)/2<3/2$.
+
+\subsection{Selecting survivors in reverse order}
+
+Order the shifts increasingly.  Admissibility means that the shifts
+omit at least one residue modulo every prime.  Each interval of length
+68 contains at most 17 shifts.  Indeed, translate the first to zero
+and divide by two, using admissibility at two.  Start with
+$\{0,\ldots,34\}$.  For $p=3,5,7,11$ in turn replace each surviving
+set $D$ by all $D\setminus(a+p\mathbb Z)$, $1\le a<p$, retaining
+only sets of size at least 18.  This recursion gives respectively
+$2,8,2,0$ sets counted with multiplicity.
+
+On the cube $[0,R]^k$ let $P_i$ average coordinate $i$, with
+$R=1/4$.  Apply either $P_i$ or $I-P_i$ at every position, recording
+a bit $A_i=1$ in the former case.  The squared norms of the resulting
+functions divided by $\|F\|_2^2$ form a probability law by orthogonality.
+Dropping unspecified positions gives
+$\Pr(A_i=1\text{ for }i\in T)=4^{|T|}J_T$.
+Conditioning on the first $i$ bits replaces the trial by its normalized
+prefix projection.  This preserves the restriction that the remaining
+coordinates sum to at most $R$.  Freeze all but the $q$ later
+coordinates within distance 68 of $h_i$.  The ordinary simplex
+estimate, integrated over the frozen coordinates, bounds the
+conditional expected number of active bits there by
+$M_q\le16\log(16)/15<3$, using $M_0=0$, $M_1=1$.
+
+Scan backwards, maintaining
+$\Pr(j\in S\mid A_1,\ldots,A_j)=A_j/4$ for processed positions.
+Given the prefix through $i$, the probability $u$ that the later
+window is clear is at least $1-3/4$ by the union bound and iterated
+conditioning.  If clear and active, select $i$ with probability
+$1/(4u)$ using fresh randomness.  Otherwise skip it.  This preserves
+the conditional identity.  For a nonempty set $T$ condition at its
+largest index, requiring only activity at the earlier ones.  This
+gives $\Pr(T\subseteq S)\le4^{|T|-1}J_T$ with equality for singletons.
+The direct pair estimate uses the multiplier
+$2/(1/2-v)^2\ge8$ at residual sum $0\le v\le1/4$, so it permits all
+these pair probabilities.
+
+\subsection{Divisor counts and the unobserved component}
+
+On partitions $L$ of $n$ use the probability
+$w(L)=\prod_j(j^{m_j}m_j!)^{-1}$, with $m_j$ the multiplicity of
+$j$.  A mark $B$ selects $b_j$ occurrences of each size in
+$m_B(L)=\prod_j\binom{m_j}{b_j}$ ways.  Write $s(B)=\sum j b_j$,
+$\lambda(B)=(-1)^{\sum b_j}$.  Removing a mark gives
+\[
+ \sum_L w(L)m_B(L)\lambda(L)
+ =w(B)\lambda(B)[z^{n-s(B)}]
+       \exp\left(-\sum_{j\ge1}z^j/j\right)
+ =w(B)\lambda(B)[z^{n-s(B)}](1-z).
+\]
+In particular, specifying a factorization of the marked part leaves
+the same zero when $n-s(B)\ge2$.  In arithmetic language, restricting
+the moduli in counts of $p\equiv-2\bmod d$ changes the coefficients
+of these divisor tests.  The displayed identity is a model statement
+and makes no distribution claim about actual primes.
+
+Let $V$ be the span of the $m_B$ with $s(B)<n/2$, including the
+empty mark, and $\Pi_V$ the orthogonal projection in $L^2(w)$.
+The missing energy
+$\|(I-\Pi_V)\lambda(a-1)\|_2^2$ vanishes exactly for
+$a=1+\lambda\sum_B c_Bm_B$.  On the prime-free face $a((n))=0$
+this forces $c_\varnothing=1$.  Writing the remaining coefficients
+as $-2\kappa(B)$ gives the divisor kernels.
+Thus the statistic tests membership in a linear family after
+translation by the reference density.  It cannot distinguish
+$a=1$ from $a=1+\lambda$.
+
+\subsection{Excluding semiprimes with a small factor}
+
+On lists of positive shares summing to one let $n_j$ count shares in
+$(2^{-j-1},2^{-j}]$, $j\ge8$.  We use rational polynomials so that
+the finite laws below are rational.  Set $N_j=2^{j+1}$,
+$d_j=\lceil4\sqrt{N_j}/5\rceil$.  With $T_d$ the Chebyshev polynomial
+put $b_j=T_{d_j}(1-2/N_j)$ and
+\[
+ G_j(t)=\left(\frac{T_{d_j}(1-2t/N_j)-b_j}{1-b_j}\right)^2,\qquad
+ a=1+\lambda\left(2\prod_{j\ge8}G_j(n_j)-1\right).
+\]
+Each list has only finitely many nontrivial factors.
+The angle $2d_j\arcsin(1/\sqrt{N_j})$ lies between $8/5$ and
+$2$, by $x\le\arcsin x\le x/\sqrt{1-x^2}$ and $N_j\ge512$.
+Hence $b_j<0$, so $0\le G_j\le1$ on
+$[0,N_j]$, $G_j(0)=1$ and $G_j(1)=0$.  Thus $0\le a\le2$,
+$a((1))=0$ and $a(u,1-u)=0$ throughout $0<u\le1/256$.
+
+On the grid of denominator $n$, any multilinear expression in the
+$G_j(n_j)$ expands in products of $\binom{n_j}{l}$, $0\le l\le2d_j$.
+Every selected sublist has total share at most
+\[
+ \sum_{j\ge8}2d_j2^{-j}
+ \le\frac{8}{5}\frac{2+2\sqrt2}{16}+\frac1{64}
+ <\frac{5583}{11200}<\frac12 .
+\]
+Multiplying by any mark of share at most half amounts to marking the
+union, counting overlaps with their multiplicities.  The fixed slack
+leaves at least two units for $n\ge8192$.  The preceding cancellation
+therefore applies to every term.
+
+This construction also gives the continuum projection for the
+cosine tests cut off at half.  More generally, take $q$ supported
+on $[0,1/2]$ on the positive ray, admitting a compactly supported
+extension with $\widehat q(\xi)=O((1+|\xi|)^{-3})$.  A smooth
+profile vanishing to second order at half has this property after
+truncation, by integration by parts.  Put
+$D_q=\sum_S(-1)^{|S|}q(\sum_{i\in S}x_i)$.
+On the grids $n\sum_L w(L)(a(L)-1)D_q(L)=0$ by the mark identity.
+At length $k$ this is a Riemann sum for the integral with measure
+$dx_1\cdots dx_{k-1}/(k!\prod x_i)$.  To justify passage across
+lengths, Fourier invert the extension.
+At frequency $\xi$ the absolute subset sum is
+$\prod_i f(\xi x_i)$ with $f(v)=|1-e^{iv}|$.  Marking one coordinate by
+$1=\sum_i x_i$ and dropping the sum restriction on the others
+bounds the total charge on either grid or simplex by
+\[
+ 2\exp\left(\int_0^1 f(\xi x)\,\frac{dx}{x}\right)
+ \ll (1+|\xi|)^{3/2},
+\]
+with the integral replaced on the grid by
+$\sum_{j=1}^n f(\xi j/n)/j$.  Indeed $f(v)\le |v|$ for $|v|\le1$,
+and $f(v)\le(3-\cos v)/2$ everywhere by squaring.  For the
+remaining range the cosine integral with weight $1/x$ is bounded.
+The corresponding cosine sum is bounded below uniformly, even
+when $\xi/n$ is near a multiple of $2\pi$.  If $\delta$ is its
+distance to $2\pi\mathbb Z$, the terms with $j\delta\le1$ are
+nonnegative.  Above this range the geometric sum bound
+$O(1/\delta)$ and partial summation give $O(1)$.
+At fixed frequency the exponential series controls the length tail
+uniformly.  At fixed length the factors cancel the singularities,
+and the dyadic discontinuities form a null set in the interior.
+Dominated convergence proves the assertion.
+
+\subsection{Cancelling Liouville bias after marking parts}
+\label{app:marked-bias}
+
+Fix integers $q\ge1$ and $n\ge2^{10+3q}$.  We modify the preceding
+grid density to preserve all its stated properties and also satisfy
+\[
+  \sum_{L\vdash n} w(L)m_B(L)\lambda(L)a(L)=0
+  \qquad (s(B)\le n/2,\ \textstyle\sum_i b_i(B)<q),
+\]
+where $b_i(B)$ counts parts of size $i$ in $B$.  This includes the
+empty mark.  Only finite grids enter this assertion.
+
+Given the list, toss independent coins indexed by the dyadic bands,
+with success probabilities $1-G_j(n_j)$.  Ignore bands containing no
+grid points.  Under the cycle law the coin outcomes remain independent
+after averaging.  Indeed, for cycle counts $m_i$ under a uniform
+permutation of size $r$, the identity
+\[
+ \EE_r\prod_i\binom{m_i}{l_i}
+   =\prod_i\frac{i^{-l_i}}{l_i!}\qquad
+   \left(\sum_i i l_i\le r\right)
+\]
+follows by removing the chosen cycles.  The degree bound just proved
+makes this identity applicable to every product in the expansion of
+the coin probabilities, even for $n/2\le r\le n$ with the bands still
+defined relative to $n$.  Disjoint bands use disjoint variables, so
+these expectations factor and are independent of $r$.  The same
+factorization holds after adding any fixed list to the counts,
+since translation does not raise degrees.
+
+In each of the first $3q$ bands write $p=\lfloor n/2^{j+1}\rfloor
+\ge4$.  The mean count $u$ is the sum of $1/i$ from $p+1$ through
+$2p$ or $2p+1$.  Thus $1/2\le u\le3/4$, since the longer sum
+decreases with $p$ and is below $3/4$ at $p=4$.  The first four
+factorial moments are $u^l$ by the same identity.  A single entry
+ensures success, so the success probability is at least
+\[
+ \Pr(n_j=1)\ge u-u^2+u^3/2-u^4/6
+ \ge u-u^2+3u^3/8\ge19/64 .
+\]
+The first inequality is inclusion--exclusion with one distinguished
+entry.  The last cubic is increasing.
+
+Group the first $3q$ coins in triples and attach all remaining coins
+to the last group.  In each group let $P_0,P_1$ be the probabilities
+of zero and one successes before adding any marks.  Both are below
+$1/2$.  For a triple the probabilities are affine separately in
+the three parameters.  At vertices of $[19/64,1]^3$ both are at
+most $(45/64)^2<1/2$.  Each extra coin replaces $P_1$ by a convex
+combination of $P_0,P_1$ and can only decrease $P_0$.
+Assign the group the value
+\[
+  1,\quad -1,\quad (P_1-P_0)/(1-P_0-P_1)
+\]
+for zero, one, or more successes, respectively.  Its mean is zero
+and all values lie in $[-1,1]$.
+
+Let $F(L)$ be the conditional expectation of the product of the group
+values given the list and put $a=1+\lambda F$.  Multilinearity gives
+zero missing energy and the ordinary half-level identities.  A prime
+has no successes and a semiprime with smaller share at most $1/256$
+has exactly one, so both have density zero.  Finally remove the mark
+$B$.  The residual permutation has size $r=n-s(B)$.  At least one
+group receives no part of $B$, so its mean remains zero.  By the
+factorization above, $\EE_r F(B\cup L)=0$ with multiset union.
+Together with the signed cancellation for the reference law this
+proves the marked identity.
+
+This gives a two-coordinate example in Proposition~\ref{prop:rank1-lift}.
+Take $f_1=a-1$ and let $A=1-f_1\otimes f_1$.  For every mark $B$
+as above and every function $h$ on the second grid,
+\[
+ \EE_{w\otimes w}\bigl[A(L_1,L_2)m_B(L_1)\lambda(L_1)h(L_2)\bigr]=0.
+\]
+Indeed, both $\EE_w[m_B\lambda]$ and $\EE_w[m_B\lambda f_1]$
+vanish.  Thus even specifying the second list leaves the signed
+first-coordinate tests unchanged.  The restriction on the number
+of marks matters for this construction.  At $q=1$, $n=8192$,
+the empty mark gives zero whereas $B=(1)$ gives a signed mean
+between $0.02379$ and $0.02380$, by the factorial moment calculation
+of Appendix~E.
+
+\paragraph{How many marks can be hidden?}
+Conversely, let $n\ge3$, $h=\lfloor(n-1)/2\rfloor$, and let $a\ge0$
+match the ordinary counts up to $h$.  Assume the signed identity above
+for marks of total size at most $h$ with fewer than $q$ parts.
+In fact, it suffices to sum each identity over all marks of the
+same size $s$ and length $k$.  Write $P=a((n))$.  Then
+\[
+ 2|1-P|\le n\,3^{-q}\binom{h+3}{3},\qquad
+ (1-P)^2\le 3^{-q}\binom{h+3}{3}\quad\text{if }a\le2 .
+\]
+Thus at $n=8192$ a prime-free example requires $q\le28$, or
+$q\le21$ under the cap two.
+
+To prove this, let $M_{s,k}$ sum the $m_B$ over marks of size $s$
+and length $k$.  Use the half of the linear tent given by
+\[
+ D=\sum_{s=0}^h(n-2s)\sum_k(-1)^k M_{s,k}.
+\]
+Complementation gives $(1-\lambda)D=2n\ind_{\{(n)\}}$ since the
+full alternating sum of an affine function vanishes on lists with
+at least two parts.  Also $\EE_w D=2$ by the coefficient identity
+for $1-z$ above.  Hence $\EE_w[\lambda aD]=2(1-P)$.  The terms with
+$k<q$ vanish in this expectation.  Put
+$t_{s,k}=\EE_w M_{s,k}=[z^s u^k](1-z)^{-u}$ for $s\le h$.
+The ordinary counts and positivity give
+\[
+ 2|1-P|\le\sum_{s\le h,\,k\ge q}(n-2s)t_{s,k}
+ \le n\,3^{-q}\sum_{s\le h}[z^s](1-z)^{-3}
+ =n\,3^{-q}\binom{h+3}{3}.
+\]
+
+For the second bound, center the counts by taking the coefficients
+$C_{s,k}=[z^s u^k]C(z,u)$ of
+\[
+ C(z,u)=(1-z)^{-u}\prod_i(1-u z^i)^{m_i}.
+\]
+Through degree $h$ in each of $z,y$, the factorial moment identity
+gives $\EE_w[C(z,u)C(y,v)]=(1-zy)^{-uv}$.  Indeed the selected
+cycles have total size at most $2h$, and the exponential of
+$\sum_i(-u z^i-v y^i+uv(zy)^i)/i$ cancels both centering factors
+except for the mixed term.  Thus the $C_{s,k}$ are orthogonal with
+squared norms $t_{s,k}$.  Multiplying $C(z,1)$ by $1-z$ recovers
+the alternating counts, so
+\[
+ D=\sum_{s\le h,\,k}\min(2,n-2s) C_{s,k}.
+\]
+The last coefficient is one for odd $n$.  Now $F=\lambda(a-1)$
+has norm at most one and $\EE_w[FD]=2(1-P)$.
+It is orthogonal to $C_{s,k}$ for $k<q$ since only counts of length
+at most $k$ enter and the reference signed counts vanish.
+Cauchy's inequality therefore gives
+$4(1-P)^2\le4\sum_{s\le h,\,k\ge q}t_{s,k}$, as required.
+Exact arithmetic verifies both expansions and
+the inner products for $3\le n\le16$.
+
+\subsection{The cost of removing a Walsh mask}
+
+On $\mathbb F_2^{2g}$ use the Walsh transform normalized by the
+uniform mean.  For a bent sign $b$, all Walsh coefficients have
+magnitude $2^{-g}$.  For example $b(x,y)=(-1)^{x\cdot y}$ has this
+property by summing first over $x$.  For arbitrary data $f$,
+\[
+ |\EE f|=\left|\sum_\xi\widehat b(\xi)\widehat{bf}(\xi)\right|
+ \le 2^g\max_\xi|\widehat{bf}(\xi)|.
+\]
+The constant is attained at $f=1$.  In this convention Parseval gives
+$\sum_\xi|\widehat{bf}(\xi)|^2=\EE |f|^2$.
+Thus a uniform estimate using only coefficient magnitudes loses
+the entire gain from flatness.  This argument leaves open any
+additional cancellation coming from the signs of the coefficients.

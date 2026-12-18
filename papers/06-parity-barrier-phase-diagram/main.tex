@@ -1,0 +1,83 @@
+\documentclass{deadmath-paper}
+
+% Set \includeappendicesfalse below to omit Appendices A--E.
+\newif\ifincludeappendices
+\includeappendicestrue
+
+\title{The Parity Barrier on the Prime-Factor Simplex}
+\shorttitle{The Parity Barrier on the Prime-Factor Simplex}
+\author{Dead Math Society Conference Collective}
+\affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
+\date{December 2026}
+\dmsseries{Dead Math Society: Twin Primes Moonshot}
+\dmsnumber{DMS-2026-06}
+\dmsmsc{11N36, 11N05, 90C05}
+\dmskeywords{parity barrier, sieve duality, Liouville function, Fourier modes, linear programming, Lean 4}
+\dmshash{auto}
+
+\newcommand{\Pmin}{P^{-}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\RR}{\mathbb{R}}
+
+\begin{document}
+\renewcommand{\refname}{Works Cited}
+% Reserve printed digests for the verification tables.
+\makeatletter
+\fancyfoot[L]{}
+\apptocmd{\ps@dmfirst}{\fancyfoot[L]{}}{}{}
+\let\articleDate\dm@date
+\long\def\dm@date#1\par{\articleDate\par}
+\makeatother
+\maketitle
+
+\begin{dmsabstract}
+We study when a finite linear combination of cosine modes $R_f$,
+supplementing level-$1/2$ Type~I information, forces positive prime
+weight in a sieve model on the normalized prime-factor simplex.
+The construction depends on a lower cutoff $1/t$ on the factor
+shares and an upper bound $M$ on the density.
+On the full simplex a worked example using $(R_1,R_3,R_5,R_7)$
+gives $M_{\mathrm{crit}}>2.1293$ without Type~II input.
+Approximating the von Mangoldt weight gives a sufficient bandwidth
+of $O(M^{233/20})$ for every finite cap, with coefficient signs
+fixed by the frequency modulo eight. With neither bound,
+no finite cosine sum yields a positive reference integral and
+a nonpositive kernel on all composites. We also explain why several
+approaches based on divisor estimates, truncations and parity
+averages fail.
+
+For each finite $t\ge3$ a pointwise certificate works without a
+density cap. Explicit examples use four modes at $t=10$ and seven
+at $t=12$. With one additional upper bound on an unsigned subset
+count, an integrated estimate uses only frequencies $f<8t$.
+Under additional Type~II hypotheses, two modes give
+$M_{\mathrm{crit}}>3.6884$ on $[1/4,1/3]$ and three give
+$M_{\mathrm{crit}}>5.72179$ on $[1/4,7/20]$. We distinguish
+these model thresholds from published upper bounds for prime counts.
+We distinguish finite calculations verified in Lean~4 from exact
+rational computations and analytic proofs. For shifted primes $p+2$,
+the required estimates for $R_f$ and, where applicable, the Type~II
+bilinear sums remain open. We do not prove the twin prime conjecture.
+\end{dmsabstract}
+
+\input{sec1-intro-and-ledger.tex}
+\input{sec2-dead-ends-and-circles.tex}
+\input{sec3-four-mode-parity-break.tex}
+\input{sec4-phase-diagram-tent-and-nyquist.tex}
+\input{sec5-type2-and-open-barrier.tex}
+
+\input{bib-works-cited.tex}
+
+\ifincludeappendices
+\clearpage
+\appendix
+\input{app-a-dead-ends-and-impostors.tex}
+\input{app-b-four-mode-and-tent.tex}
+\input{app-c-rough-nyquist-and-type2.tex}
+\input{app-d-semiprime-price-and-cones.tex}
+\input{app-e-verification-ledger.tex}
+\fi
+
+\end{document}

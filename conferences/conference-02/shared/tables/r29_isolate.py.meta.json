@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Finite labelled occupancy excursions and normalized two-observation correction",
+  "note": "Sampled odd sizes through 101, rational two-row corner checks. General lower bound in r29-isolate.md."
+}

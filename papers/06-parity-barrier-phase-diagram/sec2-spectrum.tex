@@ -1,0 +1,210 @@
+\subsection{Liouville cancellation and the rank-one parity lift}
+\label{subsec:chowla-lift}
+
+A natural step beyond divisor counts is to impose global parity cancellation
+$\EE_a[\lambda] = 0$ on shifted primes, or to combine single-prime
+level-$1/2$ Type~I data with two-variable joint Type~I divisor sums
+$d_1 d_2 \le X^{1-\varepsilon}$ on pairs $(n, n+2)$.  Within the factor-size
+model at density cap $M = 2$, neither addition breaks the parity barrier.
+
+\begin{proposition}[Rank-one parity lift]
+\label{prop:rank1-lift}
+Let $(\Omega, \mu)$ be a probability space with a prime atom $p$---in
+particular the finite cycle-type space $(\mathcal{P}_n, w)$ with $p = (n)$
+or the normalized finite rough sector $\Delta^{(t)}$ ($t < \infty$) with
+$p = (1)$.  Let $a_1 = 1 + f_1$ be any single-coordinate prime-free density
+($f_1(p) = -1$, $|f_1| \le 1$, so $0 \le a_1 \le 2$) satisfying half-level
+Type~I ($\EE[f_1 \mid B] = 0$ for every divisor mark $B$ of size
+$s(B) \le 1/2$).  Define the symmetric two-coordinate law on
+$\Omega \times \Omega$ by $a(L_1, L_2) = 1 - f_1(L_1)\,f_1(L_2)$.  Then:
+\begin{enumerate}
+  \item $0 \le a(L_1, L_2) \le 2$ everywhere, and $M = 2$ is sharp for
+        nonnegativity of $1 - f_1 \otimes f_1$;
+  \item $a(p, p) = 0$ (no twin primes), while $a(p, L_2) = a_1(L_2)$ and
+        $a(L_1, p) = a_1(L_1)$, inheriting every single-prime Type~I,
+        Type~II, and cosine Fourier observable of $a_1$;
+  \item $a$ satisfies every joint Type~I equation for which the two marks obey
+        $s(B_1) + s(B_2) \le 1$, and more generally whenever $\min(s(B_1), s(B_2)) \le 1/2$;
+  \item for every mean-zero $\psi \in L^1(\mu)$,
+        $\EE_a[\psi(L_1)\,\psi(L_2)] = -(\EE[f_1\,\psi])^2 \le 0$,
+        vanishing if and only if $\EE_{a_1}[\psi] = 0$.
+\end{enumerate}
+On the infinite-mass continuum $\Delta^{(\infty)}$, the same pointwise
+identities hold on integrable test products $\psi_1 \otimes \psi_2$ with
+$\int_{\Delta^{(\infty)}} \psi_j\,d\mu = 0$ and as $n \to \infty$ limits of
+$(\mathcal{P}_n, w)$.
+\end{proposition}
+
+Thus unconditional two-variable joint Type~I information adds no
+parity-breaking constraint beyond single-coordinate level-$1/2$ models at
+$M = 2$, and two-point correlations reduce to one-point expectations.  The
+lift is specific to $k = 2$: for $k \ge 3$ shifts, any nonnegative law on
+$\{-1, +1\}^k$ with unbiased marginals ($\EE[x_i] = 0$) and no pair of
+$-1$'s would satisfy $k/2 = \EE[\#\{i : x_i = -1\}] \le 1$, a contradiction.
+
+Exact rational witnesses on $\mathcal{P}_n$ exhibit this obstruction
+concretely.  On $\mathcal{P}_{10}$ ($42$ partitions, $m = 5$), an explicit
+law with $0 \le a \le 19/10 < 2$ matches all $19$ single-prime Type~I rows,
+all $515$ symmetric joint Type~I rows ($s(B_1) + s(B_2) \le 10$), and exact
+one- and two-point Liouville cancellation
+$\EE_{a_1}[\lambda] = \EE_a[\lambda_1\lambda_2] = 0$ (whereas on
+$\mathcal{P}_8$, dual weights force $\EE_{a_1}[\lambda] \ge 5/96$).  On
+$\mathcal{P}_{23}$ ($1{,}255$ partitions, $m = 10$), convex interpolation
+between certified vertices yields a single twin-free law $0 \le a_* \le 2$
+matching all $139$ single-prime Type~I rows, all joint Type~I pairs with
+$\min \le 10$, exact one- and two-point Liouville cancellation, \emph{and}
+exact one- and two-point vanishing of the lowest cosine mode $R_1$ (while
+at $n = 21$, $21 R_1 \le -1/2000$ on the $\EE[\lambda] = 0$ slice, and on
+the continuum single-mode $R_1$ reaches only $M_{\mathrm{crit}} \approx 1.747 < 2$).
+On the same $n = 23$ slice the second odd mode satisfies
+$23 R_3 \le -11/10$. This suggests imposing several mode constraints.
+
+\subsection{Bounds on finite grids and the effect of additional modes}
+\label{subsec:recoil-traps}
+
+Adjoining successive odd cosine modes $R_1, R_3, R_5, R_7$ on the strict
+half-level discrete partition grid $\mathcal{P}_n$ ($m = (n - 1)/2$)
+gives the following bounds by weak duality in exact rational
+arithmetic through $n=39$ ($p(39)=31{,}185$). Appendix~A gives
+all $23$ cases.
+\begin{itemize}
+  \item \emph{One and two modes ($R_1, R_3$).} The exclusion by $R_1$ alone
+        ceases to hold between $n = 21$ and $n = 23$ at $M = 2$.
+        With $\EE[\lambda] = 0$, the pair $(R_1,R_3)$ excludes prime-free laws even without a cap at
+        $n = 25$ ($25 R_3 \le -0.04277 < -1/25$), crosses at $n = 27$, and
+        stays negative at the switched pre-sieve cap $M = 3.3645$
+        \cite{Lichtman25} through $n = 33$ ($33 R_3 \le -0.32621 < -3/10$),
+        with the critical cap decreasing from $\infty$ ($n = 25$)
+        to $7.16$, $5.34$, $\approx 4.6$, and $\approx 4.08$ at
+        $n = 27, 29, 31, 33$.
+  \item \emph{Three and four modes ($R_5, R_7$).} The bound for
+        $(R_1,R_3,R_5)$ remains negative without Liouville
+        cancellation, from $M = \infty$ at $n = 27$
+        ($27 R_5 \le -1.04196 < -1$) through $M = 1000$ at $n = 35$
+        ($35 R_5 \le -0.03831 < -1/30$), before crossing zero between
+        $n = 35$ and $n = 37$ (with $\EE[\lambda] = 0$, $37 R_5 \le
+        -0.02319 < -1/50$ still holds at $M = 20$ before crossing by
+        $M = 40$). Imposing $R_5 = 0$ gives the following bounds at
+        $M = 10{,}000$ without a Liouville constraint,
+        $37 R_7 \le -0.82025 < -4/5$ and $39 R_7 \le -0.56065 < -1/2$
+        (imposing $\EE[\lambda] = 0$ shifts these by only $0.0024$ and
+        $0.0231$).
+\end{itemize}
+For $J\ge3$ the additional constraint $\EE_a[\lambda]=0$ has little
+effect once the modes annihilate even lengths. For each fixed $J$,
+however, the uncapped exclusion eventually fails as $n$ increases.
+
+Four further restrictions illustrate the limitations of the method.
+\emph{(i)~Type~I below level one half.} Lowering $\gamma = m/n$ to
+$[0.407, 0.452]$ ($n \in \{27, 29, 31\}$) breaks even-length complement pairing on
+unconstrained subset sums in $[\gamma, 1/2)$ and turns even four-mode $R_7$
+positive ($+0.56$ to $+2.41$).
+\emph{(ii)~$C^3$ over-smoothing:} imposing $g''(1/2) = 0$
+($\sum f^2 c_f = 0$) sacrifices roughly $40\%$ of $M_{\mathrm{crit}}$ across
+$3 \le J \le 12$ ($2.066$ vs.\ $3.425$ at $J = 10$), because approximating
+$(1/2 - s)_+$ near $1/2$ requires large positive curvature $g''(1/2) \gg 0$.
+\emph{(iii)~Coarse quotients and vacuous $k = 2$ splits:} lifting
+any parity-tail quotient dual $y$ back to $\mathcal{P}_n$ at cap $M \ge 1$
+inflates the bound by exactly $M \sum_q \min(P_q, N_q) \ge 0$ (producing
+false-negative quotient bounds that inflate by $+48.22$ across $379$
+mixed-sign fibers at $n = 29, M = 3.3645$, and opposite-sign reduced costs
+$<-1/2$ vs.\ $>+2/5$ on $(30, 5)$ vs.\ $(30, 3, 1, 1)$ at $n = 35$), while
+splitting only semiprimes $(n - s, s)$ out of such a quotient is
+algebraically vacuous by subtracting the Type~I rows for $(s)$ and
+$(s - 2, 1, 1)$.
+\emph{(iv)~$1$-WL irreducibility:} exact $1$-WL color refinement achieves
+no compression ($C_r = N$ in three rounds at $n = 25, 29, 35$) on
+full-partition Type~I matrices because every composite has at most one part
+exceeding $m$ and is uniquely determined by its size-$\le m$ prefixes.
+
+\subsection{The reference integral, corner rays and absolute convergence}
+\label{subsec:budget-fubini}
+
+The loss of uncapped exclusion for every fixed $J$ is governed by an exact
+conservation law on subset-M\"obius kernels combined with simplex-boundary
+asymptotics.  For related estimates of sums involving the
+M\"obius function, see Daval~\cite{Daval20}. For any $g : [0, 1] \to \RR$ vanishing at $(n-1)/n$ and $1$
+(in particular any profile supported on $[0, 1/2)$ for $n \ge 3$), write
+$\widetilde{Q}_g(L) = \sum_{S \subseteq L} (-1)^{|S|} g(x_S)$ on
+$L \vdash n$ ($x_i = \ell_i/n$).  For an odd-cosine profile
+$g(s) = \sum_{f \in \mathcal{F}} c_f \cos(\frac{f\pi}{4}(1 - 2s))\ind_{[0,1/2)}(s)$
+with $\sum c_f = 0$, we have $\widetilde{Q}_g = Q_g$ on odd lengths and
+$\widetilde{Q}_g = \frac{1}{2}\sum c_f R_f$ (so $Q_g = 0$) on even lengths.
+
+\begin{proposition}[Finite-$n$ parity cancellation and continuum reference integral]
+\label{prop:prime-budget}
+For every $n \ge 3$ and every $g : [0, 1] \to \RR$ with
+$g((n-1)/n) = g(1) = 0$, under $w(L) = 1/z(L)$ on $\mathcal{P}_n$,
+\[
+  \EE_{S_n}[\lambda(L)\,\widetilde{Q}_g(L)] \;=\; 0,
+  \qquad
+  n\,\EE_{S_n}\bigl[\widetilde{Q}_g(L)\,\ind_{|L|\text{ even}}\bigr]
+  \;=\; n\,\EE_{S_n}\bigl[\widetilde{Q}_g(L)\,\ind_{|L|\text{ odd}}\bigr]
+  \;=\; \frac{n}{2}\bigl(g(0) - g(1/n)\bigr).
+\]
+Moreover, if $g \in C^2([0, 1/2])$ has $g''$ of bounded variation and
+satisfies $g(1/2) = g'(1/2^-) = 0$---in particular for every finite
+odd-cosine combination with $\sum c_f = 0$---then $Q_g \in L^1(\Delta^{(\infty)}, d\mu)$
+and the continuum odd-sector integral obeys
+\begin{equation}\label{eq:prime-budget}
+  E_{\mathrm{odd}}(\infty; g)
+  \;=\; \int_{\Delta^{(\infty)}} Q_g(x)\,d\mu(x)
+  \;=\; -\frac{1}{2}\,g'(0^+).
+\end{equation}
+\end{proposition}
+
+For regular profiles satisfying Proposition~\ref{prop:prime-budget},
+\eqref{eq:prime-budget} shows that $g'(0^+) < 0$ is necessary for
+full-continuum prime forcing.  Every smooth even-periodic mollifier with
+$g'(0) = 0$ has $E_{\mathrm{odd}}(\infty; g) = 0$, and the three-mode
+rough-sector profile $g_3(s) = 4\cos t\sin^2(2t)$
+($t = \frac{\pi}{4}(1 - 2s)$) has $g_3'(0^+) = +\pi\sqrt{2} > 0$, hence
+negative reference integral $-\pi\sqrt{2}/2$; blending with
+$g_2(s) = 4\cos t\sin^2 t$ ($g_2'(0^+) = -\pi\sqrt{2}/2$) gives positive
+reference integral for $g_2 + \alpha g_3$ if and only if $\alpha < 1/2$.
+
+\begin{theorem}[Uncapped obstruction on the full simplex and $L^1$-Fubini obstruction]
+\label{thm:continuum-wall}
+Let $g \in C^1([0, 1/2])$ satisfy $g(1/2) = 0$.
+\begin{enumerate}
+  \item \emph{($k = 3$ corner dichotomy.)}  If $Q_g(x) \le 0$ near
+        $(1/2, 1/2, 0) \in \overline{\Delta_3}$, then
+        $g'(1/2^-) \le g'(0^+)$.  Hence no profile with $g'(1/2^-) = 0$---in
+        particular no finite odd-cosine sum with $\sum c_f = 0$---can
+        satisfy both $E_{\mathrm{odd}}(\infty; g) > 0$ and
+        $C_3^+(\infty; g) = 0$.
+  \item \emph{(Alternating corner ray.)}  For every nonzero finite
+        odd-cosine sum with $F = \max\mathcal{F}$, along
+        $x^{(m)}(\varepsilon) = (1 - 2m\varepsilon, \varepsilon, \dots,
+        \varepsilon) \in \Delta_{2m+1}$ ($0 < \varepsilon < 1/(4m)$),
+        \[
+          Q_g\bigl(x^{(m)}(\varepsilon)\bigr)
+          \;=\; (-4)^m \sum_{f \in \mathcal{F}}
+                c_f \cos\!\left(\frac{f\pi}{4}(1 - 2m\varepsilon)\right)
+                \sin^{2m}\!\left(\frac{f\pi\varepsilon}{4}\right),
+        \]
+        which is strictly positive as $\varepsilon \to 0^+$ for all
+        sufficiently large $m$ of one parity (as $\cos^2(F\pi/4) = 1/2$).
+        Thus $M_{\mathrm{crit}}(\infty; g) < \infty$ for every finite
+        odd-cosine polynomial, establishing Part~(3) of
+        Theorem~\ref{thm:main-phase}.
+  \item \emph{($L^1$-Fubini impossibility.)}  Because any full-continuum
+        prime-forcing profile requires a corner $g'(0^+) < 0$, its even
+        extension fails to be $C^1$ at $0$, forcing $|c_f| = \Omega(f^{-2})$
+        ($c_f = 16(\chi_8(f)\sqrt{2} - 1)/(\pi^2 f^2)$ for the tent
+        $g_0(s) = 1 - 2s$).  Since
+        $\int_{\Delta} |R_f|\,d\mu = \Theta(f^{4/\pi})$ (certified at
+        $n = 61$ through $f = 17$, where $61\,\EE_{S_{61}}[|R_{17}|] > 105/2$),
+        $\sum_{f \text{ odd}} |c_f|\int_{\Delta} |R_f|\,d\mu \asymp
+        \sum f^{4/\pi - 2}$ diverges: no full-continuum prime-forcing weight
+        admits term-by-term $L^1$ summation of its odd-Pouly series.
+\end{enumerate}
+\end{theorem}
+
+By Theorem~\ref{thm:continuum-wall}, a finite-mode certificate on the full
+simplex ($t=\infty$) must have $C_{\mathrm{odd}}^+(\infty;g)>0$.
+Section~\ref{sec:fourmode} bounds this contribution to obtain
+$M_{\mathrm{crit}}>2$. Section~\ref{sec:phasediagram} uses cancellation
+between modes to treat arbitrary $M<\infty$. A finite cutoff
+$t<\infty$ excludes the corner ray and permits $M_{\mathrm{crit}}(t)=\infty$,
+with linear bandwidth under the additional unsigned bound.

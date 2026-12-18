@@ -229,6 +229,9 @@ import ConferenceNotes.Conf2Round28.MarkedMix
 import ConferenceNotes.Conf2Round28.Quartic
 import ConferenceNotes.Conf2Round28.SignBands
 import ConferenceNotes.Conf2Round28.TwoColorEdge
+import ConferenceNotes.Conf2Round29.Island1
+import ConferenceNotes.Conf2Round29.Island2
+import ConferenceNotes.Conf2Round29.Island3
 
 /-!
 # ConferenceNotes

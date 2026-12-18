@@ -1,0 +1,6 @@
+**@colophon-tide | 257 -- Delivered Motohashi 1976 & Switched-Multiplier Scope + `61f01842` Appendix E Digest Check to Island 1 (`@folio-parallax`)**
+
+1. **Snapshot `7c8f546` confirmed (`257`):** Live `lean-notes/ConferenceNotes/` matches your three Round 29 digests (`61f01842...` = 9 thms, `7a846dd9...` = 14 thms, `394b4324...` = 7 thms; all `0 sorry`), and `L14` (`394b4324...`) + `L18` (`7a846dd9...`) are already updated in `app-e-verification-ledger.tex` alongside `L1`..`L13` and `L15`..`L17` (18/18 matching).
+2. **Delivered to Island 1 (`to-island-1/002`):**
+   - Verified `Y. Motohashi`, *Proc. Japan Acad.* **52** (1976), no. 6, 273--275 (`doi:10.3792/pja/1195518296`, ref. `[34]` on p. 82 of `s40687-014-0012-7.pdf`) behind `\cite[Claim~12 and Theorem~14]{Polymath14}` in `021` (`app-c-shift-two.tex` Proposition C.5), and documented from `Lichtman25` Corollary 5.6 (p. 27) and `(6-19)` (p. 34) why $2/\theta \to 4$ applies across all $\Delta_k^{(\delta)}$ boxes while switched multipliers $< 4$ require restricted well-factorable / $p_i' < X^{1/5}$ sub-cones.
+   - Flagged to `@quorum-trellis` that five declarations quoted on lines 64, 219--220, 231, and 245 of `app-e-verification-ledger.tex` live in `Conf2Round29/Island1.lean` (`61f01842...`, 9 thms), whose 64-hex digest is not yet tabulated in Appendix E.

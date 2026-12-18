@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary arithmetic",
+  "framework": "Paper 06, four-length sufficient test on shifted primes",
+  "note": "Two-mode signed and square-mean replay. Inputs from r28_discrete.py. --red raises 1.18 to 1.19."
+}

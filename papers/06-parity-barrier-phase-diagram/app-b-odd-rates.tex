@@ -1,0 +1,127 @@
+\subsection{The limiting power with prescribed signs}
+\label{app:odd-rates}
+
+One can avoid the extra hypothesis~\eqref{eq:gamma-mark} at the
+limiting power. Under~\eqref{eq:type1} on the full simplex, the
+conclusion of Corollary~\ref{cor:fixed-signs} holds for all large
+$N$ and
+\[
+ 1\le M\le c_* N^{\kappa_*}(\log N)^{1/2-\kappa_*}
+\]
+with $c_*>0$ sufficiently small. We smooth the exterior curvature
+before truncating the cosine series. This costs a logarithm in the
+width, but the resulting error inside the interval is a sum of
+real exponentials. Their alternating subset sums are nonnegative.
+
+\paragraph{The smoothing law.}
+Fix a large constant $K\ge 1000$ and put
+\[
+ n=\lceil32\log N\rceil,\quad \delta=4Kn/N,\quad
+ t_j=2j-1,\quad \lambda_j=Kt_j/\delta\quad(1\le j\le n).
+\]
+Let $W$ be the sum of a gamma variable of shape $d=23/48$ and
+scale $\delta/100$ and $n$ independent symmetric variables with
+densities $\lambda_j e^{-\lambda_j |u|}/2$, all independent.
+The latter sum alone has characteristic function
+\[
+ J(v)=\prod_{j=1}^n(1+v^2/(Kt_j)^2)^{-1}
+     =\sum_{j=1}^n\frac{b_j}{1+v^2/(Kt_j)^2},
+ \qquad v=\delta\omega .
+\]
+Evaluation at the poles gives
+\[
+ b_j=\prod_{l\ne j}\frac{t_l^2}{t_l^2-t_j^2}
+ =\frac{(-1)^{j-1}4((2n-1)!!)^2}
+ {4^n t_j(n-j)!(n+j-1)!},\qquad |b_j|\le 4/t_j .
+\]
+Indeed the factorial product is least at $j=1$, and
+$\binom{2n}{n}/4^n\le1/\sqrt{n+1}$ by induction. Integrating each
+negative exponential tail against the gamma law gives, for $u\ge0$,
+\[
+ \mathbb E(-u-W)_+=\sum_j B_j e^{-\lambda_j u},\qquad
+ B_j=\frac{b_j}{2\lambda_j}(1+Kt_j/100)^{-d},\qquad
+ \sum_j\lambda_j|B_j|\ll K^{-d}.
+\]
+The choice of odd rates supplies the factor $1/t_j$ needed here.
+
+\paragraph{Signs and truncation.}
+On the real line put $A=2/(1-d\delta/100)$ and
+\[
+ H(z)=z\operatorname{erf}(z/\delta)
+ -A\,\mathbb E\big[(z-1-W)_++(-z-1-W)_+\big].
+\]
+Then $H(0)$ and $H(2)$ are exponentially small in $1/\delta$.
+At $2$ the affine terms cancel since $\mathbb EW=d\delta/100$.
+The second derivative and its first derivative decay exponentially
+outside $[-2,2]$, with bounds $O_K(e^{-c|z|/\delta})$ there.
+Indeed $W/\delta$ has uniformly bounded exponential moments at
+$\pm1$ by the product formula and $\sum_j t_j^{-2}<2$.
+Conditioning on all but the first symmetric variable gives the
+same exponential tail bound for the density and its first derivative
+on that scale, by differentiating the first density. Polynomial
+losses in $\delta^{-1}$ are absorbed by decreasing $c$.
+
+Let $P$ be the even cosine series with sign reversal under translation
+by four whose second derivative is $\sum_{l\in\mathbb Z}(-1)^l
+H''(z+4l)$. Its odd cosine coefficients at $\omega=\pi f/4$ are
+\[
+ p_f=\omega^{-2}\left[
+ A J(v)\Re\{e^{\mathrm i\omega}(1-\mathrm i v/100)^{-d}\}
+ -(1+v^2/2)e^{-v^2/4}\right]
+\]
+by unfolding and using the transforms of Appendix~\ref{app:gamma}.
+Since $P(2)=0$ and $P'(0)=H'(0)=0$, integration of the derivative
+bounds gives $P-H=O_K(e^{-c/\delta})$ through three derivatives on
+$[-2,2]$.
+
+Here $J(v)\ge e^{-2v^2/K^2}$ by $\log(1+x)\le x$.
+For $v\le8$ the signed first term in brackets is at least
+$(19/10)(7/10-1/25)(1-128/K^2)>5/4$ for large $N$.
+For $v\ge8$ it is at least $e^{-2v^2/K^2}(1+v)^{-d}/48$
+by the phase bound of Appendix~\ref{app:gamma}. The Gaussian term
+is smaller since $(1+v)(1+v^2/2)e^{-v^2/5}$ decreases from less
+than $1/48$ at eight. Thus every sign is prescribed.
+For $f\ge N$, $v/(Kt_j)\ge(\pi/2)f/N$, so
+$J(v)\le(2f/N)^{-n}$. The Gaussian term is also
+$O((2f/N)^{-n})$ there. Hence truncation to $f<N$ costs
+$O(N^2 2^{-n})=O(N^{-10})$ through three derivatives.
+Correct the value at $z=0$ to zero by changing the first coefficient
+by $O_K(N^{-10})$, preserving its positive limiting sign.
+Write $P_N$ for the result. Then $P_N(1)=1+O_K(\delta)$.
+Set $g(s)=P_N(1-2s)/P_N(1)$, so $L=\sqrt2$ exactly.
+
+\paragraph{The charge on odd composites.}
+On $|z|\le1$ the signed profile before normalization is
+\[
+ \operatorname{sgn}(z)P_N(z)=z\operatorname{erf}(|z|/\delta)
+ -A\sum_j B_j\big(e^{-\lambda_j(1-z)}-e^{-\lambda_j(1+z)}\big)
+ +E_N(z).
+\]
+Indeed on $z\ge0$ the replacement of the reflected exponential
+by its negative costs an exponentially small amount through three
+derivatives. By oddness and exact centering $E_N$ is $C^1$, with
+piecewise $C^3$ norm $O_K(N^{-10})$. The sine estimate of
+Appendix~\ref{app:fixedwidth} bounds its integrated absolute charge
+by $O_K(MN^{-10})$.
+
+The half alternating sum of each exponential difference on odd
+lists is $G_{2\lambda_j}=\prod_i(1-e^{-2\lambda_j x_i})$.
+By~\eqref{eq:type1} on the cutoff exponential
+$\psi(v)e^{-2\lambda_j v}$ and the cutoff estimate of
+Appendix~\ref{app:interpolate},
+$\int G_{2\lambda_j}\,d\sigma\ll\lambda_j$ uniformly, since
+$\lambda_1=N/(4n)$ and $M\le N$. Thus the entire exponential
+contribution is $O(K^{-d})$.
+
+The affine term vanishes on composites. For the remaining center
+error use $r(u)=u(\operatorname{erf}(|u|)-1)$ in the separated
+length estimate of Appendix~\ref{app:interpolate}. Both $r$ and
+$ur'$ satisfy the sine bounds by Gaussian decay and piecewise
+differentiation. With $r_*$ maximizing $\kappa$, the cost is
+\[
+ \ll\left(\frac{M\delta^{\kappa_*}}{\sqrt{\log(1/\delta)}}\right)^{1/(2r_*)}
+ +o(1)\ll (c_* K^{\kappa_*})^{1/(2r_*)}+o(1).
+\]
+First choose $K$ large and then $c_*$ small. For large $N$ the
+total error after normalization is below $1/8$. Thus
+$D(c)\le2$ gives $P(\nu)\ge 7/8-1/\sqrt2>1/8$.

@@ -1,0 +1,208 @@
+\subsection{Fixed signs using only tests of subset sums}\label{app:interpolate}
+
+We prove the exponent $233/20$ in Section~\ref{sec:phasediagram}.
+The idea is to use positive products twice. They bound one factor
+in the Cauchy--Schwarz estimate for the center, then control a high
+moment at each endpoint. Only the uniform cap $0\le a\le M$ on the
+full simplex is considered here.
+
+Use the normalized gamma construction of Appendix~\ref{app:gamma}
+with $\delta=N^{-\beta}$, $\beta=499/500$, $B=N\delta$ and
+$d=23/48$. Its coefficient signs, centering and estimates before
+integration hold unchanged, since $\delta\to0$ and $B\to\infty$.
+Write $d\sigma=(a+1)d\mu$ and
+\[
+ E(V)=\int V\,d(\nu-\mu),\qquad
+ Tq=\sum_S(-1)^{|S|}q(x_S),\qquad
+ G_s=T(e^{-s\,\cdot})=\prod_i(1-e^{-s x_i}).
+\]
+Use the cutoff $\psi$ of Appendix~\ref{app:gamma}. With $L$ ranging
+over $1,2,4,\ldots$ up to $N$, set
+\[
+ q(v)=\psi(v)\sum_{r\in\{\delta^{-1},N\}}\sum_L
+              \frac{e^{-2rLv}}{2rL^2},
+ \qquad Y=\sum_{r\in\{\delta^{-1},N\}}\sum_L
+              \frac{\int G_{2rL}\,d\sigma}{2rL^2}.
+\]
+For $N\ge M$ there is an absolute $K$ with $E(Tq)\ge Y-K$.
+Indeed $\int G_s\,d\mu\ll s$ for $s\ge1$ by the endpoint product
+estimate at $\xi=0$. Cutting off the exponential costs
+$O(Ms e^{-c_0 s})$ in absolute integral against $\sigma$ by the
+same cutoff argument as for~\eqref{eq:gamma-mark} at $\xi=0$.
+The sum of twice the reference cost and the cutoff errors is
+bounded. In particular~\eqref{eq:type1} on $q$ gives $Y\le K$.
+We keep $Y$ in the calculation to obtain a one-sided variant.
+
+\paragraph{Center.}
+Repeat the dilation estimate of Appendix~\ref{app:fixedwidth}
+with $d\sigma$ in place of $d\mu$. On a frequency interval of
+scale $L\le N$, put $h=\delta/L$ and take
+\[
+ w(X)=c(1-e^{-X/h}),\qquad c=2^{8/17},\qquad p=9/8 .
+\]
+Use Cauchy--Schwarz before enlarging the region $1\le y\le2$.
+The first squared norm is the integral of $c^k G_{y/h}$ against
+$d\sigma\,dy/y$. By H\"older's inequality it is bounded by
+\[
+ \left(\int c^{pk}G_{y/h}\,d\sigma\,\frac{dy}{y}\right)^{8/9}
+ \left(\int G_{y/h}\,d\sigma\,\frac{dy}{y}\right)^{1/9}
+ \ll (M h^{-c^p})^{8/9}(YL/h)^{1/9}.
+\]
+For the first integral use the cap, put $X_i=yx_i$, and sum over
+the box as before, using
+$\int_0^2(1-e^{-X/h})\,dX/X\le\log(1/h)+O(1)$.
+For the second use $G_{y/h}\le G_{2L/\delta}$ and the corresponding
+term of $Y$.
+
+In the other squared norm use the cap before expanding the square,
+so that the box calculation applies to the unweighted measure.
+It gives $O(M L^{-4}h^{1-2/c})$. Indeed $w(X)$ is comparable to
+$X/h$ below $h$, and above $h$ the change in $1/w(X)$ from $1/c$
+is $O(e^{-X/h})$, adding only $O(1)$ to the cosine integral.
+Taking roots and restoring the prefactor $\delta$ gives
+\[
+ O\left(M^{17/18}Y^{1/18}\delta^\gamma L^{-1-\gamma+1/18}\right),
+ \qquad
+ \gamma=\frac{17}{18}\left(\frac{26}{17}-2^{9/17}\right).
+\]
+Here $c^p=2/c=2^{9/17}$. This is summable over dyadic $L$ and
+applies to both the profile and its logarithmic derivative, hence
+to the prescribed width. For $L>N$ the original estimate with the
+cap costs $O(M\delta^\alpha N^{-1-\alpha})$ in total, where
+$\alpha=3/2-\sqrt2$.
+
+\paragraph{Endpoints.}
+In the endpoint representation take $\lambda=N/R$ and let $U$
+be the least power of two at least $1+|\xi|$. For $U\le N$,
+H\"older's inequality with $m=96$ gives
+\[
+ \int F_{\lambda,\xi}\,d\sigma
+ \le (2YNU^2)^{1-1/m}
+ \left(2M\int\frac{F_{\lambda,\xi}^m}{G_{2NU}^{m-1}}\,d\mu\right)^{1/m}.
+\]
+Put $y=\lambda x$ and denote one factor of the quotient by $b(x)$.
+For $Uy\le1$ it is at most $2^{m-1}Uy$, since
+$f_{\lambda,\xi}(x)\le Uy$ and $1-e^{-2NUx}\ge Uy/2$.
+For $y\ge1$ it equals $1+O_m(e^{-y})$. In between,
+\[
+ b(x)=|1-e^{\mathrm{i}\xi y}|^m+O_m(y+e^{-2Uy}).
+\]
+The periodic function $|1-e^{\mathrm{i}v}|^m$ has mean
+$A_m=\binom{m}{m/2}$ by the binomial theorem. Subtracting the
+mean leaves a bounded primitive. Since $|\xi|\asymp U$ for $U\ge4$,
+integration against $dy/y$ on $[1/U,1]$ gives $A_m\log U+O_m(1)$.
+Consequently $\int_0^1 b(x)\,dx/x\le\log^+\lambda+A_m\log U+O_m(1)$,
+with equality up to $O_m(1)$ when $\lambda\ge1$.
+Eliminating a distinguished part and summing the exponential
+series bounds the quotient integral by $O_m((1+\lambda)U^{A_m})$.
+
+This power of $U$ is sharp for the quotient. For $1\le\lambda\le N$
+choose $0<\ell_m<1/2$ with $\ell_m\sup b<1/4$, possible uniformly
+by the preceding bounds. Restrict all but one part to $(0,\ell_m)$,
+with total below $1/2$. The remaining part is unique and contributes
+$b(x)/x\ge(1-e^{-1/2})^m$. Without the total restriction the exponential series
+for the small parts has mass
+\[
+ \exp\left(\int_0^{\ell_m} b(x)\,\frac{dx}{x}\right)
+ \asymp_m \lambda U^{A_m}.
+\]
+Its normalized mean total is $\int_0^{\ell_m}b(x)\,dx<1/4$
+by distinguishing one small part. Thus the restriction retains
+at least half the mass by Markov's inequality.
+
+The frequency density in Appendix~\ref{app:gamma} admits any fixed
+power of decay in $1+|\xi|$, by further integrations by parts of
+the smooth compactly supported pieces. The preceding bound after
+taking roots costs $U^{2+(A_m-2)/m}$, so choose a decay power
+greater than $3+(A_m-2)/m$. Since $1+\lambda\le2N$, the factor $N^{-1}$ there
+cancels the linear cost in $N$ here. Integrating in $\xi$ and
+summing in $R$ gives $O(M^{1/m}Y^{1-1/m}B^{-d})$.
+For $U>N$ the original quadratic bound in $1+|\xi|$ with the cap
+costs $O(MN^{-3})$ after integration.
+
+\paragraph{Conclusion.}
+Put $s=233/20$. The rational inequalities
+\[
+ \left(\frac{26}{17}-\frac1{s\beta}\right)^{17}>2^9,\qquad
+ sd(1-\beta)>\frac1{96},\qquad (s-6)^2<32
+\]
+give $s\beta\gamma>17/18$, sufficient endpoint decay, and
+$s<6+4\sqrt2$, respectively. Therefore for any $\epsilon>0$
+and $N\ge C_\epsilon M^s$ the preceding estimates imply
+\[
+ |E(Q_g)-P(\nu)+1|\le\epsilon(1+Y).
+\]
+Only odd composites enter this error, as $g(0)=1$.
+Taking~\eqref{eq:type1} on $q$ and on
+$g_<(v)=g(v)\ind_{\{v<1/2\}}$ proves the claim at $D(c)\le2$.
+In fact a single inequality $E(T(g_<-\tau q))\ge0$ suffices.
+Take $\tau=1/(16(1+K))$ and $\epsilon\le\tau$. Then
+\[
+ P(\nu)\ge1-\frac{D(c)}{2\sqrt2}+\tau(Y-K)-\epsilon(1+Y)
+ \ge 1-\frac1{\sqrt2}-\frac1{16}>\frac18 .
+\]
+All tests here use only the subset sum and the alternating sign.
+The large power required in Fourier inversion makes this an
+existence estimate, with no useful numerical value of $C_\epsilon$.
+
+\paragraph{The limiting exponent and a gain from separating lengths.}
+Write $\kappa(r)=1+r-2^r$ for $1/2<r<1$ and
+$\kappa_*=\max_r\kappa(r)$, attained at $2^r\log 2=1$.
+For fixed residue signs every power $s>1/\kappa_*$ suffices under
+the same hypotheses. Indeed take $p=r/(1-r)$ and $c=2^{1-r}$.
+Then $c^p=2/c=2^r$, and the center estimate above becomes
+\[
+ O_r\left((M\delta^{\kappa(r)})^{1/(2r)}Y^{1-1/(2r)}\right)
+\]
+for $L\le N$ combined. Choose $\beta<1$ with $s\beta\kappa(r)>1$
+and then an even $m$ with $sd(1-\beta)>1/m$. For example,
+$r=9/17$, $\beta=9999/10000$, $m=2048$ work for $s=581/50$,
+as $(26/17-1/(s\beta))^{17}>2^9$ and $sd(1-\beta)>1/2048$.
+
+If the signs may vary with $N$, we can reach the limiting power and
+even allow
+\[
+ M\le c_0 N^{\kappa_*}\sqrt{\log N}
+\]
+for sufficiently small absolute $c_0>0$ and large $N$, still with
+$D(c)\le2$ and $P(\nu)>1/8$ under~\eqref{eq:type1}. The same holds
+for fixed signs if we add~\eqref{eq:gamma-mark}.
+
+To see the logarithmic gain, apply Cauchy--Schwarz at each odd length
+$k$ separately. Write $\rho=2^r$, $Z=\log(1/h)$, and denote the two
+squared norms at length $k$ by $A_k'$ and $B_k'$. Uniformly in $k$,
+\[
+ A_k'\ll_r c^k\min\left(\rho^{-k}M h^{-\rho}/\sqrt Z,YL/h\right),
+ \qquad B_k'\ll_r ML^{-4}h^{1-\rho}/\sqrt Z .
+\]
+Indeed $u^k/k!\ll e^u/\sqrt{1+u}$ for $u\ge0$ by Stirling's formula
+at the maximal term. For the first estimate apply this with
+$u=\rho(Z+O(1))$ in the box integral and retain the product bound
+as the other choice. For the second use $|I|^k/k!$ in the frequency
+integral of Appendix~\ref{app:fixedwidth}, with the present weight.
+An upper bound for $|I|$ is
+$u=C_r+\rho\log^+(1/(h+|\xi-\eta|))$.
+For $|\xi-\eta|\le\sqrt h$ this majorant is $\gg_r Z$,
+giving the factor $1/\sqrt Z$. Outside this region the integral
+of $e^u$ is $O_r(h^{(1-\rho)/2})$, which suffices.
+
+Since $1<c<\rho$, splitting where $V\rho^{-k}=W$ and summing
+two geometric series gives, for $V,W>0$,
+\[
+ \sum_{k\ge1}\sqrt{c^k\min(V\rho^{-k},W)}
+ \ll_r V^{1/(2p)}W^{(1-1/p)/2}.
+\]
+Thus $\delta\sum_k\sqrt{A_k'B_k'}$ is bounded by a constant times
+\[
+ L^{-(1+\kappa(r))/(2r)}
+ \left(\frac{M\delta^{\kappa(r)}}{\sqrt Z}\right)^{1/(2r)}
+ Y^{1-1/(2r)} .
+\]
+Sum over dyadic $L\le N$ using $Z\ge\log(1/\delta)$.
+The same argument applies to the logarithmic derivative.
+At the maximizing $r$, take $\delta=1/N$ in the displaced construction
+of Appendix~\ref{app:fixedwidth}, which has no separate endpoint cost.
+For fixed signs take $\delta=A/N$ in Appendix~\ref{app:gamma} and
+use~\eqref{eq:gamma-mark} to make the endpoint cost small by first
+fixing $A$ large. In both cases $Y=O(1)$, the tail $L>N$ tends to zero,
+and then $c_0$ can make the total error less than $1/8$.
