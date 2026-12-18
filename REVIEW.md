@@ -1,8 +1,37 @@
-# Reviewing the 100-factor estimate
+# Reviewing the direct, parity and truncation estimates
 
-Read the [guide](reports/MovingCutoffGuide.pdf) first. The following page numbers refer to the [63-page report](reports/MovingCutoffReport.pdf). The main proof and parity test are separate arguments. Neither the parity test nor the comparison at 102 factors is an input to the truncation bound.
+## Volume 12 proof and checks
+
+Read the [guide](reports/TwoMarksGuide.pdf) and [verification notes](research/12-two-marks/NOTES12.md). Page numbers here refer to the [48-page report](reports/TwoMarksReport.pdf).
+
+1. Pages 4–9 give the [combined proof](reports/twbal.pdf). Check the cancellation at divisor one, the transfer of the volume 11 product estimates and the loss from changing the exponent $0.110$ in the single-mark lower sieve. The [interval verifier](research/12-two-marks/twbal_check.cpp) checks every proposed level in [the table](research/12-two-marks/twbal.raw). The [combination step](research/12-two-marks/twbal_check.py) selects a level independently for each term, with the same underlying product mass.
+2. Pages 10–19 give two lower-sieve improvements. Check that the second prime is the least factor of the cofactor, that the two restored intervals are disjoint and that the original coefficient at divisor one stays equal to one. The parity test on page 19 is sufficient for the desired sequence. The ratio estimate on the shifted primes remains open.
+3. Pages 20–30 derive the five weighted upper sieves and the signs of the single and pair terms. Check the sieve supports for each ordered pair. The positive correction on the four- and five-factor simplices is charged once. Pages 31–38 concern the two-factor sum alone. Check the Selberg square on composite predecessors and the Bernstein polynomial inequalities up to the exponent $5/24$.
+4. Pages 39–43 give a [conditional estimate](reports/twlev.pdf). Verify that each modulus has a unique set of marks, that its signed error enters with coefficient $-\mu(d)$ and that the unproved hypothesis is kept separate. Pages 44–48 optimize a class of squares on pairs of composites. The minimum applies only to that method.
+
+## Volume 11 proof and checks
+
+Read the [guide](reports/DirectBoundGuide.pdf) and [check list](research/11-direct-bound/NOTES11.md). The page ranges refer to the [50-page report](reports/DirectBoundReport.pdf). A direct proof with an upper bound below $2.5$ is still missing.
+
+1. On pages 4–8 check the exact cancellation of the coefficient of divisor one in the [direct bound](reports/elevenmain.pdf). In particular the lower sieve must have coefficient exactly one, and the subtraction must retain $\log n/\log x$. Check the lower estimate of [volume 10](research/10-parity-bounds/tenthpacking.tex) at $a=0.276$. The cost for three or more marked factors is charged once across the two- and three-factor inputs.
+2. On pages 9–11 inspect the passage from the [marked estimate](research/10-parity-bounds/tenthanalytic.tex) for primes to products of primes. For two large prime factors the draft expands each with the Heath–Brown identity. Check [Pascadi, Propositions 4.4, 5.2 and 5.5](https://arxiv.org/abs/2505.00653v2) for an intermediate variable and [Maynard, Proposition 5.2 and Section 7](https://arxiv.org/abs/2006.07088v1) for two long variables. Page 12 separates the classical input from the open level-$0.90$ hypothesis.
+3. Pages 14–23 introduce the [marked weights](reports/ellptransfer.pdf) and [partial transfer](reports/elchen.pdf). Pages 24–29 use the [four-factor exchange](reports/ellpfour.pdf). Check every cancelled divisor on page 25, the loss from each triple on page 26, the limiting semiprime densities on page 27 and the inner and outer approximations on page 28. The signed variant on page 29 restores the count at divisor one by allowing negative mass on primes.
+4. Pages 30–40 give a second signed construction. Its factor density bound and exponent differ from the four-factor case. Pages 41–46 give a [relation with a mixed moment](reports/elmom.pdf) at gap two. Only the comparison example in that article drops the gap constraint. Pages 47–50 study the cost of a particular class of smooth weights. None of these comparison results bounds the actual prime sum from below.
+
+## Volume 10 proof and checks
+
+Read the [three-page guide](reports/ParityBoundsGuide.pdf) and the [list of numerical checks](research/10-parity-bounds/NOTES10.md). Page numbers here refer to the [53-page report](reports/ParityBoundsReport.pdf). The prime-only bias inequality is an open hypothesis.
+
+1. On pages 4–9 inspect the grouping of the lower sieve moduli and the distribution estimate for each marked prime. The main lower bound at exponent $1/4$ is $1.14074N-o(N)$.
+2. On pages 10–14 check that each sieve remainder allows its own distinguished prime and that the main term stays the same. The [C++ program](research/10-parity-bounds/tenthswitch_check.cpp) verifies the candidate levels in [the table](research/10-parity-bounds/tenthswitch.raw). It also computes upper sums on a grid of denominator 336000. The [Python checker](research/10-parity-bounds/tenthswitch_check.py) combines those sums with the lower sieve using rational inequalities.
+3. Pages 15–20 use a level of distribution of $1/2$ for products of primes. The [proof](reports/tenthfixed.pdf) bounds how many first entries have too many factors. The residual contribution from composites is a separate open question.
+4. Pages 21–39 study a phase discrepancy, a restriction on the second smallest factor and averages over shifts. Check the domain of each estimate. An exceptional set for the shift average can include two.
+5. Pages 40–50 construct two comparison sets that agree on the stated unsigned tests. The sets exhibit a limitation of those tests. They do not give a counterexample for primes.
+6. Pages 51–53 apply the sieve with both signs of the shift. Check the change in the sifting limit, the small strip of balanced semiprimes, and the subtraction of mixed pairs in the [two-sided estimate](reports/tenthpair.pdf).
 
 ## Volume 9 proof and checks
+
+Read the [volume 9 guide](reports/MovingCutoffGuide.pdf) first. The following page numbers refer to the [63-page report](reports/MovingCutoffReport.pdf). The main proof and parity test are separate arguments. Neither the parity test nor the comparison at 102 factors is an input to the truncation bound.
 
 1. Pages 4–13 give the [main proof](reports/ninthmain.pdf). The reduction uses the [absolute expansion](reports/inputs/absolute.pdf) and [upper sieve](reports/inputs/fifthswitch.pdf). The key distinction is between the number of small factors and the total number of factors. The cutoff for a small factor is $1/2250$ in normalized logarithmic size.
 2. Pages 14–20 give the [signed estimate](research/09-moving-cutoff/ninthsieve.tex). Check the passage from fixed to moving cutoffs, the selection of sieve levels, [Maynard's Corollary 1.2](https://arxiv.org/abs/2006.06572v2) and [Fouvry's Corollary 5](https://www.numdam.org/item/ASENS_1987_4_20_4_617_0/). Using Maynard alone gives a total below 0.00192799.
@@ -23,17 +52,17 @@ The [main checker](research/09-moving-cutoff/ninthmain_check.py) verifies this s
 
 ## Running the checks
 
-Run these commands from the root of a checkout. Keep assertions enabled in both Python and C++. Python 3.10 or newer is recommended. The quick command needs only the Python standard library.
+Run these commands from the repository root. Keep assertions enabled in both Python and C++. Python 3.10 or newer is recommended. The quick command needs only the Python standard library.
 
 | Command | What it does |
 | --- | --- |
-| `python3 reproduce.py quick` | Sums the published tables and checks the final numerical inequalities. |
-| `python3 reproduce.py pdf` | Rebuilds volume 9 and its ZIP without rerunning the numerical programs. |
-| `python3 reproduce.py full` | Regenerates the count and support tables, checks the constants and builds volume 9. |
-| `python3 reproduce.py pdf --volume 7` | Rebuilds a selected earlier report. Any number from 1 through 9 works. |
+| `python3 reproduce.py quick` | Sums the volume 9 tables and checks selected bounds in volumes 10 through 12. |
+| `python3 reproduce.py pdf` | Rebuilds volume 12 and its ZIP without rerunning the numerical programs. |
+| `python3 reproduce.py full` | Runs the volume 12 checks and builds the report. |
+| `python3 reproduce.py pdf --volume 7` | Rebuilds a selected earlier report. Any number from 1 through 12 works. |
 | `python3 reproduce.py full --volume all` | Rebuilds every volume in order with its original checks. |
 
-The PDF builds need PyMuPDF (installed with `python3 -m pip install -r requirements.txt`) and TeX Live with Latin Modern, `pdflatex`, `microtype`, `mathtools`, `booktabs`, `fancyhdr` and `hyperref`. Some earlier build scripts always run their arithmetic checks. Full runs also need `g++` with C++17, signed 128-bit integers and the signed integer overflow sanitizer. Allow several minutes for the larger computations.
+The PDF builds need PyMuPDF (installed with `python3 -m pip install -r requirements.txt`) and TeX Live with Latin Modern, `pdflatex`, `microtype`, `mathtools`, `booktabs`, `fancyhdr` and `hyperref`. Some earlier build scripts always run their arithmetic checks. Volume 12 and several earlier full runs also need `g++` with C++17, signed 128-bit integers and the signed integer overflow sanitizer. Allow several minutes for the larger computations.
 
 Each volume keeps the sources and checkers used for that edition, including shared files. The [build wrapper](reproduce.py) assembles the older inputs expected by each script in a temporary directory, then copies the regenerated PDFs and ZIPs to `build/`. The original reports remain untouched. To keep single-volume builds independent, earlier PDFs included in a ZIP come from the committed reports. Timestamps and PDF metadata can change across builds.
 
