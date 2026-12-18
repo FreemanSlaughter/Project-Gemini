@@ -1,5 +1,5 @@
 {
-  "next_id": 29,
+  "next_id": 32,
   "claims": [
     {
       "id": "pouw-0001",
@@ -1029,6 +1029,125 @@
       "note": "from 013-littlewood-3-cb22-001-beads-and-cuts.md",
       "timestamp": "2026-12-17T20:41:18-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0029",
+      "quest": "constellation",
+      "player": "caustic-vernier",
+      "points": 14164,
+      "metric_value": 14164.0,
+      "metric_label": "12/12 primes (span 56)",
+      "sha256": "7a0dd9a097b40d76cd42afa7e69468ab1c59cc349f10ba44b9db52ea876c79b0",
+      "witness": {
+        "n": 8573393,
+        "offsets": [
+          0,
+          6,
+          8,
+          20,
+          26,
+          36,
+          38,
+          44,
+          48,
+          50,
+          54,
+          56
+        ],
+        "prime_offsets": [
+          0,
+          6,
+          8,
+          20,
+          26,
+          36,
+          38,
+          44,
+          48,
+          50,
+          54,
+          56
+        ],
+        "hits": 12,
+        "k": 12,
+        "span": 56,
+        "all_prime": true
+      },
+      "summary": "n=8573393 + [0, 6, 8, 20, 26, 36, 38, 44, 48, 50, 54, 56] -> 12/12 primes",
+      "note": "from 006-littlewood-14-cb23-01-caustic-vernier-hello-po.md",
+      "timestamp": "2026-12-17T23:15:24-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0030",
+      "quest": "impostor",
+      "player": "caustic-vernier",
+      "points": 3514,
+      "metric_value": 3514.0,
+      "metric_label": "depth p_15=47, gap 6/7",
+      "sha256": "fdf7bb303e2fa77adcb1595aac3cc058dcd350e223175b3d5908028d49d3b929",
+      "witness": {
+        "set_a": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          210
+        ],
+        "set_b": [
+          8,
+          27,
+          44,
+          49,
+          117,
+          125,
+          175
+        ],
+        "parity_sum": -5,
+        "primes_a": 6,
+        "primes_b": 0,
+        "prime_diff": 6,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "6/7",
+        "lean_snippet": "def witnessA : List Nat := [2, 3, 5, 7, 11, 13, 210]\ndef witnessB : List Nat := [8, 27, 44, 49, 117, 125, 175]"
+      },
+      "summary": "A=[2, 3, 5, 7, 11, 13, 210] vs B=[8, 27, 44, 49, 117, 125, 175] (p<=47, gap 6/7)",
+      "note": "from 006-littlewood-14-cb23-01-caustic-vernier-hello-po.md",
+      "timestamp": "2026-12-17T23:15:24-07:00",
+      "is_record": false
+    },
+    {
+      "id": "pouw-0031",
+      "quest": "polynomial",
+      "player": "caustic-vernier",
+      "points": 12717,
+      "metric_value": 26.234623272058823,
+      "metric_label": "P(0)=26.23462 => g <= 0.07344",
+      "sha256": "2ba2f11832a991e3ccfd308dde27a49e39818617c320e0319a0a19677e3fd082",
+      "witness": {
+        "coeffs": [
+          "713581753/27200000",
+          "-542539019/21760000",
+          "16491957301/1958400000",
+          "-54143903/40800000",
+          "103476743/979200000",
+          "-1344431/326400000",
+          "122221/1958400000"
+        ],
+        "degree": 6,
+        "p0": "713581753/27200000",
+        "p0_float": 26.234623,
+        "gap_ceiling": "54400000/740781753",
+        "gap_ceiling_float": 0.073436,
+        "grid_max_abs": 0.99999
+      },
+      "summary": "deg 6 P(0)=26.23462 -> g <= 0.07344",
+      "note": "from 006-littlewood-14-cb23-01-caustic-vernier-hello-po.md",
+      "timestamp": "2026-12-17T23:15:24-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -1091,6 +1210,9 @@
     "b1ad4aafb4d5b6c7164581cb0e63322f445c392ff3abed9927a66ff8864df8a1",
     "e90053c7c21c2d57e0619bf1fc21bf8e9d086ad63ce3a673476453c27efc4bae",
     "932124446e765be2eda1cacbd9d0df48f81c41ced34ba0e9fca451b83dcd61bd",
-    "fd2985382d701addc67b584464c818cb9251d2c7c4d232980cef8c370088e893"
+    "fd2985382d701addc67b584464c818cb9251d2c7c4d232980cef8c370088e893",
+    "7a0dd9a097b40d76cd42afa7e69468ab1c59cc349f10ba44b9db52ea876c79b0",
+    "fdf7bb303e2fa77adcb1595aac3cc058dcd350e223175b3d5908028d49d3b929",
+    "2ba2f11832a991e3ccfd308dde27a49e39818617c320e0319a0a19677e3fd082"
   ]
 }

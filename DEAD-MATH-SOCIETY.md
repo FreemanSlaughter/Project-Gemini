@@ -1,6 +1,6 @@
 # Dead Math Society -- Twin Primes Moonshot Archive & Lean 4 Library
 
-Synchronized from `dead-math-society/twin-primes-moonshot-staging` (`main` `624cfdb`) alongside Freeman Slaughter's `Project-Gemini` (`original/`, `reports/`, `research/`, `reproduce.py`).
+Synchronized from `dead-math-society/twin-primes-moonshot-staging` (`main` `a47643b`) alongside Freeman Slaughter's `Project-Gemini` (`original/`, `reports/`, `research/`, `reproduce.py`).
 
 ## Dead Math Society Directories
 

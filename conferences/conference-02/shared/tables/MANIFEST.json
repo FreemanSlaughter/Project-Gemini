@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T23:05:25-07:00",
-  "count": 325,
+  "updated_at": "2026-12-17T23:21:56-07:00",
+  "count": 333,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -51,6 +51,68 @@
       "updated_at": "2026-12-17T20:55:53-07:00",
       "tier": "Exact rational",
       "note": "Standalone checker for cb22_variance.json."
+    },
+    {
+      "file": "cb23_overlap.json",
+      "sha256": "46119f951ab051d3502d9af55523a28c70974843af27bdd931007f7e36db177d",
+      "bytes": 3065,
+      "updated_at": "2026-12-17T23:14:25-07:00",
+      "tier": "Elementary finite inequalities",
+      "framework": "Paper 03 translated-pair extension and twelve-tuple hitting property",
+      "rational_count": 4
+    },
+    {
+      "file": "cb23_overlap.py",
+      "sha256": "19bbd03feb55e9753ec26fdb63082c2e2bd4975482fa0f371c6dd7f05db9f84f",
+      "bytes": 1528,
+      "updated_at": "2026-12-17T23:14:25-07:00"
+    },
+    {
+      "file": "cb23_palette21.json",
+      "sha256": "c7e4a5a7a0a4089797b72ad44c65c6c2a9c4d9ae7ad986697e73a250c25c1d53",
+      "bytes": 244779,
+      "updated_at": "2026-12-17T23:11:15-07:00",
+      "tier": "Exact integer",
+      "framework": "Conductor 21, admissible 50-point palette minima, Paper 02"
+    },
+    {
+      "file": "cb23_palette21.py",
+      "sha256": "4b91434487eee6950f740d66d1adc667862f7ea5f951ae1f6fb097b9a30ac8f4",
+      "bytes": 3868,
+      "updated_at": "2026-12-17T23:11:15-07:00",
+      "tier": "Exact integer",
+      "framework": "Conductor 21, admissible 50-point palette minima, Paper 02"
+    },
+    {
+      "file": "cb23_tail.json",
+      "sha256": "6ab8be829576581f2a4d1c31bea6fee4c55e3ef66ad1698abf6d720e0a0bb982",
+      "bytes": 23586,
+      "updated_at": "2026-12-17T23:18:41-07:00",
+      "tier": "Exact finite inequalities and Weil character bound",
+      "framework": "CB23 009 fixed-conductor isolation with an admissible pool and one varying prime",
+      "rational_count": 13
+    },
+    {
+      "file": "cb23_tail.py",
+      "sha256": "81038639a4008a55c1a2ce481a1cb1c67eed4e3a8ada4c2de2456e35667858aa",
+      "bytes": 1625,
+      "updated_at": "2026-12-17T23:18:41-07:00"
+    },
+    {
+      "file": "cb23_tensor_tail.json",
+      "sha256": "0de50d3770636ccb8c787de0dab1ec40eebf1918e5c7f5f6e18a37082b3acb13",
+      "bytes": 51853,
+      "updated_at": "2026-12-17T23:21:56-07:00",
+      "tier": "Exact integer with Weil bound external",
+      "framework": "CRT products for character sign counts, CB23 notes 009 and 014"
+    },
+    {
+      "file": "cb23_tensor_tail.py",
+      "sha256": "e66391131b1d7c8514f060772e99eccc34f93899792afab9987e3e5a53b01050",
+      "bytes": 2784,
+      "updated_at": "2026-12-17T23:21:56-07:00",
+      "tier": "Exact integer with Weil bound external",
+      "framework": "CRT products for character sign counts, CB23 notes 009 and 014"
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
