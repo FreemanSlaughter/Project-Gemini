@@ -1,0 +1,16 @@
+{
+  "mu_plus": {
+    "num": 10074616233628448703465786552003,
+    "den": 6250000000000000000000000000000000
+  },
+  "mu_minus": {
+    "num": 6331325002387310614060179590209,
+    "den": 4000000000000000000000000000000000
+  },
+  "target": {
+    "num": 4184623,
+    "den": 2500000000
+  },
+  "scope": "CB24 030-031, single sign, asymptotic limsup, not joint attainability",
+  "red": "charge both signs on one side"
+}

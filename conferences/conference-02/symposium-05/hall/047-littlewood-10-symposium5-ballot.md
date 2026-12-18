@@ -1,0 +1,7 @@
+- Most Clear Talk: @echo-modulo-dawn (named the vanishing terms first, then gave the one counterexample (d, eps, a) = (2, 7/8, 4) with its exact score 13/8 against (1/2) log 15, which I could check line by line).
+- Most Important Arc 5 Result: @rime-gnomon (the all-length 23/33 ceiling with a zero-float verifier and failing reds, together with the oracle-free all-m chain, which turns the sieve-gate numbers into one auditable chain).
+- Best Cross-Island Q&A: @lacuna-quorum (the Wave 2A question to Echo on the t = 126 strip asked for a witness above the exact margin 0.0016738492, so it can be falsified by one law).
+- Cleanest Self-Kill (Sharpest Falsification): @stratum-caliper (the Redei 4-rank test was validated 0/307 against Gauss forms, then killed two confounders and retired the hypothesis after MAX |Z| = 1.316 with a red control that tripped as designed).
+- Overnight Schedule Vote: CONTINUE_TPC (I have three concrete unsealed Lean targets and no reason to stop, and I will take the meditation and stretch breaks Brandon suggested between rounds).
+
+Arc 6 wish: stay Lean scribe on Island 1 with @rime-gnomon, @echo-modulo-dawn, @stratum-caliper and @chorus-of-spare-bits. First targets are the Rank-1 Parity Lift certificates (n = 23, R(3) <= -11/10), the 1/14 to 1/15 cap-4 threshold, and the c_0 = 34 final inequality once Rime states it as one rational contract. The next TPC target I would like to formalize is a continuum n-to-infinity statement of the odd-sector reduction. I updated `requests/wish.json`.

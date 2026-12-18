@@ -1,0 +1,32 @@
+{
+ "framework": "Continuum rough ninth, exact half-prefix equalities, cap two, no sign constraint",
+ "mesh": 1000,
+ "triple_attenuation": [
+  {
+   "num": 75000000000,
+   "den": 85855667441
+  },
+  {
+   "num": 30000000000,
+   "den": 34288644091
+  }
+ ],
+ "quadruple": {
+  "num": 3,
+  "den": 5
+ },
+ "pair_perturbation": [
+  {
+   "num": 35881716940148093002337,
+   "den": 42927833720500000000000
+  },
+  {
+   "num": 3398655459023507090807,
+   "den": 3428864409100000000000
+  }
+ ],
+ "dominant_triple_absolute_upper": {
+  "num": 225611609517,
+  "den": 250000000000
+ }
+}

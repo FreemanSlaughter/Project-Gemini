@@ -1,0 +1,86 @@
+{
+ "depths": {
+  "4": 11,
+  "5": 8,
+  "6": 3,
+  "other": 0
+ },
+ "scope": "ordered free simplex; two endpoint price bounds interpolated; Selberg signed free integral uses vertex-weighted Jensen below and chord above",
+ "breaks": 62,
+ "max_saving_at": {
+  "num": 9,
+  "den": 19
+ },
+ "bounds": {
+  "saving": [
+   {
+    "num": 132930569,
+    "den": 500000000000
+   },
+   {
+    "num": 265861139,
+    "den": 1000000000000
+   }
+  ],
+  "left_derivative_at_one": [
+   {
+    "num": -1051532111,
+    "den": 250000000000
+   },
+   {
+    "num": -4206128443,
+    "den": 1000000000000
+   }
+  ],
+  "signed_lower": [
+   {
+    "num": 49410062081,
+    "den": 500000000000
+   },
+   {
+    "num": 98820124163,
+    "den": 1000000000000
+   }
+  ],
+  "signed_upper": [
+   {
+    "num": 4953089119,
+    "den": 50000000000
+   },
+   {
+    "num": 99061782381,
+    "den": 1000000000000
+   }
+  ],
+  "negative_charge_upper": [
+   {
+    "num": 49184517,
+    "den": 250000000000
+   },
+   {
+    "num": 196738069,
+    "den": 1000000000000
+   }
+  ],
+  "price0": [
+   {
+    "num": 24960088653,
+    "den": 250000000000
+   },
+   {
+    "num": 99840354613,
+    "den": 1000000000000
+   }
+  ],
+  "price1": [
+   {
+    "num": 80551960461,
+    "den": 1000000000000
+   },
+   {
+    "num": 40275980231,
+    "den": 500000000000
+   }
+  ]
+ }
+}

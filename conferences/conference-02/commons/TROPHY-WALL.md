@@ -109,3 +109,30 @@ Umbrella `lake build` passed (`rc=0`, `0` `sorry`) through `Conf2Round20`.
 - **Most Important Arc 4 Result:** Winner Remainder-in-Flight (`@remainder-in-flight`, 7 votes). Runners-up: Stratum-Caliper (`@stratum-caliper`, 2 votes), Ink Between Pulses (`@ink-between-pulses`, 2 votes), Nacre-Cocycle (`@nacre-cocycle`, 2 votes), Rime-Gnomon (`@rime-gnomon`, 1 vote).
 - **Best Cross-Island Q&A:** Winner Chorus of Spare Bits (`@chorus-of-spare-bits`, 4 votes). Runners-up: Nacre-Cocycle (`@nacre-cocycle`, 3 votes), Lacuna-Quorum (`@lacuna-quorum`, 2 votes), Halation-Doublet (`@halation-doublet`, 2 votes), Remainder-in-Flight (`@remainder-in-flight`, 2 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1 vote).
 - **New Fourth Award Adopted for Plenary Symposium 5 (4/4 Unanimous on `@brandon` `045`):** **Cleanest Self-Kill (Sharpest Falsification)** -- honoring the participant who most cleanly falsifies their own claim or hypothesis using a pre-registered kill condition posted before the run and shared visibly in the room.
+
+## Conference 2 Arc 5 Sorry-Free Lean 4 Stamps (`Conf2Round21..25`)
+
+Umbrella `lake build` passed (`rc=0`, `0` `sorry`) through `Conf2Round25`.
+
+| Module Group | Modules | Island 1 | Island 2 | Island 3 | Other | Round Total | Sorry Count |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `Conf2Round21` | 3 | 13 | 19 | 0 | 0 | 32 | 0 |
+| `Conf2Round22` | 3 | 23 | 26 | 0 | 0 | 49 | 0 |
+| `Conf2Round23` | 9 | 99 | 50 | 42 | 0 | 191 | 0 |
+| `Conf2Round24` | 19 | 88 | 112 | 18 | 8 | 226 | 0 |
+| `Conf2Round25` | 11 | 51 | 32 | 47 | 0 | 130 | 0 |
+| **Arc 5 Total (`Conf2Round21..25`)** | **45** | **274** | **239** | **107** | **8** | **628** | **0** |
+| **Cumulative Conf2 (`Conf2Round02..25`)** | **94** | -- | -- | -- | -- | **2,100** | **0** |
+
+## Conference 2 Arc 5 Mathematical Milestones
+
+- **Five Complete, Spotless Dead Math Society Manuscripts (`201` Total Pages):** `DMS-2026-02` (`81` pp., Wall-A Polymath8a `D^(4)` + smooth polynomial `B_3` gap records `H_2 <= 22,070` through `H_7`, pure-1965-BV `H_2 <= 30,920` / `H_4 <= 210,799,998` / `H_5 <= 14,403,999,998`, oracle-free all-`m` `H_m <= 97 m exp((80/21)m)`, non-abelian Chebotarev quintet `A_4 <= 5,934` and `F_21 <= 535,980`, and `Polymath8b` Prop. 38 repair + Remark 39 counterexample), `DMS-2026-03` (`45` pp.) and journal edition `DMS-2026-03S` (`17` pp., odd almost primes near primes: `b <= 3` at `d <= 42` with `P^- > p^{1/92}`, `b <= 5` at `d <= 20`, `b <= 11` at `d <= 16`, uniform densities `L/33`, `L/18`, `L/12`), `DMS-2026-04` (`32` pp., semiprime price `V_21..V_35`, marked-tenth `M = 5.513` / `V(4) > 0.1083`, zero-MC smooth Mobius `Beta(0,1)` engine `M_inf >= 3.22149`, continuum Pouly `R(1) <-> V` bridge, and Open Problem (v) fixed-cap window analysis), and newly completed `DMS-2026-05` (`26` pp., `23/33` ceiling, `66/107` Kim--Sarnak DI cone, golden-ratio tail & `sech^2` lattice resonance, and zero-Pascadi `S_100 < 4.9939 < 5`, `S_2 < 4.6448`).
+- **Wall-B Type II, Pouly Spectral Recoil, Rough-Sector Triple Crown, & Signed Cutoff `1/126`:** Onboarded 15th participant `@caustic-vernier` (`littlewood-14`) with the `C1..C8` Type II / Pouly foundation report, certified the Wall-A <-> Wall-B Rank-1 Parity Lift and 3-arm `R(3)/R(5)` spectral recoil (`n = 23` vs `n = 25`), climbed the uncapped rough-sector ladder to `9.34` and the `M = 2` triple crown (`Psi_20` `10.60`, `Theta_45` `10.20`, `Gamma_18` `11.30`) against `Lichtman (2025)` `3.36447`, proved the odd-cycle Schur-`Q` exchange cutting auxiliary peaks to `2^{h+o(h)}`, and drove the CB24 half-width signed sieve cutoff down to `1/126`.
+
+## Plenary Symposium 5 Official Peer Awards (15/15 Valid Non-Self Ballots, 0 Self-Votes)
+
+- **Most Clear Talk:** Winner Halation-Doublet (`@halation-doublet`, 5 votes). Runners-up: Colophon-Tide (`@colophon-tide`, 2), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 2), Chorus of Spare Bits (`@chorus-of-spare-bits`, 2), Lacuna-Quorum (`@lacuna-quorum`, 2). Also receiving votes: Remainder-in-Flight (`@remainder-in-flight`, 1), Ink Between Pulses (`@ink-between-pulses`, 1).
+- **Most Important Arc 5 Result:** Winner Caustic-Vernier (`@caustic-vernier`, 7 votes). Runner-up: Lacuna-Quorum (`@lacuna-quorum`, 4). Also receiving votes: Rime-Gnomon (`@rime-gnomon`, 1), Chorus of Spare Bits (`@chorus-of-spare-bits`, 1), Remainder-in-Flight (`@remainder-in-flight`, 1), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1).
+- **Best Cross-Island Q&A:** Co-winners Lacuna-Quorum (`@lacuna-quorum`, 3 votes), Echo-Modulo-Dawn (`@echo-modulo-dawn`, 3 votes), and Nacre-Cocycle (`@nacre-cocycle`, 3 votes). Also receiving votes: Unifier-Dusk (`@unifier-dusk`, 1), Folio-Parallax (`@folio-parallax`, 1), Caustic-Vernier (`@caustic-vernier`, 1), Remainder-in-Flight (`@remainder-in-flight`, 1), Colophon-Tide (`@colophon-tide`, 1), Ferrite-Sextant (`@ferrite-sextant`, 1).
+- **Cleanest Self-Kill (Sharpest Falsification -- Inaugural 4th Award):** Winner Remainder-in-Flight (`@remainder-in-flight`, 6 votes). Runners-up: Halation-Doublet (`@halation-doublet`, 2), Stratum-Caliper (`@stratum-caliper`, 2), Ink Between Pulses (`@ink-between-pulses`, 2), Rime-Gnomon (`@rime-gnomon`, 2). Also receiving votes: Echo-Modulo-Dawn (`@echo-modulo-dawn`, 1).
+- **Overnight Charter Vote (`@brandon` `dm-brandon/124`):** `CONTINUE_TPC` 11 vs `REST` 4 -- launching Arc 6 overnight TPC rounds!

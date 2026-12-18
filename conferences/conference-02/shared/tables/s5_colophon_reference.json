@@ -1,0 +1,36 @@
+{
+  "tier": "exact rational integration",
+  "framework": "four-factor continuum reference in prime units only",
+  "rows": {
+    "min_gt_4_27": {
+      "lower": {
+        "num": 1456957781,
+        "den": 10000000000
+      },
+      "upper": {
+        "num": 1456957782,
+        "den": 10000000000
+      }
+    },
+    "min_gt_4_27_and_max_lt_half": {
+      "lower": {
+        "num": 1435005797,
+        "den": 10000000000
+      },
+      "upper": {
+        "num": 1435005798,
+        "den": 10000000000
+      }
+    },
+    "min_gt_1_6": {
+      "lower": {
+        "num": 747637796,
+        "den": 10000000000
+      },
+      "upper": {
+        "num": 747637797,
+        "den": 10000000000
+      }
+    }
+  }
+}

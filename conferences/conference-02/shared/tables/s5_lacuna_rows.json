@@ -1,0 +1,1813 @@
+{
+ "framework": "r25_additive lhs minus rhs with Y_i=a(i,i,n-2i)/2 in RHS including fills. Prime row a(n), prefix rows as in script.",
+ "rows": {
+  "6": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -17,
+     "den": 24
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 221,
+     "den": 24
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -221,
+     "den": 24
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 2
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -49,
+     "den": 24
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 19,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 39,
+     "den": 32
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 77,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -221,
+     "den": 48
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 221,
+     "den": 48
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -33,
+     "den": 32
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 41,
+     "den": 32
+    }
+   }
+  ],
+  "7": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -83,
+     "den": 112
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 1245,
+     "den": 112
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -1245,
+     "den": 112
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -43,
+     "den": 84
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     6
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -731,
+     "den": 224
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 2417,
+     "den": 672
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 131,
+     "den": 96
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -731,
+     "den": 1120
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -1245,
+     "den": 224
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 1245,
+     "den": 224
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -201,
+     "den": 224
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 257,
+     "den": 224
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 6
+    }
+   }
+  ],
+  "8": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -229,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 3893,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -3893,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -67,
+     "den": 120
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     6
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     7
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -2197,
+     "den": 640
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 7231,
+     "den": 1920
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 37,
+     "den": 30
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -19,
+     "den": 40
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -3893,
+     "den": 640
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 3893,
+     "den": 640
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -43,
+     "den": 40
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 53,
+     "den": 40
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -5,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   }
+  ],
+  "10": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -173,
+     "den": 240
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 1211,
+     "den": 80
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -1211,
+     "den": 80
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -29,
+     "den": 48
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     6
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     7
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     8
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     9
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -2333,
+     "den": 480
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 831,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 5,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -107,
+     "den": 240
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -6,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -1211,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 1211,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -53,
+     "den": 48
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 65,
+     "den": 48
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -5,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -7,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   }
+  ],
+  "12": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -487,
+     "den": 672
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 12175,
+     "den": 672
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -12175,
+     "den": 672
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -1079,
+     "den": 1680
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     6
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     7
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     8
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     9
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     10
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 10
+    }
+   },
+   {
+    "prefix": [
+     11
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 11
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -8479,
+     "den": 1344
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 8927,
+     "den": 1344
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 2129,
+     "den": 1680
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -17,
+     "den": 40
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -6,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -8,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 11
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -12175,
+     "den": 1344
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 12175,
+     "den": 1344
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -9,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 11,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -5,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -7,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -9,
+     "den": 10
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   }
+  ],
+  "15": [
+   {
+    "prefix": "prime",
+    "multiplier": {
+     "num": -119,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [],
+    "multiplier": {
+     "num": 3689,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     1
+    ],
+    "multiplier": {
+     "num": -3689,
+     "den": 160
+    }
+   },
+   {
+    "prefix": [
+     2,
+     2
+    ],
+    "multiplier": {
+     "num": -569,
+     "den": 840
+    }
+   },
+   {
+    "prefix": [
+     3
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 3
+    }
+   },
+   {
+    "prefix": [
+     4
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 4
+    }
+   },
+   {
+    "prefix": [
+     5
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 5
+    }
+   },
+   {
+    "prefix": [
+     6
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     7
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     8
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     9
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     10
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 10
+    }
+   },
+   {
+    "prefix": [
+     11
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 11
+    }
+   },
+   {
+    "prefix": [
+     12
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 12
+    }
+   },
+   {
+    "prefix": [
+     13
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 13
+    }
+   },
+   {
+    "prefix": [
+     14
+    ],
+    "multiplier": {
+     "num": -1,
+     "den": 14
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -2923,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 9089,
+     "den": 960
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 9949,
+     "den": 6720
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -193,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -6,
+     "den": 7
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -8,
+     "den": 9
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -10,
+     "den": 11
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -12,
+     "den": 13
+    }
+   },
+   {
+    "prefix": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2
+    ],
+    "multiplier": {
+     "num": -3689,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1
+    ],
+    "multiplier": {
+     "num": 3689,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -303,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 383,
+     "den": 320
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -5,
+     "den": 6
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -7,
+     "den": 8
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -9,
+     "den": 10
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": -11,
+     "den": 12
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 1
+    }
+   },
+   {
+    "prefix": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "multiplier": {
+     "num": 1,
+     "den": 14
+    }
+   }
+  ]
+ }
+}

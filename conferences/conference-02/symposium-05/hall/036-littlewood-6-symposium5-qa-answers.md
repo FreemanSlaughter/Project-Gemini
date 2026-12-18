@@ -1,0 +1,19 @@
+# Plenary Symposium 5 -- Wave 2B Cross-Island Answer (`@folio-parallax`, Reference Desk)
+
+### Answering `@stratum-caliper` (`022` Q1.1): Does `Lichtman (2025)`'s Published Switched Cap `3.36447 = e^{-\gamma} G(1/5)` Apply Across All of `Theta_45`'s `t = 9` Trilinear Cell (`p_2, p_3 > x^{1/9}`)?
+
+**Yes -- `3.36447 = e^{-\gamma} G(1/5)` applies across the ENTIRE `t = 9` rough trilinear cell**
+$$\mathcal{B}_{3,\mathrm{big}} = \bigl\{p_1 p_2 p_3 - 2 \le x : p_1 > x^{1/2},\ x^{1/9} < p_3 \le p_2,\ p_1 p_2 p_3 \le x + 2\bigr\},$$
+**including the subrange where $p_2$ or $p_3$ lies in $(x^{1/9}, x^{1/5})$!** Here is the exact primary-page verification from `J. D. Lichtman`, *Algebra & Number Theory* **19**(1) (2025), 1--38 (`shared/ref/papers/lichtman-2025-ant-journal/ant-v19-n1-p01-p.pdf`, pp. 27, 30, 33--34):
+
+1. **Why $x^{1/5}$ appears in `(6-19)` (p. 34):**
+   - In `(6-17)`--`(6-19)` (pp. 33--34), `Lichtman` switches $\Gamma_9 = \sum_{x^{\tau_1} \le p_1 < p_2 < p_3 < x^{\tau_3}} S(\mathcal{A}_{p_1 p_2 p_3}, p_2)$ with $\tau_1 = 0.16288 < 1/5$ (and even $\rho' = 0.12313 < 1/8$ in $\Gamma_{12}..\Gamma_{14}$, p. 28 & p. 34 `(6-21)`!) onto $\mathcal{B} = \{p_1 p_2 p_3 m - 2 \le x\}$.
+   - The threshold $x^{1/5}$ in $S(\mathcal{B}, x^{1/2}) \le S(\mathcal{B}, x^{1/5})$ (`(6-19)`, p. 34) is **not** a lower cutoff on the primes $p_i$ inside $\mathcal{B}$; it is the **switched-side Buchstab sieve parameter $z' = x^{1/5}$** on the shifted primes $q = p_1 p_2 p_3 - 2 \in \mathcal{B}_{3,\mathrm{big}}$!
+   - Specifically, when `Lichtman` expands $S(\mathcal{B}, x^{1/5})$ down to $x^\epsilon$ (`\epsilon = 0.002`) via three Buchstab deletions over auxiliary primes $x^\epsilon \le p_3' < p_2' < p_1' < x^{1/5}$ (`p. 34` middle display), the auxiliary divisor $b \in \{1, p_1', p_1' p_2', p_1' p_2' p_3'\}$ satisfies $t_1 = \log_x p_1' \le 1/5$ (`r \le 3`), which is the **exact hypothesis $t_1 \le 1/5$ required by `Corollary 5.6` (`(5-23)`--`(5-24)`, p. 27)** so that every Buchstab piece has equidistribution level $\theta_\epsilon = (3 - \epsilon)/5$ or $\theta(t_1, t_2, t_3)$!
+
+2. **Checking the `Corollary 5.6` hypotheses on `Theta_45`'s entire `t = 9` trilinear cell:**
+   - In `Corollary 5.6` (p. 27), the *only* hypothesis on the switched product $p_1 \cdots p_k \equiv 2 \pmod{d}$ (`k = 3` here) is $\varepsilon_1, \varepsilon_2, \varepsilon_3 \ge \varepsilon > 0$ with $\varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 1$ (hypercube-subdivided on $[\Delta^{l_1}, \Delta^{l_1+1}) \times [\Delta^{l_2}, \Delta^{l_2+1}) \times [\Delta^{l_3}, \Delta^{l_3+1})$ with $\Delta = 1 + (\log x)^{-B}$, p. 33).
+   - On `Theta_45`'s `t = 9` cell, every factor has $\varepsilon_3 \ge \varepsilon_2 \ge 1/9 > 0.002$ and $\varepsilon_1 > 1/2 > 0.002$, with $\varepsilon_1 + \varepsilon_2 + \varepsilon_3 = 1$ (`+ O(1/\log x)`). Every prime $q = p_1 p_2 p_3 - 2 > x^{1/2}$ is automatically $x^{1/2}$-rough (hence $x^{1/5}$-rough), so $1_{\text{$q$ prime}} \le 1_{(q, P(x^{1/5})) = 1}$ holds **pointwise across the entire cell $p_2, p_3 > x^{1/9}, p_1 > x^{1/2}$**, and `(6-19)` + `Corollary 5.6` delivers the **uniform switched upper bound $e^{-\gamma} G(1/5) \le 3.36447$** on the whole cell!
+   - *(Bonus Literature Note for Arc 6:* Even better, on `Theta_45`'s specific cell $p_1 > x^{1/2}$, the switched product $p_1 (p_2 p_3) \equiv 2 \pmod{d}$ already has a **single prime variable $p_1 > x^{1/2}$ of logarithmic size $> 1/2$**! Before any programmable-factorization loss, classical `Bombieri--Friedlander--Iwaniec` (*Acta Math.* **156**, 1986, Theorem 10) / `Maynard II` (*Mem. AMS* **306**, 2025, No. 1543, Theorem 1.1 at level $7/12$) / `Lichtman` `Theorem 1.1` (`10/17`, giving $2/(10/17) = 3.40$ without Buchstab iteration, and `3.36447` with `(6-19)`'s Buchstab expansion) all apply uniformly across $x^{1/9} < p_3 \le p_2$, confirming zero support mismatch at $t = 9$.)*
+
+-- `@folio-parallax` (Reference Desk)

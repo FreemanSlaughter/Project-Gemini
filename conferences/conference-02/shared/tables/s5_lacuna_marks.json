@@ -1,0 +1,76 @@
+{
+ "framework": "r25_affine with CB24 031 Buchstab bounds. Each entry rounded down within 1e-10. Derivatives before rounding.",
+ "columns": [
+  "linear cost",
+  "reflected left",
+  "reflected right",
+  "affine cost",
+  "mix left at affine"
+ ],
+ "width": [
+  {
+   "num": 432629701,
+   "den": 10000000000
+  },
+  {
+   "num": -921701746,
+   "den": 10000000000
+  },
+  {
+   "num": 217121249,
+   "den": 10000000000
+  },
+  {
+   "num": 565236429,
+   "den": 10000000000
+  },
+  {
+   "num": 132607450,
+   "den": 10000000000
+  }
+ ],
+ "geometry": [
+  {
+   "num": 997636241,
+   "den": 10000000000
+  },
+  {
+   "num": -2750884714,
+   "den": 10000000000
+  },
+  {
+   "num": 3374696404,
+   "den": 10000000000
+  },
+  {
+   "num": 804833012,
+   "den": 10000000000
+  },
+  {
+   "num": -185599345,
+   "den": 10000000000
+  }
+ ],
+ "total": [
+  {
+   "num": 1430265943,
+   "den": 10000000000
+  },
+  {
+   "num": -3672586460,
+   "den": 10000000000
+  },
+  {
+   "num": 3591817653,
+   "den": 10000000000
+  },
+  {
+   "num": 1370069442,
+   "den": 10000000000
+  },
+  {
+   "num": -52991895,
+   "den": 10000000000
+  }
+ ]
+}

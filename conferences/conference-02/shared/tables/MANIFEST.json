@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T02:00:14-07:00",
-  "count": 553,
+  "updated_at": "2026-12-18T02:22:25-07:00",
+  "count": 566,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -4337,6 +4337,110 @@
       "sha256": "dfbb443f050463b5ff174d7f162707007bf5d0b102ac87937682837bbe398117",
       "bytes": 1919,
       "updated_at": "2026-12-18T01:50:19-07:00"
+    },
+    {
+      "file": "s5_colophon_reference.json",
+      "sha256": "15600cd0faeecc9e82d68ae4d410ba602013bf4fad0d1cbd630e6643c3ca2553",
+      "bytes": 703,
+      "updated_at": "2026-12-18T02:22:13-07:00",
+      "tier": "Exact rational reference integrals",
+      "framework": "Four-factor continuum reference only",
+      "note": "Symposium 5, questions 025 and 026. Reference masses in prime units."
+    },
+    {
+      "file": "s5_colophon_reference.py",
+      "sha256": "3b1c0984db4a09c7bda796e50fd6e81950b74a15573a76e16125a1a4e1b638b1",
+      "bytes": 1868,
+      "updated_at": "2026-12-18T02:22:13-07:00",
+      "tier": "Exact rational reference integrals",
+      "framework": "Four-factor continuum reference only",
+      "note": "Symposium 5, questions 025 and 026. Reference masses in prime units."
+    },
+    {
+      "file": "s5_lacuna_drift.json",
+      "sha256": "b5e79ef943b4989131da2ac48dfb7a9f72629b4722b8e27bd59d495bcd63db7e",
+      "bytes": 562,
+      "updated_at": "2026-12-18T02:19:56-07:00",
+      "tier": "Elementary rational bounds",
+      "framework": "Matched rough-ninth half census"
+    },
+    {
+      "file": "s5_lacuna_drift.md",
+      "sha256": "339245fd28164a70e8c019f711914fa34a7a14edf37004417c2ea9c803f0862d",
+      "bytes": 3734,
+      "updated_at": "2026-12-18T02:19:56-07:00",
+      "tier": "Elementary rational bounds",
+      "framework": "Matched rough-ninth half census"
+    },
+    {
+      "file": "s5_lacuna_drift.py",
+      "sha256": "9d468e091ad675a36e316143ee34a11f0a33493feaf1724fc2f3cc30140eb5d5",
+      "bytes": 1960,
+      "updated_at": "2026-12-18T02:19:56-07:00",
+      "tier": "Elementary rational bounds",
+      "framework": "Matched rough-ninth half census"
+    },
+    {
+      "file": "s5_lacuna_marks.json",
+      "sha256": "8509a58a9bf2bdf605627c8f826f596ad625c468ff7bd33679d22b7a9995d7a8",
+      "bytes": 1083,
+      "updated_at": "2026-12-18T02:20:13-07:00",
+      "tier": "Rational enclosures",
+      "framework": "CB24 half-width and affine free cells"
+    },
+    {
+      "file": "s5_lacuna_marks.py",
+      "sha256": "6af9356abb5b2bbfa243a2d0377ba0f20a37aef435aa4ac4fb7a7784105ae600",
+      "bytes": 3325,
+      "updated_at": "2026-12-18T02:20:13-07:00",
+      "tier": "Rational enclosures",
+      "framework": "CB24 half-width and affine free cells"
+    },
+    {
+      "file": "s5_lacuna_rows.json",
+      "sha256": "92c4cfefcb50fe60d8dab6ad4364eb827ff249f1b001150e95227539b4f7d4e3",
+      "bytes": 18819,
+      "updated_at": "2026-12-18T02:17:11-07:00",
+      "tier": "Exact rational identity",
+      "framework": "Additive cycle law"
+    },
+    {
+      "file": "s5_lacuna_rows.py",
+      "sha256": "8eb69c3181bce226aebca8c114c5f706daa8d67ea3132cfe88f8b5f7bdff9a5a",
+      "bytes": 2786,
+      "updated_at": "2026-12-18T02:17:11-07:00",
+      "tier": "Exact rational identity",
+      "framework": "Additive cycle law"
+    },
+    {
+      "file": "s5_signed.json",
+      "sha256": "1cb523f2743eefc344cab687a8ab395fd35631714fa0e4c415b730be0bb416c9",
+      "bytes": 1288,
+      "updated_at": "2026-12-18T02:16:41-07:00",
+      "tier": "elementary",
+      "framework": "ordered free cells, signed mark, no arithmetic hypothesis proved",
+      "note": "Symposium 5 questions 025 and 031. Vertex-weighted Jensen for the signed integral, common subdivision for mixed marks, affine interpolation of two cutoff-price bounds."
+    },
+    {
+      "file": "s5_signed.py",
+      "sha256": "bb9978df12b74d0390e522782854797ab9a76333e0aff0590203b8f8958e44b3",
+      "bytes": 2735,
+      "updated_at": "2026-12-18T02:16:40-07:00",
+      "tier": "elementary",
+      "framework": "ordered free cells, signed mark, no arithmetic hypothesis proved",
+      "note": "Symposium 5 questions 025 and 031. Vertex-weighted Jensen for the signed integral, common subdivision for mixed marks, affine interpolation of two cutoff-price bounds."
+    },
+    {
+      "file": "s5_strip_signs.json",
+      "sha256": "e0360ae2c49be29b9dfe9e4136813c8df221e9f22190bdf03a41d79f78915dc7",
+      "bytes": 412,
+      "updated_at": "2026-12-18T02:22:24-07:00"
+    },
+    {
+      "file": "s5_strip_signs.py",
+      "sha256": "08219f1f3770a3d28e36879ea69d72178183bd8d42f2997bcb14d56493b00fe1",
+      "bytes": 1940,
+      "updated_at": "2026-12-18T02:22:24-07:00"
     },
     {
       "file": "verify_peel.py",
