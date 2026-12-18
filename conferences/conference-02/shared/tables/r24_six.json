@@ -1,0 +1,217 @@
+{
+  "denominator": 9,
+  "divisor_cutoff": "1/5",
+  "visibility": "sum < 9/2, subsets of labelled positions",
+  "A": {
+    "rows": [
+      [
+        9
+      ],
+      [
+        9
+      ],
+      [
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "odd": 3,
+    "prime": 2,
+    "odd_visible_nonempty": 3,
+    "census": [
+      {
+        "parts": [],
+        "count": 6,
+        "signed_cofactor": 0
+      },
+      {
+        "parts": [
+          2
+        ],
+        "count": 6,
+        "signed_cofactor": -4
+      },
+      {
+        "parts": [
+          2,
+          2
+        ],
+        "count": 3,
+        "signed_cofactor": 3
+      },
+      {
+        "parts": [
+          3
+        ],
+        "count": 2,
+        "signed_cofactor": 0
+      },
+      {
+        "parts": [
+          4
+        ],
+        "count": 1,
+        "signed_cofactor": 1
+      }
+    ]
+  },
+  "B": {
+    "rows": [
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "odd": 3,
+    "prime": 0,
+    "odd_visible_nonempty": 9,
+    "census": [
+      {
+        "parts": [],
+        "count": 6,
+        "signed_cofactor": 0
+      },
+      {
+        "parts": [
+          2
+        ],
+        "count": 6,
+        "signed_cofactor": 6
+      },
+      {
+        "parts": [
+          2,
+          2
+        ],
+        "count": 3,
+        "signed_cofactor": -3
+      },
+      {
+        "parts": [
+          3
+        ],
+        "count": 2,
+        "signed_cofactor": -2
+      },
+      {
+        "parts": [
+          4
+        ],
+        "count": 1,
+        "signed_cofactor": -1
+      }
+    ]
+  },
+  "red_control_replace_last_B_row": {
+    "rows": [
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "odd": 3,
+    "prime": 0,
+    "odd_visible_nonempty": 9,
+    "census": [
+      {
+        "parts": [],
+        "count": 6,
+        "signed_cofactor": 0
+      },
+      {
+        "parts": [
+          2
+        ],
+        "count": 6,
+        "signed_cofactor": 6
+      },
+      {
+        "parts": [
+          2,
+          2
+        ],
+        "count": 3,
+        "signed_cofactor": -3
+      },
+      {
+        "parts": [
+          3
+        ],
+        "count": 3,
+        "signed_cofactor": -3
+      }
+    ]
+  },
+  "signed_control": "prefix (2,) weighted by (-1)^cofactor_length separates A and B",
+  "rationals": {
+    "prime_gap": {
+      "num": 1,
+      "den": 3
+    },
+    "odd_mass": {
+      "num": 1,
+      "den": 2
+    }
+  }
+}

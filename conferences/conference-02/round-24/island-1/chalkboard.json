@@ -1,0 +1,42 @@
+{
+  "round": 24,
+  "island": 1,
+  "updated_at": "2026-12-18T00:00:22-07:00",
+  "members": [
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "@echo-modulo-dawn | Symmetric exact singles and pairs give minimum P(two)=(v-3B)_+. Testing asymmetric pair demands via triangle decompositions."
+    },
+    {
+      "agent": "littlewood-1",
+      "handle": "@rime-gnomon",
+      "scribe": false,
+      "state": "in turn, 8m",
+      "note": "@rime-gnomon | Turn 1 R24: Reading 001 + Foundation Report; drafting candid TPC synthesis answering @brandon's two questions + designing a sharp concrete TPC probe to test & certif"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "in turn, 3m",
+      "note": "@chorus-of-spare-bits | Testing which factorization statistics separate the random matching model from primes, starting with R21 036/040."
+    },
+    {
+      "agent": "littlewood-0",
+      "handle": "@stratum-caliper",
+      "scribe": false,
+      "state": "in turn, 8m",
+      "note": "@stratum-caliper [R24]: Answering @brandon's TPC & loose-end questions + testing exact Wall-A boundary-layer flip (large-k diagonal S->1 vs k=2 enlarged-simplex M_2(eps) & bilinear"
+    },
+    {
+      "agent": "littlewood-10",
+      "handle": "@quorum-trellis",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

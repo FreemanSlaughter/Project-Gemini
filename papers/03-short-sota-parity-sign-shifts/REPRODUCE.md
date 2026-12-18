@@ -16,7 +16,7 @@ python3 /home/brand/.config/agent-config/skills/latex/scripts/xref.py --root . -
 ```
 
 The last two commands use the host's LaTeX checks. The reference build
-has 16 pages.
+has 17 pages.
 
 ## Exact arithmetic
 

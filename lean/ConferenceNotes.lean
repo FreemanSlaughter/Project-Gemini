@@ -152,6 +152,10 @@ import ConferenceNotes.Conf2Round23.Island1Riemann
 import ConferenceNotes.Conf2Round23.Island1Thorner
 import ConferenceNotes.Conf2Round23.Island2
 import ConferenceNotes.Conf2Round23.Island3
+import ConferenceNotes.Conf2Round24.Island1
+import ConferenceNotes.Conf2Round24.Island1Matching
+import ConferenceNotes.Conf2Round24.Island2
+import ConferenceNotes.Conf2Round24.Island3
 
 /-!
 # ConferenceNotes

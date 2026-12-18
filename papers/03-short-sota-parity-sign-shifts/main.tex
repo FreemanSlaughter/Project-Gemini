@@ -1,5 +1,5 @@
 \documentclass{deadmath-paper}
-\title{Odd Almost Primes Near Primes with Explicit Factor Counts and Roughness (Concise Edition)}
+\title{Odd Almost Primes Near Primes with Explicit Factor Counts and Roughness}
 \shorttitle{Odd Almost Primes Near Primes}
 \author{Dead Math Society Conference Collective}
 \affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
@@ -15,29 +15,60 @@
 \begin{document}
 \maketitle
 \begin{dmsabstract}
-For some fixed positive even $d\le16$, infinitely many primes $p$
-have $p+d$ squarefree with a fixed odd number of prime factors at most
-eleven, each exceeding $p^{1/189}$. At distance at most 42 we obtain
-a prime or three distinct primes with cutoff $p^{1/92}$. We vary
-the polynomial on the prime positions with the size of a divisor
-at the final position. For the shortest distance we instead sieve
-successive differences of prime projections. We also give uniform
-interval bounds for the number of shifts, with a logarithmic
-interval of prime exclusion after the pair.
+Pintz proved that for some positive even $d\le30$, infinitely many
+primes $p$ satisfy $\Omega(p+d)=b$ and $\Pmin(p+d)>p^c$ for a fixed
+odd $b$ and some $c>0$. Reichardt's preprint gives $0<|d|\le16$.
+Neither result specifies a numerical bound for $b$ or a value of $c$.
+We require $p+d$ to be squarefree throughout and obtain a positive
+even shift $d\le16$ with $b\le11$ and $c=1/189$. For some $0<d\le20$ we obtain $b\le5$ and
+$c=1/360$. For some $0<d\le42$ we obtain $b\le3$ and $c=1/92$, so
+$p+d$ is prime or a product of three distinct primes.
+
+Pintz proved a lower density bound of $1/315$ for positive even
+shifts. With no upper limit on $d$, the three pairs of bounds on the
+number and size of the prime factors give at least $L/12-O(1)$,
+$L/18-O(1)$ and $L/33-O(1)$ such shifts, respectively, in every
+interval of $L$ positive integers. For each shift we can also exclude every prime other
+than $p+d$ from $(p,p+d+c_d\log p]$ for some $c_d>0$.
 \end{dmsabstract}
 
-\section{Shifts and weights}
-Write $\Omega$ for the number of prime factors with multiplicity and
-$\Pmin$ for the least prime factor. For an odd ceiling $b_0$ and
-$t>1$, call $(p,d)$ successful with count $b$ if $p$ is prime,
-$d$ is positive and even, and
-\[
+\section{Positive shifts and odd numbers of prime factors}
+Let $\Omega(m)$ count prime factors with multiplicity and let
+$\Pmin(m)$ denote the least prime factor of $m$. The Liouville function
+$\lambda(m)=(-1)^{\Omega(m)}$ takes the value $-1$ precisely when
+$\Omega(m)$ is odd. How small can we make a positive even shift $d$
+if we also prescribe an upper bound for $\Omega(p+d)$ and a lower
+bound for every prime factor of $p+d$?
+
+Pintz \cite[Section 5, Theorem 9 and (5.23)]{pintz} proved that a set
+of positive even shifts of lower density at least $1/315$ includes
+some $d\le30$ and has the following property. For each such $d$ and
+all sufficiently large $x$ depending on $d$, at least
+$c'x/(\log x)^9$ primes $p\le x$ satisfy
+$\Omega(p+d)=b$ and $\Pmin(p+d)>p^c$ for an odd integer $b$ and
+positive constants $c,c'$. The statement gives no numerical values
+for $b,c$ and imposes no explicit squarefreeness condition.
+
+Reichardt \cite[Theorem B and p.~5]{reich} obtains infinitely many
+such primes for an even shift $0<|d|\le16$, leaving both the upper
+bound on $b$ and the exponent $c$ unevaluated. His Theorem~A$''$
+gives a positive even shift $d\le14$ for the sign condition
+$\lambda(p+d)=-1$ alone. We attain distance sixteen in the positive
+direction with explicit bounds on both quantities. We use the
+Bombieri--Vinogradov theorem and the sieve estimates of Maynard
+\cite{may}, Polymath \cite{poly} and Lichtman \cite{licht}.
+
+For an odd positive integer $b_0$ and $t>1$, we consider primes $p$
+and positive even shifts $d$ satisfying
+\begin{equation}\label{conditions}
  p+d\ \text{is squarefree},\qquad \Pmin(p+d)>p^{1/t},\qquad
  \Omega(p+d)=b\le b_0,\qquad b\ \text{odd}.
-\]
+\end{equation}
 \begin{theorem}\label{main}
-For each triple $(b_0,D,t)$ below, some fixed $d\le D$ and fixed $b$ give infinitely
-many successful pairs. Within each row the entries are paired in order.
+For each triple $(b_0,D,t)$ in the table there exist a positive even
+$d\le D$ and a fixed odd $b$ such that \eqref{conditions} holds for
+infinitely many primes $p$. In each row the entries in the last two
+columns correspond in order.
 \[
 \begin{array}{c|l|l}
  b_0&D&t\\ \hline
@@ -48,6 +79,12 @@ many successful pairs. Within each row the entries are paired in order.
 \end{array}
 \]
 \end{theorem}
+At distance twenty we may increase the least prime factor bound from
+$p^{1/360}$ to $p^{1/96}$ by allowing seven factors. At Pintz's
+distance thirty we can retain the bound of five factors and raise
+the threshold to $p^{1/48}$. The first row gives the smallest odd
+upper bound beyond primality. For instance, increasing the distance
+from 42 to 48 improves the exponent from $1/92$ to $1/42$.
 \begin{theorem}\label{density}
 For each quadruple
 \[
@@ -55,26 +92,24 @@ For each quadruple
 \]
 there is a set of positive even shifts meeting every interval of $L$
 positive integers in at least $L/A-O(1)$ points. For each such $d$
-there are a fixed $b$ and $c_d>0$ such that
+there are a fixed odd $b$ and a constant $c_d>0$ such that
 \[
- \#\{p\le x:(p,d)\text{ successful with count }b,\
+ \#\{p\le x:\text{\eqref{conditions} holds},\
  (p,p+d+c_d\log p]\cap\mathbb P\subseteq\{p+d\}\}
  \gg_d x/(\log x)^K
 \]
 along a single unbounded sequence common to all four sets.
 The isolation condition also holds in Theorem~\ref{main}.
 \end{theorem}
-Pintz \cite[Theorem 9]{pintz} gives distance 30 with a positive
-roughness exponent and unspecified odd count. Reichardt
-\cite[Theorem B]{reich} states an absolute distance of sixteen.
-Here we quantify the tradeoff in the forward direction. The archival
-edition \cite{archive} traces the reductions from 23 through 13
-factors at distance sixteen and develops the fixed-radius and
-variable-radius examples at 130, 56 and 48. We combine their support
-conditions in one calculation and use the same projection principle
-with a separate linear sieve at sixteen.
+The coefficients $1/12$, $1/18$ and $1/33$ are respectively
+$26.25$, $17.5$ and $105/11$ times Pintz's $1/315$, with density
+measured among all positive integers. The interval estimates are
+uniform in the initial point. The prime counts have a different
+quantifier from Pintz's estimate. We allow $b$ to depend on $d$ and
+obtain the stated lower bounds along a common sequence of $x$.
 
-\subsection{A score on admissible tuples}
+\subsection{A weighted sieve criterion for admissible tuples}
+
 Take fixed distinct offsets $H=\{h_1,\ldots,h_k\}$ with minimum zero,
 followed by $r>\max H$. Require $H\cup\{r\}$ to omit a residue
 modulo every prime. Our shortest example has
@@ -85,10 +120,14 @@ For $N<n\le2N$ put $z=(3N)^{1/t}$ and
  g_j(m)=\ind_{\{m\ {\rm squarefree},\,\Pmin(m)\ge z,\,\Omega(m)=j\}},
  \qquad G_r=\sum_{j\le b_0,\ j\ {\rm odd}}g_j(n+r).
 \]
-We seek a positive weighted sum of $T+G_r-1$. Two primes in $n+H$
-give count one. Otherwise a prime $p=n+h$ precedes a qualifying
-$n+r<3N$, so $d=r-h$ works. Admissibility forces even differences.
-A finite choice of pairs and counts suffices on arbitrarily large scales.
+A positive sum of $T+G_r-1$ against nonnegative weights gives
+some $n$ with $T+G_r\ge2$. If two forms in $n+H$ are prime, take
+$p$ to be the smaller prime and $d$ their difference. Then $b=1$.
+Otherwise $T=G_r=1$, so the unique prime $p=n+h$ and $d=r-h$
+satisfy \eqref{conditions} since $p<3N$. Admissibility modulo two
+makes every difference even. If the weighted sum is positive for
+arbitrarily large $N$, one choice of the two offsets and of $b$
+recurs infinitely often by the pigeonhole principle.
 
 \subsection{Tensor form of the Maynard weight}
 Set $L=\log N$, $u=\log L$, $W=\prod_{\ell\le u}\ell$ over primes
@@ -109,17 +148,17 @@ and $J(P)=\sum_i I(\Pi_i P)$, always extending by zero.
 For amplitudes with profiles $P,Q$ the sum of their product in the
 class, divided by $X_m=N/(W\mathcal B^m)$, is
 $\langle P,Q\rangle+o(1)$ if the radii sum to less than one.
-With a prime required in slot $i$ the answer is
+With a prime required in coordinate $i$ the normalized sum is
 $\langle\Pi_iP,\Pi_iQ\rangle+o(1)$ if the radii after deletion sum
 to less than $1/2$ and the deleted factors have support below one.
 Indeed on primes $\lambda_f=f(0)=\int -f'$. A prime required at an
-additional slot instead gives $\langle P,Q\rangle$ in units $X_{m+1}$.
+additional coordinate instead gives $\langle P,Q\rangle$ in units $X_{m+1}$.
 These are \cite[Theorems 3.5(i), 3.6(i)]{poly} with
 Bombieri--Vinogradov. In the divisor expansion the extra primes
 of $W$ beyond their primorial $W_0$ are excluded by the class.
 Use $W/W_0$ as the extra coprime integer in their journal Lemma 30,
 giving precisely $\mathcal B$ in each variable. Since $W=L^{1+o(1)}$
-all progression estimates retain power slack. Removing the prime
+all progression estimates retain a power saving. Removing the prime
 logarithm on nonnegative squares costs relative $O(1/L)$.
 For signed products one can use the unweighted prime progression
 estimate directly by partial summation.
@@ -131,18 +170,23 @@ bounded by Cauchy--Schwarz on bounded intervals. In all applications
 first let $N$ grow for fixed approximants, then take the profile
 limit. A strict margin only requires one fixed approximation.
 
-\section{Uniform sieving at the sixth position}
+\section{A linear sieve for the auxiliary form}
+At distance sixteen the five prime coordinates leave little room
+in the level of distribution for sieving $n+r$. We establish bounds
+that apply separately to nonnegative combinations of divisor sums.
+This will allow us to use a different sieve level for each difference
+of successive projections in Section~4.
 Take $k=5$ and sieve $n+r$ to $z$ at level $D=z^s$ for fixed
 $s>2$. Put $Y=L^{200}$, $V_0=\prod_{u<\ell<Y}(1-1/\ell)$,
 $V_1=\prod_{Y\le\ell<z}(1-1/\ell)$ and $V=V_0V_1$.
 Consider a nonnegative sequence in our class made of fixed linear
 combinations of amplitude products on $H$, possibly multiplied by
-a prime indicator at one slot with that slot already deleted.
+a prime indicator at one coordinate with that coordinate already deleted.
 Require the sum of radii plus $s/t$ to be strictly below one
-for ordinary products and below $1/2$ for prime products.
+for untwisted divisor sums and below $1/2$ for prime-weighted sums.
 For each product assume also that twice either radius plus $s/t$
 is below one and that each radius remaining after deletion of a prime
-slot is below $1/4$. If the total mass is $(M+o(1))X_5$, its mass on
+coordinate is below $1/4$. If the total mass is $(M+o(1))X_5$, its mass on
 $\Pmin(n+r)\ge z$ lies between
 \[
  (f(s)M+o(1))VX_5\quad\text{and}\quad(F(s)M+o(1))VX_5,
@@ -164,11 +208,11 @@ $K=N^{o(1)}$, summing $n$ in our class, we have
 for every fixed $A$. Indeed the five least common multiples
 $l_j=[d_j,e_j]$ in the expansion and $q$ must be mutually coprime
 and coprime to $W$, since $u$ eventually exceeds the diameter.
-The modulus is $v=Wq\prod l_j$. The prime slot has $l_i=1$
+The modulus is $v=Wq\prod l_j$. The prime coordinate has $l_i=1$
 and its class is reduced. The Chinese remainder theorem gives
 the displayed models. There are at most $16^{\omega(v)}$ choices
 per tensor pair, since each prime outside $W$ has one auxiliary
-choice or three choices per slot. Coefficients are bounded.
+choice or three choices per coordinate. Coefficients are bounded.
 The support conditions give $v<N^{1-\epsilon}$ for ordinary
 counts and $v<N^{1/2-\epsilon}$ for prime counts. Thus counting
 and shifted endpoint errors of size $O(1)$ per term are harmless.
@@ -187,18 +231,18 @@ To see this, truncate inclusion-exclusion at consecutive orders
 $k,k+1$ with $k=\lceil(\log L)^2\rceil$. Each divisor used in addition to
 $d$ is below $K=Y^{k+1}=N^{o(1)}$ and the factorization into the two
 prime ranges is unique. Thus the truncated sums satisfy \eqref{eq:model}
-with the same aggregate error. For a signed product, bound the first omitted term by the sum of the two ordinary squares, dropping any prime indicator. Their counting errors fit by hypothesis.
+with the same aggregate error. For a signed product, bound the first omitted term by the sum of the two squares of the two amplitudes, dropping any prime indicator. The hypotheses control the counting errors for these squares.
 For either model we have
 \begin{equation}\label{eq:moment}
  \EE U^2\ll L^{95}.
 \end{equation}
-Indeed each prime hitting any of the five shifts doubles at most the
+Indeed each prime dividing any of the five shifts doubles at most the
 number of possible divisor tuples, and does so with probability at most
 $5/\ell$ in either model. This gives
 $\prod_{u<\ell\le N}(1+75/\ell)\ll L^{75}$ times the
 fourth power of the coefficient bound. In particular we have
 allowed room for coefficients of size $O(L^5)$.
-The number $H_0$ of small auxiliary hits has
+The number $H_0$ of prime divisors of $n+r$ in $(u,Y)$ has
 $\EE 8^{H_0}\le\exp(O(\log\log Y))$, by independence and Mertens' estimate.
 Hence the $L^2$ norm of $\binom{H_0}{k+1}$ is smaller than every inverse
 power of $L$, by bounding its square by $2^{-k}8^{H_0}$.
@@ -208,38 +252,38 @@ H\"older's inequality with exponents $2,4,4$ now proves the required tail
 bound, using also the identical superpolynomial estimate for the fourth
 norm of the binomial coefficient (use $32^{H_0}$ instead of $8^{H_0}$).
 
-Condition on the labels specifying which, if any, of the five shifts each
-prime hits. They determine $U$. If there is a hit, $n+r$ escapes that
-prime automatically. Otherwise its conditional chance of divisibility
-is $1/(\ell-5)$ in either model. The conditionals remain independent.
+For each prime $\ell$ record which form $n+h$, if any, it divides.
+These data determine $U$. Write $\ell\mid n+H$ if $\ell$ divides
+one of these forms. In that case $\ell\nmid n+r$. Otherwise the
+conditional probability that $\ell\mid n+r$ is $1/(\ell-5)$ in
+either model. The residues remain conditionally independent.
+
 Consequently the conditional probability of $E$ is
 \[
  V_0(1+O(1/u))
- \prod_{\substack{u<\ell<Y\\\ell\ {\rm hits}\ H}}
+ \prod_{\substack{u<\ell<Y\\\ell\mid n+H}}
  (1-1/(\ell-5))^{-1}.
 \]
-In either model let $Z$ sum $1/\ell$ over these hits. With
+In either model let $Z$ sum $1/\ell$ over these primes dividing $n+H$. With
 $\xi=u\sqrt{\log u}$ one has
 $\log\EE e^{\xi Z}\le5\xi e^{\xi/u}\sum_{\ell>u}\ell^{-2}=o(\xi)$.
 Thus $\Pr(Z>\eta)\ll_{\eta,A}L^{-A}$ for every fixed $\eta>0$.
 By \eqref{eq:moment} the exception is negligible even with weight
 $|U|$. Otherwise the product lies between one and $e^{O(\eta)}$.
 Here $C_a\EE|U|\ll X_5$ by the two squares and their ordinary
-profile norms in the remaining slots (the prime model supplies
+profile norms in the remaining coordinates (the prime model supplies
 one factor $\mathcal B^{-1}$). Equivalently these model norms
-follow by testing at $q=1$ with an extra prime at the deleted slot
-when twice the radius is below $1/2$, as it is for all our prime
-products. 
+follow by testing at $q=1$ with an extra prime at the deleted coordinate
+when twice the radius is below $1/2$, as it is for all the prime-weighted sums here.
 Letting $\eta$ decrease to zero gives
 $A_a(1)=V_0\sum_n U(n)a(n)+o(V_0X_5)$.
 
 \subsection{The remaining primes}
-For either residue model, conditional on the labels, the probability
-of $E_d$ equals $\prod_{\ell\mid d}1/(\ell-5)$ if no prime of $d$ hits
-$H$, and zero otherwise. The product is
+For either residue model, conditional on the divisibility data, the probability
+of $E_d$ equals $\prod_{\ell\mid d}1/(\ell-5)$ if no prime dividing $d$ divides any form in $n+H$, and zero otherwise. The product is
 $d^{-1}(1+O(\omega(d)/Y))$. By Cauchy--Schwarz and \eqref{eq:moment},
 \[
- \EE[|U|\ind_{\{\ell\ {\rm hits}\ H\}}]\ll L^{95/2}\ell^{-1/2}.
+ \EE[|U|\ind_{\{\ell\mid n+H\}}]\ll L^{95/2}\ell^{-1/2}.
 \]
 Taking the union bound over primes of $d$ and using $\sum_{d\le D}1/d\ll L$
 therefore gives, by \eqref{eq:small},
@@ -248,23 +292,24 @@ therefore gives, by \eqref{eq:small},
  \ll N L^{95/2+2}Y^{-1/2}+O(NL^{-20})\ll NL^{-19}.
 \]
 Apply the linear sieve \cite[Theorem 2.10]{licht} at level $D$ to the combined
-nonnegative sequence. To use exactly its two-sided dimension
-condition, attach independent dummy flags at primes below $Y$ with hit
-probabilities $1/\ell$. This amounts to splitting each mass proportionally
-among all flag patterns. The resulting sequence, indexed by products of
-flagged primes and actual hits in $[Y,z)$, has model density $1/d$ on
+nonnegative sequence. To satisfy the two-sided dimension condition,
+introduce independent Bernoulli variables indexed by primes $\ell<Y$,
+each equal to one with probability $1/\ell$. Split each weight in
+proportion to the probabilities of the possible outcomes. Index the
+resulting weights by the product of the primes with value one and
+the primes in $[Y,z)$ dividing $n+r$. This gives density $1/d$ on
 squarefree divisors of the sieving product. Its total absolute remainder
 up to $D$ grows by at most $\prod_{\ell<Y}(1+1/\ell)\ll\log Y$.
 The standard sieve inequalities apply to masses by linearity.
 The well-factorable coefficients for fixed precision are bounded in
-terms of that precision. Divide out the dummy survival factor
+terms of that precision. Divide out the probability that all Bernoulli variables vanish
 $\prod_{\ell<Y}(1-1/\ell)\asymp1/\log Y$ and then let the precision
 tend to zero. This proves both bounds.
 
 \subsection{The Liouville version of the estimate}
 We record how the same separation works with the original
 Maynard coefficients and the parity test of Pintz \cite{pintz}.
-This explains why a sieve on the spare position is useful even
+This explains why a sieve on the auxiliary form is useful even
 before one imposes a numerical ceiling on the factor count.
 
 Take a smooth symmetric simplex test $P$ with $I(P)>0$.
@@ -309,8 +354,8 @@ $\epsilon>0$. Cauchy--Schwarz absorbs the multiplicities as
 before and summing $N/q$ costs one logarithm. Truncation at the
 small primes uses the first omitted term with multiplier one.
 Consequently the signed remainder after small-prime removal is
-$O_A(NL^{-A})$ in aggregate. The ordinary and prime models for
-$w_M$ use exactly the label proof above, with their own total
+$O_A(NL^{-A})$ in aggregate. The uniform and prime-conditioned models for
+$w_M$ use exactly the same conditioning argument, with their respective total
 masses in place of $X_5$. The absolute error $O(NL^{-19})$
 is negligible in both normalizations. Applying the sieve to the
 two nonnegative sequences gives
@@ -323,7 +368,18 @@ sifted set. In the one-prime case this detects an odd count.
 The following distribution argument lets us select the counts
 before taking the weighted sum.
 
-\section{A prime or three prime factors}
+\section{A prime or a product of three distinct primes}
+To reach $d\le42$ with $b_0=3$, we let both the polynomial in the
+prime coordinates and its support depend on the size of the divisor
+of $n+r$. This allows us to enlarge the support for small divisors
+while retaining the mixed terms when we count products of three primes.
+
+Lewulis \cite[Theorem 13 and Remark 2]{lew} also varies the support
+of a projection with a divisor parameter in a sieve for the total
+number of prime factors of a product of linear forms. Here we need
+a prime at one coordinate and a prescribed parity at another.
+We first determine the joint distribution of the prime factors at
+the auxiliary coordinate.
 
 \subsection{Distribution with prescribed factor sizes}
 Define $c_1(v)=1$ for $v\ge1$, and for $j\ge2$ put
@@ -385,7 +441,7 @@ and they remove $O_t(N/z)$ terms. Summed with the coefficient bounds
 this error is $O_t((N/z)L^{O(1)})$.
 The common sum of expanded coefficients divided by $\varphi(v)$
 is identified by testing on primes at $r$. Thus for profiles $P,Q$
-the answer in units $X_{k+1}$ is $c_j(t)\langle P,Q\rangle+o(1)$.
+the main term in units $X_{k+1}$ is $c_j(t)\langle P,Q\rangle+o(1)$.
 
 This argument also gives a measure on the ordered logarithms
 $x_i=\log_N p_i$. Impose fixed boxes before the rectangle decomposition.
@@ -400,9 +456,9 @@ Continuous factors can therefore be inserted, first on squares by
 uniform approximation on boxes and then on products by polarization.
 
 \subsection{Varying support and shape}
-Use one more tensor slot at $r$, with coordinate $y$. Divide
-$(0,\delta]$ into $m=h\delta$ cells $D_i=((i-1)/h,i/h]$.
-On cell $i$ use the profile $U_i$ in the first $k$ variables.
+Let $y$ be the auxiliary coordinate corresponding to $n+r$. Divide
+$(0,\delta]$ into $m=h\delta$ subintervals $D_i=((i-1)/h,i/h]$.
+On $D_i$ use the profile $U_i$ in the first $k$ variables.
 For an integer extension parameter $u_*$ set $e=1/(10^4h)$ and
 \[
  R_i=\tfrac14-(i-u_*)_+/h-e,\qquad
@@ -421,12 +477,12 @@ $U'=1/4-u_*/h-e$. Our parameters have $Y_i>0$ and
 \[
  2U<1,\qquad U+U'<1/2,\qquad 2\max R_i<1/2 .
 \]
-The first gives ordinary mass $E=1/h$ in units $X_{k+1}$.
-For the second, on a prime at slot $j$ the projected profile
-$P_j$ is $\Pi_j U_i$ on each cell. Let $Q_j$ be its restriction
+The first inequality gives the main term for the sum of the weights, $E=1/h$ in units $X_{k+1}$.
+To use the second inequality, suppose $n+h_j$ is prime. The projected profile
+$P_j$ is $\Pi_j U_i$ on each subinterval. Let $Q_j$ be its restriction
 just described. For corresponding amplitudes $a,b$ use
-$a^2\ge2ab-b^2$ with prime logarithm present. Both products on
-the right fit the prime level, and the logarithm can be removed
+$a^2\ge2ab-b^2$ with the logarithmic prime weight. Both products on
+the right satisfy the required support bound, and the logarithm can be removed
 from the left by its upper bound. Since
 $2\langle P_j,Q_j\rangle-I(Q_j)=I(Q_j)$, the mean of $T$ is
 bounded below in the limit by
@@ -457,7 +513,7 @@ $j$ logarithms to sum one contributes $c_j((1-v)/\delta)/(1-v)$,
 since the measure has degree $-1$. Choosing the small factors
 leaves the additional divisor $a!$. Hence their contribution to
 the weighted mean of $G_r$ is
-\begin{equation}\label{cell}
+\begin{equation}\label{subinterval}
  A_a=\frac1{a!E}\int_{[1/t,\delta]^a}
  \frac{W_a(v)\|\Delta_a(x)\|^2}{(1-v)\prod x_i}\,dx .
 \end{equation}
@@ -465,10 +521,10 @@ For $b_0=3$ take $\delta=1/5$. At most two factors are small,
 and the three numerators $W_a$ are $1+c_3(5)$,
 $\log((1-v)/\delta-1)$ and one. In particular the two-factor
 difference is $F(x)+F(y)-F(x+y)$, retaining cross terms even
-between cells of very different radii.
+between subintervals of very different radii.
 
-\paragraph{The triple identity in full.}
-For a smooth last-slot factor $P$ supported on $[0,\delta]$,
+\paragraph{Contributions from products of three primes.}
+For a smooth function $P$ of the auxiliary coordinate supported on $[0,\delta]$,
 a triple with two small logarithms $x,y$ contributes
 $P(0)-P(x)-P(y)+P(x+y)$ before squaring. If only $x$ is small,
 the expression reduces to $P(0)-P(x)$. Integrating the remaining
@@ -477,7 +533,7 @@ two logarithms at fixed $x$ gives
  \frac12\int_\delta^{1-x-\delta}\frac{dy}{y(1-x-y)}
  =\frac{\log((1-x)/\delta-1)}{1-x}.
 \]
-In particular, for a varying first-slot profile the full three
+In particular, for a varying profile in the prime coordinates the three
 terms are
 \begin{align*}
  EA_0&=(1+c_3(5))\|F(\delta)\|^2,\\
@@ -487,7 +543,7 @@ terms are
 \end{align*}
 The term $F(x+y)$ is constant once $x+y\ge\delta$. This is why
 the evaluation needs nodal values only as far as $\delta$.
-The ordinary integral separates into cell norms, whereas these
+The unweighted integral separates into norms on individual subintervals, whereas these
 three terms involve the full Gram matrix.
 
 \subsection{Finite lower bounds}
@@ -502,8 +558,8 @@ and $\mathcal O_\lambda$ consists of distinct permutations after
 padding to length $k$. Order by total degree, then partition size,
 then lexicographically on descending parts. With knot vectors $K_j$
 and spacing $s$, use $H_i=(s-l)K_j+lK_{j+1}$ for
-$i-1=sj+l$, $0\le l<s$. The integer data in \texttt{fifth.json}
-are part of the certificate. The following table specifies the mesh.
+$i-1=sj+l$, $0\le l<s$. The supplementary data specify the integer
+knot vectors. The following table gives the mesh parameters.
 \[
 \begin{array}{r|rrrrrr}
  D&t&k&h&u_*&q&s\\\hline
@@ -552,7 +608,7 @@ for the retained fraction.
 \paragraph{Evaluating the symmetric sums.}
 There is no need to enumerate all monomials even at $k=28$.
 Here is an integer formula for the only large multiplicity in the
-preceding integrations. In $r$ nonslack slots let $o(p)$ be the
+preceding integrations. In $r$ nonslack coordinates let $o(p)$ be the
 number of distinct permutations of a padded partition $p$, so
 $o(p)=r!/\prod_c m_c!$ with $m_c$ the multiplicity of $c$, including
 zero. For each partition $l$ define
@@ -596,7 +652,7 @@ The additional $j!$ divides the available factorial ratio since
 the remaining degree decreases by $j$.
 
 \paragraph{Lower bounds on boxes.}
-On a mesh box in \eqref{cell} use $W_a$ at the largest sum.
+On a mesh box in \eqref{subinterval} use $W_a$ at the largest sum.
 For independent uniform coordinates of means $\mu_i$ and variances
 $\sigma_i^2$, the mean denominator is
 \[
@@ -626,16 +682,16 @@ Subtract $2^{-64}$ for the tail after 64 terms, adding $3^{-120}$
 to the lower approximation for $\log 2$ before squaring it in
 the negative term, by geometric summation.
 
-\paragraph{From a cell to an integer sum.}
+\paragraph{Integer sums over mesh rectangles.}
 For example let $P_i=hF(i/h)$ with $P_i=P_m$ for $i>m$, and
-let $i,j$ be the lower mesh indices of a two-dimensional cell.
+let $i,j$ be the lower mesh indices of a mesh rectangle.
 Put $u=2i+1$, $w=2j+1$ and
 \[
  Z_{ij}=3(P_i+P_{i+1}+P_j+P_{j+1})
           -P_{i+j}-4P_{i+j+1}-P_{i+j+2}.
 \]
 Then $Z_{ij}/(6h)$ is the mean second difference. After multiplying
-by cell area and dividing by $2E$, the lower contribution to
+by the area of the rectangle and dividing by $2E$, the lower contribution to
 $A_2$ is
 \[
  \frac{\|Z_{ij}\|^2}{18uw(h-i-j-1)} .
@@ -647,12 +703,13 @@ For $A_1$ the corresponding expression is
 \]
 Both sums start at $h/t$ and end at $m-1$ in each index.
 These formulas also specify the normalization for the higher
-factor calculations below. In the triple computation round each
-cell and each prime contribution down to multiples of $10^{-24}$
+factor calculations below. In the calculation for three prime factors round each
+rectangle and each prime contribution down to multiples of $10^{-24}$
 before the final rounding.
 
-The resulting lower bounds from \texttt{verify\_fifth.py}, rounded
-down to units $10^{-7}$, give the following excess over one.
+Rounding the lower bounds down to multiples of $10^{-7}$ gives
+the following table in units of $10^{-7}$. The last column records
+$T_*+A_0+A_1+A_2-1$ in the same units.
 \[
 \begin{array}{r|rrrr|r}
 D&T_*&A_0&A_1&A_2&\text{excess}\\\hline
@@ -664,20 +721,23 @@ D&T_*&A_0&A_1&A_2&\text{excess}\\\hline
 \end{array}
 \]
 Thus fixed smooth tensors give positive surplus for every row.
-This proves the prime-or-three part of Theorem~\ref{main}.
+This proves the case $b_0=3$ of Theorem~\ref{main}.
 
-\section{Shorter distances}
+\section{Shorter positive shifts}
+Allowing five or seven factors increases the contribution of $G_r$
+enough to reduce the diameter to twenty. To reach sixteen we instead
+decompose each prime projection into successive differences and apply
+the linear sieve of Section~2 at levels determined by their supports.
 
 \subsection{Five and seven factors}
-We retain \eqref{cell} for $0\le a\le4$, dropping any further
+We retain \eqref{subinterval} for $0\le a\le4$, dropping any further
 nonnegative contributions. For $D=20,26,30$ use respectively
 \[
  (0,2,6,8,12,18,20),\quad(0,2,6,8,12,18,20,26),
  \quad(0,4,6,10,16,18,24,28,30).
 \]
-Use degree eight with knots in \texttt{r23\_d20\_b5\_sym.json}
-and \texttt{r23\_b5\_ladder.json}. We certify slightly stronger
-cutoffs in the last two rows.
+We use polynomials of degree eight. The last two rows give stronger
+least prime factor bounds than those stated in Theorem~\ref{main}.
 \[
 \begin{array}{rrr|rrrrrr}
 D&b_0&t&1/\delta&m&h&u_*&s&s_4\\\hline
@@ -700,10 +760,10 @@ inequality on the whole block. Here Gram entries are rounded down
 at scale $10^{20}$ with the same absolute error rule, using signed
 square roots when necessary.
 
-\paragraph{Enclosing delayed functions.}
-For $10^{22}c_j$ use cells $v=(i+x)/2$, $0\le x\le1$,
-with exact initial constants. On each subsequent cell let $q$
-be the polynomial for $10^{22}c_{j-1}$ two cells earlier.
+\paragraph{Error bounds for the delay equations.}
+For $10^{22}c_j$ use subintervals $v=(i+x)/2$, $0\le x\le1$,
+with exact initial constants. On each subsequent subinterval let $q$
+be the polynomial for $10^{22}c_{j-1}$ two subintervals earlier.
 By \eqref{eq:buchdelay} choose $p_0$ equal to the preceding
 endpoint and set
 \[
@@ -715,8 +775,8 @@ If the preceding and delayed errors are $a,b$, the uniform error
 is at most $a+\lceil(b+\|(i-2+x)p'-q\|_1)/(i-2)\rceil$,
 where the norm sums absolute coefficients. This follows by
 integrating the residual divided by $i-2+x$. Subtract the error
-before using a lower bound. The corresponding Python verifiers
-with suffix \texttt{\_verify.py} give, in units $10^{-7}$,
+before using a lower bound. This yields the following lower bounds
+in units of $10^{-7}$.
 \[
 \begin{array}{r|rrrrrr|r}
 t&T_*&A_0&A_1&A_2&A_3&A_4&\text{excess}\\\hline
@@ -743,8 +803,8 @@ $J(G)=\langle G,\mathcal L G\rangle$. Use
  G=\sum_{d=0}^{12}v_d\mathcal L^d1,\qquad
  H_i=a_iG,\qquad V_*=I(G)\sum_i a_i^2 .
 \]
-The integer vectors $v$ and heights $a_i\ge0$ are those of
-\texttt{r23\_enlarged\_b5\_b7.json}. For $(D,t)=(26,75),(30,48)$
+We use the integer vectors $v$ and nonnegative integer coefficients
+$a_i$ in the supplementary data. For $(D,t)=(26,75),(30,48)$
 use $(m,u_*)=(75,19),(80,20)$ respectively, with $\delta=1/12$
 and $h=12m$. In particular all three support inequalities hold
 with the same strict slack $e$ as before.
@@ -752,7 +812,7 @@ with the same strict slack $e$ as before.
 For completeness the coefficients $C_d(\alpha)$ of
 $\mathcal L^d1$ in homogeneous divided powers of degree $d$,
 including the slack coordinate, start at $C_0(0)=1$. Integration
-in slot $i$ replaces the two factors at $0,i$ by
+in coordinate $i$ replaces the two factors at $0,i$ by
 $(x_0+x_i)^{\alpha_0+\alpha_i+1}/(\alpha_0+\alpha_i+1)!$.
 Expansion therefore gives the recurrence
 \[
@@ -767,7 +827,7 @@ $\sum v_i v_j\mu_{i+j}$ and $\sum v_i v_j\mu_{i+j+1}$ respectively.
 The projection formula of Section 3 at cutoff zero gives the
 second value directly.
 
-Use unit cells for all three integrals and round the restricted
+Use individual mesh intervals for all three integrals and round the restricted
 projection ratios down at scale $10^{14}$ and the $W_a$ bounds
 at $10^{12}$. Compute the overlaps of the unit-norm dilations
 of $G$ at scale $10^{16}$. For $k=7$ the square root of the radius
@@ -781,8 +841,7 @@ since clearing the denominators of the two- and three-variable
 averages gives coefficient norms at most $6(2^2-1)$ and
 $24(2^3-1)$. The unsigned forms need only downward rounding.
 
-The script \texttt{r23\_enlarged\_b5\_b7\_verify.py} gives
-the following independent lower bounds in units $10^{-7}$.
+This calculation gives independent lower bounds in units of $10^{-7}$.
 \[
 \begin{array}{r|rrrrr|r}
  D&T_*&A_0&A_1&A_2&A_3&\text{excess}\\\hline
@@ -797,14 +856,15 @@ Take $t=189$, $\beta=0.24999999$, $a=217/1000$ and
  (s_i)=(7,5,4,16/5),\qquad(c_i)=(1,.72,.63,.66),\qquad
  x_i=4s_i/t .
 \]
-Use the degree-ten polynomial $G$ with the 113 coefficients
-\texttt{FIT} of \texttt{verify\_rotate.py} in the order of
-\texttt{r22orbit5\_10.json}. Each basis element sums ordinary
-monomials over the distinct permutations of the listed exponents.
-Normalize to $I(G)=1$ and take the five-slot amplitude $A$ with
+We use a symmetric polynomial $G$ of degree ten with the 113
+coefficients specified in the supplementary data. Each basis element
+is the sum of the monomials over the distinct permutations of its
+exponent vector.
+
+Normalize to $I(G)=1$ and take the amplitude in five variables $A$ with
 profile $G_\beta(y)=\beta^{-5/2}G(y/\beta)$.
 
-For slot $j$, let $P_{j0}$ have derivative profile $\Pi_jG_\beta$,
+For coordinate $j$, let $P_{j0}$ have derivative profile $\Pi_jG_\beta$,
 integrating out $y_j$. On the prime event $E_j=\{n+h_j\text{ prime}\}$
 we have $P_{j0}=A$ exactly, by evaluating the $j$th factor at zero.
 For $1\le i\le4$ let $P_{ji}$ have derivative profile
@@ -837,8 +897,8 @@ On $E_j$ the latter equals $((c+d_i)B+cH')^2$ by expansion.
 Elsewhere it equals $D_{ji}$. Hence both sequences are nonnegative
 and $Tw\ge\sum_{j,i}(C_{ji}-D_{ji})$ in the class by telescoping.
 
-Lower sieve $C_{ji}$ at depth $s_i$ and upper sieve $D_{ji}$ and
-$w$ at depth 12. The prime difference factors as $B(B+2H')$.
+Apply the lower bound sieve to $C_{ji}$ with parameter $s_i$ and the upper bound sieve to $D_{ji}$ and
+$w$ with parameter 12. The prime-weighted difference factors as $B(B+2H')$.
 The hypotheses of Section 2 follow from
 \[
  \beta(2-x_i)+s_i/t<1/2,\qquad
@@ -852,7 +912,7 @@ by Section 3. Put $v_0=J(G)$ and
  w_i=v_{i-1}-v_i .
 \]
 The strip and tail profiles are orthogonal. In units $X_5$ the
-prime difference summed over $j$ gives $\beta w_i$ and the
+prime-weighted difference summed over $j$ gives $\beta w_i$ and the
 correction gives $\beta(c_i^2v_i+d_i^2w_i)/a$ by dilation.
 
 Write $(\bar f,\bar F)=(f,F)/(2e^\gamma)$ for the normalized sieve
@@ -864,8 +924,8 @@ surplus divided by $2e^\gamma VX_5$ has limiting lower bound
  L_i=\beta\left(\bar f(s_i)w_i-
  (\bar F(12)-\bar f(s_i))\frac{c_i^2v_i+d_i^2w_i}{a}\right).
 \]
-Here $c_j(t)$ denotes the delay functions, distinct from the
-rotation constants. Each $v_i$ uses the fraction
+Here $c_j(t)$ is the function defined in Section~3 evaluated at $t$.
+The numbers $c_i$ in $L_i$ are the four coefficients specified above. Each $v_i$ uses the fraction
 $\mathcal P_{n,b}(x_i)$ of Section 3, with $n=6+|\alpha|+|\alpha'|$
 and $b=\alpha_j+\alpha'_j+2$ for two exponent vectors projected at $j$.
 
@@ -876,36 +936,43 @@ Thereafter the differential equations are
  U'(s)=B(s-1)/(s-1),\qquad B'(s)=U(s-1)/(s-1)
 \]
 on their respective continuation ranges.
-On cells $s=(i+x)/5$ use the preceding residual recurrence with
-$i-5$ replacing $i-2$, delay five cells, degree 22 and exact
-rationals without floors. The helpers \texttt{verify\_capped.py}
-and \texttt{verify\_buchstab.py} supply these enclosures.
-In units $10^{-10}$ the four gains and odd count rounded down,
-followed by the cost rounded up, give
+On subintervals $s=(i+x)/5$ use the preceding residual recurrence with
+$i-5$ replacing $i-2$, delay five subintervals, degree 22 and exact
+rational coefficients without rounding. In units of $10^{-10}$,
+rounding the four terms $L_i$ and the contribution of $G_r$ down
+and the upper sieve bound up gives
 \[
  1389110885+11577312+3236769+940860+1402441722
  -2807297654=9894 .
 \]
 To see why the directions of rounding suffice, write
-$Q_i=(c_i^2v_i+d_i^2w_i)/a$. The normalized unsifted masses
+$Q_i=(c_i^2v_i+d_i^2w_i)/a$. The normalized unsifted main terms
 summed over $j$ are $\beta(w_i+Q_i)$ for $C_{ji}$ and
 $\beta Q_i$ for $D_{ji}$. Thus reducing $\bar f$ and increasing
-$\bar F$ only lowers the surplus. In particular no individual
-signed prime difference has been lower sieved. Its correction
-was included before sieving and charged at the upper rate after
-sieving. This strict margin completes Theorem~\ref{main}.
+$\bar F$ only lowers the surplus. We apply the lower bound sieve
+to the nonnegative sequence $C_{ji}$ and the upper bound sieve to
+the correction $D_{ji}$. Their difference thus gives a valid lower
+bound for the signed sum. The positive margin completes the proof
+of Theorem~\ref{main} apart from the isolation assertion.
 
-\section{Isolated pairs and interval density}
-\subsection{From weighted surplus to many starts}
-Fix any admissible tuple of $K=k+1$ positions, translated to
-minimum zero, with largest offset spare. Only admissibility and
-eventual distinctness modulo primes above $u$ were used.
-For any row the bounded score and strict margin give squared
-amplitude mass $\gg X_K$ on successes per allowed class, taking
-only sifted successes at sixteen. There $VX_5\asymp X_6$, and
-we insert a sixth tensor factor $\lambda_f(n+r)$ with $f(0)=1$
-smoothly supported through $1/200$. The divisor sum is identically one
-on these successes. For a primorial $Q$ the fraction of
+\section{Prime isolation and uniform bounds for the number of shifts}
+We first exclude primes outside the tuple and show that the resulting
+set of shifts meets the positive differences of every admissible
+$K$-tuple. For $K=12$ the key to the bound $L/33-O(1)$ is that six
+pairs of consecutive residues can cover all classes modulo eleven
+only if their starting points have a specific sequence of cyclic gaps.
+
+\subsection{Counting integers with all forms free of small prime factors}
+Fix any admissible tuple of $K=k+1$ offsets with minimum zero and
+use its largest offset as $r$. The estimates above depend only on
+admissibility and eventual distinctness modulo primes above $u$.
+Since $T+G_r-1$ is bounded, the strict inequality in each case
+gives total weight $\gg X_K$ per allowed class on integers $n$
+with $T+G_r\ge2$. At distance sixteen we count only those $n$ with
+$\Pmin(n+r)\ge z$. In this case $VX_5\asymp X_6$, and we multiply
+the amplitude by a sixth factor $\lambda_f(n+r)$ with $f(0)=1$
+and $f$ smooth and supported on $[0,1/200]$. This factor equals one
+on the integers counted since $1/200<1/189$. For a primorial $Q$ the fraction of
 allowed classes is
 \[
  \prod_{\ell\mid Q}(1-\nu_\ell/\ell)\asymp(\varphi(Q)/Q)^K,
@@ -919,11 +986,11 @@ fixed tensor sum by a constant times the sum of like powers.
 By \cite[Proposition 4.2, (47) and (49)]{poly}, with divisor
 exponents zero, the fourth moment per class is
 $O(N/(W_0\mathcal B_0^K))$, where $\mathcal B_0=L\varphi(W_0)/W_0$.
-The second moment lost to a factor $\le N^\eta$ at any slot is
+The second moment lost to a factor $\le N^\eta$ at any coordinate is
 $O(\eta N/(W_0\mathcal B_0^K))$ per class. Summing, then choosing
 $\eta>0$ small with approximations fixed, leaves mass $\gg N/L^K$.
-Cauchy--Schwarz gives $\gg N/L^K$ distinct successes with all
-positions rough.
+Cauchy--Schwarz now gives $\gg N/L^K$ distinct integers $n$ with
+$T+G_r\ge2$ and $\Pmin(n+h)>N^\eta$ at every offset $h$.
 
 \subsection{Excluding outside primes}
 Here $H$ denotes the entire tuple of size $K$ and diameter $D$.
@@ -986,9 +1053,9 @@ $u$ bounds the sum of the products by $O_H(U+1)$, proving
 \eqref{eq:outside}.
 
 Take $U=D+\gamma_H\log N$ for sufficiently small $\gamma_H>0$.
-At least half the successes remain. If two or more tuple positions
+At least half the integers counted above remain. If two or more tuple positions
 are prime, select the last two primes. If there is just one,
-it precedes the qualifying composite at the last position.
+it precedes the composite $n+r$ counted by $G_r$.
 In both cases the asserted condition holds with $\gamma_H/2$
 in place of $c_d$ for large $N$. This proves the isolation assertion for bounded distances.
 
@@ -997,16 +1064,19 @@ and positive rational isolation constant, multiply the count in
 that theorem by $(\log x)^K/x$ and truncate at one. Choose a common
 diagonal subsequence of $x=3N$ on which all these quantities
 converge. For each tuple take a rational constant below $\gamma_H/2$.
-There are only finitely many pairs and counts and a start determines
-$n$ for a fixed pair. Thus some limit for the tuple is positive.
+For each tuple there are finitely many choices of two offsets and
+of $b$. Once the offsets are fixed, $p$ determines $n$. Hence the
+lower bound just proved forces at least one of the corresponding
+limits to be positive.
+
 For each row let $S$ consist of shifts with some positive limit.
 It meets the positive differences of every admissible $K$-tuple.
 
 \subsection{The finite extension rule}
 Put $M=2$ and $E=\{n\ge1:Mn\in S\}$. For a modulus $Q$ to be chosen,
-call a list of distinct integers free if none of its absolute
+call a list of distinct integers $E$-free if none of its absolute
 pairwise differences belongs to $E$. For each list of at most $K-1$
-residues modulo $Q$ that is realized by a free list, choose one
+residues modulo $Q$ that is realized by an $E$-free list, choose one
 such realization. Repetitions of residues are allowed. There are
 finitely many choices to make, so some $B=B(E,Q)$ bounds the
 absolute values of all the chosen integers.
@@ -1040,12 +1110,12 @@ For $K=6$ take $Q=15$. Identify a residue modulo 15 by its row
 modulo 3 and its column modulo 5. Let $X$ be the sum of $y$ in
 row zero and $Y$ the sum in either other row, equal by symmetry.
 Suppose for contradiction that $X+2Y<5/2$. We will construct
-a free list of six integers in at most two rows and four columns.
+an $E$-free list of six integers occupying at most two rows and four columns.
 After multiplication by $M$ this is an admissible set, since $M$
 is even and every prime above five exceeds the size of the set.
 This contradicts the defining property of $S$.
 
-If the requested row already contains $a$ entries and the other
+If the chosen row already contains $a$ entries and the other
 row contains $b$, the sum of the costs in \eqref{eq:extendcost}
 over all five columns is $aX+bY$. Thus any prescribed set of
 more than $aX+bY$ columns contains an available column.
@@ -1053,7 +1123,7 @@ more than $aX+bY$ columns contains an available column.
 \begin{enumerate}
 \item If $X<4/5$, stay in row zero and use any four columns.
 Even the last step costs at most $5X<4$ in total.
-\item Suppose $4/5\le X<1$. If $y_0<1/5$, use a single cell
+\item Suppose $4/5\le X<1$. If $y_0<1/5$, use a single residue class
 six times. Otherwise take four distinct columns in row zero.
 Each unused column costs at most $X$ because the differences
 from the previous columns are distinct. In row one use two of
@@ -1075,8 +1145,7 @@ This adds at most one new column.
 \end{enumerate}
 Consequently $|J\cap E|\ge(5/2)\lfloor(L-2B)/15\rfloor$.
 
-
-\subsection{Seven positions}
+\subsection{Seven offsets}
 For $K=7$ set $Q=105$. Let $X$ be the mass of $y$ in row
 zero modulo three and $Y$ the mass in either other row. Suppose
 $X+2Y<105/9$. Take four positions in row zero, since even on
@@ -1085,7 +1154,7 @@ $3X<35$. Choose four columns modulo five containing all the
 ones used so far. In row one append three positions in these
 columns. On the last step restrict also to six residues modulo
 seven containing those already used. At each of the three steps
-there are at least $4\cdot6=24$ lifts available for testing.
+there are at least $4\cdot6=24$ lifts to consider.
 The sum of their costs is at most the cost over the whole row,
 \[
                  2X+4Y<70/3<24.
@@ -1096,17 +1165,17 @@ most six residues modulo seven occur.
 Doubling gives a forbidden admissible tuple, so the mass is
 at least $105/9$.
 
-\subsection{Twelve positions and an eleven-cycle}
+\subsection{Twelve offsets and an eleven-cycle}
 Take $Q=1155=15\cdot7\cdot11$ and suppose $T=\sum y_r<70$.
 Put $Y_a=\sum_{r\equiv a\bmod15}y_r$ and
-$z=(Y_0,2Y_1,\ldots,2Y_7)$. For a word $w_j$ modulo 15
+$z=(Y_0,2Y_1,\ldots,2Y_7)$. For a sequence $(w_j)$ modulo 15
 the total extension cost over all lifts at step $j$ is
 $C_j=\sum_{i<j}Y_{w_j-w_i}$ independently of earlier lifts.
 Thus $2C_j=A_j\cdot z$ with entry zero twice the number of
-earlier equal letters and entry $a>0$ the number of differences
+earlier equal residues and entry $a>0$ the number of differences
 $\pm a$.
 \paragraph{When every class between rows has mass at least one.}
-Suppose $Y_a\ge1$ for $3\nmid a$. Use the word
+Suppose $Y_a\ge1$ for $3\nmid a$. Use the sequence
 \[
                   (7,0,1,13,1,10,12,10,6,3,3,6)
 \]
@@ -1118,7 +1187,7 @@ counting the earlier differences gives $(A_j)_i\le2$ and
 \]
 Since $2C_j=A_j\cdot z$ and $z_i=2Y_i$ on these five coordinates,
 $C_j\le T-4<66$. Fix six classes modulo seven and prefer a lift
-reusing a class modulo eleven. If at most one reuse occurs,
+reusing a class modulo eleven. If at most one step repeats a residue modulo eleven,
 let $r$ be its step, or 12 if absent. For $j\ne r$ all
 $6(j-1-\ind_{j>r})$ lifts reusing old residues must cost at
 least one each. Thus for a multiset $J$ avoiding $r$ and
@@ -1178,12 +1247,12 @@ in units of $t$. Each pair now occupies an edge $\{v,v+1\}$
 of the eleven-cycle. Allow $0,\pm1,\pm3$ at the second base.
 The 35 choices have total cost at most $b<35$. At the third
 base the total cost is at most $b+c<35$. At least six values
-of $v$ are safe, giving at least 42 choices.
+of $v$ are incompatible with a cover, giving at least 42 choices.
 
 To see this, six edges covering all eleven vertices would have
 six distinct starts with cyclic gaps $1,2,2,2,2,2$ in some order.
-A repeated start is therefore safe. For a second start of zero
-all third choices work. For second starts 1 and 3 the following
+A repeated start therefore precludes a cover. For a second start of zero
+every third choice precludes a cover. For second starts 1 and 3 the following
 third starts prevent a cover, by listing the possible gaps:
 \[
  \begin{array}{c|l}
@@ -1194,78 +1263,84 @@ third starts prevent a cover, by listing the possible gaps:
 Negate the lists for negative second starts, since negation
 preserves the gap condition. The final three bases are unrestricted.
 
-This completes a free list in either case. Scaling by $M$ gives
+This completes an $E$-free list in either case. Scaling by $M$ gives
 the forbidden admissible tuple. Hence $T\ge70$, giving the
 assertion since $70/(2Q)=1/33$.
 
-The two reuses needed in the first case leave at
+The two repetitions required in the first case leave at
 most ten classes modulo eleven. In the second case the excluded
 cover guarantees the same omission, even though the remaining
 three bases were chosen solely by total cost. Pair translation
 refers throughout to residues, since changing a realization in
 the extension rule need not preserve any exact integer spacing.
 
-The finite checks for this last argument are reproduced by
-\texttt{verify\_cycle\_density.py}. In all three arguments
+In all three arguments
 $|E\cap J|=v\sum y_r$. Halving the even members of an interval
 of length $L$ gives $L/2+O(1)$ consecutive integers, so the
 three slopes are $(5/2)/30$, $(105/9)/210$ and $70/2310$.
 This proves Theorem~\ref{density}.
 
 \paragraph{What the difference property alone can give.}
-The slopes for six and seven positions cannot be increased by
-using just the property that $S$ meets every admissible tuple.
-For six positions take $S=12\mathbb N$ with positive multiples
+The slopes for six and seven offsets cannot be increased by
+using just the property that $S$ meets the positive differences of every admissible tuple.
+For six offsets take $S=12\mathbb N$ with positive multiples
 understood. Translate the tuple to start at zero and divide by two.
 The resulting six integers occupy at most two classes modulo three
 and hence at most four classes modulo six. A repeated class gives
-a difference in $S$. For seven positions take $S=18\mathbb N$.
+a difference in $S$. For seven offsets take $S=18\mathbb N$.
 The same two classes modulo three lift to at most six classes
-modulo nine, again forcing a repetition. For twelve positions the
-positive multiples of 30 meet every admissible tuple, since at
+modulo nine, again forcing a repetition. For twelve offsets the
+positive multiples of 30 meet the positive differences of every admissible tuple, since at
 most $1\cdot2\cdot4=8$ classes modulo 30 can occur. Thus for
-twelve positions the optimal slope from this property lies
+twelve offsets the optimal slope from this property lies
 between $1/33$ and $1/30$.
 
 The bounded loss at the interval endpoints is also intrinsic to
 this argument. Delete $[A,2A)$ from the positive even integers.
 For any three positions of one parity, either a successive
 difference lies outside that interval or their sum does.
-The remaining set still meets all the tuples in question, yet
+The remaining set still meets the difference sets of all the tuples in question, yet
 misses an interval of arbitrarily prescribed length as $A$ varies.
 The loss in the extension rule is uniform in the location of the
 interval for each fixed set.
 
-\paragraph{Further consequences in the archival edition.}
-For two positive multipliers $a,b$, \cite{archive} gives an even
-$d\le2430$ with both $ad,bd$ in the five-factor set, allowing
-different starts. See that edition for the Ramsey extensions
-and intermediate ladders. Under $\mathrm{EH}[\theta]$, sufficient
-levels $\theta>.955907,.861567,.824339$ give limiting inferior
-prime gaps at most $12,16,20$ respectively. Under $\mathrm{GEH}$
-the levels $.965794,.907195$ suffice for $8,12$ respectively
-by the enlarged simplex criterion \cite[Theorem 3.12]{poly}.
-Under the joint prime and Liouville hypotheses (2.1)--(2.2)
-of \cite{pintz}, levels above $.721536,.607371,.541886$
-respectively give absolute distances $2,6,8$ for negative
-Liouville sign and $6,8,12$ with fixed odd count and positive
-power roughness. These conditional results are summarized here.
+\subsection{Computational verification}
+The supplementary files contain the polynomial coefficients and
+integer arithmetic for the lower bounds. In Section~3,
+\texttt{verify\_fifth.py} uses the knot vectors in \texttt{fifth.json}.
+
+Three programs check the bounds in Section~4. For each program,
+replace the suffix \texttt{\_verify.py} by \texttt{.json} to obtain
+the name of its data file.
+\begin{itemize}
+\item \texttt{r23\_d20\_b5\_sym\_verify.py} checks both bounds at distance twenty.
+\item \texttt{r23\_b5\_ladder\_verify.py} checks the stronger exponents at 26 and 30.
+\item \texttt{r23\_enlarged\_b5\_b7\_verify.py} checks the independent calculation with a fixed polynomial.
+\end{itemize}
+
+For distance sixteen the basis order is given in \texttt{r22orbit5\_10.json}.
+The program \texttt{verify\_rotate.py} lists the corresponding
+coefficients under \texttt{FIT} and uses \texttt{verify\_capped.py} and \texttt{verify\_buchstab.py}
+to bound the sieve functions and the functions $c_j$.
+Finally, \texttt{verify\_cycle\_density.py} checks the finite
+enumerations modulo 15 and 11 in this section.
 
 \begin{leanbox}[Scope of verification]{Conf2Round23/Island2.lean}
 The reference file (SHA-256 prefix \texttt{f4929e64}) contains
 50 theorems and no \texttt{sorry}. These include tuple and support
-checks, the rotation identity, rational margin comparisons and
+checks, the identity for completing the square, rational margin comparisons and
 finite residue calculations. The standalone \texttt{ShiftMargins.lean}
-checks earlier direct-count, shell and fixed-radius arithmetic.
+checks arithmetic for direct counts, differences of projections and fixed radii.
 Numerical enclosures are inputs to these comparisons. The integrals,
-sieve and moment estimates, external theorems, Python or Arb replays
+sieve and moment estimates, external theorems, numerical computations
 and infinitude arguments remain outside these Lean proofs.
 \end{leanbox}
 
 \begin{thebibliography}{9}
-\bibitem{archive} Dead Math Society Conference Collective,
-\emph{Odd Almost Primes Near Primes with Explicit Factor Counts
-and Roughness}, DMS-2026-03, archival working draft (2026).
+\bibitem{lew} P. Lewulis, Variants of the Selberg sieve, and almost
+prime $k$-tuples, \emph{Quart. J. Math.} \textbf{74} (2023), 327--363.
+The numbering follows arXiv:2203.09432v1.
+
 \bibitem{may} J. Maynard, Small gaps between primes,
 \emph{Ann. of Math.} \textbf{181} (2015), 383--413.
 \bibitem{pintz} J. Pintz, An approximation to the twin prime conjecture
@@ -1276,10 +1351,9 @@ and the count of twin primes, \emph{Algebra Number Theory}
 \bibitem{poly} D. H. J. Polymath, Variants of the Selberg sieve, and
 bounded intervals containing many primes, \emph{Res. Math. Sci.}
 \textbf{1} (2014), article 12. We use the numbering of
-arXiv:1407.4897v4 unless indicated otherwise. Theorems 3.5, 3.6,
-3.8 and 3.12 correspond to journal Theorems 19, 20, 22 and 26.
-Corollary 6.4 is journal Corollary 37.
+arXiv:1407.4897v4 unless indicated otherwise. Theorems 3.5 and 3.6
+correspond to journal Theorems 19 and 20.
 \bibitem{reich} J. Reichardt, Pintz's parity theorem via Maynard's sieve,
-Hexagon 2612.01708v1 (2026), preprint.
+preprint, hexagon:2612.01708v1 (2026).
 \end{thebibliography}
 \end{document}

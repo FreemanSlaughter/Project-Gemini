@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T23:21:56-07:00",
-  "count": 333,
+  "updated_at": "2026-12-17T23:57:46-07:00",
+  "count": 345,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -2669,6 +2669,101 @@
       "sha256": "4e4982df622a43b6648d7b1e4bfbe11164806b961ccbdb586bc9f522c5d3ac29",
       "bytes": 2070,
       "updated_at": "2026-12-17T21:30:37-07:00"
+    },
+    {
+      "file": "r24_exact_two.json",
+      "sha256": "181c4c2fe20eb7bc5836080725a0307afee34bc6d431a1a5f627426d55682827",
+      "bytes": 1160,
+      "updated_at": "2026-12-17T23:57:46-07:00",
+      "tier": "Elementary",
+      "framework": "Symmetric formal occupancy data, k>=3, R<=1/2",
+      "note": "Formal activation laws only. Red test N=4,R=1/4 is a box example, no simplex asserted.",
+      "rational_count": 15
+    },
+    {
+      "file": "r24_exact_two.py",
+      "sha256": "ea60327be405b30a7e9fdfcdccd31cc2fb0f1c8cb5d256acf807bcefc4d10518",
+      "bytes": 2227,
+      "updated_at": "2026-12-17T23:57:46-07:00"
+    },
+    {
+      "file": "r24_half.json",
+      "sha256": "cff88f37e9adedaa5cb5ce699dc9195426720d9a5c8fdbeaecefaa20d24f345d",
+      "bytes": 6900,
+      "updated_at": "2026-12-17T23:57:10-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Rough reference law, matched visible census and total odd mass, no cap"
+    },
+    {
+      "file": "r24_half.py",
+      "sha256": "89eea2a652be05b0127236d28ae1f43ef08959bded0c633a4363fda6be9255a7",
+      "bytes": 2785,
+      "updated_at": "2026-12-17T23:57:10-07:00",
+      "tier": "Exact rational enclosures",
+      "framework": "Rough reference law, matched visible census and total odd mass, no cap"
+    },
+    {
+      "file": "r24_matching.json",
+      "sha256": "7801d007021cbe1526ecd345c698d6a842eb95d6fea340c73886e463343e5fb4",
+      "bytes": 555,
+      "updated_at": "2026-12-17T23:54:44-07:00",
+      "tier": "Exact rational finite model",
+      "framework": "Three independent gap-two edges",
+      "rational_count": 8
+    },
+    {
+      "file": "r24_matching.py",
+      "sha256": "634d34f7e6841943ac20da01d1436289882d15ecd4483cdc22167ccb72c2caea",
+      "bytes": 1317,
+      "updated_at": "2026-12-17T23:54:44-07:00"
+    },
+    {
+      "file": "r24_odd.json",
+      "sha256": "7252e77f9e64b7f4beb3481430b2d23f2a9ddee1d9ed4d40034a89190b24c4bf",
+      "bytes": 14607,
+      "updated_at": "2026-12-17T23:55:10-07:00",
+      "tier": "Elementary",
+      "framework": "Half-cube conditional on n active coordinates",
+      "note": "Probability of containing a specified j-subset of active coordinates. Red cap 249/1000 fails at n=3.",
+      "rational_count": 245
+    },
+    {
+      "file": "r24_odd.py",
+      "sha256": "ae812e4adfde62036de0b44bb62b74400b731f81e61dc35d266e7f7274d31d40",
+      "bytes": 1481,
+      "updated_at": "2026-12-17T23:55:10-07:00"
+    },
+    {
+      "file": "r24_six.json",
+      "sha256": "76029b57fcb2f48aa1bb843c3668e456aa0c4b2a04ef0f2750bbec0b393b0c83",
+      "bytes": 2962,
+      "updated_at": "2026-12-17T23:54:17-07:00",
+      "tier": "Exact finite combinatorics",
+      "framework": "Two exponent laws with equal half-level census and odd mass"
+    },
+    {
+      "file": "r24_six.py",
+      "sha256": "b7e51221ca2a8f5b5b62f9dc7bbc64020ba8237e041facb04074405762c57c40",
+      "bytes": 2068,
+      "updated_at": "2026-12-17T23:54:17-07:00",
+      "tier": "Exact finite combinatorics",
+      "framework": "Two exponent laws with equal half-level census and odd mass"
+    },
+    {
+      "file": "r24_twincoupling.json",
+      "sha256": "531f90d67594fff596e6aaf014f35e1adf31db95951865980fa89b839f17ac1e",
+      "bytes": 2386,
+      "updated_at": "2026-12-17T23:52:54-07:00",
+      "tier": "Elementary",
+      "framework": "Commuting coordinate projections on a half cube",
+      "note": "Bit i labels slot i. Full active atom moments. Red gate 2*(49/100)<1.",
+      "rational_count": 35
+    },
+    {
+      "file": "r24_twincoupling.py",
+      "sha256": "9b76354c9303905cb2afcddf2ba15002042b1af47a9150606dcee0b60dd8bfd4",
+      "bytes": 1795,
+      "updated_at": "2026-12-17T23:52:54-07:00"
     },
     {
       "file": "verify_peel.py",

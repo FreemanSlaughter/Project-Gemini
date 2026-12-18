@@ -1,0 +1,39 @@
+{
+  "tier": "Exact rational finite model",
+  "framework": "Three independent gap-two edges",
+  "masks": 27,
+  "rationals": {
+    "independent11": {
+      "num": 1,
+      "den": 12
+    },
+    "deleted11": {
+      "num": 0,
+      "den": 1
+    },
+    "0_p": {
+      "num": 1,
+      "den": 3
+    },
+    "0_q": {
+      "num": 1,
+      "den": 4
+    },
+    "1_p": {
+      "num": 1,
+      "den": 2
+    },
+    "1_q": {
+      "num": 1,
+      "den": 2
+    },
+    "2_p": {
+      "num": 1,
+      "den": 7
+    },
+    "2_q": {
+      "num": 3,
+      "den": 5
+    }
+  }
+}

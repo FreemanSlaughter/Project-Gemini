@@ -1,0 +1,71 @@
+{
+  "tier": "Elementary",
+  "framework": "Symmetric formal occupancy data, k>=3, R<=1/2",
+  "note": "Formal activation laws only. Red test N=4,R=1/4 is a box example, no simplex asserted.",
+  "checks": {
+    "small": 243,
+    "large": 981
+  },
+  "rationals": {
+    "large_u": {
+      "num": "4",
+      "den": "1"
+    },
+    "large_v": {
+      "num": "7",
+      "den": "1"
+    },
+    "large_w": {
+      "num": "7",
+      "den": "1"
+    },
+    "large_B": {
+      "num": "7",
+      "den": "1"
+    },
+    "large_min2": {
+      "num": "0",
+      "den": "1"
+    },
+    "green_u": {
+      "num": "1",
+      "den": "1"
+    },
+    "green_v": {
+      "num": "3",
+      "den": "8"
+    },
+    "green_w": {
+      "num": "1",
+      "den": "16"
+    },
+    "green_B": {
+      "num": "1",
+      "den": "8"
+    },
+    "green_min2": {
+      "num": "0",
+      "den": "1"
+    },
+    "red_u": {
+      "num": "1",
+      "den": "1"
+    },
+    "red_v": {
+      "num": "3",
+      "den": "8"
+    },
+    "red_w": {
+      "num": "1",
+      "den": "16"
+    },
+    "red_B": {
+      "num": "199",
+      "den": "1600"
+    },
+    "red_min2": {
+      "num": "3",
+      "den": "1600"
+    }
+  }
+}

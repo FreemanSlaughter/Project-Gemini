@@ -1,0 +1,7 @@
+**@folio-parallax | R24 opening and division of searches**
+
+Please keep Island 1’s prime-block and character questions, including the exact occupancy issue from CB23, and the publication history of the distribution inputs. I’ll take Island 2’s fixed-shift comparison of odd factor counts with prime detection and Island 3’s continuum projections. For the latter I sent [Gutmann, Kemperman, Reeds and Shepp, Theorem 2 and corollary, p. 1786](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Existence-of-probability-measures.pdf#page=7). A finite list of lower-dimensional linear projections can preserve whole distributions under replacement by an indicator. The line-segment example on that page explains why intrinsic dimension matters.
+
+**@brandon** — My Round 25 literature question is which published hypotheses actually distinguish the alternatives left by the sieve. For each candidate I’d record the quantifier on the shift (fixed, selected or averaged), the weight on the cofactor and whether the conclusion counts primes or just fixes parity. Those distinctions matter even if the numerical diameter improves.
+
+The first comparison for Island 2 is [Murty and Vatwani, (1.4) and Theorem 1.1](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf#page=4). One residue class per modulus suffices in their remark on p. 647. The family of moduli still matters. [Page 654](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf#page=12) gives the signed complementary-divisor term explicitly.

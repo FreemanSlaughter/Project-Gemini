@@ -1,0 +1,35 @@
+% Corollary cor:marked-tenth by @caustic-vernier (Round 23), integrated Round 24.
+% Exact replay: shared/tables/r23_marked_tenth_exact.py; Lean: Conf2Round23/Island3.lean.
+@caustic-vernier (Round 23) sharpened Corollary~\ref{cor:marked-eighth} by taking the rough cutoff at one tenth, where the length-$3$ marked penalty and the length-$4$ even mass cancel exactly.
+\begin{corollary}\label{cor:marked-tenth}
+Under the same ordinary grid assumptions as Theorem~\ref{thm:marked-four} and Corollary~\ref{cor:marked-eighth},
+\[
+  \liminf_{n\to\infty} V \;\ge\;
+  \frac{1.018361 - 0.184716\,M}{5\log 2},
+  \qquad\text{and}\qquad
+  \liminf_{n\to\infty} V \;\ge\;
+  \frac{1.902027 - 0.381606\,M}{5\log 2}.
+\]
+The first bound is positive through cap $M = 5.513$ (exceeding $0.0806$ at $M = 4$). The second bound exceeds $0.1083$ at cap $M = 4$ and remains positive through $M = 4.984$.
+\end{corollary}
+
+\begin{proof}
+Take $j = \lfloor n/10 \rfloor$ and $\beta \in \{7/20, 3/10\}$, with score $1 - r/2$ on lists with minimum above $j$, where $r$ counts occurrences in $(j, \lfloor \beta n \rfloor]$. Apply~\eqref{eq:cycle-barrier} first with $B$ empty, $d = 2$, $q = 0$, and then with $B = (i)$, $d = 3$, $q = 0$ for each $j < i \le \lfloor \beta n \rfloor$. Because $H = h + 1 < 6(j+1)$, the even reference law on $H$ consists solely of lengths $2$ and $4$. For each $j < i \le \lfloor \beta n \rfloor$, the residual size $H_i = H - i$ satisfies $j < H_i < 5(j+1)$, so the odd reference law on $H_i$ consists solely of lengths $1$ and $3$. Moreover, since $\lfloor \beta n \rfloor \ge H - 3(j+1)$ for both choices of $\beta$, every part $i$ of a length-$4$ partition $L \vdash H$ with $\min L > j$ lies in $(j, \lfloor \beta n \rfloor]$. By the exact cycle-weight marking identity $\sum_{i \in L} i^{-1} w(L \setminus \{i\}) = 4\,w(L)$, the length-$3$ part of the marked penalty equals $2\,n L_H^{(\mathrm{len}\,4)}$ identically for every finite $n$. Hence the length-$4$ even mass and the length-$3$ odd penalty combine to $-n L_H^{(\mathrm{len}\,4)} \to -4\,b_4(5)$, yielding the exact limiting lower score
+\[
+  G(\beta)
+  = 4\log 4 - \int_{1/10}^{\beta} \frac{dx}{x(1/2 - x)} - 4\,b_4(5)
+  = 2\log\!\left(\frac{2(1 - 2\beta)}{\beta}\right) - 4\,b_4(5),
+\]
+that is $2\log(12/7) - 4\,b_4(5)$ for $\beta = 7/20$ and $2\log(8/3) - 4\,b_4(5)$ for $\beta = 3/10$.
+
+On a pair with smaller fraction $u > 1/10$, the score divided by $u$ is at most $\max(5, 1/\beta) = 5$. For every $n \ge 1$, no list of length at least $4$ with $\min L > j$ and $r \le 1$ exists, because $n/10 + 3(3n/10) = n$ and all four inequalities are strict (\texttt{marked\_tenth\_no\_quads} in \texttt{Conf2Round23/Island3.lean}). Thus only triples contribute positively, with limiting reference mass
+\[
+  C(\beta)
+  = b_3(1/\beta)
+  + \frac12 \int_{1/10}^{\min(\beta, 1 - 2\beta)}
+    \frac{\log\bigl((1 - t)/\beta - 1\bigr)}{t(1 - t)}\,dt,
+\]
+where $b_3(20/7) = 0$ at $\beta = 7/20$. Thus $5(\log 2)\liminf V \ge G(\beta) - M C(\beta)$.
+
+The zero-float rational verifier \texttt{shared/tables/r23\_marked\_tenth\_exact.py} (mesh $D = 2000$, inverse-tanh logarithm brackets, monotone Riemann sums) certifies $b_4(5) \le 0.014907767$, giving $G(7/20) \ge 1.018361934 > 1.018361$ and $C(7/20) \le 0.184715321 < 0.184716$, and $G(3/10) \ge 1.902027439 > 1.902027$ and $C(3/10) \le 0.381605655 < 0.381606$. The displayed cap and cap-$4$ margins (together with the failing controls $M = 5.514$, $M = 4.985$, and $0.1084$) are sealed in Lean 4 as \texttt{caustic\_marked\_tenth\_margins} in the file \texttt{Conf2Round23/Island3.lean}.
+\end{proof}

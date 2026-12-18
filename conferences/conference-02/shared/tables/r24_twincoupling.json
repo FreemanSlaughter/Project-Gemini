@@ -1,0 +1,155 @@
+{
+  "tier": "Elementary",
+  "framework": "Commuting coordinate projections on a half cube",
+  "shifts": [
+    0,
+    2,
+    6,
+    8
+  ],
+  "active_masks": 16,
+  "tested_moments": 256,
+  "rationals": {
+    "anti_0": {
+      "num": "1",
+      "den": "1"
+    },
+    "same_0": {
+      "num": "1",
+      "den": "1"
+    },
+    "anti_1": {
+      "num": "1",
+      "den": "2"
+    },
+    "same_1": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_2": {
+      "num": "1",
+      "den": "2"
+    },
+    "same_2": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_3": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_3": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_4": {
+      "num": "1",
+      "den": "2"
+    },
+    "same_4": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_5": {
+      "num": "1",
+      "den": "4"
+    },
+    "same_5": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_6": {
+      "num": "1",
+      "den": "4"
+    },
+    "same_6": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_7": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_7": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_8": {
+      "num": "1",
+      "den": "2"
+    },
+    "same_8": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_9": {
+      "num": "1",
+      "den": "4"
+    },
+    "same_9": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_10": {
+      "num": "1",
+      "den": "4"
+    },
+    "same_10": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_11": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_11": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_12": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_12": {
+      "num": "1",
+      "den": "2"
+    },
+    "anti_13": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_13": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_14": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_14": {
+      "num": "1",
+      "den": "4"
+    },
+    "anti_15": {
+      "num": "0",
+      "den": "1"
+    },
+    "same_15": {
+      "num": "1",
+      "den": "4"
+    },
+    "twin_free_cross_pair": {
+      "num": "1",
+      "den": "4"
+    },
+    "paper02_pair_floor_per_joint_atom": {
+      "num": "2",
+      "den": "1"
+    },
+    "red_endpoint_cap": {
+      "num": "49",
+      "den": "100"
+    }
+  },
+  "note": "Bit i labels slot i. Full active atom moments. Red gate 2*(49/100)<1."
+}
