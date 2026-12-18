@@ -1,0 +1,61 @@
+\section{From a pair budget to the least span for a fixed tuple}\label{sec:walk}
+
+A change of omitted class can leave the score in
+Section~\ref{sec:sweep} unchanged while altering the cheap choices for
+other primes. We allowed longer sequences of such changes between
+restarts, using $1200$ sweeps in place of $240$ and accepting more
+ties. This gave a new set $X$.
+
+\begin{proposition}\label{prop:walk}
+There exists an admissible $110070$-element set $X$ in
+$[-626422,732154]$ with the following least spans $D$ at the indicated
+integer budgets $b$ for $B_D(X)$.
+\[
+\begin{array}{r|rrr}
+ b & D & B_D(X) & B_{D-2}(X)\\ \hline
+3640&1357416&3632&3653\\
+3749&1357400&3742&3758\\
+4018&1357362&4012&4031\\
+4232&1357338&4223&4239
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+Strike the $10460$ progressions specified by \texttt{r22\_walk.json}
+in increasing prime order, as in Proposition~\ref{prop:refined}.
+The remaining integers form $X$. They are all even.
+List the positive differences with multiplicity in decreasing order.
+The least permitted span is precisely the $(b+1)$st difference,
+because the penalty counts only differences strictly exceeding the span.
+To recover all four entries one need only sort the differences
+from the first $300$ points to the last $300$. Every omitted difference
+is bounded above by the larger of $x_{110070}-x_{301}$ and
+$x_{109770}-x_1$, which is less than $1357338$ for this list
+$x_1<\dots<x_{110070}$. The verifier \texttt{r22\_walk\_check.py}
+checks these inequalities, the order statistics and the counts by
+direct enumeration and by a monotone pointer.
+\end{proof}
+
+\begin{corollary}\label{cor:walk}
+Apply the respective weight hypotheses of Corollaries~\ref{cor:weighted},
+\ref{cor:direct}, \ref{cor:cell} and \ref{cor:multi} to $X$ with $m=3$.
+They imply, respectively,
+\[
+ H_3\le1357416,\quad H_3\le1357400,\quad H_3\le1357362,\quad H_3\le1357338.
+\]
+\end{corollary}
+\begin{proof}
+In the same order, the deletion surpluses satisfy
+\[
+\begin{aligned}
+\rho q-3-3632P&>1.83454\cdot10^{-7},&
+\rho q-3-3742P_*&>1.51975\cdot10^{-7},\\
+\rho q'-3-4012P_*&>1.41700\cdot10^{-7},&
+\rho q''-3-4223P''&>1.97448\cdot10^{-7}.
+\end{aligned}
+\]
+Thus the strict inequalities survive the limiting errors.
+Relative to \cite[Section 11.3]{Kapila}, changing just the tuple
+saves $364$, the direct trace saves a further $16$ and the six-cell
+trial saves another $62$.
+\end{proof}

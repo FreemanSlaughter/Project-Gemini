@@ -1,0 +1,5 @@
+{
+  "tier": "exact rational arithmetic",
+  "framework": "odd bounded mark grid with full row bounds, grid only",
+  "note": "python3 -I r21_i2_verify_grid.py r21_i2_refined_n39.json"
+}

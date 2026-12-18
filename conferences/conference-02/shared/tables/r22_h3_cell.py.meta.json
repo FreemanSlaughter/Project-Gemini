@@ -1,0 +1,5 @@
+{
+  "tier": "Arb interval computation",
+  "framework": "Kapila v2 numerator and forbidden-vector probability, Echo 015 tuple",
+  "note": "One step of the trial changed. Requires python-flint 0.9.0, r22_h3_kapila_m3.json and r22_sweep.json."
+}

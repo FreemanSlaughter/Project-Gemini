@@ -1,0 +1,5 @@
+{
+  "tier": "Finite computation (exact BSGS a_p(E_n), 1140 selftest checks)",
+  "framework": "Self-contained empirical parity kill-test on E_n and chi_{4n(n+2)}",
+  "note": "996 curves across X1/X2/X3 (Twin/R1/R2/T0), good-prime-only control, universal c=L/sqrt(N) scaling collapse"
+}

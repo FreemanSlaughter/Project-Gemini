@@ -1,0 +1,5 @@
+{
+  "tier": "Published classical BV + Iwaniec linear sieve + Maynard 2015",
+  "framework": "Zero unrefereed preprints; complementary (r,r+1) simplex paired divisors + 2*delta upper sieve",
+  "note": "Exact rational higher-k odd-Omega forward-shift ladder: d<=20 (b<=11), d<=26/30 (b<=9), d<=36 (b<=7), d<=100 (b<=5, t=32), d<=224 (b<=5, t=20)"
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "elementary exact rational arithmetic",
+  "framework": "half-level bounded continuum marks, R21 distinguished remainder and R20 I2 014 moving groups",
+  "note": "From shared/tables run python3 -I r21_i2_remaindercheck.py r21_i2_remainder800.json"
+}

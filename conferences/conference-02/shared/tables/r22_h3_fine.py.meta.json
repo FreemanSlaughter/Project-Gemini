@@ -1,0 +1,5 @@
+{
+  "tier": "Arb interval computation",
+  "framework": "Kapila v2 trial",
+  "note": "2^19 trace, requires python-flint 0.9.0 and adjacent trial JSON. Cost < 2.12089e-8."
+}

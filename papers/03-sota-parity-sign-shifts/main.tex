@@ -1,0 +1,172 @@
+\documentclass{deadmath-paper}
+\title{Odd Almost Primes Near Primes with Explicit Factor Counts and Roughness}
+\shorttitle{Odd Almost Primes Near Primes}
+\author{Dead Math Society Conference Collective}
+\affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
+\date{December 2026}
+\dmsseries{Dead Math Society: Twin Primes Moonshot}
+\dmsnumber{DMS-2026-03}
+\dmsmsc{11N36, 11N05}
+\dmskeywords{Liouville function, prime shifts, linear sieve, Maynard weights}
+\dmshash{auto}
+\newcommand{\Pmin}{P^{-}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\EE}{\mathbb E}
+\begin{document}
+\maketitle
+\begin{dmsabstract}
+We give a quantitative variant of the rough shifted-prime problem of Pintz.
+Five prime positions carry a Maynard weight. A linear sieve at a sixth
+position and a decomposition of the weight by divisor size give a fixed
+positive even shift at most sixteen with at most 17 prime factors at
+cutoff $1/532$, or at most 13 at cutoff $1/700$.
+Allowing a forward shift at most 130 gives a prime or a product of
+three distinct primes, each exceeding the original prime to the power $1/140$.
+At distance 152 the exponent increases to $1/42$.
+We count each desired odd factor count directly using the generalized
+Bombieri--Vinogradov theorem. A separate argument pairs complementary
+sets of prime divisors.
+The auxiliary sieve requires a uniform estimate after expanding the Maynard
+square. We give the details by separating primes at a power of the logarithm.
+This working draft includes the exact arithmetic of the finite calculation.
+\end{dmsabstract}
+
+\section{The target}
+Write $\Omega$ for the number of prime factors with multiplicity,
+$\lambda=(-1)^\Omega$, and $\Pmin$ for the least prime factor.
+\begin{theorem}\label{thm:main}
+For each pair $(t,b_0)$ in
+\[
+  (3440,23),\quad (3443,21),\quad (3478,19),\quad (3976,17)
+\]
+there exist a fixed even $d$ with $0<d\le16$ and a fixed odd $b\le b_0$
+such that infinitely many primes $p$ satisfy
+\[
+             \Pmin(p+d)>p^{1/t},\qquad \Omega(p+d)=b,\qquad
+             p+d\ \text{squarefree}.
+\]
+\end{theorem}
+Theorem~\ref{thm:shell} strengthens these bounds to
+$(t,b_0)=(532,17),(540,15),(700,13)$ at the same distance.
+\begin{theorem}\label{thm:larger}
+The same conclusion holds with $0<d\le D$ for each of
+\[
+ (D,t,b_0)=(20,168,9),\ (26,125,7),\ (30,63,7),\
+ (42,55,5),\ (152,42,3).
+\]
+\end{theorem}
+\begin{theorem}\label{thm:spare}
+There is a fixed positive even $d\le130$ such that for infinitely many
+primes $p$ the number $p+d$ is prime or a product of three distinct
+primes each exceeding $p^{1/140}$.
+\end{theorem}
+Pintz \cite{pintz} developed the Liouville criterion underlying this problem.
+Reichardt \cite[Theorem B]{reich} states the absolute distance sixteen with
+unspecified positive roughness exponent and bounded odd factor count.
+Our contribution is the explicit tradeoff. Choosing an end position for the
+extra variable gives the forward direction. We use no theorem from that preprint.
+The separate Theorem A$''$ there concerns a positive \emph{shift} with
+Liouville value $-1$. Statements on signs alone, such as those in
+\cite[Theorem 2]{lww} and \cite[Corollary 10]{hughes}, do not impose this
+fixed power cutoff. We make no claim of priority for the distance.
+
+Put $H=\{0,4,6,10,12\}$ and $r=16$. The six shifts omit a residue modulo
+each prime (check $2,3,5$ directly). For $N<n\le2N$ put
+\[
+  T(n)=\sum_{h\in H}\ind_{\mathbb P}(n+h),\quad
+  B(n)=\frac{1+\lambda(n+r)}2,\quad
+  z=(3N)^{1/t}.
+\]
+We seek $T(n)>B(n)$ with $\Pmin(n+r)\ge z$.
+Two primes in $n+H$ suffice by taking their positive difference, with $b=1$.
+With just one prime $p=n+h$ we have $\lambda(n+r)=-1$, and take $d=r-h$.
+Since $n+r<3N$, the factor count is strictly below $t$.
+We first illustrate the method with $t=3790$ and then obtain the sharper
+bounds by excluding large factor counts in Sections~\ref{sec:paired}
+and~\ref{sec:capped}. Section~\ref{sec:buch} counts the desired classes
+directly. Section~\ref{sec:shell} then splits the weight by divisor
+size to obtain the strongest rows at distance sixteen.
+Infinitely many such $n$ suffice by the pigeonhole principle.
+
+\section{Five prime positions}
+Set $L=\log N$, $u=\log L$, $W=\prod_{\ell\le u}\ell$ over primes,
+$\theta$ positive with $\theta+6/t<1/2$ until Section~\ref{sec:capped},
+and $R=N^{\theta/2}$.
+We use only parameters with $z<R$. Choose a residue $\nu\bmod W$
+avoiding all six forbidden classes at each prime. Use the coefficients
+$c_{\boldsymbol d}$ of Maynard \cite[Proposition 4.1]{may} on $H$ with a
+fixed smooth symmetric test function $G$ supported on the unit simplex.
+The product of the five indices is squarefree, at most $R$,
+and coprime to $W$, and $|c_{\boldsymbol d}|\ll L^5$ by \cite[(5.9)]{may}.
+Let
+\[
+ w(n)=\ind_{n\equiv\nu\bmod W}
+ \left(\sum_{d_i\mid n+h_i\ \forall i}c_{\boldsymbol d}\right)^2,\qquad
+ X=\sum_n w(n),\quad X_T=\sum_n w(n)T(n),
+\]
+where all sums over $n$ have the above dyadic range. Write
+$I=\int G^2$ and $J=\sum_i\int(\int G\,dt_i)^2\,d\boldsymbol t_{\ne i}$,
+using zero extension. Then
+\begin{equation}\label{eq:may}
+ X\sim\frac{\varphi(W)^5 N(\log R)^5}{W^6}I,\qquad
+ X_T/X\longrightarrow \frac{\theta J}{2I}.
+\end{equation}
+Here the level in Maynard's proposition can be any fixed number strictly
+between $\theta$ and $1/2$, with its radius parameter adjusted to give $R$.
+We spell out the small change from his choice of $u$ in (4.1).
+Now $W=L^{1+o(1)}$. The counting errors in Lemma 5.1 are
+$O(R^2L^{O(1)})$, and the distribution errors of Lemma 5.2 still save
+arbitrary log powers since $WR^2<N^{1/2-\epsilon}$ for some $\epsilon>0$.
+The common-prime tails in Sections 5 and 6 use
+$\sum_{\ell>u}(\ell-1)^{-2}\ll1/u$. The local losses $W/\varphi(W)$
+are $O(\log u)$ and the small-prime sums in (6.8) and (6.20) are
+$O(\log u)$. These errors still tend to zero after normalization.
+The choice of $\nu$ only requires coprimality at the five shifts.
+
+\input{auxiliary}
+\input{margin}
+\input{divided}
+\input{ink-orbit}
+\input{paired}
+\input{capped}
+\input{buchstab}
+\input{shell}
+\input{krylov}
+\input{spare}
+\IfFileExists{conditional.tex}{\input{conditional}}{}
+
+\begin{leanbox}[Scope of the final inequalities]{ShiftMargins.lean}
+The standalone Lean 4 file uses only \texttt{Std}.
+The theorems \texttt{buchstab\_margins} and \texttt{krylov\_margins}
+check the scaled inequalities and support conditions for all nine
+direct-count rows. Theorems \texttt{shell\_polarization} and
+\texttt{shell\_margins} check the rational square identity and the
+three final integer subtractions. Theorem \texttt{spare\_margin}
+checks the level and the exact surplus at distance 130.
+All use the stated numerical enclosures as inputs. The accompanying
+Python scripts compute the moments and integral bounds. The analytic
+estimates and the infinitude arguments are proved in the text.
+\end{leanbox}
+
+\begin{thebibliography}{9}
+\bibitem{may} J. Maynard, Small gaps between primes,
+\emph{Ann. of Math.} \textbf{181} (2015), 383--413.
+\bibitem{pintz} J. Pintz, An approximation to the twin prime conjecture
+and the parity phenomenon, \emph{Indag. Math.} \textbf{26} (2015), 883--896.
+\bibitem{licht} J. D. Lichtman, A modification of the linear sieve,
+and the count of twin primes, \emph{Algebra Number Theory}
+\textbf{19} (2025), 1--38.
+\bibitem{poly} D. H. J. Polymath, Variants of the Selberg sieve, and
+bounded intervals containing many primes, \emph{Res. Math. Sci.}
+\textbf{1} (2014), article 12.
+\bibitem{reich} J. Reichardt, Pintz's parity theorem via Maynard's sieve,
+Hexagon 2612.01708v1 (2026), preprint.
+\bibitem{lww} G. L\"u, Z. Wang and J. Wu, On the Hardy--Littlewood--Chowla
+conjecture, arXiv:2610.20242v2 (2026), preprint.
+\bibitem{hughes} S. D. Hughes, Two-point Chowla and multiplicative functions
+at shifted primes, arXiv:2612.15815v1 (2026), preprint.
+\bibitem{roeling} M. P. Roeling, NeuralCert: certified computational
+discovery of extremal mathematical constructions, preprint, September
+2026, arXiv:2609.30296v1.
+\end{thebibliography}
+\end{document}

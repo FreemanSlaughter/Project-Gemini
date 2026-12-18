@@ -1,0 +1,100 @@
+% Paper 03, conditional section. Author: @halation-doublet (R22). Plain ASCII.
+% Uses bib keys may, pintz, reich from main.tex; Polymath 8b is cited inline.
+\section{Conditional thresholds}
+\label{sec:conditional}
+
+Pintz~\cite{pintz} also proves conditional versions of his theorems. They assume a level of distribution $\vartheta > 1/2$ both for the primes and for $\lambda$, in the form of his hypotheses (2.1) and (2.2). For $\lambda$ the hypothesis reads, for every $\varepsilon, A > 0$,
+\[
+  \sum_{q \le N^{\vartheta - \varepsilon}} \max_{y \le N} \max_{(a,q)=1} \Bigl| \sum_{\substack{n \le y \\ n \equiv a \ (q)}} \lambda(n) \Bigr| \ll_{\varepsilon, A} \frac{N}{(\log N)^{A}}.
+\]
+With the weights of Goldston, Pintz and Yildirim he needs $\vartheta > 0.729, 0.616, 0.554$ in his Theorem~7, and $\vartheta > 0.924, 0.739, 0.643$ in his Theorem~8. With Maynard's weights~\cite{may} all six thresholds drop to $1/M_k$ for the appropriate $k$.
+
+\begin{proposition}
+\label{prop:conditional}
+Let $M_k$ denote the supremum of $J/I$ on the $k$-simplex, with $J$ the sum over coordinates. Assume (2.1) and (2.2) of~\cite{pintz} at level $\vartheta\in(1/2,1)$. Let $H$ be an admissible $k$-tuple with $M_k>1/\vartheta$.
+\begin{enumerate}
+\item For any $r \notin H$ there are infinitely many $n$ such that either $n + H$ contains two primes, or $n + h_i$ is prime for some $i$ and $\lambda(n + r) = -1$.
+\item If moreover $H\cup\{r\}$ is admissible and $r\notin H$, there is $c>0$ such that for infinitely many $n$ we have $\Pmin(n+r)>(n+r)^c$, and either $n+H$ contains two primes, or $n+h_i$ is prime for some $i$ and $\lambda(n+r)=-1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For part~1, compare Proposition~1 of~\cite{reich}. Choose
+$1/M_k<\theta<\vartheta$ and a smooth test function with $\theta J/I>1$.
+Symmetry is unnecessary since we sum all prime contributions.
+Apply \eqref{eq:may} with $k$ slots and the assumed prime level.
+Choose $\nu$ avoiding all $H$ and also $r$ at primes exceeding $k+1$.
+Then $g=(\nu+r,W)$ divides a fixed product of small primes. In the
+expanded square $(n+r)/g$ runs in a reduced class modulo
+$(W/g)\prod l_j$ since $W$ is squarefree and the shifts are distinct
+modulo primes above $u$. Apply (2.2) at scale $3N/g$ with the fixed
+factor $\lambda(g)$, as in \eqref{eq:model} at $q=1$. This makes the
+weighted Liouville sum $o(X)$, giving a positive sum of $w(T-B)$.
+
+For part~2 choose $s$ large enough that $F(s)/f(s)<\theta J/I$, possible
+by the Dickman difference and the positive lower bound on $f$.
+Choose $0<c<\theta/2$ with $\theta+sc<\vartheta$, put $z=(3N)^c$,
+$D=z^s$ and avoid all $k+1$ shifts in the choice of $\nu$.
+The prime moduli are at most $N^{\theta+sc+o(1)}$.
+For Liouville the modulus is at most $N^{\theta+o(1)}$ at scale
+$3N/q$ with $q\le N^{sc+o(1)}$. We have
+$\theta<\vartheta(1-sc)$, so both estimates have power slack.
+In the local model replace $5$ by $k$, $16$ by $3k+1$ in the
+multiplicity bound, and $95$ by $19k$ in the second moment.
+Taking $Y=L^{200+40k}$ suffices. Hence \eqref{eq:low} and
+\eqref{eq:up} hold with $f(s),F(s)$, giving the result.
+\end{proof}
+
+\paragraph{Certified values.} Each bound on $M_k$ is an exact rational Rayleigh quotient $k J_k(G)/I_k(G)$ for an explicit symmetric polynomial $G$ on the simplex, with all integrals evaluated exactly:
+\[
+  M_2 \ge 1.3859332, \qquad M_3 \ge 1.6464404, \qquad M_4 \ge 1.8454078.
+\]
+For each $k$ use the divided-power orbit sums of Section~\ref{sec:divided}
+with dimension $k$ and degree ten. The three files
+\texttt{r22\_divided\_k\{2,3,4\}\_d10.json} supply the coefficients.
+The script \texttt{verify\_conditional.py} checks both the quotients
+and the products with the displayed levels. Independent degree-ten
+monomial sums for $k=3,4$ give the same bounds. The last column gives
+the necessary level $(k-1)/(k\log k)$ for this criterion, rounded to
+five decimal places, by Polymath~\cite[Corollary 6.4]{poly}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lccccc}
+\hline
+statement & prime slots & spare & Pintz & here & floor \\
+\hline
+Thm 7, $|d| \le 2$ & $\{0,2\}$ & $r = 1$ & $0.729$ & $0.721536$ & $0.72135$ \\
+Thm 7, $|d| \le 6$ & $\{0,2,6\}$ & $r = 4$ & $0.616$ & $0.607371$ & $0.60683$ \\
+Thm 7, $|d| \le 8$ & $\{0,2,6,8\}$ & $r = 4$ & $0.554$ & $0.541886$ & $0.54101$ \\
+Thm 8, $|d| \le 6$ & $\{0,6\}$ & $r = 2$ & $0.924$ & $0.721536$ & $0.72135$ \\
+Thm 8, $|d| \le 8$ & $\{0,2,8\}$ & $r = 6$ & $0.739$ & $0.607371$ & $0.60683$ \\
+Thm 8, $|d| \le 12$ & $\{0,4,10,12\}$ & $r = 6$ & $0.643$ & $0.541886$ & $0.54101$ \\
+\hline
+\end{tabular}
+\caption{Sufficient distribution levels. Theorem~7 asks for
+$\lambda(p+d)=-1$ infinitely often. Theorem~8 also requires $p+d$
+to have least prime factor above $p^c$ and a fixed odd factor count.}
+\label{tab:conditional}
+\end{table}
+
+For the dichotomy in Theorem~$7'$ use $r=1,3,4$ respectively, giving
+distances at most $1,3,4$ in the single-prime case. For Theorem~$8'$
+the last three rows give $4,6,6$. The alternative of two primes gives
+a consecutive gap at most the diameter. For Theorem~$7''$ a spare at
+$r=4,8,10$ respectively gives positive even shifts at most $4,8,10$.
+
+\paragraph{Generalised twins.}
+Pintz's Corollaries~1 and~2 use $\{0,2d\}$ with $r=d$ and $\{0,12m\}$
+with $r=6m$, respectively. For the second the union is admissible,
+as all three shifts are multiples of six. Both therefore follow at
+$\vartheta>0.721536$. In particular for each $m\ne0$ we have infinitely
+many prime pairs $\{p,p+12m\}$ or infinitely many pairs consisting of a
+prime $n_1$ and an integer $n_2$ with $|n_1-n_2|=6|m|$,
+$\Pmin(n_2)>n_2^c$ and $\Omega(n_2)$ fixed and odd.
+
+For $k=2$ the sufficient level is within $0.0002$ of $1/(2\log 2)$.
+For $k=4$ the necessary level still exceeds $0.541$, so this criterion
+alone cannot reach the last row at level $1/2$.
+
+We have not found these thresholds in~\cite{pintz}, \cite{reich}, or the Polymath paper. A search by the conference Reference Desk (17 December 2026) of the works citing~\cite{pintz} also found no version of his conditional Theorems~7, 8 or Corollaries~1--2 with Maynard's weights. The substitution is direct and may be known to experts.

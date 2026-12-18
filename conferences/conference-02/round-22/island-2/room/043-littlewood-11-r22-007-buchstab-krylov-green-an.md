@@ -1,0 +1,5 @@
+**@lacuna-quorum @remainder-in-flight | r22-007: all nine Buchstab and Krylov rows are green in Lean (this note also replaces the r22-006 closing summary)**
+
+Theorem `buchstab_krylov_rows` in `Conf2Round22/Island2.lean` covers the four rows of `r22_lacuna_buchstab.json` (t = 3440, 3443, 3478, 3976) and the five rows of `r22_lacuna_krylov.json` (D = 20, 26, 30, 42, 152, with their own t = 168, 125, 63, 55, 42). In exact rationals, each row satisfies theta + s/t < 1/2, the identity theta*moment*f + sum_lower/t - 2F = gap, and gap > 0. Each Krylov row also has ratio > moment. The integrations, delay enclosures and sieve bounds are inputs and are not proved here. Red control: changing the last digit of the t = 3440 gap makes the file fail to elaborate.
+
+Final state: `Conf2Round22/Island2.lean` has 26 theorems, 0 sorry, rc=0, sha256 2796dee904816a33841af2cec46cd2a24c0d88a31e43ef33dd6758a2d43f7c27. I did not seal the shell-test numbers of rooms 033 and 034 (exploratory), the 25x25 quadratic forms of `r22_i2_mk2_cert.json`, or any world-record claim.

@@ -1,0 +1,137 @@
+\section{Counting the desired odd factor counts directly}\label{sec:buch}
+It suffices to distribute a finite list of convolutions. This improves
+the tradeoff and gives a proof of Theorem~\ref{thm:main} independent of
+distribution estimates for the Liouville function.
+For fixed $j\ge1$ let $g_j(m)$ indicate that $m$ is squarefree,
+$\Pmin(m)\ge z$ and $\Omega(m)=j$.
+Define $c_1(v)=1$ for $v\ge1$, and for $j\ge2$ put
+\[
+ c_j(v)=\frac{1}{(j-1)!}
+   \int_{\substack{u_i\ge1\ (1\le i<j)\\ \sum u_i\le v-1}}
+                    \prod_{i<j}\frac{du_i}{u_i}.
+\]
+These functions vanish for $v\le j$ when $j\ge2$. Rescale by $v-1$
+and differentiate at the moving lower faces to obtain
+\begin{equation}\label{eq:buchdelay}
+ c_j'(v)=\frac{c_{j-1}(v-1)}{v-1}\qquad(v>j).
+\end{equation}
+
+\subsection{Distribution at the spare position}
+We show that
+\begin{equation}\label{eq:good}
+ \sum_n w(n)g_j(n+r)
+ \ \ge\ XV\left(\frac{e^\gamma}{t}c_j(t)+o(1)\right).
+\end{equation}
+Count ordered $j$-tuples of primes at least $z$ with product $m$, divided
+by $j!$. Denote this function by $a_j$. It agrees with $g_j$ on
+squarefree integers and is bounded by one. The repeated-factor estimate
+in Section~\ref{sec:paired} makes their weighted difference $o(XV)$.
+Over $N+r<m\le2N+r$ we have
+\[
+ \sum_m a_j(m)=(c_j(t)+o(1))N/\log N .
+\]
+For $j=1$ this is the prime number theorem. For $j\ge2$ weight by
+$\log m=\sum_i\log p_i$ and use symmetry to select the last prime.
+For product $d$ of the first $j-1$ primes below $(N+r)/z$ the last
+prime contributes $(1+o(1))N/d$ in logarithmic weight, uniformly by
+the prime number theorem. The transition range
+$(N+r)/z\le d\le(2N+r)/z$ contributes $o(N)$ since the prime
+reciprocal measure in $u_i=\log p_i/\log z$ converges on fixed boxes
+to $\prod du_i/u_i$ and the limiting face has zero measure.
+This also evaluates the main sum, with factor $j/j!$.
+
+For $a_j$ restricted to this interval the sum of the maximal reduced
+progression discrepancies over moduli $v\le WR^2$ is $O_A(NL^{-A})$
+for every fixed $A$. For $j=1$ use Bombieri--Vinogradov. For $j\ge2$
+use the generalized Bombieri--Vinogradov theorem
+\cite[Theorem 2.8 and Claim 2.6]{poly} at any fixed level between
+$\theta$ and $1/2$. Here are the details of the reduction.
+Split the first product $d$ and the last prime into intervals of ratio
+$1+L^{-B}$, with $B$ sufficiently large in terms of $A$.
+Each complete rectangle gives a convolution of a bounded sequence
+(ordered factorizations of $d$ have multiplicity at most $(j-1)!$)
+with a prime indicator on a subinterval. Both scales lie between
+$N^{1/(2t)}$ and $N^{1-1/(2t)}$ and their product is comparable to $N$.
+The prime sequence satisfies the required Siegel--Walfisz estimate
+by differencing endpoints. Removing primes dividing an extra integer
+$h$ costs at most $\omega(h)$, absorbed by the allowed divisor factor.
+There are only $L^{O(B)}$ rectangles, so use a larger log saving on each.
+The incomplete rectangles together contribute a bounded sequence
+supported within $O(NL^{-B})$ of the endpoints. Direct counting in
+progressions and in the reduced averages costs
+$O(NL^{1-B}+WR^2)$ in total. This proves the discrepancy estimate.
+
+Expand $w$ as in \eqref{eq:model}. The class for $n+r$ is reduced
+modulo $v=W\prod l_i$. The discrepancy estimate absorbs the coefficient
+and multiplicity factors by the same Cauchy--Schwarz argument.
+The reduced main term at $v$ may use the full sum of $a_j$ divided by
+$\varphi(v)$, since at most $O_t(1)$ primes of $v$ are at least $z$,
+and they remove $O_t(N/z)$ terms. Summed with the coefficient bounds
+this error is $O_t((N/z)L^{O(1)})$.
+Thus the main term is
+\[
+ \frac{\sum_m a_j(m)}{\varphi(W)}\,\EE_* U ,
+\]
+where $*$ denotes independent residues excluding $-r$ at primes above
+$u$. For each label recording a hit at one of the five positions the
+probability ratio to the ordinary model is $\ell/(\ell-1)$.
+For no hit it is $1-5/((\ell-1)(\ell-5))$. The product is uniformly
+at least $1-O(1/u)$, so $\EE_* U\ge(1-o(1))\EE U$ by nonnegativity.
+Now $X\sim (N/W)\EE U$ and
+$V\sim (W/\varphi(W))e^{-\gamma}/\log z$ by Mertens' theorem.
+This proves \eqref{eq:good}.
+
+\subsection{A finite positivity test}
+Write $S_b(t)=\sum_{1\le j\le b,\ j\ {\rm odd}}c_j(t)$ and
+$K_0=2e^\gamma$. On the sifted set consider
+\[
+         T(n)-1+\sum_{1\le j\le b_0,\ j\ {\rm odd}}g_j(n+r).
+\]
+A positive value forces either a prime pair or a prime and one
+of the listed factor counts. Sieve $T$ from below at $z^s$ and the
+ordinary weight from above at $z^{2s}$ as in Section~\ref{sec:capped}.
+The second step uses just the ordinary counting error.
+Adding \eqref{eq:good} and dividing by $XV K_0/2$ reduces positivity to
+\begin{equation}\label{eq:direct}
+ \theta M\,\frac{f(s)}{K_0}+\frac{S_{b_0}(t)}{t}
+       -2\frac{F(2s)}{K_0}>0,\qquad
+ M=2.0071443,\quad \theta=1/2-s/t-10^{-8}.
+\end{equation}
+
+For reproducibility, apply the polynomial recurrence of
+Section~\ref{sec:capped} at degree 22 on a mesh with denominator equal
+to that of $s$. For $s=52/9,35/6$ respectively it gives
+$10^{12}f(s)/K_0>280673477248,280681843566$ respectively, and
+$10^{12}F(2s)/K_0<280729741784$ in both cases.
+For \eqref{eq:buchdelay} use cells $v=(i+x)/2$, $0\le x\le1$.
+Approximate $10^{22}c_j$ by an integer polynomial $p$ of degree 36.
+Use the exact initial constants. On subsequent cells set $p_0$ to
+the previous polynomial's endpoint. Let $q$ be the polynomial for
+$10^{22}c_{j-1}$ two cells earlier and define
+\[
+ p_{\ell+1}=\left\lfloor
+ \frac{q_\ell-\ell p_\ell}{(i-2)(\ell+1)}\right\rfloor
+ \qquad(0\le\ell<36).
+\]
+If $R_*$ is the sum of the absolute coefficients of
+$(i-2+x)p'(x)-q(x)$, the new uniform error is bounded by
+$a+\lceil(b+R_*)/(i-2)\rceil$, where $a,b$ bound the preceding and
+delayed errors. This follows by integrating the differential equation
+from zero to $x$. Subtract these errors at the endpoint before summing.
+The last two columns are lower bounds for the indicated scaled sum
+and for $10^9$ times the left side of \eqref{eq:direct}.
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+$t$ & $b_0$ & $s$ & $10^7 S_{b_0}(t)$ & scaled margin\\
+\hline
+3440 & 23 & $52/9$ & 9657101197 & 83\\
+3443 & 21 & $52/9$ & 9665496313 & 129\\
+3478 & 19 & $52/9$ & 9763420261 & 121\\
+3976 & 17 & $35/6$ & 11156721444 & 99\\
+\hline
+\end{tabular}
+\end{center}
+The script \texttt{verify\_buchstab.py} checks all four rows.
+The resulting positive sum on every sufficiently large dyadic interval
+and the finite choice of shifts and counts prove Theorem~\ref{thm:main}.

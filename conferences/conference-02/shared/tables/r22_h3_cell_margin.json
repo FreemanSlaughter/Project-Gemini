@@ -1,0 +1,64 @@
+{
+  "slug": "r22_h3_cell_margin",
+  "tier": "Exact arithmetic with preprint inputs",
+  "framework": "Kapila numerator and pbad. Echo 015 and one-cell perturbation",
+  "note": "4018 at 1357514, budget 4018. Replay r22_h3_cell.py.",
+  "rationals": {
+    "rho": {
+      "num": "9457552011682609",
+      "den": "36028797018963968"
+    },
+    "q_lower": {
+      "num": "571445251",
+      "den": "50000000"
+    },
+    "D_upper": {
+      "num": "323027219",
+      "den": "20000000000000"
+    },
+    "D_cut_lower": {
+      "num": "1615136093",
+      "den": "100000000000000"
+    },
+    "num_lower": {
+      "num": "35099116919989",
+      "den": "200000000000000000000000000"
+    },
+    "scaled_change_lower": {
+      "num": "1743",
+      "den": "2500000000000"
+    },
+    "cut_loss_upper": {
+      "num": "1",
+      "den": "100000000000000000000"
+    },
+    "forbidden_probability_upper": {
+      "num": "1",
+      "den": "250000000000000000000000000000000000000000000000000000"
+    },
+    "trace_upper": {
+      "num": "1713759",
+      "den": "5000000000000000000"
+    },
+    "C_upper": {
+      "num": "106107",
+      "den": "5000000000000"
+    },
+    "B": {
+      "num": "4018",
+      "den": "1"
+    },
+    "span": {
+      "num": "1357514",
+      "den": "1"
+    },
+    "margin": {
+      "num": "80909233848537501551",
+      "den": "5629499534213120000000000000"
+    },
+    "margin_lower": {
+      "num": "3593",
+      "den": "250000000000"
+    }
+  }
+}

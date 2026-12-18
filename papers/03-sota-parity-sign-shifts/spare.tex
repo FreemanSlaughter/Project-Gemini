@@ -1,0 +1,158 @@
+\section{A Selberg square at the last position}\label{sec:spare}
+To obtain Theorem~\ref{thm:spare}, put $k=28$ and take the following
+admissible tuple with last position $r=130$:
+\[
+\begin{split}
+0,4,6,10,16,18,28,30,34,36,48,58,60,64,66,\\
+70,76,78,84,88,94,100,106,108,114,118,120,126,130 .
+\end{split}
+\]
+We give the last position a separate Selberg weight. It lets triples
+with one or two factors below $N^{1/25}$ contribute to the surplus.
+
+\subsection{The weighted criterion}
+Use the notation for $W$ and the reduced classes in \cite[Section 3]{poly},
+and put $\mathcal B=(\varphi(W)/W)\log N$. On a fixed allowed class
+use the weight
+\[
+ w_*(n)=
+ \left(\sum_j a_j\prod_{i=1}^k \lambda_{F_{ji}}(n+h_i)\right)^2
+ \lambda_{P_\delta}(n+r)^2,\qquad
+ \lambda_F(m)=\sum_{d\mid m}\mu(d)F(\log_N d).
+\]
+Here $P_\delta(x)=P(x/\delta)$, $\delta=1/25$ and
+$P(u)=0.7(1-u)_++0.3(1-u)_+^2$.
+Initially use smooth approximations supported on $[0,1]$ for $P$,
+with convergence uniform and in the norm of the first derivative in
+$L^2$. This is possible by approximating $-P'$ and integrating from
+the right. Write $E=\int_0^1 P'(u)^2\,du=1.03$ for the limiting energy.
+
+For each tensor require the sum of the right endpoints of the supports
+of $F_{ji}$ to be at most $R_*=0.2099999$. Choose the functions so that
+$G_*=\sum_j a_j\prod_i(-F'_{ji})$ approximates in $L^2$ a dilation
+$G(\boldsymbol x/R_*)$ of a unit-simplex test. Indeed first restrict
+to compact subsets of the open simplex, approximate by smooth tensors
+on boxes inside it and integrate each factor from the right.
+By \cite[Theorems 3.5 and 3.6(i)]{poly} the weighted average of $T$
+tends in the approximation limit to $R_* J(G)/I(G)$.
+In detail the mass is asymptotic to
+\[
+ \frac{N}{W\mathcal B^{k+1}} I(G_*)\frac{E}{\delta}
+\]
+with the energy of the current smooth approximation in place of $E$.
+For a prime at $h_i$ we replace $I(G_*)$ by $J_i(G_*)$, since
+$F_{ji}(0)=\int_0^\infty -F'_{ji}(x)\,dx$. The prime log weight
+is uniformly $(1+o(1))\log N$. The strict support inequality
+$2(R_*+\delta)<1/2$ permits these applications.
+
+At $n+r$ give one point for a prime or a squarefree triple with all
+factors at least $(3N)^{1/140}$. Let $a=25/140=5/28$. We claim that the
+weighted mean of this point tends, in the same limits, to
+$\delta(A+B+C)/E$, where
+\begin{align*}
+ A&=1+c_3(25),\\
+ B&=\int_a^1\frac{(1-P(x))^2\log(24-x)}{x(1-x/25)}\,dx,\\
+ C&=\frac12\int_a^1\int_a^1
+ \frac{(1-P(x)-P(y)+P(x+y))^2}{xy(1-(x+y)/25)}\,dx\,dy.
+\end{align*}
+
+Omit the last square and count primes at $r$.
+The main term is $NI(G_*)/(W\mathcal B^{k+1})$ by the same
+prime asymptotic. For triples, the argument of Section~\ref{sec:buch}
+applies with the last square evaluated on the three factors.
+In fact one can first prescribe fixed boxes for their logarithms.
+On ordered triples this restricts three prime sequences to intervals.
+The two-scale convolution proof applies to each box, including the
+reduced-average replacement, since the factors are bounded below by a
+fixed power. Thus after expansion on the first $k$ slots the main term
+is the same multiple of the ordinary count as for a prime at $r$.
+More explicitly, the common multiplier is the sum of the expanded
+coefficients divided by $\varphi(v)$ at the compatible moduli $v$.
+Its normalization follows by testing on primes. The total weight of
+repeated factors is negligible by the divisor bound. Approximation on
+boxes now suffices by nonnegativity of the first square.
+
+Relative to primes the ordered triple density, including the division
+by $3!$, is $du\,dv/(6uv(1-u-v))$ for prime logarithms
+$u,v,1-u-v$ to base $N$. This follows by the prime number theorem
+on the last factor and Mertens' theorem on the first two, with
+boundaries of measure zero. For all three logarithms above $\delta$
+the last square is one in the limit. With exactly one below $\delta$,
+write it as $\delta x$ and integrate the other two, obtaining $B$.
+With two below $\delta$ the third exceeds $\delta$, giving the
+second difference in $C$. The factor $1/2$ accounts for their
+interchange. Uniform convergence on this compact range justifies
+passing to $P$.
+
+\paragraph{A rectangle interpretation.}
+Draw the rectangle $[0,x]\times[0,y]$ inside the unit square.
+Let $A_*$ denote its area below $u+v=1$, and let $L_*$
+denote the length of the horizontal projection of its intersection
+with that diagonal. With $h=(x+y-1)_+$ we have $A_*=xy-h^2/2$
+and $L_*=h$. Direct expansion gives
+\[
+ 1-P(x)-P(y)+P(x+y)=0.6 A_*+0.7 L_*.
+\]
+The linear profile $(1-u)_+$ alone would contribute only $L_*$.
+The area term retains triples even when $x+y<1$. This identity
+also proves the monotonicity used below.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=3.15cm,y=3.15cm,font=\small]
+\foreach \off/\xx/\yy/\area/\lengthval/\score in
+  {0/0.4/0.4/0.16/0/0.096,1.48/0.7/0.6/0.375/0.3/0.435,2.96/0.9/0.9/0.49/0.8/0.854} {
+ \begin{scope}[shift={(\off,0)}]
+  \fill[dmbonewarm] (0,0) rectangle (1,1);
+  \fill[dmrule!60] (0,0) rectangle (\xx,\yy);
+  \begin{scope}
+   \clip (0,0) rectangle (\xx,\yy);
+   \fill[dmoxblood!18] (0,0) -- (1,0) -- (0,1) -- cycle;
+  \end{scope}
+  \draw[dmrule] (0,0) rectangle (1,1);
+  \draw[dmslate,dashed] (0,1)--(1,0);
+  \draw[dmink,semithick] (0,0) rectangle (\xx,\yy);
+  \ifdim\xx pt>0.5pt
+   \draw[dmoxblood,very thick] ({1-\yy},\yy)--(\xx,{1-\xx});
+   \draw[dmoxblood,densely dotted] ({1-\yy},\yy)--({1-\yy},0);
+   \draw[dmoxblood,very thick] ({1-\yy},0)--(\xx,0);
+  \fi
+  \node[above] at (0.5,1.02) {$(x,y)=(\xx,\yy)$};
+  \node[below] at (0.5,-0.03) {$A_*=\area,\ L_*=\lengthval$};
+  \node[below,dmoxblood] at (0.5,-0.20) {$\Delta=\score$};
+ \end{scope}
+}
+\end{tikzpicture}
+\caption{The shaded area and the projected diagonal contribute
+$\Delta=0.6A_*+0.7L_*$ before squaring. In the first panel the
+diagonal misses the rectangle entirely.}
+\label{fig:rectangle}
+\end{figure}
+
+\subsection{Rational bounds}
+The degree-15 Krylov vector in \texttt{verify\_spare.py} gives
+$J(G)/I(G)>3.41679$ by the recurrence in Section~\ref{sec:krylov}.
+We obtain
+\[
+ A>5.269654,\qquad B>1.883062,\qquad C>0.123664 .
+\]
+For $A$ use \eqref{eq:buchdelay}. For $B$ use
+$(1-P(x))^2/x=x(1.3-0.3x)^2$. Bound the logarithm below by
+the chord between $3.178053$ and $3.135494$, lower bounds at 24 and 23
+from the first 120 terms of the inverse hyperbolic tangent series.
+Use the first five geometric terms for $1/(1-x/25)$.
+For $C$ divide each axis into 512 equal intervals.
+Convexity of $P$ makes the second difference nonnegative and increasing
+in each variable. Evaluate it and $1/(1-(x+y)/25)$ at the lower left
+and $xy$ in the denominator at the upper right. Round each rectangle
+contribution down to a multiple of $10^{-15}$.
+The resulting lower bounds give
+\[
+ R_*\cdot3.41679+
+ \frac{5.269654+1.883062+0.123664}{25\cdot1.03}-1
+ =\frac{10652507063}{103000000000000}>0 .
+\]
+Thus a fixed smooth approximation suffices. At least two points occur
+on every sufficiently large interval. Either two prime positions
+contribute or a prime and the last position do. Taking their positive
+difference and passing to a fixed shift proves Theorem~\ref{thm:spare}.

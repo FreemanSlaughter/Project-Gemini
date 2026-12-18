@@ -1,0 +1,104 @@
+\section{Paired divisors and a bounded factor count}\label{sec:paired}
+The prime and Liouville estimates leave very little room for extra
+divisibility conditions. For the exceptional set we need just the
+ordinary weight $w$. Its counting error permits an extra divisor as
+large as $(3N)^{1/2}$.
+
+\subsection{A factorial moment}
+Fix a positive integer $k$. Let $\mathcal Q$ consist of squarefree
+$q\le (3N)^{1/2}$ with exactly $k$ prime factors, all at least $z$.
+Put $V=V_0V_1$. We claim that
+\begin{equation}\label{eq:fact}
+ \sum_{q\in\mathcal Q}\ \sum_{\substack{q\mid n+r\\\Pmin(n+r)\ge z}}
+ w(n)
+ \le XV\left(F(6)\frac{\log^k(t/2)}{k!}+o(1)\right).
+\end{equation}
+Indeed, use the ordinary model from \eqref{eq:model}, extending it
+by independent residues through $(3N)^{1/2}$. For each $d\le D$ supported
+on $[Y,z)$ use the additional condition $q\mid n+r$. The full divisor
+is $qde$, where $e$ uses primes in $(u,Y)$ from the truncation.
+This factorization is unique. The counting error summed over all three
+indices is
+\[
+ O\big(N^{1/2+6/t+\theta+o(1)}\big)\ll_A NL^{-A}.
+\]
+In the truncation argument the sum of the indicators for $qd$ is
+bounded by $2^{H_1}$, with $H_1$ the number of auxiliary hits in
+$[Y,(3N)^{1/2}]$. Its fourth moment is still $O(L^{15})$.
+The estimate for primes hitting $H$ in the remaining-primes argument
+applies directly to $qd$ since $\sum_{qd}1/(qd)\ll L$. It follows that
+\[
+ \sum_{q\in\mathcal Q}\sum_d
+ \left|A_1(qd)-\frac{A_1(1)}{qd}\right|\ll NL^{-19},
+\]
+extending the definition of $A_1$ to these divisors. Apply the upper
+sieve at $D=z^6$ to the sum of the sequences indexed by $q$, using
+the same dummy flags. The main term uses
+\[
+ \sum_{q\in\mathcal Q}1/q\le
+ \frac1{k!}\left(\sum_{z\le \ell\le (3N)^{1/2}}\frac1\ell\right)^k
+ = \frac{\log^k(t/2)}{k!}+o(1),
+\]
+where $\ell$ runs over primes. This proves \eqref{eq:fact}.
+
+Among the sifted integers, those with a repeated prime factor in $n+r$
+have total weight $o(XV)$. Indeed $w(n)\ll N^{o(1)}$ by the divisor
+bound and the count is $O(N/z+\sqrt N)$ by summing over squares.
+If $n+r$ has at least $2k+1$ distinct prime factors, choose any $2k+1$
+of them. A uniformly random ordering yields two disjoint blocks of
+$k$ factors and one leftover. At least one block has product at most
+$(3N)^{1/2}$ since the two products multiply to at most $n+r<3N$.
+Each block is marginally uniform, so at least half the $\binom{2k+1}k$
+subsets qualify. Thus the sifted weight with $\Omega(n+r)\ge 2k+1$ is
+at most
+\[
+ XV\left(\frac{2F(6)\log^k(t/2)}{(2k+1)_k}+o(1)\right),
+ \qquad (m)_k=m(m-1)\cdots(m-k+1).
+\]
+
+\subsection{Closing the inequalities}
+If $T\ge2$ anywhere on the sifted set, we already have the desired pair
+with $b=1$. Otherwise $T-B\le1$ and a positive contribution requires
+odd $\Omega(n+r)$. Subtracting the full exceptional weight from the
+lower bound for the sifted sum of $w(T-B)$ suffices. After division by
+$XV f(6)/2$ we therefore need only
+\[
+ \theta J/I > \frac{F(6)}{f(6)}
+ \left(1+\frac{4\log^k(t/2)}{(2k+1)_k}\right).
+\]
+Use $M=2.0071443$ from the degree-ten polynomial and set
+$\theta=1/2-6/t-10^{-8}$. For a sharper Dickman bound take $m=50$,
+$Q=10^{13}$, $a_0=\cdots=a_m=Q$ and compute
+\[
+ a_i=\left\lceil\frac{a_{i-m}+2\sum_{j=i-m+1}^{i-1}a_j}{2i-1}
+ \right\rceil\quad (m<i\le 5m).
+\]
+The trapezoidal argument gives
+$\rho(5)\le a_{5m}/Q=3549596134/Q<355/10^6$.
+By the bound on $f(4)$ in Section~\ref{sec:divided},
+$F(6)/f(6)<1+\delta$ with $\delta=2\cdot355/(3\cdot1098\cdot1000)$.
+Use the weaker \eqref{eq:ratio} in the exceptional term.
+The following table gives strict lower bounds on
+\[
+ 10^8\left(\theta M-1-\delta-
+ \frac{4(1+3/10000)A^k}{(2k+1)_k}\right),
+ \qquad A>\log(t/2).
+\]
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+$t$ & $k$ & $A$ & lower bound & $b_0=2k-1$\\
+\hline
+3588 & 15 & 7.50 & 2 & 29\\
+3589 & 14 & 7.50 & 3 & 27\\
+3596 & 13 & 7.50 & 1 & 25\\
+3644 & 12 & 7.51 & 3 & 23\\
+4029 & 11 & 7.61 & 3 & 21\\
+\hline
+\end{tabular}
+\end{center}
+Each logarithm bound follows from $\sum_{j=0}^{35} A^j/j!>t/2$.
+The script \texttt{verify\_tail.py} recomputes the degree-ten quotient,
+the rounded recurrence and the margins in exact arithmetic.
+Thus each row works on every sufficiently large dyadic interval.
+This gives a preliminary tradeoff using a common sieve depth of six.

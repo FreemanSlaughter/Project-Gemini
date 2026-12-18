@@ -1,0 +1,140 @@
+\section{The auxiliary sieve}
+Put $D=z^6$, $Y=L^{200}$. Write $V_0=\prod_{u<\ell<Y}(1-1/\ell)$
+and $V_1=\prod_{Y\le\ell<z}(1-1/\ell)$, over primes. We prove
+\begin{align}
+ \sum_{\Pmin(n+r)\ge z}w(n)T(n)&\ge (f(6)+o(1))V_0V_1 X_T,\label{eq:low}\\
+ \sum_{\Pmin(n+r)\ge z}w(n)B(n)&\le (F(6)+o(1))V_0V_1 X/2,\label{eq:up}
+\end{align}
+where $F,f$ are the upper and lower linear sieve functions.
+The key is to keep the local dependence at small primes through the
+expansion of the Maynard square.
+
+\subsection{Progressions and a finite probability space}
+Let $a(n)$ be $1$, $\lambda(n+r)$ or $\ind_{\mathbb P}(n+h_i)$.
+Use independent uniform residues of $n$ at primes $u<\ell\le R$.
+In the prime case exclude $-h_i$ at each such prime. Let $U$ denote
+the square defining $w$ evaluated on these residues with the $W$ class
+already fixed. Write $E_q$ for the event $q\mid n+r$. For $a=1$ take
+$C_a=N/W$, for the prime case take
+$C_a=(\operatorname{li}(2N)-\operatorname{li}(N))/\varphi(W)$, and for
+Liouville take $C_a=0$. For squarefree $q$ coprime to $W$, composed of
+primes below $z$, we have
+\begin{equation}\label{eq:model}
+ \sum_{q\le DK}\left|
+ \sum_{q\mid n+r}w(n)a(n)-C_a\EE[U\ind_{E_q}]\right|
+ \ll_A N L^{-A}
+\end{equation}
+for any fixed $A$ and any $K=N^{o(1)}$.
+
+Indeed expand the square. The five least common multiples $l_j=[d_j,e_j]$
+and $q$ must be mutually coprime since the six shifts are distinct modulo
+every prime above $u$. The modulus is $Wq\prod_j l_j$. For a prime at
+$h_i$ only $l_i=1$ occurs, and the progression for $n+h_i$ is reduced.
+The Chinese remainder theorem gives precisely the expectations above.
+Replacing shifted endpoints in the logarithmic integral costs $O(1)$ per term.
+For Liouville write $n+r=qm$. Then $m$ lies in a reduced class
+modulo $W\prod l_j$, with upper endpoint at most $3N/q$, and
+$\lambda(n+r)=\lambda(q)\lambda(m)$.
+
+The number of expanded tuples at fixed combined squarefree modulus $v$
+is at most $16^{\omega(v)}$, where $\omega$ counts distinct prime factors.
+Each prime outside $W$ has one auxiliary choice or three choices in each
+of five slots. The counting errors are $O(DR^2N^{o(1)})$.
+For primes apply Bombieri--Vinogradov up to $WDKR^2$.
+For Liouville apply \cite[Lemma 3]{pintz} separately for each $q$ at
+scale $3N/q$ up to $WR^2$. Both have fixed power slack since
+$\theta+6/t<1/2$. At fixed $q$ the multiplicity depends only on the
+remaining modulus. In either application a factor $16^{\omega(v)}$ at
+modulus $v$ costs only logarithms by Cauchy--Schwarz, using the trivial
+error $O(x\log x/v)$ at scale $x$ and
+$\sum_{v\le x}256^{\omega(v)}/v\ll(1+\log x)^{256}$.
+The sum over $q$ in the Liouville estimate costs one more logarithm.
+This proves \eqref{eq:model}.
+
+\subsection{Removing the small primes}
+Write $E$ for avoidance of every $\ell\mid n+r$ with $u<\ell<Y$.
+For squarefree $d\le D$ supported on $[Y,z)$ let $A_a(d)$ denote the
+sum of $w(n)a(n)$ on $E$ with $d\mid n+r$. Then
+\begin{equation}\label{eq:small}
+ \sum_d |A_a(d)-C_a\EE[U\ind_E\ind_{E_d}]|\ll_A NL^{-A}.
+\end{equation}
+To see this, truncate inclusion-exclusion at consecutive orders
+$k,k+1$ with $k=\lceil(\log L)^2\rceil$. Each divisor used in addition to
+$d$ is below $K=Y^{k+1}=N^{o(1)}$ and the factorization into the two
+prime ranges is unique. Thus the truncated sums satisfy \eqref{eq:model}
+with the same aggregate error. For signed $a$ the truncation error is
+bounded by the first omitted unsigned sum with $a=1$.
+For the two nonnegative models we have
+\begin{equation}\label{eq:moment}
+ \EE U^2\ll L^{95}.
+\end{equation}
+Indeed each prime hitting any of the five shifts doubles at most the
+number of possible divisor tuples, and does so with probability at most
+$5/\ell$ in either model. This gives
+$L^{20}\prod_{u<\ell\le R}(1+75/\ell)\ll L^{95}$.
+The number $H_0$ of small auxiliary hits has
+$\EE 8^{H_0}\le\exp(O(\log\log Y))$, by independence and Mertens' estimate.
+Hence the $L^2$ norm of $\binom{H_0}{k+1}$ is smaller than every inverse
+power of $L$, by bounding its square by $2^{-k}8^{H_0}$.
+The sum of the indicators $\ind_{E_d}$ has fourth moment at most
+$\prod_{\ell<z}(1+15/(\ell-1))\ll L^{15}$ by the same argument.
+H\"older's inequality with exponents $2,4,4$ now proves the required tail
+bound, using also the identical superpolynomial estimate for the fourth
+norm of the binomial coefficient (use $32^{H_0}$ instead of $8^{H_0}$).
+
+Condition on the labels specifying which, if any, of the five shifts each
+prime hits. They determine $U$. If there is a hit, $n+r$ escapes that
+prime automatically. Otherwise its conditional chance of divisibility
+is $1/(\ell-5)$ in either model. The conditionals remain independent.
+Consequently the conditional probability of $E$ is
+\[
+ V_0(1+O(1/u))
+ \prod_{\substack{u<\ell<Y\\\ell\ {\rm hits}\ H}}
+ (1-1/(\ell-5))^{-1}.
+\]
+This is uniformly at least $(1-o(1))V_0$, sufficient for the prime sums.
+For the ordinary model let $Z$ sum $1/\ell$ over these hits. For any
+fixed $\eta>0$, $\Pr(Z>\eta)\ll_{\eta,A} L^{-A}$ for every $A$.
+Indeed with $t=u\sqrt{\log u}$,
+\[
+ \log\EE e^{tZ}\le 5t e^{t/u}\sum_{\ell>u}\ell^{-2}=o(t).
+\]
+Thus by \eqref{eq:moment} the exceptional set is negligible even with
+weight $U$. Elsewhere the extra product is $\le\exp(O(\eta))$.
+Letting $\eta$ tend to zero and using \eqref{eq:may} and \eqref{eq:model}
+at $q=1$ gives
+\[
+ A_1(1)\sim V_0X,\quad A_\lambda(1)\ll_A NL^{-A},\quad
+ A_T(1)\ge (1-o(1))V_0 X_T ,
+\]
+with subscripts extended by linearity.
+
+\subsection{The remaining primes}
+For either nonnegative model, conditional on the labels, the probability
+of $E_d$ equals $\prod_{\ell\mid d}1/(\ell-5)$ if no prime of $d$ hits
+$H$, and zero otherwise. The product is
+$d^{-1}(1+O(\omega(d)/Y))$. By Cauchy--Schwarz and \eqref{eq:moment},
+\[
+ \EE[U\ind_{\{\ell\ {\rm hits}\ H\}}]\ll L^{95/2}\ell^{-1/2}.
+\]
+Taking the union bound over primes of $d$ and using $\sum_{d\le D}1/d\ll L$
+therefore gives, by \eqref{eq:small},
+\[
+ \sum_d |A_a(d)-A_a(1)/d|
+ \ll N L^{95/2+2}Y^{-1/2}+O(NL^{-20})\ll NL^{-19}.
+\]
+This holds also for the signed term by \eqref{eq:small}, hence for $B$ and $T$.
+
+Apply the linear sieve \cite[Theorem 2.10]{licht} at level $D$ to the two
+nonnegative weighted sequences. To use exactly its two-sided dimension
+condition, attach independent dummy flags at primes below $Y$ with hit
+probabilities $1/\ell$. This amounts to splitting each mass proportionally
+among all flag patterns. The resulting sequence, indexed by products of
+flagged primes and actual hits in $[Y,z)$, has model density $1/d$ on
+squarefree divisors of the sieving product. Its total absolute remainder
+up to $D$ grows by at most $\prod_{\ell<Y}(1+1/\ell)\ll\log Y$.
+The standard sieve inequalities apply to masses by linearity.
+The well-factorable coefficients for fixed precision are bounded in
+terms of that precision. Divide out the dummy survival factor
+$\prod_{\ell<Y}(1-1/\ell)\asymp1/\log Y$ and then let the precision
+tend to zero. This gives \eqref{eq:low} and \eqref{eq:up}.

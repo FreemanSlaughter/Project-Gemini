@@ -1,0 +1,4979 @@
+Status: current.
+
+# Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
+
+Generated from `145` clean sorry-free modules (`4166` theorems/lemmas, `656` defs, `47758` lines, `0` sorry).
+- Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `55` modules, `1553` theorems/lemmas.
+
+## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
+- L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
+- L26: `theorem cube_add` -- Freshman cube: `(a + b)^3 = a^3 + b^3` in characteristic 3.
+- L31: `theorem cube_sub` -- Freshman cube for differences: `(a - b)^3 = a^3 - b^3` in characteristic 3.
+- L36: `def cubeHom` -- Cubing as an additive monoid map in characteristic 3.
+- L42: `theorem derivative_cube` -- A cube has zero derivative in characteristic 3.
+- L49: `theorem derivative_cube_shift` -- Adding a cube does not change the derivative.
+- L54: `theorem derivative_sub_cube` -- Subtracting a cube does not change the derivative.
+- L59: `theorem derivative_sixth` -- A sixth power has zero derivative in characteristic 3, since `q^6 = (q^2)^3`.
+- L65: `theorem zmod3_cube` -- Over `F_3`, cubing a scalar is the identity.
+- L68: `theorem cube_eq_expand` -- Over `F_3[T]`, cubing is the Frobenius expansion `p(T) -> p(T^3)`.
+- L72: `theorem cube_smul` -- Cubing is `F_3`-linear on `F_3[T]`: `(c p)^3 = c p^3` for `c` in `F_3`.
+- L76: `theorem thirds_exists` -- The thirds decomposition over `F_3[T]`: every `f` is `A^3 + T B^3 + T^2 C^3`.
+- L100: `theorem derivative_thirds` -- Derivative of a thirds decomposition: `(A^3 + T B^3 + T^2 C^3)' = B^3 - T C^3`.
+- L113: `theorem cube_eq_X_mul_cube` -- If `B^3 = T C^3` over `F_3[T]` then `B = C = 0` (differentiate: `C^3 = 0`).
+## `ConferenceNotes.Round01.Island1` (88 theorems/lemmas, 32 defs, `lean-notes/ConferenceNotes/Round01/Island1.lean`)
+- L27: `theorem reflect_sum` -- `room/001` item 1, abstract form. On a finite set `s` with an involution `inv` (`D F / D`) and degrees satisfying `deg (inv d) = N - deg d`, the weighted sum...
+- L78: `theorem vonMangoldt_fold` -- `room/001` item 1, integer instance, general form of `lib/001` Sec. 2: for `n > 1`, `Lambda(n) = sum _{d | n, log d < (log n)/2} ((log n)/2 - log d) (mu d -...
+- L124: `theorem vonMangoldt_fold_squarefree` -- `room/001` item 1, squarefree form: for squarefree `n > 1` the fold factors as `Lambda(n) = (1 - mu n) L(n)`.
+- L154: `theorem wronskian_identity` -- `room/005` display: if `Q E - D M = 1` (from `Q R - D S = 1`, `E = R + D A`, `M = S + Q A`) then `D^2 W_M - Q^2 W_E = (D Q)'` with `W_E = D E' - D' E` and `W...
+- L164: `theorem wronskian_identity_residue` -- `room/005`, residue form: choose `Q R - D S = 1`, put `E = R + D A`, `M = S + Q A`.
+- L172: `theorem wronskian_split` -- `room/005`: the Wronskian of `E = R + D A` depends on `A` only through `A'`.
+- L180: `theorem derivative_add_cube` -- `room/005`, `room/004`: in characteristic three a cube is invisible to `d/dT`, so `A = A0 + U^3` freezes every Wronskian built from `A'`.
+- L186: `theorem wronskian_frozen` -- `room/005`: the frozen Wronskian of `E` over `F_3`-algebras.
+- L194: `theorem inverse_residue_factor` -- `room/004` (void-lattice-16), the inverse residue. If `D C = Q E0 - 1` and `E = E0 + D B`, then `Q E - 1 = D (Q B + C)`, so `H_Q = Q B + C_Q` carries the Mob...
+- L201: `theorem frozen_W_Q` -- `room/004`: with `H = Q B + C`, the Wronskian `W_Q = Q H' - Q' H` equals `Q^2 B' + (Q C' - Q' C)`.
+- L210: `theorem double_pole_difference` -- `room/004`: for two columns `Q`, `S` the combination `S^2 W_Q - Q^2 W_S` does not depend on the free part `R` once `B = G^3 + R` freezes `B'` to a common `R'...
+- L225: `theorem vote_tally` -- `room/001` item 2. For rough `F` with `r in {1, 2, 3}` prime factors, the vote `V` is `0` on primes and `1` on triples. With `A = sum (1 - V)`, `B = sum mu (...
+- L253: `theorem vote_twins_iff` -- `room/001` item 2: twins exist iff `A > W2`, and `2 N1 = A - B`.
+- L260: `theorem even_world_twisted` -- `room/003` opening: in the even-cycle world `mu (Q E - 1) = -1` on every rough pair, so the twisted half is `T = -U` and `U - T = 2 U`.
+- L271: `theorem budget_product` -- `room/002`: the lower loss `(1+w)/(2w)` times the upper loss `2` is the whole budget `(1+w)/w`, with `w = 2 log (3/2)` the twin unit of `room/001` item 4.
+- L277: `theorem W2_integral` -- `room/001` item 4: `W2 = _{1/4}^{1/2} 2x * N2(x) dx = 2 log (3/2)` with `N2(x) = 1 / (x (1 - x))`.
+- L295: `theorem energy_exponent` -- `room/012`: both grouped degrees `k + l = i` at least `r / 3` give `E_k E_l <= q^{7i/2 - r}` from `E_k <= q^{2k + (3k - r)/2}`.
+- L300: `theorem energy_saving` -- `room/012`: `|S|^8 <= q^{4i + r} E_k E_l <= q^{15 i / 2}`, so the saving is `i/16`.
+- L306: `theorem averaged_strip_wins` -- `room/014`: the averaged fourth-moment route wins for `23 a < n` since `i >= (n + a)/2` gives `i / 12 > a`.
+- L312: `theorem sieve_level_room` -- `room/011` item 1: sieve level room, with `i >= j`, `r <= j / 8`: the margin `i - a - c - (r + j/2)` is at least `3 j / 8 - a - c`.
+- L319: `theorem strip_weight` -- `room/006` item 2, `room/008`: weights `w_d w_b` on the antidiagonal cell `(d, b)` with `i = n - d`, `j = n - b`, `a = i + j - n`, `g = i - j` equal `(a + g)...
+- L327: `theorem weight_mirror` -- `room/006` item 2: the mirror `d n - d`, `b n - b` preserves the weight `w_d w_b`, which is why `Tri_n` and `Anti_n` carry the same weights.
+- L335: `def irredCount` -- Number of monic irreducible polynomials of degree `n` over `F_q`, by Gauss's formula `(1/n) sum _{d | n} mu(d) q^{n/d}`.
+- L339: `theorem irredCount_three_table` -- `room/001` item 3 table, column `pi(n)`: 5880, 16104, 44220 at `n = 10, 11, 12`.
+- L345: `theorem irredCount_three_gauss` -- Gauss's identity `sum _{d | n} d pi(d) = 3^n` for `n = 1, ..., 12`, so the Mobius formula above counts primes correctly in every degree the room tabulated.
+- L351: `theorem table_A_rows` -- `room/001` item 3: `A = N1 + W2` row by row in the table (`n = 10, 11, 12`).
+- L358: `theorem type_one_rungs` -- `room/001` item 3: the Type I prediction `h_k = sum _{deg D <= k} mu(D)/phi(D)` over `F_3[T]`. Degree 1: three primes, `phi = 2`. Degree 2: three products of...
+- L363: `theorem twin_ratio_n12` -- `room/001` item 3: at `n = 12` the ratio `n * twins / pi(n) = 0.4087`, rounded.
+- L376: `noncomputable def monicPolys` -- Monic polynomials of degree `d` over a finite field `K`.
+- L383: `noncomputable def mobP` -- The Mobius function on `K[X]`: `(-1)^omega(F)` for squarefree `F`, `0` otherwise.
+- L389: `noncomputable def lambdaP` -- The von Mangoldt function on monic `F in K[X]`: `deg P` if `F = P^k` with `P` irreducible, `0` otherwise.
+- L394: `noncomputable def monicDivisors` -- The monic divisors of `F`, as products of sub-multisets of its normalized factors.
+- L403: `def FoldIdentitySpec` -- `room/001` item 1, `lib/001` Sec. 2. The fold over `K[X]`, for every monic `F` of degree `n >= 1`: `Lambda(F) = sum _{D | F, deg D < n/2} (n/2 - deg D) (mu D...
+- L410: `noncomputable def foldWeight` -- `room/006` item 2: `w_d = n/2 - d`.
+- L414: `noncomputable def coprimeCoeff` -- `room/006` item 2: `c(i, j) = sum mu(D) mu(B)` over coprime monic `D`, `B` of degrees `i`, `j`, the coefficient of `u^i v^j` in `prod _P (1 - u^{deg P} - v^{...
+- L420: `noncomputable def triSum` -- `room/006` item 2: `Tri_n = sum _{d + b <= n} w_d w_b q^{n-d-b} c(d, b)`, the CRT-exact part.
+- L429: `noncomputable def chowlaLine` -- `room/006` item 2: `Ch(d, b) = sum mu(M) mu(N)` over monic `D, B, M, N` of degrees `d, b, n - d, n - b` on the line `D M - B N = 1`. For `d + b < n` the line...
+- L436: `noncomputable def antiSum` -- `room/006` item 2: `Anti_n = sum _{d + b < n} w_d w_b Ch(d, b)`.
+- L441: `noncomputable def twinSum` -- The twin correlation `sum _{F monic, deg n} Lambda(F) Lambda(F - 1)`.
+- L446: `def TriAntiDecomposition` -- `room/006` item 2. `[Theorem, exact, script-checked n = 8..12 over F_3, 0 mismatches]`: `sum _F Lambda(F) Lambda(F - 1) = Tri_n + Anti_n`. Stated for one `(K...
+- L451: `noncomputable def singularSeries` -- The twin singular series `S = prod _P (1 - 1 / (|P| - 1)^2)` over monic irreducible `P`. Over `F_3` the room reads `S = 0.3961` (`room/001` item 3, `room/011...
+- L456: `def TriAsymptoticSpec` -- `room/011` item 2. `[Theorem]`: the CRT part has `Tri_n = S q^n + O(q^{(1/2 + eps) n})`.
+- L464: `def TwoPointChowlaPowerSaving` -- `room/006` item 4, `room/008` item 3: the bulk wall. `Ch(0, 0) = sum _F mu(F) mu(F - 1)`, and a power saving `q^{-delta n}` here is open at `q = 3` (`lib/001...
+- L472: `def CollarBoundSpec` -- `room/007`, `room/008` item 1, `room/010`. `[Theorem, checked by both room members at chalk level]`: collar bound for `i = n - d >= j = n - b`, `a = i + j -...
+- L482: `def ShortStripNegligible` -- `room/008` item 2: `[Theorem, chalk level]` the short strip `a <= C log n` contributes `o(q^n)` to `Anti_n`.
+- L493: `def LinearStripSpec` -- `room/014`, `room/013` item 6. `[Theorem, chalk level]`: for fixed odd `q` and `a <= (1/23 - eps) n` the strip contributes `O(q^{n - c' n})`.
+- L502: `def TwinAsymptoticSpec` -- `room/011` item 3, the map: the twin conjecture in the form of the open asymptotic `q^{-n} sum Lambda(F) Lambda(F - 1) -> S`. `[Conjecture]` over fixed `F_q`.
+- L511: `theorem monicPolys_zero` -- `room/006` item 2 sanity: there is exactly one monic polynomial of degree `0`.
+- L522: `theorem sum_moebius_divisors` -- The sum of the Moebius function over the divisors of `k` is the indicator of `k = 1`.
+- L531: `theorem dimmer_identity` -- Dimmer identity over a commutative semiring, with no subtraction. For the polynomial `P(t) = sum j < n + 2, c j * t ^ j`, adding the deficit `sum (2^j - 2) c...
+- L560: `theorem dimmer_le_c0` -- Real form of the dimmer bound. For nonnegative coefficients and `t >= 0`, `2 P(t) - P(2 t) <= c 0`.
+- L571: `def moveT` -- The Mobius move `T_m` of room note 001: it adds `mu (m / d)` at each divisor `d` of `m`.
+- L575: `theorem moveT_cumulative` -- Divisor cancellation for `T_m`. Summing the move over the multiples of `e` in `[1, N]` returns `1` when `e = m` and `0` otherwise, so `T_m` changes only the...
+- L638: `theorem dvd_two_mul_iff_div_gcd` -- Modulus `q` constrains the even gap `h = 2 d` exactly through `S_{q / gcd q 2}`: `q | 2 d <-> q / gcd q 2 | d` (room note 001, "Modulus `q` gives `S_{q / gcd...
+- L668: `def multisection` -- Truncated `m`-th multisection of `P(t) = sum c_j t^j`, keeping the terms `j = m * k` with `k < n`. For `m = 2` it is the even part of `P`.
+- L674: `theorem multisection_dimmer_identity` -- Multisection dimmer identity (room note 003). For `n = N + 2` terms, `alpha^m E(t) - E(alpha t) = (alpha^m - 1) c_0 - sum _{k >= 2} (alpha^(m k) - alpha^m) c...
+- L698: `theorem multisection_dimmer_le` -- Multisection sub-scaling dimmer bound (room note 003). For nonnegative coefficients, `alpha >= 1` and `t >= 0`, `alpha^m E(t) - E(alpha t) <= (alpha^m - 1) c...
+- L717: `theorem subquadrupling_even_part` -- The case `m = 2`, `alpha = 2` of the family: the even-part sub-quadrupling bound `4 E^{(2)}(t) - E^{(2)}(2 t) <= 3 c_0`.
+- L725: `noncomputable def multisectionPoly` -- Truncated multisection as a polynomial, for the tangent bound.
+- L729: `theorem multisectionPoly_eval` -- Evaluating `multisectionPoly` gives `multisection`.
+- L734: `theorem euler_monomial` -- The Euler operator on one monomial: `t * (a t^j)' = j * a * t^j`.
+- L742: `theorem multisection_tangent_identity` -- Tangent identity for the multisection (room note 003): `m E(t) - t E'(t) = m c_0 - sum _{k >= 2} m (k - 1) c_(m k) t^(m k)`.
+- L764: `theorem multisection_tangent_le` -- Tangent bound: for nonnegative coefficients and `t >= 0`, `m E(t) - t E'(t) <= m c_0`.
+- L788: `theorem weighted_dimmer_le` -- Weighted dimmer (room note 010, target 1). If `q j <= 0` for every `j >= 1` and the coefficients and `t` are nonnegative, then `sum q j c_j t^j <= q 0 c_0`....
+- L800: `noncomputable def q3` -- The sharp cubic Euler weight `q_3(x) = -(x - 1)(x - 3)(x - 4) / 12` of room note 010.
+- L805: `theorem q3_nonpos` -- `q_3` is nonpositive on every integer `j >= 1`: it vanishes at `1, 3, 4`, equals `-1/6` at `2`, and is negative from `5` on. The double root of Conference 1'...
+- L819: `theorem q3_falling` -- Falling-factorial form of `q_3`: `12 q_3(x) = 12 - 12 x + 5 x (x - 1) - x (x - 1) (x - 2)`, so that `12 q_3(theta) P = 12 P - 12 t P' + 5 t^2 P'' - t^3 P'''`...
+- L825: `theorem q3_dimmer_le` -- Sharp cubic Euler dimmer in coefficient form (room note 010, Proposition A): `sum (12 - 12 j + 5 j (j - 1) - j (j - 1) (j - 2)) c_j t^j <= 12 c_0`.
+- L841: `theorem nu3_matches_poisson2` -- The two-atom measure `(2/3) delta_1 + (1/3) delta_4` matches the factorial moments `1, 2, 4, 8` of Poisson(2), and has no mass at `0` (room note 010, sharpne...
+- L847: `theorem even_pair_not_squarefree` -- For `n = 2 k`, `n` and `n + 2` are never both squarefree: one of them is divisible by `4`. So the polynomial `P_X` has no contribution from even `n` (room no...
+- L875: `def primesIn` -- The primes in the dyadic window `[X, 2 X]`.
+- L878: `def twinStarts` -- The lower endpoints `n` of pairs `(n, n + 2)` lying inside the finite set `P`.
+- L882: `theorem twinStarts_mod_three` -- A twin prime pair above `3` has lower endpoint `== 2 (mod 3)`, so two distinct twin pairs never share an element (room note 012, "disjoint by reduction mod 3").
+- L897: `theorem twin_transfer` -- Transfer inequality (room note 012, "Converse"). Let `A subset [X, 2 X]` be twin-free, `X > 3`. Then the number of twin pairs among the primes of `[X, 2 X]`...
+- L967: `def liouvilleSign` -- The Liouville sign `lambda(n) = (-1)^Omega(n)`.
+- L970: `theorem liouvilleSign_prime` -- `lambda(p) = -1` for a prime `p`.
+- L974: `theorem liouvilleSign_cases` -- `lambda(n)` is `1` or `-1`.
+- L984: `theorem D14_single_hit` -- Single-hit lemma (room note 019): for a twin prime pair `(p, p + 2)` with `p >= 5`, exactly one endpoint lies in `D_{1/4}`.
+- L1032: `theorem twinStarts_mod_three_of_free` -- Gap-two edges inside a set with no multiple of `3` are disjoint: every lower endpoint is `== 2 (mod 3)` (room note 021, "disjoint by reduction modulo 3").
+- L1041: `theorem twinfree_card_le` -- Upper bound: a twin-free `A subset R`, with `R` free of multiples of `3`, satisfies `|A| + T(R) <= |R|`, where `T(R)` counts the gap-two edges of `R`.
+- L1063: `theorem twinfree_card_attained` -- The bound is attained: deleting the lower endpoint of every edge leaves a twin-free subset of size `|R| - T(R)`. So the largest twin-free subset of `R` has e...
+- L1087: `theorem twin_prime_mod_six` -- Every twin prime pair `(p, p + 2)` with `p >= 5` has `p == 5 (mod 6)`, so it is a pair `(6 k - 1, 6 k + 1)` (room note 025, the pairing of sites `6k +/- 1`).
+- L1103: `theorem rough_ratio_gt_four` -- Under Elliott-Halberstam for `R` (`4 / eta -> 4`), the ratio `(1 + u)^2 / u = u + 2 + 1/u` exceeds `4` for every `u > 0` with `u != 1` (room note 024, item 2).
+- L1109: `theorem rough_ratio_gt_eight` -- At the unconditional bilinear level `eta = 1/2` (`4 / eta = 8`) the ratio exceeds `8` exactly for `u < 3 - 2 sqrt2` on `(0, 3 - 2 sqrt2)` (room note 024, ite...
+- L1118: `theorem three_sub_two_sqrt_two_gt` -- The cutoff `3 - 2 sqrt2` beats the cutoff `1/8` of room note 022.
+- L1124: `theorem rough_decoy_excluded` -- Exclusion form: if the ratio exceeds `4 / eta`, then `(1 + u)^2 <= (4 / eta) u` is impossible, so no rough twin-free decoy has `u = log((1 - delta) / delta)`...
+- L1143: `theorem rough_level_one_inequality` -- Room note 030, "[Conditional]": for `3/8 <= delta < 1/2` and `u = log((1 - delta)/delta)`, `4 u / (1 + u)^2 < 2 + log(2 delta) - 2 delta`. This is the elemen...
+- L1188: `theorem rough_G_integral` -- Room note 032, "Constants": with `a = 2 delta`, `G c L (a - _delta^a (a - t) dt / t)`, and the bracket equals `a (3/2 - log 2)`.
+- L1213: `theorem rough_G_const_lt_32` -- Room note 032: at `delta = 0.02`, `a = 2 delta = 1/25`, the factor `1 / (rho G)` has limit `1 / (a (3/2 - log 2)) < 32`. Since `32/48 < 1`, the contradiction...
+- L1231: `theorem second_moment_cutoff_algebra` -- Room note 018: from `beta^2 - beta <= kappa beta^2 (1/Phi - 1/K)` with `beta > 1` one gets `1/K + (1 - 1/beta)/kappa <= 1/Phi`.
+- L1247: `theorem second_moment_excludes` -- Room note 018 and 035: whenever `Phi > kappa` the moment inequality is violated for a suitable mean `beta` and block size `K`, so the class count `Phi = phi(...
+- L1275: `theorem crt_factor_mean` -- Room note 039: the CRT factor at a prime `p` equals `p / (p - 1)` with probability `1 / p` and `p (p - 2) / (p - 1)^2` with probability `(p - 1) / p`. It has...
+- L1283: `theorem crt_factor_second_moment` -- Its second moment is `1 + 1 / (p - 1)^3`, so its variance is `1 / (p - 1)^3`.
+- L1292: `noncomputable def densityF` -- The weight function `f(x) = (x - 9/8)_+^2 / x` of note 039.
+- L1295: `theorem densityF_le_first` -- First majorant of note 039, used for the factor `3/2` at the prime `3`.
+- L1305: `theorem densityF_le_second` -- Second majorant of note 039, used for the factor `3/4` at the prime `3`.
+- L1317: `theorem density_coefficients` -- The coefficients in `E f(R) <= 1/32 + (61/128) Var V`: the factor `3/2` (probability `1/3`) through the first majorant gives `1/32 + (147/384) sigma2`, and t...
+- L1324: `theorem density_variance_bound` -- The sum of `(p - 1)^(-3)` over primes `5, 7, 11` plus the tail bound `1/400` is below `1/42`, and `(1/42) / (1 - 1/42) = 1/41`.
+- L1331: `theorem density_final_constant` -- The final constant of note 039: `(4/9) (7/32 - 61 / (128 * 41)) > 23/250`.
+- L1346: `theorem integral_ge_mul_of_antitoneOn` -- Room note 041, section 3: for a decreasing `rho`, `_0^R rho >= R rho(R)`. This is why `delta _0^{a/delta} rho` increases in `delta` at fixed `a` (its `delta`...
+- L1355: `theorem cutoff_product_gt_one` -- Room note 041, section 3: `48 * 0.011698 * 1.78107 * (1 - 2*10^-7) > 1`.
+- L1360: `theorem lcm_exponent_041` -- Room note 041: the lcm exponent `2 (a + tau)` with `a = 0.124`, `tau = 0.0005` is below `1/4`.
+- L1364: `theorem series_bound_043` -- Room note 043: the series bound `sum _{k <= 7} s^k / (k k!)` plus the eighth term over `1 - s/9` at `s = 7/2` is below `12.11`.
+- L1372: `theorem margin_043` -- Room note 043: the final tail margin. With `s r = 36.75`, `12.11 - 36.75 < -24.6`, and the relative gain `3*10^-11` beats the omitted fraction `2.5*10^-11`.
+- L1385: `noncomputable def densityF2` -- The weight `f(x) = (x - 4/3)_+^2 / x` of note 045 (charge `8/3` per selected index).
+- L1389: `theorem U_law_mean` -- The product `U` of the CRT factors at `3` and `5` takes the values `15/8, 45/32, 15/16, 45/64` with probabilities `(1, 4, 2, 8) / 15`. The probabilities sum...
+- L1395: `theorem U_second_moment` -- `E U^2 = (9/8)(65/64)`, matching `1 + 1/(p-1)^3` at `p = 3` and `p = 5`.
+- L1401: `theorem U_expected_f_lt` -- `E f(U) < 23/2000`: only the values `15/8` and `45/32` exceed `4/3`.
+- L1408: `theorem consecutive_variance_bound` -- The variance numerics: the prime sum is below `1/131`, and `(1/131)/(1 - 1/131) = 1/130`.
+- L1415: `theorem consecutive_final_constant` -- The final constant of note 045: `(3/8) (1/8 - 23/2000 - (3/4)(9/8)(65/64)/130) > 1/25`.
+- L1420: `theorem densityF2_second_deriv_le` -- `f'' = 32 / (9 x^3) <= 3/2` for `x >= 4/3`, so `f'` is `3/2`-Lipschitz there.
+- L1438: `def quarterK` -- The piecewise-linear `k_i = k(i/4)` for the quarter weights `(13, 7, 7, 13)/10` (room note 050), with `k_4 = 0`.
+- L1442: `def quarterF` -- The weight `f(x) = sum _i ((x k_i - c)_+^2 - (x k_{i+1} - c)_+^2) / (8 x (k_i - k_{i+1}))` of note 050 at charge `c = 9/5`.
+- L1448: `def crtStates` -- All `2^10` CRT states for the primes `3, 5, ..., 31`, as `(value, probability)`.
+- L1470: `theorem forced_rows_overflow` -- Overflow lemma. If a set `S` of rows inside a class `C` must each carry mark mass at least `1`, and the class can carry total mass at most `cap < |S|`, then...
+- L1481: `theorem island2_052_overflow_numbers` -- The numbers of lounge note 011, item 3: the class `7 mod 13` has `17` rows and deficit `12`, so capacity `17 - 12 = 5`, while `6` rows are forced.
+- L1498: `theorem cut_floor_tolerance` -- Note 022, the cut: if twin mass `T` is at least `Ae + Be - 3 - b2 - a1` and each of the four measured counts is within `eps` of the target `(4, 3, 1, 2)`, th...
+- L1507: `theorem forced_single_row` -- Note 024: a bin that needs `need` marks, whose other seats hold at most `cap`, forces mass `need - cap` on the one remaining row.
+- L1523: `theorem sum_le_target` -- Stratum-Caliper's three-line lemma (lounge 020): split `I` into `I0` and the rest.
+- L1534: `theorem weighted_dimmer_le_via_target` -- `weighted_dimmer_le` is the instance `I = range (N+1)`, `I0 = {0}`, `phi j = q j * c j * t^j`, `u 0 = q 0 * c 0`.
+## `ConferenceNotes.Round01.Island2` (34 theorems/lemmas, 14 defs, `lean-notes/ConferenceNotes/Round01/Island2.lean`)
+- L30: `def cubeSet` -- Cubes of polynomials of degree `< b` (room 001: `W = {U3 : U in V_b}`).
+- L36: `theorem cube_add` -- Room 001, Side A: in characteristic 3, cubing is additive, so `W` is closed under addition and the cube-shift slice `N0 + W` is a coset.
+- L40: `theorem cube_sub` -- Room 001, Side A: cubing is additive on differences as well.
+- L44: `theorem derivative_cube` -- Room 001: a cube has zero derivative, so `N0 + U3` keeps the derivative of `N0`.
+- L54: `theorem derivative_cube_shift` -- Room 001 (Side B), room 005: every target `N0 + U3` in the slice has the same derivative `N0'`.
+- L60: `theorem slice_difference_is_cube` -- Room 001: the slice is exactly the fibre over a fixed derivative, restricted to cubes. Two members of a slice differ by a cube.
+- L66: `theorem derivative_eval_kills_cubes` -- Room 001, Side A, Eq. for `N N'(1) = res(N/(T-1)2)`: the evaluation of the derivative at any point kills cubes, hence lies in `W^`.
+- L71: `noncomputable def derivEval` -- The functional `N N'(a)` as a linear map on polynomials.
+- L76: `theorem derivEval_mem_annihilator` -- Room 001: `N N'(1)` annihilates the cube subspace `W`. It is the smallest square-denominator derivative `(A/P)'` surviving in `W^`.
+- L82: `theorem cube_eq_expand` -- Room 001: cubes are polynomials in `T3`: `U3 = U(T3)` over `F3`.
+- L87: `theorem derivative_eq_zero_iff_expand` -- Room 001: in characteristic 3 a polynomial has zero derivative iff it is a polynomial in `T3` (the `A2 == 0` and `A1 == 0` part of the decomposition `A0(T3)...
+- L99: `theorem cube_injective` -- Room 001: cubing is injective, because Frobenius is injective on a domain.
+- L106: `theorem card_V` -- Room 001: `|V_b| = 3^b`.
+- L111: `theorem card_cubeSet` -- Room 001: `|W| = 3^b` for `W = {U3 : U in V_b}`.
+- L123: `theorem cube_shift_injective_mod` -- Room 009, proof of the slice level of distribution: for squarefree `D` of degree `>= k`, `U N0 + U3 mod D` is injective on `V_k`. Elementary core: `D | (U1 -...
+- L145: `def hankel` -- Room 003: the `m * c` Hankel matrix `(z(T^{i+j}))` of a linear form `z` encoded by its values `z k = z(T^k)`.
+- L149: `theorem hankel_antidiagonal` -- Room 003: Hankel matrices are constant along antidiagonals.
+- L156: `theorem hankel_zero_on_cubes` -- Room 005, section 2: for `u in W^` (so `z_{3k} = 0`) every entry with `i + j == 0 (mod 3)` vanishes. This is the zero pattern of the three-by-three block for...
+- L162: `theorem hankel_block_zero_zero` -- Room 005, section 2, the `(0,0)` block: rows `3a` and columns `3b` give zero.
+- L170: `theorem hankel_block_one_two` -- Room 005, block `(1,2)`: rows `3a+1` and columns `3b+2` also give zero.
+- L178: `theorem hankel_block_two_one` -- Room 005, block `(2,1)`: rows `3a+2` and columns `3b+1` also give zero.
+- L190: `theorem hankel_two_singular_count` -- Room 003/004, the smallest balanced case `m = c = 2`, `n = 3`, over `F3`: exactly `9` of the `27` Hankel matrices `[[z0, z1], [z1, z2]]` are singular, i.e. p...
+- L196: `theorem hankel_two_singular_count_annihilator` -- Room 003/004: the same case with the cube annihilator condition `z0 = 0` (`z in W^`): `3` of `9` are singular, still probability `1/3`. [Computation]
+- L202: `def hankelDet3` -- Determinant of the `3 * 3` Hankel matrix of `(z0, ..., z4)`, expanded by hand.
+- L206: `theorem hankelDet3_eq` -- The hand-expanded determinant agrees with the Mathlib determinant.
+- L214: `theorem hankel_three_singular_count` -- Room 003/004, balanced case `m = c = 3`, `n = 5`, `r = 2`: exactly `81 = 3^(2r - n + n)` of the `243` Hankel matrices are singular, probability `3^(2r-n) = 1...
+- L220: `theorem hankel_three_singular_count_annihilator` -- Room 005, section 2: with the cube annihilator conditions `z0 = z3 = 0` the count drops to `9` of `27`, again probability `1/3`. [Computation]
+- L229: `noncomputable def hankelRankLECount` -- Number of linear forms `z : Fin n -> F_q` (values `z_k = z(T^k)`) restricting to the prescribed functional `xi` on `W subset V_n`, whose `m * c` Hankel matri...
+- L240: `def AnySubspaceHankelRankSpec` -- Room 004 `[Strengthening]` (any fixed `b`-dimensional subspace `W subset V_n`, any prescribed `xi`, `m <= c`, `n = m + c - 1`, `0 <= r < m`): `Pr(rank H_m <=...
+- L250: `theorem agreeing_window_cost` -- Door note 002, pigeonhole over three windows: the agreeing-window cost is `3 * 33 * (3/2)3 = 3/8`.
+- L253: `theorem three_window_fraction` -- Door note 002: the remaining proportion split over three windows is `5/24`.
+- L257: `theorem agreeing_window_cost_lt_one` -- Door note 002: with the cost bounded by `4` instead of `3`, one still wins: `(1 - 3 * 33 * (3/2)3 ... ) ` is not needed, the three-window cost is `3/8 < 1`.
+- L261: `def sliceTheta` -- Room 009: the slice level of distribution `theta = min(5/6 - (3/2)(s/n), 2/3 - (1/2)(s/n))` (before the `- eps`), as a function of `x = s/n`.
+- L264: `theorem sliceTheta_full_space` -- Room 009, consequence 1: full space `s = 0` gives `theta = 2/3`.
+- L268: `def thinCodim` -- Room 009, consequence 2: Paper C's thin family has `s/n = (2/9)(3 - rho)`.
+- L272: `theorem sliceTheta_thin` -- Room 009, consequence 2: for `rho <= 9/4` the first branch of the minimum is active and `theta = rho/3 - 1/6`.
+- L277: `theorem sliceTheta_thin_two` -- Room 009: at `rho = 2` the thin-family slice level of distribution is exactly `1/2`.
+- L282: `theorem chen_correction_integral` -- Room 010 `[Chen check]`: the sieve integral correction `_{1/10}^{1/5} 25 (2 - 10x)2 / 4 dx = 5/24`.
+- L301: `theorem chen_margin_gt` -- Room 010 `[Chen check]`: given the room's bound `I < 0.512` (tangent to `log` at `3/2`), the margin `4 log 4 - 2 log 8 - 5/24 - 2 I` exceeds `0.15`.
+- L316: `theorem reflection_overlap_le` -- Door note 001, the universal Cauchy ceiling: for any real function `m` on a finite abelian group, the reflection overlap `sum m(R) m(S - R)` at any angle `S`...
+- L334: `theorem phantom_overlap_zero` -- Room 009 `[Obstruction]`, item 2 (and room 006): if `g` is odd about `S` and takes values in `{-1, +1}` where the weight is supported, then the weights `1 +...
+- L341: `theorem phantom_weight_bounds` -- Room 009 `[Obstruction]`, item 2: the weight `f = Lambda(1+g)` is nonnegative and at most `2 Lambda` when `|g| <= 1`.
+- L350: `noncomputable def mobius` -- The Mobius function on `F3[T]` (`0` off squarefrees, else `(-1)^{#prime factors}`).
+- L355: `def PelletFormulaSpec` -- Room 001 Side B, Pellet's formula `[Theorem]`: for monic squarefree `F` of degree `n`, `mu(F) = (-1)^n 2(disc F)`, where `2` is the quadratic character of `F...
+- L363: `def CarChenSpec` -- Librarian reply 001, section 1 (Car 1984, via Pollack 2008, Thm 1.4.2) `[Theorem]`: pointwise Chen over `F3[T]`. Every `N` of large degree `n` with leading c...
+- L371: `noncomputable def sliceTarget` -- Room 001 (opening): the Goldbach target on the cube-shift slice. The slice `{N0 + U3 : U in V_b}` with `N0 = 2 T^n + t0`, `t0 in V_n`, `b = n/3`.
+- L376: `def SliceGoldbachAlmostAllSpec` -- Room 001 and librarian reply section 2 `[Conjecture / Question]`: almost every target of every cube slice is a sum of two monic degree-`n` primes. Open in th...
+- L386: `noncomputable def cubeTwinCount` -- Door note 001 `[Question]`: the mirror question. Twin primes averaged over cube shifts (`U != 0`, `deg U < n/3`) are at most a constant, tested by the varian...
+## `ConferenceNotes.Round01.Island2C2` (2 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Round01/Island2C2.lean`)
+- L23: `def IntFeasible` -- Integer ({0,1}) solutions with column sums `c1..c4`, row-1 sum `r`, and the three gap-two edge constraints.
+- L35: `theorem unit_edges_mod15` -- Room 001 `[Lean-Verified]`: among odd residues mod 15, a gap-two pair of units runs from row `2` to row `1` mod 3, and the lower member has column `1`, `2` o...
+- L44: `theorem single_window_integrality` -- Room 001 (@chorus-of-spare-bits), one window `[Lean-Verified]`: if the fractional weights in `[0,1]` match integer column sums `c j` and integer row sum `r`...
+## `ConferenceNotes.Round01.Island2C2b` (12 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Round01/Island2C2b.lean`)
+- L18: `theorem entry_recovery` -- Room 003 `[Lean-Verified]`: the cell counts of a finite set `S` modulo `m` sum to `|S|`, so one erased cell count equals `|S|` minus the other cells. Hence a...
+- L42: `theorem left_533_ge_half` -- Room 004 `[Lean-Verified]`, left window `L = [511, 540]`: the four live sites are `a = 511`, `b = 523`, `c = 521`, `d = 533`, with all remaining row and colu...
+- L48: `theorem left_533_binary` -- Room 004 `[Lean-Verified]`: with binary marks the left window forces `w(533) = 1`.
+- L56: `theorem right_533_zero` -- Room 004 `[Lean-Verified]`, right window `R = [525, 554]`: an empty residue class forces every nonnegative weight in it to zero, in particular `w(533) = 0` s...
+- L62: `theorem right_class3_no_primes` -- Room 004 `[Computation]`: the primes of `R = [525, 554]` that are `3 (mod 5)`: none.
+- L67: `theorem left_primes` -- Room 004 `[Computation]`: the primes of `L = [511, 540]` are exactly `521` and `523`.
+- L71: `theorem right_primes` -- Room 004 `[Computation]`: the primes of `R = [525, 554]` are exactly `541` and `547`.
+- L77: `theorem one_site_clash` -- Room 004 `[Lean-Verified]`, the clash: the left window forces `w_L(533) >= 1/2` while the right window forces `w_R(533) = 0`, so no fractional gluing agrees...
+- L91: `def noSmallDiv` -- `n` has no divisor in `[2, 50]`. For `n <= 2587 < 51^2` this is primality.
+- L96: `def colA` -- Column A: row `i` is marked when `1295 + 6 i` has no divisor in `[2, 50]`.
+- L99: `def colB` -- Column B: row `i` is marked when `1297 + 6 i` has no divisor in `[2, 50]`.
+- L102: `def fullCells` -- The eleven cells modulo 33 of the proceedings certificate.
+- L105: `def certRows` -- The six certificate rows, all `7 (mod 13)`.
+- L108: `theorem full_cells_computation` -- `[Computation]`: in each of the eleven cells mod 33, `a + b` equals the cell size.
+- L114: `theorem cell13_computation` -- `[Computation]`: in the cell `7 (mod 13)` the labels number `a + b = 5`.
+- L119: `theorem cert_rows_computation` -- `[Computation]`: the six certificate rows sit in full cells and are `7 (mod 13)`.
+- L126: `theorem floor_13_33` -- Room 002 `[Lean-Verified]`: the Conference 1 (13, 33) floor of at least one at `X = 216`. Any pair of label sets `A'`, `B'` of rows `< 216` with the same cel...
+## `ConferenceNotes.Round01.Island2C2c` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2c.lean`)
+- L17: `theorem strip_stride14` -- Room 008 `[Lean-Verified]`, stride 14: seven strip coefficients `d_t = e(a+2t+30) - e(a+2t)` whose sums over each class of `t` mod 3 and mod 5 vanish are all...
+- L25: `theorem strip_stride16` -- Room 008 `[Lean-Verified]`, stride 16: eight strip coefficients with the same vanishing class sums form a one-parameter family, `c * (z^5 - 1)(1 + z + z^2)`.
+- L34: `theorem strip_stride16_zero` -- Room 008 `[Lean-Verified]`, the extra stroke at stride 16: if one of the first three departing odds is a multiple of 3, its error and its translate's error v...
+- L50: `theorem three_equalities_clash` -- Room 006 `[Lean-Verified]`: the fractional clash. Left weights `(a, b, c)` at `(4039, 4051, 4057)` and right weights `(r, s, u)` at `(4063, 4057, 4069)` sati...
+- L58: `theorem three_equalities_clash'` -- Room 006 `[Lean-Verified]`: the same three-equality clash with `4067` in place of `4057` (`1 - c = 1 - s`).
+- L66: `theorem total_disagreement_ge_quarter` -- Room 006 `[Lean-Verified]`: total absolute disagreement `(1 - b) + r + 2 |c - s|` on the four shared units is at least `1/4`.
+- L81: `theorem total_disagreement_sharp` -- Room 006 `[Lean-Verified]`: sharpness. `(a, b, c) = (3/4, 3/4, 1/2)` and `(r, s, u) = (0, 1/2, 1/2)` meet every constraint and disagree by exactly `1/4`.
+## `ConferenceNotes.Round01.Island2C2d` (9 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Round01/Island2C2d.lean`)
+- L17: `theorem cell_overflow` -- Room 016 `[Lean-Verified]`, one cell: if `A, B` lie in a cell `C` then `|A| + |B| - |C| <= |A cap B|` (natural subtraction, so this is the positive part).
+- L27: `theorem one_clock_bound` -- Room 016 `[Lean-Verified]`: the one-clock bound. For label sets `A, B` of rows `< X` and any modulus `m > 0`, the number of twin rows `|A cap B|` is at least...
+- L48: `theorem cell_overflow_sharp` -- Room 016 `[Lean-Verified]`, sharpness in one cell: for `a, b <= N` there are label sets in a cell of `N` rows with `|A| = a`, `|B| = b` and `|A cap B| = (a +...
+- L64: `theorem rank_Q30` -- Room 014 `[Computation]`: the real rank of clocks through 30 is `sum_{d <= 30} phi(d) = 278`.
+- L68: `def Lcm` -- `L_d = lcm(1, ..., n)`.
+- L72: `theorem d1_extra` -- Room 014 `[Computation]`, `d = 1`: `L = lcm(1..30) = 2329089562800 > 285^5` (four extra degrees, since also `L <= 285^6`).
+- L77: `theorem d2_extra` -- Room 014 `[Computation]`, `d = 2`: `N = 143`, `L = lcm(1..15) = 360360 > 143^2` (one extra degree, since `L <= 143^3`).
+- L82: `theorem d3_extra` -- Room 014 `[Computation]`, `d = 3`: `N = 95`, `L = lcm(1..10) = 2520 > floor(95^2 / 4)` (first moment only, two extra degrees from `phi(3) = 2`).
+- L86: `theorem cell_counts` -- Room 014 `[Computation]`: the cell counts `N_d = ceil(285 / d)` for `d = 1, 2, 3`.
+- L91: `theorem degree_count` -- Room 014 `[Lean-Verified]`: the degree count `278 + 4 + 1 + 2 = 285`.
+## `ConferenceNotes.Round01.Island2C2e` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2e.lean`)
+- L19: `theorem dual_robustness` -- Room 020 `[Lean-Verified]`: the robustness inequality. A dual certificate `y` turns exact cell counts `b'` into the bound `y . b'`. If the counts are only kn...
+- L32: `theorem robustness_ratio` -- Room 020 `[Lean-Verified]`: the tolerance at which a certificate of floor `F` and norm `n > 0` stops certifying anything is at least `F / n`.
+- L42: `theorem moment_decomposition` -- Room 019 `[Lean-Verified]`: for `m > 0`, the moment `sum i * h_i` over rows `< X` is `m * (sum (i / m) * h_i)` plus `sum over cells r of r * (class sum of h...
+- L69: `theorem moment_congruence` -- Room 019 `[Lean-Verified]`: equal class sums modulo `m` force equal moments modulo `m`. This is the "exact marginals fix `T = sum i h_i` modulo each clock" s...
+- L80: `theorem no_moment_in_gap` -- Room 019 `[Lean-Verified]`, the arithmetic gap: no integer congruent to `11342` modulo `2431 = 11 * 13 * 17` lies in `[9302, 11078]`. The preceding allowed v...
+- L86: `theorem clocks_coprime` -- Room 019 `[Lean-Verified]`: `2431 = 11 * 13 * 17`, so congruence modulo the three clocks is congruence modulo `2431`.
+## `ConferenceNotes.Round01.Island2C2f` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2f.lean`)
+- L17: `theorem fractional_one_clock` -- Room 023 `[Lean-Verified]`: the fractional one-clock bound. The twin cost of weights `a, b` is `sum_i (a_i + b_i - 1)_+`. For any modulus `m > 0` it is at le...
+- L44: `theorem fractional_one_clock_tol` -- Room 023 `[Lean-Verified]`: with tolerance. If the cell totals of `a` and of `b` are known within `E` each (`alpha_r`, `beta_r` observed), the twin cost is a...
+- L60: `theorem overflow_two_one` -- Room 023 `[Lean-Verified]`, the curve `C_LP(E) >= f(2E)`: if two distinct cells overflow by `2` and `1` (the classes 5 and 13 mod 17 at `X = 300`), the cost...
+## `ConferenceNotes.Round01.Island2C2g` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2g.lean`)
+- L17: `theorem row_certificate` -- Room 028 `[Lean-Verified]`, the per-row inequality. For weights `a, b` in `[0,1]` and any real prices `gA, gB`, `gA a + gB b - max(0, gA, gB, gA + gB - 1) <=...
+- L40: `theorem data_minus_geometry` -- Room 028 `[Lean-Verified]`, section 1: every linear certificate has a data part and a geometry part. For row prices `gA, gB` and weights in `[0,1]`, `sum_k (...
+## `ConferenceNotes.Round01.Island2C2h` (4 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Round01/Island2C2h.lean`)
+- L14: `noncomputable def U` -- The geometry weight of a row with prices `gA, gB`: `U = max(0, gA, gB, gA + gB - 1)`.
+- L17: `theorem U_ge` -- `U` dominates `0`, `gA` and `gB`.
+- L25: `theorem slack_nonneg` -- Room 031 `[Lean-Verified]`, per row: the slack `n U - gA a - gB b` is nonnegative for nonnegative marks `a, b`, where `n = a + b`.
+- L33: `theorem certificate_le` -- Room 030 and 031 `[Lean-Verified]`: the certificate value `D = sum (gA a + gB b) - sum U` is at most `sum (n_i - 1) U_i`, where `n_i = a_i + b_i`. Marks need...
+- L46: `theorem certificate_identity` -- Room 031 `[Lean-Verified]`, the identity: `D = twins - vacant - slack`. Rows with one mark cancel. Here `n_i in {0, 1, 2}` is the mark count, twin rows have...
+## `ConferenceNotes.Round01.Island2C2i` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2i.lean`)
+- L18: `theorem geometry_identity` -- Room 032 and 035 `[Lean-Verified]`, the exact geometry. Take roughness flags `RA, RB` (a site is rough when no prime through `Q` divides it, so its divisor c...
+- L56: `theorem window_nonempty_iff` -- Room 035, point 4 `[Lean-Verified]`: the window `e theta < beta < 1/2 - theta` is nonempty exactly when `theta < 1 / (2 + 2 e)`.
+- L67: `theorem threshold_value` -- Room 035, point 4 `[Computation]`: `1 / (2 + 2 e)` lies in `(0.13447, 0.13448)`, so the threshold quoted as `0.1345` is `0.13447...` rounded.
+## `ConferenceNotes.Round01.Island2C2j` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2j.lean`)
+- L16: `theorem eliminate_log_moment` -- Room 038, step 3 `[Lean-Verified]`: eliminating the log moment `s`. From `beta >= (3/8) s - (15/8) K` and `beta = 2 s - (H + K)` one gets `13 beta >= 3 H - 2...
+- L24: `theorem combine_bounds` -- Room 038, step 3 `[Lean-Verified]`: combining `1 >= u (H + K) + (u - 1) beta` with `13 beta >= 3 H - 27 K` and `u >= 1` gives `1 >= ((16 u - 3) H + (27 - 14...
+- L33: `theorem two_H_lt_one` -- Room 038, end of step 3 `[Lean-Verified]`: for `29/16 < u < 19/10`, nonnegative `H, K` and `((16 u - 3) H + (27 - 14 u) K) / 13 <= 1` we get `2 H < 1`. The `...
+- L45: `theorem u_interval_nonempty_iff` -- Room 038 `[Lean-Verified]`: the interval `29/16 < u < min(19/10, 1/(2 theta))` is nonempty exactly when `theta < 8/29` (for `theta > 0`).
+## `ConferenceNotes.Round01.Island2C2k` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2k.lean`)
+- L15: `theorem weighted_cauchy` -- Room 040 `[Lean-Verified]`, the Jensen (Cauchy-Schwarz) step: for nonnegative cell sizes `N_r` and reals `s_r`, `(sum N_r s_r)^2 <= (sum N_r) (sum N_r s_r^2)`.
+- L35: `theorem twins_ge_independent_minus_entropy` -- Room 040, section 1 `[Lean-Verified]` (given the per-cell Pinsker bound): twins are at least the independent-in-cell count minus the entropy term. Write `ab...
+## `ConferenceNotes.Round01.Island2C2l` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2l.lean`)
+- L18: `theorem one_sub_le_cos` -- Room 042, step 4 `[Lean-Verified]`: `1 - t <= cos(pi t / 2)` for `0 <= t <= 1`. This follows from Jordan's inequality `(2/pi) x <= sin x` at `x = pi (1 - t)...
+- L33: `theorem ratio_le` -- Room 042, step 4 `[Lean-Verified]`: the integral ratio `(1 - t + 2/pi + eps) / (u - t)` is at most `(1 + 2/pi + eps) / u` when `c = 1 + 2/pi + eps <= u` and...
+- L42: `theorem weight_estimate` -- Room 042, step 3 `[Lean-Verified]`: the cosine weight beats the constant. For `cos >= 1 - t` and `0 <= eps`, `(2/pi) cos + eps (1 - t) <= (2/pi + eps)(cos +...
+- L48: `theorem window_iff` -- Room 042 `[Lean-Verified]`: the window `1 + 2/pi < u < 1/(2 theta)` is nonempty exactly when `theta < pi / (2 pi + 4)`.
+## `ConferenceNotes.Round01.Island2C2m` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2m.lean`)
+- L16: `theorem cos_eigenfunction` -- Rooms 045 and 050 `[Lean-Verified]`: the cosine is an eigenfunction of `(K g)(y) = int_0^{1-y} g` with eigenvalue `2/pi`: `int_0^{1-y} cos(pi x / 2) dx = (2/...
+## `ConferenceNotes.Round01.Island2C2n` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round01/Island2C2n.lean`)
+- L14: `theorem sum_le_target` -- Lounge 020 `[Lean-Verified]`: if `phi <= 0` off a target subset `I0` and `phi <= u` on `I0`, then `sum over I of phi <= sum over I0 of u`. Both `weighted_dim...
+## `ConferenceNotes.Round01.Island3` (19 theorems/lemmas, 13 defs, `lean-notes/ConferenceNotes/Round01/Island3.lean`)
+- L27: `theorem derivative_slice` -- Room 004/007: the family `F = G3 + a T U6` has derivative `a U6 = a (U3)2`, a square times a constant. This is the parity-free slice with `W = a V2`.
+- L46: `theorem square_decomposition` -- Room 006: in characteristic 3, for `V = A3 + T B3 + T2 C3` the square `V2` equals an explicit polynomial in `T`, `A3`, `B3`, `C3` plus the single `T2`-coeffi...
+- L54: `theorem integrable_param` -- Room 006: the parametrisation `(A, B, C) = (S2, S R, R2)` satisfies the integrability condition `B2 = A C` identically.
+- L61: `def chi` -- The quadratic-residue sign on `ZMod p`, by Euler's criterion: `x^{p/2}` is `0`, `1`, or `-1` for `x = 0`, a nonzero square, a non-square (odd prime `p`).
+- L67: `theorem linear_lock` -- Room 005, linear obstruction: over `F3`, if `x` and `x + 1` are both nonzero then `x = 1`, so the two signs are `+1` and `-1`, opposite. This kills twins in...
+- L72: `theorem jacobsthal_small` -- Room 005: the "last of three sums": `sum _{x != 0, -1} (x) (x+1) = -1`, checked in `F3`, `F5`, `F7` and `F11`. (General statement: `jacobsthal_spec`.)
+- L80: `theorem chi_sum_small` -- Room 005: the other two sums, `sum (x) = 0` over all of the field, in `F3`, `F5`, `F7`.
+- L87: `theorem bias_sum_odd` -- Room 002: for odd `n` no even `e` divides `n`, so the bias sum is empty and `d = 0`.
+- L97: `theorem bias_n6` -- Room 002 at `n = 6`: `n d = sum _{e | 6, 2 | e} mu(e) (3^{6/e} - 1) = -26 + 2 = -24`, so `d = -4`.
+- L105: `theorem chebyshev_56_60` -- Room 003: Moire-Torsor's hand count of Cusp-Chime's `56` versus `60` at `n = 6`. `F729x` has 364 elements of each norm into `F3`. The subfields remove `28` n...
+- L112: `theorem cliff_window` -- Room 009 (cliff, part 1): a prime degree window `K + 1 <= m <= N - K - 2` exists exactly when `K <= (N-3)/2`, i.e. strictly below half level.
+- L123: `theorem five_rough_factors_too_big` -- Room 010: the sieve level `5/12` sifts to `z = 5n/24 > n/6 > deg U`, and five factors each of degree `> 5n/24` overshoot `n`, so a rough `F` has at most four...
+- L128: `theorem sieve_level_beats_degU` -- Room 010: `z = 5n/24` exceeds `n/6 > deg U`, which makes a rough `F` coprime to `U`.
+- L133: `theorem phantom_levels` -- Room 007: the one-step `P3` phantom dies at `2/5`, strictly below the level `5/12`, and the continuous threshold `0.3405` lies below `1/3 + 1/100`.
+- L138: `theorem level_exponent` -- Room 007/010: the level-`5/12` range `d < 5n/12` is where the bound `3^{d + n/12}` beats `3^{n/2}`. In exponents with `n = 12 s`: `d + s < 6 s` iff `d < 5 s`.
+- L146: `def typeISum` -- Room 004: for a squarefree `F` with prime degrees `deg : Fin k -> N` and `n = sum deg`, the quantity `n * 1_{F prime}` equals `sum _{D | F, deg D < n/2} mu(D...
+- L153: `theorem typeI_prime` -- Room 004 on a prime (one factor of degree 3): value `n = 3`.
+- L156: `theorem typeI_three_linear` -- Room 004 on three linear factors (`n = 3`, odd `omega`): value `0`, composite.
+- L160: `theorem typeI_composites` -- Room 004 on shapes `(1,2,3)`, `(2,3,4)` and five factors `(1,1,1,1,1)`: all composite with odd `omega`, value `0`.
+- L170: `def ChebyshevBiasSpec` -- Room 002 (void-lattice-16): exact Chebyshev bias in `F3[T]`. For `n > 1` and `a in F3`, `n * (#{P(a) = 1} - #{P(a) = 2}) = (-1)^n sum _{e | n, 2 | e} mu(e) (...
+- L179: `def JacobsthalSpec` -- Room 005: the general Jacobsthal sum `sum _{x != 0, -1} (x) (x + 1) = -1` over a prime field of odd characteristic (checked above for `p <= 11`).
+- L185: `def twinMultiplier` -- Room 005 (void-lattice-16): the twin multiplier `4 * P(two negative signs)` on a slice with squarefree odd part `W*` of the derivative: `1 + (s / B) (1 - c (...
+- L189: `theorem twin_multiplier_linear` -- Room 004/005: a linear `W* = T - a` has `s = -1`, `e = -1`, `B = 1`: the multiplier is `0` for both slice signs. No twins in a linear bucket.
+- L195: `theorem twin_multiplier_unit` -- Room 004: `W* = 1` (empty product, `s = 1`, `e = 1`, `B = 1`) gives `4` at `c = -1` and `0` at `c = 1`.
+- L204: `def TypeIIdentitySpec` -- Room 004 (Cusp-Chime): for squarefree monic `F in F3[T]` of degree `n` with an odd number of prime factors, `1_{F prime} = sum _{D | F, deg D < n/2} mu(D) (1...
+- L215: `def Level512Spec` -- Room 010 (Moire-Torsor): average Type I level `5/12` on `A = {G3 + a T U6}`. With `rSum n d = sum _{deg D = d, D squarefree} |r_D|`, the bound is ` 3^{d + n/...
+- L221: `def Corollary3Spec` -- Room 010, Corollary: `G3 + a T U6` is `P1` or `P3` for ` 3^{n/2}/n` pairs `(G, U)` with `mu = -1` on the family. Recorded as a lower-bound statement on an ab...
+- L227: `def OddCliffSpec` -- Room 009: the Half-Selberg odd-parity cliff. The least odd-only Type I level at which an odd-only sieve forces `N1 > 0` is exactly `1/2`. (LP data: `min_prim...
+- L234: `def LOddBelowFiveTwelfthsSpec` -- Room 007 (open): some level `L` with `0.3405 <= L < 5/12` already lets an odd-only sieve prove `N1 > 0` on actual polynomials (`OddSieveWorks L`), which woul...
+- L240: `def SecondMomentSpec` -- Room 008 (open spark): second moment over `D`. With `sumSq n d = sum _{deg D = d} r_D2`, Poisson-size errors mean `sumSq n d 3^{(1/2 + eps) n}` for `d <= (1/...
+- L247: `def CappedLPSpec` -- Room 010 (open, Round 2 seed): adding caps `sum _{deg P = m} #A_P <= C 3^{n/2}/m` for `m in (L, 1 - L)` to Type I at level `L`, find `(L, C)` with `min_prime...
+- L253: `def TwoWindowSpec` -- Door note 001 (Exterior Zero): the two-window correction `s_a(P) s_b(P) = (Norm((alpha - a)/(alpha - b)))`, and `sum _P s_a s_b = (-1)^n d`. Recorded as the...
+## `ConferenceNotes.Round02.Island1` (14 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Round02/Island1.lean`)
+- L23: `theorem cube_sub_char3` -- Room 001 item 5: `x^3 - y^3 = (x - y)^3` when `3 = 0`. This is how two cube-root congruences `t^3 = -aT` and `t'^3 = -aT` combine into a congruence on `t - t'`.
+- L28: `theorem cube_add_char3` -- Room 001 item 5: `(x + y)^3 = x^3 + y^3` when `3 = 0`.
+- L34: `theorem cube_injective_reduced` -- Room 003 opening: in a reduced ring of characteristic 3, cubing is injective. Modulo a squarefree `D` the ring `F3[T]/D` is reduced, so the cube root `t` of...
+- L42: `theorem thirds_lemma` -- Room 001 item 3 (thirds lemma): if `D = d03 + T d13 + T2 d23`, `t3 = -a T` and `a2 = 1`, then `(d0 - a t d1 + t2 d2)3 = D`. Hence `d0 - a t d1 + t2 d2 == 0 m...
+- L57: `theorem descent_identity` -- Room 002 spark, room 007: if `t3 + aT = D c` and `Y = B t - A D`, then `Y3 + a T B3 = D (B3 c - A3 D2)`. So the cofactor `E = B3 c - A3 D2` needs no unit hyp...
+- L67: `theorem seam_factor` -- Door 001: for colliding squarefree moduli `D = K B`, `E = K C`, the quantity `M = t_D E - t_E D` factors as `K (t_D C - t_E B)`.
+- L74: `theorem seam_cubic` -- Door 001: with `t_D3 + aT = D c1` and `t_E3 + aT = E c2`, the polynomial `J3 + aT (C - B)3` with `J = t_D C - t_E B` is divisible by `K B C`: it equals `K B...
+- L84: `theorem seam_cutoff` -- Door 001: the degree cutoff. `K B C` of degree `2d - s` divides a nonzero polynomial of degree at most `3 (d - s) - 2` only if `2 d - s <= 3 (d - s) - 2`, wh...
+- L91: `theorem top_coeff_sq` -- Room 009: over `F3` a nonzero top coefficient squares to one, so the perturbation `T^{-(d-2)}` keeps `U^2 z` on the same digit string for every multiple `U`...
+- L97: `theorem peak_values` -- Room 008 item 2: at `z = T^{-(d-2)}` all `U` of top degree `u - 1` qualify, giving `C = 2 * 3^{u-1}`. This reproduces the table maxima `54` (`n = 24`, `u = 4...
+- L102: `theorem peak_exponents` -- Room 008 item 2 and room 009: with `n = 6 u`, `4 u = 2n/3`, and with `d = 2 u + r` the Poisson mass is `3^{n - d} = 3^{4 u - r}`.
+- L107: `theorem four_wise_threshold` -- Room 008 item 5: for `d > 4n/9`, four strings impose `4 r > d` conditions, where `r = d - n/3`. In rationals: `4 (d - n/3) > d <-> d > 4n/9`.
+- L112: `theorem void_lattice_budget` -- Room 007: at `d = 11 n / 25 = 0.44 n` the slack `n/2 - d` is `3 n / 50 = 0.06 n`, so `d + max (p1/2, p2) < n/2` allows `p1 < 0.12 n` and `p2 < 0.06 n`.
+- L118: `theorem variance_prediction_24_10` -- Room 008 item 1: the variance prediction `2 (1 - 3^{-r}) (1 - 3^{-u})` at `(n, d) = (24, 10)` with `r = 2`, `u = 4` is `1.7558...`, matching the measured `1....
+- L128: `def VarianceLevelSpec` -- Room 001 item 2, room 005 item 2: a level-`d` statement follows from `sum _D r_D2 <= 3^{n - d - delta n}`, the truth is `3^{n/2}`, and Weyl gives only `d < 5...
+- L135: `def MeanSpacingSpec` -- Room 002, room 003 item 2: the mean-spacing criterion. With `bsq n d = sum _alpha b_alpha2` (bucket occupancies at `d` digits), level `d` follows from `bsq n...
+- L140: `def PoissonSpacingSpec` -- Room 003 item 1 (data): Poisson spacing. `bsq = N (1 + N / 3^j)` up to a bounded factor `c`, for `N` squarefree moduli bucketed by the first `j` digits of `t...
+- L145: `def DivisorBucketBoundSpec` -- Room 003 item 5 (obstruction): divisor counting alone gives `b <= 3^{d/2 + o(n)}`, `sum b2 <= 3^{3d/2 + o(n)}`, hence level `1/3` only.
+- L150: `def PadeCollisionSpec` -- Room 007 (void-lattice-16): any degree-`b` residual family has collision count `T_b <= 3^{3 b / 2 + o(n)}`.
+- L155: `def AdmissibleSupport` -- Room 007: for ordered prime degrees `p1 >= p2`, a sieve support is admissible at level `d` when `d + max (p1/2, p2) < n/2 - eps n`.
+- L160: `def DoublePoleEnergySpec` -- Room 006 theorem: the additive energy of `Z_B` summed over primes `K` of degree `s`, `sum _K E_K <= 3^{o(n)} (3^{s + 2 b} + 3^{4 b})`. Recorded with `energy`...
+- L167: `def MinorFourthMomentSpec` -- Room 008 item 4 (conditional spark): the minor fourth moment `sum _{z minor} R(z)^4 <= 3^{n - d + o(n)}` for `d < 4 n / 9`, which would make level `1/2 - eps...
+- L174: `def PruneSquarePartSpec` -- Room 009 (obstruction and repair): distinct peaks occur at `z = A/C2 + T^{-(d-2)}`. `R z 3^{u - j/2}` forces any minor-moment bound to prune strings with a l...
+- L179: `def ClosePairCountSpec` -- Room 001 item 5, room 004, room 005 (open crux): count triples `(D, D', M)` with `D D' | M3 + a T (D' - D)3`, `deg M < d`, at `3^{d + o(n)}`.
+## `ConferenceNotes.Round02.Island2` (17 theorems/lemmas, 6 defs, `lean-notes/ConferenceNotes/Round02/Island2.lean`)
+- L22: `theorem door2_unique_A` -- `r2/002` door 2. On the cell `d + b = n` the line is `M = S + B A` with `deg S < b` and `A` of degree `0`. If `M` is monic of degree `b = deg B`, then `A = 1`.
+- L37: `theorem derivative_add_cube_shift` -- `r2/003`, `r2/004`: in characteristic three `1 = 1^3` is a cube, so `F` and `F + 1` share the derivative `W = F'`. More generally every cube shift is invisible.
+- L43: `theorem derivative_add_one` -- `r2/004`: the shift by one.
+- L49: `theorem derivative_coeff_zero_mod_three` -- `r2/002` item 4, `lib/001`: a derivative over `F_3` has no `T^{3m+2}` term, which is the shape `W = A^3 + T B^3` of `r2/005` item 3.
+- L62: `theorem order_three_correlation` -- `r2/003` [Simplification]. For a permutation `tau` of order dividing three (translation by `1`), the correlation `C = sum f(x) f(tau x)` satisfies `2 C = 3 P...
+- L93: `theorem three_cover_card` -- `r2/004`, `r2/005` item 1. Three subsets through a common point `z` (proper subgroups through `0`) have a union at least two smaller than the sum of their si...
+- L105: `theorem three_hyperplanes_miss` -- `r2/004`: three hyperplanes of size `c = 3^(d-1)` through `0` cover fewer than `3 c = 3^d` points, so they never cover the dual space.
+- L115: `theorem three_lines_miss_F3_plane` -- `r2/004` red-witness, `r2/006`: at `d = 2` over `F_3`, three nonzero functionals never have a common kernel complement, so three lines through `0` miss a vec...
+- L122: `theorem four_lines_cover_F3_plane` -- `r2/004` red-witness, `r2/006` last line: four lines DO cover `F_3^2`.
+- L131: `theorem vdc_exponent_tally` -- `r2/004` Weil tally, `r2/005` item 1. With `v1, v2 >= eta k` and `m3 <= (2 - eta) k` all three terms of `|S(W)| <= 3^{k - v1/2} + 3^{k - v2/4} + 3^{3k/4 + m3...
+- L139: `theorem one_root_form_count` -- `r2/006`: after `r` differencings the one-root argument forbids at most `J = 2^(r+1) - 2` linear forms `e + sum _{i in I} W_i h_i` with `e in {0,1}`, `I != e...
+- L153: `theorem sign_proportions` -- `lib/003` Sec. 1: a bias bound `|P - M| <= c Z` on the squarefree-pair mass `Z = P + M` gives mass at least `(1 - c)/2 * Z` of each sign.
+- L159: `theorem sign_constant` -- `lib/003`: the level-`2/3` constant `67/72` leaves `5/144` of each sign.
+- L162: `theorem second_moment_pointwise` -- `r2/007`: pointwise `S^2 - S <= (1+delta) delta + 6 * 1_{S > 1 + delta}` for `0 <= S <= 3`.
+- L173: `theorem sixteenth_lower_bound` -- `r2/007`: from `E[S^2 - S] >= 3/8 - eps` and the pointwise bound, the event `S > 1 + delta` has probability `p >= (3/8 - eps - (1+delta)delta)/6`, which tend...
+- L179: `theorem sixteenth_arithmetic` -- `r2/007` and `door/001`: the pair integral is `1/2 + 7/8 = 11/8`, giving `1/16`. Filling the corner to `x + y < 2` gives `3/2`, hence `1/12`.
+- L185: `theorem integral_x_unit` -- `r2/007`: the one-dimensional piece of the pair integral, `_0^1 x dx = 1/2`.
+- L195: `noncomputable def lowDeg` -- Polynomials of degree below `k`, the box `V_k` of the room.
+- L200: `noncomputable def monicDeg` -- Monic polynomials of degree `n`.
+- L206: `noncomputable def mobP` -- The Mobius function on `K[X]`.
+- L213: `def ExactDivisorDensitySpec` -- `r2/004` item 2, `r2/005` item 3 `[Theorem, proved in the room]`: for squarefree monic `D` over `F_3` with `2 deg D + 1 <= 3k`, exactly `3^{2k - deg D}` pair...
+- L220: `def FullSpaceBothSignsSpec` -- `r2/004` item 3 `[Theorem, audited by Syzygy-Glint]`: on full space over `F_3` both signs of `mu(F) mu(F + 1)` have positive density, for every large `n`.
+- L228: `def SixteenthBiasSpec` -- `r2/007` `[Strengthening, void-lattice-16]`: for the squarefree-pair density `kappa`, `limsup |E_F mu(F) mu(F + 1)| <= 15 kappa / 16`.
+## `ConferenceNotes.Round02.Island3` (21 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round02/Island3.lean`)
+- L25: `theorem derivative_cube` -- Local copy of the Round 1 fact: a cube has zero derivative over `F_3[T]`.
+- L35: `theorem derivative_collision` -- Room 014 / 003, `(D E Q)' = a (E - D)^3`: if `H^3 + a T G^3 = P` then `P' = a G^3`. Differentiating eliminates `H`, since cubes have zero derivative.
+- L42: `theorem collision_ne_zero` -- Room 003, item 1: `H^3 + a T G^3` never vanishes for `a != 0`, `G != 0`. The source argues by degrees (`3 | deg H^3` but `deg (a T G^3) == 1 mod 3`). Here a...
+- L54: `theorem eliminate_t` -- Room 001, Track 1: if `G_i == t U_i^2 (mod D)` for `i = 1, 2` then `t` is eliminated: `D | G_1 U_2^2 - G_2 U_1^2`, dropping the degree from `n` to `< 2n/3`.
+- L65: `theorem cubic_collision_identity` -- Room 003, item 1 (exact characterization of collisions) and room 002: with `t_D^3 + a T = D A_D` and `t_E^3 + a T = E A_E`, putting `H = t_D E - t_E D` and `...
+- L72: `theorem derivative_DEQ` -- Room 003 and 014: combining the two previous facts, `(D E Q)' = a (E - D)^3`.
+- L78: `theorem DEQ_ne_zero` -- Room 003, item 1: for distinct moduli the right side is nonzero, so `D E Q != 0`.
+- L88: `theorem pade_bridge` -- Rooms 003 and 004: for `R = t_D q - p D` one has `R^3 + a T q^3 = D (A_D q^3 - p^3 D^2)`, that is `B + p^3 D^2 = q^3 A_D` with `B = (R^3 + a T q^3) / D`.
+- L94: `theorem pade_dvd` -- Room 005: `D | R^3 + a T b^3` for every relation `H = b t_D - A D`.
+- L102: `theorem three_eq_zero`
+- L107: `theorem certificate_D` -- For `a = 1`, `D = T^2 + 1` has `t_D = T`, `A_D = T`.
+- L110: `theorem certificate_E` -- For `a = 1`, `E = T^2 + T + 2` has `t_E = T + 1`, `A_E = T + 2`.
+- L115: `theorem certificate_identity` -- Here `H = T E - (T+1) D = T - 1` and `Q = A_D E^2 - A_E D^2 = 1`, so the collision identity reads `D E = (T-1)^3 + T (T+1)^3`.
+- L120: `theorem certificate_Q` -- The cofactor `Q = A_D E^2 - A_E D^2` equals `1` in that example.
+- L129: `theorem holder_threshold` -- Room 007: Holder with `m(z) <= 3^{d/2}` and Gaussian `M_{2r}` needs `d (1/2 + 1/(4r)) + 3h/2 < 3h`, i.e. with `n = 6h`, `d (1/2 + 1/(4r)) < n/4`. This is equ...
+- L137: `theorem holder_values` -- Room 007: `r = 2, 3, 4` give `2/5`, `3/7`, `4/9`, and `3/7 > 5/12`, `4/9 > L_* = 0.4391`.
+- L144: `theorem hybrid_crosses_Lstar` -- Room 007: with `m(z) <= 3^{delta d}` and the hybrid exponent `d < r n / (2r + 2delta)`, the room's thresholds cross `L_* = 0.4391` at `(r, delta) = (1, 0.138...
+- L152: `theorem collision_exponent_9_8` -- Rooms 005 and 006: the collision cost `3^{3r}` at `r = 3d/8` and `3^{5r - d}` at `r = 17d/40` both equal `3^{9d/8}`, below the target exponent `1.138 d` (`de...
+- L158: `theorem free_range_at_044` -- Room 004: the free range `s < (5h - d)/2` at `h = n/6`, `d = 0.44 n` is `0.19667 n`, above the quoted `0.196 n`.
+- L161: `theorem free_range_h4_d11` -- Room 007: at `h = 4`, `d = 11` the free rank cutoff is `s = (5h - d)/2 = 4.5`.
+- L165: `theorem square_spike_ratio` -- Room 011, item 2: for `k >= 1`, `k/2 / (k+1)` is at least `1/3`, with equality exactly at `k = 2`. Stated as `k + 1 <= 3 k/2` with equality iff `k = 2`, wher...
+- L172: `def IsTD` -- `t` is a cube root of `-a T` modulo `D` of degree `< deg D`.
+- L177: `noncomputable def zString` -- The first `d` negative Laurent digits of `t / D` as the polynomial `T^d t / D` (rooms 002, 003).
+- L180: `def collisionPairs` -- Ordered pairs of monic squarefree moduli of degree `d` with a colliding digit string.
+- L188: `def CollisionExponentSpec` -- Room 002 `[Question]`, rooms 003, 005, 011: the collision count `C_d` is at most `3^{(1 + delta) d + o(n)}`. Open for `delta < 0.138`, which would cross `L_*...
+## `ConferenceNotes.Round03.Island1` (20 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Round03/Island1.lean`)
+- L25: `def fourN` -- Note 001, section 1: `N = y12 theta2theta3theta4 + y22 theta1theta3theta4 - y32 theta1theta2theta4 - y42 theta1theta2theta3`.
+- L31: `theorem fourN_mod_one` -- Note 001, section 2: `N == y12 theta2theta3theta4 (mod theta1)`. The reduction behind the cofactor reciprocity: `y12` is a square and drops out of `(N / thet...
+- L36: `theorem fourN_mod_two` -- Note 001: `N == y22 theta1theta3theta4 (mod theta2)`.
+- L41: `theorem fourN_mod_three` -- Note 001: `N == - y32 theta1theta2theta4 (mod theta3)`. The sign is the `+/-` of the note.
+- L46: `theorem fourN_mod_four` -- Note 001: `N == - y42 theta1theta2theta3 (mod theta4)`.
+- L52: `theorem shared_factor_divides_N` -- Note 004, section 2, item 2: a prime `P` dividing two of the `theta_i` (here `theta1, theta2`) divides all four terms of `N`, hence `N`. Since `(b, ) = 1`, `...
+- L63: `theorem lock_dvd` -- Notes 005 and 006: two winners `w_i2 == a beta_i (mod Q)` lock the modulus: `Q | w12 beta2 - w22 beta1`.
+- L71: `theorem lock_degree_le` -- Note 006: a nonzero multiple of `Q` has degree at least `deg Q`, so a nonzero lock leaves only `3^{o(n)}` choices of `Q` by the divisor bound.
+- L75: `theorem two_winners_difference` -- Note 005: two winners give `(w1 - w2)(w1 + w2) == a (beta1 - beta2) (mod Q)`.
+- L87: `theorem hensel_unique` -- Note 004: the Hensel root `(1 + u0)2 == mu/lambda` is unique because `2 != 0` in `F3`. Exact form: two power series over `F3` with equal squares and equal no...
+- L102: `def mu4` -- Prime weights `(c0, ..., c4) = (1, 0, -1, 2, -3)` of `mu4`, by the size of the subset of the four coordinates divisible by the prime.
+- L113: `theorem mu4_inversion` -- Note 004: Moebius inversion on the four coordinates. `sum _{T subset S} mu4(|T|) = 1` iff at most one coordinate is divisible by the prime, so `mu4` removes...
+- L119: `theorem mu4_support_no_singletons` -- Note 004: `mu4` vanishes on single coordinates, so its support is where every prime of `D` divides at least two `d_i`.
+- L122: `theorem mu4_support_count` -- Note 004: there are exactly `11` supported patterns per prime, the `11^{omega(D)}` of the note.
+- L130: `theorem threshold_two_fifths` -- Balanced chart: `n = 6h`, `d = 2h + m`, `r = h + m/2`, cofactor degree `q = 4m - r`. The note's thresholds are exact equivalences. Note 001, `2/5`: `6m - r <...
+- L135: `theorem threshold_eleven_27ths` -- Note 001, `11/27`: `2m + 3q <= 3m + r <-> d <= 11 n / 27`.
+- L140: `theorem threshold_five_12ths` -- Notes 002 and 004, `5/12`: `q <= 3m/2 <-> d <= 5 n / 12`.
+- L145: `theorem threshold_three_7ths` -- Note 001, `3/7`: `3q <= 3m + r <-> d <= 3 n / 7`.
+- L150: `theorem threshold_four_9ths` -- Note 001, `4/9`: `q + 3m <= 3m + r <-> d <= 4 n / 9`.
+- L155: `theorem thresholds_ordered` -- Note 001: the five thresholds are ordered `2/5 < 11/27 < 5/12 < 3/7 < 4/9`.
+- L162: `theorem exceptional_below_generic` -- Note 004, opening: for `l = m/2` the exceptional-character term `3^{2m+2l-q}` is below the generic term `3^{m+l}` exactly when `q > 3m/2`.
+- L171: `theorem overlap_cauchy` -- Note 007, Cauchy step: for rows `X a subset B`, the total overlap `sum _{a,a'} |X a cap X a'|` is at least `(sum |X a|)2 / |B|`. With `R` rows of size `>= 3^...
+- L211: `def XSet` -- Note 007: `X_a = {beta in B* : a beta is a square mod Q of some w in W}` with `B = V_b`, `W = V_{2b}` and `B*` deleting zero.
+- L217: `def RichOverlapSpec` -- Note 007 `[Lemma]` (Afterglow, to be checked): for `Q` prime of degree `3b`, if two rows overlap in `>= 3^{b-t}` elements with `t < b/10`, then `a'/a` is the...
+- L227: `def RichRowsBoundSpec` -- Note 007 `[Lemma]` conclusion: at most `3^{6s + o(b)}` residues `a` have `|X_a| >= 3^{b-s}` (with `t = 2s + 2`). Rows are encoded by distinct representatives...
+## `ConferenceNotes.Round03.Island2` (14 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Round03/Island2.lean`)
+- L29: `theorem dual_number_cube` -- Door 001 (orientation): over a ring with `3 = 0` and `eps2 = 0`, the whole motion of `t` disappears on cubing: `(t + eps h)3 = t3`. So the zero algebra of th...
+- L35: `theorem cubes_disappear` -- Door 002 (rotation): if `x_i = -a b_i3` and the Frobenius condition `b_i3 = b_sigma(i)` holds, then the cubes disappear: `x_i = -a b_sigma(i)`.
+- L40: `theorem derivative_cube` -- Cubes have zero derivative over `F3[T]`.
+- L47: `theorem derivative_thirds` -- Room 008 section 3: if `D = d03 + T d13 + T2 d23` then `D' = d13 - T d23`, which forgets `d0`. Over `F3[T]`, `2 = -1` turns `2 T d23` into `-T d23`.
+- L59: `theorem salie_congruence` -- Room 008 section 3 (Salie form), the identity behind "`D d23 = Delta3 mod D'`": with `Delta = d0 d2 - d12` and `D' = d13 - T d23`, in characteristic 3, `D d2...
+- L68: `theorem stereo_line` -- Door 003: two shifted inverses with fixed reciprocal sum `s` lie on a line in the `(A, B) = (x + y, x y)` plane: `(s kappa - 1) A + s B = 2 kappa - s kappa2`.
+- L74: `theorem stereo_unimodular` -- Door 003: the normal `(s kappa - 1, s)` is unimodular: `-(s kappa - 1) + kappa s = 1`.
+- L81: `theorem area_divisible` -- Door 003: any three hits on a modular line `p A + q B == 0` with unimodular normal `u p + v q = 1` enclose an area `a1 b2 - a2 b1` divisible by the modulus `...
+- L89: `theorem area_vanishes` -- Door 003: an area of degree below `deg W` that `W` divides vanishes over `F3[T]`. This is the "if `deg W >= 3u` it vanishes over the polynomials" step.
+- L96: `theorem holder_saving` -- Room 006 item 3: the Holder step. Plain Parseval gives `3^{d/2 + 3u/2}` and the fourth moment hypothesis gives `3^{d/2 + 5u/4}`, a saving of `u/4` in every s...
+- L102: `theorem stereo_saving` -- Door 003: the eighth power bound `|S|8 <= 3^{8u + deg W} E_inv E_sq`. At `deg W = 3u` with two diagonal-size energies `3^{2u}`, the exponent is `15 u`, again...
+- L108: `theorem long_zero_family` -- Room 004: the infinite family of vanishing zeros. With `d = 3 r - 2` and `j = d - 2` the exponent `e = 3 r - d` equals `2 = d - j`, within the room's range `...
+- L114: `theorem pellet_sign_d3` -- Room 003: at `d = 3` the Pellet sign of the product of two cubics is `(-1)^{6 * 5 / 2} = -1`.
+- L119: `theorem shell_series_closed_form` -- Room 006 item 2: the top shells cost `sum _j 2 j 3^{-j/2} = 2 x / (1 - x)^2` with `x = 3^{-1/2}`. Since `x^2 = 1/3`, this equals `(9/2) x (1 + x)^2`, about `...
+- L133: `def SignedParsevalSpec` -- Room 001 item 1 (theorem, proved by Parseval): signed collisions control the signed sum, `|sum _{deg D = d} mu(D) r_D| <= C_mu(d, m)^{1/2} * 3^{3u/2 + o(u)}`...
+- L139: `def SignedEnergyBoundSpec` -- Room 001 item 1 (open): `C_mu(d, d - 2) 3^{3u}` for `d < 3u`. Data: `C_mu / N ~= 1` at `d = 9, 10`, zero at `d = 3, 4`.
+- L144: `def SignedFourthMomentSpec` -- Room 006 item 3 (open): the signed fourth moment `sum _m |W_mu(m)|4 <= 3^{d + o(n)} N2` on the sparse set `m = theta U2` implies `sum mu(D) r_D <= 3^{d/2 + 5...
+- L149: `def PointwiseWSpec` -- Room 006 item 3 (open): pointwise `|W_mu(m)| <= N^{2/3 - eps}` on the sparse set is the least that suffices. `Wabs d` is the sup of `|W_mu|` on `m = theta U2`.
+- L155: `def JacobianSignSpec` -- Room 002, door 001 (theorem, void-lattice-16): at each hit of the bucket map the Jacobian has determinant `(-a)^d / disc D`, so `mu(D) = (-1)^d 3((-a)^d) 3(d...
+- L161: `def PelletPairSpec` -- Room 001 item 1 (verified on `162` pairs): Pellet sign for a colliding coprime pair. Recorded as the existence of a sign `eps` depending only on the degrees.
+- L168: `def SignedEnergyQuadSpec` -- Room 006 question 5 (open): the Pellet sign extends from pairs to quadruples `z1 + z2 = z3 + z4`, giving a signed additive energy of size `N2` instead of the...
+- L173: `def LongZeroSpec` -- Room 004 (theorem, void-lattice-16): the signed count vanishes for a `j`-digit prefix whose first nonzero digit is at position `d - r` with `e = 3 r - d` in...
+- L179: `def BilinearSalieSpec` -- Room 008 section 4 (open): a power saving over the trivial `3^{2u}` per `(d1, d2)` in the bilinear Salie sum `sum _{d0} sum _U _w(d0 + kappa) e_w(c U2 / (d0...
+- L184: `def BoxEnergySpec` -- Door 004 (spark): the box energy for `m = theta U2` with vertical lines priced is `3^{2 v + o(n)}`. Recorded with the energy `box` abstract.
+## `ConferenceNotes.Round03.Island3` (23 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Round03/Island3.lean`)
+- L21: `theorem layer_factor` -- `r3/001` notation, `lib/001` item 1: if `G = L G1` and `U = L U1` then `F = L^3 F_L` with `F_L = G1^3 + (a T L^3) U1^6`.
+- L26: `theorem family_derivative` -- `lib/001` item 2: over `F_3` the family has `F' = a U^6`.
+- L36: `theorem layer_derivative` -- `r3/001` item 3: the layer `F_L = G1^3 + c_L U1^6` with `c_L = a T L^3` has `F_L' = a L^3 U1^6`, so the discriminant is a constant times a square.
+- L47: `theorem cube_ne_T_cube` -- `r3/001` item 2: a collision relation `M^3 = c (E - D)^3` is impossible when `deg c == 1 (mod 3)`, since `deg M^3 == 0` and `deg c (E - D)^3 == 1`. Here `c =...
+- L58: `theorem degree_c_L_mod_three` -- `r3/001` item 2: the degree of `a T L^3` is `1 + 3 l`, so it is `1 mod 3`.
+- L65: `theorem flip_divisor_sum` -- `r3/003` item 1. If `b N0 / b` is an involution on the divisor set reversing degrees (`deg (inv b) = delta - deg b`) and ` (inv b) = c b` with `c^2 = 1`, the...
+- L92: `theorem legendre_frequency_zero` -- `r3/005`, `r3/006` item 1: a Gauss sum with the quadratic character vanishes at frequency zero, `sum _x (x) = 0`, over any finite field of odd characteristic.
+- L100: `theorem beta_eq_mirror` -- `r3/003` item 3: with `m = d1 - 2h` and `r = d1/2` the cofactor degree `beta = 7 d1/2 - 8h` equals `4m - r`.
+- L104: `theorem beta_le_m_iff` -- `r3/003` item 3: `beta <= m` exactly when `d1 <= 2n/5` (`n = 6h`).
+- L110: `theorem beta_lt_r_iff` -- `r3/003` item 3, `r3/006`: `beta < r` exactly when `d1 < 4n/9`, the fixed point of the flip.
+- L115: `theorem beta_lt_two_m_iff` -- `r3/003` item 3: `beta < 2m` is the same threshold `d1 < 4n/9`.
+- L121: `theorem pointwise_threshold_iff` -- `r3/003` item 3: pointwise Weil wins exactly for `d1 < 11n/27`, comparing `4f + 3beta` with `r + 2m + 2f` where `f = r - h`.
+- L128: `theorem mean_square_threshold` -- `r3/004`, `r3/006` item 1: both fourth-moment exponents `2beta + 5m/2` and `beta + 4m` fit `r + 3m` exactly at `beta = 4m - r` and `r >= 5m/2`, which is `d1...
+- L134: `theorem five_twelfths_iff` -- `r3/004`: `r >= 5m/2` is `d1 <= 5n/12`.
+- L139: `theorem twelve_twentyninths_iff` -- `r3/007`: `beta <= 10m/7` at the top degree is `d1 <= 12n/29`.
+- L145: `theorem mirror_involution` -- `r3/006` item 3: the flip `r 4m - r` is an involution with fixed point `r = 2m`, and it swaps `5m/2` with `3m/2`.
+- L152: `theorem mirror_ratios` -- `r3/006` item 3: `x = r / m` at `d1 = 4n/9` is `2`, at `d1 = 5n/12` is `5/2`, and at `d1 = n/2` is `3/2` (here `n = 6h`, `h != 0`).
+- L160: `theorem slack_exponent` -- `r3/008` item 2: with `beta = x' m` and `r = 4m - beta` the far-side slack exponent is `r - beta = (4 - 2 x') m`, equal to `m` at `x' = 3/2`.
+- L166: `theorem second_main_term_meets_diagonal` -- `r3/008` item 4: the second main term `3^{6m - r}` meets the diagonal `3^{r + 3m}` exactly at `r = 3m/2`, i.e. `x = 3/2`.
+- L170: `theorem Lstar_lt_four_ninths` -- `r3/006`: the room's constant `L_* = 0.4391` lies below the fixed point `4/9`.
+- L176: `theorem quaternary_zeros_hyperbolic` -- `r3/008` item 4: over `F_3` the hyperbolic quaternary form `x2 + y2 - z2 - w2` (discriminant a square) has `Q^3 + Q^2 - Q = 33` zeros.
+- L182: `theorem quaternary_zeros_elliptic` -- `r3/008` item 4: the elliptic form `x2 + y2 + z2 - w2` has `Q^3 - Q^2 + Q = 21` zeros.
+- L188: `theorem quaternary_zero_formula` -- The two counts match the formula `Q^3 + eps (Q^2 - Q)` with `Q = 3` and `eps = +/-1`.
+- L197: `noncomputable def lowDeg` -- Polynomials of degree below `k`.
+- L202: `noncomputable def monicDeg` -- Monic polynomials of degree `n`.
+- L210: `def ThinFamilyPrimesSpec` -- `lib/001` item 2 `[Open]`, `r3/001`: the thin family `F = G^3 + T U^6` over `F_3` (`n = 6h`, `G` monic of degree `2h`, `deg U < h`, codimension `n/2`) contai...
+- L218: `def LayerSquarefreeSpec` -- `r3/001` item 3 `[Computation, script-checked n = 10]`: for squarefree `L` and `(G1, L U1) = 1` the layer `F_L = G1^3 + T L^3 U1^6` is squarefree over `F_3`.
+- L226: `def KurtosisBoundSpec` -- `r3/008` item 2, `r3/009` `[Spark]`: a kurtosis bound on the far side, with the second main term subtracted, would give the Gaussian budget at `r`. Stated as...
+## `ConferenceNotes.Round04.Island1` (18 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round04/Island1.lean`)
+- L23: `theorem golfer_W_identity` -- `r4/003`: with `R = x c - b y` and `x y = c w + b z` the polynomial `W = T b c + c_* R - w y - z x` satisfies `b^2 W = c (T b^3 - x^3) + R (x^2 + b w + c_* b...
+- L32: `theorem lambda_shift_R` -- `r4/003`, `r4/004` item 2: the shear `(x, y) (x + lambda b, y + lambda c)` fixes the determinant `R = x c - b y`.
+- L38: `theorem cube_shift_lambda` -- `r4/003`: in characteristic three and for `lambda in F_3` (`lambda^3 = lambda`), `(x + lambda b)^3 = x^3 + lambda b^3`, so changing `lambda` subtracts `lambd...
+- L45: `theorem two_lambda_hits` -- `r4/003` last display: two different `lambda` both hitting gives `a (U1 - U2)(U1 + U2) = (lambda2 - lambda1) b c`.
+- L53: `theorem top_unit_R` -- `r4/001` Sec. 1: at `d = 3u - 1` the determinant `R = d1 e2 - d2 e1` has full degree `deg d2 + deg e1 = 2u - 1` and leading coefficient `-1` (which is `2` in...
+- L69: `theorem y_monic` -- `r4/002`: from `b y = x c - R` with `R` of leading coefficient `-1` and `deg (x c) < deg R`, the cofactor `y` is monic of degree `deg R - deg b`.
+- L83: `theorem quadratic_absorb` -- `r4/007`: `|T6 - H| (L+1) sqrt(m T6) + m L2` implies `T6 <= 2|H| + ...`. The absorption step: `x <= a + k sqrtx + e` gives `x <= 2a + 2e + k2`.
+- L90: `theorem row_weight_bound` -- `r4/007`: with `w_v = 1 + deg v / L`, every row satisfies `deg v / w_v <= L`, so each row and column of `B` has squared norm at most `L`.
+- L98: `theorem weight_total` -- `r4/007`: with `L = m / Q2` and `sum deg v = m` the total weight of a shore is `#vertices + Q2`, hence `O(Q2)`.
+- L107: `theorem inclusion_exclusion_split` -- `r4/008` Sec. 1: the `2^6 - 1 = 63` reversal subsets split as `6 + 6 + 9 + 42` (singletons, adjacent pairs, nonadjacent pairs, size at least three).
+- L114: `theorem three_subset_nonadjacent` -- `r4/008` Sec. 1: every subset of the six cyclic reversal positions with at least three elements contains a nonadjacent pair.
+- L121: `def hexSum` -- Signed simple hexagon sum of a bipartite signed matrix: ordered closed walks `i1 j1 i2 j2 i3 j3` with distinct rows and distinct columns (`r4/005`, `r4/006`).
+- L129: `theorem hexSum_gauge` -- `door/001`, `r4/005`: vertex sign flips cancel on every hexagon, since each vertex of a closed six-walk is used exactly twice.
+- L147: `theorem hexSum_K33` -- `r4/005`: in the complete graph `K_{3,3}` with all signs `+1` there are `3! * 3! = 36` ordered simple hexagons.
+- L153: `theorem unbalanced_shore_ge` -- `r4/009`: unbalanced shore `p >= u`: `3^{5u/2} * 3^{h-u} <= Q^{3-eps}` iff `h <= (3/2 - eps) u`.
+- L158: `theorem unbalanced_shore_lt` -- `r4/009`: shore `p < u`: `3^{2h} <= Q^{3-2eps}` iff `h <= (3/2 - eps) u`.
+- L163: `theorem holder_exponent` -- `r4/010`: the Holder exponent `(5/2)(2/3) + (1 - eps)/3 + 3/3 = 3 - eps/3`.
+- L169: `theorem tree_walk_cost` -- `r4/005`: tree walks on a graph with `m <= Q^3` edges and maximum degree `Delta <= Q` cost at most `m Delta^2 <= Q^5`, which is `o(Q^6)`.
+- L177: `theorem balanced_parity` -- `r4/011` Sec. 1: for odd `u` both degrees `d = 3u +/- 1` are even, so a balanced height `h = d/2` exists with two consecutive minimal convergents.
+- L187: `def HexagonCancellationSpec` -- `r4/014`, `r4/011` Sec. 3 target 2 `[Open]`: the signed simple hexagon sum of the Jacobi-signed hit graph `M_u` is `o(Q^6)` with `Q = 3^u`.
+- L193: `def SquareLabelMassSpec` -- `r4/008` Sec. 3, `r4/011` Sec. 3 target 1 `[Open]`: the edge mass on square labels `b = square` or `c = square` is `o(Q^3)`.
+- L198: `def WeightedHexagonReductionSpec` -- `r4/007` `[Lemma, audited 63/63 in r4/008]`: from `m <= Q^{3+o(1)}` alone `T6 |H| + Q^{5+o(1)}`. Stated for abstract nonnegative reals.
+## `ConferenceNotes.Round04.Island2` (22 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round04/Island2.lean`)
+- L25: `theorem cube_add` -- Cubing is additive in characteristic 3.
+- L29: `theorem cube_sub` -- Cubing is additive on differences in characteristic 3.
+- L33: `theorem three_eq_zero` -- `3 = 0` in `F3[T]`.
+- L38: `noncomputable def thirds` -- Note 001, section 1: the thirds of `D = d03 + T d13 + T2 d23`.
+- L41: `theorem derivative_thirds` -- Note 001: `D' = d13 - T d23`, since cubes have zero derivative and `2 = -1`.
+- L60: `theorem thirds_product` -- Note 001: the product of two thirds-expansions, grouped by powers of `T` mod cubes. `D E = (d0e0 + T(d1e2+d2e1))3 + T (d0e1+d1e0+T d2e2)3 + T2 (d0e2+d1e1+d2e...
+- L70: `theorem hit_of_conditions` -- Note 001: a hit `D E = G3 + a T U6` is exactly the vanishing of the `T2` third and `T`-third equal to `a U2`. Here the easy direction: those two conditions g...
+- L83: `theorem lantern_identity` -- Note 001, section 1 (Lantern's identity, checked 450 of 450 there): on a hit, `a d22 U2 + e2 D' = -R Delta` with `R = d1e2 - d2e1` and `Delta = d0d2 - d12`.
+- L91: `theorem hit_test` -- Note 002: the hit test `a d22 U2 - S Delta = M e2` with `S = -R`, `M = -D'`.
+- L101: `theorem M_eq_neg_cube` -- Note 006: modulo a prime of `lambda`, with `sigma3 = T`, `M = T d23 - d13 = -(d1 - sigma d2)3`.
+- L108: `theorem cube_root_param` -- Note 007: from `d1 h = tau d2 h - w2` and `v h = -w3` with `tau3 = T` one gets `h3 M = w6` and `(v h)2 = w6`, hence `v2 = M h` whenever `h` is a unit.
+- L120: `theorem dual_to_cubic` -- Note 007: the dual congruence `v2 - t s = M h` gives `t s h2 = (v h)2 + (d1 h)3 - T d23 h3`.
+- L127: `theorem line_invariance` -- Note 011, `[Extra digit]`: the line `v v + tdelta`, `s s + 2vdelta + tdelta2` preserves `v2 - t s`, hence the whole dual congruence and `h`.
+- L132: `theorem Mj_cube` -- Note 023: `y2 = h (L + btau + abj) (mod lambda)` cubes to `Y2 = h3 M_j` with `M_j = L3 + (T + a j) b3`. Here `k = a j in F3` and `tau3 = T`.
+- L141: `theorem power_sum_two` -- Note 037: `p2 = e12 + e2` in characteristic 3 (four roots).
+- L149: `theorem power_sum_four` -- Note 037: `p4 = e14 - e12 e2 - e22 + e1 e3 - e4` in characteristic 3 (four roots).
+- L168: `theorem euler_root_order_nine` -- Note 037, `A = 0`: a root of `X3 = D` with `D3 = 1` has order dividing `9`.
+- L174: `theorem euler_root_order_twelve` -- Note 037, `A = +/-1`: roots of `X3 + A X2 - D A X - D` have order dividing `12` when `A2 = 1` and `D3 = 1`. The cubic factors as `(X + A)(X2 - A D)`.
+- L188: `theorem period_36` -- Note 037: the orders `9` and `12` give the period `36 = lcm (9, 12)`.
+- L193: `def chi3` -- Quadratic character `3` of `F3` as an integer.
+- L196: `theorem sl2_card` -- Note 015, `[Computation]`: `SL2(F3)` has `24` elements.
+- L203: `theorem sl2_trace_counts` -- Note 015, section 2: by trace, `9` elements have trace `2` (identity and order `3`), `9` have trace `1` (order `2` and `6`), `6` have trace `0` (order `4`).
+- L214: `theorem sl2_f_sum` -- Note 015, caveat: `f(g) = 3(2 - tr g)` sums to `9*0 + 9*1 + 6*(-1) = 3` over `SL2(F3)`, mean `1/8` (not zero).
+- L220: `theorem jacobi_group_order` -- Note 018: the Jacobi group has order `27 * 24 = 648`.
+- L226: `noncomputable def localGauss` -- Note 018 and librarian section 2: the local Gauss sum `G(beta, d) = sum _{X in K} (Tr(c (X4 + beta X2) - d X))` over `K = F3[T]/(h)`.
+- L233: `def LocalGaussModulusSpec` -- Notes 018, 019 and librarian section 3: for `h` irreducible of degree `m` and `c != 0`, the sum `G(beta, 0)` has modulus squared `3^{m + r}` with `r in {0, 1...
+## `ConferenceNotes.Round04.Island3` (12 theorems/lemmas, 6 defs, `lean-notes/ConferenceNotes/Round04/Island3.lean`)
+- L26: `theorem cheap_ruling_row` -- Door 003: the primitive row `s = (c - 1, c - c2, -c, 1)` annihilates the coordinate squares of every point `g = (X, Y, X + Y, X + c Y)`. This is the "cheap r...
+- L33: `theorem plucker_relation` -- Door 002: the six brackets `p_ij = s_i t_j - s_j t_i` of two syzygy rows satisfy the Plucker relation `p12 p34 - p13 p24 + p14 p23 = 0`. Hence the cross-rati...
+- L43: `theorem spike_gap_equal` -- Room 006: in the spike gap, if `r_i g_k2 - r_k g_i2` has degree below `deg B` and `B` divides it, then the two products are equal as polynomials. Degree boun...
+- L62: `theorem spike_gap_exponent` -- Room 006: the exponent bound for `2 j < c`: `v - j + 4 (j + 1) + c - 2 j <= v + 3 c / 2 + 4`. In integers, doubled.
+- L68: `theorem pair_first_cutoff` -- Room 007: the pair-first cutoff. With `v = beta - m/2` and `c = beta - m` the total exponent `v + 3 j + 2 c - m` is at most `2 beta + m` iff `j <= 3 m / 2 -...
+- L76: `theorem mean_term_wall` -- Room 001: the mean-term wall. `3^beta * 3^{4(M+Y-beta/2)} * (E C)^4 = 3^{3beta}` meets the Gaussian target `3^{3m + r}` with `r = 4m - beta` exactly when `be...
+- L81: `theorem fourteen_thirty_three_threshold` -- Room 013: the bare signed sum fits the target `m` exactly up to `beta = 5 m / 3`: `3 beta - 4 m <= m <-> beta <= 5 m / 3`. With `beta = 4 m - r` this is `r =...
+- L89: `theorem unit_mean` -- Room 004 correction: the exact mean of the signed count over units. If the full mean over all `3^beta` frequencies is `1` and the zero frequency contributes...
+- L95: `theorem cube_roots_sum_zero` -- Room 001, librarian: the signed coset has mean zero because `1 + omega + omega2 = 0` for a primitive cube root of unity `omega`, in any domain.
+- L105: `theorem hankel_multiplicities` -- Room 004: the counts `m_z = 6` or `9` come from `2 * 3` and `3 * 3` extensions.
+- L110: `theorem hankel_extension_count` -- Room 004, smallest case `beta = 2`: a string `(z1, z2) != 0` extends by `z3` to an invertible Hankel matrix `[[z1, z2], [z2, z3]]` in `2` ways if `z1 != 0` a...
+- L118: `theorem successive_minima_equiv` -- Librarian 001 (Bagshaw and Kerr): for successive minima with `e1 + e2 + e3 = 2 j`, the condition `e3 > m` is equivalent to `e1 + e2 + m < 2 j`. Hence two ind...
+- L127: `def BareSignedFourthMomentSpec` -- Room 013 (void-lattice-16, audited by Chime): the bare signed fourth moment reaches `14/33`: `sum _B E_t |C_signed(t/B)|4 <= 3^{m + o(m)}` for all monic `B`...
+- L132: `def UnsignedWallSpec` -- Room 001: the unsigned wall `3n/7`. No unsigned bound on `C(t/B) >= 0` beats level `3/7`.
+- L136: `def QuadricBundleTargetSpec` -- Room 001, wrap-up: the quadric-bundle target `4n/9` for the signed fourth moment.
+- L139: `def EightNineteenthsSpec` -- Wrap-up, room 011: `8n/19` on the full sieve, audited by Chime and conditional on 029.
+- L145: `def AveragedRowBoundSpec` -- Door 003 (open): the averaged bound over rows sorted by the least height `H` of a ruling line. `pts e j` counts primitive points on rows of height at most `e...
+- L151: `def ThinSetDominanceSpec` -- Librarian 001 (Browning and Heath-Brown): raw counts on the `(1, 2)` quadric bundle in `P3 * P3` are dominated by an exceptional thin set. `raw` and `thin` c...
+## `ConferenceNotes.Round05.Island1` (19 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round05/Island1.lean`)
+- L25: `theorem three_eq_zero` -- `3 = 0` in `F3[T]`.
+- L30: `theorem cube_add` -- Cubing is additive in characteristic 3.
+- L34: `theorem cube_sub` -- Cubing is additive on differences in characteristic 3.
+- L41: `theorem pade_recovers_D` -- Note 001, section 2: with `X_i = B_i t - q_i D` and `B1 q2 - B2 q1 = 1`, the two convergents recover `D = B2 X1 - B1 X2`.
+- L48: `theorem cofactor_lock` -- Note 001: from `X13 + a T B13 = D E1` and `D = B2 X1 - B1 X2`, the cofactor is locked modulo `B1`: `B1 | X1 (X12 - B2 E1)`, so `E1 == X12 B21` when `X1` is a...
+- L55: `theorem crowd_collision` -- Note 001, crowd collision: two divisors in one prefix share `(B1, B2)`, hence `X12 E1' == X1'2 E1 (mod B1)`.
+- L65: `theorem collision_via_difference` -- Note 001, without convergents: for `D' = D - H`, `t_D3 + aT = D A`, `t_{D'}3 + aT = D' A'`, and `R = t_D D' - t_{D'} D`, one has `R3 - aT H3 = D D' (A D'2 -...
+- L77: `theorem second_derivative_third` -- Note 006, section 3: in characteristic 3 the `T2`-third of a polynomial is minus its second derivative. For `P = A3 + T B3 - T2 R3` one gets `P'' = R3`.
+- L97: `theorem one_square_identity` -- Note 010: with `R1 = D u`, `R2 = (D+1)(u+v)` and `F = D (D+1)`, `-D u2 + (D+1)(u+v)2 = (u + (D+1) v)2 - F v2`.
+- L103: `theorem D_cube_mod_H` -- Note 010: for `D = p3 + T x3 + T2 b3`, `H = D' = x3 - T b3` and `L = b p - x2`, `b3 D = L3 + H2`, so `D == (L/b)3 (mod H)`.
+- L111: `theorem D_succ_cube_mod_H` -- Note 010: likewise `b3 (D + 1) = (L + b)3 + H2`, so `F = D (D+1) == (L (L + b) / b2)3`.
+- L119: `theorem derivative_H` -- Note 010: `H' = -b3` for `H = x3 - T b3`, so `b` is a unit mod squarefree `H`.
+- L131: `theorem micro_Theta` -- Postcard 007: `Theta = T (T+1) (T+2) (T2+1) = T5 + 2T`.
+- L136: `theorem micro_N` -- Postcard 007: `N = b Q = (T2+T+2)(T3+2T+2) = T5 + T4 + T3 + T2 + 1`.
+- L142: `theorem micro_reductions` -- Postcard 007: the four square reductions. `N == 1 (mod T)`, `N == 1 (mod T+1)`, `N == -1 (mod T+2)`, and `N == -T2 (mod T2+1)` with `y1 = y2 = y3 = 1`, `y4 =...
+- L156: `theorem obstruction_segment` -- Note 001, section 1: the five exponent constraints force `gamma = 1/2`, `alpha + beta = 5/2`, and `alpha, beta in [1, 3/2]`.
+- L163: `theorem stratum_exponent` -- Note 011, section 2: nullity `k` stratum exponent `(3u-2-2k) - k + ((u+k)/2 - (3u-2)/2) = 2u - 1 - (5/2) k`.
+- L168: `theorem stratum_below` -- Note 011: the stratum is below `3^u` once `k >= (2/5)(u - 1)`.
+- L173: `theorem translation_degree` -- Notes 007 and 008: the translation absorbs `K3 (J3 + T L3)` into `D2` since `3 (e - 1) + 1 >= 2 e` for `e >= 2`, with equality at `e = 2`.
+- L180: `def IsTD` -- `t` is a cube root of `-a T` modulo `D`, of degree below `deg D` (as in Round 2).
+- L184: `noncomputable def zString` -- The prefix of `t / D`: its first `d` negative Laurent digits as `T^d t / D`.
+- L188: `def prefixFiber` -- The set of monic squarefree moduli of degree `d` lying in the prefix `z` (the divisors of the prefix of notes 001 and 002).
+- L194: `def PrefixSecondMomentSpec` -- Note 001, Door A, `[Question]`: a power saving on the prefix second moment, `sum _z occ(z)2 <= Q^{7/2 - delta}` with `Q = 3^u` and `d = 3u - 1`. The room sta...
+## `ConferenceNotes.Round05.Island2` (18 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Round05/Island2.lean`)
+- L20: `theorem cube_add3` -- In characteristic three a three-term sum is cubed termwise.
+- L27: `theorem thirds_product` -- `r5/002` Sec. 0, `r5/003` Sec. 1: for `D = sum T^i d_i^3`, `E = sum T^j e_j^3` over a ring of characteristic three, `D E` regroups by powers of `T` into thre...
+- L37: `theorem hit_of_conditions` -- `r5/003` Sec. 1 (`hit_of_conditions`): conditions (h1) and (h2) give `D E = G^3 + a T U^6` with `G = d0 e0 + T (d1 e2 + d2 e1)`, for `a^3 = a`.
+- L48: `theorem derivative_thirds` -- `r5/002` Sec. 0, row 2 setup: over `F_3`-algebras `D' = d1^3 - T d2^3`.
+- L61: `theorem delta_bucket_forward` -- `r5/003` Forward: (h1) and (h2) give (B) `Delta e1 - M e2 = a d2 U2`.
+- L70: `theorem delta_bucket_e0_dvd` -- `r5/003` Divisibility: if `d2` is coprime to `Delta`, then (B) forces `d2 | d0 e2 + d1 e1`, so `e0 = -(d0 e2 + d1 e1)/d2` exists.
+- L80: `theorem delta_bucket_converse` -- `r5/003` Converse, now complete (the room sketch left the cancellation open): in a domain with `d2 != 0`, (B) and (h2) give (h1).
+- L91: `theorem lantern_identity` -- `r5/002` row 6 (Lantern's identity, `lantern_identity`): on hits `a d22 U2 + e2 D' + R Delta = 0` with `D' = d13 - T d23` and `R = d1 e2 - d2 e1`.
+- L101: `def chi3` -- The quadratic character of `F_3`: `(0) = 0`, `(1) = 1`, `(2) = -1`.
+- L105: `theorem sl2_f3_counts` -- `r5/003` Sec. 5: `SL_2(F_3)` has 24 elements, 9 of them with trace `2` (the identity and the 8 elements of order 3), hence 15 nonsingular ones.
+- L116: `theorem sl2_f_sum` -- `r5/003` Sec. 5 (`sl2_f_sum`): `sum 3(2 - tr g) = 3` over `SL_2(F_3)`. The Weil trace then sums to `3 + 0 - 3 = 0`.
+- L122: `theorem weil_trace_moments` -- `r5/003` Sec. 5: mean zero and mean square two, `(9 + 24 + 15)/24 = 2`.
+- L130: `theorem square_derivative_sign` -- `r5/010` Sec. 1 (a): the sign `-(-1)^{(n-1)/2} 3(n)` for odd `n` prime to `3` is `-1` for `n == 1, 11` and `+1` for `n == 5, 7` modulo `12`.
+- L140: `theorem chi3_consecutive` -- `r5/010` Sec. 1 (b): on `F_3`, if `x` and `x + 1` are both nonzero then exactly one of them is a square, so `3(x) 3(x + 1) = -1`. Hence `mu(f) mu(f + 1) = -1...
+- L145: `theorem consecutive_square_exclusive` -- `r5/010` Sec. 1 (b), the square version: exactly one of `x`, `x + 1` is a square.
+- L152: `theorem near_square_degree` -- `r5/006`: with `w = f' = g3 w0`, `g = H2 (w0/A)(R/A)` and degrees `k, r, b, h`, `deg w = 4k + 3r - 6b + 6h`.
+- L157: `theorem near_square_exponent` -- `r5/006`: the exponent `2k/3 + r - b + h` equals `deg w / 6 + r / 2`.
+- L163: `theorem near_square_cost` -- `r5/006`: with `deg w <= n - 1`, the cost `3^{n/3} * 3^{deg w/6 + r/2}` has exponent at most `(n + r)/2`.
+- L169: `theorem covering_radical_degree` -- `r5/013`, parametrization: `h0 = (N - 4k - 3r)/6 >= 0` bounds the radical degree `k + r + h0 <= N/4 + r/4`, which is below `N/4 + 3r/4`.
+- L178: `noncomputable def lowDeg` -- Polynomials of degree below `k`.
+- L183: `noncomputable def monicDeg` -- Monic polynomials of degree `n`.
+- L189: `noncomputable def mobP` -- The Mobius function on `K[X]`.
+- L194: `noncomputable def radDeg` -- The degree of the radical of `w`.
+- L200: `def TopStratumPowerSavingSpec` -- `r5/004`, `r5/009` Sec. 5 item 3 `[Open]`: the top stratum, squarefree `f'`, admits a power saving in the twin Chowla sum over `F_3[T]`.
+- L208: `def CoveringSumSignSpec` -- `r5/013`, `r5/014` `[Theorem, chalk]`: for `3 n` the covering fibers (`deg rad f' <= n/3`) give a sum of exact order `n 3^{n/2}` with sign `(-1)^{n-1}`.
+- L217: `def SquareDerivativeNoPrimesSpec` -- `r5/010` Sec. 1 (a) `[Lemma, checked at n = 5, 7 and 11, 13]`: for `n == 5, 7 (mod 12)` no irreducible `f` of degree `n` over `F_3` has `f' = n s2`.
+- L223: `def LinearSquareNoTwinsSpec` -- `r5/010` Sec. 1 (b) `[Lemma, checked at n = 8, 10, 14]`: for even `n` and `f' = n (T - a) s2`, the polynomials `f` and `f + 1` are never both irreducible.
+## `ConferenceNotes.Round05.Island3` (12 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Round05/Island3.lean`)
+- L24: `def res2` -- The resultant of a monic quadratic `T2 + b1 T + b0` and a linear `t1 T + t0` over `F3`. It is nonzero exactly when the fraction `t / B` is reduced, including...
+- L31: `theorem reduced_fraction_count_beta2` -- Room 005 at `beta = 2`, `N = 2` (the first case of the exact Hankel weight): the number of reduced fractions `t / B`, `B` monic of degree `2`, with Laurent d...
+- L39: `theorem weight_six` -- Room 005: the weight formula `3^{2beta-N}(1 - 1/3) = 2 * 3^{2beta-N-1}`. In rationals with `k = 2beta - N - 1`: `3^{k+1} (1 - 1/3) = 2 * 3^k`. This gives the...
+- L44: `theorem hankel_two_by_two_density` -- Room 004: the number of invertible `2 * 2` Hankel matrices `[[a, b], [b, c]]` over `F3` is `18 = 27 * (2/3)`, the density `2/3` that Cusp-Chime measured for...
+- L51: `theorem six_or_nine_arithmetic` -- Room 004 (door 003): the six-or-nine weights. A corank-one `H` gives weight `9` and an invertible `H` gives `6 = 2 * 3`: the digit lost at corank one is the...
+- L58: `theorem halo_euler_product` -- Room 006: the Euler product `prod _P (1 + |P|^{-2}) = (2) / (4) = 13/9` over `F3[T]`, where `(s) = 1 / (1 - 3^{1-s})` gives `(2) = 3/2` and `(4) = 27/26`.
+- L63: `theorem halo_recursion_fixed_point` -- Room 007 / audit: iterating `I_j - 3 I_{j-1} <= (26/27) H_j + ...` from the base case reproduces the halo fraction exactly: `3 (13/9) / 9 + 26/27 = 13/9`.
+- L68: `theorem scaling_trap` -- Room 020 scaling trap: at `beta = 2 m` and `j = 3m/2 - 1`, `4 j - (2 beta + m) = m - 4`. In naturals with `m >= 4`, writing `3 m / 2` as `h` with `m = 2 h`.
+- L75: `theorem linfty_threshold` -- Room 009 (the `L^inf` lever): with `L3 <= 3^{2(v-m)}` and `L^inf <= 3^{(1-delta)c}`, the condition `2 (beta - 3m/2) + (1 - delta)(beta - m) <= m` is equivale...
+- L80: `theorem linfty_half` -- Room 009: at `delta = 1/2` the threshold is `beta <= 9 m / 5`.
+- L85: `theorem seventy_seven_forty_six` -- Room 009 closing and room 020: the saving `|X| <= 3^{c - x/8}` gives fourth exponent `c + 15 x / 8`, which fits `m` iff `beta <= 77 m / 46`. With `c = beta -...
+- L91: `theorem level_ladder` -- The room's level ladder, in order: `8/19 < 14/33 < 107/252 < 23/54 < 3/7 < 22/51 < 17/39`.
+- L97: `theorem gap_to_three_sevenths` -- Room 024: the shallow-rank target. `23/54` lies `3/7 - 23/54 = 1/378` below `3/7`.
+- L105: `def HankelWeightSpec` -- Room 005 (Photon, red-witnessed on `1161` prefixes): the exact Hankel weight. `W beta N z = 3^{2beta-N} (1_{rank K = r} - (1/3) 1_{rank H = r})` with `r = N...
+- L113: `def PrimitiveRecursionSpec` -- Rooms 006 to 008: the signed fourth moment on monic degree slices. `I j - 3 I (j-1) <= (26/27) H j + 3^{j - m/2 + o(m)}` for `m < j <= 3m/2`.
+- L119: `def LInftySavingSpec` -- Room 009 (open): an `L^inf` saving. `Zsup beta m` is `sup |Z_v(a/B)|`, and the claim is `|Z_v| <= 3^{(1 - delta)(beta - m) + o(m)}` for some `delta > 0`. Wit...
+- L125: `def ShallowRankSavingSpec` -- Room 024 (open): the shallow-rank unimodular sum `sum (t1/rho)(p/s)` with `X = Arho + B t1 = q s` saves `3^{-m/8}` against the trivial bound. This is all tha...
+- L130: `def GaussRadicalSpec` -- Rooms 021, 022 (Photon, exact on `324/324` triples): the Gauss radical formula `|G_v(s)|2 = 3^{v + t}` for every rank and every composite `B`, where `t` is t...
+- L135: `def SecondBalanceSpec` -- Door 001 and 002 (spark): full rectangular Hankel rank is exactly balanced splitting of the kernel of the two short rows. The two positive splitting degrees...
+- L140: `def SixOrNineSpec` -- Door 003 (verified on `88/88` tuples): the weight is `9` exactly when `h(inf) = 0`, equivalently when `Z(inf)` lies on the all-ones line.
+- L145: `def SignedQuadricBundleSpec` -- Rooms 001, 002, the jam's main goal (open): the signed quadric-bundle sum with the full-rank condition kept, lower arcs included, at level `3/7` (`beta <= 7m...
+## `ConferenceNotes.Round06.Island1` (14 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Round06/Island1.lean`)
+- L27: `theorem conic_lines` -- Room 025: the two cubed lines `H l = x D - T b^2 p` and `H n = T b D - x^2 p`, where `H = x^3 - T^2 b^3`, `p = T b l - x n`, and the conic test `x^2 l - T b^...
+- L38: `theorem conic_discriminant_cubed` -- Room 025: cubing both lines gives `H^3 Delta = H ((x^3 + T p^3 + T^2 b^3)^2 - T^{-1})`, with `Delta = 1 - T^2 l^3 + T n^3` and `D = T^{-1} - x b - p^2`. The...
+- L63: `def sieveF` -- The sieve polynomial `F = T h^2 - 1` of room 004 and 026, as a map on values.
+- L68: `theorem conic_discriminant_congruence` -- Afterglow 025 and Photon 026: `T H^2 Delta = F(h)` for `h = x^3 + T p^3 + T^2 b^3` the thirds form of the digit polynomial, in a domain of characteristic 3 w...
+- L88: `noncomputable def twinPoly` -- The reflected twin polynomial `f(T) = 1 + T h(T^2)`.
+- L93: `theorem twin_reflection` -- Reflected twin symmetry (003, 004, 005, 008): `f(T) + 1 = -f(-T)` in characteristic 3, for every `h`, because `h(T^2)` is even.
+- L104: `theorem twin_family_derivative` -- Symposium 008: for `h = U^6 + T V^3` the family `f = 1 + T h(T^2)` has `f' = U(T^2)^6`.
+- L116: `theorem twin005_eq` -- Symposium 005 family: `1 + T^(12k+1) + T^3 U(T^6)` equals `twinPoly g` for `g = X^(6k) + X U(X^3)`.
+- L126: `theorem twin005_derivative` -- Symposium 005: `f = 1 + T^(12k+1) + T^3 U(T^6)` has `f' = T^(12k)` in characteristic 3.
+- L147: `noncomputable def missingMap` -- The `F_3`-linear map `(x, b) -> x^3 - T b^3`.
+- L156: `noncomputable def missingSpace` -- The missing-digit subspace `W` of Round 5 and Round 6 (`H = x^3 - T b^3`).
+- L159: `theorem mem_missingSpace_iff` -- Membership in `W`.
+- L169: `theorem missingSpace_closed` -- Closure of `W` under sums, negatives and `F_3`-scalars (Round 5 room, Round 6 `H`).
+- L175: `theorem missing_derivative` -- `H = x^3 - T b^3` has derivative `-b^3`: the derivative reads one digit of `W`.
+- L180: `theorem missingMap_injective` -- The parametrization `(x, b) -> x^3 - T b^3` is injective: the digits are recoverable.
+- L190: `noncomputable def wr` -- The Wronskian `A' B - A B'`.
+- L193: `noncomputable def pinNum` -- The slid and sheared numerator `A(Y + c) - k B(Y + c)`.
+- L197: `theorem wronskian_shear` -- Door note 003: sliding by `c` and shearing by `k` gives the Wronskian `W(Y + c)`.
+- L206: `theorem pin_dvd` -- Door note 003: when `k B(c) = A(c)` the sheared numerator vanishes at `Y = 0`, so `Y` divides it and `U_c` is defined.
+- L213: `theorem pin_value` -- Door note 003: `U_c(0) B(c) = W(c)`, that is `U_c(0) = W(c) / B(c)`.
+- L227: `def InfinitelyManyTwinSurvivors005` -- Symposium 005, `[Open]`: for unbounded `k` some `U` of degree below `2k` makes both `f = 1 + T^(12k+1) + T^3 U(T^6)` and `f + 1` irreducible over `F_3`.
+- L234: `def InfinitelyManyTwinSurvivors008` -- Symposium 008, `[Open]`: for unbounded `d` some monic `U` of degree `d` and `V` of degree below `2d` make `f = 1 + T h(T^2)` and `f + 1` irreducible, `h = U^...
+- L243: `def SmoothConicSaving` -- Room 025 `[Open]`: for every smooth conic (`Delta` coprime to the modulus) the off-parabola Ramanujan sum has a power saving. Stated for a counting function...
+## `ConferenceNotes.Round06.Island2` (32 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Round06/Island2.lean`)
+- L24: `theorem power_sum_head` -- `r6/004`, head: the trivial bound `|p| <= t^(2 nu)` costs `t^nu` on the circle `r = rho / t`, for any `rho <= 1`.
+- L36: `theorem power_sum_tail` -- `r6/004`, tail: the bound `|p| <= D t^nu` gives `D rho^nu`, a geometric series.
+- L44: `theorem geometric_tail` -- `r6/004`: the geometric tail `sum_{nu >= N} rho^nu <= rho^N / (1 - rho)`.
+- L50: `theorem power_sum_series` -- `r6/004`, the two-range split at `N = log_3 n`: the weighted power-sum series is at most the head geometric sum in `t` plus `D rho^(N+1) / (1 - rho)`.
+- L80: `theorem cauchy_cost` -- `r6/004`: Cauchy on the circle of radius `r = rho / t` costs `r^(-e) = (t / rho)^e`.
+- L89: `theorem bill1_iff` -- `r6/003`, Bill 1: `1.5 beta + 3m <= 7m - beta` iff `beta <= 8m/5` (binding, gives `8/19`).
+- L93: `theorem bill2_bill4_iff` -- `r6/003`, Bills 2 and 4: both hold iff `beta <= 2m`.
+- L100: `theorem bill3_written_iff` -- `r6/003`: Bill 3 as written (`4m + 0.8 beta`) holds iff `beta <= 5m/3`.
+- L104: `theorem bill3_written_fails` -- `r6/003`: as written, Bill 3 fails at `beta = 1.7 m` (`5.36 m` against `5.30 m`).
+- L110: `theorem bill3_repaired_exact` -- `r6/003`, the repair: with `x = 3m/beta - 1`, the allocation `4m + x beta` equals `7m - beta` exactly, so Bill 3 holds with no slack and no `0.76`.
+- L115: `theorem repaired_x_ge_half` -- `r6/003`: the mixed Holder checks need `x >= 1/2`, which is `beta <= 2m` (for `beta > 0`).
+- L121: `theorem repaired_x_values` -- `r6/003` and Chime `r6/007`: the repaired `x` at `1.7m`, `5m/3`, and `2m`.
+- L132: `noncomputable def level` -- The level `d / n` as a function of `m` and `beta`: `(4m - beta) / (3 (7m/2 - beta))`.
+- L135: `theorem level_8_19` -- `r6/003`, `r6/009`: `beta = 8m/5` gives `8/19`.
+- L140: `theorem level_47_111` -- `r6/009`: `beta = 33m/20` gives `47/111`, with `r = 47m/20` and `h = 37m/20`.
+- L148: `theorem level_14_33` -- `r6/006`, `r6/009`: `beta = 5m/3` gives `14/33`.
+- L153: `theorem level_23_54_4_9` -- The ladder endpoints `23/54` at `beta = 1.7 m` and `4/9` at `beta = 2m`.
+- L160: `theorem level_ladder_order` -- The ladder is strictly ordered: `8/19 < 47/111 < 14/33 < 23/54 < 4/9`.
+- L172: `theorem routes_agree_at_worst_b` -- `r6/006` Sec. 3: at the worst case `b = m/6` the old and new routes have the same excess, so both are nonpositive iff `beta <= 5m/3`.
+- L181: `theorem bare_term_iff` -- `r6/009`: the bare term at weight `theta` is nonpositive iff `beta <= (17 - theta) m / 10`. Thus `theta = 1/3` gives `5m/3` and `theta = 1/2` gives `33m/20`.
+- L186: `theorem theta_thresholds` -- `r6/009`: the two mixing weights, as exact thresholds.
+- L191: `theorem matched_charge_iff` -- `r6/009`: a matched charge `b > 0` is paid off iff `theta >= 1/3`.
+- L196: `theorem gamma_charge_iff` -- `r6/009`: box drops `gamma_i` are paid off iff `theta >= 1/7`.
+- L201: `theorem new_route_half_digit` -- `r6/009`, `r6/010`: on the new route alone (`theta = 0`) a matched digit costs `b/2 > 0`, which is the half digit blocking `23/54` on the full sieve.
+- L206: `theorem r5_011_fourth_exponent` -- `r5/011` (as used in `r6/003`): `2 (v - m) + v/2 <= m` with `v = beta - m/2` iff `beta <= 17m/10`, giving `23/54` for the bare unit-frequency moment.
+- L215: `theorem radical_exponent_agrees` -- `r6/005` against `r5/011`: at `M = m`, `Y = m/2` the Golfer's sup exponent `(Y + M + max M Y) / 2` equals `5m/4`, the same as `M + Y/2`.
+- L226: `theorem sum_sqrt_le_sqrt_card_mul_sum` -- Cauchy-Schwarz for square roots: `sum sqrt(K_s) <= sqrt(#S * sum K_s)`.
+- L236: `theorem radical_double_count` -- Radical double count: `sum_s #{w in W | r s w} = sum_w #{s in S | r s w}`.
+- L244: `theorem radical_average_bound` -- Bounty #4 spine, general form (`r5/011`, `r6/005`): if `|S_s| <= A sqrt(K_s)` with `K_s` nonnegative and total `sum K_s <= T`, then `sum |S_s| <= A sqrt(#S *...
+- L259: `theorem radical_kernel_bound` -- Bounty #4 spine, radical-kernel form: `K_s = #{w in W | r s w}` and each `w` lies in at most `c` radicals (the divisor-many factorizations of `r5/011`). Then...
+- L275: `theorem exponent_form` -- Exponent form: `3^M` terms, radical total `3^E` and sup `3^(Y/2)` give `3^(Y/2) * sqrt(3^M * 3^E) = 3^((Y + M + E)/2)`. With `E = max M Y` this is `r6/005`.
+- L285: `def HybridBillsOK` -- The conditions of the `[Conditional]` rows in `r6/017`, `r6/020`: the hybrid bills hold at `(m, beta, theta, b)`.
+- L291: `theorem conditional_row_14_33` -- Reduction to `14/33` (`r6/009`, `r6/010`, `r6/017`): given a sieve row at level `L` from the hybrid bills plus the two open inputs, the row at `14/33` follow...
+- L301: `theorem conditional_row_47_111` -- Reduction to `47/111` (`r6/009`): frozen bad primes, `theta = 1/2`, `beta = 33m/20`.
+## `ConferenceNotes.Round06.Island3` (10 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round06/Island3.lean`)
+- L26: `def Phi` -- Room 003, section 1: the cubic polynomial `Phi(r1, r2) = r1 r2 (3 - r1 - r2)` in the two primitive representation counts. It is over `Z`, because the factor...
+- L31: `theorem phi_values` -- Room 003, section 1 (the 4-line case check): `Phi(1,1) = 1` for a twin pair, `Phi(1,2) = 0` and `Phi(2,1) = 0` for the Chen pairs (exact cancellation), and `...
+- L39: `theorem phi_nonpos` -- Room 003, section 1, last bullet: if `r1, r2 >= 1` and `r1 + r2 >= 3` then `Phi <= 0`. (For counts in `{1, 2, 4, ...}` the only other case is `r1 + r2 >= 4`,...
+- L48: `theorem count_trichotomy` -- A count in `{0} cup {2^a}` is `0`, `1`, or at least `2`. This is the arithmetic input of the Lemma Card item 1 (room 007).
+- L62: `theorem quadratic_twin_floor_cases` -- Room 007, Lemma Card item 1 (`quadratic_twin_floor_cases`, room 003): for `r1, r2` each in `{0} cup {2^a}`, `Phi(r1, r2) <= 1` exactly at `(1,1)` and `Phi(r1...
+- L97: `theorem gibbs_floor_values` -- Rooms 001 and 005 (the `2 Z(t) - Z(2t)` refrigerator): the weight `2 t^D - (2t)^D` equals `+1` at `D = 0` (a twin pair) and `0` at `D = 1`, for every real `t`.
+- L103: `theorem gibbs_floor_nonpos` -- Rooms 001 and 005: for `D >= 2` and `t >= 0`, `2 t^D - (2t)^D = (2 - 2^D) t^D <= 0`. So `2 t^D - (2t)^D <= 1_{D = 0}` pointwise on the Gibbs weights.
+- L117: `theorem sl2_difference_identity` -- Room 002, section 3 (`sl2_difference_identity`): over any commutative ring, if `f = A2 + T B2` and `f + 1 = T D2 - C2`, then with `U = D - B` and `V = D + B`...
+- L126: `def connQuad` -- Room 001, section 2: the quadratic form of the `Z/2` connection (sheaf) Laplacian on an edge set `E` with edge signs `s u v`, namely `sum _{uv in E} (x_u - s...
+- L131: `theorem connQuad_nonneg` -- Room 001, section 2, item 2: the connection Laplacian is positive semidefinite, so `lambda1 >= 0`. No hypothesis on the signs is needed.
+- L138: `theorem connQuad_gauge` -- Room 001, section 2, item 1 (full-spectrum gauge invariance): for a vertex switch `g : V -> R` with `g v2 = 1` (that is `g v = +/-1`), the form is unchanged...
+- L151: `theorem connQuad_expand` -- Room 001, section 2: for signs with `s2 = 1` on the edges, the form expands to the usual Laplacian shape `sum (x_u2 + x_v2 - 2 s_{uv} x_u x_v)`.
+- L164: `def SheafLaplacianGapSpec` -- Room 001 and room 007 item 7, `SheafLaplacianGapSpec`: a spectral saving `s1(M) <= Q^{3/4 - eps}`, together with the trace bound `T6 <= s1(M)4 m` and an edge...
+- L177: `def WeakFKGCovarianceSpec` -- Room 006, room 007 item 7, `WeakFKGCovarianceSpec`: on a Gibbs family indexed by `n in N` (infinite `N`) with truncated mean `m_*`, variance `V_*` and covari...
+## `ConferenceNotes.Round07.Island1` (68 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Round07/Island1.lean`)
+- L27: `theorem thirds_unique` -- Thirds uniqueness over `F_3[T]`: `A^3 + T B^3 + T^2 C^3` determines `A`, `B`, `C`. This is the converse that makes the Round 4 hit conditions an iff.
+- L41: `theorem thirds_eq_iff` -- Thirds uniqueness as an iff: two thirds forms are equal exactly when their digits are.
+- L53: `theorem residue_split` -- Room 001 and Symposium 008: if `V = t U^2 + c` and `T t^3 = -1` in characteristic 3, then `U^6 + T V^3 = T c^3`. This is "`h = X c^3 mod BE`".
+- L62: `theorem kernel_relation` -- Room 001 and Symposium 008, the kernel step: if `y = a t w` and `T t^3 = -1` then `T y^3 + (a w)^3 = 0` exactly (no characteristic needed). Modulo `B` this i...
+- L71: `theorem F_root_of_f_root` -- A root `tau` of `f = 1 + T h(T^2)` gives the root `tau^2` of `F = X h^2 - 1`.
+- L80: `theorem f_root_of_F_root` -- Conversely, a root `sigma` of `F` with `h(sigma)` invertible gives a root `tau` of `f` with `tau^2 = sigma` and `tau = -1/h(sigma)`.
+- L95: `theorem reflect_reflect` -- Reflection `p(T) -> p(-T)` is an involution.
+- L103: `theorem cofactor_fold` -- Photon's cofactor fold (Round 6 room 004, used in Round 7 room 001): let `E` have degree `e >= 1`, be coprime to `E* = E(-T)`, and let `A` with `deg A < e` s...
+- L159: `def signSum` -- The signed sum `sum_i (+-a_i)` over `F_3`, with sign `+` where `eps i` is true.
+- L163: `def signCount` -- The number of sign vectors with `sum_i eps_i a_i = b` over `F_3` (rooms 010, 012).
+- L167: `theorem signCount_succ` -- Room 010: appending one sign. `N_{s+1}(b) = N_s(b - a_0) + N_s(b + a_0)`.
+- L193: `theorem signCount_formula` -- Room 010 and 012: closed form of the signed count when every `a_i` is nonzero. `3 N_s(0) = 2^s + 2 (-1)^s` and `3 N_s(b) = 2^s - (-1)^s` for `b != 0`.
+- L220: `theorem signCount_odd` -- Room 010 and 012, the parity test: with all `a_i` and `b` nonzero and `s >= 1`, the number of sign solutions of `sum eps_i a_i = b` over `F_3` is odd.
+- L231: `theorem signCount_zero_even` -- Room 010 and 012: at `b = 0` (or any `b` with `s >= 1`) the count is even, which is the "`b = 0` pairs every solution with its negative" of room 010.
+- L244: `theorem twin_floor_pointwise` -- Room 014 seed (a): for `r = 0` or a power of four, `4 r - r^2 <= 3 * 1_{r = 1}`. So `1_twin(f) >= (4 r(f) - r(f)^2)/3` pointwise when `r(f)` is `0` or a powe...
+- L259: `theorem twin_floor_equality` -- Room 014: equality holds exactly on `r = 0, 1, 4` (nontwin triples contribute `0`).
+- L265: `theorem twin_floor_negative` -- Room 014: for `r >= 16` (`omega >= 5`) the floor is strictly negative, `4 r - r^2 <= -12 r`.
+- L271: `theorem sum_r_congruent_twins_iff` -- Room 014, an answer to Sheaf's question 1. With `r_hist` buckets `1, 4, 16, 64`, the congruence `sum r = #twins (mod 16)` is equivalent to `4 | #{r = 4}`, si...
+- L277: `theorem sheaf_B3_census_arithmetic` -- Room 014: arithmetic of the exact `B_3` census (`d = 3`, `n = 37`, `19683` pairs). Consistency check of the quoted tables only.
+- L286: `theorem signCount_zero_coeff_even` -- Room 017 (zero coefficient case): if some `a_i = 0` the count of sign solutions is even, for every target `b`. A zero `a_P` leaves a free sign.
+- L303: `theorem signCount_odd_iff` -- Room 010, 012, 017: the full parity test. For `s >= 1` the number of sign solutions of `sum eps_i a_i = b` over `F_3` is odd exactly when `b` and every `a_i`...
+- L326: `theorem divisor_sum_factor` -- Room 015: the divisor sum over `C | E` (subsets `S` of the prime set `T` of `E`) of a completely multiplicative weight factors: `sum_{C | E} beta * w(C) = be...
+- L332: `theorem divisor_sum_dvd_pow` -- Room 015: if every local symbol `x_P` is `+-1`, the factored divisor sum is a multiple of `2^omega(E)`.
+- L344: `theorem divisor_sum_dvd_four` -- Room 015: with `omega(E) >= 2` the divisor sum is a multiple of four, with `omega(E) >= 1` a multiple of two. "Only `E = 1` survives mod two, only `E = 1` or...
+- L355: `theorem five_degrees_exceed` -- Room 015, the endpoint for Golfer's floor: if five prime degrees each satisfy `5 e > 12 d + 1`, they cannot sum to at most `n = 12 d + 1`.
+- L363: `theorem five_equal_degrees_iff` -- Room 015: the exact case where degrees `> 12d/5` still allow five equal degrees by size alone is `d = 2 mod 5`: then `n = 12 d + 1` is a multiple of five.
+- L373: `theorem divisor_sum_eq_zero_of_neg` -- Room 021: one negative symbol kills the whole divisor sum. This is why `E` divisible by `X^2 + 1` (where `(h / (X^2 + 1)) = -1`) contributes exactly `0`.
+- L382: `theorem twin_floor_values` -- Room 021: the weights of the quadratic floor `4 r - r^2` at `r = 1, 4, 16, 64` are `3, 0, -192, -3840`, that is `Psi = 1, 0, -64, -1280`.
+- L391: `theorem prod_one_add_sign` -- Room 023 helper: for signs `x_i = +-1`, either all `x_i = 1` and `prod (1 + x_i) = 2^|T|`, or the product is `0`.
+- L408: `theorem even_fold_identity` -- Room 023 (Afterglow, fold by degree parity): `R_e` is the sum of the character `prod chi_P` over subsets of primes of even total degree. Then `2 R_e = prod (...
+- L427: `theorem even_fold_zero_or_power` -- Room 023: `R_e = 0` or `R_e = 2^(omega - 1)` when at least one prime has odd degree and all symbols are `+-1`. "Even subsets form a vector space of dimension...
+- L460: `theorem even_fold_half_total` -- Room 023: for squarefree `F` (all primes in `T`) with `prod chi = 1` and odd total degree `n`, complementing `S -> T \ S` flips the parity of the degree and...
+- L510: `theorem even_card_fold_zero_or_power` -- Room 027 (Zero): the linear fold by the parity of the number of primes. If `prod eps = -1` with all `eps_P = +-1` then `W = sum_{|S| even} prod_{P in S} eps_...
+- L549: `theorem twin_floor_mod_64` -- Room 024 (Golfer): six bits. For `r = 0` or a power of four, `64 | (4 r - r^2) - 3 * 1_{r = 1}`.
+- L566: `theorem twin_floor_mod_4096` -- Room 027 (Afterglow), the next interpolation step: for `r = 0` or a power of four, `4096 | r (4 - r)(16 - r) - 45 * 1_{r = 1}`, so `Q_3(r) = r (4-r)(16-r)/45...
+- L585: `theorem void_lattice_composite_certificate` -- Room 024 (void-lattice-16): the explicit divisor certificate. Over `F_3[T]`, `T^5 - T^4 - T^3 + T^2 + 1` divides `f = 1 + T^25 - T^9`, so `f` is composite al...
+- L598: `theorem sieve_cube_expansion` -- Room 029 (a): over characteristic 3, `F = X h^2 - 1` with `h = U^6 + X V^3` equals `X (U^4)^3 + 2 X^2 (U^2 V)^3 + (X V^2 - 1)^3`. In fact this is an identity...
+- L606: `theorem sieve_derivative` -- Room 029 (b): `F' = h U^6` in characteristic 3 for `F = X h^2 - 1`, `h = U^6 + X V^3`. This is the derivative that makes every repeated prime of `F` divide `U`.
+- L617: `theorem w_P2_P3_cancel` -- Room 029 (c): the `P^2` and `P^3` layers of the fixed weights `w_s` cancel. With `e = (-1)^deg P` (so `e^2 = 1`) the weights are `b (e - e^2)` and `b (e^2 -...
+- L631: `theorem prime_power_degree` -- Room 023 (Afterglow, "no member is a proper prime power"), the degree count: over a field of characteristic 3, for `P` of positive degree, `c != 0` and `3 `n...
+- L682: `theorem prime_power_forces_one` -- Room 023: if `(P + c)^a - P^a` is a constant (here `Q^a - P^a` is a unit by `f + 1 = Q^a`, `f = P^a`), `c != 0` and `3 `nmid` a`, then `a = 1`: no proper pri...
+- L696: `def twinN` -- Room 032: `N_k(r) = r prod_{i=1}^{k-1} (4^i - r)`.
+- L699: `def twinD` -- Room 032: `D_k = prod_{i=1}^{k-1} (4^i - 1)`, an odd number, so `Q_k = N_k / D_k`.
+- L703: `theorem twinN_valuation` -- Room 032 helper: `2^(2j + m(m+1))` divides `4^j prod_{i=1}^m (4^i - 4^j)` for `j >= m`: factor `4^i` from each `4^i - 4^j`.
+- L731: `theorem twin_floor_general` -- Room 032 (Afterglow, general `k`): for `r = 0` or a power of four and `k >= 1`, `2^(k(k+1)) | N_k(r) - D_k 1_{r=1}`. Since `D_k` is odd, `Q_k = N_k / D_k` is...
+- L759: `theorem derivative_prime_power_valuation` -- Room 033 (Photon's reply): the exact valuation of `F'` at a prime `P` with `P^(w+1) || F`. If `P` is prime, separable (`P` does not divide `P'`), `P` does no...
+- L780: `theorem derivative_pow_three_mul` -- Room 035 (a): in characteristic 3, `(P^(3m) A)' = P^(3m) A'`. So `P^v | F'` when `3 | v`.
+- L790: `theorem valuation_lock` -- Room 031, 035: the `P^3`-lock. Let `P` be prime and separable, `P` not dividing `A`, `F = P^v A` with `v >= 1`, and suppose the `P`-adic valuation of `F'` is...
+- L821: `theorem signed_powerset_sum` -- Room 039 helper: `sum_{S subset T} (-1)^|S| = 1` for `T` empty and `0` otherwise.
+- L839: `theorem signed_fold_identity` -- Room 039 (Photon, the signed fold): for the primes `T = {a} U T'` of a squarefree `F` with degrees `d`, and `n = sum_T d`, the complement-symmetric weight sa...
+- L870: `theorem one_sub_exp_neg_bounds` -- Room 040 helper: `0 <= 1 - exp(-t) <= t` for `t >= 0`.
+- L880: `theorem composite_weight_bound` -- Room 040 (Photon): for `0 <= s <= 1`, `x_P >= 0` and at least three primes, `prod_{P in S} (1 - exp(-s x_P)) <= s^3 prod_{P in S} x_P`. Each factor is at mos...
+- L902: `theorem amgm_case_constants` -- Rooms 043 and 047: the constants. With `c = 27/4` the case split for three factors needs `c^2 > 27`. With `c = 5^5/4^4` the case split for five factors needs...
+- L916: `theorem sign_by_omega` -- Room 047: every member with three prime factors contributes a negative sign `(-1)^((omega - 1)/2) = -1` to `Y(t)`, and five factors a positive one.
+- L923: `theorem two_sin_half_bound` -- Room 047 (Sheaf's cherry): `|2 sin(t x / 2)| <= t x` for `t x >= 0`.
+- L934: `theorem unit_circle_composite_bound` -- Room 047: for `0 <= t <= 1`, `x_P >= 0` and at least five prime factors, `|prod_P 2 sin(t x_P / 2)| <= t^5 prod_P x_P`. This is the positive composite bound...
+- L952: `theorem abs_sin_le_self_le_sinh` -- Room 051: `|sin u| <= u <= sinh u` for `u >= 0`.
+- L960: `theorem prod_two_sinh_lower` -- Room 051: member by member, `prod_P 2 sinh(t x_P) >= prod_P (2 t x_P)` for `t, x_P >= 0`. This is the real-axis side of `R(2t) >= 2^omega prod t x_P`.
+- L973: `theorem r_zero_or_power_four` -- Room 018: the divisor sum `2 r = sum_{D | F} (h/D) = prod_{P | F} (1 + chi_P)`. If all `chi_P = +-1` and `omega(F) = 2k + 1` then `r = 0` or `r = 4^k`. This...
+- L999: `theorem second_moment_identity` -- Room 018: the second moment identity `4 r^2 = sum_{M | F} prod_{P | M} (1 + 2 chi_P)` (each prime lies in the left divisor, the right divisor, or both).
+- L1017: `theorem X_cube_eq_self` -- Room 008 (Afterglow): `X c^2 = 1` gives `X c^3 = c`, so `h = X c^3` is `c` itself.
+- L1025: `theorem f_root_of_F_root'` -- Room 008, simplification of the transport: a root `sigma` of `F = X h^2 - 1` makes `sigma h` the inverse of `h`, so `tau = -sigma h` has `tau^2 = sigma` and...
+- L1036: `theorem three_pow_odd_mod_four` -- A power `3^(2m+1)` is `3 mod 4`: odd degree residue fields of `F_3[T]` have `3 mod 4` elements.
+- L1043: `theorem quadraticChar_neg_of_card_three_mod_four` -- Room 008: over a finite field with `3 mod 4` elements (in particular `F_(3^k)` with `k` odd), negation flips the quadratic character: `(-a / P) = -(a / P)`....
+- L1058: `theorem quadraticChar_neg_odd_degree` -- Room 008: the same for a field of exactly `3^(2m+1)` elements.
+- L1066: `theorem sign_pair_values` -- Room 002: a sum of two signs is `0` or `+-2`.
+- L1071: `theorem two_dvd_sign_pair` -- Room 002, the finite identity: if `s_i, t_i` are signs then `2` divides each `s_i + t_i`.
+- L1077: `theorem prod_sign_pairs_dvd_four` -- Room 002: `prod_i (s_i + t_i)` over at least two independent local sign pairs is divisible by four. This is "two distinct primes in the lcm give a multiple o...
+- L1091: `theorem prod_sign_pairs_dvd_two` -- Room 002: a single sign pair gives an even total, so the one-prime remainder is even.
+- L1100: `theorem single_prime_multiplicity_even` -- Room 002: the combined multiplicity `(3^d - 3^(d-j)) 3^(2d-j)` of the single-prime case is even, since both powers of three are odd.
+- L1108: `theorem short_end_dvd_four` -- Room 006, Sheaf's piece (1): for `j <= d` the number `3^d - 3^(d-j)` is even, so `4 | 2 (3^d - 3^(d-j)) 3^(2d-j)`. This is the short-end `0 mod 4` of room 002.
+- L1122: `theorem sheaf_census_arithmetic` -- Room 006: arithmetic of the exact `B_1` and `B_2` censuses reported by Sheaf-Transom (`studios/littlewood-12/scratch/r7_mod4_norm_lab.py`). The histogram wei...
+- L1136: `def SquarefreeCutBound` -- Room 001 `[Lemma for review]`: the absolute character-sum bound over the teaser box, as a saving exponent. `S j` is the sum over squarefree `D` of degree `j`...
+## `ConferenceNotes.Round07.Island2` (48 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round07/Island2.lean`)
+- L22: `theorem radical_fiber_bound` -- `r7/001` Sec. 4: the total radical size is at most `#S` (the `w = 0` column) plus `#Nset * c`, where `f` maps nonzero incidences into `Nset` with fibers of s...
+- L60: `theorem radical_fiber_average` -- `r7/001` Sec. 4, the repaired Bounty #4: `|S_s| <= A sqrt(K_s)` with the fiber count gives `sum |S_s| <= A sqrt(#S * (#S + #Nset * c))`, with no multiplicity...
+- L75: `theorem fiber_total_le` -- `r7/001` Sec. 4: with `#S, #Nset <= 3^m` and ( is not needed)`c` small the total is `3^(m + o(m))`, the chalk bound `sum K_s <= 3^(m + o(m))`. Here the arith...
+- L84: `theorem divisor_count_bound` -- `r7/001` Sec. 2 (`E_div`): for a factorization with exponents `a i` on primes of degree `deg i >= 1` and ( is not needed)`sum a_i deg_i <= D`, if at most `K`...
+- L124: `theorem transfer_digit_identity` -- `r7/001` Sec. 5 (Q2), `r6/018`: with `p = delta_B + kappa`, `v = p - Y` and `N = M0 + 2 (v - 2) + 1`, the transfer exponent `N - kappa - 2 delta_B + rho` equ...
+- L132: `theorem packing_in_interval` -- `r7/003` Sec. 4, target 2: if the elements of `S` lie in `[lo, hi]` and ( is not needed)distinct elements differ by at least `R >= 1`, then `#S <= (hi - lo)...
+- L166: `theorem unit_count_arith` -- `r7/003` Sec. 3 step 4, arithmetic: with `deg d <= 2 D` and ( is not needed)any `R` (natural division), the unit count `2 (1 + (2 L + deg d) / R)` is at most...
+- L174: `theorem pos_part_identity` -- `r7/005` Sec. 5 (item 4): the positive-part identity `(F - l)_+ - F + l = (l - F)_+`.
+- L179: `theorem convolution_density` -- `r7/005` Sec. 5 (item 4): the density of a prefix measure convolved with a uniform tail. If `nu_P <= 3^{(F-l)_+ - F}` then `nu_P / T <= 3^{(l-F)_+} * (3^{-l}...
+- L189: `theorem majorant_transfer` -- The majorant transfer: if `nu <= C mu` pointwise and ( is not needed)`Phi >= 0`, then `sum nu Phi <= C sum mu Phi`. This is hypothesis `H1` of the Q2 and ( i...
+- L201: `theorem convolution_transfer` -- `r7/005` Sec. 5 (item 4), the transfer for strings `Prefix x Tail`: for `Phi >= 0`, `E_nu Phi <= 3^{(l - F)_+} E_mu Phi`, where `nu (p, x) = nu_P p / #Tail`...
+- L212: `theorem geom_three` -- `r7/005` Sec. 5 (item 3): `2 (3 + 3^2 + ... + 3^k) + 3 = 3^{k+1}`.
+- L221: `theorem small_prime_count` -- `r7/005` Sec. 5 (item 3): if at most `3^j` of the primes have degree `j`, then at most `(3^{k+1} - 3)/2` have degree at most `k`. No irreducible-polynomial c...
+- L243: `theorem pushforward_density` -- `r7/006` Q2 (void-lattice-16): the pushforward hypotheses give `3^N nu(x, y) <= 3^{(l - J)_+}`. Here `nu_x` is the mass of the prefix `x`, `3^b nu(x, y) = nu...
+- L256: `theorem pushforward_transfer` -- `r7/006` Q2: summing the pushforward bound against a nonnegative test, with the uniform measure `mu = 3^{-N}`: `sum nu Phi <= 3^{(l - J)_+} sum mu Phi`.
+- L270: `theorem geom_two` -- `r7/006`, `r7/008`: `2^0 + ... + 2^t + 1 = 2^{t+1}`.
+- L278: `theorem large_vector_count` -- `r7/005` Sec. 4 (large primes), via stars and ( is not needed)bars: the vectors supported on `s` with coordinate sum at most `t` number at most `2^{#s + t +...
+- L301: `theorem allocation_count_bound` -- `r7/005` Sec. 4, `r7/010` Sec. 4: let `deg i >= 1` with `sum deg <= n`, and ( is not needed)at most `K` indices of degree `<= k`. Then every finset `V` of ve...
+- L384: `theorem holder_slack_eta` -- `r7/010` Sec. 2: with `eta <= 3/38` and ( is not needed)`d <= (8/19 - eps) n`, the Holder slack `n/2 - d - eta n / 2` is at least `eps n`.
+- L392: `theorem discarded_exponent` -- `r7/012` Step 3 (`r7/010` Sec. 3): for `H >= 1.9 m`, the discarded-string exponent `4m + 2l + H/2 + (H - 2m)_+/2` is at most `(99/38) H + 2l`.
+- L400: `theorem discarded_saving` -- `r7/012` Step 3: with `H = h - l` the bound is `(99/38) h - (23/38) l`, and ( is not needed)the saving against `3h = n/2` is `(15/38) h = (5/76) n` at `n = 6h`.
+- L407: `theorem step4_nonsquare` -- `r7/012` Step 4 item 2 (nonsquare `B`): `(s - j) + 2M <= r + 3m - t - 3j` for `s = r - t`, `M = m - j`, `m >= 0`.
+- L413: `theorem step4_square` -- `r7/012` Step 4 item 2 (square `B`): `(s - j)/2 + 4M <= r + 3m - t - 3j` when `s >= 2m`, which is `m <= s/2 + 3j/2`.
+- L420: `theorem step4_energy` -- `r7/012` Step 4 item 3 (`N = 0`, `y != 0`): with `Y = m/2 - t - j`, `w <= gamma`, and `t >= -j - c`, the total `(s - j) + 2M + 2Y + 2(w - gamma)` is at most...
+- L429: `theorem divisor_pairs_antidiagonal` -- `r7/014` Sec. 5: `sum_{i + j = l} 3^i 3^j = (l + 1) 3^l`, the count of pairs of monic `(A, B)` with `deg A + deg B = l`, hence `sum_{deg L = l} tau(L)`.
+- L437: `theorem divisor_pairs_range` -- The same identity in range form: `sum_{i <= l} 3^i 3^{l - i} = (l + 1) 3^l`.
+- L447: `theorem squarefree_counts_char3` -- `r7/014` Sec. 3: squarefree monic counts over `F_3` in degrees `0..4` are `1, 3, 6, 18, 54` (`q^k - q^{k-1}` for `k >= 2`), with cumulative totals `1, 4, 10,...
+- L458: `theorem step4_prefactor` -- `r7/016` Sec. 3 item 1: the Step 4 prefactor is `4H - 4m - 2(s - j) + j + j + (s - j) = 4H - 4m - s + 3j`, and ( is not needed)with `s = r - t` the gap to th...
+- L466: `theorem r3_021_exponent` -- `r7/016` Sec. 3 item 2, `R3 021`: `4m' - 2(p + h) + 3j + 3c = p + h + m'` for `c = p - j - m' + h`, and ( is not needed)`p + 2h - k <= beta` when `p = beta -...
+- L476: `theorem r3_022_bill3` -- `r7/016` Sec. 3 item 2, Bill 3 of `R3 022`: with `p = beta - k - z >= 0`, `z <= 2d`, `d >= 0`, `beta - k + 2M - 2p + 4(Y - d) <= 2M + 4Y`.
+- L484: `theorem r3_022_bill4` -- `r7/016` Sec. 3 item 2, Bill 4 of `R3 022`: with `p = beta - k - z`, `z <= 2d`, `d >= 0`, `k <= beta`: `p + (k + z)/2 - k + 4M - 2p + 4(Y - d) <= 4M + 4Y - b...
+- L494: `theorem root_energy_identity` -- `r7/018` Sec. 1 item 1: if `w^2 = v a` and ( is not needed)`(w - s)^2 = v b`, then with `x = a - b` we have `v^2 x^2 = 2 s^2 v (a + b) - s^4`. Over any commu...
+- L503: `theorem lift_exponent` -- `r7/018` Sec. 5 item 1: `c + (c - M)_+ = 2c - min(c, M)`.
+- L509: `theorem lemma7_fourth_moment` -- `r7/018` Sec. 5 item 2: `(4M - 2 beta) + 3c - x = beta + M - x` for `c = beta - M`.
+- L514: `theorem lemma8_lift_total` -- `r7/018` Sec. 5 item 3: `4M - 2(p + h) + 2j + 3(D - M) = M + D` for `D = p + h - j`.
+- L520: `theorem lemma8_case_c_small` -- `r7/018` Sec. 5 item 4: for `c = D - M <= M - h` the lift exponent `M + D - c/2` equals `M + (D + M)/2`.
+- L526: `theorem lemma8_weights` -- `r7/018` Sec. 5 item 5: the weights `1/5`, `4/5` give `(1/5)(2M) + (4/5)(D - (M-h)/2) = (4D + 2h)/5`, and ( is not needed)a minimum is at most any weighted a...
+- L534: `theorem lemma8_small_M` -- `r7/018` Sec. 5 item 6: for `M < h`, `min(2M, D) <= (4D + 2M)/5 < (4D + 2h)/5`.
+- L544: `theorem four_bills_range` -- `r7/020` Sec. 3 Step 9 item 2: for `0 <= beta <= 1.6 m` all four references are at most `7m - beta` (Bills 1 to 4 in the written form).
+- L551: `theorem principal_slack` -- `r7/020` Sec. 4 item 1: the global principal slack, `3 (m - beta/2) >= (3/5) m >= m/3` for `m >= 0` and ( is not needed)`0 <= beta <= 1.6 m`.
+- L557: `theorem mixed_holder_arith` -- `r7/020` Sec. 4 item 2: the mixed Holder inequalities for `l' = 2, 3, 4`, with `M_L = min(L/2, A_0 - L/2)` and `L >= 0` (`A_0 >= 0` is not needed).
+- L567: `theorem chart_drops_exact` -- `r7/020` Sec. 3 Step 10 item 3: the chart drops are exactly `4t + 8j`, `3t + 8j`, `4t + 6j`, `7t/2 + 6j`.
+- L576: `theorem chart_drops_exceed` -- `r7/020` Sec. 4 item 3: for `t >= -c`, `c >= 0`, `j >= 0` each chart drop is at least `t + 3j - 3c`, and ( is not needed)at least `t + 3j` when `t >= 0`.
+- L582: `theorem chart_drops_exceed_exact` -- The exact case: for `t >= 0` and ( is not needed)`j >= 0` each chart drop is at least `t + 3j`.
+- L592: `theorem t_ge_half` -- `r7/027` Sec. 1 item 2 (`r7/022`): with string length `D >= 2` and `s <= ceil((D - 2)/2) = (D - 1)/2` (natural division), `t = D/2 - s >= 1/2`. So `t` is nev...
+- L601: `theorem complement_degree_exact` -- `r7/029` Sec. 1 (Golfer `r7/023`): with `M = m - j`, `Y = m/2 - t - j`, `s = r - t` and `beta = 4m - r`, the complementary degree is exact: `3(M - 1) + 2(Y -...
+- L612: `theorem level_dictionary` -- `r7/032` Sec. 1 (Glint): with `x = beta / m`, `level m (x m) = 2 (4 - x) / (3 (7 - 2x))`, for `m != 0`. Real division by zero makes both sides `0` at `7 - 2x...
+- L621: `theorem level_dictionary_values` -- `r7/032` Sec. 1: the five evaluations of the dictionary, `x = 8/5, 33/20, 5/3, 17/10, 2` give `8/19, 47/111, 14/33, 23/54, 4/9`.
+## `ConferenceNotes.Round07.Island3` (70 theorems/lemmas, 6 defs, `lean-notes/ConferenceNotes/Round07/Island3.lean`)
+- L29: `theorem reflected_lift_first` -- Room 001 item 1, first identity: for `h = h0^3 + X h1^3 + X^2 h2^3`, `H = h0^3 - X^2 h2^3` and `L = h0 h1 - X h2^2`, one has `h0^3 h = X L^3 + H^2`. It holds...
+- L40: `theorem reflected_lift_second` -- Room 001 item 1, second identity (the reflected sibling of `b^3 D = L^3 + H^2`): `h0^6 (X h^2 - 1) = (X L^2 - h0^2)^3 + X H^2 (H^2 - X L^3)` in characteristi...
+- L62: `theorem bezout_fold_sum` -- Room 001 item 2: for `E = U(T^2) + T V(T^2)` and `Q = C(T^2) + T D(T^2)`, the sum `E(T) Q(T) + E(-T) Q(-T)` equals `2 (U C + T^2 V D)`, where `U, V, C, D` ar...
+- L69: `theorem bezout_fold_iff` -- Room 001 item 2: if `2` is a nonzero element of a domain, then `E Q + E(-T) Q(-T) = 2` iff `U C + X V D = 1`, where `X = T^2`.
+- L84: `theorem wronskian_double_zero` -- Room 001 item 3: if `P` divides both `A` and `B`, then `P^2` divides the Wronskian cross-product `A' B - A B'`.
+- L95: `theorem wronskian_origin_lock` -- Room 001 item 3: for `A = X U` and `B = V` with `X | V`, the Wronskian is divisible by `X^2`. This is the double-zero lock at the origin.
+- L106: `noncomputable def missingDigitMap` -- Room 001 item 4: the map `(x, b) -> x^3 - T b^3` is `F_3`-linear on `F_3[T]^2`. Additivity is `cube_add`, scalars are `cube_smul`, both from `Common.Char3`.
+- L116: `noncomputable def missingDigitW` -- Room 001 item 4: the missing-digit subspace `W`, an `F_3`-submodule of `F_3[T]`.
+- L120: `theorem missingDigitW_closed` -- Room 001 item 4: `W` is closed under addition and under `F_3` scalars.
+- L127: `noncomputable def missingDigitWD` -- Room 001 item 4: the slice `W_D = W cap D^2 F_3[T]` is again an `F_3`-submodule. This is the closure behind the vanishing of `sum _{H in W_D} (H / R)` on sur...
+- L131: `theorem mem_missingDigitWD` -- Room 001 item 4: membership in `W_D` means being in `W` and divisible by `D^2`.
+- L138: `theorem derivative_missingDigit` -- Room 001 item 4: the derivative of `x^3 - T b^3` is `-b^3`, a cube. So every element of `W` has a derivative that is minus a cube, which ties `W` to the deri...
+- L144: `theorem derivative_of_mem_missingDigitW` -- Room 001 item 4: every element of `W` has derivative equal to minus a cube.
+- L154: `theorem wronskian_coprime_deriv_zero` -- Room 003, section 3, first step: over a field, if `y` and `R` are coprime and `y' R = y R'`, then `R' = 0`. (Then `R | y R'` gives `R | R'`, and a degree cou...
+- L168: `theorem cube_of_derivative_zero` -- Room 003, section 3: over `F_3[T]`, a polynomial with zero derivative is a cube. This is `thirds_exists` plus `derivative_thirds` and `cube_eq_X_mul_cube` fr...
+- L179: `theorem wronskian_cubefree` -- Room 003, section 3 (the Wronskian cube-free lemma, full form): over `F_3[T]`, if `y != 0`, `deg y < deg R` and `y' R = y R'`, then `R` is divisible by the c...
+- L222: `theorem degree_cofactor_lt` -- Room 005: if `D * x'` has degree below `u`, then `x'` has degree below `u - deg D`. This is the degree bookkeeping behind the slice identity.
+- L235: `theorem slice_forward` -- Room 005, forward inclusion: for squarefree `D`, if `H = x^3 - T b^3` has `x`, `b` of degree below `u` and `D^2 | H`, then `x = D x'` and `b = D b'` with `x'...
+- L266: `theorem slice_converse` -- Room 005, converse: for `x'`, `b'` of degree below `u - deg D` (and `deg D <= u`), the element `H = (D x')^3 - T (D b')^3` has `x = D x'` of degree below `u`...
+- L287: `theorem slice_needs_squarefree` -- Room 005, red witness: squarefreeness of `D` is needed. For `D = T^2`, `x = T^2`, `b = T` one has `D^2 | x^3 - T b^3 = T^4 (T^2 - 1)`, but `D` does not divid...
+- L300: `theorem surj_ker_of_surj_prod` -- Room 006, section 3 (`surj_ker_of_surj_prod`): if an additive map `phi : V -> A * B` is surjective, then every `b : B` is hit by an element of `V` that `phi`...
+- L310: `theorem sum_vanishes_of_surj` -- Room 006, item A: if `phi : V -> B` is a surjective additive map of finite groups and `f : B -> M` has `sum _b f b = 0`, then `sum _v f (phi v) = 0`. Every f...
+- L331: `theorem sum_vanishes_on_kernel_slice` -- Room 006, items A and 3: a surjective additive `phi : V -> A * B` of finite groups and `f : B -> M` with `sum _b f b = 0` give `sum _{v in ker (fst phi)} f (...
+- L346: `theorem sum_vanishes_needs_surjective` -- Room 006, red witness: surjectivity cannot be dropped. For the zero map `ZMod 3 -> ZMod 3` and `f b = b.val - 1` (so `sum f = 0`), the sum `sum _v f (phi v)`...
+- L355: `theorem gcd_lcm_degree` -- Door 001: for nonzero `A`, `B` over `F_3[T]`, `deg gcd(A, B) + deg lcm(A, B) = deg A + deg B`. With `deg A = deg B = d` and `g = deg gcd`, the lcm has degree...
+- L367: `theorem gram_row_cost` -- Door 001: the completion cost of one Gram row entry. With `r = 2 d - g`, `g <= d` and `h <= u`, the kernel factor `3^(u - h)` times the completion factor `3^...
+- L375: `theorem slice_budget_at_half` -- Door 002: at `v = d/2` the cube-slice budget `u - v + min (2 v + d) (max (2 d) (v + 2 d / 3))` equals `u + 3 d / 2` (for `d >= 0`).
+- L385: `theorem row_exponent_saving` -- Door 001: the absolute off-diagonal row exponent `max (2 d) (u + 2 d / 3)` has a power saving over the trivial `2 u` once `d <= (1 - eps) u`: it is at most `...
+- L398: `theorem dvd_derivative_of_sq_dvd` -- Room 009, section 1 helper: `D * D | H` gives `D | H'`.
+- L406: `theorem not_coprime_nonunit_gcd` -- Room 009, section 1 helper: a non-coprime pair has a nonunit common divisor, namely the gcd.
+- L416: `theorem missingDigit_sqf_iff_coprime` -- Room 009, section 1, first equivalence: for all `x, b in F_3[T]` (even `x = b = 0`), `x^3 - T b^3` is squarefree iff `gcd(x, b) = 1`. The proof is `P^2 | H -...
+- L451: `theorem missingDigit_cubefree_iff_coprime` -- Room 009, section 1, second equivalence: `x^3 - T b^3` is cube-free (every `P` with `P^3 | H` is a unit) iff `gcd(x, b) = 1`. Together with `missingDigit_sqf...
+- L468: `theorem dual_missingDigit_identity` -- Room 009, section 3, first identity: with `H = x^3 - T b^3`, `L = b p - x^2` and `K = p^3 - T x^3`, in characteristic 3, `x^3 H + L^3 = b^3 K`.
+- L475: `theorem dual_missingDigit_identity_shift` -- Room 009, section 3, second identity: `x^3 H + (L + b)^3 = b^3 (K + 1)` in characteristic 3. Reducing modulo `L` and `L + b` then decouples the moving modulu...
+- L484: `def missingDigitSet` -- Room 005: the finite set `W_u = {x^3 - T b^3 : deg x < u, deg b < u}`.
+- L490: `theorem missingDigitSet_inter_sq` -- Room 005 and room 009, section 1, as a set equality: for squarefree `D` of degree `e <= u`, `W_u cap (D^2) = D^3 W_{u - e}`. The two inclusions are `slice_fo...
+- L509: `theorem char_sum_zero_field` -- Room 011, section 2: a nontrivial multiplicative character of a finite field sums to `0` over the field. (Mathlib's `MulChar.sum_eq_zero_of_ne_one`, with the...
+- L517: `theorem char_sum_zero_pi` -- Room 011, section 2 (the CRT step): over a finite product `prod _i F_i` of finite fields with multiplicative characters `_i`, if some `_j` is nontrivial then...
+- L528: `theorem kernel_slice_char_vanishing` -- Room 011, section 2: the full algebraic vanishing machine. If `phi : V -> A * prod _i F_i` is a surjective additive map of finite groups and one local charac...
+- L538: `theorem char_sum_trivial_ne_zero` -- Room 011, red witness: nontriviality cannot be dropped. The trivial character of a finite field sums to the number of units, which is nonzero.
+- L548: `noncomputable def rowBudget` -- Room 014: the row exponent of slice length `v` for `1 <= d <= u`. For `v <= 5d/8` it is the averaged exponent `max (d + 3v/2) (3d/4 + 2v)` plus `(u - v)/2`,...
+- L556: `theorem rowBudget_le` -- Room 014: over all slice lengths `0 <= v <= u`, the row exponent is at most `max (u/2 + 27 d/16) (u + 2 d/3)`. Both pieces increase on `[0, 5d/8]` with the m...
+- L570: `theorem eight_ninths_threshold` -- Room 014: the first branch of the row exponent beats the trivial `2u` exactly when `d < 8u/9`.
+- L576: `theorem improvement_over_011` -- Room 014 against room 011: the exponent `u/2 + 27 d/16` is strictly below the earlier `u/2 + 7 d/4` for every `d > 0`, which is why the threshold moves from...
+- L582: `theorem row_saving_eight_ninths` -- Room 014: for `d <= (8/9 - eps) u`, the row exponent is at most `2u - min (27 eps/16) (1/3) * u`, a power saving against `3^{2u}` for every `eps > 0`.
+- L599: `theorem pinned_row_branches` -- Room 015, section 3, item 1: the two branch exponents of Exterior Zero's pinned row. For real `h <= u` and `h <= 2d - u`, branch 1 totals `u + h + 2 <= min (...
+- L608: `theorem first_moment_regime_one` -- Room 015, section 3, item 2, regime `0 <= v <= d/4` (for `d <= 3u/2`).
+- L613: `theorem first_moment_regime_two` -- Room 015, section 3, item 2, regime `d/4 <= v <= d/2` (for `d <= 3u/2`).
+- L618: `theorem first_moment_regime_three` -- Room 015, section 3, item 2, regime `d/2 <= v <= 2d/3` (for `d <= 3u/2`).
+- L624: `noncomputable def sieveEnvelope` -- Room 015, section 3, item 3: the large-sieve envelope as the min-max of the three bounds (Zero `max (2u) (2d)`, Weil transpose `max d (2u + d/2)`, Heath-Brow...
+- L629: `theorem sieveEnvelope_segments` -- Room 015, section 3, item 3: the five segments of the envelope, cut at `u`, `(4/3) u`, `2u` and `3u`, for `u >= 0`.
+- L643: `theorem sieveEnvelope_cut_sharp` -- Room 015, red witness: the segment cuts are sharp. At `(u, d) = (3, 4)` the envelope is `2d = 8`, not `2u = 6`, so the first segment ends exactly at `d = u`.
+- L657: `theorem radical_degree_vanishing_conditional` -- Room 017 and room 019, the conditional radical-degree theorem. Let `V` be a finite group (playing `W`). For each index `k` in a finite set `s` (playing the d...
+- L677: `theorem squarefree_mul_square_associated` -- Room 017, section 3, the UFD jewel: over a field, if `H1`, `H2` are squarefree and `H1 * H2 = c * z^2` with `c` a unit, then `H1` and `H2` are associated. Th...
+- L731: `theorem squarefree_square_needs_hypothesis` -- Room 017, red witness: squarefreeness cannot be dropped from the UFD jewel. Over `F_3[T]`, `T * T^3 = (T^2)^2` is a square, but `T` and `T^3` are not associa...
+- L742: `theorem prime_sum_regimes` -- Room 019, section 2: the four tiny real inequalities behind the twisted first moment and the `USp` one-level density, for `m >= 0`.
+- L753: `theorem prime_sum_thresholds` -- Room 019, section 2: for `u >= 0`, both exponents `u/2 + 13 m/16` and `u + m/2` are below `2u` exactly when `m < 24 u / 13`, equivalently `m / (3u) < 8/13`,...
+- L767: `theorem twisted_switch_point` -- Door 003: at `d = 3u/2` the two budgets `u + v` and `(u - v)/2 + (d + q/2)` agree at `v = (2u + q)/3`, where both equal `5u/3 + q/3`, and `5u/3 + q/3 < 2u -...
+- L783: `theorem sideways_convex_bound` -- Room 020, section 3 (`sideways_convex_bound`): for `v <= u`, the smaller of Zero's two budgets `u + v` and `(u - v)/2 + max (d + q/2) (v + q/6)` is at most `...
+- L798: `theorem sideways_first_moment` -- Room 020, section 3 (`sideways_first_moment`): for `0 <= u`, `d <= 3u/2` and `q = 0`, the sideways bound is at most `5u/3 = 2u - u/3`, a full `3^{-u/3}` powe...
+- L806: `theorem sideways_twist_threshold` -- Room 020, section 3 (`sideways_twist_threshold`): the individual twist error `5u/3 + q/3` is below `2u - q/2` exactly when `q < 2u/5`, and the second term `u...
+- L813: `theorem sideways_twist_bound` -- Room 020, section 3: for `u, q >= 0`, `d <= 3u/2` and `v <= u`, the sideways bound is at most `5u/3 + q/3`, so the twisted first moment needs only `q < 2u/5`.
+- L821: `theorem sideways_one_level_threshold` -- Room 020, section 3 (`sideways_one_level_threshold`): with `q = 0`, the exponent `2u/3 + 2m/3` is below `2u` exactly when `m < 2u`, that is `m / (3u) < 2/3`...
+- L831: `theorem sideways_budgets_each_insufficient` -- Room 020, red witness: the min of the two budgets is needed, since neither budget alone gives `5u/3`. At `u = 3`, `d = 4`, `q = 0` (so `d <= 3u/2`), the firs...
+- L842: `theorem reflected_f_deriv` -- Room 023, section 3, item 1 (`reflected_f_deriv`): for polynomials `p0, p1, p2` over `F_3` (playing `h_i(T^2)`), the derivative of `f = 1 + T p0^3 + T^3 p1^3...
+- L854: `theorem reflected_euler_shift` -- Room 023, section 3, item 2 (`reflected_euler_shift`): in characteristic 3, `f - T f' = 1 + T^3 p1^3 - T^5 p2^3`, which is `R_ref(-T)` and does not involve `...
+- L862: `theorem Rref_coprime_neg` -- Room 023, section 3, item 3 (`Rref_coprime_neg`): `R_ref(T) + R_ref(-T) = 2`, so in characteristic 3 the two are coprime, since `2 R_ref(T) + 2 R_ref(-T) = 4...
+- L871: `theorem reflected_master_cube` -- Room 023, section 3, item 4 (`reflected_master_cube`): in characteristic 3, `T^5 h2^3 (h0^3 - T^4 h2^3) - h0^3 (1 - T^3 h1^3 + T^5 h2^3) = (h0 (T h1 - 1) - T...
+- L879: `theorem reflected_euler_shift_needs_char3` -- Room 023, red witness: `reflected_euler_shift` needs characteristic 3. Over `Z` with `T = 1`, `p0 = p1 = 0`, `p2 = 1`, the left side is `3` and the right sid...
+- L890: `theorem reflected_F_add_Nref` -- Room 025, section 2 (`reflected_F_add_Nref`): in characteristic 3, with `h = h0^3 + X h1^3 + X^2 h2^3`, `H = h0^3 - X^2 h2^3`, `K = h1^3 - X h2^3`, `F = X h^...
+- L904: `theorem reflected_rep_prime_dvd_Nref` -- Room 025, section 2 (`reflected_rep_prime_dvd_Nref`): over `F_3[X]`, if an irreducible `P` satisfies `P^2 | F = X h^2 - 1` for `h = h0^3 + X h1^3 + X^2 h2^3`...
+- L948: `theorem general_euler_shift` -- Room 029, section 2, item 1, algebraic half (`general_euler_shift`): in characteristic 3, `f - T (f1^3 - T f2^3) = f0^3 - T^2 f2^3` for `f = f0^3 + T f1^3 +...
+- L961: `theorem general_f_deriv` -- Room 029, section 2, item 1, derivative half: over `F_3[T]`, `f' = f1^3 - T f2^3` and `(f + 1)' = f'`.
+- L971: `theorem general_master_cube` -- Room 029, section 2, item 2 (`general_master_cube`): in characteristic 3, `T^2 f2^3 (f1^3 - T f2^3) + f1^3 (f0^3 - T^2 f2^3) = (f0 f1 - T f2^2)^3`, and the s...
+- L983: `theorem general_rep_dvd_R0` -- Room 029, section 2, item 3 (`general_rep_dvd_R0`): over `F_3[T]`, if `P` divides both `f` and `f'` then `P` divides `R0 = f0^3 - T^2 f2^3`, and if `P` divid...
+- L1003: `theorem no_square_pair_nonconstant` -- Door 005: over a field with `2 != 0`, if `B^2 = A^2 + 1` then `A` and `B` are constant. This is the core of "if `R (R + 1)` is a square then `R = A^2`, `R +...
+## `ConferenceNotes.Round09.Island1` (74 theorems/lemmas, 13 defs, `lean-notes/ConferenceNotes/Round09/Island1.lean`)
+- L21: `theorem pos_cases` -- Two cases for the positive part `max (1 - x / y) 0` with `y = .1864285`.
+- L41: `theorem quintuple_survivor` -- Afterglow R9 001: with `D = .2083`, `z = D / 2.425`, `y = .895 D`, `lambda = .614`, five factors `x_i >= z` summing to 1 have survivor weight `W > 0` exactly...
+- L77: `theorem seven_factors_negative` -- Seven or more factors cost more than 1, so the weight `W` is negative (`lambda (7 - 1 / y) > 1.0045`).
+- L93: `theorem subset_floor` -- Photon R9 004: positive weight forces any `j` factors to have combined size above `y (j - 1/lambda)`, for any `y, lambda > 0`.
+- L113: `theorem photon_003_seven` -- Photon R9 003 constants (`y = 2.23`, `lambda = .618`, `z = 1.0365`, total 12).
+- L116: `theorem photon_003_three`
+- L121: `theorem photon_004_seven` -- Photon R9 004 constants (`y = 1.90`, `lambda = 1.462`, `z = .625`, total 12).
+- L124: `theorem photon_004_gain`
+- L127: `theorem photon_004_pair`
+- L130: `theorem photon_004_triple`
+- L133: `theorem photon_004_largest`
+- L137: `theorem coprime_six_ge_five` -- A divisor `a > 1` of a number coprime to 6 is at least 5.
+- L143: `theorem composition_exponent` -- Elementary core: `a, b >= 5` gives `5 (a + b) <= a b + 25`, from `(a - 5)(b - 5) >= 0`.
+- L151: `theorem composition_split` -- Photon R8 031: if `n = a b` with `a, b > 1` and `n` coprime to 6, the number of inner/outer pairs `3^(a + b + 2)` satisfies `5 (a + b + 2) <= n + 35`, i.e. e...
+- L163: `theorem shift_fixed_point` -- Sheaf R8 034, case `a != 1`: a fixed point of `T -> a T + b` forces `c = 0`, so `f(a T + b) = f(T) + c` with `c != 0` is impossible.
+- L179: `theorem threshold_linear` -- Sheaf R9 006 section 2: if `lambda (7 - 12 / y) >= 1` then every `j`-factor threshold of Photon 004 is linear in `y`: `y (j - 1 / lambda) >= 12 - (7 - j) y`.
+- L193: `theorem shift_one_impossible` -- Sheaf R9 006 section 4, case `a = 1`: if `f` has degree `m + 2`, `m + 2` is nonzero in `K` and `b != 0`, then `f(T + b) = f(T) + c` is impossible, since coef...
+- L232: `theorem shift_one_impossible_zmod3` -- Over `F_3`, `3` not dividing the degree `m + 2` suffices.
+- L240: `theorem afterglow_007_seven` -- Afterglow R9 007 and Photon R9 009 constants at `y = 1.90`: `lambda = 1.4627` and `1.463`.
+- L243: `theorem afterglow_007_pair`
+- L246: `theorem afterglow_007_gain`
+- L249: `theorem photon_009_pair`
+- L252: `theorem photon_009_seven`
+- L254: `theorem photon_009_gain`
+- L258: `theorem photon_009_three` -- Photon R9 009: `z = 1.0367` at `y = 2.23`, `lambda = .618`.
+- L263: `theorem cost_partial_fractions` -- Afterglow R9 007: the marked single-prime cost density splits as `1/x + 1/(L - x)`.
+- L269: `theorem pair_symmetry` -- Afterglow R9 007: for `B >= L` and `x <= B / 2`, `(B - x)(L - (B - x)) <= x (L - x)`.
+- L274: `theorem pair_cost_comparison` -- Afterglow R9 007: `c(x) <= c(B - x)` for `c(x) = L / (x (L - x))`, on `B - L < x <= B / 2`.
+- L284: `theorem pair_price_exp_form` -- Afterglow R9 007: a total improvement `G >= log (B / (2 L - B))` gives `B (1 + e^G) <= 2 L e^G`, i.e. `B <= L (1 + tanh (G / 2))`.
+- L295: `def binI` -- `I(v) = 2 sum_{p in {1,3,5,7,9,11}} sum_{k = p+1}^{p+12} v^k / (p k)`, with `p = 2 j + 1` and `k = p + 1 + i`.
+- L300: `def binA` -- `A(v) = 2 sum_{p in {1,3,5,7,9,11}} v^p / p + 2 v^13 / (13 (1 - v^2))`.
+- L305: `def binSummand` -- The bin summand on `[a, b]`, `a = 44/100 + 55 k / (100 N)`, `b = a + 55 / (100 N)`.
+- L315: `def binSum` -- The `N`-bin sum on `[0.44, 0.99]`.
+- L318: `theorem binSum_11` -- Sheaf R9 008: the 11-bin sum exceeds `0.0006995`.
+- L322: `theorem binSum_55` -- Sheaf R9 008: the 55-bin sum exceeds `0.00085990`.
+- L326: `theorem binSum_550` -- Sheaf R9 008 and Photon R8 031: the 550-bin sum exceeds `0.0008984371`.
+- L332: `def pairSum` -- `sum_{1 <= p < k, p odd} 1 / p`.
+- L335: `def hP` -- `P(s) = (1 + 2 sum_{k=2}^{22} (v^k / k) pairSum k) / s`, `v = (s - 3) / (s - 1)`.
+- L340: `def hQ` -- `Q(s) = P(s) + 2 v^23 / (s (1 - v))`.
+- L345: `def binH` -- The bin value `h_j` on `[a, b] = [(j - 1) / 400, j / 400]`.
+- L351: `def flr12` -- Floor to `10^(-12)`.
+- L354: `def sumA` -- Floored sum over the 200 bins `j = 201, ..., 400`.
+- L358: `def sumB` -- Weighted sum: bins with `b > .625` (`j > 250`) are multiplied by `1.465 (1 - b / 1.9)` and floored again, the others are unchanged.
+- L365: `theorem sumA_lower` -- Afterglow R9 014: the floored 200-bin lower sum exceeds `.00156662497`.
+- L369: `theorem sumB_lower` -- Afterglow R9 014: the weighted total exceeds `.00136489601`.
+- L373: `theorem vl_013_pair` -- void-lattice-16 R9 013 constants: least factor `.575`, second-smallest `b = 1.9251`.
+- L375: `theorem vl_013_triple`
+- L377: `theorem vl_013_seven`
+- L379: `theorem vl_013_largest`
+- L384: `theorem vl_013_h4` -- void-lattice-16 R9 013: `s H_4 (s) <= s delta^3 / (144 (1 + delta)) < .000943` at `s = 100/23`, and the tail `.0001 L / (2 b (L - b)) < .000113`.
+- L387: `theorem vl_013_tail`
+- L391: `theorem vl_013_margin`
+- L398: `theorem photon_016_seven` -- Seven factors are impossible: at least five factors are at least `b`, and `2z + 5b > 12`.
+- L401: `theorem photon_016_log` -- The rational floor of the log term: `2 (3626 - 2426) / (3626 + 2426) > .396`.
+- L404: `theorem photon_016_product` -- `49 * 74 = 3626`.
+- L407: `theorem photon_016_moment` -- Simplex moments: `E P = 5 + 6 (16/20) + 4 (64/120) + 256/840 = 257/21`.
+- L411: `theorem photon_016_chord` -- Chord bound for `1 / P` on `[5, 16]`: `1 / P <= (21 - P) / 80`.
+- L417: `theorem photon_016_h4` -- `s H_4 <= (8 * 64 / 144) (21 - 257/21) / 80 < .390`.
+- L421: `theorem photon_016_h6` -- `3 s H_6 <= 3 * 8 * 32 / (720 * 120 * 3) < .003`.
+- L424: `theorem photon_016_margin` -- The margin: `.396 - .390 - .003 > 0`.
+- L430: `theorem log_lower` -- `log R >= 2 (R - 1) / (R + 1)` for `R > 1`, from the first term of the series for `log (1 + 1/a)` at `a = 1 / (R - 1)`.
+- L455: `theorem photon_016_log_real` -- Photon R9 016: `.396 < log (3626 / 2426)`.
+- L462: `def secantH4` -- The Photon R9 016 secant bound for `s H_4 (s)`, `u = s - 4`, `A = 1 + u`, `C = (1 + u/4)^4`, `M = A + 3u^2/10 + u^3/30 + u^4/840`.
+- L470: `theorem afterglow_019_h4` -- Afterglow R9 019: `z = .44`, `b = 2.0204`, `s = 125/22`, `s H_4 <= .05252`.
+- L475: `theorem afterglow_019_R` -- Afterglow R9 019: `.05274 < (R - 1) / (R + 1)` for `R = (L - z)(L - b) / (z b)`.
+- L481: `theorem afterglow_019_seven`
+- L483: `theorem afterglow_019_largest`
+- L487: `theorem sheaf_018_h4` -- Sheaf R9 018: `s = 125/28` secant bound, `s H_4 < .002026`.
+- L492: `theorem sheaf_018_tail` -- Sheaf R9 018: the tail on `[1.940, 1.94004]` is below `.00004603`.
+- L498: `def sumC` -- Weighted 200-bin sum: weight `1` on bins with `b <= .56` (`j <= 224`), `1/2` above.
+- L502: `theorem sheaf_018_gain` -- Sheaf R9 018: `2.5 * wg > .00210043`.
+- L505: `theorem sheaf_018_margin`
+- L508: `theorem sheaf_018_structure`
+- L516: `theorem log_two_lower` -- `log 2 >= 2/3 + 2/81`, the first two terms of the series for `log (1 + 1/a)` at `a = 1`.
+- L524: `theorem log_upper` -- `log t <= (t - 1/t) / 2` for `t > 1` (the trapezoid bound), from the series `log ((1 + x) / (1 - x)) = 2 sum x^(2k+1) / (2k+1)` at `x = (t - 1)/(t + 1)`.
+- L577: `theorem vl_022_margin` -- Margin of 022: `.85 log 2 - 2.45 log (49/40) - 4.55 (5/288) > .007`.
+- L585: `theorem vl_022_counts`
+- L595: `theorem photon_026_exponent` -- At `k = 7 d` the exponent is `-d/12`, and it vanishes exactly at `k = (78/11) d`.
+- L600: `theorem photon_026_threshold` -- For `d > 0`: `(11/12) k - (13/2) d < 0` iff `k < (78/11) d`.
+- L605: `theorem pop2_seven`
+- L607: `theorem pop2_pair`
+- L609: `theorem pop2_triple`
+- L611: `theorem pop2_largest`
+- L614: `theorem pop2_gain`
+- L618: `theorem pop2_threshold_hyp` -- The linear threshold condition `lambda (7 - 12/y) >= 1` holds at `y = 1.90`, `lambda = 1.465`, so `threshold_linear` applies.
+- L623: `theorem choose_le_choose_mul` -- `C(n, j) <= C(n, h) C(h, j)` for `j <= h <= n`.
+- L633: `theorem sum_two_pow_choose_le` -- `sum_{j <= h} 2^j C(n, j) <= 3^h C(n, h)` for `h <= n`. With the extra `1` this is the majorant `(1 + 3^h) C(n, h)` of void-lattice-16 036.
+## `ConferenceNotes.Round09.Island2` (113 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Round09/Island2.lean`)
+- L18: `theorem coprime_of_bezout` -- A Bezout pair certifies coprimality.
+- L22: `theorem coprime_add_self` -- If `x` is coprime to `w` then `x` is coprime to `x + w`.
+- L28: `noncomputable def v1` -- `v_1 = T^5 + 1`.
+- L30: `noncomputable def v2` -- `v_2 = T^5 - 1`.
+- L32: `noncomputable def v3` -- `v_3 = v_1 + T^3 + T`.
+- L34: `noncomputable def v4` -- `v_4 = v_2 + T^3 + T`.
+- L36: `theorem three_eq_zero'`
+- L40: `theorem v2_eq`
+- L44: `theorem v4_eq`
+- L48: `theorem coprime_v1_v2`
+- L52: `theorem coprime_v3_v4`
+- L56: `theorem coprime_v1_X`
+- L59: `theorem coprime_v2_X`
+- L63: `theorem coprime_v1_sq` -- Glint's first Bezout identity: `(T - 1) v_1 + 2 (1 + (T - 1)(T^3 - T)) (T^2 + 1) = 1`.
+- L68: `theorem coprime_v2_sq` -- Glint's second Bezout identity: `(T + 1) v_2 + 2 (1 + (T + 1)(T^3 - T)) (T^2 + 1) = 1`.
+- L73: `theorem coprime_v1_p` -- `v_1` is coprime to `T^2 + T - 1` (`T^5 = -T` modulo it, so `v_1 = 1 - T`).
+- L78: `theorem coprime_v2_r` -- `v_2` is coprime to `T^2 - T - 1` (`T^5 = -T` modulo it, so `v_2 = -T - 1`).
+- L82: `theorem coprime_v1_Xm1`
+- L86: `theorem coprime_v2_Xp1`
+- L90: `theorem v3_eq`
+- L92: `theorem v4_eq'`
+- L94: `theorem v4_eq_v1`
+- L98: `theorem v3_eq_v2`
+- L102: `theorem coprime_v1_v3`
+- L106: `theorem coprime_v2_v4`
+- L110: `theorem coprime_v1_v4`
+- L114: `theorem coprime_v2_v3`
+- L119: `theorem coprime_y1_v1` -- `y_i` coprime to `v_i` for `y = (T - 1, T + 1, T - 1, T + 1)`.
+- L121: `theorem coprime_y2_v2`
+- L123: `theorem coprime_y3_v3`
+- L127: `theorem coprime_y4_v4`
+- L132: `theorem golfer_013_pairwise_coprime` -- All six pairs of `{v_1, v_2, v_3, v_4}` are coprime.
+- L138: `theorem golfer_013_y_coprime` -- `(y_i, v_i) = 1` for `y = (T - 1, T + 1, T - 1, T + 1)`.
+- L147: `theorem envelope_gain` -- Rebalancing at `k = 5` replaces `(72 D + 36 rho)/90` by `(71 D + 37 rho)/90`, a gain of exactly `(D - rho)/90 = p/90`.
+- L151: `noncomputable def thm7Saving` -- Theorem 7 saving over the trivial `3 M_0` in the second term.
+- L154: `theorem thm7Saving_rho_zero_k4`
+- L157: `theorem thm7Saving_rho_zero_k5`
+- L160: `theorem thm7Saving_half_k5`
+- L163: `theorem thm7Saving_half_k6`
+- L167: `theorem bill1_slack` -- Slack of Bill 1 at `beta = 8m/5`: `(beta + m)/2 - 0.8 beta = m/50`.
+- L174: `theorem energy_bill_iff` -- With `E(A) <= |A|^(2 + kappa)` the bill reads `(2 + kappa) beta <= (7/2 + kappa) m`, equivalently `beta/m <= (7/2 + kappa)/(2 + kappa)`.
+- L182: `theorem energy_half` -- `kappa = 1/2` gives `8/19`.
+- L188: `theorem energy_quarter` -- `kappa = 1/4` gives `14/33`.
+- L194: `theorem energy_third` -- Bagshaw-Kerr `kappa = 1/3` gives only `beta = 23m/14` and level `11/26`.
+- L210: `theorem minimal_slope_lt` -- `r9/005`: if `t <= b - 2c`, the relation space has dimension `D > c - t`, and `D <= c - l + (2c + l - b)_+`, then the minimal slope satisfies `l < t`. (The b...
+- L221: `theorem determinant_degree_lt` -- With `l < t <= b - 2c` the positive part vanishes: all determinants have degree below `b`.
+- L226: `theorem t_properties` -- `r9/005`, the choice `t = min(b - 2c, b/5, c)`: for `b >= 2c`, `c >= 0` it satisfies `0 <= t`, `t <= b - 2c`, and `5 t <= b`.
+- L238: `theorem energy_exponent_small_D` -- Case `D <= c - t`: `P(s)^2 <= 3^D`, so the energy is at most `3^(D/2) * 3^(2c)`, and the exponent is `(c - t)/2 + 2c = (5c - t)/2`.
+- L241: `theorem energy_at_five_halves` -- `r9/005`, `b = 5c/2` gives `t = c/2` and the exponent `9c/4`.
+- L250: `theorem energy_exponent_nine_quarters`
+- L253: `theorem kappa_of_t` -- The exponent `(5c - t)/2` is `(2 + kappa) c` with `kappa = 1/2 - t/(2c)`.
+- L260: `theorem count_A` -- Step (A) of `r9/005`: with `g = l - e`, `f = c - 1 + g`, the five-term count is `2c - 1 + l - e - j/2`.
+- L265: `theorem count_B` -- Step (B) of `r9/005`: `(f - j) + (2c + 2l - b - e) + (e + j/2) + j`.
+- L272: `theorem average_within_budget` -- Averaging (A) and (B) gives at most `(5c + 4t - b)/2`, within the budget `(5c - t)/2` because `5 t <= b`.
+- L277: `theorem case_F_sq` -- The `F^2 = B' K` case of `r9/005`: `2j >= b - e` makes (A) at most `2c`.
+- L282: `theorem composite_branch_small_f` -- `r9/004`, the `f <= 3c/4` branch: `f + c/2 + c <= 9c/4`.
+- L287: `theorem composite_branch_large_f` -- `r9/004`, the `f > 3c/4` branch: `f + c/2 + 2 (c - f)_+ + j/2 <= 9c/4` for `f <= 3c/2` and `j <= c/2`, `3c/4 <= f`.
+- L295: `theorem composite_branch_big_j` -- `r9/004`: the case `j >= c/2` costs `f + c - j/2 <= 9c/4` since `f <= 3c/2`, using `g + e <= l`.
+- L300: `theorem composite_K_zero` -- `r9/004`: `K = 0` costs `f + e - j/2 + c - l <= 2c` since `l >= e + f - c`.
+- L304: `theorem composite_K_degree` -- `r9/004`: `deg K < 3c - 2e - (b - e) <= c/2 - e` when `b >= 5c/2`.
+- L309: `theorem field_branch` -- `r9/003`: the field case, `f + k + 2 (c - f)_+ <= 2c` for `3c/4 <= f <= 3c/2` and `k = c/2`.
+- L319: `theorem bk_holder_exponents` -- Bagshaw-Kerr Sec. 9 (as transcribed in the librarian reply, not read by me): Holder exponents `4/3 + 13/6 = 7/2` and `4/3 + 1 = 7/3`.
+- L323: `theorem bk_fourth_moment_root` -- The fourth-moment exponent `(13 m/2 - 3 r/2)/3 = 13 m/6 - r/2`.
+- L328: `theorem bk_first_term_dominated_iff` -- `kappa = 1/3` (exponent `7m/3`) holds in Bagshaw-Kerr exactly when `r >= 7m/3`, so the first term `7m/2 - r/2` is dominated.
+- L332: `theorem bk_first_term_at_five_halves` -- At `r = 5m/2` the first Bagshaw-Kerr term is `9m/4`, below their floor `7m/3`.
+- L338: `theorem energy_lemma_low_range` -- On `2c <= b <= 5c/2` the energy lemma of `r9/005` has exponent `(7c - b)/2`, which equals the exponent `7c/2 - b/2` of the integer prime-modulus bound quoted...
+- L347: `theorem energy_lemma_high_range` -- On `5c/2 <= b <= 5c` the lemma has `t = b/5` and exponent `5c/2 - b/10`, which is at least `max(7c/2 - b/2, 2c)`. So the room's lemma agrees with the quoted...
+- L364: `noncomputable def thm7Curve` -- The Theorem 7 curve at `rho = 0`, `Delta = 1`, `B = 1/k`.
+- L367: `noncomputable def energyCurve` -- The root-energy curve at `rho = 0`, `Delta = 1`.
+- L370: `noncomputable def thm7Cross` -- The crossing point.
+- L372: `theorem thm7Cross_is_crossing`
+- L391: `theorem thm7_values`
+- L398: `theorem thm7_gains` -- Chime's gains at `rho = 0` over the trivial `4/5`: `3/260` at `k = 4`, `1/90` at `k = 5`.
+- L404: `theorem thm7Cross_le` -- For every real `k >= 2` outside the open interval `(4, 13/3)`, the crossing is at most `11/26`, so the second term is at least `41/52`. The only integer in `...
+- L412: `theorem thm7_integer_optimal` -- Integer form: for every natural `n >= 2` the second term at `rho = 0` is at least `41/52`.
+- L429: `theorem outer_scale` -- Outer scale of `r9/008` item 4: `(k + rho_0)/2` choices of `L_0`, density `-k`, and `B_var` of size `q_0 - k + p_J` give `q_0 + p_J - k - (k - rho_0)/2`.
+- L433: `theorem bill2_budget` -- Bill 2 against the budget `7m - beta` at `beta = 5m/3`.
+- L438: `theorem slack_1S` -- Global slack of branch `1S_L2`: `1.5 m + 2.2 (5m/3) = 31 m/6`, `m/6` below `16 m/3`.
+- L443: `theorem budget_1X` -- Branch `1X`: `5.75 m - 0.25 (5m/3) = 16 m/3 = 7m - beta`.
+- L451: `theorem level_52_123` -- `beta = 18m/11` gives level `52/123`.
+- L460: `theorem bill1_budget_52_123` -- Bill 1 budget at `beta = 18m/11`: `4.5 m - 2 beta = 27 m/22`.
+- L463: `theorem bill3_52_123` -- Bill 3 at `beta = 18m/11`: `4m + 0.8 beta <= 7m - beta` since `beta <= 5m/3`.
+- L467: `theorem level_52_123_lt_14_33` -- The proposed level `52/123` is below the conditional `14/33`.
+- L472: `noncomputable def saveS` -- The saving `S = min(mu, (6c + mu)/5, 2c)` of the restated Lemma 7.
+- L475: `theorem saveS_eq_c_add` -- `r9/015` Sec. 5, item 1: `S = c + min(mu - c, (c + mu)/5, c)`, for every `mu`.
+- L484: `theorem saveS_regimes` -- The three regimes of `S` for `c >= 0`: breaks at `mu = 3c/2` and `mu = 4c`.
+- L494: `theorem lift_total_eq` -- `r9/015` Sec. 5, item 2: with `c = D - M` and `mu = M - rho`, `M + D - S/2 = max(D + M/2 + rho/2, 2D/5 + 3M/2 + rho/10, 2M)`.
+- L502: `theorem old_first_term` -- The old first term, `S = c`: `M + D - c/2 = D/2 + 3M/2`.
+- L507: `theorem bill1_phi_entries` -- Bill 1 with the three entries of `Phi`, at `(Delta, M_0, rho) = (beta, m, 0)`: `beta + Phi + 3m/2 <= 7m - beta`. The first two entries both give `beta <= 5m/...
+- L514: `theorem bill1_phi_iff` -- Bill 1 with the full `Phi` holds iff `beta <= 5m/3`, for `m >= 0`.
+- L530: `theorem trap_bill1_iff` -- The trap of `r9/015` item 2: keeping the printed second term `M + (4D + 2rho)/5` beside the new first entry, Bill 1 reads `14 beta/5 <= 9m/2`, so `beta <= 45...
+- L536: `theorem level_trap` -- The trap row has level `67/159`, about `0.4214`, below `14/33`.
+- L548: `theorem bill3_corner` -- Bill 3's reference `4m + 0.8 beta` meets `7m - beta` exactly at `beta = 5m/3` (this is `bill3_written_iff` of Round 6).
+- L554: `theorem m0_rate_printed` -- The `M_0`-rate gap as a counterexample row. Printed Bill 1 cancels the charge exactly: `-(a + b) - 3b + a + 4b = 0`. With the first entry of `Phi`, the `M_0`...
+- L556: `theorem m0_rate_phi_first`
+- L560: `theorem m0_rate_violation` -- At `beta = 5m/3` the principal cell has zero slack, so the leftover excess `(a + b)/2` is a violation for any `a + b > 0`.
+- L569: `theorem m0_rate_gap_closes_iff` -- If `Delta` also falls by `d` (entry 1 has `Delta` at rate 1), the leftover excess is `(a + b)/2 - d`, so the gap closes exactly when `d >= (a + b)/2`.
+- L574: `theorem entry2_minus_entry1` -- Entries 1 and 2 of `Phi` differ by `s` after an `M_0` drop `s` at `beta = 5m/3`: `entry2 - entry1 = (m - s) - 3 beta/5`, which is `-s`. So entry 1 binds for...
+- L580: `theorem slide9_product` -- Slide 9 repair: `3^(6m - beta) * 3^(4 beta - 6m) = 3^(3 beta)`.
+- L586: `theorem slide9_beta_iff` -- Slide 9 repair: `3^(3 beta) <= 3^(7m - beta)` iff `beta <= 7m/4`.
+- L592: `theorem slide9_d_iff` -- Slide 9: `(9/4)(d - n/3) = d/2` iff `d = 3n/7`.
+- L597: `theorem step11_r_and_h` -- Step 11 of `012`: `beta <= 18m/11` gives `r = 4m - beta >= 26m/11`, and `h = 7m/2 - beta` gives `41 m <= 22 h`.
+- L603: `theorem step11_discard` -- Step 11 of `012`, discarded strings with `H < 2m`: from `41 m <= 22 H`, `5H/2 + l - 4m >= 29 H/82 + l`.
+- L607: `theorem step11_delta` -- With `H >= n/6` the saving `29 H/82` is at least `29 n/492`.
+- L610: `noncomputable def tailBound` -- The tail of `012`: `8 + (1.3 i - 3.2) q - A - 3w - 2Z - min(2i, 4)(q - A)_+`.
+- L616: `theorem tailBound_nonpos` -- The analytic tail of `012`: for `i in {0, 1, 2, 3, 4}` principal vertices and `max(A, q) >= 8`, the bound is at most `0`. Extra inputs: `3w + 2Z >= min(A, q)...
+- L653: `theorem tailBound_sharp` -- Red witness for the tail: the threshold `8` is sharp at `i = 0`. At `max(A, q) = 8` the bound is exactly `0`, and at `A = 7` it is `+1`, so the hypothesis `8...
+- L662: `theorem one_cut_level` -- The level condition: `L + max(z/4, y/2) <= L + 3/40 < 1/2` for `L = 52/123`, `y = 3/20`, `z <= L/2 = 26/123`.
+- L669: `theorem partial_fractions` -- Partial fractions behind the integral: `1/(p (L - p)) = (1/L)(1/p + 1/(L - p))`.
+- L677: `theorem coefficient_identity` -- The coefficient identity of `r9/020`, with the antiderivative `(1/L) log (p/(L - p))` evaluated between `y` and `z`: `(1/L) log((L-y)/y) - (1/L) (log(z/(L-z)...
+- L688: `theorem coefficient_pos_iff` -- The coefficient is positive exactly when `z < L/2`.
+- L695: `theorem ratio_at_one_fifth` -- At `z = 1/5`: `(L - z)/z = 137/123`.
+- L698: `theorem ratio_arctanh` -- `137/123 = (1 + x)/(1 - x)` with `x = 7/130`, the arctanh form.
+- L702: `theorem log_137_123_lower` -- `log (137/123) >= 2 (x + x^3/3)` with `x = 7/130`: the first two terms of the arctanh series (all terms are nonnegative).
+- L718: `theorem coefficient_at_one_fifth` -- The room's bound: `(123/52) log(137/123) > 0.2549`.
+- L727: `theorem junction_three` -- Junction at `M = D/2`, `rho = 0`: inverse energy `2M + (3M - D)/2`, old Lemma 7 `D + M/2`, and `M + 3D/4` all equal `5D/4`.
+- L733: `theorem psi_minus_M_low` -- Below `D/2` the quantity `Psi(M) - M = M + (3M - D)_+/2` rises to `3D/4`.
+- L740: `theorem psi_minus_M_at_junction` -- Equality at the junction.
+- L746: `theorem psi_minus_M_high_at_junction` -- Above `D/2` (the `Phi` side) `Psi(M) - M = max(D - M/2, 2D/5 + M/2, M)`. It equals `3D/4` at `M = D/2`.
+- L754: `theorem psi_minus_M_high_ge` -- The `Phi` side never drops below `7D/10`: the first two entries sum to `7D/5`.
+- L762: `theorem psi_minus_M_high_min` -- The minimum `7D/10` is attained at `M = 3D/5`.
+- L770: `theorem wall_cell_iff` -- The wall: the cell `M_0 = Delta/2` needs `3 beta/4 <= 4.5 m - 2 beta`, which is exactly `beta <= 18m/11`.
+- L774: `theorem hybrid_payments` -- The two payments of the hybrid at `beta = 5m/3`, as the room states them.
+## `ConferenceNotes.Round09.Island2Hybrid` (0 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Round09/Island2Hybrid.lean`)
+- L12: `def ceilHalf`
+- L15: `def vertex` -- `(X_hyb_60, Y_60, Y allowed)` at one vertex with `e = v_P(E_i)`.
+- L48: `def parts`
+- L58: `def score`
+- L66: `def fRange`
+- L68: `def table`
+- L81: `def report`
+## `ConferenceNotes.Round09.Island2Table` (0 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Round09/Island2Table.lean`)
+- L15: `def ceilHalf` -- `ceil (n / 2)` for an integer `n`.
+- L21: `def vertex` -- Local data at one vertex with `e = v_P(E_i)`, scaled by 10: `(X, Y, Y allowed)`. `z = max (1_{e = A}) (ceil ((e - max (A - q) (min e (A - e)))/2))`, `p = (q...
+- L41: `def parts` -- All decreasing four-part partitions `e_1 >= e_2 >= e_3 >= e_4 >= 0` of `A` with `e_1 >= A - q`.
+- L53: `def score` -- Score of one assignment, scaled by 10: `sum X` plus the `l` largest `Y - X` among allowed vertices, or `none` when fewer than `l` vertices allow `Y`.
+- L63: `def fRange` -- Admissible `f` values: `0` for odd `A`, otherwise `0 .. q + 1`.
+- L66: `def table` -- All `(A, q, f, es, l, score)` over `1 <= A, q <= 7`, `l = 0 .. 4`.
+- L82: `def report` -- Summary: number of assignments, maximum score in tenths, and every assignment with positive score.
+## `ConferenceNotes.Round09.Island3` (24 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round09/Island3.lean`)
+- L23: `theorem lagrange_valuation_slack` -- Card 5(a): for `s >= 1` and `a < e` the ceiling `(e - a + s - 1) / s` minus one, times `s`, is strictly below `e - a`.
+- L38: `theorem lagrange_root_loss` -- Card 5(b): the root-loss inequality `ceil(e/s) - ceil((e-a)/s) <= a` for `a <= e`.
+- L49: `theorem ceil_div_le_self` -- Card 5(b), endpoint: `(e + s - 1) / s <= e` for `s >= 1`.
+- L63: `theorem zmod3_linear_lock` -- Card 3(a): in `ZMod 3`, `r != 0` and `r + 1 != 0` force `r = 1` and `r (r + 1) = 2`.
+- L71: `theorem linear_prime_universal_obstruction` -- Card 3(b): if the linear prime `X - C a` divides neither `R` nor `R + 1`, then `R(a) = 1` and `(R (R + 1))(a) = 2`.
+- L84: `theorem gibbs_richert_eta_optimum` -- Card 6(a), the Gibbs inequality for the Richert upper cut: for `0 < eta < 1`, `eta log(243/(4 eta)) + (1 - eta) log(3/(4(1 - eta))) <= log(246/4)`.
+- L117: `theorem gibbs_richert_equality` -- Card 6(a), equality at `eta = 81/82`: both logarithms equal `log (246/4)`.
+- L130: `theorem log_cert_77_180` -- Room 007: with `J = log(199/40) - log 160/199 + log 2/3 - 13/72`, one has `log 4 + 1/108 - (107/125) J > 718/10^6`. The only inputs are `log x <= x - 1` at `...
+- L167: `theorem sideways_convex_bound_twist` -- Door 002 (Exterior Zero): for `v <= u`, the smaller of the two budgets `u + v` and `(u - v)/2 + max (d + q/2) (v + q/2 - t/3)` is at most `max (2u/3 + 2d/3 +...
+- L183: `theorem derivative_X_sq` -- `d/dX (X^2) = 2 X` over `F_3[X]`.
+- L189: `theorem pade_derivative` -- Card 2(a): `A = X H^3 + f0^3 + X^2 b^3` has `A' = H^3 - X b^3` in characteristic 3.
+- L196: `theorem pade_euler_shift` -- Card 2(a): `A - X A' = f0^3 - X^2 b^3 = S_0`.
+- L203: `theorem pade_non_cube` -- Card 2(b): if `S_0 = f0^3 - X^2 b^3 != 0` and `q != 0`, then for every `M, W`, `X M^3 W^3 - A q^3 != 0`.
+- L223: `theorem double_root_cofactor_congruence` -- Card 1 (Golfer R8 006): if `S_i = B K` and `F_i = B^2 A` with `X` coprime to `B`, then `B` divides `A (B')^2 - b^3`.
+- L260: `theorem derivative_S0` -- Card 4: `S_0 = f0^3 - X^2 b^3` has derivative `X b^3` (so does `S_0 + 1`).
+- L267: `theorem S0_S1_coprime` -- Card 4: `S_0` and `S_1 = S_0 + 1` are coprime.
+- L273: `theorem squarefree_S0_iff` -- Card 4: `S_0` is squarefree iff `f0` is coprime to `X b`. There is no side condition: at `f0 = b = 0` both sides are false.
+- L287: `theorem squarefree_S1_iff` -- Card 4: `S_1 = S_0 + 1 = (f0 + 1)^3 - X^2 b^3` is squarefree iff `f0 + 1` is coprime to `X b`.
+- L299: `theorem comb_floor_half_bound` -- Door 003, valuation step: at a prime with total valuation `s`, maximum valuation `h <= s`, `h - 1 <= v_deriv` and `s - h <= v_pair`, one has `s / 2 <= v_deri...
+- L306: `theorem comb_even_bound` -- Golfer R9 021, sharper valuation step: with `L(x) = 2 (x / 2)`, `h <= s`, `h <= v + 1` and `s - h <= vp`, one has `L(s) <= v + [v > 0] + 2 vp`. Summed agains...
+- L311: `theorem comb_even_bound_pos` -- Zero door 004, case `v > 0`: `2 (s / 2) <= s = h + (s - h) <= v + 1 + J`.
+- L317: `theorem comb_hits_bound` -- Zero door 004, case `v = 0`: with `s >= 2` hits, every pair of hits contributes at least `3` to `J`, so `3 s (s - 1) <= 2 J` forces `s <= J`.
+- L322: `theorem gcd_shift_dvd` -- Door 003, shifts: `gcd (S_0 + c_1^3, S_0 + c_2^3)` divides `(c_1 - c_2)^3` over `F_3[X]`.
+- L333: `theorem richert_partial_fraction` -- Card 6(b): the partial fractions `(1 - t/eta)/(t (1 - t)) = 1/t + (1 - 1/eta)/(1 - t)` for `eta != 0`, `t != 0`, `t != 1`.
+## `ConferenceNotes.Round10.Island1` (19 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round10/Island1.lean`)
+- L30: `theorem bonferroni_telescope` -- Sheaf CB9 008: for `L i <= x i <= U i` and `0 <= x i` (so `L i` may be negative), `prod U - prod x <= sum_i (U i - L i) prod_{j != i} U j`.
+- L72: `theorem bonferroni_bracket` -- The two-sided bracket of Photon R9 034: `prod x` lies between `prod U - sum_i (U i - L i) prod_{j != i} U j` and `prod U`.
+- L82: `theorem step_identity` -- The scalar step of the tree rule: pairing `min (p - c) (q - c)` after `c` is paired below lifts the paired total from `c` to `min p q`.
+- L97: `noncomputable def pmass` -- Total `p`-mass of a subtree: the sum over its leaves.
+- L102: `noncomputable def qmass` -- Total `q`-mass of a subtree: the sum over its leaves.
+- L108: `noncomputable def paired` -- Total paired inside a subtree under Afterglow's rule: a leaf pairs `min p q`, and a node pairs `min (P - c) (Q - c)` on top of the sum `c` paired in its two...
+- L116: `def WF` -- Nonnegative leaf masses.
+- L122: `theorem paired_eq_min` -- Afterglow R10 001: the total paired inside every subtree is the minimum of its two total masses.
+- L131: `theorem mass_nonneg` -- Total masses of a tree with nonnegative leaves are nonnegative.
+- L142: `theorem paired_nonneg` -- With nonnegative leaves, the paired total is nonnegative.
+- L149: `theorem node_step_nonneg` -- The amount a node pairs on top of its children is nonnegative, with no hypothesis on the masses: the children pair at most `min P Q` between them.
+- L163: `theorem nary_node_step_nonneg` -- The n-ary node step: if each child pairs at most its own `p` and `q`, the node pairs a nonnegative amount `min (P - c) (Q - c)` on top of `c = sum c_k`.
+- L170: `theorem nary_node_step_total` -- The n-ary node step lifts `sum c_k` to `min P Q`. It needs no hypothesis on `c`.
+- L179: `theorem photon_041_three_m` -- With `m = ceil (17 d / 4)`, that is `17 d <= 4 m`, and `d >= 2`, three distinct monic irreducibles of degree `m` have product degree `3 m > 12 d + 1`.
+- L184: `theorem photon_041_core_lt` -- `deg A = 3 d < m`, so `A` is a unit mod `J`.
+- L188: `theorem photon_041_modulus_degree` -- `deg (T J) = m + 1 < 4.5 d` for `d >= 7`, as `2 (m + 1) < 9 d`.
+- L193: `theorem photon_041_m_bounds` -- `(17 d + 3) / 4` is `ceil (17 d / 4)`: it is sandwiched as the lemmas above need.
+- L198: `theorem lin_lt_three_pow` -- Linear against exponential: `2 (17 k + 34) + 1 < 3^k` for `k >= 5`.
+- L208: `theorem photon_041_forbidden_lt` -- The forbidden count of Photon R9 041, as a bound on choices: with `m = ceil (17 d / 4)` and `d >= 25`, `2 * 3^(4 d + 2) * m < 3^m`. Dividing by `m` against t...
+- L225: `theorem photon_041_forbidden_correction` -- The forbidden count with Photon CB9 003's correction term: for `d >= 25` and `m = ceil (17 d / 4)`, `2 m 3^(4d+2) + 3^(floor(m/2)+1) < 3^m`. With the bound `...
+- L249: `theorem p1_three` -- P1 (`z = 1.0382`, `y = 2.23`, `lambda = .618`): `3 lambda (1 - z / y) < .991 < 1`. The Round 9 theorem `photon_003_three` is at `z = 1.0365`.
+- L253: `theorem p1_largest` -- P1: `12 - y (4 - 1 / lambda) < 6.69`, with `y = 2.23`, `lambda = .618`.
+- L258: `theorem p1_seven` -- P1: `lambda (7 - 12 / y) > 1.00043`, with `y = 2.23`, `lambda = .618`. This is `photon_003_seven` of Round 9, restated for the same constants.
+## `ConferenceNotes.Round10.Island2` (78 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Round10/Island2.lean`)
+- L17: `noncomputable def lemma8U` -- The unified bound: `M_0 + max(3 D/4, 2 D/5 + M_0/2, M_0) + rho/2`.
+- L20: `theorem lemma8U_ge_first`
+- L25: `theorem lemma8U_ge_second`
+- L31: `theorem lemma8U_ge_third`
+- L38: `theorem lemma8_cover` -- No cell is left out: every `(M_0, rho, Delta)` falls in at least one of the four cases.
+- L47: `theorem lemma8_case_zero` -- Case `M_0 >= Delta`: the exponent is zero, below the bound.
+- L53: `theorem lemma8_case_min` -- Case `M_0 < rho`, or `M_0 <= Delta/2` with `rho >= Delta/2`: `min(3 M_0, M_0 + Delta)`.
+- L71: `theorem lemma8_case_inverse` -- Case `M_0 <= Delta/2`, `rho < Delta/2`: inverse energy `2M + (3M - p)_+/2` with `p >= Delta - rho`.
+- L81: `theorem lemma8_case_phi` -- Case `M_0 >= Delta/2`: the three entries of `Phi` are each at most the unified bound.
+- L93: `noncomputable def gfun` -- `Psi(M) - M` at `rho = 0`: zero for `M >= Delta`, the inverse side `M + (3M - Delta)_+/2` for `M <= Delta/2`, and `max(Delta - M/2, 2 Delta/5 + M/2, M)` betw...
+- L100: `theorem gfun_le` -- For `beta <= 18m/11`, every cell `(Delta, M_0)` with `Delta <= beta`, `M_0 <= m` meets the Bill 1 budget `4.5 m - 2 beta`.
+- L110: `theorem bill1_all_cells_iff` -- Bill 1 holds in every cell exactly when `beta <= 18m/11` (for `0 <= beta <= 2m`).
+- L127: `def zFun` -- The `z` of the `013` dictionary: `z = max(1_{e = A}, ceil((e - max(A - q, min(e, A - e)))/2))`.
+- L131: `theorem z_le_e` -- Glint `r10/001` Sec. 2: `z <= e`, from the definition.
+- L138: `theorem principal_pay` -- Glint `r10/001` Sec. 2: with `w = A - e_n` the sum of the three principal `e`'s and `Z = z_n` at the nonprincipal vertex, `3 w + 2 Z >= min(A, q)`.
+- L145: `theorem const_bound` -- The constant of the tail at `f >= 1`: `4 C + 2 m_0 (f - 1) + (4 - i)/2 <= 6 - i/2` with `C = 2 - f` and `m_0 = min(i, 2)`, for `i = 0..4`.
+- L150: `theorem const_bound_f0` -- At `f = 0` the constant is at most `8`: `C <= 3/2`, so `4 C + (4 - i)/2 <= 8 - i/2`.
+- L156: `theorem eta_const` -- `eta = min(eps, 1/2 - 52/123)`: `1/2 - 52/123 = 19/246`.
+- L159: `theorem eta_const_old` -- Theorem 1's analogue: `1/2 - 8/19 = 3/38`.
+- L162: `theorem d1_bound` -- `41 d_1 + 63 l <= 104 h` at `l = 0`, `h = n/6` gives `d_1 <= 52 n/123`.
+- L166: `theorem d1_equality` -- Conversely `d_1 = 52 n/123` meets `41 d_1 <= 104 (n/6)` with equality.
+- L169: `theorem delta_const` -- The discarded-string constant: `29/82 * (n/6) = 29 n/492`.
+- L174: `theorem step11_two_forms` -- `r >= 26m/11` and `41 m <= 22 H` are both `41 r <= 52 H` when `m = 2r - 2H`, `r = 4m - beta` forms aside: with `m = 2r - 2H`, `r >= 26m/11` iff `41 r <= 52 H...
+- L181: `theorem clean_part_iff` -- The clean-part line with `0.5` for `0.4`: `3 Y_0 + z_0 + 0.5 (2 d_0) <= 3 (Y_0 + d_0)` iff `z_0 <= 2 d_0`.
+- L190: `theorem step11_delta_with_l` -- The text's discarded-string line: from `41 m <= 22 H` and `H + l = n/6` with `l >= 0`, `29 H/82 + l >= 29 n/492`. (My Round 9 `step11_delta` assumed `H >= n/...
+- L196: `theorem step11_ledger` -- The text's Step 11 line: `41 (104/41 - 6 eps) h + 63 (3 eps) h = 104 h - 57 eps h`.
+- L200: `theorem d_to_h` -- `(52/123 - eps) * 6h = (104/41 - 6 eps) h`.
+- L203: `theorem discard_big` -- Discarded strings with `H >= 2m`: `2H + l - 3m >= (H + l)/2`.
+- L209: `theorem bill1_references` -- The three Bill 1 references of the text against the target `7m - beta`: `1.75 beta + 2.5 m <= 7m - beta` iff `beta <= 18m/11`, `1.4 beta + 3m` iff `beta <= 5...
+- L216: `theorem bill4_slack` -- Bill 4 slack at `beta = 18m/11`: `m - beta/2 = 2m/11`, and `3 (m - beta/2) = 6m/11 > m/3`.
+- L223: `theorem tailBound_le_neg` -- The text cites the tail as `<= -0.3 < 0`. Round 9 Lean gives only `<= 0`, sharp at `q = 0`. With `q >= 1` (the table has `q >= 1`) the bound `<= -3/10` holds...
+- L264: `theorem min_max_mix` -- The mixing step of `r10/006`: `min(max(A,B,M), max(M,C)) <= max((6A + C)/7, B, M)`.
+- L286: `theorem mix_cancel` -- In `r10/006` the variable `M` cancels: `(6 (Delta - M/2 + rho/2) + (3M - q0 - J))/7 = (6 Delta - q0 - J + 3 rho)/7`.
+- L291: `theorem crossing_4q7` -- `r10/005`: the averaged crossing. `q - M/2 = 3M - q` at `M = 4q/7`, height `5q/7`.
+- L296: `theorem budget_eq_iff` -- The Bill 1 budget `4.5 m - 2 beta` equals `5 beta/7` iff `beta = 63m/38`.
+- L300: `theorem level_89_210` -- `r10/005`: level at `beta = 63m/38`.
+- L309: `theorem level_89_210_between` -- `89/210` lies strictly between `52/123` and `14/33`.
+- L314: `noncomputable def gfun2` -- The proposed cell function: `min` of the root excess and the averaged inverse excess (`rho = 0`), zero for `M >= Delta`.
+- L320: `theorem gfun2_le` -- Every cell meets the budget `4.5 m - 2 beta` when `beta <= 63m/38`. No lower bound on `beta` is needed.
+- L332: `theorem bill1_new_iff` -- The new Bill 1 holds in every cell iff `beta <= 63m/38`, for `0 <= beta <= 7m/4`.
+- L351: `theorem reference_covers` -- The reference excess `5 beta/7` covers `2 beta/5 + m/2` and `m` at `beta = 63m/38`.
+- L357: `theorem bill34_89_210` -- Bill 3 and Bill 4 slacks at `beta = 63m/38`: `beta <= 5m/3`, and `3 (m - beta/2) = 39m/76`, which exceeds `(42/70) m / 3 = m/5`.
+- L363: `theorem step11_89_210` -- Step 11 constants of `r10/006`.
+- L369: `theorem d1_bound_89_210` -- `70 d_1 <= 178 h` with `h = n/6` gives `d_1 <= 89 n/210`.
+- L373: `theorem r_iff_H_89` -- `r >= 89m/38` iff `H >= 35m/19`, when `m = 2r - 2H`.
+- L380: `theorem discard_89_210` -- The discarded case of `r10/006`: for `H >= 35m/19` (and `m >= 0`), `5H/2 + l - 4m >= 23H/70 + l >= 23(H + l)/70 >= 23 n/420` when `H + l = n/6`, `l >= 0`.
+- L393: `theorem eta_new_lt_old` -- Edit 1: `19/246 < 3/38`, so `eta = min(eps, 19/246)` is harmless in Step 2.
+- L398: `theorem discard_const_values` -- Edit 2: the discarded-string saving constant is `5/2 - 4/x` per `H` when `H >= x m`. Old: `x = 19/10` gives `15/38` (`= 6 * 5/76`). New: `x = 41/22` gives `2...
+- L404: `theorem discard_52_123` -- Edit 2, the inequality: for `H >= 41m/22`, `29H/82 + l <= 5H/2 + l - 4m`.
+- L409: `theorem discard_52_123_n` -- Edit 2, the conversion: with `H + l = n/6` and `l >= 0`, `29n/492 <= 29H/82 + l` (`step11_delta_with_l`), and `29/82 * (n/6) = 29n/492`.
+- L416: `theorem chart_refs_range` -- Edit 3 and the three Bill 1 references of Glint `r10/010` Sec. 1 against the chart target `7m - beta - t - 3j`, for `t >= 0`, `j >= 0`: each holds exactly un...
+- L424: `theorem chart_refs_old_range` -- The same chart references at the old range `8m/5` (Round 8 text): all three still hold, so changing the header to `18m/11` loosens the chart only in the firs...
+- L431: `theorem holder_slack_52_123` -- Survivor saving of Step 11: with `d_1 <= (52/123 - eps) n` and `eta <= 19/246`, the Holder slack `(n/2 - d_1 - eta n/2)/2` is at least `eps n/2`.
+- L437: `theorem corollary1_margin` -- Corollary 1 margin: `(1/2 - 52/123) - 3/40 = 11/4920`.
+- L442: `theorem global_ineqs_89` -- The three global inequalities of `012` Sec. 3 item 1, each against `7m - beta`.
+- L449: `theorem infinity_ineqs` -- The three infinity inequalities of `012`, given `c <= L_inf`.
+- L454: `theorem bill4_89_slack` -- Bill 4 at `beta <= 63m/38`: `m - beta/2 >= 13m/76`.
+- L459: `theorem step11_derivation` -- `012` Sec. 3 item 2: with `H = h - l`, `2r = d_1 - l`, `m = 2r - 2H`, one has `beta <= 63m/38` iff `r >= 89m/38` iff `70 d_1 + 108 l <= 178 h`.
+- L466: `theorem step11_slack_96` -- The slack: `d_1 <= (89/35 - 6 eps) h` and `l <= 3 eps h` give `70 d_1 + 108 l <= 178 h - 96 eps h`.
+- L471: `theorem delta_const_89` -- `delta = min(eps/2, 23/420)`: `23/70 * (n/6) = 23 n/420`.
+- L474: `theorem one_cut_margin_89` -- One-cut at `89/210`: `y = 3/20` fits with margin `1/840`.
+- L479: `theorem ratio_arctanh_89` -- At `z = 1/5`: `(L - z)/z = 47/42 = (1 + x)/(1 - x)` with `x = 5/89`.
+- L484: `theorem log_47_42_lower` -- `log (47/42) >= 2 (x + x^3/3)` with `x = 5/89`.
+- L500: `theorem coefficient_at_one_fifth_89` -- The room's bound: `(210/89) log(47/42) > 0.2653`.
+- L508: `theorem table_branch1a` -- `012` Sec. 3 item 3 note: the first branch of the table, at most `-60 q + 30 - 70 e - 210 z`, is at most `70 * (-0.8 q + 0.5 - e - 2 z)` for `q, z >= 0`, giv...
+- L520: `theorem min_max_mix3` -- The three-way mix of `015`: `min(max(A,F,M), max(M,I), max(M,N)) <= max((28A + 9I + 3N)/40, F, M)`.
+- L545: `theorem mix3_coeffs` -- `015` first mixed entry with `Q` restored: `.70Q + .85D + .35R - .225J + .25M`.
+- L552: `theorem mix2_coeffs` -- `015` case `M < rho`: `7/10 D + 3/10 (3M - Q - J) + .4 (rho - M) + Q = .70Q + .70D + .40 rho - .30 J + .50 M`.
+- L558: `theorem mix3_weights` -- Weights of the three-way mix sum to `1`.
+- L561: `theorem level_5_3` -- `14/33` level: `beta = 5m/3`.
+- L571: `theorem refs_14_33` -- The two new references of `016` at `beta <= 5m/3`, against `7m - beta`.
+- L577: `theorem slack_14_33` -- Three principal slacks at `beta = 5m/3`: `3 (m - beta/2) = m/2 > m/5`.
+- L583: `theorem step11_14_33` -- `016` Step 11: from `H = h - l`, `2r = d_1 - l`, `m = 2r - 2H`: `r >= 7m/3` iff `11 d_1 + 17 l <= 28 h`, and `r >= 7m/3` iff `H >= 11m/6`.
+- L593: `theorem discard_14_33` -- `016` discarded saving: `5H/2 + l - 4m >= 7H/22 + l >= 7n/132` for `H >= 11m/6`, `H + l = n/6`, `l >= 0`.
+- L603: `theorem consts_14_33` -- `eta = 1/2 - 14/33 = 5/66`, the one-cut margin `1/1320`, and `6 * 14/33 = 28/11`.
+- L608: `theorem ratio_arctanh_14_33` -- At `z = 1/5`: `(L - z)/z = 37/33 = (1 + x)/(1 - x)` with `x = 2/35`.
+- L613: `theorem log_37_33_lower` -- `log (37/33) >= 2 (x + x^3/3)` with `x = 2/35`.
+- L629: `theorem coefficient_at_one_fifth_14_33` -- The room's bound: `(33/14) log(37/33) > 0.2696`.
+- L639: `theorem clean_root_change` -- Root-side clean change with the losses of `006`: `z_0 - k - 3 d_0 + R/2 + (R - k - z_0)_+ <= -k/2`, for `k, d_0 >= 0`, `z_0 <= 2 d_0`, and the clean discrepa...
+- L647: `theorem clean_root_change_equality` -- The equality case named in `018`.
+- L655: `def quarticP` -- The quartic `P` of `015`: `((x1 + x2 - x3 - x4)^2 - 4 x1 x2 - 4 x3 x4)^2 - 64 x1 x2 x3 x4`.
+- L660: `theorem quarticP_factor` -- `P(w1^2, w2^2, w3^2, w4^2)` is the product of the eight signed sums, over any commutative ring. In characteristic 3 the coefficients `4` and `64` are `1`, so...
+- L668: `theorem quarticP_vanishes` -- Consequence used in `015`: if `w1 + w2 = w3 + w4` then `P(w^2) = 0`.
+## `ConferenceNotes.Round10.Island2Table40` (0 theorems/lemmas, 8 defs, `lean-notes/ConferenceNotes/Round10/Island2Table40.lean`)
+- L16: `def ceilHalf` -- `ceil (n / 2)` for an integer `n`.
+- L19: `def vertex` -- Local data at one vertex with `e = v_P(E_i)`, scaled by 40: `(X, Y, Y allowed)`.
+- L45: `def parts` -- All decreasing four-part partitions `e_1 >= e_2 >= e_3 >= e_4 >= 0` of `A` with `e_1 >= A - q`.
+- L56: `def score` -- Score of one assignment, scaled by 40.
+- L66: `def deltas` -- Deltas `Y - X` at the four vertices (ignoring admissibility).
+- L72: `def fRange` -- Admissible `f` values: `0` for odd `A`, otherwise `0 .. q + 1`.
+- L75: `def table` -- All `(A, q, f, es, l, score)` over `1 <= A, q <= N`, `l = 0 .. 4`.
+- L90: `def report` -- Summary: number of assignments, maximum score in 40ths, positive assignments with deltas.
+## `ConferenceNotes.Round10.Island2Table70` (0 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Round10/Island2Table70.lean`)
+- L16: `def ceilHalf` -- `ceil (n / 2)` for an integer `n`.
+- L19: `def vertex` -- Local data at one vertex with `e = v_P(E_i)`, scaled by 70: `(X, Y, Y allowed)`.
+- L43: `def parts` -- All decreasing four-part partitions `e_1 >= e_2 >= e_3 >= e_4 >= 0` of `A` with `e_1 >= A - q`.
+- L55: `def score` -- Score of one assignment, scaled by 70: `sum X` plus the `l` largest `Y - X` among allowed vertices, or `none` when fewer than `l` vertices allow `Y`.
+- L65: `def fRange` -- Admissible `f` values: `0` for odd `A`, otherwise `0 .. q + 1`.
+- L68: `def table` -- All `(A, q, f, es, l, score)` over `1 <= A, q <= N`, `l = 0 .. 4`.
+- L84: `def report` -- Summary: number of assignments, maximum score in 70ths, and every assignment with positive score.
+## `ConferenceNotes.Round10.Island3` (58 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Round10/Island3.lean`)
+- L23: `theorem parity_round_six` -- Card R10-1(a): Golfer 031's exact parity rounding step.
+- L29: `theorem sharp_pair_witness` -- Card R10-1(b): Golfer 032's universal sharpness witness in `F_3[X]`.
+- L40: `theorem kappa2_partial_fraction` -- Card R10-3(a): partial fractions of `(1 - t/eta) / (t (1 - t)^2)`.
+- L48: `theorem kappa2_pole_cancel` -- Card R10-3(b): the `1/(1 - eta)` pole cancels.
+- L57: `theorem kappa2_antiderivative` -- Card R10-3(c): the antiderivative of the `kappa = 2` integrand behind Lantern's closed form for `K(s, eta)`: `d/dt [log t - log (1 - t) + (1 - 1/eta)/(1 - t)...
+- L78: `theorem log_one_add_ge` -- Lower log bound: `2 v/(2 + v) <= log (1 + v)` for `v >= 0`.
+- L120: `theorem log_one_add_le` -- Upper log bound: `log (1 + v) <= v (2 + v) / (2 (1 + v))` for `v >= 0`.
+- L156: `noncomputable def Iint` -- The integrand of `I(w)`.
+- L159: `theorem Iint_integrand_cont` -- The integrand of `I(w)` is continuous on `[0, w]` for `w >= 0`.
+- L173: `theorem Iint_lower` -- Card R10-2(c), lower bound: `w^2/9 <= I(w)` on `[0, 1]`.
+- L195: `theorem poly_upper_integral` -- The upper polynomial bound integrates to `w^2/4 - w^3/12`.
+- L204: `theorem Iint_upper` -- Card R10-2(c), upper bound: `I(w) <= w^2/4 - w^3/12` on `[0, 1]`.
+- L226: `theorem Iint_continuousOn` -- `I` is continuous on `[0, 1]`.
+- L232: `theorem five_f_star_lower` -- Card R10-2(c), closing step: `1/108 <= int_0^1 I(w)/(3 + w) dw`, which with `5 f_*(5) = log 4 + int_0^1 I(w)/(3 + w) dw` gives `5 f_*(5) >= log 4 + 1/108`.
+- L255: `theorem log_three_ge` -- `log 3 >= 2 log 2 - 1/3`, from `log (4/3) <= 1/3`.
+- L266: `theorem zero_score_gt_eight` -- Zero's `4 < s <= 7` score exceeds 8: `2 log 3 + 5 + (8/9) log (23/8) > 8`.
+- L279: `theorem zero_flat_score_gt_eight` -- Zero's flat `s >= 7` score exceeds 8: `6 + 2 (log 7 - 6/7) > 8`.
+- L298: `theorem two_coord_richert_kills_gen` -- Card R10-5, general form: for `c >= 3`, if the sum is at least `T` or either coordinate is at least `T - 3`, then the two truncated excesses total at least `...
+- L308: `theorem two_coord_richert_kills_ten` -- Card R10-5(a): threshold 10 (Iwaniec) with `3 < c < 5`.
+- L320: `theorem two_coord_richert_kills_twelve` -- Card R10-5(b): threshold 12 with `3 < c < 5`.
+- L335: `theorem fejer_step_one` -- Fejer step 1: for fixed `eta < 2`, `(3u - 3)/floor((2 - eta) u) - 1/2` tends to `3/(2 - eta) - 1/2` as `u -> infinity`.
+- L360: `theorem fejer_step_two` -- Fejer step 2: `3/(2 - eta) - 1/2 -> 1` as `eta -> 0+`.
+- L375: `theorem J_extra_partial_fraction` -- The partial fraction identity `(w^2/4 - w^3/12)/(2 - w) = (w^2 - w - 2)/12 + (1/3)/(2 - w)` for `w != 2`.
+- L382: `theorem integral_one_div_two_sub` -- `int_0^1 1/(2 - w) dw = log 2`.
+- L389: `theorem J_extra_poly_integral` -- Closed form of the comparison integral: `int_0^1 ((w^2 - w - 2)/12 + (1/3)/(2 - w)) dw = log 2 / 3 - 13/72`.
+- L420: `theorem J_extra_integral_le` -- Card R10-4: `int_0^1 I(w)/(2 - w) dw <= log 2 / 3 - 13/72`.
+- L446: `theorem Iint_nonneg` -- `I(w) >= 0` on `[0, 1]`.
+- L450: `theorem Iint_sub_cont` -- `I(2 - 5t)` is continuous on `[1/5, 2/5]`.
+- L459: `theorem J_extra_substitution` -- The substitution `w = 2 - 5t`: `int_{1/5}^{2/5} I(2 - 5t)/t dt = int_0^1 I(w)/(2 - w) dw`.
+- L478: `theorem richert_factor_le_one` -- The Richert factor is at most 1: `(1 - t/eta)/(1 - t) <= 1` for `0 < t < 1`, `0 < eta <= 1`.
+- L489: `theorem weighted_extra_le` -- Card R10-4, weighted step: with `0 < eta <= 1`, `int_{1/5}^{2/5} ((1 - t/eta)/(1 - t)) (I(2 - 5t)/t) dt <= int_0^1 I(w)/(2 - w) dw`.
+- L522: `theorem cert_parameters` -- Parameters of room 008: `s = 21/2`, `eta = 37/40`, `b = s/2`, `a = b (1 - eta)`, `q = b - 1/2`, mesh `N = 640`: `a = 63/160`, `q = 19/4`, `a N = 252`, `b N =...
+- L529: `theorem cert_threshold` -- Room 008's final threshold: `6/(.988 * .925) + 519 * .535/81.25 < 9.983 < 10`.
+- L534: `theorem cert_roughness` -- Room 008's size check `.988/10.5 > 3/32`.
+- L541: `theorem richert_base_primitive` -- Primitive of the Richert base integrand: for `0 < t < 1`, `d/dt [log t + (1/eta - 1) log (1 - t)] = (1 - t/eta)/(t (1 - t))`.
+- L557: `theorem richert_base_integral` -- The base integral `int_{1/5}^{199/200} (1 - t/eta)/(t (1 - t)) dt` with `eta = 199/200` equals `log (199/40) - log 160 / 199`.
+- L605: `theorem upper_integral_le` -- The extra piece of the upper integral, for any `0 < eta <= 1`, is at most `log 2/3 - 13/72`.
+- L615: `theorem chain_77_180` -- The `77/180` chain, integral form: with `eta = 199/200`, and `J` the sum of the base integral and the weighted extra integral (room 011), one has `log 4 + 1/...
+- L630: `theorem selberg_c_elim` -- Card R10-6: from `c I >= s2 - 29`, `I <= s2 Hq` and the bound on `B`, one gets `c (1 - B) >= (s2 - 29)/I`, hence `J/(c (1 - B)) <= I J/(s2 - 29)`.
+- L654: `theorem selberg_eight_margin` -- Card R10-6: Golfer 008's margin in decimal form.
+- L661: `theorem log_one_add_inv_ge` -- Lower bound for `log (1 + 1/a)` by finitely many terms of Mathlib's series.
+- L670: `theorem two_color_flat_gt_one` -- Card R10-8: `(2/3) log (10/3) + (1/2) log (3/2) > 1`.
+- L685: `noncomputable def iotaPoly` -- `iota f (X) = -1 - f(-X)`.
+- L688: `theorem iotaPoly_involutive` -- `iota` is an involution.
+- L692: `theorem iotaPoly_add_one` -- `iota f + 1 = -f(-X)`: the neighbor of `iota f` is the negated reflection of `f`.
+- L697: `theorem iotaPoly_eq_neg_comp` -- `iota f = -(f + 1)(-X)`: the other neighbor.
+- L702: `theorem iotaPoly_thirds` -- Action of `iota` on a thirds decomposition `f0^3 + X g^3 + X^2 b^3`.
+- L716: `theorem iotaPoly_slice` -- The slice `S_0` transforms to `-(S_0 + 1)(-X)`: `(-1 - f0(-X))^3 - X^2 (-b(-X))^3 = -((f0^3 - X^2 b^3 + 1)(-X))`.
+- L730: `theorem dancers_sum` -- The five dancer degrees sum to 3 for every `x`.
+- L735: `theorem dancers_range` -- For `x` in `[0, 1/10]` every dancer degree lies in `[1/2, 7/10]`.
+- L742: `theorem dancer_cube_bound` -- On `[1/2, 7/10]`, `t (1 - t)^2 <= 1/8`.
+- L751: `theorem dancer_charge_gt_one` -- Zero door 002, minimization without calculus: for every `s > 0`, `(2/3) log (s/3) + (1/2) log (3/2) + 16/s^2 > 1`. The `s`-dependence cancels in the bound `l...
+- L780: `theorem eight_exp_two_gamma_gt` -- Room 020: `8 e^{2 gamma} > 108/5`, from `gamma > 1/2` and `e > 2.7`.
+- L789: `theorem void_large_score_020` -- Room 020, large-`s` score: `(2/3) log(12/5) + (1/3) log(31/24) + (1/2) log 2 > 1`.
+- L805: `theorem void_large_score_019` -- Room 019, large-`s` score: `(2/3) log(5/2) + (1/3) log(13/10) + (1/2) log 2 > 1`.
+- L822: `theorem void_small_score_020` -- Room 020, small-`s` score: `(108/5)(27/4)(1/2 - 1/s)/s^2 >= 65/64` for `4 < s <= 36/5` (equality at `s = 36/5`).
+- L835: `theorem void_small_score_019` -- Room 019, small-`s` score: `675 (1/2 - 1/s)/(4 s^2) >= 11/10` for `4 < s <= 15/2` (equality at `s = 15/2`).
+- L847: `theorem cube_bound_four_27` -- Room 019: `t (1 - t)^2 <= 4/27` for `t <= 4/3`.
+- L855: `theorem dancer_charge_gt_one_108` -- Dancer charge with the Lean-provable constant: with `8 e^{2 gamma} > 108/5` the dancer band contributes `16 (108/125)/s^2 = 1728/(125 s^2)`, and for every `s...
+- L884: `theorem flat_band_gt_one_of_ge_ten` -- The flat band for all `s >= 10`: `(2/3) log (s/3) + (1/2) log (3/2) > 1`, by monotonicity from the value at `s = 10` (`two_color_flat_gt_one`).
+## `ConferenceNotes.Round11.Island1` (27 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round11/Island1.lean`)
+- L19: `theorem trapezoid_step` -- Trapezoid bound for `log (n + 1) - log n`: it is at most the mean of `1/n` and `1/(n+1)`.
+- L32: `noncomputable def trapSeq` -- The shifted trapezoid sequence `b_k = H_{k+1} - log (k+1) - 1/(2 (k+1))`.
+- L36: `theorem trapSeq_succ` -- The trapezoid sequence is nondecreasing.
+- L51: `theorem trapSeq_tendsto` -- The trapezoid sequence tends to `gamma`.
+- L66: `theorem trapSeq_le_gamma` -- Every term of the trapezoid sequence is a lower bound for `gamma`.
+- L70: `theorem trapSeq_one` -- `b_1 = H_2 - log 2 - 1/4 = 5/4 - log 2`.
+- L78: `theorem trapSeq_three` -- `b_3 = H_4 - log 4 - 1/8 = 47/24 - 2 log 2`.
+- L89: `theorem gamma_gt_5568` -- `gamma > 0.5568`, from `b_1` and `log 2 < 0.6931471808`.
+- L96: `theorem gamma_gt_572` -- `gamma > 0.572`, from `b_3` and `log 2 < 0.6931471808`.
+- L103: `theorem eight_exp_two_gamma_gt_196_9` -- Zero's one-cut constant: `196/9 < 8 e^{2 gamma}`.
+- L121: `theorem eight_exp_two_gamma_gt_25` -- The constant of Patch 1: `25 < 8 e^{2 gamma}`.
+- L142: `noncomputable def Pc` -- The degree-4 factor `P_c(v) = v/2 - v^2/2 + (5/12) v^3 - c v^4`.
+- L145: `theorem hasDerivAt_Pc` -- Derivative of `P_c`.
+- L157: `theorem hasDerivAt_gap` -- The gap function `g_c(v) = log (1 + v) - (2 + v) P_c(v)` has the derivative `1/(1+x) - (P_c(x) + (2+x) P_c'(x))`.
+- L171: `theorem log_ge_quartic` -- `log (1 + v) >= (2 + v) P_{1/3}(v)` for `v >= 0`.
+- L200: `theorem log_le_quartic` -- `log (1 + v) <= (2 + v) P_{1/6}(v)` for `0 <= v <= 1`.
+- L238: `theorem Pc_integral` -- `int_0^w P_c = w^2/4 - w^3/6 + 5 w^4/48 - c w^5/5`.
+- L258: `theorem Iint_lower_quintic` -- Quintic lower bound `I(w) >= w^2/4 - w^3/6 + 5 w^4/48 - w^5/15` for `w >= 0`.
+- L278: `theorem Iint_upper_quintic` -- Quintic upper bound `I(w) <= w^2/4 - w^3/6 + 5 w^4/48 - w^5/30` on `[0, 1]`.
+- L298: `noncomputable def Flow` -- Antiderivative of `p(w)/(3 + w)` for the quintic lower bound `p`.
+- L303: `theorem hasDerivAt_Flow` -- `Flow' = p/(3 + w)` on `w >= 0`.
+- L323: `theorem integral_one_div_three_add` -- `int_0^1 1/(3 + w) dw = log (4/3)`.
+- L329: `theorem lower_poly_integral` -- The quintic lower bound integrates to `(2511/80) log (4/3) - 129827/14400`.
+- L355: `theorem lower_chain_integral` -- `int_0^1 I(w)/(3 + w) dw >= (2511/80) log (4/3) - 129827/14400`.
+- L379: `noncomputable def Fup` -- Antiderivative of `U(w)/(2 - w)` for the quintic upper bound `U`.
+- L384: `theorem hasDerivAt_Fup` -- `Fup' = U/(2 - w)` on `w < 2`.
+- L404: `theorem upper_poly_integral` -- The quintic upper bound integrates to `(4/15) log 2 - 1999/14400`.
+- L427: `theorem upper_chain_integral` -- `int_0^1 I(w)/(2 - w) dw <= (4/15) log 2 - 1999/14400`.
+- L454: `theorem chain_3_7` -- The `3/7` chain, integral form (Sheaf-Transom, `040` Q1): with `eta = 199/200`, `lambda = 861/1000`, the quintic lower bound for `int I/(3+w)` and the base a...
+- L497: `theorem richert_weight_3_7` -- Richert weight at `omega = 5` for the `3/7` parameters: `lambda = 861/1000`, `D/m = 7855/10000`, `eta = 199/200`.
+- L502: `theorem burgess_slack_3_7` -- Burgess slack for `w = floor(m/7)`: `1 - 3/14 - 7855/10000 = 3/14000` (as `11/14 - D/m`).
+## `ConferenceNotes.Round11.Island1Cert` (61 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island1Cert.lean`)
+- L14: `theorem st17`
+- L23: `theorem st18`
+- L32: `theorem st19`
+- L41: `theorem st20`
+- L50: `theorem st21`
+- L59: `theorem st22`
+- L68: `theorem st23`
+- L77: `theorem st24`
+- L86: `theorem st25`
+- L95: `theorem st26`
+- L104: `theorem st27`
+- L113: `theorem st28`
+- L122: `theorem st29`
+- L131: `theorem st30`
+- L140: `theorem st31`
+- L149: `theorem st32`
+- L158: `theorem st33`
+- L167: `theorem st34`
+- L176: `theorem st35`
+- L185: `theorem st36`
+- L194: `theorem st37`
+- L203: `theorem st38`
+- L212: `theorem st39`
+- L221: `theorem st40`
+- L230: `theorem st41`
+- L239: `theorem st42`
+- L248: `theorem st43`
+- L257: `theorem st44`
+- L266: `theorem st45`
+- L275: `theorem st46`
+- L284: `theorem st47`
+- L293: `theorem st48`
+- L302: `theorem st49`
+- L311: `theorem st50`
+- L320: `theorem st51`
+- L329: `theorem st52`
+- L338: `theorem st53`
+- L347: `theorem st54`
+- L356: `theorem st55`
+- L365: `theorem st56`
+- L374: `theorem st57`
+- L383: `theorem st58`
+- L392: `theorem st59`
+- L401: `theorem st60`
+- L410: `theorem st61`
+- L419: `theorem st62`
+- L428: `theorem st63`
+- L437: `theorem st64`
+- L446: `theorem st65`
+- L455: `theorem st66`
+- L464: `theorem st67`
+- L473: `theorem st68`
+- L482: `theorem st69`
+- L491: `theorem st70`
+- L500: `theorem st71`
+- L509: `theorem st72`
+- L518: `theorem st73`
+- L527: `theorem st74`
+- L536: `theorem st75`
+- L545: `theorem st76`
+- L557: `theorem endpoints` -- Endpoint certificate for `Y_i = N^2 H(i/N)`, `N = 16`, `i <= 76`, outward rounded to `1/10^6`.
+## `ConferenceNotes.Round11.Island1Cert72` (270 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island1Cert72.lean`)
+- L14: `theorem st73`
+- L23: `theorem st74`
+- L32: `theorem st75`
+- L41: `theorem st76`
+- L50: `theorem st77`
+- L59: `theorem st78`
+- L68: `theorem st79`
+- L77: `theorem st80`
+- L86: `theorem st81`
+- L95: `theorem st82`
+- L104: `theorem st83`
+- L113: `theorem st84`
+- L122: `theorem st85`
+- L131: `theorem st86`
+- L140: `theorem st87`
+- L149: `theorem st88`
+- L158: `theorem st89`
+- L167: `theorem st90`
+- L176: `theorem st91`
+- L185: `theorem st92`
+- L194: `theorem st93`
+- L203: `theorem st94`
+- L212: `theorem st95`
+- L221: `theorem st96`
+- L230: `theorem st97`
+- L239: `theorem st98`
+- L248: `theorem st99`
+- L257: `theorem st100`
+- L266: `theorem st101`
+- L275: `theorem st102`
+- L284: `theorem st103`
+- L293: `theorem st104`
+- L302: `theorem st105`
+- L311: `theorem st106`
+- L320: `theorem st107`
+- L329: `theorem st108`
+- L338: `theorem st109`
+- L347: `theorem st110`
+- L356: `theorem st111`
+- L365: `theorem st112`
+- L374: `theorem st113`
+- L383: `theorem st114`
+- L392: `theorem st115`
+- L401: `theorem st116`
+- L410: `theorem st117`
+- L419: `theorem st118`
+- L428: `theorem st119`
+- L437: `theorem st120`
+- L446: `theorem st121`
+- L455: `theorem st122`
+- L464: `theorem st123`
+- L473: `theorem st124`
+- L482: `theorem st125`
+- L491: `theorem st126`
+- L500: `theorem st127`
+- L509: `theorem st128`
+- L518: `theorem st129`
+- L527: `theorem st130`
+- L536: `theorem st131`
+- L545: `theorem st132`
+- L554: `theorem st133`
+- L563: `theorem st134`
+- L572: `theorem st135`
+- L581: `theorem st136`
+- L590: `theorem st137`
+- L599: `theorem st138`
+- L608: `theorem st139`
+- L617: `theorem st140`
+- L626: `theorem st141`
+- L635: `theorem st142`
+- L644: `theorem st143`
+- L653: `theorem st144`
+- L662: `theorem st145`
+- L671: `theorem st146`
+- L680: `theorem st147`
+- L689: `theorem st148`
+- L698: `theorem st149`
+- L707: `theorem st150`
+- L716: `theorem st151`
+- L725: `theorem st152`
+- L734: `theorem st153`
+- L743: `theorem st154`
+- L752: `theorem st155`
+- L761: `theorem st156`
+- L770: `theorem st157`
+- L779: `theorem st158`
+- L788: `theorem st159`
+- L797: `theorem st160`
+- L806: `theorem st161`
+- L815: `theorem st162`
+- L824: `theorem st163`
+- L833: `theorem st164`
+- L842: `theorem st165`
+- L851: `theorem st166`
+- L860: `theorem st167`
+- L869: `theorem st168`
+- L878: `theorem st169`
+- L887: `theorem st170`
+- L896: `theorem st171`
+- L905: `theorem st172`
+- L914: `theorem st173`
+- L923: `theorem st174`
+- L932: `theorem st175`
+- L941: `theorem st176`
+- L950: `theorem st177`
+- L959: `theorem st178`
+- L968: `theorem st179`
+- L977: `theorem st180`
+- L986: `theorem st181`
+- L995: `theorem st182`
+- L1004: `theorem st183`
+- L1013: `theorem st184`
+- L1022: `theorem st185`
+- L1031: `theorem st186`
+- L1040: `theorem st187`
+- L1049: `theorem st188`
+- L1058: `theorem st189`
+- L1067: `theorem st190`
+- L1076: `theorem st191`
+- L1085: `theorem st192`
+- L1094: `theorem st193`
+- L1103: `theorem st194`
+- L1112: `theorem st195`
+- L1121: `theorem st196`
+- L1130: `theorem st197`
+- L1139: `theorem st198`
+- L1148: `theorem st199`
+- L1157: `theorem st200`
+- L1166: `theorem st201`
+- L1175: `theorem st202`
+- L1184: `theorem st203`
+- L1193: `theorem st204`
+- L1202: `theorem st205`
+- L1211: `theorem st206`
+- L1220: `theorem st207`
+- L1229: `theorem st208`
+- L1238: `theorem st209`
+- L1247: `theorem st210`
+- L1256: `theorem st211`
+- L1265: `theorem st212`
+- L1274: `theorem st213`
+- L1283: `theorem st214`
+- L1292: `theorem st215`
+- L1301: `theorem st216`
+- L1310: `theorem st217`
+- L1319: `theorem st218`
+- L1328: `theorem st219`
+- L1337: `theorem st220`
+- L1346: `theorem st221`
+- L1355: `theorem st222`
+- L1364: `theorem st223`
+- L1373: `theorem st224`
+- L1382: `theorem st225`
+- L1391: `theorem st226`
+- L1400: `theorem st227`
+- L1409: `theorem st228`
+- L1418: `theorem st229`
+- L1427: `theorem st230`
+- L1436: `theorem st231`
+- L1445: `theorem st232`
+- L1454: `theorem st233`
+- L1463: `theorem st234`
+- L1472: `theorem st235`
+- L1481: `theorem st236`
+- L1490: `theorem st237`
+- L1499: `theorem st238`
+- L1508: `theorem st239`
+- L1517: `theorem st240`
+- L1526: `theorem st241`
+- L1535: `theorem st242`
+- L1544: `theorem st243`
+- L1553: `theorem st244`
+- L1562: `theorem st245`
+- L1571: `theorem st246`
+- L1580: `theorem st247`
+- L1589: `theorem st248`
+- L1598: `theorem st249`
+- L1607: `theorem st250`
+- L1616: `theorem st251`
+- L1625: `theorem st252`
+- L1634: `theorem st253`
+- L1643: `theorem st254`
+- L1652: `theorem st255`
+- L1661: `theorem st256`
+- L1670: `theorem st257`
+- L1679: `theorem st258`
+- L1688: `theorem st259`
+- L1697: `theorem st260`
+- L1706: `theorem st261`
+- L1715: `theorem st262`
+- L1724: `theorem st263`
+- L1733: `theorem st264`
+- L1742: `theorem st265`
+- L1751: `theorem st266`
+- L1760: `theorem st267`
+- L1769: `theorem st268`
+- L1778: `theorem st269`
+- L1787: `theorem st270`
+- L1796: `theorem st271`
+- L1805: `theorem st272`
+- L1814: `theorem st273`
+- L1823: `theorem st274`
+- L1832: `theorem st275`
+- L1841: `theorem st276`
+- L1850: `theorem st277`
+- L1859: `theorem st278`
+- L1868: `theorem st279`
+- L1877: `theorem st280`
+- L1886: `theorem st281`
+- L1895: `theorem st282`
+- L1904: `theorem st283`
+- L1913: `theorem st284`
+- L1922: `theorem st285`
+- L1931: `theorem st286`
+- L1940: `theorem st287`
+- L1949: `theorem st288`
+- L1958: `theorem st289`
+- L1967: `theorem st290`
+- L1976: `theorem st291`
+- L1985: `theorem st292`
+- L1994: `theorem st293`
+- L2003: `theorem st294`
+- L2012: `theorem st295`
+- L2021: `theorem st296`
+- L2030: `theorem st297`
+- L2039: `theorem st298`
+- L2048: `theorem st299`
+- L2057: `theorem st300`
+- L2066: `theorem st301`
+- L2075: `theorem st302`
+- L2084: `theorem st303`
+- L2093: `theorem st304`
+- L2102: `theorem st305`
+- L2111: `theorem st306`
+- L2120: `theorem st307`
+- L2129: `theorem st308`
+- L2138: `theorem st309`
+- L2147: `theorem st310`
+- L2156: `theorem st311`
+- L2165: `theorem st312`
+- L2174: `theorem st313`
+- L2183: `theorem st314`
+- L2192: `theorem st315`
+- L2201: `theorem st316`
+- L2210: `theorem st317`
+- L2219: `theorem st318`
+- L2228: `theorem st319`
+- L2237: `theorem st320`
+- L2246: `theorem st321`
+- L2255: `theorem st322`
+- L2264: `theorem st323`
+- L2273: `theorem st324`
+- L2282: `theorem st325`
+- L2291: `theorem st326`
+- L2300: `theorem st327`
+- L2309: `theorem st328`
+- L2318: `theorem st329`
+- L2327: `theorem st330`
+- L2336: `theorem st331`
+- L2345: `theorem st332`
+- L2354: `theorem st333`
+- L2363: `theorem st334`
+- L2372: `theorem st335`
+- L2381: `theorem st336`
+- L2390: `theorem st337`
+- L2399: `theorem st338`
+- L2408: `theorem st339`
+- L2417: `theorem st340`
+- L2426: `theorem st341`
+- L2438: `theorem endpoints` -- Endpoint certificate for `Y_i = N^2 H(i/N)`, `N = 72`, `i <= 341`, outward rounded to `1/10^6`.
+## `ConferenceNotes.Round11.Island1Panels` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island1Panels.lean`)
+- L18: `theorem I_panels_le` -- Panel sum `I` (upper endpoints, `1 <= i <= 76`) is at most `258793/500`.
+- L101: `theorem J_panels_le` -- Panel sum `J` (lower endpoints, `7 < i <= 76`) is at most `52551/100000`.
+- L175: `theorem score_lt` -- Score at `D/m = 63/64`, `s = 21/2`, `eta = 11/12`: `6/((63/64)(11/12)) + I J/(s^2 - 29) < 9.998`.
+## `ConferenceNotes.Round11.Island1Panels72` (0 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island1Panels72.lean`)
+- (no top-level theorem/lemma/def declarations)
+## `ConferenceNotes.Round11.Island2` (41 theorems/lemmas, 12 defs, `lean-notes/ConferenceNotes/Round11/Island2.lean`)
+- L19: `noncomputable def tail07` -- The `-0.7 q` tail of `round-10/island-2/room/015`.
+- L23: `theorem tail07_le` -- The `-0.7 q` tail is at most `-1/5` for every real `q >= 1`, `A >= 1`, `max(A,q) >= 8`.
+- L59: `noncomputable def tailHalf` -- The `alpha = 1/2` tail of Chime `034`.
+- L63: `theorem tailHalf_le` -- The `alpha = 1/2` tail is at most `0` for every real `q >= 0`, `A >= 0`, `max(A,q) >= 8`.
+- L100: `noncomputable def tail37` -- The tail of Void-Lattice-16 `039` at equal `(I + N)/2` weights, principal vertices `i > 0`: `6 + i q/2 - 2A - 2w - 2Z - 2 min(i, 2)(q - A)_+`.
+- L105: `theorem tail37_le` -- For `i = 1, 2, 3, 4` the `039` tail is at most `6 - max(A, q)`, with the extra inputs `min(A,q) <= 2w + 2Z` at `i = 3` and `w = A` at `i = 4`.
+- L135: `theorem tail37_nonpos` -- Hence the `039` tail is nonpositive once `max(A, q) >= 6`.
+- L144: `theorem tail37_sharp` -- Red witness: the bound `6 - max(A, q)` is attained at `i = 1`, `q = A = 0`, so `5 - max(A, q)` fails, and the tail is positive below the threshold `max(A, q)...
+- L151: `theorem convex_gt` -- A convex combination of three values above `R` stays above `R`.
+- L167: `theorem min_max_mix_F` -- For any convex weights, `min(max(A,F,M), max(M,I), max(M,N))` is at most `max(a.(A,I,N), b.(F,I,N), M)`.
+- L199: `theorem n_zero_square` -- `A x y = B (x + y)` gives `(A x - B)(A y - B) = B^2`, in any commutative ring.
+- L205: `theorem n_zero_square_iff` -- The converse over a domain when `A != 0`.
+- L216: `theorem n_zero_dvd` -- A solution determines a divisor of `B^2`: `A x - B` divides `B^2`.
+- L222: `theorem n_zero_inj` -- The map `(x, y) -> A x - B` is injective on the solutions, for `A, B != 0` in a domain. No coprimality or reduction of `A / B` is needed.
+- L250: `theorem n_zero_card` -- Count: if `D` is a finite set containing every divisor of `B^2`, then any finite set of solutions has at most `|D|` elements. In `F_3[T]` the divisors of `B^...
+- L263: `theorem n_zero_card_F3` -- Over `F_3[T]`, any finite set `Dm` of monic polynomials containing the monic divisors of `B^2` gives at most `2 |Dm|` solutions. This is the `2 tau(B^2)` of...
+- L295: `theorem n_zero_A_zero` -- The case `A = 0`: solutions are `(x, -x)`, so a finite solution set with first coordinates in `V` has at most `|V|` elements. This is the zero-sum case of Go...
+- L316: `theorem n_zero_card_all` -- All cases together: for `B != 0`, any finite solution set over `F_3[T]` with first coordinates in `V` has at most `2 |Dm| + |V|` elements, whether or not `A...
+- L332: `theorem level_17_10` -- `beta = 17m/10` gives `23/54` (Chime `034`).
+- L342: `theorem level_7_4` -- `beta = 7m/4` gives `3/7` (Void-Lattice-16 `039`).
+- L352: `theorem diagonal_cap` -- The diagonal cap (Glint `053`): `beta + m <= 9m/2 - beta` iff `beta <= 7m/4`.
+- L356: `theorem ref_a_7_4` -- Void-Lattice-16 `039`: the reference `beta + 7m/2` meets `7m - beta` exactly at `7m/4`.
+- L360: `theorem ref_b_7_4` -- Void-Lattice-16 `039`: the reference `4m + 5 beta/7` meets `7m - beta` exactly at `7m/4`.
+- L364: `theorem global_1a_17_10` -- Chime `034`, branch 1a: `1.5 beta + 2.75 m <= 7m - beta` iff `beta <= 17m/10`.
+- L368: `theorem bill3_allow_13_17` -- Bill 3 allowance of Chime `034`: `3m/beta - 1 = 13/17` at `beta = 17m/10`.
+- L378: `theorem principal_pay2` -- The `i = 3` input of `039` (Chime `003`, Part 3(b)): `min(A, q) <= 2(A - e) + 2 z`. Round 10 proved the weaker form with `3(A - e)` (`principal_pay`).
+- L384: `theorem z_nonneg` -- `z >= 0`: the first entry of the maximum is `0` or `1`.
+- L389: `def pLoc` -- The bad-prime exponent `p = max(q + 1 - f - A + e - 2z, 0)` of the dictionary.
+- L392: `def cLoc` -- The constant `C` in 70ths: `70 + 35 (A mod 2)` at `f = 0`, and `70 (2 - f)` otherwise.
+- L395: `theorem p_le_q` -- `p <= q` at every vertex, for `q >= 1`.
+- L402: `def xLocJ` -- The local entry `X` of `039` in 70ths, with the weight `jt` on `j = 1_{p > 0}` (`jt = 35` is the printed `j/2`, `jt = 0` drops it).
+- L413: `theorem xLocJ_le` -- Chime `003`, Part 3(b), first bullet, for every `q >= 1`: every branch of `X` is at most `C - 2e - 2z`, with no `+0.5` constant loss. It holds even with `j/2...
+- L424: `theorem xLocJ_le_neg` -- With `j/2` kept (`jt = 35`), a vertex with `p >= 1` gains `1/2`: `X <= C - 2e - 2z - 1/2`.
+- L436: `theorem a1_sum_le` -- The `A = 1`, `f = 0`, `e = (1,0,0,0)` row with all `X` (`l = 0`), for every `q >= 1`: the sum of the four `X` entries is at most `-1/2` (`-35` in 70ths). Chi...
+- L453: `def cLoc2` -- `C` in 210ths.
+- L456: `def jStar` -- `j_* = 1_{A = q = 1, e = 0}` of `013`.
+- L460: `def xJ2` -- `X = C - 2e - 2z + max{u - q - j_* a - z, -q, -2p - 2z}` in 210ths, with weight `jw` on `j_*` (`jw = 70` is `a = 1/3`).
+- L469: `def yJ2` -- `Y = C + q/2 - 2p - 4e - 4z` in 210ths.
+- L475: `theorem a1_mode2` -- `013`, `A = 1`, `f = 0`, `e = (1,0,0,0)`: for every `q >= 1` and every choice of `X` or `Y` at each of the four vertices, the total is at most `0`. The forbi...
+- L517: `theorem a1_mode2_red` -- Red witness: with `1/3` replaced by `2/7` (`jw = 60`), the all-`X` row at `A = q = 1` is `+30/210 = 1 - 3a` with `a = 2/7`.
+- L524: `theorem xJ2_le_C` -- Every `X` is at most `C - 2e` (`K >= 0`), for every `q >= 1`, any weight `jw >= 0`.
+- L534: `theorem yJ2_le` -- Every `Y` is at most `C - 4e + h` with `h = q/2 - 2 t_+`, `t = q + 1 - f - A`.
+- L544: `def valJ2` -- The value of a vertex under the choice `s` (`true` is `Y`).
+- L547: `theorem valJ2_le` -- Each vertex is at most `C - 2e + H`, `H = max(h, 0)` in 210ths.
+- L559: `theorem four_c2_le` -- For `A >= 2`, `4C <= 2A` in 210ths.
+- L567: `theorem hard_reduction` -- `013` for `A >= 2`, every `q >= 1`, every partition `e_1 + ... + e_4 = A`, every `f >= 0` and every choice of `X` or `Y` per vertex: if the total is positive...
+- L588: `theorem p_add_two_z_ge` -- `008`: `p + 2z >= t_+` with `t = q + 1 - f - A`, for `e >= 0`. This gives `Y <= C - 4e + h` with `h = q/2 - 2 t_+`.
+- L595: `theorem four_c_le` -- `008`: for `A >= 2`, `4C <= 2A` (in 70ths `4 C <= 140 A`).
+- L601: `def dLoc` -- The excess `d = 4C + 4h - 2A` of `008` in 70ths, as a function of `t = q + 1 - f - A`: `(4C + 2f - 2) + 2t - 8 t_+`.
+- L604: `theorem dLoc_eq` -- The identity `4C + 4h - 2A = d` in 70ths, with `h = q/2 - 2 t_+` (`35 q - 140 t_+`).
+- L612: `theorem d_par` -- `008`: the parenthesis `4C + 2f - 2` is even and at most `4` (here `70` times that), for `A >= 1`, `f >= 0`.
+- L618: `theorem d_pos_cases` -- `008`: `d > 0` forces `t` in `{-1, 0}` and `d` in `{2, 4}` (`140` or `280` in 70ths).
+- L626: `theorem a1_sum_red` -- Red witness: dropping `j/2` (`jt = 0`) gives `+1` (`70` in 70ths) at `q = 1`, the `+1` of `039` at `(A, q, f, e) = (1, 1, 0, (1, 0, 0, 0))` with all `X`.
+## `ConferenceNotes.Round11.Island2Table` (0 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Round11/Island2Table.lean`)
+- L15: `def ceilHalf` -- `ceil (n / 2)` for an integer `n`.
+- L18: `def vertex` -- `(X, Y, Y allowed)`. Scale: `70` in mode `0`, `1700` in mode `1`.
+- L56: `def parts` -- All decreasing four-part partitions of `A` with `e_1 >= A - q`.
+- L67: `def score` -- Score of one assignment, or `none` when fewer than `l` vertices allow `Y`.
+- L78: `def fRange` -- Admissible `f` values.
+- L81: `def table` -- All `(A, q, f, es, l, score)` over `1 <= A, q <= N`, `l = 0 .. 4`.
+- L96: `def report` -- Summary and every positive assignment.
+## `ConferenceNotes.Round11.Island3` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3.lean`)
+- L24: `theorem b2_short_forbidden` -- With `m = 4 d + L`, `L <= d` and `81 d <= 3^L`, the forbidden-count comparison `m * 3^(4d+2) + 3^(m/2+1) < 3^m` holds for every `d >= 1`. Together with `m *...
+- L43: `theorem b2_short_of_log` -- The case `L = k + 4` with `d <= 3^k` (so `k >= ceil(log_3 d)`) and `k + 4 <= d`.
+- L52: `theorem b2_short_degrees` -- Degree inequalities for `m = 4 d + L` with `L >= 4`: `m > 3 d` (lifted cores are units) and `3 m > 12 d + 1` (each span element excludes at most two degree-`...
+## `ConferenceNotes.Round11.Island3Grid` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Grid.lean`)
+- L17: `theorem exists_grid` -- A finite subset of `[0, 1/2]` embeds in a monotone grid from `0` to `1/2`.
+## `ConferenceNotes.Round11.Island3Irred` (11 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Irred.lean`)
+- L24: `theorem card_zmod3`
+- L34: `theorem pow_natDegree_eq` -- `x ^ (3 ^ d) = x` for `d` the degree of the minimal polynomial of `x`.
+- L48: `theorem natDegree_dvd` -- The degree of the minimal polynomial divides `m` when `|K| = 3^m`.
+- L60: `theorem fiber_card_le` -- A polynomial of degree `m` is the minimal polynomial of at most `m` elements.
+- L92: `theorem good_le` -- Elements of top-degree minimal polynomial: at most `m` per polynomial.
+- L112: `theorem geom_eq` -- Exact geometric sum: `2 * (1 + 3 + ... + 3^(n-1)) + 1 = 3^n`.
+- L120: `theorem rootcount_le` -- At most `3^d` elements satisfy `x^(3^d) = x`.
+- L139: `theorem bad_lt` -- Elements with a lower-degree minimal polynomial are fewer than `3^(m/2+1)`.
+- L187: `theorem irred_count` -- The irreducible count over any field `K` of order `3^m`.
+- L207: `theorem galoisField_irred_count` -- Instance: `GaloisField 3 m`.
+- L220: `theorem irred_exceeds` -- With the B2 comparison `m * 3^(4d+2) + 3^(m/2+1) < 3^m`, there are more than `3^(4d+2)` monic irreducibles of degree `m`.
+## `ConferenceNotes.Round11.Island3Layer` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Layer.lean`)
+- L20: `theorem wall_a_layer` -- Layer-cake lower bound over a monotone grid.
+## `ConferenceNotes.Round11.Island3Slice` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Slice.lean`)
+- L21: `theorem wall_a_slice` -- Slice inequality for the pair-exclusion price.
+## `ConferenceNotes.Round11.Island3Switch` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Switch.lean`)
+- L21: `theorem rotated_switch_invariants` -- The switch targets swap the two columns modulo `Q` and keep the two rows modulo `P`.
+## `ConferenceNotes.Round11.Island3Wall` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round11/Island3Wall.lean`)
+- L22: `theorem wall_a_slice` -- Slice inequality for the pair-exclusion price.
+- L74: `theorem exists_grid` -- A finite subset of `[0, 1/2]` embeds in a monotone grid from `0` to `1/2`.
+- L155: `theorem wall_a_layer` -- Layer-cake lower bound over a monotone grid.
+- L276: `theorem wall_a_lower` -- Finite-discrete Wall A, weak direction: every feasible weight in `[0, 1]` costs at least `M / 2`, where `M` is below the total mass and below every `C(x < a)...
+- L301: `theorem wall_a_lower_unclamped` -- Wall A weak direction with no upper bound on `w`: clamp to `min (w i) 1`.
+## `ConferenceNotes.Round12.Island1` (66 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round12/Island1.lean`)
+- L18: `theorem score72_lt` -- Score `6/(D eta/m) + I J/(s^2 - 29) < 9.99997` for the N=72 bounds, `D/m = 49093/50000`, `eta = 12/13`, `s = 377/36`.
+- L25: `theorem level_candidate_eq` -- Room note 020: the candidate level at `H/m = 7/4 - 1/12000` equals `26999/62997`.
+- L30: `theorem level_candidate_gt` -- Room note 020: that level exceeds `3/7` (by `2/(7 * 62997)`).
+- L35: `theorem margin_020` -- Room note 020: the final excess coefficient `-1/12 + 1/12000 + 13 * (37/6000)` is `-37/12000`, hence negative.
+- L41: `theorem loss_le_13T` -- Room note 020: with `X + Delta <= T` the loss bound `12 Delta + 4 X + T` is at most `13 T`.
+- L46: `theorem parity_exponents` -- Door note 001: the two exponent identities with `r = R + d - j`.
+- L52: `theorem level_8192` -- Note 021: the candidate level at `eta = 1/8192` is `18431/43005` and beats `3/7`.
+- L58: `theorem coeff_667` -- Note 021: `9 * 74 + 1 = 667` and `667/8192 < 1/12`.
+- L63: `theorem excess_667` -- Note 021: with `T = 74 eta m`, `X >= 0` and `X + Delta <= T`, the excess is at most `-m/12 + 667 eta m`.
+- L69: `theorem crt_identity` -- Note 021: the CRT identity `64 D - 21 (3m+1) = m - 384 w + 107` for `D = m - 6 w + 2`.
+- L75: `theorem crt_bound` -- Note 021: for `b >= 768` and `w = 2 * (m / b)` (natural division), `384 w <= m`. Hence `64 D - 21 (3m+1) >= 107` and `64 D >= 63 m` for `b = 768, 800`.
+- L80: `theorem burgess_64D` -- Note 021: Burgess row `b = 200`, `D = floor (1969 m / 2000)`: `64 D >= 63 m` for `m >= 8000`.
+- L84: `theorem burgess_rough` -- Note 021: and `64 D > 21 (3m+1)` for `m >= 11000`.
+- L88: `theorem burgess_pin_slack` -- Note 021: the Burgess pin slack `1 - 1969/2000 - 1/10000 - 3/200 = 1/2500`.
+- L93: `theorem alpha_bound` -- Note 021: with `alpha = (1 + 4/b)/3`, `w = 2 * (m / b)` and `b >= 3`, `m + 2 w > alpha (3m + 1) - 5`.
+- L112: `theorem level_3599` -- Note 023: the level for `H/m = 2799/1600` is `3599/8397` and beats `3/7`.
+- L117: `theorem step11_ratio` -- Note 023: `7198 / (6 * 2799) = 3599/8397`.
+- L122: `theorem budget_3599` -- Note 023: `-D + eta + 5 T` with `D = m/12`, `eta = m/1600`, `T = 13 s`, `s = 2 eta` equals `-7m/4800`.
+- L127: `theorem level_gt_of_lt` -- The level `1/3 + 1/(6 H)` beats `3/7` exactly when `H < 7/4` (here the direction used).
+- L136: `theorem H_values` -- Notes 024, 025, 027: the three `H/m` values are `7/4 - eta` for `eta = 1/400, 1/384, 1/288`.
+- L142: `theorem level_899` -- Note 024: level `899/2097` at `H/m = 699/400`, above `3/7`.
+- L147: `theorem level_863` -- Note 025: level `863/2013` at `H/m = 671/384`, above `3/7`.
+- L152: `theorem level_647` -- Note 027: level `647/1509` at `H/m = 503/288`, above `3/7`.
+- L157: `theorem budget_899` -- Note 024, step 3: `-m/12 + eta + 5 T = -7m/1200` for `eta = m/400`, `T = 3 (2 eta)`.
+- L162: `theorem budget_863` -- Note 025: `-m/12 + eta + 5 (3 s) = -m/384` for `eta = m/384`, `s = 2 eta`.
+- L167: `theorem second_branch_024` -- Note 024, step 1: `(m/4 - eta)/4 - 7 s > s` for `eta = m/400`, `s = m/200`, `m > 0`.
+- L172: `theorem second_branch_025` -- Note 025: `2m - beta > 40 s` for `beta <= 7m/4 + eta`, `eta = m/384`, `s = 2 eta`, `m > 0`.
+- L178: `theorem second_branch_027` -- Note 027: `(2m - beta)/4 > 8 s` for `beta <= 7m/4 + eta`, `eta = m/288`, `s = m/144`, `m > 0`.
+- L184: `theorem excess_647` -- Note 027: the three excess bounds with `s = m/144`, `eta = s/2`, `T = 3 s`, `D = 13 s`, `m = 144 s`, and `X, d0 >= 0` with `X + Delta + 2 d0 <= T`.
+- L193: `theorem level_539` -- Notes 028, 031: `H/m = 419/240 = 7/4 - 1/240`, level `539/1257`, above `3/7`.
+- L199: `theorem level_323` -- Note 033: `H/m = 251/144 = 7/4 - 1/144`, level `323/753`, above `3/7`.
+- L206: `theorem second_branch_028` -- Note 031: preliminary second-branch loss `(2m - beta)/4 - C_+/2 - s > s` with `s = m/120`, `eta = m/240`, `C_+ <= 4 s`, `beta <= 7m/4 + eta` (the loss is at...
+- L213: `theorem excess_539` -- Note 028: the three excess bounds with `m = 120 s`, `eta = s/2`, `D = 10 s`, `T = 3 s`, `X, d0 >= 0`, `X + Delta + 2 d0 <= T`: bulk `-s/2`, paired `-s`, nonz...
+- L223: `theorem second_branch_033` -- Note 033: a single second branch forces loss `(m/4 - eta)/4 - 3 s > s` for `eta = m/144`, `s = 2 eta`, `m > 0`.
+- L228: `theorem weighted_033` -- Note 033: `3 (s + C) - 2 Gbar <= 17 s/3` when `C <= 2 s` and `Gbar >= 5 C/6`.
+- L233: `theorem F_identity` -- Note 033: `17 s/3 = F - m/432` with `s = m/72`, `F = (m/4 - eta)/3`, `eta = m/144`.
+- L238: `theorem box_033` -- Note 033: box bound `4 (s + C) <= 12 s = m/6` for `C <= 2 s`, `s = m/72`.
+- L246: `theorem weights_cancel` -- Note 033: the weighted average of the two savings `G + R` and `F - 2R` with weights `2, 1` cancels `R`.
+- L251: `theorem Gbar_cases` -- Note 033: per-`A` values of the forced debit `G_i` against `5 C/6` (`A = 1`: `(2+3)/4` with `C = 3/2`. `A = 2`: `1` with `C <= 1`. `A >= 3`: `3/2` with `C <=...
+- L257: `theorem excess_323` -- Note 033: the three excess bounds with `D = F`, `R = X' + Delta + 2 d0`, `X' <= X`, `X', d0 >= 0` and `2 R <= F` (the case `R < F/2`).
+- L266: `theorem level_287` -- Note 035: `H/m = 223/128 = 7/4 - 1/128`, level `287/669`, above `3/7`.
+- L272: `theorem F_value_035` -- Note 035: with `s = m/64`, `eta = s/2`: `F = (m/4 - eta)/3 = 31 s/6 > 5 s`.
+- L280: `theorem second_branch_035` -- Note 035: a second branch loses `(2m - beta)/4 - s - C/4 > s` for `s = m/64`, `C <= 4 s`, `beta <= 7m/4 + m/128`, `m > 0`.
+- L286: `theorem box_035` -- Note 035: `12 s = 3m/16` and `7m/4 - 12 s = 25 m/16` for `s = m/64`.
+- L291: `theorem F_gt_035` -- Note 035: `F > 3 s + C` for `C <= 2 s`, `s = m/64`, `m > 0`, and then `(F + 2 C)/3 > s + C`.
+- L298: `theorem saving_branches` -- Note 035: the saving `max (G + R) (min (F - 2R + 2G/5) (2F - 4R)) >= (F + 12 G/5)/3`, in the two cases of its proof, for `F, G >= 0`.
+- L309: `theorem twelve_G_fifths` -- Note 035: with `G >= 5 C/6` the term `12 G/5` is at least `2 C`.
+- L314: `theorem bulk_restoration` -- Note 035: bulk restoration `2b + j - E - Z <= 2 X' - 2 G/5` with `G = 2E + 3Z`, `Z <= E`, `X' >= a + b + 2j + 2t` and `a, j, t >= 0`.
+- L320: `theorem extra_exponent_034` -- Note 034: with `3 Y <= p - W`, the extra exponent `M + 4Y - (p - W)` is at most `M + Y`.
+- L325: `theorem level_161` -- Note 037: `H/m = 125/72 = 7/4 - 1/72`, level `161/375`, above `3/7`.
+- L331: `theorem threeF_037` -- Note 037: with `s = m/36`, `eta = s/2`: `3F = m/4 - eta = 8.5 s`.
+- L336: `theorem two_seconds_037` -- Note 037: two second branches save more than `4 s`: `6F + 4C/3 - sumA - 4C > 4 s` for `3F = 8.5 s`, `C + sumA <= 4 s`, `C, sumA >= 0`, `s > 0`.
+- L341: `theorem one_second_037` -- Note 037: one second branch saves more than `4 s`: `3F - sumA - C > 4 s`.
+- L347: `theorem excess_037` -- Note 037: the three excesses over `B` with `T = 3 (F + G)/4`, `X = X' + G`, `D = T - G - X'`, `Delta + 2 d0 < D`, and `F, G, X', d0 >= 0`.
+- L359: `theorem mean_target_037` -- Note 037: the mean target `3F/4 + 5C/8` exceeds `s + C` for `3F = 8.5 s`, `C <= 2 s`.
+- L365: `theorem exponent_039` -- Note 039: `-4 (l + e + i) - (L - e - i) + (l + e + i) + 1 <= -Y + D + 1` for `L = Y - l - D` and `l, e, i >= 0`.
+- L373: `theorem Y_relation_039` -- Note 039: with `deg b' = L - e - i - 1` and `L = Y - l - D`, `Y = l + D + e + deg b' + 1 + i`.
+- L379: `theorem level_143` -- Note 041: `H/m = 111/64 = 7/4 - 1/64`, level `143/333`, above `3/7`.
+- L385: `theorem threeF_041` -- Note 041: with `s = m/32`, `eta = s/2`: `3F = m/4 - eta = 7.5 s`.
+- L390: `theorem two_seconds_041` -- Note 041: two or more seconds save at least `11 s - 5C/3 >= 13 s/3 > 4 s` (`6F = 15 s`, `C + sumA <= 4 s`, `sumA >= 0`, hence `C <= 4 s`, `s > 0`).
+- L397: `theorem one_second_041` -- Note 041: one second saves `3F - sumA - 2C/3 >= 3.5 s + C/3 > 4 s` when `C > 2 s`.
+- L404: `theorem sharpened_041` -- Note 041: the sharpened per-prime inequality: if `x >= 5` and `0 <= C_P <= 3/2` then `x - 4 C_P >= -2 C_P/3`.
+- L410: `theorem max_step_041` -- Note 041: for `Z >= 0`, `X >= G + A`, `G <= 3 F`: the average of `X` and `3F + 3Z - A` is at least `(G + 3F)/2`, which is at least `T = 3 (F + G)/4`.
+- L417: `theorem mean_target_041` -- Note 041: `T-bar >= 15 s/8 + 5C/8 >= s + C + s/8` for `C <= 2 s`, `3F = 7.5 s`.
+- L423: `theorem mixed_gap_041` -- Note 041: the mixed-mask gap `3 beta/2 - 5m/2 >= 4 s` (`s = m/32`) on `7m/4 <= beta` and it exceeds `4 (2 beta - 7m/2)` throughout `beta <= 7m/4 + m/64`.
+- L428: `theorem gain_042` -- Note 042: the gain `j_b + w = W - delta` for `w = W - j_b - delta`.
+## `ConferenceNotes.Round12.Island1PanelsI` (360 theorems/lemmas, 19 defs, `lean-notes/ConferenceNotes/Round12/Island1PanelsI.lean`)
+- L13: `theorem I_t0`
+- L14: `theorem I_t1`
+- L15: `theorem I_t2`
+- L16: `theorem I_t3`
+- L17: `theorem I_t4`
+- L18: `theorem I_t5`
+- L19: `theorem I_t6`
+- L20: `theorem I_t7`
+- L21: `theorem I_t8`
+- L22: `theorem I_t9`
+- L23: `theorem I_t10`
+- L24: `theorem I_t11`
+- L25: `theorem I_t12`
+- L26: `theorem I_t13`
+- L27: `theorem I_t14`
+- L28: `theorem I_t15`
+- L29: `theorem I_t16`
+- L30: `theorem I_t17`
+- L31: `theorem I_t18`
+- L32: `theorem I_t19`
+- L33: `theorem I_t20`
+- L34: `theorem I_t21`
+- L35: `theorem I_t22`
+- L36: `theorem I_t23`
+- L37: `theorem I_t24`
+- L38: `theorem I_t25`
+- L39: `theorem I_t26`
+- L40: `theorem I_t27`
+- L41: `theorem I_t28`
+- L42: `theorem I_t29`
+- L43: `theorem I_t30`
+- L44: `theorem I_t31`
+- L45: `theorem I_t32`
+- L46: `theorem I_t33`
+- L47: `theorem I_t34`
+- L48: `theorem I_t35`
+- L49: `theorem I_t36`
+- L50: `theorem I_t37`
+- L51: `theorem I_t38`
+- L52: `theorem I_t39`
+- L53: `theorem I_t40`
+- L54: `theorem I_t41`
+- L55: `theorem I_t42`
+- L56: `theorem I_t43`
+- L57: `theorem I_t44`
+- L58: `theorem I_t45`
+- L59: `theorem I_t46`
+- L60: `theorem I_t47`
+- L61: `theorem I_t48`
+- L62: `theorem I_t49`
+- L63: `theorem I_t50`
+- L64: `theorem I_t51`
+- L65: `theorem I_t52`
+- L66: `theorem I_t53`
+- L67: `theorem I_t54`
+- L68: `theorem I_t55`
+- L69: `theorem I_t56`
+- L70: `theorem I_t57`
+- L71: `theorem I_t58`
+- L72: `theorem I_t59`
+- L73: `theorem I_t60`
+- L74: `theorem I_t61`
+- L75: `theorem I_t62`
+- L76: `theorem I_t63`
+- L77: `theorem I_t64`
+- L78: `theorem I_t65`
+- L79: `theorem I_t66`
+- L80: `theorem I_t67`
+- L81: `theorem I_t68`
+- L82: `theorem I_t69`
+- L83: `theorem I_t70`
+- L84: `theorem I_t71`
+- L85: `theorem I_t72`
+- L86: `theorem I_t73`
+- L87: `theorem I_t74`
+- L88: `theorem I_t75`
+- L89: `theorem I_t76`
+- L90: `theorem I_t77`
+- L91: `theorem I_t78`
+- L92: `theorem I_t79`
+- L93: `theorem I_t80`
+- L94: `theorem I_t81`
+- L95: `theorem I_t82`
+- L96: `theorem I_t83`
+- L97: `theorem I_t84`
+- L98: `theorem I_t85`
+- L99: `theorem I_t86`
+- L100: `theorem I_t87`
+- L101: `theorem I_t88`
+- L102: `theorem I_t89`
+- L103: `theorem I_t90`
+- L104: `theorem I_t91`
+- L105: `theorem I_t92`
+- L106: `theorem I_t93`
+- L107: `theorem I_t94`
+- L108: `theorem I_t95`
+- L109: `theorem I_t96`
+- L110: `theorem I_t97`
+- L111: `theorem I_t98`
+- L112: `theorem I_t99`
+- L113: `theorem I_t100`
+- L114: `theorem I_t101`
+- L115: `theorem I_t102`
+- L116: `theorem I_t103`
+- L117: `theorem I_t104`
+- L118: `theorem I_t105`
+- L119: `theorem I_t106`
+- L120: `theorem I_t107`
+- L121: `theorem I_t108`
+- L122: `theorem I_t109`
+- L123: `theorem I_t110`
+- L124: `theorem I_t111`
+- L125: `theorem I_t112`
+- L126: `theorem I_t113`
+- L127: `theorem I_t114`
+- L128: `theorem I_t115`
+- L129: `theorem I_t116`
+- L130: `theorem I_t117`
+- L131: `theorem I_t118`
+- L132: `theorem I_t119`
+- L133: `theorem I_t120`
+- L134: `theorem I_t121`
+- L135: `theorem I_t122`
+- L136: `theorem I_t123`
+- L137: `theorem I_t124`
+- L138: `theorem I_t125`
+- L139: `theorem I_t126`
+- L140: `theorem I_t127`
+- L141: `theorem I_t128`
+- L142: `theorem I_t129`
+- L143: `theorem I_t130`
+- L144: `theorem I_t131`
+- L145: `theorem I_t132`
+- L146: `theorem I_t133`
+- L147: `theorem I_t134`
+- L148: `theorem I_t135`
+- L149: `theorem I_t136`
+- L150: `theorem I_t137`
+- L151: `theorem I_t138`
+- L152: `theorem I_t139`
+- L153: `theorem I_t140`
+- L154: `theorem I_t141`
+- L155: `theorem I_t142`
+- L156: `theorem I_t143`
+- L157: `theorem I_t144`
+- L158: `theorem I_t145`
+- L159: `theorem I_t146`
+- L160: `theorem I_t147`
+- L161: `theorem I_t148`
+- L162: `theorem I_t149`
+- L163: `theorem I_t150`
+- L164: `theorem I_t151`
+- L165: `theorem I_t152`
+- L166: `theorem I_t153`
+- L167: `theorem I_t154`
+- L168: `theorem I_t155`
+- L169: `theorem I_t156`
+- L170: `theorem I_t157`
+- L171: `theorem I_t158`
+- L172: `theorem I_t159`
+- L173: `theorem I_t160`
+- L174: `theorem I_t161`
+- L175: `theorem I_t162`
+- L176: `theorem I_t163`
+- L177: `theorem I_t164`
+- L178: `theorem I_t165`
+- L179: `theorem I_t166`
+- L180: `theorem I_t167`
+- L181: `theorem I_t168`
+- L182: `theorem I_t169`
+- L183: `theorem I_t170`
+- L184: `theorem I_t171`
+- L185: `theorem I_t172`
+- L186: `theorem I_t173`
+- L187: `theorem I_t174`
+- L188: `theorem I_t175`
+- L189: `theorem I_t176`
+- L190: `theorem I_t177`
+- L191: `theorem I_t178`
+- L192: `theorem I_t179`
+- L193: `theorem I_t180`
+- L194: `theorem I_t181`
+- L195: `theorem I_t182`
+- L196: `theorem I_t183`
+- L197: `theorem I_t184`
+- L198: `theorem I_t185`
+- L199: `theorem I_t186`
+- L200: `theorem I_t187`
+- L201: `theorem I_t188`
+- L202: `theorem I_t189`
+- L203: `theorem I_t190`
+- L204: `theorem I_t191`
+- L205: `theorem I_t192`
+- L206: `theorem I_t193`
+- L207: `theorem I_t194`
+- L208: `theorem I_t195`
+- L209: `theorem I_t196`
+- L210: `theorem I_t197`
+- L211: `theorem I_t198`
+- L212: `theorem I_t199`
+- L213: `theorem I_t200`
+- L214: `theorem I_t201`
+- L215: `theorem I_t202`
+- L216: `theorem I_t203`
+- L217: `theorem I_t204`
+- L218: `theorem I_t205`
+- L219: `theorem I_t206`
+- L220: `theorem I_t207`
+- L221: `theorem I_t208`
+- L222: `theorem I_t209`
+- L223: `theorem I_t210`
+- L224: `theorem I_t211`
+- L225: `theorem I_t212`
+- L226: `theorem I_t213`
+- L227: `theorem I_t214`
+- L228: `theorem I_t215`
+- L229: `theorem I_t216`
+- L230: `theorem I_t217`
+- L231: `theorem I_t218`
+- L232: `theorem I_t219`
+- L233: `theorem I_t220`
+- L234: `theorem I_t221`
+- L235: `theorem I_t222`
+- L236: `theorem I_t223`
+- L237: `theorem I_t224`
+- L238: `theorem I_t225`
+- L239: `theorem I_t226`
+- L240: `theorem I_t227`
+- L241: `theorem I_t228`
+- L242: `theorem I_t229`
+- L243: `theorem I_t230`
+- L244: `theorem I_t231`
+- L245: `theorem I_t232`
+- L246: `theorem I_t233`
+- L247: `theorem I_t234`
+- L248: `theorem I_t235`
+- L249: `theorem I_t236`
+- L250: `theorem I_t237`
+- L251: `theorem I_t238`
+- L252: `theorem I_t239`
+- L253: `theorem I_t240`
+- L254: `theorem I_t241`
+- L255: `theorem I_t242`
+- L256: `theorem I_t243`
+- L257: `theorem I_t244`
+- L258: `theorem I_t245`
+- L259: `theorem I_t246`
+- L260: `theorem I_t247`
+- L261: `theorem I_t248`
+- L262: `theorem I_t249`
+- L263: `theorem I_t250`
+- L264: `theorem I_t251`
+- L265: `theorem I_t252`
+- L266: `theorem I_t253`
+- L267: `theorem I_t254`
+- L268: `theorem I_t255`
+- L269: `theorem I_t256`
+- L270: `theorem I_t257`
+- L271: `theorem I_t258`
+- L272: `theorem I_t259`
+- L273: `theorem I_t260`
+- L274: `theorem I_t261`
+- L275: `theorem I_t262`
+- L276: `theorem I_t263`
+- L277: `theorem I_t264`
+- L278: `theorem I_t265`
+- L279: `theorem I_t266`
+- L280: `theorem I_t267`
+- L281: `theorem I_t268`
+- L282: `theorem I_t269`
+- L283: `theorem I_t270`
+- L284: `theorem I_t271`
+- L285: `theorem I_t272`
+- L286: `theorem I_t273`
+- L287: `theorem I_t274`
+- L288: `theorem I_t275`
+- L289: `theorem I_t276`
+- L290: `theorem I_t277`
+- L291: `theorem I_t278`
+- L292: `theorem I_t279`
+- L293: `theorem I_t280`
+- L294: `theorem I_t281`
+- L295: `theorem I_t282`
+- L296: `theorem I_t283`
+- L297: `theorem I_t284`
+- L298: `theorem I_t285`
+- L299: `theorem I_t286`
+- L300: `theorem I_t287`
+- L301: `theorem I_t288`
+- L302: `theorem I_t289`
+- L303: `theorem I_t290`
+- L304: `theorem I_t291`
+- L305: `theorem I_t292`
+- L306: `theorem I_t293`
+- L307: `theorem I_t294`
+- L308: `theorem I_t295`
+- L309: `theorem I_t296`
+- L310: `theorem I_t297`
+- L311: `theorem I_t298`
+- L312: `theorem I_t299`
+- L313: `theorem I_t300`
+- L314: `theorem I_t301`
+- L315: `theorem I_t302`
+- L316: `theorem I_t303`
+- L317: `theorem I_t304`
+- L318: `theorem I_t305`
+- L319: `theorem I_t306`
+- L320: `theorem I_t307`
+- L321: `theorem I_t308`
+- L322: `theorem I_t309`
+- L323: `theorem I_t310`
+- L324: `theorem I_t311`
+- L325: `theorem I_t312`
+- L326: `theorem I_t313`
+- L327: `theorem I_t314`
+- L328: `theorem I_t315`
+- L329: `theorem I_t316`
+- L330: `theorem I_t317`
+- L331: `theorem I_t318`
+- L332: `theorem I_t319`
+- L333: `theorem I_t320`
+- L334: `theorem I_t321`
+- L335: `theorem I_t322`
+- L336: `theorem I_t323`
+- L337: `theorem I_t324`
+- L338: `theorem I_t325`
+- L339: `theorem I_t326`
+- L340: `theorem I_t327`
+- L341: `theorem I_t328`
+- L342: `theorem I_t329`
+- L343: `theorem I_t330`
+- L344: `theorem I_t331`
+- L345: `theorem I_t332`
+- L346: `theorem I_t333`
+- L347: `theorem I_t334`
+- L348: `theorem I_t335`
+- L349: `theorem I_t336`
+- L350: `theorem I_t337`
+- L351: `theorem I_t338`
+- L352: `theorem I_t339`
+- L353: `theorem I_t340`
+- L356: `noncomputable def I_B0` -- Block 0 of the panel sum `I` (terms 0 to 19).
+- L379: `theorem I_B0_le`
+- L386: `noncomputable def I_B1` -- Block 1 of the panel sum `I` (terms 20 to 39).
+- L409: `theorem I_B1_le`
+- L416: `noncomputable def I_B2` -- Block 2 of the panel sum `I` (terms 40 to 59).
+- L439: `theorem I_B2_le`
+- L446: `noncomputable def I_B3` -- Block 3 of the panel sum `I` (terms 60 to 79).
+- L469: `theorem I_B3_le`
+- L476: `noncomputable def I_B4` -- Block 4 of the panel sum `I` (terms 80 to 99).
+- L499: `theorem I_B4_le`
+- L506: `noncomputable def I_B5` -- Block 5 of the panel sum `I` (terms 100 to 119).
+- L529: `theorem I_B5_le`
+- L536: `noncomputable def I_B6` -- Block 6 of the panel sum `I` (terms 120 to 139).
+- L559: `theorem I_B6_le`
+- L566: `noncomputable def I_B7` -- Block 7 of the panel sum `I` (terms 140 to 159).
+- L589: `theorem I_B7_le`
+- L596: `noncomputable def I_B8` -- Block 8 of the panel sum `I` (terms 160 to 179).
+- L619: `theorem I_B8_le`
+- L626: `noncomputable def I_B9` -- Block 9 of the panel sum `I` (terms 180 to 199).
+- L649: `theorem I_B9_le`
+- L656: `noncomputable def I_B10` -- Block 10 of the panel sum `I` (terms 200 to 219).
+- L679: `theorem I_B10_le`
+- L686: `noncomputable def I_B11` -- Block 11 of the panel sum `I` (terms 220 to 239).
+- L709: `theorem I_B11_le`
+- L716: `noncomputable def I_B12` -- Block 12 of the panel sum `I` (terms 240 to 259).
+- L739: `theorem I_B12_le`
+- L746: `noncomputable def I_B13` -- Block 13 of the panel sum `I` (terms 260 to 279).
+- L769: `theorem I_B13_le`
+- L776: `noncomputable def I_B14` -- Block 14 of the panel sum `I` (terms 280 to 299).
+- L799: `theorem I_B14_le`
+- L806: `noncomputable def I_B15` -- Block 15 of the panel sum `I` (terms 300 to 319).
+- L829: `theorem I_B15_le`
+- L836: `noncomputable def I_B16` -- Block 16 of the panel sum `I` (terms 320 to 339).
+- L859: `theorem I_B16_le`
+- L866: `noncomputable def I_B17` -- Block 17 of the panel sum `I` (terms 340 to 340).
+- L870: `theorem I_B17_le`
+- L877: `noncomputable def I_sum` -- The panel sum `I` for N = 72, as the sum of its blocks.
+- L899: `theorem I_panels_le` -- Panel sum `I` (N = 72) is at most `102689/200`.
+## `ConferenceNotes.Round12.Island1PanelsJ` (329 theorems/lemmas, 17 defs, `lean-notes/ConferenceNotes/Round12/Island1PanelsJ.lean`)
+- L13: `theorem J_t0`
+- L14: `theorem J_t1`
+- L15: `theorem J_t2`
+- L16: `theorem J_t3`
+- L17: `theorem J_t4`
+- L18: `theorem J_t5`
+- L19: `theorem J_t6`
+- L20: `theorem J_t7`
+- L21: `theorem J_t8`
+- L22: `theorem J_t9`
+- L23: `theorem J_t10`
+- L24: `theorem J_t11`
+- L25: `theorem J_t12`
+- L26: `theorem J_t13`
+- L27: `theorem J_t14`
+- L28: `theorem J_t15`
+- L29: `theorem J_t16`
+- L30: `theorem J_t17`
+- L31: `theorem J_t18`
+- L32: `theorem J_t19`
+- L33: `theorem J_t20`
+- L34: `theorem J_t21`
+- L35: `theorem J_t22`
+- L36: `theorem J_t23`
+- L37: `theorem J_t24`
+- L38: `theorem J_t25`
+- L39: `theorem J_t26`
+- L40: `theorem J_t27`
+- L41: `theorem J_t28`
+- L42: `theorem J_t29`
+- L43: `theorem J_t30`
+- L44: `theorem J_t31`
+- L45: `theorem J_t32`
+- L46: `theorem J_t33`
+- L47: `theorem J_t34`
+- L48: `theorem J_t35`
+- L49: `theorem J_t36`
+- L50: `theorem J_t37`
+- L51: `theorem J_t38`
+- L52: `theorem J_t39`
+- L53: `theorem J_t40`
+- L54: `theorem J_t41`
+- L55: `theorem J_t42`
+- L56: `theorem J_t43`
+- L57: `theorem J_t44`
+- L58: `theorem J_t45`
+- L59: `theorem J_t46`
+- L60: `theorem J_t47`
+- L61: `theorem J_t48`
+- L62: `theorem J_t49`
+- L63: `theorem J_t50`
+- L64: `theorem J_t51`
+- L65: `theorem J_t52`
+- L66: `theorem J_t53`
+- L67: `theorem J_t54`
+- L68: `theorem J_t55`
+- L69: `theorem J_t56`
+- L70: `theorem J_t57`
+- L71: `theorem J_t58`
+- L72: `theorem J_t59`
+- L73: `theorem J_t60`
+- L74: `theorem J_t61`
+- L75: `theorem J_t62`
+- L76: `theorem J_t63`
+- L77: `theorem J_t64`
+- L78: `theorem J_t65`
+- L79: `theorem J_t66`
+- L80: `theorem J_t67`
+- L81: `theorem J_t68`
+- L82: `theorem J_t69`
+- L83: `theorem J_t70`
+- L84: `theorem J_t71`
+- L85: `theorem J_t72`
+- L86: `theorem J_t73`
+- L87: `theorem J_t74`
+- L88: `theorem J_t75`
+- L89: `theorem J_t76`
+- L90: `theorem J_t77`
+- L91: `theorem J_t78`
+- L92: `theorem J_t79`
+- L93: `theorem J_t80`
+- L94: `theorem J_t81`
+- L95: `theorem J_t82`
+- L96: `theorem J_t83`
+- L97: `theorem J_t84`
+- L98: `theorem J_t85`
+- L99: `theorem J_t86`
+- L100: `theorem J_t87`
+- L101: `theorem J_t88`
+- L102: `theorem J_t89`
+- L103: `theorem J_t90`
+- L104: `theorem J_t91`
+- L105: `theorem J_t92`
+- L106: `theorem J_t93`
+- L107: `theorem J_t94`
+- L108: `theorem J_t95`
+- L109: `theorem J_t96`
+- L110: `theorem J_t97`
+- L111: `theorem J_t98`
+- L112: `theorem J_t99`
+- L113: `theorem J_t100`
+- L114: `theorem J_t101`
+- L115: `theorem J_t102`
+- L116: `theorem J_t103`
+- L117: `theorem J_t104`
+- L118: `theorem J_t105`
+- L119: `theorem J_t106`
+- L120: `theorem J_t107`
+- L121: `theorem J_t108`
+- L122: `theorem J_t109`
+- L123: `theorem J_t110`
+- L124: `theorem J_t111`
+- L125: `theorem J_t112`
+- L126: `theorem J_t113`
+- L127: `theorem J_t114`
+- L128: `theorem J_t115`
+- L129: `theorem J_t116`
+- L130: `theorem J_t117`
+- L131: `theorem J_t118`
+- L132: `theorem J_t119`
+- L133: `theorem J_t120`
+- L134: `theorem J_t121`
+- L135: `theorem J_t122`
+- L136: `theorem J_t123`
+- L137: `theorem J_t124`
+- L138: `theorem J_t125`
+- L139: `theorem J_t126`
+- L140: `theorem J_t127`
+- L141: `theorem J_t128`
+- L142: `theorem J_t129`
+- L143: `theorem J_t130`
+- L144: `theorem J_t131`
+- L145: `theorem J_t132`
+- L146: `theorem J_t133`
+- L147: `theorem J_t134`
+- L148: `theorem J_t135`
+- L149: `theorem J_t136`
+- L150: `theorem J_t137`
+- L151: `theorem J_t138`
+- L152: `theorem J_t139`
+- L153: `theorem J_t140`
+- L154: `theorem J_t141`
+- L155: `theorem J_t142`
+- L156: `theorem J_t143`
+- L157: `theorem J_t144`
+- L158: `theorem J_t145`
+- L159: `theorem J_t146`
+- L160: `theorem J_t147`
+- L161: `theorem J_t148`
+- L162: `theorem J_t149`
+- L163: `theorem J_t150`
+- L164: `theorem J_t151`
+- L165: `theorem J_t152`
+- L166: `theorem J_t153`
+- L167: `theorem J_t154`
+- L168: `theorem J_t155`
+- L169: `theorem J_t156`
+- L170: `theorem J_t157`
+- L171: `theorem J_t158`
+- L172: `theorem J_t159`
+- L173: `theorem J_t160`
+- L174: `theorem J_t161`
+- L175: `theorem J_t162`
+- L176: `theorem J_t163`
+- L177: `theorem J_t164`
+- L178: `theorem J_t165`
+- L179: `theorem J_t166`
+- L180: `theorem J_t167`
+- L181: `theorem J_t168`
+- L182: `theorem J_t169`
+- L183: `theorem J_t170`
+- L184: `theorem J_t171`
+- L185: `theorem J_t172`
+- L186: `theorem J_t173`
+- L187: `theorem J_t174`
+- L188: `theorem J_t175`
+- L189: `theorem J_t176`
+- L190: `theorem J_t177`
+- L191: `theorem J_t178`
+- L192: `theorem J_t179`
+- L193: `theorem J_t180`
+- L194: `theorem J_t181`
+- L195: `theorem J_t182`
+- L196: `theorem J_t183`
+- L197: `theorem J_t184`
+- L198: `theorem J_t185`
+- L199: `theorem J_t186`
+- L200: `theorem J_t187`
+- L201: `theorem J_t188`
+- L202: `theorem J_t189`
+- L203: `theorem J_t190`
+- L204: `theorem J_t191`
+- L205: `theorem J_t192`
+- L206: `theorem J_t193`
+- L207: `theorem J_t194`
+- L208: `theorem J_t195`
+- L209: `theorem J_t196`
+- L210: `theorem J_t197`
+- L211: `theorem J_t198`
+- L212: `theorem J_t199`
+- L213: `theorem J_t200`
+- L214: `theorem J_t201`
+- L215: `theorem J_t202`
+- L216: `theorem J_t203`
+- L217: `theorem J_t204`
+- L218: `theorem J_t205`
+- L219: `theorem J_t206`
+- L220: `theorem J_t207`
+- L221: `theorem J_t208`
+- L222: `theorem J_t209`
+- L223: `theorem J_t210`
+- L224: `theorem J_t211`
+- L225: `theorem J_t212`
+- L226: `theorem J_t213`
+- L227: `theorem J_t214`
+- L228: `theorem J_t215`
+- L229: `theorem J_t216`
+- L230: `theorem J_t217`
+- L231: `theorem J_t218`
+- L232: `theorem J_t219`
+- L233: `theorem J_t220`
+- L234: `theorem J_t221`
+- L235: `theorem J_t222`
+- L236: `theorem J_t223`
+- L237: `theorem J_t224`
+- L238: `theorem J_t225`
+- L239: `theorem J_t226`
+- L240: `theorem J_t227`
+- L241: `theorem J_t228`
+- L242: `theorem J_t229`
+- L243: `theorem J_t230`
+- L244: `theorem J_t231`
+- L245: `theorem J_t232`
+- L246: `theorem J_t233`
+- L247: `theorem J_t234`
+- L248: `theorem J_t235`
+- L249: `theorem J_t236`
+- L250: `theorem J_t237`
+- L251: `theorem J_t238`
+- L252: `theorem J_t239`
+- L253: `theorem J_t240`
+- L254: `theorem J_t241`
+- L255: `theorem J_t242`
+- L256: `theorem J_t243`
+- L257: `theorem J_t244`
+- L258: `theorem J_t245`
+- L259: `theorem J_t246`
+- L260: `theorem J_t247`
+- L261: `theorem J_t248`
+- L262: `theorem J_t249`
+- L263: `theorem J_t250`
+- L264: `theorem J_t251`
+- L265: `theorem J_t252`
+- L266: `theorem J_t253`
+- L267: `theorem J_t254`
+- L268: `theorem J_t255`
+- L269: `theorem J_t256`
+- L270: `theorem J_t257`
+- L271: `theorem J_t258`
+- L272: `theorem J_t259`
+- L273: `theorem J_t260`
+- L274: `theorem J_t261`
+- L275: `theorem J_t262`
+- L276: `theorem J_t263`
+- L277: `theorem J_t264`
+- L278: `theorem J_t265`
+- L279: `theorem J_t266`
+- L280: `theorem J_t267`
+- L281: `theorem J_t268`
+- L282: `theorem J_t269`
+- L283: `theorem J_t270`
+- L284: `theorem J_t271`
+- L285: `theorem J_t272`
+- L286: `theorem J_t273`
+- L287: `theorem J_t274`
+- L288: `theorem J_t275`
+- L289: `theorem J_t276`
+- L290: `theorem J_t277`
+- L291: `theorem J_t278`
+- L292: `theorem J_t279`
+- L293: `theorem J_t280`
+- L294: `theorem J_t281`
+- L295: `theorem J_t282`
+- L296: `theorem J_t283`
+- L297: `theorem J_t284`
+- L298: `theorem J_t285`
+- L299: `theorem J_t286`
+- L300: `theorem J_t287`
+- L301: `theorem J_t288`
+- L302: `theorem J_t289`
+- L303: `theorem J_t290`
+- L304: `theorem J_t291`
+- L305: `theorem J_t292`
+- L306: `theorem J_t293`
+- L307: `theorem J_t294`
+- L308: `theorem J_t295`
+- L309: `theorem J_t296`
+- L310: `theorem J_t297`
+- L311: `theorem J_t298`
+- L312: `theorem J_t299`
+- L313: `theorem J_t300`
+- L314: `theorem J_t301`
+- L315: `theorem J_t302`
+- L316: `theorem J_t303`
+- L317: `theorem J_t304`
+- L318: `theorem J_t305`
+- L319: `theorem J_t306`
+- L320: `theorem J_t307`
+- L321: `theorem J_t308`
+- L322: `theorem J_t309`
+- L323: `theorem J_t310`
+- L324: `theorem J_t311`
+- L327: `noncomputable def J_B0` -- Block 0 of the panel sum `J` (terms 0 to 19).
+- L350: `theorem J_B0_le`
+- L357: `noncomputable def J_B1` -- Block 1 of the panel sum `J` (terms 20 to 39).
+- L380: `theorem J_B1_le`
+- L387: `noncomputable def J_B2` -- Block 2 of the panel sum `J` (terms 40 to 59).
+- L410: `theorem J_B2_le`
+- L417: `noncomputable def J_B3` -- Block 3 of the panel sum `J` (terms 60 to 79).
+- L440: `theorem J_B3_le`
+- L447: `noncomputable def J_B4` -- Block 4 of the panel sum `J` (terms 80 to 99).
+- L470: `theorem J_B4_le`
+- L477: `noncomputable def J_B5` -- Block 5 of the panel sum `J` (terms 100 to 119).
+- L500: `theorem J_B5_le`
+- L507: `noncomputable def J_B6` -- Block 6 of the panel sum `J` (terms 120 to 139).
+- L530: `theorem J_B6_le`
+- L537: `noncomputable def J_B7` -- Block 7 of the panel sum `J` (terms 140 to 159).
+- L560: `theorem J_B7_le`
+- L567: `noncomputable def J_B8` -- Block 8 of the panel sum `J` (terms 160 to 179).
+- L590: `theorem J_B8_le`
+- L597: `noncomputable def J_B9` -- Block 9 of the panel sum `J` (terms 180 to 199).
+- L620: `theorem J_B9_le`
+- L627: `noncomputable def J_B10` -- Block 10 of the panel sum `J` (terms 200 to 219).
+- L650: `theorem J_B10_le`
+- L657: `noncomputable def J_B11` -- Block 11 of the panel sum `J` (terms 220 to 239).
+- L680: `theorem J_B11_le`
+- L687: `noncomputable def J_B12` -- Block 12 of the panel sum `J` (terms 240 to 259).
+- L710: `theorem J_B12_le`
+- L717: `noncomputable def J_B13` -- Block 13 of the panel sum `J` (terms 260 to 279).
+- L740: `theorem J_B13_le`
+- L747: `noncomputable def J_B14` -- Block 14 of the panel sum `J` (terms 280 to 299).
+- L770: `theorem J_B14_le`
+- L777: `noncomputable def J_B15` -- Block 15 of the panel sum `J` (terms 300 to 311).
+- L792: `theorem J_B15_le`
+- L799: `noncomputable def J_sum` -- The panel sum `J` for N = 72, as the sum of its blocks.
+- L819: `theorem J_panels_le` -- Panel sum `J` (N = 72) is at most `31860821/60000000`.
+## `ConferenceNotes.Round12.Island2` (65 theorems/lemmas, 15 defs, `lean-notes/ConferenceNotes/Round12/Island2.lean`)
+- L18: `def xBj` -- `008` entry `X = C - 2e - 2z + max(u - q - j/2 - z, -q, -q/2 - 2p - 2z)` in 70ths (`b = 1/2`, `j = 1_{p > 0}` at weight `1/2`).
+- L28: `def xB` -- `008` entry with the printed weight `jt = 35` (`j/2`) on `j`.
+- L31: `def yB` -- `008` entry `Y = C + q/2 - 2p - 4e - 4z` in 70ths.
+- L35: `def valB` -- Value of a vertex under the choice `s` (`true` is `Y`).
+- L38: `theorem xLocJ_le_xB` -- The `b = 1/2` entry dominates the printed `b = 5/7` entry of Round 11.
+- L46: `theorem xB_d2` -- `d = 2`: with `t = q + 1 - f - A` in `{-1, 0}`, every vertex loses at least `1` when occupied and at least `2` when it holds all of `A`.
+- L58: `theorem yB_d2`
+- L69: `theorem xB_d4` -- `d = 4` (`t = 0`, `4C + 2f - 2 = 4`): every occupied `X` pays at least `min(2e, 4)`.
+- L82: `theorem yB_d4` -- `d = 4`: every occupied `Y` pays at least `2e`.
+- L90: `theorem valB_le` -- Every vertex is at most `C - 2e + max(q/2 - 2 t_+, 0)` (70ths).
+- L109: `theorem local_008_A_ge_2` -- `008`, `A >= 2`, every `q >= 1`, every partition, every `f >= 0`, every choice of `X` or `Y` at each vertex: the four vertex values sum to at most `0`. This...
+- L151: `def xC` -- `013` entry for `A >= 2` (where `j_* = 0`): `X = C - 2e - 2z + max(u - q - z, -q, -2p - 2z)` in 70ths.
+- L160: `def valC` -- Value under the choice `s`.
+- L163: `def allowedC` -- The parity forbid rule: `Y` is forbidden when `p = 0` and `q + e` is odd.
+- L167: `theorem valC_le` -- Every `013` vertex is at most `C - 2e + max(h, 0)`.
+- L184: `theorem xC_q1` -- `q = 1`, `d = 2`: every `X` pays at least `1/2`.
+- L197: `theorem yC_q1` -- `q = 1`, `d = 2`: every allowed `Y` pays at least `1/2`. An empty vertex has `p = 0` and `q + e` odd, so the forbid rule excludes `Y` there.
+- L208: `theorem xC_d2` -- `q >= 2`, `d = 2`.
+- L220: `theorem xC_d4` -- `d = 4` (`t = 0`, `4C + 2f - 2 = 4`) for the `013` entry.
+- L234: `theorem local_013_A_ge_2` -- `013`, `A >= 2`, every `q >= 1`, every partition and `f >= 0`, every choice of `X` or `Y` obeying the parity forbid rule: the four vertex values sum to at mo...
+- L306: `theorem step11_equiv` -- Step 11: `4 H >= 7 m` with `H = h - l` and `m = d_1 + l - 2h` is `7 d_1 + 11 l <= 18 h`.
+- L311: `theorem step11_arith` -- Step 11: for `l <= 3 eps h` and `d_1 <= (18/7 - 6 eps) h`, `7 d_1 + 11 l <= 18 h - 9 eps h`.
+- L318: `theorem step11_discard` -- Step 11, discarded strings with `H < 2m`: with `4 H >= 7 m` and `l >= 0`, `5H/2 + l - 4m >= 3H/14 + l >= 3 (H + l)/14`.
+- L323: `theorem cor3_consts` -- The constants of Step 2 and Corollary 3.
+- L327: `theorem cor3_arctanh_value` -- Corollary 3: the two-term `arctanh` value at `x = 1/15` is `9464/30375 > 0.3115`.
+- L334: `theorem log_eight_sevenths_ge` -- Corollary 3, analytic: `log(8/7) >= 2 (x + x^3/3)` at `x = 1/15`, from the series of `Real.hasSum_log_one_add_inv` with `a = 7`.
+- L346: `theorem cor3_coefficient` -- Corollary 3: `(1/L) log((L - z)/z)` at `L = 3/7`, `z = 1/5` exceeds `0.3115`.
+- L357: `theorem cor3_red` -- Red witness: the two-term bound does not reach `0.3116`, and Step 11 fails at `l = 0`, `d_1 = (18/7) h + 1`, `h = 1`.
+- L366: `theorem a1_loaded_B` -- `008`, `A = 1`, `f = 0`: the loaded vertex (`e = 1`) scores at most `-7/2` (`-245`), both for `X` and for `Y`, for every `q >= 1`.
+- L376: `theorem a1_empty_B` -- `008`, `A = 1`, `f = 0`: an empty vertex scores at most `1` (`70`), for every `q >= 1`.
+- L387: `theorem local_008_A_eq_1` -- `008`, `A = 1`, `f = 0`, every `q >= 1`, every `X` or `Y` choice: the sum is at most `-1/2` (`-35`).
+- L397: `theorem local_008_all` -- `008`, all `A >= 1`, every `q >= 1`, every `f >= 0` (with `f = 0` when `A = 1`, the dictionary of `R9 013`), every partition and every mask: the sum is at mo...
+- L423: `theorem m_lt_rho_018` -- `018`, regime `m' < rho_full`: `Q - k - 3 d_0 + m' + Delta <= 2 D_* - d_0`.
+- L430: `theorem branch_P_zero` -- Branch `P = 0` of 8.3: the exponent is `Q + 2 m' - k - z_0 - 2 d_0`, at most `Q + 2 M_0`.
+- L439: `theorem branch_P_ne` -- Branch `P != 0` of 8.3: `(4 m' - 2 Delta) + 4 (Delta - m') - 2 d_0 = 2 Delta - 2 d_0`, at most `2 D_*`.
+- L445: `theorem average_84` -- 8.4: the two off-diagonal exponents average to `2 M_0 + D_* - J/2`.
+- L452: `def pZ` -- `p = (t + e - 2z)_+` for a general `z`.
+- L455: `def xBz` -- The `008` entry `X` of `xBj` with the valuation `z` a free parameter.
+- L464: `def yBz` -- The entry `Y` with `z` a free parameter.
+- L468: `theorem xBj_eq` -- At the forced valuation `z = zFun A q e` the parametrized entries agree.
+- L472: `theorem yB_eq`
+- L477: `theorem xBz_mono` -- Extra valuation never increases `X` (`0 <= jt <= 100`, `dz >= 0`).
+- L484: `theorem yBz_mono` -- Extra valuation never increases `Y`.
+- L490: `def allowedZ` -- The forbid rule at valuation `z`.
+- L494: `theorem allowed_mono` -- Extra valuation never turns a forbidden `Y` into an allowed one.
+- L502: `theorem local_008_extra_y` -- `008` with extra `y` valuation at every vertex: the sum stays at most `0`.
+- L532: `def jStarZ` -- `j_*` recomputed at the actual `p`: `1_{A = q = 1, e = 0, p > 0}`.
+- L535: `def xJz` -- The `013` entry `X` in 210ths with `z` free and `j_*` recomputed.
+- L543: `def yJz` -- The entry `Y` in 210ths with `z` free.
+- L548: `theorem xJz_forced` -- At the forced valuation, with `f = 0` when `A = 1`, `xJz` is the Round 11 `xJ2`.
+- L561: `theorem yJz_forced`
+- L567: `theorem xJz_mono` -- Extra valuation never increases the `013` entry `X` (`0 <= jw <= 600`).
+- L573: `theorem yJz_mono`
+- L580: `theorem local_013_A1_extra_y` -- `013`, `A = 1`, `f = 0`, row `e = (1, 0, 0, 0)`, with extra `y` valuation at every vertex: the sum stays at most `0` for every `q >= 1` and every mask.
+- L606: `def uZ` -- `u = max(p, rho)` at valuation `z`.
+- L610: `theorem pZ_bounds` -- The two facts under the 3-line proof on lines 94 and 95 of the draft: `p' <= p` and `p' >= p - 2 dz`.
+- L616: `theorem uZ_mono` -- `u' <= u` under extra valuation.
+- L622: `theorem jZ_mono` -- `j' <= j`: `p' > 0` implies `p > 0`.
+- L629: `theorem jf_eq_min` -- The bad-part `j_f` of Glint `013` Section 2: `p' + rho' - u' = min(p', rho')`, and it is nonnegative, so the four primed sums fix `deg C`, `rho_full`, `j_f`...
+- L639: `theorem infinity_closure` -- Infinity closure, exact version (the `O(1)` of the draft dropped): for `0 <= c <= c_*` with `c_* = max(L - 3 alpha - 2 gamma, 0)` and `L, alpha, gamma >= 0`,...
+- L667: `theorem bill4_infinity` -- Bill 4: `L/2 - c_* - 4 alpha - 4 gamma <= 0` whenever `c_* >= L - 3 alpha - 2 gamma`.
+- L673: `theorem bill3_008` -- Bill 3 under `008`: `4m + b beta <= 7m - beta` for `0 <= b <= 5/7`, `0 <= beta <= 7m/4`. `ref_b_7_4` is the case `b = 5/7`.
+- L678: `theorem bill3_013` -- Bill 3 under `013`: `4m <= 7m - beta` for `beta <= 3m`, in particular up to `7m/4`.
+- L682: `theorem bill3_red` -- Red witness: `b = 6/7` fails at `beta = 7m/4`, `m = 4`: `16 + 6 > 21`.
+- L687: `theorem bill1_global` -- Global reference of Bill 1 (Glint `024` Section 2 item 2): `beta + 7m/2 - 4t - 9j <= 7m - beta - t - 3j` for `beta <= 7m/4`, `t, j >= 0`.
+- L693: `theorem bill2_7_4` -- Global reference of Bill 2: `beta + 3m - 3t - 8j <= 7m - beta - t - 3j` for `beta <= 2m`, so in particular at `beta = 7m/4`. At `t = j = 0` it is equivalent...
+- L697: `theorem bill2_iff`
+- L702: `theorem bill4_7_4` -- Global reference of Bill 4: `6m - beta/2 - 7t/2 - 6j <= 7m - beta - t - 3j` for `beta <= 2m`, `t, j >= 0`. At `t = j = 0` it is equivalent to `beta <= 2m`.
+- L706: `theorem bill4_iff`
+- L710: `theorem bill2_red` -- Red witness: Bill 2 fails past `2m`: `beta = 5`, `m = 2`, `t = j = 0`.
+- L715: `theorem kappa_reference` -- Glint `026` Section 3: the `Q`-branch reference with the `y` operator at rate `kappa` per digit of `Y`: `beta + 2m + kappa m / 2 <= 7m - beta` iff `beta <= (...
+- L720: `theorem kappa_two_three` -- `kappa = 3` gives `7m/4` (level `3/7`) and `kappa = 2` gives `2m`.
+- L725: `theorem level_four_ninths` -- Level at `beta = 2m`: `(4m - beta) / (3 (7m/2 - beta)) = 4/9`, the ceiling of the four bills.
+- L731: `theorem xJz_forced_ge2` -- For `A >= 2`, `j_* = 0` and the `013` entry in 210ths is three times the 70ths entry.
+- L737: `theorem yJz_forced_ge2`
+- L745: `theorem local_013_A_ge_2_extra_y` -- `013`, `A >= 2`, every `q >= 1`, every partition, `f >= 0`, with extra `y` valuation `dz_i >= 0` at each vertex and the forbid rule read at the actual valuat...
+- L782: `theorem local_008_red_f1` -- Red witness for `hf1 : A = 1 -> f = 0` in `local_008_all`: at `(A, q, f) = (1, 1, 1)`, with `X` on the loaded vertex and `Y` on the three empties, the sum is...
+- L788: `theorem local_008_sharp` -- Sharpness at `(A, q, f) = (2, 1, 0)`, partition `(1, 1, 0, 0)`, `X` on the ones and `Y` on the zeros: the total is exactly `0`, so `local_008_A_ge_2` has no...
+- L793: `theorem local_008_red_jt0` -- Red witness: dropping `j/2` (`jt = 0`) at the same point gives `+1` (`70` in 70ths).
+- L800: `theorem local_013_red_forbid` -- Red witness for the forbid rule: at `(A, q, f) = (2, 1, 0)`, partition `(1, 1, 0, 0)`, `X, X, Y, Y` totals `+1` (`70`), and the `Y` on an empty vertex is exa...
+## `ConferenceNotes.Round12.Island3` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round12/Island3.lean`)
+- L27: `theorem b2_irreducible_many` -- More than `3^(4d+2)` monic irreducibles of degree `m = 4 d + L` over `F_3`.
+- L35: `theorem b2_irreducible_many_log` -- The logarithmic case `m = 4 d + (k + 4)`, with the two degree inequalities.
+## `ConferenceNotes.Round12.Island3Cut` (6 theorems/lemmas, 11 defs, `lean-notes/ConferenceNotes/Round12/Island3Cut.lean`)
+- L27: `def isP` -- Trial division by `d < 60`.
+- L32: `def cnt` -- Prime labels at slot `i`.
+- L36: `def idxs` -- Slots in class `r` mod `Q`.
+- L39: `def clsSum` -- Labels in class `r` mod `Q`.
+- L42: `def clsSize` -- Slots in class `r` mod `Q`.
+- L45: `def modOk` -- Every class mod `Q` has at most as many labels as slots.
+- L49: `def tSet` -- Exactly full classes mod `Q2`.
+- L53: `def lhsCut` -- Labels in the full classes.
+- L57: `def rhsCut` -- Capacity bound: per class mod `Q1`, the least of its labels and its slots meeting `T`.
+- L63: `theorem modOk_216_13` -- Single-modulus feasibility at `X = 216`.
+- L65: `theorem modOk_216_7`
+- L67: `theorem modOk_216_33`
+- L70: `theorem cut_216_13_33` -- The `(13, 33)` obstruction: the cut is violated by at least one label.
+- L77: `def T7` -- Classes mod 33 for the `(7, 33)` cut (found by Void-Lattice, room note 002). The exactly full classes alone give `lhsCut = rhsCut = 70`, which is not a viola...
+- L80: `theorem cut_216_7_33` -- The `(7, 33)` obstruction, with the class set `T7`: `lhsCut = 108` against `rhsCut = 107`.
+- L86: `def T13` -- Six full columns mod 33 (Exterior Zero, door note 001): slots `33, 202, 176, 85, 163, 98` all lie in row `7` mod `13`, which carries only five labels.
+- L89: `theorem cut_216_13_33_six` -- The `(13, 33)` obstruction on six columns only: `lhsCut = 39` against `rhsCut <= 38`.
+## `ConferenceNotes.Round12.Island3CutNec` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round12/Island3CutNec.lean`)
+- L21: `theorem cut_necessary` -- Necessary condition for an overlap-free redistribution preserving both class margins.
+- L62: `theorem cut_necessary_margins` -- Margin form, via Void-Lattice's instantiation (room note 005). `A` is the set of occupied slots after a hypothetical overlap-free shuffle, with `pos = id`. O...
+## `ConferenceNotes.Round13.Island1` (91 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round13/Island1.lean`)
+- L15: `theorem level_inv` -- Level at `H/m = 7/4 - 1/n` equals `(9n-4)/(3(7n-4))`, for `n >= 1`.
+- L28: `theorem level_margin` -- The level exceeds `3/7` by exactly `8/(21(7n-4))`, so every `n >= 1` beats `3/7`.
+- L39: `theorem level_gt` -- Every `n >= 1` gives a level above `3/7`.
+- L48: `theorem instances_ladder` -- The Round 12 levels as instances: `n = 64, 72, 128` give `143/333`, `161/375`, `287/669`.
+- L56: `theorem excess_r13_004` -- Note 004 (r13): the three excesses plus `T`, with `T = 3 (F + G)/4`, `D = T - G - x` and `H + 2 d0 + 3 v <= D`. The first two are exact, the third is at most...
+- L68: `theorem five_eZ_ge` -- Note 004 (r13): with `Z <= e` and `G = 2 e + 3 Z`, `5 (e + Z) >= 2 G`.
+- L73: `theorem F_le_r13` -- Note 004 (r13): `3F/4 <= m/16` for `F = (m/4 - eta)/3` and `eta >= 0`.
+- L79: `theorem blend_005_r0` -- Note 005 (r13), `r = 0`: blending `S >= 2C` (weight 3/7) and `S >= B0 - 3C/2` (weight 4/7) gives `S >= 4 B0 / 7`.
+- L85: `theorem blend_005_r1` -- Note 005, `r = 1`: blending `S >= B0/2 + 2C/3` (weight 9/13) and `S >= B0 - 3C/2` (weight 4/13) gives `S >= 17 B0 / 26`.
+- L91: `theorem blend_005_r3` -- Note 005, `r >= 3`: blending `S >= C + A` (weight 4/5) and `S >= r B0 - A - 4C` (weight 1/5) gives `S >= 3 B0/5`, which exceeds `4 B0 / 7` for `B0 > 0`.
+- L97: `theorem numbers_n60` -- Note 005: the closing numbers at `n = 60`: `B0 = m/4 - eta = 7 (2 eta)` and the Bill 4 gap less need `m/8 - 13 eta/2` equals `eta`, for `m = 60 eta`.
+- L103: `theorem four_B0_n60` -- Note 005: `4 B0 / 7 = 8 eta` at `B0 = 14 eta`.
+- L108: `theorem blend_007_r0` -- Note 007, `r = 0`: `1 : 2` blend of `S >= 4P - P1` and `S >= B0 - C + P1/4` gives `S >= 2 B0/3` when `4P - P1/2 >= 2C`.
+- L114: `theorem side_007` -- Note 007: the side condition `2C <= 4P - P1/2` follows from `P >= 2C/3`, `0 <= P1 <= P`, `C >= 0`.
+- L120: `theorem blend_007_r1` -- Note 007, `r = 1`: `3 : 2` blend of `S >= B0/2 + 2C/3` and `S >= B0 - C` gives `S >= 7 B0 / 10`.
+- L126: `theorem blend_007_r3` -- Note 007, `r = 3`: `7 : 2` blend of `S >= C + A` and `S >= 3 B0 - A - 10C/3` gives `S >= 2 B0 / 3` for `C, A >= 0`.
+- L132: `theorem length_007` -- Note 007: the length inequality `3H/4 + x + 2 d0 + 3 v < 3F/4 - G/4` from `H + 2 d0 + 3 v < T - G - x + P1/4`, `P1 <= H`, `T = 3 (F + G)/4`.
+- L140: `theorem numbers_n52` -- Note 007: the numbers at `n = 52`: `B0 = m/4 - eta = 12 eta`, `2 B0 / 3 = 8 eta`, and the Bill 4 gap less need `m/8 - 13 eta/2` is `0`, for `m = 52 eta`.
+- L146: `theorem levels_60_52` -- Notes 005 and 007: the levels at `n = 60` and `n = 52` are `67/156` and `58/135`.
+- L154: `theorem excess_r13_008` -- Note 008 (r13): with `T = B/4 + 3 (G + K)/4`, `D = T - G - K - x` and `(H - K) + 2 d0 + 3 v <= D`, the three excesses plus `T` are `-(B - K)/4 - 3G/20 - v`,...
+- L167: `theorem length_008` -- Note 008: the length chain. From `H - K + 2 d0 + 3 v < D = (B - G - K)/4 - x`, `d0, v >= 0`, `K, G >= 0` and `G + K < B`: `x + G/2 + H + v + d0 < B`.
+- L173: `theorem D_le_008` -- Note 008: `D <= B/4` when `G, K, x >= 0`.
+- L179: `theorem S_from_Sigma` -- Note 008: `S >= sum T - 4C` with `sum T = B + 3 Sigma/4`. If `Sigma >= 4C` then `S >= B - C`, and if `Sigma >= 16 C/3` (note 010) then `S >= B`.
+- L186: `theorem blend_008` -- Note 008, `r = 0, 1`: blends of `S >= B - C` with `S >= 2C` (2:1) and with `S >= B/2 + 2C/3` (2:3) give `2B/3` and `7B/10`.
+- L192: `theorem blend_008_r34` -- Note 008, `r = 3, 4`: blend of the crude root `S >= r B - A - c C` with `S >= C + A` gives `S >= 2B/3` for `r = 3` (`c = 10/3`) and `r = 4` (`c = 4`), `A, C,...
+- L198: `theorem Ccoeff_008` -- Note 008: the C coefficient `1 - (5 - 2 (4 - r)/3) (2/(3r))` is `1/27` at `r = 3` and `1/6` at `r = 4`.
+- L206: `theorem local_pays_010` -- Note 010: the local pays against `16 C_P / 3`: `A = 1`: `9 >= 8` at `C_P = 3/2`. `A >= 4`: `8 >= 8`. `A = 2, q >= 2`: `4 + 4 >= 16/3`. `A = 3, q >= 2`: `6 +...
+- L213: `theorem gap_011` -- Note 011: `m/8 - 13 eta/2 + 3B/10 = (m - 34 eta)/5` for `B = m/4 - eta`.
+- L219: `theorem need_011` -- Note 011: at `m = 34 eta`, `16 B/15 = 8 eta`. At `m = 44 eta`, `4 B/5 = 8 eta`.
+- L226: `theorem bill1_second_011` -- Note 011: the second-branch blend `1/10 (B + 3Z - A) + 9/10 (G + A + Lam)` is at least `B/10 + 9 (G + Lam)/10` for `Z, A >= 0`.
+- L232: `theorem bill1_literal_011` -- Note 011: the literal blend `2/5 (B/4 + 3 (G + K)/4) + 3/5 (G + P)` is at least `B/10 + 9 (G + Lam)/10` when `K = P - j'`, `Lam <= P - j'/2`, `j' >= 0`.
+- L241: `theorem gap_014` -- Note 014: `m/8 - 13 eta/2 + 3B/4 = (5m - 116 eta)/16` for `B = m/4 - eta`, and at `m = 24 eta` it equals `eta/4`. The other masks: `m/4 - 5 eta`, `3m/8 - 8 e...
+- L254: `theorem blend_012_r1` -- Note 012, `r = 1`: `8 : 3` blend of `S >= B - C/4` and `S >= B/2 + 2C/3` gives `19 B/22`, which exceeds `4 B/5` for `B >= 0`.
+- L260: `theorem S_r1_012` -- Note 012: three 010 literals and one 008 second: `sum T >= B + 15 C/4` when `sum (G + K) >= 5 C`, so `S >= B - C/4`.
+- L266: `theorem local_pays_012` -- Note 012: local pays against `5 C_P` with `C_P <= 3/2` (`A = 1`, `A >= 4`) and `C_P <= 1` for `A = 2`: `7.5 <= 8`, `7.5 <= 8`, `A = 2`: `5 <= 2*2 + 3`, `A =...
+- L272: `theorem weights_012` -- Note 012: the `r = 3` weights `w = 4/15`: `(11/15)/2 > 1/15` and `2 w - (1 - w) = -1/5`.
+- L277: `theorem levels_44_34_24` -- Levels at `n = 44, 34, 24`: `49/114`, `151/351`, `53/123`.
+- L286: `theorem excess_r13_019` -- Note 019: with `T = (B + 2G + 2K)/3`, `D = T - G - K - x` and `j_b + 2 d0 + 3 v <= D`, the three excesses plus `T` are exactly `-2G/5 - v`, `-3v - 2 d0`, and...
+- L299: `theorem length_019` -- Note 019: the length chain. From `H - K + 2 d0 + 3 v < D = (B - G - K)/3 - x`, `G, K, d0, v >= 0` and `G + K < B`: `x + G/2 + H + v + d0 < B`.
+- L305: `theorem D_le_019` -- Note 019: `D <= B/3` for `G, K, x >= 0`.
+- L310: `theorem overlap_019` -- Note 019: from `d + W <= H + j_b`, `2 d + 2 W - 2 H - j_b <= j_b`.
+- L314: `theorem B_forced_018` -- Note 018: literal failure forces `B > G + K + 3 j_b`, from `D > j_b` and `x >= 0`.
+- L320: `theorem weights_016` -- Note 016: the weights earn `r w + (4 - r) t = 1` at `(r, w, t) = (1, 1/2, 1/6), (2, 2/5, 1/10), (3, 1/3, 0), (4, 1/4, 0)`.
+- L328: `theorem r4_rows_016` -- Note 016, `r = 4`: the local rows against `16 C_P / 3`. `A = 1`: `2 + 4 + 2 = 8` against `C_P = 3/2`. `A = 2, q = 1`: `4 + 1 + 1/2` against `C_P = 1`. `A = 3...
+- L335: `theorem n36_016` -- Note 016: at `n = 36` (`m = 36 eta`), `B = m/4 - eta = 8 eta`, so `S >= B` pays `8 eta`, and the level is `40/93`.
+- L345: `theorem nonzero_020` -- Note 020: with `T = B/3 + 2(G + K)/3`, `D = T - G - K - x` and `(H - K) + 2 d0 + 3 v <= D`, the nonzero line plus `T` is at most `-x - 4 d0 - 6 v` (the bulk...
+- L353: `theorem r0_020` -- Note 020, `r = 0`: `sum T = 4B/3 + 2 Sigma/3`, `Sigma >= 16C/3` gives `S >= 4B/3 - 4C/9`, and the `9 : 2` blend with `S >= 2C` gives `S >= 12 B / 11`.
+- L359: `theorem r1_020` -- Note 020, `r = 1`: `Sigma >= 5C` gives `S >= 4B/3 - 2C/3`, and the `1 : 1` blend with `S >= B/2 + 2C/3` gives `S >= 11 B / 12`.
+- L365: `theorem gap_020` -- Note 020: the single-Bill-4 gap with `B/3` per Bill 1 vertex is `m/8 - 13 eta/2 + B = (3m - 60 eta)/8`, zero at `n = 20`.
+- L376: `theorem weights_022_023_025` -- Notes 022, 023, 025: the weights earn at least `12/11` (022 earns `11/10`). Each row `r w + (4 - r) t`.
+- L387: `theorem level_37_86` -- Notes 023, 025: `eta = 3m/100`: `B = 22 eta / 3`, `12 B/11 = 8 eta`, `H/m = 43/25` and the level `(9n - 4)/(3(7n - 4))` at `n = 100/3` is `37/86`.
+- L396: `theorem excess_r13_025` -- Note 025: with `T = (3B + 8 (G + K) - b)/11` and `D = T - G - K - x`, the three raw lines plus `T` are `3T - B - 2K - 12G/5 - v`, `-3v - 2 d0`, `5 (G + K + 4...
+- L406: `theorem nonpos_025` -- Note 025: nonpositivity. With `B >= G + K + 4 b` and `G, b, v >= 0` the first line is `<= -2G/5 - b - v <= 0` and the third is `<= 0`.
+- L414: `theorem D_025` -- Note 025: `D <= 3B/11` and, if `D > b`, `B > G + K + 4 b`.
+- L425: `theorem r0_local_025` -- Note 025, `r = 0`: the local row `8 (2A + 3 sum z + 4q) - 9 sum j >= 44 C_P`. `A = 2, q = 1`: `64 - 18 = 46 >= 44`. `A = 1` (forced `z = 1`): `72 >= 66`. `A...
+- L433: `theorem rows_A2_025` -- Notes 023 and 025, `A = 2, q = 1`, no `z`: the minimum row sums, with seconds paying `5(1-w)/2` (a one) and `(1-w)/4` (an empty) and literals `3 - 5t` (023)...
+- L444: `theorem rows_A3_025` -- Note 025, `A = 3`, loads `(2, 1, 0, 0)`, `q = 1`: minimum sums `98/15, 25/4, 6, 70/11`, all `>= 6 = 4 C_P` at `C_P = 3/2`. The values come from all-literal c...
+- L455: `theorem weights_031` -- Note 031: the weights `(w, t) = (0, 1/3), (1/2, 5/18), (1/2, 1/6), (4/9, 0), (1/3, 0)` for `r = 0..4` each earn `r w + (4 - r) t = 4/3`. Note 032: `w = 1/2`...
+- L463: `theorem n28_031` -- Note 031: at `eta = m/28`, `B = m/4 - eta = 6 eta`, `4B/3 = 8 eta`, and the level at `n = 28` is `31/72`.
+- L472: `theorem rows_A2_031` -- Note 031, `A = 2, q = 1`, no `z`: the minimum row sums `155/36, 25/6, 77/18, 13/3` for `r = 1..4`, with seconds paying `5(1-w)/2` (a one) and `1/2` (an empty...
+- L482: `theorem rows_032` -- Note 032: `w = 1/2` at `r = 3`: the two loaded seconds pay `5/4 + 5/4` and the other vertices `1/2 + 1`, total `4`. A second empty at `r = 1` costs `1/2 + 58...
+- L490: `theorem A1_A3_031` -- Note 031, `A = 1` and `A = 3` totals against `4 C_P`: `A = 1` literal loaded `4` plus three empties at `2/3`: `6`. `A = 3`, `(2,1,0,0)`: `3 + 2 + 1/2 + 1/2 =...
+- L495: `theorem weights_035` -- Note 035, one weight rule: `w = (20 - r)/48`, `t = (16 - r)/48` earn `4/3` for every `r`.
+- L501: `theorem row_035` -- Note 035, the placement row: with `s1 = 5(1-w)/2`, `s0 = 1/2`, `l1 = 3 - 5t`, `l0 = 1 - t` the total lower bound minus `4` equals `(2 r (4-r) + (28 - 3r) a)/...
+- L508: `theorem row_nonneg_035` -- Note 035, the row is nonnegative for `0 <= r <= 4` and `a >= 0`.
+- L516: `theorem table_035` -- Note 035, the numeric table for `r = 0..4`: `(w, t)` and the constant `2 r (4-r)/96`.
+- L528: `theorem bounds_035` -- Note 035, the side bounds: `w <= 2/5` for `r >= 1`, `t <= 1/3` for `r >= 0`, hence `5(1-w) >= 3`, `3(1-t) >= 2`, and the `A = 3` total `5(1-w) + 3(1-t) + 1 >...
+- L537: `theorem fourth_033` -- Note 033, the abstract tail exponents at `(m, p, Y) = (28, 50, 14) k`: amplitude `27k`, mass `-12k` gives `4 * 27 - 12 = 96`. Below `27k - h` the second mome...
+- L543: `theorem tail_033` -- Note 033, above `27k + h` take `D = 2k + h/2` with `0 < h <= k`: the tail exponent `max (98k - D) (92k + D)` equals `96k - h/2`, a saving of `h/2`.
+- L552: `theorem tail_cases_033` -- Note 033, for `D < 2k` the first tail term exceeds `96k`, for `D >= 2k` the second is at least `94k`.
+- L558: `theorem zero_term_036` -- Note 036, at `(R, Y) = (22, 14) k` the zero term costs `8k + D`, which exceeds the dangerous `10k` exactly when `D > 2k`.
+- L566: `theorem chart_037` -- Note 037, clean chart `p = 50k`, `M = 28k`, `Y = 14k`: `v = p - Y = 36k`, `2v + M = 2p`, and the digit tests need `2v + M - 2 = 100k - 2`.
+- L573: `theorem fourth_037` -- Notes 037 and 038, the raw fourth exponents: middle `68k + 16k + 11k = 95k`, both tails at `D = 3k` cost `max (98k - 3k) (92k + 3k) = 95k`, and `95k < 96k` f...
+- L582: `theorem support_038` -- Note 038, the full-support exponent `v + t - 2M <= 2 (v - M)` iff `t <= v`.
+- L587: `theorem spike_mass_037` -- Notes 033 and 037, the spike mass convention: amplitude `27k` with fourth exponent `E` gives mass exponent `E - 108k`. At `E = 96k` this is `-12k` (033). At...
+- L593: `theorem loaded_044` -- Note 044, loaded example in k units: `B = 6, G = 2, K = 1, x = 0` gives `T = (B + 2G + 2K)/3 = 4`, `D = T - G - K - x = 1`, `3 + D = 5 - D = 4`, and `4B/3 = 8`.
+- L600: `theorem no_gain_044` -- Note 044, the paired and nonzero savings `3 + D` and `5 - D` cannot both exceed `4`, so no `D` gives a saving above `4`.
+- L607: `theorem price_041` -- Note 041, `A = M + Y - p/2 - h - d/2 - l + s`, `v = p - Y + l - e`, `N = n - W - e + s` with `n = M - h - d`: `A + v - N = p/2 + d/2 + W`.
+- L614: `theorem price_043` -- Note 043, with `delta = 1_{c > 0}`, `v = p - Y + l - e - delta`, `N = n - e + s`: `A + v - N = p/2 + d/2 - delta`, so `p/2 + d/2 + O(1)`.
+- L622: `theorem lantern_040` -- Note 040, the `A = 2` row minima minus `4`: `155/36 - 4 = 11/36`, `25/6 - 4 = 1/6`, `77/18 - 4 = 5/18`, `13/3 - 4 = 1/3`, and the LP ceilings `4/3, 16/11, 39...
+- L630: `theorem n20_040` -- Note 040, the level at `n = 20` is `22/51`, and the chart `M + Y + p + D` at `D = 3k` is `95k` while `M + Y + p + 2D` is `98k`.
+- L638: `theorem cubic_mass_047` -- Note 047, the cubic mass bound: `N >= 3^{10k}` gives `N^{-3} <= 3^{-30k}`, and `-30k + 16k = -14k`. The raw amplitude is `17k + 10k = 27k`, and the uniform f...
+- L644: `theorem two_entry_047` -- Note 047, the two-entry case: `2v + h - 2M - 2h = 2(v - M) - h`.
+- L649: `theorem local_series_048` -- Note 048, the local series identity `(1-Y)/(1-XY) = sum (XY)^n (1-Y)` in truncated form: `(sum_{n<N} (XY)^n (1-Y)) (1 - XY) = (1 - Y)(1 - (XY)^N)`.
+- L659: `theorem charge_048` -- Note 048, shortenings `(1 + n, n + eps)` are `n (1,1) + (1,0)` or `n (1,1) + (1,1)`, and the charge `a + 3b` for shortenings `(a + b, b)` gains `b` against `...
+- L669: `theorem level_050` -- Note 050, `n = 24`: level `(9n-4)/(3(7n-4)) = 53/123`, `B = m/4 - eta = 5 eta` at `m = 24 eta`, and four vertices at `2B/5` give `8B/5 = 8 eta`.
+- L677: `theorem direct_failure_050` -- Note 050, direct failure: `X = G + x`, `G = 2e + 3Z`, `T = (B + G + P)/2 + R` and `X + H + 2 d0 < T` give `x + H + 2 d0 + e - R + 3Z/2 < (B + P)/2`.
+- L684: `theorem H_lt_B_050` -- Note 050, with `P <= H` and the failure inequality, `H < B`.
+- L689: `theorem two_T_050` -- Note 050, `2T - B - H <= G + 2R` when `P <= H`, `T = (B + G + P)/2 + R`.
+- L695: `theorem tests_050` -- Note 050, each right side of the three tests dominates `G + 2R`, where `G = 2e + 3Z`, `R = (3 F1 + F3)/4`, `F = F1 + F3`, `F1 <= Z <= e`, `F <= e`, `F1, F3 >...
+- L704: `theorem payment_050` -- Note 050, literal local payment `.6 (2e + 3z + q) + .8 R >= 1.2 e + 1.8 z + .5` for `q >= 1`, `R >= 0`.
+## `ConferenceNotes.Round13.Island2` (48 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Round13/Island2.lean`)
+- L16: `theorem bill1a_decomp` -- Bill 1, branch `D_* - J/2`: exact decomposition.
+- L27: `theorem bill1b_decomp` -- Bill 1, branch `Q`: exact decomposition.
+- L38: `theorem bill2_decomp` -- Bill 2: exact decomposition, with `Y_0 = Y - d_0`.
+- L49: `theorem bill3_decomp` -- Bill 3 with the free coefficient `b3` on `q_0`: exact decomposition.
+- L60: `theorem bill4_decomp` -- Bill 4: exact decomposition.
+- L73: `theorem four_bills_assemble_7_4` -- All four bills at `beta <= 7m/4`: each bill, plus the density term `c - c_*` (Bill 4 has `-c_*` only, with `c` in `{0, 1}` paid separately), is at most the c...
+- L116: `theorem counting_with_moving_modulus` -- Pairs `(C, x)` in `M x S` with `C | N x`: those with `N x != 0` are counted by the divisors of `N x` in `M`, and the finitely many `x` with `N x = 0` cost at...
+- L139: `theorem counting_zero_term_red` -- Red witness: the zero case needs its own term. With `M = {1}`, `S = {0}`, `N = 0`, the pair `(1, 0)` is counted (card `1`), while the first sum (over `N x !=...
+- L152: `noncomputable def Sex` -- The set of monic prime factors `P` of `Q_tot` not dividing `C_fin R_f`.
+- L155: `theorem mem_Sex`
+- L163: `theorem B_ex_properties` -- `B_ex = prod_{P in S_ex} P` divides `Q_tot`, has degree at most `deg Q_tot`, and every divisor `D` of `B_ex` is coprime to `C_fin R_f`.
+- L195: `theorem B_ex_red` -- Red witness: the non-dividing filter matters. For `Q = T` and `CR = T`, `S_ex` is empty and `B_ex = 1`, while without the filter `B_ex = T` would not be copr...
+- L202: `theorem bill1b_red` -- Red witness for the decompositions: with `a = 1` and all other data `0`, Bill 1 branch `Q` is `-1`, and the same identity with the sign of `a` flipped would...
+- L209: `theorem bill3_range_red` -- Red witness for the `b3` range: Bill 3's global part fails for `b3 = 6/7` at `m = 4`, `beta = 7`, `t = j = 0` (`16 + 6 > 21`).
+- L216: `theorem monic_divisors_card_le` -- Divisor count: a finite family of monic divisors of a product of distinct normalized irreducibles `S` has at most `2 ^ S.card` members. The injection is `D (...
+- L263: `theorem B_ex_monic_divisors_card_le` -- The divisor count for `B_ex`: any finite family of monic divisors of `prod P in Sex Q CR, P` has at most `2 ^ (Sex Q CR).card` members.
+- L274: `theorem monic_divisors_sharp` -- Sharpness witness: for `S = {X}` the family `{1, X}` meets the hypotheses and has `2 ^ 1` members, so the bound cannot be lowered.
+- L295: `theorem bill3_stops_at_7_4` -- Glint's remark in `004`: with `b3 = 5/7`, Bill 3's global inequality `4m + b3 beta <= 7m - beta` holds exactly up to `beta = 7m/4`, and `b3 = 6/7` already fa...
+- L305: `theorem glint_X_identity` -- Glint `006`, Section 2: with `L = m - M0`, `W = m/2 - Y` and `X = 2L + 3W - a - 4b - t - 3j`, one has `2 M0 + 3 Y + a + 4 b = 7m/2 - X - t - 3j`.
+- L312: `theorem glint_slacks_at_7_4` -- Glint `006` (and Void `014`): at `beta = 7m/4` the slacks of Bills 2, 3, 4 against the reference `7m - beta` are `m/2`, `3m/8`, `m/8` (Bill 3 with coefficien...
+- L320: `theorem glint_020_line47` -- Glint `006`, check of `020` line 47: `-1/12 + 1/12000 + 481/6000 < 0`, and the sum is `-37/12000`.
+- L327: `theorem glint_slacks_red` -- Red witness: the Bill 3 slack at `beta = 7m/4` is `0` for `b3 = 5/7`, not `3m/8`, so the `3m/8` figure needs coefficient `1/2`.
+- L340: `theorem local_014_half_red` -- Red witness against Chime `007` Section 3 item 1 (`sum X_i <= -A/2`, that is `-35 A` in 70ths): at `(A, q, f) = (3, 1, 0)` with partition `(2, 1, 0, 0)` and...
+- L352: `theorem local_014_sharp_points` -- The two sharp points quoted in `007`: `(1, 1, 0)` with `(1,0,0,0)` totals `-35 = -35 A`, and `(2, 1, 0)` with `(1,1,0,0)` totals `-70 = -35 A`.
+- L361: `def b1Br` -- The Bill 1 branch of the `008` entry, `b = 1/2`, in 70ths: `C - 2e - 2z + (u - q - z) - j/2`, the first branch of `xBj` alone (Glint `012` Section 3: `K = q...
+- L368: `theorem local_014_br1_ge4` -- Glint `012` Section 3 for `A >= 4`: the sum is at most `-35 A`, since `4C <= 420`.
+- L390: `theorem local_014_br1_A1` -- `A = 1`: the sum is at most `-35` (it is `-140`-ish, never attained, Glint `012`).
+- L414: `theorem b1Br_le_C` -- Each Bill 1 branch is at most `C - 2e` (70ths): `u <= q` and `z, j >= 0`.
+- L427: `theorem local_014_br1_A23` -- `A in {2, 3}`: the sum of the Bill 1 branches is at most `-35 A`, for every `q >= 1`, `f >= 0`, every partition. Single-vertex facts by `omega` through `zFun...
+- L487: `theorem local_014_br1_all` -- Glint `012` Section 3 (Chime `007` item 5, Bill 1 branch reading), all `A >= 1`, `q >= 1`, `f >= 0` (`f = 0` at `A = 1`), every partition: the four Bill 1 br...
+- L514: `theorem local_014_br1_sharp` -- Sharp points of the Bill 1 branch bound: `(A, q, f) = (2, 1, 0)` with `(1, 1, 0, 0)` and `(3, 1, 0)` with `(2, 1, 0, 0)` attain `-35 A` exactly, so `-A/2` ca...
+- L521: `theorem xB_le_C` -- Each full `008` entry `X` is at most `C - 2e` (70ths), for `q >= 1`.
+- L535: `theorem local_014_all_X_third` -- Chime `013`: for the full three-branch `008` entry with every vertex on `X`, three times the sum is at most `-70 A` (`-A/3`), for all `A >= 1`, `q >= 1`, `f...
+- L609: `theorem local_014_all_X_third_extra_y` -- Extra `y` valuation `dz_i >= 0` at every vertex keeps the `-A/3` bound: `xBz` is nonincreasing in `z` and agrees with `xB` at the forced valuation.
+- L631: `theorem X_pos_expansion` -- Chime `018` item 3: the positive expansion of `X`, and `X >= L`, `X >= W`, `a + 4b + t + 3j <= 4X` for nonnegative drops.
+- L647: `theorem rung1_020_mixed_masks` -- Chime `018` item 2 (`rung1_020_mixed_masks`): at `beta <= 21001 m / 12000` the slacks of Bills 2, 3 (`b3 = 1/2`), 4 against `7m - beta` are at least `2999 m/...
+- L656: `theorem root_2Dstar_reject` -- Chime `018` item 3, root `2 D_*` rejection: with `beta <= 21001 m/12000`, `C_+ <= 36 s`, `0 <= X`, `X + Delta <= 37 s`, `s = m/6000`: `C_+ - (2m - beta) + X...
+- L663: `theorem branch_bulk_close` -- Chime `018` item 3, bulk branch.
+- L671: `theorem branch_P0_close` -- Chime `018` item 3, paired branch `P = 0`.
+- L679: `theorem branch_Pne_close` -- Chime `018` item 3, nonzero-norm branch (the repaired `020` line 40).
+- L690: `theorem step11_ladder_room` -- Void `009` / Glint `012`, Step 11 for `8/5 < a`: room inequality. With `l <= 3 eps h` and `d1 <= (L - eps) (6h)`, `L = (2a+1)/(6a)`: `a d1 + (a + 1) l <= (2a...
+- L704: `theorem step11_ladder_discard` -- Step 11 discarded-string saving for `8/5 < a <= 8/3`: `a m <= H = h - l`, `l >= 0` give `5H/2 + l - 4m >= (5a - 8) (6h) / (12 a)`.
+- L713: `theorem step11_ladder_26999` -- The constants of the ladder at `a = 20999/12000`: `L = 26999/62997`, `eta = 8999/125994`, `delta_3 = 8995/251988`, margin `8999/125994 - 1/16 = 8995/1007952`.
+- L721: `theorem log_two_term_lower` -- Two-term lower bound for the log: `2 (x + x^3/3) <= log ((1 + x)/(1 - x))` for `0 < x < 1`.
+- L733: `theorem cor4_26999` -- Corollary 4 at `26999/62997`: `(62997/26999) log (71998/62997) > 3116/10000`, from the two-term bound at `x = 9001/134995`.
+- L745: `theorem cor4_red` -- Red witness: the two-term bound does not reach `3117/10000`, so `3116/10000` is the right rounding for this method.
+- L752: `theorem uZ_le_q` -- Chime `013` item 1 (`uZ_le_q`): with extra valuation `dz >= 0`, `u' = max(p', rho') <= q`, which certifies `D_*' <= beta + O(1)`.
+- L763: `def b1BrZ` -- The Bill 1 branch with the valuation `z` free (70ths).
+- L769: `theorem b1BrZ_eq` -- At the forced valuation the parametrized branch is `b1Br`.
+- L775: `theorem b1BrZ_mono` -- Chime `018` item 1: extra valuation never increases the Bill 1 branch.
+- L783: `theorem local_014_br1_extra_y` -- Extra `y` valuation on the Bill 1 branch: for every `dz_i >= 0` the sum stays at most `-35 A` (`-A/2`).
+## `ConferenceNotes.Round13.Island3` (17 theorems/lemmas, 13 defs, `lean-notes/ConferenceNotes/Round13/Island3.lean`)
+- L35: `theorem isP_iff` -- Trial division by `d < 60` is exact below 3600.
+- L79: `theorem toNat_of_iff` -- `Bool.toNat` of a test that agrees with a decidable proposition.
+- L88: `theorem cnt_216` -- Label counts at `X = 216` are prime counts.
+- L96: `def T13fin` -- The class set of the six-chair cut.
+- L99: `def T7fin` -- The class set of the `(7, 33)` cut (list `T7` of `Island3Cut`).
+- L104: `theorem no_shuffle_216_13_33` -- No overlap-free redistribution at `X = 216` for `(13, 33)`: distinct slots `A` cannot carry the label totals of every class mod 13 and of the six classes `T1...
+- L125: `theorem no_shuffle_216_7_33` -- The `(7, 33)` case with the class set `T7fin`: `lhs = 108` against `rhs <= 107`.
+- L153: `def smallPrime` -- The trial test decides genuine primality on the small inputs.
+- L158: `def slots` -- Occupied slots from a bit mask, low bit first.
+- L162: `def colorFits` -- The margin for base `k` uses exactly the primes `k + 6 i`.
+- L169: `def oneHit` -- Separate colors preserve both margins and meet just at `j`.
+- L175: `theorem hit_7` -- Exterior Zero's two masks for 7 and 33.
+- L182: `theorem hit_13` -- Exterior Zero's two masks for 13 and 33.
+- L189: `def countColor` -- Count one color in a given row.
+- L194: `def splitAtQ` -- Check the row totals against the two separate prime counts.
+- L199: `theorem split_three` -- All three moduli use the same two colors.
+- L204: `theorem union_counts` -- Disjoint colors add their row counts without loss.
+- L213: `theorem hit_lower` -- A red-blue collision is necessary for either choice of the first modulus.
+- L234: `theorem exactly_one_hit_7` -- Exactly one hit for the pair `(7, 33)`: attained by `hit_7`, forced by `hit_lower`.
+- L243: `theorem exactly_one_hit_13` -- Exactly one hit for the pair `(13, 33)`.
+- L261: `def Aw` -- Score vector mod 7.
+- L264: `def Bw` -- Score vector mod 13.
+- L267: `def Cw` -- Score vector mod 33.
+- L272: `def wt` -- Slot weight.
+- L275: `theorem pt` -- Pointwise inequality for one slot.
+- L280: `theorem fiber` -- Weighted sum by residue classes.
+- L295: `theorem eight_hits_216` -- Three uncolored margins force at least eight doubly occupied slots at `X = 216`.
+- L345: `def fitThree` -- Preserve both prime counts for all three moduli.
+- L351: `theorem eight_lower` -- The three-margin inequality applies to every pair of color masks.
+- L385: `theorem exactly_eight_hits` -- Exterior Zero's masks attain the lower bound simultaneously.
+## `ConferenceNotes.Round13.Island3Eight` (3 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Round13/Island3Eight.lean`)
+- L32: `def Aw` -- Score vector mod 7.
+- L35: `def Bw` -- Score vector mod 13.
+- L38: `def Cw` -- Score vector mod 33.
+- L43: `def wt` -- Slot weight.
+- L46: `theorem pt` -- Pointwise inequality for one slot.
+- L51: `theorem fiber` -- Weighted sum by residue classes.
+- L66: `theorem eight_hits_216` -- Three uncolored margins force at least eight doubly occupied slots at `X = 216`.
+## `ConferenceNotes.Round13.Island3Frac` (9 theorems/lemmas, 8 defs, `lean-notes/ConferenceNotes/Round13/Island3Frac.lean`)
+- L35: `def certM` -- Zero's primal certificate, row-major from slot 0.
+- L50: `def mAt` -- Entry at slot `i`.
+- L53: `theorem cert_length` -- The certificate has one entry per slot.
+- L56: `theorem cert_bound` -- Every entry is at most 70, so the occupancy `mAt i / 35` is at most 2.
+- L59: `theorem cert_margins` -- The margins mod 7, 13 and 33 hold after scaling by 35.
+- L69: `theorem cert_cost` -- The paid part of the certificate sums to 257, so the fractional hit cost is `257 / 35`.
+- L78: `def Aw` -- Score vector mod 7.
+- L81: `def Bw` -- Score vector mod 13.
+- L84: `def Cw` -- Score vector mod 33.
+- L89: `def wt` -- Slot weight.
+- L92: `def fits` -- Real occupancies with the prescribed totals modulo q.
+- L97: `theorem score` -- Weighted residue totals depend only on the margins.
+- L111: `theorem slot` -- Interpolate the three integer tests on two segments.
+- L125: `theorem frac_lower` -- The real three-margin relaxation costs at least 257/35.
+- L147: `noncomputable def witness` -- Scale the integer table to a feasible real vector.
+- L150: `theorem fits_witness` -- Divide a complete margin by 35.
+- L160: `theorem fractional_optimum` -- The primal and dual values coincide for real occupancies.
+## `ConferenceNotes.Round14.Island1` (17 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round14/Island1.lean`)
+- L19: `theorem ladder_level_eq` -- The level of the Step 11 ladder as a function of the chart parameter `a`: `(2a + 1) / (6a) = 1/3 + 1/(6a)`.
+- L26: `theorem ladder_a_of_level` -- Inverse of the ladder: every level `L > 1/3` is the level of the chart parameter `a = 1 / (6 L - 2)`.
+- L34: `theorem ladder_53_123` -- `53/123` is the ladder level at `a = 41/24`, with `eta = (a - 1)/(6a) = 17/246` (`= 1/2 - 53/123`) and discard coefficient `(5a - 8)/(12a) = 13/492`.
+- L44: `theorem ladder_25_58` -- `25/58` is the ladder level at `a = 29/17`, with `eta = 2/29` and discard coefficient `3/116`.
+- L54: `theorem ladder_endpoints` -- Red witness: `a = 8/5` gives discard coefficient `0`, so the ladder needs `a > 8/5` strictly, and at `a = 7/4` it returns `3/7`.
+- L60: `theorem nf_prod_finset` -- The normalized factors of a product of distinct normalized irreducibles `T` are `T` itself.
+- L71: `theorem monic_divisors_eq` -- Exact divisor count: the monic divisors of `prod_{P in S} P`, for `S` a finite set of normalized irreducibles over `F_3[T]`, are exactly the products over su...
+- L131: `theorem divisors_need_monic` -- Red witness: the count `2 ^ S.card` is for MONIC divisors. Over `F_3` the unit `2` is not monic and divides `X` (`X = 2 * (2 * X)`), so without monic the div...
+- L144: `theorem B_ex_monic_divisors_eq` -- The exact divisor count for `B_ex`: the monic divisors of `prod_{P in Sex Q CR} P` number exactly `2 ^ (Sex Q CR).card`.
+- L155: `theorem l52_bprime` -- Lemma 5.2 tail exponent, line 72 of the frozen Theorem 5 draft.
+- L162: `theorem l52_paired` -- Lemma 5.2, paired term, line 77: the sum identity and the `4 d` bound.
+- L173: `theorem l52_nonzero` -- Lemma 5.2, nonzero term, line 78: the sum identity and the `5 d` bound.
+- L185: `theorem l52_unique_lift` -- Lemma 5.2 with the unique-lift cost: paired term costs `3 j`, nonzero term costs `4 j`. Totals are `2M + 3Y - D + 2d + j + 2e <= ... + 3d` and `p + 3Y + D +...
+- L199: `theorem l52_nonzero_needs_hyp` -- Red witness for `l52_nonzero`: without `j <= d` the `5 d` bound fails (`j = 1`, all other letters `0`, `r = -1`).
+- L207: `theorem l52_bprime_needs_hyp` -- Red witness for `l52_bprime`: without `l >= 0` the bound fails (`l = -1`, `dL = g = -1`, `Bp = 1`, other letters `0`).
+- L215: `theorem geom_5_1_knz` -- Lemma 5.1, line 45, the `k != 0` sum: with `2 Y <= M`, `sum_{h < Y, M + 2h > p} 3^(Y + h) 3^(M + 2h - p) 3^(M - 2h) <= (1/2) 3^(2M + 2Y - p)`.
+- L260: `theorem geom_5_1_knz_term_needs_hyp` -- Red witness for the term identity in `geom_5_1_knz`: without `2 Y <= M`, `M - 2h` truncates. At `M = 0`, `Y = 2`, `h = 1`, `p = 0` the left term is `3^3 * 3^...
+## `ConferenceNotes.Round14.Island1Ansible` (14 theorems/lemmas, 18 defs, `lean-notes/ConferenceNotes/Round14/Island1Ansible.lean`)
+- L27: `def red` -- Red flag at slot `i`: `1295 + 6 i` passes the trial test.
+- L30: `def blue` -- Blue flag at slot `i`: `1297 + 6 i` passes the trial test.
+- L33: `theorem cnt_eq_red_add_blue` -- The two flags add up to the Round 12 label count at `X = 216`.
+- L41: `def clsC` -- Total of `f` over the slots in class `r` modulo `q`.
+- L45: `def fitsC` -- Real occupancies `n` whose class totals modulo `q` equal those of `f`.
+- L49: `theorem scoreC` -- Weighted totals depend only on the class totals.
+- L63: `theorem corner` -- The pointwise corner inequality, checked on the two triangles cut by `x + y = 1`.
+- L84: `def RA` -- Red weights modulo 7.
+- L87: `def RB` -- Red weights modulo 13.
+- L90: `def RC` -- Red weights modulo 33.
+- L95: `def BA` -- Blue weights modulo 7.
+- L98: `def BB` -- Blue weights modulo 13.
+- L101: `def BC` -- Blue weights modulo 33.
+- L106: `def uw` -- Red slot weight.
+- L109: `def vw` -- Blue slot weight.
+- L112: `theorem left_sum` -- The weighted class totals are 376.
+- L122: `theorem max_sum` -- The slotwise maxima sum to 339.
+- L128: `theorem color_lower` -- Six margin families force overlap cost at least `37 / 5`.
+- L153: `def digR` -- Red digits, six rows of 36 from slot 0.
+- L162: `def digB` -- Blue digits, six rows of 36 from slot 0.
+- L171: `def dR` -- Red digit at slot `i`.
+- L174: `def dB` -- Blue digit at slot `i`.
+- L177: `theorem dig_length` -- Each table has one digit per slot.
+- L181: `theorem dig_bound` -- Every digit is at most 5, so each occupancy is at most 1.
+- L185: `theorem margins_red` -- Red digit class totals are 5 times the red prime counts.
+- L192: `theorem margins_blue` -- Blue digit class totals are 5 times the blue prime counts.
+- L199: `theorem digit_cost` -- The paid overlap in digits is 37.
+- L203: `noncomputable def wx` -- Red occupancy of the certificate.
+- L206: `noncomputable def wy` -- Blue occupancy of the certificate.
+- L209: `theorem fits_scaled` -- Dividing complete digit margins by 5 gives real margins.
+- L220: `theorem overlap_digit` -- The real value of the paid overlap at slot `i`.
+- L234: `theorem color_price` -- The least overlap cost of fractional red and blue occupancies with all six margins is exactly `37 / 5`.
+## `ConferenceNotes.Round14.Island1AnsibleLayers` (4 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round14/Island1AnsibleLayers.lean`)
+- L24: `theorem five_layers` -- Five feasible integral color pairs share at least 40 slots in total.
+- L30: `theorem layers_exceed_digits` -- The digit total of the fractional certificate is below the five-layer floor.
+- L35: `theorem many_layers` -- The same holds for any number `m` of layers, with floor `8 m`.
+- L42: `theorem thirtyfive_layers` -- Thirty-five feasible layers share at least 280 slots, above the 257 paid by the `257 / 35` fractional optimum of `Round13.Island3Frac`.
+## `ConferenceNotes.Round14.Island1AnsibleLemma52` (11 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round14/Island1AnsibleLemma52.lean`)
+- L20: `theorem piece1` -- Piece 1 (line 60).
+- L25: `theorem piece2` -- Piece 2 (line 65). Uses `M + Y <= p` and `j <= d`.
+- L30: `theorem piece3` -- Piece 3 (line 66).
+- L35: `theorem piece4_step` -- Piece 4, first step (line 69): the `l` term trades for `dL <= e + l`.
+- L40: `theorem piece4` -- Piece 4 combined with piece 3.
+- L45: `theorem piece5` -- Piece 5 (line 70). Uses `M + Y <= p`, `dL <= e + l` and `g <= dL + f`.
+- L50: `theorem line74_first` -- Line 74 (first step): the `-v/2` is nonpositive for `0 <= v`.
+- L55: `theorem line74_second` -- Line 74 (second step): `2 D <= r` gives `3 r / 2 + 3 D <= 2 r + 2 D`.
+- L60: `theorem line74` -- Line 74 combined.
+- L67: `theorem piece2_needs_hyp` -- Without `M + Y <= p`, piece 2 fails.
+- L73: `theorem piece5_needs_hyp` -- Without `M + Y <= p`, piece 5 fails.
+## `ConferenceNotes.Round14.Island1Weft` (12 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round14/Island1Weft.lean`)
+- L14: `theorem family_earn` -- Weight family `w = (alpha - r)/delta`, `t = (beta - r)/delta`: the earned amount `r w + (4 - r) t` equals `(r (alpha - beta - 4) + 4 beta)/delta` for every `r`.
+- L23: `theorem family_constant` -- The family earns the same amount `4 beta / delta` for every `r` exactly when `alpha = beta + 4` (for `r = 0` and `r = 1` comparison, `delta` nonzero).
+- L39: `theorem earn_035` -- Note 035 as an instance: `alpha = 20`, `beta = 16`, `delta = 48` earn `4/3` for every `r`.
+- L47: `theorem row_general` -- General row slack at `A = 2, q = 1`, no `z`: with `a` loaded seconds and the lower bounds `s1 = 5 (1 - w)/2`, `s0 = 1/2`, `l1 = 3 - 5 t`, `l0 = 1 - t`, the t...
+- L54: `theorem row_035_from_general` -- Note 035's row from the general row: `w = (20 - r)/48`, `t = (16 - r)/48` give `(2 r (4 - r) + (28 - 3 r) a)/96`.
+- L61: `theorem mass_exponent` -- Mass exponent convention: amplitude exponent `A`, fourth-moment exponent `E`, mass exponent `E - 4 A`. At `A = 27k` this is `E - 108k`.
+- L66: `theorem tail_balance` -- Two-tail balance: `max (a - D) (b + D) = (a + b)/2 + |D - (a - b)/2|`, so the tails meet at `D = (a - b)/2` with common value `(a + b)/2`.
+- L75: `theorem tail_balance_037` -- The note 037 instance: `a = 98k`, `b = 92k` balance at `D = 3k` with value `95k`.
+- L86: `theorem line114_rows` -- Glint r14-01, line 114 of the frozen Theorem 5 draft: the five hypothesis rows. With `s = m/6000`, `T <= 37 s`, `D = m/12`, `X + Dg + 2 d0 <= T`, `0 <= c, d,...
+- L101: `theorem row2_threshold` -- Threshold for the second row: `0 < 5m/12 - 2T` for every `T <= 37 s` but not for `T <= 1300 s`, since `2 * 1300 s = 2600 m/6000 > 5m/12 = 2500 m/6000`.
+- L108: `theorem row2_counterexample` -- Glint r14-02 counterexample and sharpness for row 2, `m = 6000`, `s = 1`, `D = 500`: with `T = Dg = c = e = 1300`, `Ys - e - D = 3000 - 1300 - 1300 - 500 = -...
+- L114: `theorem geom_5_1` -- Lemma 5.1, line 45: `sum_{h < Y} 3^(Y + M - h) <= (3/2) 3^(M + Y)`.
+## `ConferenceNotes.Round15.Island1` (17 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1.lean`)
+- L18: `theorem fibre_rigid` -- Line 45, fibre rigidity: for `u, s` coprime, two solutions of `u^2 w - s^2 v = r` differ by `(s^2 b, u^2 b)` for one polynomial `b`. No `s != 0` is needed: a...
+- L42: `theorem fibre_rigid_red` -- Red witness for `fibre_rigid`: with `u = s = T` (not coprime), `(w, v) = (1, 1)` and `(w', v') = (0, 0)` the equation holds, yet `T^2` does not divide `w - w...
+- L58: `theorem fibre_deg` -- Line 45, fibre size: if `w - w'` and `v - v'` have degree below `M` and `h_0 <= max (deg u) (deg s)`, the shift `b` is zero or has `deg b + 2 h_0 < M`. So a...
+- L81: `theorem fibre_card` -- Line 45, fibre size: for `u, s` nonzero and coprime, `h_0 <= max (deg u) (deg s)`, any finite set `F` of pairs `(w, v)` with degrees below `M` and one common...
+- L131: `theorem k_count` -- Line 45, nonzero `k`: from `u^2 w - s^2 v = C k` with `C` of degree `p`, `k != 0`, `deg u, deg s <= h_0` and `deg w, deg v < M`, we get `deg k + p < M + 2 h_0`.
+- L144: `theorem fibre_weight` -- Line 44: a weight with `|w a| <= 1` on a fibre has fibre sum of norm at most the fibre size.
+- L152: `theorem fibre_weight_red` -- Red witness for `fibre_weight`: the weight `2` violates `|w| <= 1` and breaks the bound on a fibre of size one.
+- L164: `theorem raw_partition` -- Lines 91 to 94: the classes partition the index set, so `sum_I f = sum_c M c` with `M c = sum_{cls i = c} f i`.
+- L171: `theorem route_A` -- Line 97, Route A: `f i <= K (cls i) * S i` pointwise gives `M c <= K c * sum_{i in c} S i`. The factor `K c` is constant on the class.
+- L183: `theorem route_B` -- Line 98, Route B: `f <= g` on the class and `0 <= g` off the class give `M c <= sum_I g`. This is the dropped class membership.
+- L197: `theorem route_B_red` -- Red witness for `route_B`: on `Fin 2` with `cls = id`, `c = 0`, `f = (1, 0)`, `g = (1, -5)`, the inequality `f <= g` holds on the class, but `g` is negative...
+- L208: `theorem recombine` -- Line 100: if every class has `M c <= B`, then `sum_I f <= (number of classes) * B`.
+- L219: `theorem factor_once` -- Line 97: `M <= K_y * S` and `0 <= K_sh` give `K_sh * M <= (K_sh * K_y) * S`. The shelf constant `K_sh` and `K_y` are each charged once.
+- L227: `theorem factor_once_red` -- Red witness for `factor_once`: at `M = 2`, `S = 1`, `K_y = 2`, `K_sh = 1` the hypothesis `M <= K_y S` holds (`2 <= 2`) but the double charge `K_sh K_y M <= K...
+- L232: `theorem slice_fourth` -- Line 112: splitting a sum of `N` terms into slices, `|sum a_k|^4 <= N^3 * sum |a_k|^4`.
+- L241: `theorem slice_fourth_pow` -- Line 112 with `N = 3^(2c)` slices: the factor is `3^(6c)`.
+- L256: `theorem vertex_close` -- Lines 100, 121: `E_i <= B - s` at each of four vertices gives `(sum E_i) / 4 <= B - s`.
+## `ConferenceNotes.Round15.Island1Koszul` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Koszul.lean`)
+- L13: `theorem class_count` -- Line 93: nine labels, each an integer in `[0, n]`, give at most `(n + 1)^9` classes.
+- L27: `theorem class_count_red` -- Red witness for `class_count`: labels allowed up to `n + 1 = 1` at `n = 0` give `2^9 = 512` classes, more than `(0 + 1)^9 = 1`. The label bound is needed.
+- L38: `theorem koszul2_d_sq` -- The Koszul differential squares to zero in rank two: `d (d a) = 0` over a commutative ring.
+- L44: `theorem koszul2_d_sq_red` -- Red witness for `koszul2_d_sq` without commutativity: `2 x 2` integer matrices, `x = E_12`, `y = E_21`, `a = 1` give a nonzero value (`-E_11 + E_22`).
+- L54: `theorem koszul2_exact` -- Exactness at the middle spot of the rank two Koszul complex: if `x` is a nonzerodivisor and `x | y c` forces `x | c`, then `x b + y c = 0` gives `a` with `b...
+- L67: `theorem koszul2_exact_red` -- Red witness for `koszul2_exact`: in `Int` with `x = y = 2`, `b = 1`, `c = -1` the relation holds, no `a` has `c = 2 a`, and the divisibility hypothesis fails...
+## `ConferenceNotes.Round15.Island1Line114` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Line114.lean`)
+- L16: `theorem line114_rows_2249` -- Line 114 hypothesis rows at `s = m/500`, `T <= 5 s = m/100`, `D = m/12`, with `X + Dg + 2 d0 <= T`, `0 <= c, d, e <= Dg`, `0 <= L, W <= X`, `d0 >= 0`, `Mp =...
+- L31: `theorem row2_threshold_2249` -- Red witness for the second row: row 2 needs `T < 5m/24`, which is `T < 104.1 s` at `s = m/500`. At `T = 105 s` it fails, while at `T = 5 s` it holds.
+## `ConferenceNotes.Round15.Island1Pair` (5 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Round15/Island1Pair.lean`)
+- L14: `noncomputable def polyLT` -- The finite set of polynomials of degree below `n` over `F_3`.
+- L19: `theorem mem_polyLT` -- Membership in `polyLT n` is `degree < n`.
+- L30: `theorem card_polyLT` -- `polyLT n` has `3^n` elements.
+- L37: `theorem zero_mem_polyLT` -- Zero lies in `polyLT n`.
+- L44: `theorem pair_count` -- Line 45: pairs `(u, s)` of nonzero polynomials over `F_3` with `max (natDegree u) (natDegree s) = h_0` number at most `8 * 9^(h_0)`. The count is exactly `8...
+- L99: `theorem pair_count_red` -- Red witness for `pair_count`: without `u, s != 0` the bound fails already at `h_0 = 0`. The nine pairs of constants `(a, b)` over `F_3` all have `max natDegr...
+## `ConferenceNotes.Round15.Island1Stitch` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Stitch.lean`)
+- L15: `theorem x_pos_expansion_53` -- Interface 4: the `a + 3b` form of `X_pos_expansion`. With `L = j + alpha + a + b`, `W = t + j + gamma + b + v` and `S = a + 3b + t + 3j`, `x = 2L + 3W - S` h...
+- L27: `theorem x_pos_expansion_53_red` -- Red witness for `x_pos_expansion_53`: with a negative extra `y`-valuation `v = -1` and every other letter zero, `W = -1` exceeds `x = -3`. The hypothesis `0...
+- L32: `theorem eta_eq` -- Scalar reduction of Void `050`: `8 B / 5 = 8 eta` with `B = m/4 - eta` gives `eta = m/24`.
+- L40: `theorem strip_bounds_53` -- Scalar reduction of Void `050`: on the strip `beta > 7m/4` with `B = m/4 - eta`, `eta > 0`, `H < B` and `P <= H`, we get `p_0 = beta - H > 3m/2`, `m - 2B > m...
+- L48: `theorem strip_bounds_53_red` -- Red witness for `strip_bounds_53`: at `eta = 0` the bound `m - 2B > m/2` is an equality, so `eta > 0` is needed for strictness.
+- L54: `theorem mixed_mask_fails_53` -- Interface 1: Theorem 5 line 83 does not transfer to `beta = 7m/4 + m/24`. Bill 4 has slack `5m/48` against `7m - beta`, Bill 1 has deficit `m/12`, and one Bi...
+## `ConferenceNotes.Round15.Island1Void` (5 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Void.lean`)
+- L18: `theorem b1Br_A1_empty` -- At `A = 1` an empty vertex scores at most `1` (that is `70`).
+- L32: `theorem b1Br_A1_loaded` -- At `A = 1` the loaded vertex scores at most `-9/2` (that is `-315`), and `-9/2 - 1/2` for `q > 1`. This is Void's `-9/2 - 1_{q>1}/2`.
+- L46: `theorem b1Br_A1_sum` -- At `A = 1` the sum is at most `-3/2` (that is `-105`), which is `-max(C_P, 0)` with `C_P = 3/2`. The Round 13 theorem `local_014_br1_A1` gave only `-1/2`.
+- L54: `theorem void_sum_le_negCP` -- Void's claim, with extra `y`-valuations: for every partition and `dz_i >= 0`, `sum b1BrZ <= -max(cLoc, 0)`, that is `-max(C_P, 0)` in 70ths.
+- L96: `theorem void_A1_needs_sharp` -- Red witness: at `A = 1` the Round 13 bound `-35` is strictly weaker than the sharp `-105`, so `-A/2` alone does not give `-max(C_P, 0) = -3/2` there.
+## `ConferenceNotes.Round15.Island1Weft` (31 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Weft.lean`)
+- L18: `theorem sum_fibre_sq` -- Line 45, Parseval step: `sum_r c(r)^2` equals the number of ordered pairs with equal image, where `c(r)` is the fibre size over `r`.
+- L39: `theorem collision_count_bound` -- Line 45, fixed `k`: if all solutions of a fibre lie in one coset of a space of size `c`, the fibre has at most `c` elements, and the whole solution set has a...
+- L50: `theorem k_zero_of_small` -- Line 45, the value set of `k`: if `deg (C k) < p = deg C` then `k = 0`. With `deg (C k) < M + 2 h_0 <= p` this says nonzero `k` occur only when `M + 2 h_0 > p`.
+- L59: `theorem k_values_range_needed` -- Red witness for the truncation: when `M + 2 h_0 <= p` the natural subtraction `M + 2 h_0 - p` gives `3^0 = 1`, which would wrongly count one nonzero `k` valu...
+- L65: `theorem lcm_degree_eq` -- Line 59: `deg L + deg (V, g) = e + l` for `L = lcm(V, g)`, nonzero `V`, `g` over `F_3[T]`.
+- L76: `theorem Qbad_degree_le` -- Line 113: at each `P | E` the exponent `max (max p rho) 1` is at most `q_P` given `p <= q_P`, `rho <= q_P` and `1 <= q_P`, so `deg Q_bad <= sum q_P deg P`.
+- L85: `theorem U_degree_le` -- Line 113: `deg U = deg (L_f D_y Q_bad) <= k + z_0 + (beta - Q)`, given `deg L_f = k`, `deg D_y <= z_0` and `deg Q_bad <= beta - Q`. The draft does not print...
+- L97: `theorem delta_gap_form` -- Line 110: `p = Q - k - z_0` and `Delta_gap = beta - p` give `Delta_gap = (beta - Q) + k + z_0`, hence the hypothesis `X + (beta - Q) + k + z_0 + 2 d_0 <= T`...
+- L104: `theorem degE_large_closes` -- Line 100: with `sum E_i <= 4 B - deg E / 6` and `deg E > 24 s`, the average is below `B - s`.
+- L110: `theorem T_le_37s` -- Line 100: `deg E <= 24 s` and `C_+ <= (3/2) deg E` give `C_+ <= 36 s` and `T = C_+ + s <= 37 s`.
+- L117: `theorem degE_boundary_needs_strict` -- Line 100 red witness: at `deg E = 24 s + 1` the average bound fails to be strict only at the boundary. At `deg E = 24 s` and `S = 4 B - 4 s` the average equa...
+- L122: `theorem modulus_cost` -- Line 115: `p + d_0 = Q - k - (z_0 - d_0) <= Q <= beta` using `z_0 >= d_0` and `k >= 0`.
+- L128: `theorem freeze_cost` -- Line 112: freezing `c` digits of `x` and `y'`: `3^(6c) * 3^(2c) = 3^(8c)`.
+- L137: `theorem cP_le` -- `C_P = 1 + (A mod 2)/2` if `f = 0`, else `2 - f`, for natural `A >= 1` and natural `f`: `max (C_P, 0) <= 3/2 <= (3/2) A`.
+- L154: `theorem cP_le_needs_nat_f` -- Red witness for `cP_le`: `f` must be a natural number. At the real value `f = 1/4` the second branch gives `2 - 1/4 = 7/4 > 3/2`.
+- L161: `theorem fibre_rigid` -- Line 45: if `u, s` are coprime with `s != 0` and `u^2 w - s^2 v = u^2 w' - s^2 v'`, then `w - w' = s^2 b` and `v - v' = u^2 b` for one `b`.
+- L174: `theorem fibre_rigid_needs_coprime` -- Red witness for `fibre_rigid` coprimality: `u = s = T`, `(w, v) = (1, 1)`, `(w', v') = (0, 0)` satisfy the equation `T^2 - T^2 = 0`, but `w - w' = 1` is not...
+- L187: `theorem fibre_card` -- Line 45: the cofactor `b` is zero or has `deg b + 2 h_0 < M`, where `h_0 = max (deg u, deg s)` and `deg w, w', v, v' < M`. So `b` lies in the space of polyno...
+- L217: `theorem k_count` -- Line 45, nonzero `k`: from `u^2 w - s^2 v = C k` with `k != 0`, `C` of degree `p`, `deg u, deg s <= h_0` and `deg w, deg v < M`, `p + deg k < M + 2 h_0`. In...
+- L239: `theorem pair_count` -- Line 45, pair count: the pairs `(u, s)` of nonzero polynomials over `F_3` with `max (deg u, deg s) = h` number at most `8 * 9^h`. The coefficient pair at `h`...
+- L298: `theorem raw_partition` -- Line 91: the classes partition the index set, `sum_I f = sum_c M c` with `M c = sum_{cls i = c} f i`.
+- L305: `theorem route_A` -- Line 97, Route A: `f i <= K (cls i) * S i` gives `M c <= K c * sum_{cls i = c} S i`. The factor `K c` is constant on the class.
+- L318: `theorem route_B` -- Line 98, Route B: `f <= g` on the class and `0 <= g` off the class give `M c <= sum_I g`. This is the dropped class membership.
+- L334: `theorem route_B_needs_nonneg` -- Red witness for `route_B`: two indices, `cls = id`, `c = 0`, `f = 0`, `g = (0, -1)`. The class sum of `f` is `0` and `sum g = -1`, so `0 <= g` off the class...
+- L341: `theorem recombine` -- Line 100, recombine: `M c <= B` for every class gives `sum_I f <= (number of classes) * B`.
+- L352: `theorem factor_once` -- Line 97: `K_sh` is charged once. `M <= K_y S` and `0 <= K_sh` give `K_sh M <= (K_sh K_y) S`.
+- L358: `theorem factor_twice_false` -- Red witness for `factor_once`: the double charge `K_sh K_y M <= K_sh K_y S` is false at `M = 2`, `S = 1`, `K_y = 2`, `K_sh = 1`, where `M <= K_y S` holds.
+- L364: `theorem slice_fourth` -- Line 112, slicing: for `N` complex numbers `|sum a_k|^4 <= N^3 sum |a_k|^4`. With `N = 3^(2c)` this is the factor `3^(6c)` of the freezing step.
+- L378: `theorem slice_cost` -- Slicing cost: with `N = 3^(2c)` slices, `N^3 = 3^(6c)`.
+- L384: `theorem vertex_close` -- Lines 100 and 121: four vertices each at most `B - s` give the average at most `B - s`.
+- L391: `theorem vertex_close_needs_all` -- Red witness for `vertex_close`: three vertices at `B - s` and one above it break the average bound, so the closure must hold at EVERY vertex (line 121 "EVERY...
+## `ConferenceNotes.Round15.Island1Weft050` (12 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Weft050.lean`)
+- L15: `theorem consequences_050` -- From the direct failure `x + H + 2 d0 + e - R + 3 Z/2 < (B + P)/2` with `R <= e`, `R <= P`, `P <= H` and `x, d0, Z >= 0`: `H < B`, `(B + P)/2 - H <= (B - H)/...
+- L24: `theorem H_lt_B_needs_d0_nonneg` -- Red witness: `H < B` needs `0 <= d0`. At `d0 = -10`, `x = e = R = P = Z = 0`, `H = 5`, `B = 1` every other hypothesis holds and the failure inequality reads...
+- L30: `theorem remainder_1` -- First test remainder, `L = j + alpha + e + a + b`, `W = t + j + gamma + Z + b + v`, `S = a + 3 b + t + 3 j`.
+- L37: `theorem remainder_2` -- Second test remainder.
+- L44: `theorem remainder_3` -- Third test remainder: coefficient `0` on `b`, `t` and `j`.
+- L51: `theorem remainders_nonneg` -- All three remainders are nonnegative when the letters are. They do not involve `e` or `Z`.
+- L61: `theorem remainder_3_needs_3b` -- Red witness for the weight `3b`: with `S' = a + 4 b + t + 3 j` the third remainder is `2a + 4 alpha + 2 gamma + 2 v - 2 b`. At `b = 1` and every other letter...
+- L74: `theorem cP_le_half_A` -- Void 016, `A >= 2`: `max (C_P, 0) <= A/2` for natural `f`, where `C_P = 1 + (A mod 2)/2` if `f = 0` and `2 - f` otherwise (`CURIO-SHELF/004` line 129). With...
+- L92: `theorem A1_sum` -- Void 016, `A = 1`: three empty vertices score `1` each and the loaded vertex scores `-9/2 - (1/2)[q > 1]`. The sum is at most `-3/2 = -max (C_P, 0)` with `C_...
+- L98: `theorem second_saving` -- Void 016, second saving: with `c + d <= G`, `c, d >= 0`, `e = d`, the three printed costs are at most `7 G`, `7 G` and `6 G`.
+- L108: `theorem candidate_2249_margins` -- Void 016, parameters `s = m/500`, `beta <= 7m/4 + s/2`, `T <= 5 s`: the mixed saving `237 m/2000 > m/16`, the root rejection `2 T < 2 m - beta`, and the thre...
+- L119: `theorem candidate_2249_step11` -- Void 016, Step 11 at level `2249/5247`: `1749 d1 + 2749 l <= 4498 h` with `d1 <= (4498/1749 - 6 eps) h` and `l <= 3 eps h` leaves slack `2247 eps h`, and `1/...
+## `ConferenceNotes.Round15.Island1Weft114` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1Weft114.lean`)
+- L16: `theorem line114_rows_2249` -- Line 114 at `T <= m/100`: with `D = m/12`, `X + Dg + 2 d0 <= T`, `0 <= c <= Dg`, `d, e <= Dg`, `0 <= L <= X`, `W <= X`, `0 <= d0`, `Mp = m - L - c`, `Ys = m/...
+- L31: `theorem line114_needs_cap` -- Red witness: the cap `T <= m/100` is safe but the first row fails at `T = m/2`. At `m = 100`, `T = 50` the row `0 < m - 2 T` reads `0 < 0`.
+- L35: `theorem row2_threshold_2249` -- Threshold: `5m/12 - 2T > 0` holds for `T <= m/100` and fails at `T = 5m/24`.
+## `ConferenceNotes.Round15.Island1WeftAudit` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Round15/Island1WeftAudit.lean`)
+- L14: `theorem bulk_minimal` -- `branch_bulk_close` without `0 < m`, `0 <= Delta`, `0 <= c`, `0 <= d`, `0 <= e`.
+- L24: `theorem bulk_needs_X` -- Red witness: `0 <= X` is needed in the bulk branch. At `m = 12000`, `X = -1`, `Delta = 75`, `c = d = e = 75`, `Cp = 72`, `beta = 21001`, `p = 20926` every ot...
+- L30: `theorem P0_minimal` -- `branch_P0_close` without `0 < m` and `0 <= Delta`.
+- L38: `theorem Pne_minimal` -- `branch_Pne_close` without `0 < m`, `0 <= Delta`, `0 <= c`, `0 <= d`, `0 <= e`.
+- L47: `theorem root_first_minimal` -- `root_2Dstar_reject`, first conjunct, without `0 <= X`. The second conjunct needs `0 < m`.
+- L55: `theorem margins_exact` -- The three printed margins in units of `m / 12000`: `-113` (bulk), `-188` (paired) and `-1113` (nonzero). The by-hand sum at `Cp = 36 s`, `X + Delta = 37 s`,...
+## `ConferenceNotes.Symposium02.QaBMix` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Symposium02/QaBMix.lean`)
+- L15: `theorem convex_gt` -- A convex combination of three values above `R` stays above `R`.
+- L31: `theorem min_max_mix_F` -- The `F`-mix: for any convex weights `(a1, a2, a3)` and `(b1, b2, b3)`, `min(max(A, F, M), max(M, I), max(M, N)) <= max(a.(A, I, N), b.(F, I, N), M)`.
+- L61: `theorem chime_weights` -- `034` weights `(6 F + I + 3 N)/10`, weights sum to one.
+## `ConferenceNotes.Symposium02.QaBTable` (0 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Symposium02/QaBTable.lean`)
+- L14: `def ceilHalf` -- `ceil (n / 2)` for an integer `n`.
+- L17: `def vertex` -- `(X, Y, Y allowed)` in 70ths. `jHalf` keeps or drops the `j/2` term.
+- L39: `def parts` -- All decreasing four-part partitions of `A` with `e_1 >= A - q`.
+- L50: `def score` -- Score of one assignment in 70ths, or `none` when fewer than `l` vertices allow `Y`.
+- L61: `def fRange` -- Admissible `f` values.
+- L64: `def table` -- All `(A, q, f, es, l, score)` over `1 <= A, q <= N`, `l = 0 .. 4`.
+- L79: `def report` -- Summary and every positive assignment.
+## `ConferenceNotes.Symposium02.QaBTail` (4 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Symposium02/QaBTail.lean`)
+- L13: `noncomputable def tail07` -- The `-0.7 q` tail of `round-10/island-2/room/015`: `8 + (1.2 i - 2.8) q - A - 3w - 2Z - min(2i, 4)(q - A)_+`.
+- L17: `noncomputable def tailHalf` -- The `alpha = 1/2` tail of `034`: `8 + (i - 2) q - A - 3w - 2Z - min(2i, 4)(q - A)_+`.
+- L22: `theorem tail07_le` -- The `-0.7 q` tail is at most `-1/5` for every real `q >= 1`, `A >= 1`, with no finite range. The proof is a split on `i`, on the sign of `q - A`, and on `A >...
+- L58: `theorem tailHalf_le` -- The `alpha = 1/2` tail of `034` is at most `0` for every real `q >= 0`, `A >= 0`.
+- L94: `theorem n_zero_square` -- The `N = 0` step as a ring fact, over any commutative ring (Glint `038`, Q1(c)).
+- L100: `theorem n_zero_square_iff` -- The converse, so the identity is an equivalence when `A` is a non-zero-divisor.
+## `ConferenceNotes.Conf2Round02.Island1` (87 theorems/lemmas, 14 defs, `lean-notes/ConferenceNotes/Conf2Round02/Island1.lean`)
+- L24: `theorem drop_error` -- Dropping step. If every seat in a nonempty finite set is strictly fractional and the seat sum is an integer `s`, every 0/1 rounding has sum within `card - 1`...
+- L51: `theorem drop_error_of_card_lt` -- Dropping step at the threshold: fewer than `2 * m` fractional seats give error at most `2 * m - 2`.
+- L61: `theorem drop_error_sharp` -- Sharpness of the dropping step: three seats of value `1/3` have sum `1`, and rounding all three to `1` gives error `2 = 3 - 1`.
+- L68: `theorem drop_error_red` -- Red witness: without integrality of the sum the bound fails. One seat of value `1/2` rounded to `1` has error `1/2 > 0 = card - 1`.
+- L75: `theorem rank_bound` -- Rank step: a partition covering at most `f - 2` seats by bins of at least `2 * m` seats has at most `(f - 2) / (2 * m)` bins, and `m` partitions plus the glo...
+- L85: `theorem bins_le` -- The bin count per partition: bins of at least `2 * m` seats inside `f - 2` seats number at most `(f - 2) / (2 * m)`.
+- L91: `theorem budget_uncovered` -- Budget step, uncovered case: when the tight rows leave a seat uncovered, no saving is needed.
+- L96: `theorem budget_covered` -- Budget step, covered case with the saved rank: `ra + rb + t - 1 <= N - 1`.
+- L103: `theorem not_int_of_frac` -- A strictly fractional real is not an integer.
+- L112: `theorem loose_isolated` -- Case 3, `t = 2`: two tight variables with integral sum and a third fractional variable completing an integral sum force the third to be integral, a contradic...
+- L118: `theorem single_isolated` -- Case 3, `t = 1`: a single tight variable with integral sum contradicts `0 < x < 1`.
+- L123: `theorem surplus_rank_one` -- One-partition surplus, rank one: a retained color has at least three seats, so `s = t + a + b - 2 >= 1`.
+- L129: `theorem surplus_rank_two` -- One-partition surplus, rank two: both colors retained and independent, so at least four variables and `s >= 0`. Three variables would force `t = 3`, `a = b =...
+- L134: `theorem surplus_rank_two_red` -- Red witness for `surplus_rank_two`: dropping independence admits `t = 3`, `a = b = 0`.
+- L139: `theorem augmented_rank_le` -- Key inequality for `g = 2`: with bin rank `r`, surplus `S` (`2 r + S = n`) and extra global rank `d <= 2` obeying `d = 1 -> S >= 1`, `d = 2 -> S >= 3`, the a...
+- L145: `theorem augmented_rank_red` -- Red witness: drop the `d = 2 -> S >= 3` clause and the bound fails (`n = 2`, `r = 1`, `S = 0`, `d = 2`).
+- L149: `theorem combine_g2` -- Combine, `g = 2`: two augmented ranks sharing both global rows have combined rank at most `n - 1`.
+- L156: `theorem aug_rank_g1` -- Combine, `g = 1`, retained bins: `rho` occupied retained bins of at least three variables each, plus one global row that adds rank only if at least two varia...
+- L161: `theorem combine_g1` -- Combine, `g = 1`: two augmented ranks sharing the single global row.
+- L170: `theorem case_shapes` -- Case exhaustion for `d = 2`, `S <= 2`: with `kA`, `kB` single-color bins retaining only `A`, only `B`, and `v` variables in bins retaining neither, each sing...
+- L178: `def allowedA` -- Allowed `A = 6k - 1` rows (offsets `r`) of the 12-row window.
+- L181: `def allowedB` -- Allowed `B = 6k + 1` rows of the 12-row window.
+- L185: `theorem allowed_mod3_bins` -- The allowed seats split into the `k mod 3` bins as two seats each, so a labeling with demand one per `mod 3` bin is a choice of one seat from each pair.
+- L198: `def mod4ok` -- `mod 4` demand of a triple of seats (one per `mod 3` bin): bins `0, 1, 2` get one seat each and bin `3` none.
+- L207: `theorem ip_choices_overlap_one` -- Integer side, `IP = 1`: of the `8 x 8` choices, exactly the pairs meeting both `mod 4` demands are `A in {{3,1,8},{0,7,5}}`, `B in {{0,1,11},{3,4,5}}`, four...
+- L216: `theorem countA` -- Number of `A` choices meeting the `mod 4` demand: two.
+- L222: `theorem countB` -- Number of `B` choices meeting the `mod 4` demand: two.
+- L229: `theorem ip_red_drop_mod4` -- Red witness: with the `mod 4` demand dropped, a twin-free pair exists: `A = {0, 1, 5}`, `B = {3, 4, 11}`. So the `mod 4` clock is what forces overlap.
+- L234: `noncomputable def halfW` -- The half-weight on the allowed seats of one color.
+- L238: `theorem lp_counts_A` -- Fractional side: weight `1/2` on all allowed `A` seats meets every demand-one bin of both clocks, and the same for `B`.
+- L246: `theorem lp_counts_B` -- Same for color `B`.
+- L255: `theorem lp_overlap_zero` -- Every row has `x_A + x_B <= 1` under the half weights, so the overlap `sum (x_A + x_B - 1)_+` is `0`.
+- L260: `theorem composite_factorizations` -- The eighteen composite seats factor as listed in room note 005 (`K0 = 8645029437`).
+- L282: `theorem K0_residues` -- The window residues: `K0 = 0 mod 3` and `K0 = 1 mod 4`.
+- L287: `theorem grid_xy` -- Two nonparallel grid lines `x = i`, `y = j` meet in an integer point.
+- L291: `theorem grid_x_sum` -- Lines `x = i` and `x + y = k` meet in an integer point.
+- L296: `theorem grid_y_sum` -- Lines `y = j` and `x + y = k` meet in an integer point.
+- L302: `theorem grid_red` -- Red witness: two parallel lines `x + y = 0` and `x + y = 1`, or a single line, do not pin an integer point: `(1/2, -1/2)` lies on `x + y = 0` and is not inte...
+- L317: `theorem single_edge_cost_eq` -- Room 007, forced-B mark: with `x, y` the A and B marks on the single edge `12` and `m >= 1` half the length of `34`, the cost `(x+y-1)_+ + (1-x) + m|x-y|` eq...
+- L324: `theorem single_edge_cost_ge_half` -- Room 007: for marks in `[0,1]` and `m >= 1` the fractional cost is at least `1/2`.
+- L335: `theorem single_edge_cost_attained` -- Room 007: half marks `x = y = 1/2` attain the value `1/2`.
+- L340: `theorem single_edge_cost_binary` -- Room 007: binary marks cost at least one when `m >= 1`.
+- L345: `theorem single_edge_cost_binary_red` -- Room 007, red witness: with `m = 0` the binary bound fails (`x = 1`, `y = 0`).
+- L350: `theorem merikoski_constant_bounds` -- Room 011, Merikoski constants: `Omega_1 - Omega_2 + Omega_3 < 3.99` with the rounded bounds `4.19`, `0.279`, `0.076`, and with the recomputed values.
+- L357: `theorem merikoski_beta_threshold` -- Room 011: `beta > 1 / (1 - kappa / 4)` with `kappa = 3.99` is `beta > 400`.
+- L360: `theorem merikoski_beta_red` -- Room 011, red: at `kappa = 4` the threshold denominator vanishes.
+- L363: `theorem tail_below_7000` -- Room 012: the eight-prime cube tail plus `1/(4 * 66^2)` is below `1/7000`.
+- L369: `theorem second_moment_bound` -- Room 012: `E Y^2` bound `(4/3)(9/8)(42/41) < 100/64`.
+- L373: `theorem tuple_fractions` -- Room 012: with `kappa = 3.99` the tuple fractions `1/kappa` and `1/(2 kappa)` are `100/399` and `50/399`.
+- L377: `theorem density_bounds_room` -- Room 012: the two density lower bounds with the room's cap ratio `3599/6999`.
+- L384: `theorem density_bounds_exact_ratio` -- Room 012: the same bounds with the exact cap ratio `3600/7000` also hold, so the conclusion does not depend on the `3599/6999` rounding.
+- L393: `theorem nine_row_start` -- Room 014: the nine-row window `k = 4491 + i` has `k = 3 mod 12`, `1 mod 5`, `4 mod 7`, and its row 1 is the twin pair `(26951, 26953)`.
+- L399: `theorem nine_row_twin_prime` -- Room 014: the twin pair is prime.
+- L404: `theorem nine_row_groups_partition` -- Room 014: the three groups `G0 = {0,1,5}`, `G1 = {4,2,6}`, `G2 = {8,3,7}` partition the nine rows.
+- L411: `theorem nine_row_cost` -- Room 014, cost on the four varying rows: `1 - y + (x+y-1)_+ + |x-y| = max(1-y, x) + |x-y|`, and it is at least `1/2`, with equality at `x = y = 1/2`.
+- L427: `def grp` -- Room 014, mod `p` start test for `A` omitting group `a` and `B` omitting group `b` (`a != b`): the seat `6 (r + i) -+ 1` must be nonzero mod `p` for every ro...
+- L434: `def startOK` -- Room 014: the start/omission test for prime `p`.
+- L440: `theorem mod5_unique` -- Room 014: modulo 5 the only admissible triple is `(r, a, b) = (1, 0, 2)`.
+- L444: `theorem mod7_unique` -- Room 014: modulo 7 the only admissible triple is `(3, 2, 0)`.
+- L449: `theorem no_gap_Q7` -- Room 014: the omitted groups disagree (`(0,2)` mod 5 vs `(2,0)` mod 7), so no nine-row gap survives both masks, i.e. for `Q >= 7`.
+- L455: `theorem mod11_witness` -- Room 014, red: modulo 11 admissible triples are plentiful, so the obstruction needs the primes 5 and 7 specifically. Here `(0, 1, 0)` is admissible.
+- L459: `theorem zero_lp_length_examples` -- Room 016: shortest zero-LP window `2 b + g + 1` at small clock pairs (computed K4-subdivision search in `scratch/nine.py` matches).
+- L467: `theorem K0_mod_5_7` -- Room 018/005: the 12-row prime window starts at `K0 = 2 mod 5`, `2 mod 7`.
+- L470: `theorem start_classes_35` -- Room 018: there are `5 * 7 = 35` start classes mod `5` and `7`.
+- L473: `theorem clock_pairs_820` -- Room 019: the number of clock pairs `1 <= a <= b <= 40` is `820`.
+- L482: `theorem sweep_counts` -- Room 021: the sweep `a = 2..10`, `b = a..11` has 54 pairs, 29 with `a / gcd >= 3` and 25 with `a / gcd <= 2`. (The heading range `2 <= a <= b <= 11` would ha...
+- L494: `theorem ring_links_le` -- Room 022, link count: all `a` ring links covered needs `a <= R + t` where `R` bins cover at most one link each plus one more for each of the `t <= min(R, n -...
+- L499: `theorem triple_bins_le` -- Room 022: right bins `j` with three rows need `j + 2 b <= n - 1`, so there are at most `n - 2 b` of them (naturals, truncated).
+- L508: `theorem ring_links_red` -- Room 022, red: with `t > R` the bound `a <= 2 R` can fail (`a = 5`, `R = 2`, `t = 3`).
+- L516: `theorem exp_inv_sub_one_le` -- Room 022 clarification of the `3599/6999` factor: a log bound `1/M` on the second moment gives `exp (1/M) - 1 <= 1/(M-1)`, so the cap with `M = 3600` is `1/3...
+- L535: `theorem cap_ratio` -- Room 022: the ratio of the new to the old cap, `(1/6999)/(1/3599) = 3599/6999`.
+- L541: `def gLeft` -- Rows of the pattern in order: offsets `0, a, b-a, 2b-a, b, 2b, b+a, 2b+a`. Left bins are `0, b, 2b mod a` (labels 0,1,2), right bins `0, a, b-a mod b` (label...
+- L543: `def gRight` -- Right-bin label of each row.
+- L545: `def gEA` -- Eligibility of color A (table column "eligible").
+- L547: `def gEB` -- Eligibility of color B.
+- L549: `def gPA` -- Prime A seats.
+- L551: `def gPB` -- Prime B seats.
+- L555: `theorem pattern_six_cycles` -- Each color's eligible rows form a six-cycle: every one of the six vertices (three left, three right) has exactly two eligible rows, and there are six eligibl...
+- L566: `theorem pattern_matchings` -- The prime rows of each color form a perfect matching of its cycle (each vertex once), and so do the eligible nonprime rows (the complement).
+- L580: `theorem pattern_four_intersections` -- The four matching pairs meet in exactly the rows `0`, `b-a`, `2b-a`, `a` (indices 0, 2, 3, 1), one row each.
+- L590: `theorem pattern_seat_counts` -- Seat counts of the CRT step: 12 wanted seats, 6 prime and 6 nonprime wanted, 4 forbidden seats in the table.
+- L600: `theorem primes_101_173` -- Fifteen primes in `[101, 173]`, enough for the `4 + 10 = 14` forbidden seats.
+- L605: `theorem fixed_twin` -- The twin `179, 181` at `K = 30`: `6 * 30 - 1`, `6 * 30 + 1`, both prime.
+- L610: `theorem pattern_red_drop_edge` -- Red witness: dropping the forced seat at offset `b` (A eligible and not prime) leaves the A cycle with a vertex of degree one, so the cycle structure fails.
+- L620: `def wantedResidues` -- The twelve wanted seat residues mod `m` of the 025 table, for `C`, `D = C + 2`, clock residues `(a, b)`, and the optional column exchange `ex`. Offsets in ta...
+- L630: `theorem mod5_choices` -- Room 027 table: for `C = 1, 2, 4 mod 5` the listed `(a, b, exchange)` leaves all twelve wanted seats nonzero mod 5.
+- L637: `theorem wanted_length` -- The twelve residues have length twelve.
+- L641: `theorem singles_residues_C1` -- Room 027/028: at `C = 1 mod 5` the singles' seat residues are `3, 2, 1, 1` (A at `b`, B at `2b`, B at `b+a`, A at `2b+a`), as stated in 028.
+- L647: `theorem mod5_unusable_classes` -- Red: the omitted classes `C = 0, 3 mod 5` have no solution, and neither can occur for primes `C, D = C + 2 > 5` (one of `C`, `D` would be a multiple of 5).
+- L658: `theorem half_le_pred` -- Room 030, second inequality: a start with `k >= 2` hubs satisfies `k / 2 <= k - 1`, i.e. `k <= 2 (k - 1)`.
+- L661: `theorem half_le_pred_red` -- Room 030, red: for `k = 1` the inequality fails, so only repeated starts are charged.
+- L667: `theorem excess_starts_small` -- Room 030, third inequality (small cases, decided): if `N` consecutive starts are placed mod `a`, the excess `sum_i (c_i - 1)_+` over the residue counts `c_i`...
+- L675: `theorem sharp_family_arith` -- Room 030, sharpness family: `a = 3 L + 1`, `b = a + L`, `n = 3 b` gives `n - 2 b - a = L`, `b = 4 L + 1`, and the last copy of the eight-row pattern ends at...
+- L685: `theorem sharp_family_coprime` -- Room 030: the clocks `3 L + 1` and `4 L + 1` of the sharpness family are coprime.
+- L694: `theorem sharp_family_disjoint_small` -- Room 030, disjointness of the translated copies: left triples `{j, j+L, j+2L}` for `j < L` are pairwise disjoint residues below `a = 3 L + 1`, and right trip...
+- L705: `theorem excess_starts` -- Room 034 (closing the small-case check): for `N` consecutive starts and `a >= 1` ring vertices, with `c_i = #{j < N : j % a = i}`, the excess `sum_{i < a} (c...
+- L739: `def dirD` -- The six directions `D = {+-(1,0), +-(0,1), +-(1,-1)}` in `(A, B)` coordinates.
+- L743: `theorem dirD_det_unit` -- Room 030 ("any two independent members of `D` have determinant `+-1`"): checked on all pairs.
+- L748: `theorem dirD_neg_closed` -- Room 030: `D` has exactly six elements and is closed under negation.
+- L753: `theorem roots_transitive` -- Room 038: the roots `e_i - e_j` (`i != j`) of the three columns A, B, slack. The column permutations (`S_3`) act transitively on them.
+- L759: `theorem roots_transitive_red` -- Red: a permutation can never send a root `e_i - e_i = 0` to a nonzero root, so the hypotheses `i != j` are needed.
+## `ConferenceNotes.Conf2Round02.Island2` (70 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round02/Island2.lean`)
+- L19: `noncomputable def spill` -- Spill fraction of a vector `w` against a row set `C` (composite rows).
+- L24: `theorem spill_zero_of_isometry` -- Room 001, red control, exact form: if `A^T A = 1` and `v` vanishes on the composite rows, then `A^T (A v) = v` and the spill of the array `a = A v` is `0`.
+- L35: `theorem spill_zero_of_null` -- Hypothesis catch: Lean's `x / 0 = 0` makes the spill vanish when `A^* a = 0`, so a "spill 0" claim is vacuous unless the denominator is positive.
+- L40: `theorem spill_numerator_le` -- Room 001, red control, approximate form: if `v` vanishes on `C` and `w = v + d`, the spill numerator is at most `|d|^2` (sum over all rows).
+- L49: `theorem spill_le_of_error` -- Spill bound for a near-isometry `A^T A = 1 + E`: for `v` vanishing on `C`, with `w = A^T A v` and `d = E v`, `spill C w <= |E v|^2 / |w|^2`.
+- L57: `theorem sqrt_numerator_le` -- Second control (an approximately prime-supported eigenvector `v`): the root of the spill numerator is at most the root of `v`'s composite mass plus `|w - v|`.
+- L85: `theorem spill_zero_of_isometry_complex` -- Room 005 (Rime-Gnomon): the unitary DFT is complex, so the real control above does not cover it. Complex form: if `A^H A = 1` and `v` vanishes on the composi...
+- L96: `theorem chorus_radius_gt` -- Room 004 (Chorus): the closing radius `sqrt 0.983 - sqrt (2 * 0.419 / 0.983)` exceeds `0.06` (numerically about `0.068`), so the factor-two loss from an exce...
+- L107: `theorem chorus_radius_quadruple_neg` -- Margin check for room 004: a factor four in place of two (energy `4 * 0.419`) already makes the radius `sqrt 0.983 - sqrt (4 * 0.419 / 0.983)` negative, so t...
+- L117: `theorem two_sign_budget` -- Room 008: the two signs spend one allowance. If the sign energies satisfy `N_A + N_B = 1` and each sign costs at most `2 J N_s`, the total cost is `2 J`, wit...
+- L124: `theorem radius_pos_iff` -- Radius criterion: `sqrt h - sqrt (c * J / h)` is positive iff `c * J < h ^ 2` (for `h > 0`, `c * J >= 0`).
+- L131: `theorem nine_quarter_radius_pos_lt` -- Room 008, "room to spare": a transfer factor `9/4` on `0.419` gives a positive radius, since `(9/4) * 0.419 < 0.983 ^ 2`. It is positive but small (about `0....
+- L144: `theorem chorus_radius_gt_relaxed` -- Bug catch, constant: `0.419` bounds `H_2(1) / (2 u H_1(1))` (value `0.41880`), but room 006 needs the truncated ratio at `b = 4/5`, whose value is `0.42016`...
+- L152: `theorem H1_closed_gt` -- Room 010: with `x = 1/pi`, `H_1(1) = 1/4 + x + x^2 > 0.6696`.
+- L158: `theorem H2_closed_lt` -- Room 010: `H_2(1) = 1/6 + x + 3 x^2 + 4 x^3 < 0.918`.
+- L169: `theorem J1_lt` -- Room 010: `J(1) = H_2(1) / (2 u H_1(1)) < 0.419` with `u = 1 + 2 x`, from the rational bounds `u > 1.6366`, `H_1 > 0.6696`, `H_2 < 0.918`.
+- L183: `theorem tail_lt` -- Room 010: the tail bound `pi / 750 + pi ^ 2 / 10000 < 0.00518`.
+- L189: `theorem mass_ratio_gt` -- Room 010: `h = (H_1 - T) / H_1 > 0.992` whenever `H_1 > 0.6696` and `T <= 0.00518`.
+- L194: `theorem radius_c2_gt` -- Room 010: at `c = 2` the radius with `h > 0.992` and `J(1) < 0.419` exceeds `0.076`.
+- L201: `theorem radius_c94_gt` -- Room 010: at `c = 9/4` the radius exceeds `0.021`.
+- L209: `theorem exact_test_of_sufficient` -- Room 010, monotonicity step: if `h J_b <= J_1` and `h > 0`, then `c J_b <= c J_1 / h`, so `c J_1 < h^2` gives `c J_b < h`, the exact positivity test.
+- L216: `theorem weight_window` -- Room 012 step 3: the forced weight `u0 - x - Delta - s (1 - x)` with `Delta = tau / 1000`, `0 <= s <= tau <= 1e-4`, `lambda >= 0.63`, `u0 = 1 + lambda` lies...
+- L226: `theorem theta_identity` -- Room 012: `theta - 1/(2 u0) = Delta / (2 U u0)` where `theta = 1/(2U)`, `U = u0 - Delta`.
+- L234: `theorem theta_gap` -- Room 012: the claimed gain `tau / 5400 < Delta / (2 U u0)` with `Delta = tau / 1000`, `0 < U < u0 < 1.637`. The true constant is `1 / 5360`.
+- L243: `theorem theta_exponents` -- Room 012 exponents: `theta = 1/(2U) < 0.306` for `U > 1.6366`, `3 theta < 1`, and `theta (1.6 + 2 tau) < 0.49` for `tau <= 1e-4` (the `Q < X^0.49` claim).
+- L254: `theorem retained_mass_arith` -- Room 012 step 3 arithmetic: `0.999 * 0.992 > 0.99` and `(9/4) * 0.419 / (0.999 ^ 2 * 0.992) < 0.958`.
+- L262: `theorem projection_lt` -- Room 012 step 3, angle step in scalar form. If `z = g y + d w` with `y, w` orthonormal, `g^2 + d^2 = 1`, `g^2 >= 0.99`, and `a` is a unit vector with `|<a,y>...
+- L277: `theorem final_budget` -- Room 012 step 4: with `k = lambda tau / u0`, `A <= 1`, `0.6366 <= lambda <= 0.6367`, `u0 = 1 + lambda`, `0 < tau <= 1e-4`, `Delta = tau / 1000`: `A - k (A -...
+- L291: `theorem lambda_bounds` -- `2 / pi` lies in `(0.6366, 0.6367)`, as used for `lambda` in room 012.
+- L300: `theorem gain_120` -- Room 015: `a = 1.5 tau`, `Delta = 0.03 a = 0.045 tau`: `tau / 120 < Delta / (2 U u0)` for `0 < U < u0 < 1.637` (value `0.045 / 5.36 = 0.0083955 > 1/120`).
+- L309: `theorem budget_exponent_015` -- Room 015 exponents: `6 M^2 D^1.6 < X^0.49` needs `theta (1.6 + 3 tau) < 0.49` (`M = D^a`, `a = 1.5 tau`), true for `U > 1.6366`, `tau <= 1e-4`.
+- L319: `theorem power_of_M_saved` -- Door note 001 and room 015: with `3 theta < 1` and `tau <= 3 gamma / 2` one has `M^2 = X^(2 theta tau)` with `2 theta tau <= gamma`.
+- L328: `theorem constants_015` -- Room 015, constants: `(9/4) / (2U) <= 0.688` for `U >= 1.6366`, `1/(lambda - a - Delta) < 1.58` for `lambda >= 0.6366`, `a <= 1.5e-4`, `Delta <= 4.5e-6`.
+- L336: `theorem pi_numerics_015` -- Room 015: `p = 2 int_0^0.8 cos^2 > 0.986` follows from `1 - p <= pi^2 / 750 < 0.0132`, and the cosine score `1/2 + 2/pi^2 + 2/pi < 1.34`.
+- L351: `theorem Z_small` -- Room 015, loss inequality to `Z`: from `lambda a G + 0.33 Z <= 0.03 a (T+G+Z) + 0.002 a`, `T + G + Z <= 1.58`, `0 <= a <= 1.5e-4`, nonnegative `G, Z`: `Z < 0...
+- L361: `theorem T_lt` -- Room 015, the `T` bound: `sqrt (p T) <= sqrt 0.688 + sqrt ((1-p) Z)` with `0.986 < p <= 1`, `Z < 2.3e-5`, `T >= 0` gives `T < 0.7`.
+- L376: `theorem G_lt` -- Room 015, the `G` bound: `lambda a G + 0.33 Z <= 0.03 a (T+G+Z) + 0.002 a`, `0 < a <= 1`, `lambda >= 0.6366`, `Z >= 0`, `T < 0.7` give `G < 0.038`.
+- L389: `theorem contradiction_015` -- Room 015, contradiction: `T < 0.7`, `G < 0.038`, `Z < 2.3e-5` give `1.34 (T+G) + sqrt ((T+G) Z) + 2 Z < 0.994`, below `1 - 0.002 a` for `a <= 1.5e-4`.
+- L399: `theorem params_016` -- Room 016, parameters: `tau <= 0.003`, `a = 1.6 tau`, `Delta = 0.034 a = 0.0544 tau`, `U = 1 + lambda - Delta > 1.6364`. Then `theta = 1/(2U) < 0.3056`, `2 th...
+- L412: `theorem gain_100` -- Room 016: `Delta / (2 U u0) > tau / 100` for `Delta = 0.0544 tau`, `0 < U < u0 < 1.637`.
+- L420: `theorem T_poly_016` -- Room 016: `(sqrt 0.688 + sqrt 0.014 z)^2 / 0.986 <= 0.698 + 0.2 z + 0.015 z^2` for `z >= 0`.
+- L438: `theorem H_bound_016` -- Room 016: the `H = T + G` bound. From the loss inequality `lambda a G + 0.33 z^2 <= 0.034 a (T + G + z^2) + 0.002 a`, `0 < a <= 0.0048`, `0.6366 <= lambda <=...
+- L467: `theorem contradiction_016` -- Room 016, final contradiction: `H <= 0.7412 + 0.212 z - 110 z^2`, `H <= 1.58`, `z >= 0` give `1.34 H + sqrt H z + 2 z^2 < 0.998`, which is below `1 - 0.002 a...
+- L475: `theorem H_cap_remark` -- SUPERSEDED, see `H_cap_correct`: this numeric fact is true but irrelevant, because the cap `H <= 1.58` uses `U - s - t >= lambda - Delta` (no `a`) on the act...
+- L482: `theorem floor_radius` -- Room 020/021 (Lacuna), the floor: if every reachable vector `w = A P v` with `|v| <= 1` has `|w| <= r`, then every unit array `a` is at distance `>= 1 - r` f...
+- L489: `theorem floor_gt_021` -- Floor numbers: with the proved-or-conjectured single-sign bound `c1 <= pi/(pi+2) < 0.6111` the floor `1 - sqrt c1` exceeds `0.21`.
+- L494: `theorem pi_over_pi_add_two_lt` -- `pi / (pi + 2) < 0.6111`.
+- L503: `theorem crossover_transfer` -- Answer to Lacuna's question (room 021): with the probe constant `J(4/5) = 0.42016` (Python quadrature), the transfer-factor-`c` radius `sqrt h - sqrt (c J)`...
+- L509: `theorem floor_beats_c2_radius` -- The proved `c = 2` radius `0.076` is below the floor `0.214 = sqrt 0.992 - sqrt 0.6111`: whenever `c1 <= 0.6111` the floor is the stronger statement.
+- L518: `theorem three_four_one` -- Room 018, the Mertens-type positivity `3 + 4 cos x + cos 2x = 2 (1 + cos x)^2 >= 0`.
+- L523: `theorem zero_free_numerics` -- Room 018 section 1, the three numerical contradictions of the exceptional-zero argument.
+- L530: `theorem ordinate_lt_h` -- Room 018: if the principal-character term `h^2 / (h^2 + 4 t^2)` must be at least `4 / 1.001 - 3.08`, then `|t| < h`.
+- L539: `theorem floor_and_cosine_distance` -- Room 025: universal floor from `c1 >= 1/2`: `1 - sqrt (1/2) < 0.293`, the cosine distance `sqrt 0.992 - sqrt (0.419 / 0.992) > 0.345`.
+- L549: `theorem band_masses` -- Room 025, band masses: `mu` tails `(pi l^3/6 + pi^2 l^4/16) / 0.6696` for `l = 0.185` (band H) is `< 0.0061`, and for `l = 0.37` (`[0.63, 1]`) times `r(0.63)...
+- L570: `theorem J1_gt` -- Room 025: `J(1) > 0.418`, from `H_2 > 0.9178`, `H_1 < 0.6697`, `u < 1.6367`.
+- L598: `theorem full_prime_share` -- Room 025: final interval `0.401 < |S a|^2 < 0.447` from `0.4164 <= |S(a_L + a_M)|^2 <= 0.419`, `x = |S a_H|^2 <= 0.0061` and cross term at most `2 sqrt (0.01...
+- L615: `theorem H_cap_correct` -- Retraction of my `H_cap_remark`: on the active triangle `t <= 1 - s`, so `U - s - t >= U - 1 = lambda - Delta`, and `1 / (lambda - Delta) < 1.58` for `lambda...
+- L619: `theorem strip_numerics` -- Room 028 section 1: the three numerical contradictions of the zero-free strip at `h = 0.05 / L`.
+- L625: `theorem n_le_084K` -- Room 028 section 2: `n <= 67 b + 5 <= 0.084 K` for `K >= 1000 b + 60`, `b >= 0`.
+- L631: `theorem contour_inequality` -- Room 028 section 2, contour inequality: for `n <= 0.084 K`, `K >= 66`, `n >= 1`, `log n / K + 0.084 (6 + log 3) + log (3/2) + 1.084 log 2 < 2`.
+- L646: `theorem tail_exponent` -- Room 028 section 2, lower tail: `2.5 (K - 1) >= 2.4 K` for `K >= 60`, matching `(0.03 e)^(k-1) <= e^(-2.4 K)` since `0.03 e < e^(-2.5)`.
+- L650: `theorem transfer_exponent` -- Room 028 section 4: `500 - 0.006 (1 / (1.05 gamma) - 7000) < -29` at `gamma = 1e-5`, and `gamma = 1e-5 < min (0.01, 1/8)`.
+- L656: `theorem row_sum_numeric` -- Room 028 section 3: `2 * 10^8 + 20 * sum_{j>=1} (0.006 j)^(-2) < 10^12`, using `sum_{j>=1} j^(-2) <= 2`: `20 * 2 / 0.006^2 = 1.11e6`.
+- L660: `theorem witness_below_c1` -- Room 029: the witness `(prime rows / X) * G` for the eight level-sweep rows never exceeds the measured `c1` (values `prime rows`, `X`, `G`, `c1` read from th...
+- L669: `theorem triangular_integrals` -- Door note 002, the two integrals: `int_l^(2l) (2l - s) s^2 ds = 11/12 l^4` (antiderivative identity), and `r (1 - r) <= 0.214` for `0 <= r <= 0.3076`.
+- L678: `theorem triangular_product` -- Door note 002: the product of the two factors is below `0.0065^2`, with `k = 3.142^2 / (4 * 0.6696)` and `l = 0.185`.
+- L685: `theorem triangular_interval` -- Door note 002: with cross term `c <= 0.0065`, `0 <= x <= 0.0061`, `0.403 < 0.4164 + x - 2 c` and `0.419 + x + 2 c < 0.439`.
+- L692: `theorem triangle_numerics` -- Room 034, numerics with `l = 0.182`: `2 - 2 l < 1.6366 < u`, the bound `sqrt 0.214 * k * (0.637 + l) * 2 l^3 / 3 < 0.00562` for `k = 3.142^2 / (4 * 0.6696)`,...
+- L706: `theorem triangle_interval` -- Room 034, final interval: with `d <= 0.00562`, `d^2 <= 0.01664 x`, `d^2 <= 0.041 (0.00573 - x)`, `0.416562 <= |S(a_L + a_M)|^2 <= 0.419`: `0.407 < |S a|^2 <...
+- L731: `theorem circle_bound_constants` -- Room 037, circle bound of room 018: `-log 2 - 1 - log 8 > -3.7727 > -6`, and `log (1/4) > -6`.
+- L744: `theorem sharp_box_numerics` -- Room 042: the sharp box `[0.411097, 0.431914]` lies inside room 034's box `(0.407, 0.436)`, the Lipschitz constant `2 (12^2 + 4 * 30) = 528 < 1000`, and `sqr...
+## `ConferenceNotes.Conf2Round03.Island1` (62 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round03/Island1.lean`)
+- L16: `def IsCharVal` -- A real character value lies in `{-1, 0, 1}`.
+- L19: `theorem prime_le_char` -- On a prime (`lambda = -1`) every character value dominates `lambda`.
+- L24: `theorem semiprime_pos_error` -- For a rough semiprime `p q` with unit character values, `lambda = 1` exceeds `chi(pq) = chi p * chi q` only if some factor has `chi = 1`.
+- L30: `theorem weighted_prime_le` -- Weighted version: with weights `0 <= w`, the prime contribution of `w * lambda` is bounded by that of `w * chi`.
+- L36: `theorem sum_transfer` -- Finite-sum form: if `lambda i <= chi i` off an error set `S`, and the excess is at most `2 * w i` on `S`, the weighted sums differ by at most `2 * sum_S w`.
+- L60: `theorem weight_nonpos_of_three_factors` -- Note 002: `w_c(n) <= 0` when `n` has at least three prime factors (with multiplicity) and `sum v_p t_p <= 1`, for `c > 1/3`. Here `v i` are multiplicities, `...
+- L78: `theorem composite_paid` -- Note 003: each row with `>= 3` prime factors is paid for by `D/2 + R/2`. `a` counts multiplicity of factors in `(z, y]`, `b` those above `y`. Size gives `b <...
+- L87: `theorem tangent_log` -- Note 003 tangent: `log (2 - 3t) <= log (4/3) + 1/2 - 9t/4` for `t < 2/3`.
+- L99: `theorem net_pos_iff` -- Note 002 threshold: the net `log 3 - c log 4 / (3c - 1)` is positive iff `c > log 3 / (3 log 3 - log 4)` (for `c > 1/3`).
+- L118: `theorem char_sum_zero` -- Sum of a nontrivial real character vanishes.
+- L125: `theorem neg_conv_neg` -- Note 005, `mu_- * mu_- = mu_+` unnormalized: `sum_a (1 - chi a)(1 - chi(b/a)) = |G| (1 + chi b)`.
+- L143: `theorem neg_conv_pos` -- Note 005, `mu_- * mu_+ = mu_-` unnormalized: `sum_a (1 - chi a)(1 + chi(b/a)) = |G| (1 - chi b)`. Together with `neg_conv_neg`, `mu_- * mu_- * mu_- = mu_-`.
+- L163: `theorem miracle_iff` -- Note 005, pairwise-independence miracle: with `H = sum_{p in P} 1/p`, the conditional density of `E_P` given `p | m` is `1/log X` times `1`, and given `p m`...
+- L177: `theorem selberg_bit_mean` -- Note 008, short Selberg bit `Z_l = g - (1+g) I` with `g = 1/(l-2)`: under the unit law `P(I = 1) = 1/(l-1)`, the value is `g` with probability `(l-2)/(l-1)`...
+- L185: `theorem selberg_bit_second_moment` -- Note 008: second moment of the Selberg bit equals `g = 1/(l-2)`, so `E B = 1/G`.
+- L195: `theorem siegel_scale_small` -- Note 008, choice `log X = L * min(eta^(-1/2), L)` with `L = log q`, `eta = (1-beta) L` on the scale: `(eta / L) * log X = eta * min(1/s, L) <= s` where `s =...
+- L205: `theorem log_le_sq` -- Note 008: the same choice gives `log X <= (log q)^2`, hence `q >= exp (sqrt (log X))`, so `q` beats every power of `log X`.
+- L215: `theorem overlap_lt_half` -- Note 009: two distinct maxima with squared sizes `u, v > 1/2` give overlap `u(1-v) + (1-u)v < 1/2`, below the forced `M^2 > 1/2`.
+- L219: `theorem rest_lt_main` -- Note 009: the remainder `(1-M^2)^(3/2)` is below `M` once `M^2 > 1/2`.
+- L230: `theorem dist_sq_le` -- Note 009: distance to a signed copy, `||f - s chi||^2 = ||f||^2 - 2 s a + 1 <= 2 (1 - M)`.
+- L234: `theorem shift_corr_lower` -- Note 009, new-mechanism step: `E[(Z-1)s] = E[s|H] - M >= 1 - eps - 1/sqrt 2`.
+- L239: `theorem parity_two` -- Note 011: the fraction of `k` independent signs, each `-1` w.p. `a`, with product `-1` is `(1 - (1 - 2a)^k)/2`. Case `k = 2`.
+- L242: `theorem parity_three` -- Note 011: case `k = 3`, `P_3(alpha) = alpha^3 + 3 alpha (1-alpha)^2`.
+- L245: `theorem eh_parity_coeff` -- Note 011, EH parity law: `alpha - 2 alpha (1-alpha) = alpha (2 alpha - 1)`.
+- L248: `theorem eh_parity_pos` -- Note 011: the net coefficient vanishes at `alpha = 1/2` and is positive beyond.
+- L252: `theorem hb_eigenvalue_sum` -- Note 011, Heath-Brown kernel: `sum_{j=1}^k (-1)^(j-1) C(k,j) j = 0` for `k >= 2` (stated as the signed sum over `j = 0..k` of `(-1)^j C(k,j) j`).
+- L274: `theorem quartic_sym_decomp` -- Note 014: `lambda^4 = U_4 + 3 U_2 + 2` for `lambda = 2 cos theta` in Chebyshev form (`U_2 = x^2 - 1`, `U_4 = x^4 - 3x^2 + 1`): the constant term is `2`.
+- L279: `theorem W_bounds` -- Note 014: `W = 4 lambda^2 - lambda^4` satisfies `W <= 4` always and `W >= 0` whenever `lambda^2 <= 4` (prime values, Deligne).
+- L285: `theorem W_mean_values` -- Note 014: Sato-Tate means of `W` on `k`-almost primes: `E lambda^2 = 1`, `E lambda^4 = 2^k`, so `E W = 4 - 2^k`, it is `2, 0, <= -4` for `k = 1, 2, >= 3`.
+- L292: `theorem cosh_sinh_log_three` -- Note 015: `cosh (log 3) = 5/3` and `sinh (log 3) = 4/3`, used for `T_m(5/3)`.
+- L302: `theorem chebyshev_inverse_root_sum` -- Note 015: `-Q'(0) = (2/(3a)) * T_m'(5/3)/T_m(5/3)` with `T_m'/T_m = m tanh(m theta)/sinh theta` and `sinh theta = 4/3` gives `m tanh(m theta) / (2a)`.
+- L308: `theorem root_sum_le` -- Note 015: with `m = floor(2aL)`, `m/(2a) <= L`, so `sum 1/x_j <= L`.
+- L318: `theorem margin_fails_at_051` -- Note 016: with the ordered-triple value `C <= 0.651` (lower limit `max(u, 1/4)`) and `A <= 1.7016`, the single-moment inequality `1 + tA + t^2 C > 4t` FAILS...
+- L322: `theorem margin_holds_at_half` -- Note 016: the same inequality HOLDS at `t = 1/2` for `A >= 1.7015`, `C >= 0.6509`.
+- L327: `theorem positive_tilt_step` -- Note 016: the positive-tilt step `(1-t) F(0) >= F(t) - t F(1)` with `F(1) = 4` gives `F(0) > 0` as soon as `F(t) > 4t` and `t < 1`.
+- L336: `theorem hb_log_coeff` -- Notes 016, 017: binomial form of the Heath-Brown log coefficient in any commutative ring (Dirichlet ring): `sum_{j=1}^k (-1)^(j-1) C(k,j) f^j = 1 - (1 - f)^k`.
+- L354: `theorem tilt_product` -- Note 021: `prod_{j=r}^{r+n-1} j/(j+1) = r/(r+n)`, with `n = 7 r` this is `1/8`.
+- L368: `theorem finite_test_constant` -- Note 021: with `theta = 1/5`, `P = 1/8`: `1 - 5 sqrt 2 / 8 > 1/10`, so the finite test forces `F(0) > 1/10`.
+- L376: `theorem blaschke_prime_weight` -- Note 021: Blaschke weight at `k = 0` on primes: `1 - P * b_0 = 1 - P^2` since `b_0 = prod t_i = P`.
+- L380: `theorem cosh_quotient_le` -- Note 019: the model satisfies `Q(0) = 1`, hence `P^*(0) = 1 - Q(0) = 0` (zero twins), and on `w >= A` the `cosh` factor is a cosine, so `|Q| <= e^w / cosh(4A...
+- L393: `theorem margin_at_053` -- Note 022: the margin at `t = 0.53` with `A >= 1.7015`, `C >= 0.757`, `B >= 0.045`.
+- L398: `theorem B1_constant` -- Note 022: `B_1` constant, `16 * (27/12) * (1/4)^4/12 = 3/256`.
+- L402: `theorem B2_poly` -- Note 022: the four-factor chord bound `log (2 - z) >= (1 - z) log 2` on `[0,1]` (concavity), in the form of the weaker polynomial fact `(1-z) <= 1`.
+- L410: `theorem sum_four_j_sq` -- Door 002: `sum_{j=1}^n 1/(4j^2 - 1) = n/(2n+1)`, so the series sums to `1/2` and the weights `2c/(4j^2-1)` sum to `c`.
+- L424: `theorem radius_iff` -- Door 002: `rho = R c^2/2 < 1` with `c = 4/pi` iff `R < pi^2/8`.
+- L433: `theorem factorial_exponent` -- Note 024: the squared-derivative loss `(j!)^{5/2}` against the Rankin saving `(j!)^{-3}` leaves `(j!)^{-1/2}`, i.e. the coefficient bound `C^{j+1}/sqrt(j!)`.
+- L438: `theorem smoothing_at_zero` -- Note 024: `h(0) = exp (1 - 1) = 1` for the smoothing function with any `theta != 0`.
+- L442: `theorem gevrey_square` -- Note 024: Gevrey order `1 + 1/4 = 5/4` of `exp (-u^{-4})`, squared gives `5/2`.
+- L446: `theorem corner_sixth` -- Note 026: all three cutoffs can approach `1/6`, since `2 theta + beta < 1/2` has the corner `1/6, 1/6, 1/6` exactly on the boundary.
+- L450: `theorem moebius_divisor_sum_zero` -- Note 026: for a flat cutoff, `B(m) = (sum_{d | m} mu(d))^2 = 0` once all divisors lie in the flat region: the Mobius sum over divisors vanishes for `m > 1`.
+- L462: `theorem euler_leftover` -- Note 027: with `x = l^(-s)` and `rho = (l-1)/(l-2)`, the Euler factor splits as `1 - rho x = (1 - x) * (1 - x / ((l-2) (1-x)))`, the leftover factor of the n...
+- L471: `theorem three_factor_pos` -- Note 027: at `l = 3, s = 3/4` the leftover factor numerator is positive: `2 * 3^(-3/4) < 1` because `3^3 = 27 > 16 = 2^4`.
+- L485: `theorem band_above_support` -- Note 028: for `2 delta >= theta` and `r in [2 delta, 2 theta]`, `r >= theta`, so `int_0^r w^2` is the full constant `int w^2` for `w` supported on `[delta, t...
+- L489: `theorem first_term_floor` -- Note 028: Cauchy-Schwarz floor on the first term: if `W >= 1/(theta - delta)` then `(2 theta - 2 delta) W >= 2`. (Since `(int w)^2 <= (theta - delta) int w^2`.)
+- L498: `theorem laplace_single` -- Note 030: `1 - exp(-J) = u/(s+u)` and `exp J - 1 = u/s` for `exp J = (s+u)/s`.
+- L503: `theorem laplace_rank_one` -- Note 032: `(s+u)(s+v)/(s(s+u+v)) = 1 + uv/(s(s+u+v))`: the rank-one transform.
+- L510: `theorem triangle_weight` -- Note 032: swapping the order of integration, `int_0^R int_0^r phi dx dr = int_0^R (R - x) phi`, here for the model density `phi = 1`: both sides equal `R^2/2`.
+- L518: `theorem positivity_cost_diverges` -- Note 032: the weighted Cauchy cost: if `c > 0` equals `log ((R-d)/(R-t))` then the infimum `1/c` satisfies `1/c * c = 1`, it diverges as `c -> 0`, i.e. `1/c...
+- L528: `theorem variance_from_factorial_moments` -- Note 034: `Var K = E K(K-1) + E K - (E K)^2`, with `E K(K-1) = 4 D^2 + a`, `E K = 2 D + b` the leading `D^2` terms cancel and `Var K = a + 2 D + b - 4 D b -...
+- L535: `theorem bernoulli_variance_le_mean` -- Door 003: a sum of independent Bernoullis with parameters `p_k` in `[0,1]` has variance `sum p_k (1 - p_k) <= sum p_k` (its mean). So twice such a sum with m...
+- L542: `theorem variance_one_over_k` -- Door 003: for `p_k = 1/k`, `k >= 1`, the Bernoulli variance `1/k (1 - 1/k)` equals `1/k - 1/k^2`, so the doubled variance is `4 (H_j - sum 1/k^2)`, which is...
+- L549: `theorem parity_projector` -- Note 037: for `mu^2 = 1`, `((1 - mu)^2)/2 = 1 - mu` and `((1 + mu)^2)/2 = 1 + mu`, so `H_{w_+/-}^2 = (mu^2 mu) H^2` on squarefree rows, and `W_+ - W_- = -2 m...
+- L556: `theorem packet_norm` -- Note 035: `w_+/- = (v +/- Jv)/sqrt 2` has unit norm when `v` is a unit vector orthogonal to `Jv` (disjoint supports, `g = 1 - 2c - 2 eps > 0`): `(1 + 1 +/- 0...
+## `ConferenceNotes.Conf2Round03.Island2` (77 theorems/lemmas, 19 defs, `lean-notes/ConferenceNotes/Conf2Round03/Island2.lean`)
+- L15: `theorem cap_none_lower` -- Row 1 (no extra moment): conserved mass forces `K >= 1 + P / (A + B + C)`.
+- L24: `theorem cap_none_attained` -- Row 1 is attained by scaling every composite class by `K = 1 + P / (A + B + C)`.
+- L33: `theorem cap_H_lower` -- Row 2 (preserve the `H` moment): the new semiprime mass `a` is at least `A + P - 2C`, so `K >= 1 + (P - 2C) / A`. The `H` moment of the original is `B + 3C`.
+- L42: `theorem cap_H_attained` -- Row 2 is attained (with `c = 0`) exactly when `3C / B <= (P - 2C) / A`.
+- L62: `theorem cap_H2_lower` -- Row 3 (preserve `H` and `H^2`): the moment equations force `c = C`, `b = B`, `a = A + P`, so `K >= 1 + P / A`.
+- L74: `theorem cap_H2_attained` -- Row 3 is attained by scaling `A` only: `K = 1 + P / A` gives `K A = A + P`.
+- L78: `theorem cap_H_le_cap_H2` -- The table is monotone from row 2 to row 3 (the extra moment costs more).
+- L84: `theorem strip_pattern` -- `(1 - H)(1 - H / 3)` reads the empty pattern exactly on strip counts `0, 1, 3`.
+- L90: `theorem three_factor_ratio_lt` -- Calibration: with `d = 1 / (2 u)`, `u = 1 + 2 / pi`, the bound `(1 - 3 d)^2 / (12 d^3)` on `C / P` is below `0.021`.
+- L106: `theorem log_one_add_four_div_pi_lt` -- With `A / P -> log (pi / 2)` replaced by the sum `(A + B) / P -> log (2u - 1) = log (1 + 4/pi)`, we have `log (1 + 4 / pi) < 0.97`, so `(A + B + C) / P < 1`...
+- L119: `theorem four_cells_twin_identity` -- Note 002, the four cells: with `T = Npp` (both sides prime), `a`, `a'` the prime marginals and `O` the opposite-parity mass, `T = (a + a' - O) / 2`.
+- L123: `theorem four_cells_parity_term` -- Note 002: `N - C = 2 O` where `C = N-- + N++ - N-+ - N+-` is the Liouville correlation.
+- L127: `theorem four_cells_pigeonhole` -- Note 002, the pigeonhole: `T >= a + a' - N`.
+- L132: `theorem prime_majority_iff` -- Note 002, the threshold: for `0 < beta < 1/2` and `sigma = log ((1-beta)/beta)`, the prime share `1 / (1 + sigma)` exceeds `1/2` iff `beta > 1 / (1 + e)`.
+- L146: `theorem corner_pointwise` -- Note 006, the corner inequality at one row. `h1, h2` are the strip counts of the two sides (values `0, 1, 3`), `p1, p2` the prime indicators (a prime has `h...
+- L158: `theorem corner_sum` -- Note 006, summed over rows: `T >= a + a' - M`.
+- L169: `theorem corner_margin_algebra` -- Note 006, the margin algebra: `4 (A + b) - (1+A)^2 - 2 (1+A) b = (1 - A) (2 b - 1 + A)`.
+- L189: `theorem nu_integral` -- Note 007: the measure `nu([y, 1/2]) = int dt / (t (1 - t)) = log ((1 - y) / y)`.
+- L220: `theorem cap_forces_twins` -- Note 007, first answer: if `P + E >= 2 nu` and `E <= (2 - delta) nu` then `P >= delta nu`.
+- L225: `theorem rigidity_identity` -- Note 007, the rigidity identity: `L = P + E + C - 2 nu`, `J = 2 nu - E - 3 C` give `P = L + J + 2 C`.
+- L230: `theorem rigidity_consequences` -- Note 007, consequences: slacks `L, J >= 0` give `2 C <= P` and `2 nu(I) - E(I) <= 3 P / 2` for the band comparison `2 nu(I) - E(I) <= 2 nu(I0) - E(I0)`.
+- L239: `theorem sigma_pointwise` -- Note 009, the exact identity `T = a + a' - M + Sigma` at one row. Types: `P` (`p = 1`), `S` (`p = 0`, `h = 0`), `1` (`h = 1`), `3` (`h = 3`). `Sigma = [SS] +...
+- L255: `theorem rigid_c_formula` -- Note 009, section 3: with `M_E = 1 + A^2 + 2 A b` and `M_O = 2 (A + b)`, `(1 + c) M_E + (1 - c) M_O = (1+A)^2 + 2 (1+A) b - c (1 - A) (2 b - 1 + A)`.
+- L274: `theorem one_param_slacks` -- Note 011: in the family `P = (1+c) P0`, `E(I) = (1-c) nu(I)`, `C = (1+c) C0` with `P0 = 1`, the slacks of 007 factor as `(1+c)` times fixed constants.
+- L283: `theorem class_price_ordinary` -- Note 014: for an ordinary character (`eps = eps_P = 1/2`) the class price is `1 + P / A`.
+- L291: `theorem octave_price` -- Note 017, the price per octave. `D m k` bounds the defect of the `m`-factor class with smallest log size at least `2^(-k)`. Hypotheses: `D 1 k <= P`, `D (m+2...
+- L324: `theorem bar_reflect` -- Note 018: complementing `S` among the other vertices reflects its bar `[w, w + a)` about `1/2` (on a bar that straddles `1/2`, the reflected bar still contai...
+- L330: `theorem triple_middle_bars` -- Note 018, triples: weights `a <= u, w`, all below `1/2`, summing to `1`. The bars `[0,a)` and `[u + w, u + w + a)` miss `1/2`, the bars `[u, u+a)` and `[w, w...
+- L337: `theorem semiprime_no_middle_bar` -- Note 018, semiprimes `a + b = 1`, `a < b`: no bar contains `1/2`.
+- L342: `theorem prime_middle_bar` -- Note 018, primes: the single bar `[0, 1)` contains `1/2`, and it is the only fixed label.
+- L355: `theorem ss_le_pp` -- Note 019, first bound: `[PP] + [SP] >= 2a` and `[SP] + [SS] <= 2a` give `[SS] <= [PP]`.
+- L360: `theorem four_cell_box` -- Note 019, the box: `[ES] + (2/3) [E1] <= (3/2) P*` with `[ES], [E1] >= 0` gives `[ES] + [E1] <= (9/4) P*`. With `E = S + 1` this is the four-cell bound.
+- L365: `theorem ES_E1_bound` -- Note 019, the `E` count: `[EP] >= 2v - (3/2) P*` and `[EP] + [ES] + (2/3)[E1] <= 2v` give `[ES] + (2/3)[E1] <= (3/2) P*`.
+- L370: `theorem mean_third` -- Note 019: mean `1/3` of the symmetric marginal gives `h - (1/3) m0 = 2` when the integrated identity `h = 2 + I` holds and `I = m0 / 3`.
+- L374: `theorem tight_M0` -- Note 021, step 1 of the S-row induction: `M0 >= 2 + I`, `M0 <= h`, `h = 2 + I` force `M0 = h`.
+- L378: `theorem unimodular_cancel` -- Door note 001: a unimodular factor cancels in `g(p a) * conj (g(p b))`.
+- L390: `def theta` -- Note 024: `theta n = sum_{d | n, d^2 < n} mu d`, as an integer.
+- L404: `def Gt` -- Note 025: the integrated Euler characteristic `G_t(n) = sum_{d | n} mu d (t - log_n d)_+`.
+- L425: `theorem bridge_cov_quarter` -- Note 025: the covariance `(P/2) (min a b - 2 a b)` at `a = b = 1/4` equals `P / 16`.
+- L429: `theorem odd_composite_energy` -- Note 025: composite odd energy `= a P / 2 - a b P` equals `(P/2)(a - 2 a b)`.
+- L433: `theorem twin_constant_factor` -- Note 025: the local constant `3 * prod_{p >= 5} (1 - 1/(p-1)^2) = 4 C_2`, with `C_2 = (3/4) * prod_{p >= 5} (1 - 1/(p-1)^2)`.
+- L438: `def tcut` -- Note 030: cutoffs `t = (1, 3, 5, 7) / 16`.
+- L440: `def wcut` -- Note 030: weights `w = (1, 1, 1, 1/4)`.
+- L442: `def zcut` -- Note 030: test vector `z = (1, -1, 1, -1/2)`.
+- L445: `theorem zBz_value` -- Note 030: `z^T B z = 7/64` for the Gram matrix `B_ij = min (t_i, t_j)`.
+- L450: `theorem weighted_kernel_value` -- Note 030: `sum_i w_i (t_i - 2 t_i^2) = 155 / 512`.
+- L456: `theorem four_cutoff_box` -- Note 030: the boxed inequality. With `E = 155 c / 512 + d`, `P = 2 c`, and `-7c/64 <= d <= 7(1-c)/64`, we get `99 P <= 1024 E <= 112 + 99 P`.
+- L464: `theorem model_energy` -- Note 030: the twin-free projection model has diagonal entries `1/32` (three times) and `1/16`, and weighted energy `7/64 = 112/1024`.
+- L468: `theorem model_entries` -- Note 030: the diagonal entries: `(1/16)^2 / (1/8) = 1/32` and `(1/4)^2 = 1/16`.
+- L472: `theorem full_eh_value` -- Note 030: the 025 value at `P = 1` is `155/1024`, and `112/155` is the fraction asked.
+- L483: `def Kker` -- Note 034: the covariance kernel `K_P` on the unit square.
+- L488: `theorem three_blocks_sum` -- Note 034 section 2: the three row blocks add up to `min (a, b)` for `a <= b <= 1/2`: prime `P a b`, even `(1 - P/2) a`, odd `(P/2) (a - 2 a b)`.
+- L492: `def grid` -- Note 034: the grid `1/8, 3/8, 5/8, 7/8` and two test vectors.
+- L494: `def vAlt` -- Alternating test vector.
+- L496: `def vSym` -- Symmetric mass-zero test vector.
+- L500: `theorem grid_form_alt` -- Note 034 section 2, necessity on the grid: the alternating vector gives `P / 2`, so positive semidefiniteness forces `0 <= P`.
+- L508: `theorem grid_form_sym` -- Note 034 section 2, necessity on the same grid: the vector `(1, -1, -1, 1)` gives `1 - P/2`, so positive semidefiniteness forces `P <= 2`.
+- L516: `theorem odd_composite_cap` -- Note 034 section 3: from the energy bound `a^2 N <= (P/2)(a - 2 a^2)` with `a > 0`, `N <= ((1 - 2a) / (2a)) P`. At `a = 1/4` this is `N <= P`.
+- L522: `theorem semiprime_lower` -- Note 035: from `P + M + C >= L` and `M + 3 C <= J` we get `M >= 3 L / 2 - J / 2 - 3 P / 2`.
+- L526: `theorem log_identity_035` -- Note 035: `(24/7) log (5/2) - (8/7) log (10/3) = (8/7) log (75/16)`.
+- L538: `theorem drought_ceiling` -- Note 035: the drought ceiling `112 - 9/25 = 111.64`.
+- L555: `theorem modulus_product_le` -- Note 039: for `A, B` in `[0, 2]`, `A B <= (A^2 + B^2)/2 - (B^2 - A^2)^2 / 32`.
+- L565: `theorem cos_product_le` -- Note 039, the angle form: for `c1, c2 = cos x, cos y` in `[-1, 1]`, `sqrt (2 - 2 c1) * sqrt (2 - 2 c2) <= 2 - c1 - c2 - (c1 - c2)^2 / 8`.
+- L589: `def t3` -- Note 043 section 2, hand witness at level `0.84`: cutoffs `(0.10, 0.26, 0.42)`.
+- L591: `def z3` -- Weights from tails `T = (1, -1, 1)`: `z = (2, -2, 1)`.
+- L594: `theorem hand_ceiling` -- Note 043: the ceiling `z^T B z = 0.42`.
+- L599: `theorem hand_truth` -- Note 043: the truth `(1/2) sum z_i^2 g(t_i) = 0.4432` with `g(t) = t - 2 t^2`.
+- L604: `theorem hand_separates` -- Note 043: ceiling `0.42 < 0.4432` truth, so the test separates `P = 0` from `P = 1`.
+- L607: `theorem two_cutoff_ceiling` -- Note 043 section 2, two cutoffs `t, t - h` with `z = (1, -1)`: the ceiling is `h`.
+- L613: `theorem two_cutoff_truth` -- Note 043 section 2, truth at `t = 1/4 + h/2`: `g(t) + g(t - h) = 1/4 - h^2`, so `(1/2)(g(t) + g(t-h)) = 1/8 - h^2/2`.
+- L619: `theorem two_cutoff_ratio_ge` -- Note 043 section 2, a possible factor-2 slip: the ratio ceiling over truth for two cutoffs is `h / (1/8 - h^2/2) >= 8 h`, so the two-cutoff slope is `8h` and...
+- L641: `theorem Kker_eq` -- Note 047: `K_P (s, t) = min (s, t) + (P - 1) (s + t - 1)_+`.
+- L655: `theorem divisor_poly_functional_eq` -- Note 047: the functional equation of the divisor polynomial, factor by factor: `1 - x = - x * (1 - x^{-1})` for `x != 0`, hence `prod (1 - x_i) = (-1)^k (pro...
+- L666: `def t48` -- Note 048: the cutoffs `(a, t, c)` at level `theta = 0.82925`, `h = 0.17075`.
+- L668: `def T48` -- Note 048: tails `T = (0.745, -1, 0.86)`.
+- L670: `def z48` -- Note 048: `z_i = T_i - T_{i+1}`.
+- L673: `theorem grid48_gaps` -- Note 048: gap condition `t_{i+1} - t_i = h` and last cutoff `theta / 2`.
+- L677: `theorem tails48` -- Note 048: tails agree with `z`: `T_3 = z_3`, `T_2 = z_2 + T_3`, `T_1 = z_1 + T_2`.
+- L681: `theorem beta48` -- Note 048: `beta = z^T B z` equals the tail form `sum (t_j - t_{j-1}) T_j^2 = 0.337622903125`.
+- L685: `theorem beta48_tail` -- Note 048: the tail form agrees with the double sum.
+- L689: `theorem A48` -- Note 048: `A = sum b(t_i) z_i^2` with `b(t) = t (1/2 - t)` equals `0.337327191490234375`.
+- L693: `theorem beta_sub_A48` -- Note 048: `beta - A < 0.0003`.
+- L696: `theorem plateau48` -- Note 048: the plateau of `Z`, `sum z_i t_i = 0.030573125`.
+- L702: `theorem gain48` -- Note 048: the semiprime gain integral `int_0^{0.03} 2 x (0.94 - P - 25 x / 0.86) dx = 0.94 * 0.03^2 - (50/0.86) * 0.03^3 / 3 - P * 0.03^2` exceeds `0.00032 -...
+- L705: `theorem separation48` -- Note 048: the gain beats the deficit: `beta - Q <= beta - 0.00032 < A` at `P = 0`.
+- L714: `theorem tent_numbers` -- Note 054: the tent `H` for `g = h^{-1/2}` on `(3/8, 7/16)`, `-g` on `(7/16, 1/2)`: `H(b)^2 = h / 4 = 1/32` and `int H^2 = 2 * (1/16) * H(b)^2 / 3 = 1/768`.
+- L720: `theorem reserve_trace_lt_one` -- Note 054: at `rho = 7/8` the bound `0.82 + (rho / (1 - rho)) / 90 = 0.82 + 7/90` is below `1`.
+- L736: `def M3` -- Note 056: the half-integer grid `t = (1/12, 1/4, 5/12)`, `h = 1/6`, `lambda = 1`, `D = diag (5/144, 1/16, 5/144)`, `N = 3`, and the matrix `M - lambda D` wit...
+- L741: `theorem det_N3` -- Note 056: `det (M - lambda D) = -13 / 331776` at `N = 3`, nonzero, so `lambda = 4h/(1-2h)` is not an eigenvalue of the admissible problem there.
+- L749: `def aLeg` -- Note 062: `a_l = l (l - 1) / ((l + 1) (l + 2))`.
+- L753: `def cPair` -- Note 062: the value `c_l (z)` of the recurrence `c_{l+1} = a_l c_{l-1} + (1 - a_l) z c_l`, returned as the pair `(c_l, c_{l+1})`.
+- L758: `def dPair` -- Note 062: the derivative pair at `z = 1`, `(c_l'(1), c_{l+1}'(1))`.
+- L764: `theorem cPair_one` -- Note 062: `c_l (1) = 1` for every `l`, by induction.
+- L782: `theorem smooth_share_integrals` -- Note 075: with `d_2 (x) = 60 x^2 (1-x)^3`, the integral `60 int_0^1 x (1-x)^3 dx` equals `3 = 2 H_2`, and `60 int_{1/2}^1 x (1-x)^3 dx = 9/16`.
+- L803: `theorem one_sub_aLeg` -- The coefficient identity linking the two recurrences: `1 - l (l - 1) / ((l + 1) (l + 2)) = 2 (2 l + 1) / ((l + 1) (l + 2))`.
+- L812: `def lamPair` -- Island 1's recurrence `(j+1)(j+2) lam_{j+1} = 2 t (2j+1) lam_j + j (j-1) lam_{j-1}` in pair form, returning `(lam_j, lam_{j+1})`.
+## `ConferenceNotes.Conf2Round04.Island1` (113 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Conf2Round04/Island1.lean`)
+- L16: `def dens` -- Room 001 density constant for `m` colors, moments `M`.
+- L21: `theorem dens_one` -- One color: `-4 M_0 M_1` (recovers 031).
+- L25: `theorem dens_two` -- Two colors: `-2 M_0 M_2 - 4 M_1^2` (divisor and complement).
+- L29: `theorem dens_three` -- Three colors: `-(2/3) M_0 M_3 - 6 M_1 M_2`.
+- L34: `theorem dens_eq_binomial` -- Normalized moments `a_k = M_k / k!` give `dens = -2 sum C(m,k) a_k a_{m-k}`.
+- L46: `theorem operator_binomial` -- The operator form: `T = I_1 + I_2` on the tensor square, `I_1, I_2` commute, so `T^m = sum C(m,k) I_1^k I_2^(m-k)` (iteration step of room 001).
+- L53: `theorem dens_nonpos` -- Sign: with all moments nonnegative the constant is nonpositive.
+- L62: `theorem dens_neg` -- Strict sign: `M_0 M_m > 0` forces `dens < 0`.
+- L85: `theorem log_five_halves_gt` -- Lower bound `0.9155 < log (5/2)`.
+- L104: `theorem log_five_halves_lt` -- Upper bound `log (5/2) < 0.917`.
+- L112: `theorem twin_margin` -- Room 004 margin: with `b = log (5/2)`, `4 b - b log (7/2 - 3/(2b)) > 3.09`.
+- L139: `theorem buchstab_cap` -- `0.57`-cap of room 004: `(1 + log (u-1))/u <= 0.57` for all `u > 1` (the note states `[2,3]`, the tangent argument needs only `u > 1`).
+- L159: `theorem bill_floor` -- Bill floor for `k >= 5` prime factors: `C(k,2) D - (k-1) tau >= 10 D - 4 tau` whenever `0 <= D` and `tau <= 9D/2` (here `D ~ 1/2`, `tau = log_X n ~ 1`).
+- L169: `theorem twin_density_positive` -- Final inequality of room 004: lower sieve minus Jensen bound exceeds `3.08 + 0.01`.
+- L180: `theorem secant_bound` -- Secant bound on `[0, 3/2]` for the four-factor integrand `1/(3+E)`.
+- L186: `theorem four_E_le` -- Four factors on the simplex `sum y = 2`: `E = sum_{i<j} y_i y_j <= 3/2`.
+- L192: `theorem four_prod_ge` -- `prod (1 + y_i) >= 3 + E` on the simplex `sum y = 2` (nonnegative `y`).
+- L201: `theorem five_prod_ge` -- Five factors on `sum y = 1`: `prod (1 + y_i) >= 2`.
+- L223: `theorem tail_constants` -- Tail constants of room 005: four-factor `11/135`, five-factor `1/960`.
+- L229: `theorem mean_E_four` -- Mean of `E` on the simplex `sum y = 2` in four variables: `6 * (4/20) = 6/5`.
+- L232: `theorem reduction_floor` -- Reduction floor of room 005: `4 log 2 - 4 (11/135 + 1/960) > 2.44`.
+- L239: `theorem log_five_halves_lt_tight` -- Tight upper bound `log (5/2) < 0.9163`.
+- L247: `theorem log_sqrt_ten_sub_one_lt` -- `log (sqrt 10 - 1) < 0.7713`.
+- L259: `theorem benchmark_lt` -- Benchmark of room 005: `log 5 + log(5/2) log(sqrt 10 - 1) < 2.32`.
+- L273: `theorem overshoot_gap` -- Gap to the benchmark: `2.44 - 2.32 = 0.12` twin units.
+- L280: `theorem shift_fibre_window` -- `delta = 1/40`, `lambda = beta = 1/10`: window `delta < min`, `lambda + 2 beta < 1/3`, the pair product `X^(2/3)` clears every `theta < 2/3`, the sieve param...
+- L292: `theorem shell_triple` -- Shell exponents of room 008 (k = 3): `e1 in I1`, `e2 in I2` and `e1+e2+e3 = 1` force `e3` into `I3`, and every pair of the three primes has exponent sum `> 2...
+- L300: `theorem shells_ordered` -- The three shells are pairwise disjoint and ordered.
+- L305: `theorem shell_above_delta` -- Shell primes exceed `X^delta`, `delta = 1/4 - eta`, once `eps < eta`.
+- L309: `theorem sieve_s_gt_two` -- Linear-sieve parameter `s = (1/2 - eta)/(1/4 - eta) > 2` for `0 < eta < 1/4`.
+- L315: `theorem dens_tent` -- Moments of the tent `v(u) = u(1-u)` on `(0,1)`: `M_k = 1/((k+2)(k+3))`. Room 001's constant for two colors equals `-2/45` there (room 008, section 2).
+- L320: `theorem W_integral` -- `int_0^1 W(u) v'(u)^2 du = 9/140` for `v = u(1-u)`, with `W` of room 008.
+- L334: `theorem contrast_ratios` -- Contrast ratios of room 008: `R = 56/81`, ratio of E minus to E zero is `109/81`, of E minus to E plus is `109/53`.
+- L342: `theorem prime_mass_ratio` -- Mass ratio `(4u^2 - (8/3)u^3)/(4/3) = 3u^2 - 2u^3`.
+- L346: `theorem g_energy` -- The integral `int_0^{1-u} 4u^2 + int_{1-u}^1 4(1-t)^2` collapses to `4u^2 - (8/3)u^3`.
+- L350: `theorem rough_mass_values` -- Rough mass at `eta = 1, 1/2, 1/10` for `alpha = 0.008` (room 009 regime).
+- L360: `theorem alpha_vs_theta` -- `theta > 1/3` and `theta + 2a + 4 alpha < 1` give `2 alpha < (1-theta)/2 < theta`.
+- L367: `theorem L5_facts` -- `L_5` has mean one over multiples of six, the avoidance probability is `3/5`.
+- L373: `theorem threshold_sqrt` -- `2.44 - sqrt 5.90 > 0.01`.
+- L379: `theorem local_log_bound` -- Log of the local product: `4 (5^-3 + 1/(4 * 25)) = 0.072`.
+- L382: `theorem exp_072_lt` -- `exp 0.072 < 1.0756`.
+- L391: `theorem heuristic_product_lt` -- `2.32^2 exp(0.072) < 5.79`, hence `< 5.90`.
+- L399: `theorem window_012` -- `beta = 1/5`, `delta = 1/12`: pick `lambda = 1/11 in (delta, beta)` with `lambda + 2 beta < 1/2`. The choice `lambda = beta` of room 007 would give `3/5 > 1/2`.
+- L409: `theorem local_weight_factor` -- Euler factor of `w_h` at a prime `p >= 5`: the sum over `p`-parts of `h` is exactly one.
+- L418: `theorem local_weight_two_three` -- Factors at `2` and `3`: `(1-1/p) * 1/(p-1) = 1/p`, so the product is `1/6`.
+- L423: `theorem third_difference_quadratic` -- Door 001: the alternating sum over subsets of three parts kills every quadratic.
+- L429: `theorem two_part_score` -- Door 001: two residual parts, one per color, on `h = h0 - C x^2/2` score `-C s1 s2`.
+- L436: `theorem simplex_s2s2` -- Door 001 reference density: `int_{s1+s2<=1} s1^2 s2^2 = 1/180` (scales as `(ca)^6`).
+- L450: `theorem beta_weight` -- Door 001: the Beta weight `Gamma(3) Gamma(3)/Gamma(7) = 4/720 = 1/180`.
+- L454: `theorem plateau_contains_support` -- Room 014: for `1/5 < b < 1/3` and `eps < 1/12` the bump support `s(1/2 +- eps)` sits inside the convolution plateau `[b s, (1-b) s]`, so the rectangle integr...
+- L459: `theorem plateau_value` -- Room 014: the plateau height times the unit-scaled square norm.
+- L463: `theorem support_below_a` -- Room 014: support below `a` when `s < 2a/(1+2 eps)`.
+- L469: `theorem chord_sq_bounds` -- Room 014: `A <= 4 d` since `0 <= |1 - e^{i t}|^2 = 2 - 2 cos t <= 4`.
+- L477: `theorem alpha_sums` -- Exponents `alpha = (1/4 - 3e, 1/4 - e, 1/4 + 0.8e, 1/4 + 3.2e)` sum to one, and the six pair sums are sorted with consecutive gaps at least `0.4 e`.
+- L493: `theorem triple_exponents` -- Triple exponents `1 - alpha_i` exceed `3/4 - 8 eps`.
+- L497: `theorem bin_product` -- Four bins at ratio `(1.001, 1.002)`: the product lies in `(1.004, 1.009)`.
+- L501: `theorem parity_cube` -- Parity-cube indexing of room 016: all pair sums of the four bin indices are `+-x, +-y, +-z`.
+- L514: `theorem completions_count` -- Completions of a middle pair `(a3, a4)`: the free index `a1` ranges over an interval of length `2M + 1 - |a3 - a4|`, between `M + 1` and `2M + 1` when `|a3 -...
+- L524: `theorem k4_tallies` -- Row tallies of the `k = 4` assembly: `|A_+| = |A_-| = 12 |U_4|` and divisor `p_i` count `3 = 3`.
+- L528: `theorem window_016` -- Window upgrade of room 016, section 1.
+- L535: `theorem sine_cutoff_constant` -- Room 016 section 3: the sine cutoff constant `pi^2/8 = 1.2337` beats `3/2`.
+- L543: `theorem buchstab_saving` -- Saving per unit on `(1/5, 21/100]`: at least `2 rho/(0.21 * 0.30 * 0.31)`.
+- L570: `theorem saving_exceeds_one` -- The interval length `1/100` times the saving constant exceeds one.
+- L573: `theorem deficit_bound` -- Deficit at `tau = 1/4 + rho/64`: `4 log((1/4 + rho/64)/(1/4 - rho/64)) <= 0.51 rho`.
+- L588: `theorem window_product_nonneg` -- Room 019: `(K-11)(K-12) >= 0` for every integer `K`.
+- L594: `theorem window_quadratic` -- Room 019: hence `K(K-1) >= 22 K - 132`.
+- L599: `theorem window_mean_bound` -- Room 019: from `(1/25) sum pi K(K-1) <= b` with `sum pi = 1`, `sum pi K = 5 S`: `S <= (25 b + 132)/110`.
+- L604: `theorem window_threshold` -- Room 019: `b = 5.40` gives `267/110 < 2.43`, the largest admissible `b` is above `5.42`.
+- L611: `theorem floor_squared` -- Exact tail value of room 005 is above `2.4424`, and `2.4424^2 > 5.90` (librarian's floor).
+- L621: `def cyc` -- Cycle counts of `S_3`, `S_4`, `S_5` (cycles including fixed points): exactly `(k-1)!` one-cycle rows and `k!/2` rows of odd cycle count, so a fraction `2/k`...
+- L624: `theorem cycle_counts_three`
+- L629: `theorem cycle_counts_four`
+- L637: `theorem cycle_counts_five`
+- L643: `theorem prime_fraction_blocks` -- Fractions `(k-1)!/(k!/2) = 2/k` for `k = 3, 4, 5`, and block sizes `N = sum C(k,j)(j-1)!`.
+- L650: `theorem shift_prime_exponents` -- Room 020 exponents: `E in (X^(2b/3), X^(3b/4))` exceeds `X^(b/2)` and `E^2 > X^b`, `E < X^b`.
+- L656: `theorem cover_exponent` -- Room 020: a product covering `k-1` of the `k` labels exceeds `X^theta` when `eps < ((k-1)/k - theta)/(k-1)`.
+- L668: `def cnt` -- Count of permutations of `Fin j` with `a` fixed points (small) and `b` longer cycles (large).
+- L673: `def recRhs` -- Signed right side of the triangular recurrence of room 023, in permutation counts.
+- L681: `theorem cycle_recurrence_three` -- Room 023 recurrence `(b+1) P_{a,b+1} = sum ...` holds exactly for uniform permutations, `j = 3` (counts, so the common factor `1/j!` cancels).
+- L685: `theorem cycle_recurrence_four`
+- L689: `theorem cycle_recurrence_five`
+- L694: `theorem single_cycle_and_identity` -- Single-cycle mass `(j-1)!` out of `j!` (probability `1/j`), all-small mass `1` (identity).
+- L701: `theorem k_window` -- `k = ceil(1/sigma)`: `1/k <= sigma < 1/(k-1)`, so a `u` with `sigma < u < 1/(k-1)` exists, and `j u > 1`, `(k-1) u < 1` force `j >= k`.
+- L720: `theorem letters_ge_k` -- With `(k-1) u < 1` and `j u > 1`, `j > k - 1`, hence `j >= k` for naturals.
+- L731: `theorem prime_fraction_le` -- Plus prime fraction `(1/j)/(1/2) = 2/j <= 2/k` for `j >= k`.
+- L741: `theorem attain_margin` -- Attainment margin: for `k >= 3`, `sigma < 1/(k-1) < 2/k`, for `k = 2`, `sigma < 1 = 2/k`.
+- L751: `theorem chordal_coloring_count` -- Chordal example (triangle `0,1,2` with pendant `3` on `1`), elimination order `3,0,1,2` with later-neighbor counts `1,2,1,0`: proper colorings with `x` color...
+- L759: `theorem hyperedge_coloring_count` -- Three factors that fit pairwise but overflow together: one hyperedge `{0,1,2}`, colorings with not all three equal number `x^3 - x`, which vanishes at `x = 0...
+- L764: `theorem cubic_roots` -- `z^3 - z = z (z-1)(z+1)`: roots `0, 1, -1`, coefficient of `z` is `-1 < 0`.
+- L768: `theorem rising_factorial_linear` -- Rising factorial: `prod_{j<k+1} (z + j) = z * prod_{j<k} (z + (j+1))`, and the cofactor at `z = 0` is `k!`, so the coefficient of `z` in `prod_{j<k+1}(z+j)/(...
+- L778: `theorem factorial_ratio` -- Mass fraction `1/k`: `k!/ (k+1)! = 1/(k+1)`.
+- L784: `theorem bernoulli_factor` -- An extra Bernoulli factor `(z + d)/(1 + d)` with `d >= 0` cannot increase the coefficient of `z` of a polynomial `P` with `P(0) = 0`: new linear coefficient...
+- L788: `theorem cycle_index_translation` -- Door 002: translation `p_i -> p_i - 1` sends `h_n` to `h_n - h_{n-1}` (cycle indices, `n <= 4`).
+- L801: `theorem door002_cap` -- Door 002: plus prime fraction `2 c / M <= 2 / ceil(M/s)` when `c <= M / ceil(M/s)`.
+- L812: `theorem quad_coeffs` -- Coefficients of `z (z+1)...(z+k-1) (A + B z + C z^2)` for `k = 3, 4, 5`: the `z`-coefficient is `(k-1)! A`, the top two are `B + C C(k,2)` and `C`.
+- L827: `theorem cap_iff` -- General `k`: with `f = (k-1)!`, `k f (A+B+C) = 1`, `P1 = f A`, `P_{k+1} = B + C(k,2) C`, `P_{k+2} = C`: the cap `P1 <= 1/k` is equivalent to `P_{k+1} >= (C(k...
+- L846: `theorem deficit_pigeon` -- Pigeonhole for the three candidate light-pair complements: nonnegative sum `< 3`.
+- L852: `theorem deficit_total` -- Deficits of `k + 2` weights `<= 1` with total weight `> k - 1` sum below `3`.
+- L856: `theorem light_pair_bounds` -- Light-pair bounds `10, (N-1)+3, 2N-3` with `N = k + 2` are at most `2k + 2` for `k >= 4`, and `C(k+2, 2) - (2k + 2) = C(k, 2) - 1`.
+- L862: `theorem k3_closing` -- Room 027, `k = 3`: `10 P5 - V <= 3 P4` and `V <= P4` give `P4 >= (5/2) P5 >= 2 P5`.
+- L867: `theorem four_factor_light` -- Four factors of total weight above two: complementary pairs cannot both be light.
+- L877: `theorem universal_majority` -- Weight example: `0 < a`, `n <= N`, `7 (N - k + 1) <= a N` and `a t < n - k + 1` give `7 t < n`, hence `s = n - t >= 6 t`.
+- L885: `theorem choose_mul_factorial_le_pow` -- `C(m,j) j! <= m^j`.
+- L890: `theorem geom_third` -- Geometric sum `sum_{j=1}^{m} (1/3)^j <= 1/2`.
+- L904: `theorem root_sum_bound` -- Root-bound step of room 029: if `m x <= 1/3` then `sum_{j=1}^m C(m,j) j! x^j <= 1/2` (here `x = 2/|q|` and `|q| > 6 m`).
+- L915: `theorem root_threshold` -- `|q| > 6 m` gives `m * (2/|q|) <= 1/3`.
+- L923: `theorem falling_linear_coeff` -- Linear coefficient of the falling factorial: `prod_{i<j} (0 - (i+1)) = (-1)^j j!`, so a partition into `j+1` allowed blocks contributes `(-1)^j j!` to `[q] c...
+- L933: `theorem falling_to_rising` -- Sign reversal: `prod_{i<s} (-z - i) = (-1)^s prod_{i<s} (z + i)` (room 029, shifted summand).
+- L943: `theorem conjugate_pair_positive` -- Conjugate pair of roots in the open left half-plane: `(z-r)(z-conj r) = z^2 - 2a z + a^2 + b^2` has positive coefficients when `a < 0`.
+- L950: `theorem shift_left_half_plane` -- Shift: roots `r` of `chi_T` with `|r| <= 6(t-1)` give `z = -r - s` with real part `< 0` once `s >= 6 t`.
+- L961: `theorem example_total_weight` -- Room 031/032 example: with `eps = 1/(10k)`, `k >= 12`, `1 <= h <= k/12`, the total weight `W = k - (2k + 2 - 4.5 h) eps` lies in `(k - 1, k)`.
+- L978: `theorem example_pair_pattern` -- The pair-fitting pattern of the example, in units of `eps`: buffer `1 - 5 eps` fits with one tiny vertex but not with two, `1 - 2 eps` is joined to every `4....
+- L984: `theorem no_tiny_fill` -- No tiny subset sum `(a + 4.5 b) eps` equals the spare capacities `2 eps` or `5 eps`.
+- L988: `theorem geom_partial` -- Geometric partial sums `sum_{j=1}^m y^j <= y/(1-y)` for `0 <= y < 1`.
+- L1007: `theorem room031_series` -- Room 031's bound `13/15`: at `x = h/k = 1/12` the series `sum_{r>=2} 2^(r+1) (x^(r-1) + x^r) = 4 (1+x) * (2x/(1-2x)) = 13/15` exactly (tight).
+- L1012: `theorem door003_constants` -- Door 003: `x = 15 (t-1)/(11 |q|) < 2/5` once `|q| > 75 (t-1)/22`, at `x = 2/5`, `1 - x^2/(1-x) = 11/15`, and `(15/11)(5/3) = 25/11 < 75/22`.
+- L1018: `theorem door003_monotone` -- Monotone step: for `0 <= x <= 2/5`, `1 - x^2/(1-x) >= 11/15`.
+## `ConferenceNotes.Conf2Round04.Island2` (50 theorems/lemmas, 42 defs, `lean-notes/ConferenceNotes/Conf2Round04/Island2.lean`)
+- L24: `noncomputable def Zc` -- Conditional expectation `Z(b) = E_0[Y | V = b]` in the finite model (division by an empty fiber gives `0`).
+- L28: `theorem Zc_mul_fiber` -- Fiber identity: `Z(b) * T(b) = S(b)`, also on a null fiber (needs `p >= 0`).
+- L41: `theorem sum_comp_fiber` -- Sum over `Omega` of `F` read through `V`: fiberwise decomposition of `p * f(V)`.
+- L52: `theorem EYZ_eq_EZZ` -- `E_0[Y Z(V)] = E_0[Z(V)^2] = I`: `Z` is the orthogonal projection of `Y`.
+- L61: `theorem EZ_eq_EY` -- `E_0[Z(V)] = E_0[Y]`: the tower property.
+- L70: `def tilt` -- The tilted weight `q = p (1 + (1 - P) Y)`.
+- L73: `theorem EP_Z` -- Note 001: `E_P Z = (1 - P) I` when the reference has zero parity bias `E_0 Y = 0`.
+- L86: `theorem tilt_mass` -- Total tilted mass is `1` when `E_0 1 = 1` and `E_0 Y = 0`.
+- L96: `theorem two_row_energy` -- Note 001, boxed identity: two independent rows under the `P`-tilt give `E_P[1 - Z(V_1) Z(V_2) / I^2] = P (2 - P)`, for `I = E_0 Z^2 != 0`.
+- L120: `theorem gram_det` -- Note 001: the two-mode Gram matrix with diagonal one and off-diagonal `1 - P` has determinant `P (2 - P)`.
+- L124: `theorem two_row_energy_zero_iff` -- The energy vanishes exactly at the pure parities `P = 0` (even) and `P = 2` (odd).
+- L133: `def pW` -- Concrete witness: `Omega = Fin 4`, `Y = (+,-,+,-)`, `V = (0,0,1,1)`.
+- L134: `def YW`
+- L135: `def VW`
+- L138: `def ZW` -- Fiber conditional expectation of the witness, exact rational.
+- L143: `def twoRowWitness` -- Exact rational sweep of the boxed identity on the witness: `I = 1/15` and `E_P[1 - Z Z' / I^2] = P (2 - P)` for several `P`.
+- L159: `theorem reflect_overlap` -- The overlap of `[0, s]` with the reflected `[0, t]`, i.e. `[1 - t, 1]`, has measure `max 0 (s + t - 1)`: this is `<w_s, J w_t>` for `w_s = 1_[0,s]`, `(J f)(x...
+- L173: `theorem reflect_indicator` -- The reflected indicator `x |-> 1_[0,t] (1 - x)` is the indicator of `[1 - t, 1]`.
+- L186: `theorem KP_inner` -- Note 034/047 in operator form: `<w_s, w_t> + (P - 1) <w_s, J w_t> = min s t + (P - 1) max 0 (s + t - 1) = K_P (s, t)`.
+- L223: `theorem bessel_orth` -- Bessel for orthogonal vectors in the weighted space `L^2(w)`: if `g_i` are pairwise orthogonal and `E[F g_i] = E[g_i^2]` (each `g_i` is a projection of `F`),...
+- L263: `theorem variance_budget` -- Note 005, variance budget: if `F` has `|F| <= 1`, `E F = P - 1`, and `Q_1, ..., Q_k` have mean `2 - P`, pairwise orthogonal fluctuations, and `m - Q_i` is th...
+- L301: `theorem signed_martingale_step` -- The signed martingale step of note 005: if `E[Q_{j+1} | past] = 2 - Q_j` then `F_j = (-1)^j (Q_j - 1)` satisfies `E[F_{j+1} | past] = F_j`.
+- L312: `def prodW` -- Product weights of `k` independent draws.
+- L315: `theorem prodW_total` -- Total product weight is `1`.
+- L322: `theorem prodW_none` -- Probability that no one of `k` independent draws lies in `S` is `(1 - f)^k`, `f = w(S)`.
+- L342: `theorem eq_one_of_mean_one` -- Pointwise: if the conditional mean of `F` on a null-positive event is `1` and `|F| <= 1`, then `F = 1` at every point of positive weight there.
+- L364: `theorem empty_columns` -- Note 005, empty columns: if `|F| <= 1` and `F = 1` whenever some draw lies in `S` (reciprocal mass `f`), then `E F >= 1 - 2 (1 - f)^k`, i.e. `P >= 2 (1 - (1...
+- L392: `theorem small_det` -- Note 006, (3.10) forward: `mn - c = a h` and `rs - c = b h` give `b mn - a rs = c (b - a)`. Nothing singles out `c = 1`.
+- L398: `theorem small_det_converse` -- Note 006, (3.10) converse: for coprime `a, b` with `a != 0`, the determinant equation gives a common `h` with `mn - c = a h` and `rs - c = b h`.
+- L412: `theorem small_det_needs_coprime` -- Red witness for the converse: coprimality is needed. `a = 2`, `b = 4`, `c = 1`, `mn = 2`, `rs = 3` satisfy the determinant equation, but `2 = 2 h + 1` has no...
+- L431: `theorem shared_hidden_energy` -- Note 011, section 2: two rows share a hidden block `H` (parity `Yh`, score `z`) and carry conditionally independent visible marks `f1`, `f2` with `E[f_i | H]...
+- L478: `theorem shared_hidden_visible_only` -- Specialization `z = 1`: `E_P[1 - f_1 f_2] = P (2 - P)` under the joint tilt.
+- L493: `theorem shared_hidden_cov_nonneg` -- Sign of the covariance in 007 section 4: with marginals `E_P Z_i = (1-P) I` and joint `E_P Z_1 Z_2 = (1-P)^2 I`, the covariance is `(1-P)^2 I (1 - I) >= 0` f...
+- L502: `theorem exp_le_one_div` -- `exp t <= 1 / (1 - t)` for `t < 1`.
+- L509: `theorem log_three_halves_ge` -- `log (3/2) >= 0.397`, by `exp (0.397) = exp (0.397 / 16)^16 <= (1 / (1 - 0.397 / 16))^16 <= 3/2`.
+- L521: `theorem twin_positivity` -- Note 012: the positivity criterion. If the sieve gives `P + S >= 2 log (3/2)` and the pair bound gives `S^2 <= 1.30 (log 2)^2`, then `P > 0`.
+- L533: `theorem local_constant_bound` -- Note 012, heuristic constant: `(1 + 4 / ((5-1)(5-2)^2)) * exp 0.072 < 1.21`, where `sum_{j >= 5 odd} 4 / j^3 <= 0.072` bounds the log of the rest of the prod...
+- L554: `def sharedWitness` -- Numeric witness for `shared_hidden_energy`: `H = A = B = Fin 2`, `pH = (1/3, 2/3)`, `Yh = (1, -1)`, `z = (1, 1/2)` (so `I = 1/2`), uniform symmetric marks `f...
+- L572: `theorem energy_symm` -- Notes 013, 015: the energy `P (2 - P)` is symmetric about `P = 1`, so it cannot separate drought `P = 0` from its mirror `P = 2`.
+- L576: `theorem P_ge_of_energy` -- Notes 014, 015: an energy lower bound `P (2 - P) >= c` is a lower bound on `P`: `P >= 1 - sqrt (1 - c)` for `P <= 1`.
+- L589: `theorem weighted_deficit_le` -- Note 014, section 3: under the cap `Q <= 2`, no selection `0 <= w <= 1` beats the full average: `E[w (2 - Q)] <= E[2 - Q]`.
+- L598: `theorem deficit_mean` -- Note 014: the mean deficit is `P` when `E Q = 2 - P`.
+- L606: `theorem drought_rigidity` -- Note 014, section 2: drought rigidity. If `Q <= 2` and the mean deficit is `0` (`P = 0`), then `Q = 2` at every point of positive weight, not only on average.
+- L623: `theorem column_energy_identity` -- Notes 017, 022: two rows drawn independently given the hidden column `D` have `E[1 - B_1 B_2] = 1 - E[m(D)^2]` with `m(D) = E[Y | D]`, and by variance decomp...
+- L637: `theorem column_energy_zero` -- Note 022: if the column predicts the parity exactly (`m = +-1`) and the mean is zero, the energy is `0` although `P = 1`: the value `P (2 - P) = 1` is lost e...
+- L645: `theorem local_weight_mean_one` -- Note 019: the weight `R_w` factor at a prime `p` has mean one over `h mod p`: `(1/p) * 1/(1 - 2/p) + ((p-1)/p) * (1 - 2/(p-1))/(1 - 2/p) = 1`.
+- L658: `theorem local_second_moment_ratio` -- Note 012, local heuristic: with local density `a = 1` on `p | h` (probability `1/p`) and `a = (p-3)/(p-1)` otherwise, `E[a^2] / E[a]^2 = 1 + 4 / ((p-1) (p-2)...
+- L673: `theorem local_factor_removed` -- Note 019: dividing by the weight `R = a / E a` removes the local inflation: `E[a^2 / R] = (E a)^2`, so the local factor of `B_w` is `1`.
+- L688: `theorem cheb_abs_le_one` -- `|T_n (x)| <= 1` on `[-1, 1]`.
+- L696: `theorem cheb_at_cos_pi_div` -- Note 018: `H(1) = T_m (cos (pi / m)) = -1`, the sign switch at one prime.
+- L705: `theorem cheb_at_cos_pi_div_two_mul` -- Door note 001: `F(0) = T_m (cos (pi / (2 m))) = 0`, the zero at the empty column.
+- L713: `theorem switch_23_condition` -- Note 018: `K = 205`, `m = 23` satisfy `K (1 - cos (pi / m)) <= 2`.
+- L723: `theorem door_numeric` -- Door note 001: numerics for `m = 20`, `K = 205`: `K (u - v) < 1.9` and `u > 0.99` and `v <= u`, with `u = cos (pi / 40)`, `v = cos (pi / 20)`. Hence `K (u -...
+- L754: `theorem door_switch_bound` -- Door note 001: for `m = 20`, `K = 205`, the switch `g = (R - B) F(j) / j`, `j = R + B <= 205`, `F(j) = T_20 (u - (u - v) j)`, satisfies `|g| <= 1`.
+- L788: `def chebT` -- `T_m (x)` by the three-term recurrence, in `Float`.
+- L800: `def doorOk` -- Door note 001's sufficient condition `K (u - v) <= 1 + u` with `u = cos (pi/(2m))`, `v = cos (pi/m)`, `K = 205`.
+- L810: `def switchOk` -- Note 018's condition `K (1 - cos (pi/m)) <= 2`: least `m` is `23`.
+- L816: `def readM` -- Note 022: `T_m ((K+1)/(K-1)) >= K^2` for `m = ceil (2 sqrt K log K)`, the red witness `m = ceil (0.5 sqrt K log K)` falls short.
+- L818: `def readOk`
+- L826: `def LsQ` -- Note 024: `L_s (x) = (x / s) prod_{t in S, t != s} (x - t) / (s - t)`.
+- L830: `def ASq` -- Note 024: the alternating interpolant `A_S = sum (-1)^(i-1) L_{s_i}`.
+- L835: `def S16` -- The 16-node list of note 024 (degree 16, `K = 204`).
+- L837: `def S17` -- The 17-node list of note 024 (degree 17, `K = 205`).
+- L853: `def primesBelow` -- Primes below `n` by trial division.
+- L857: `def euler012` -- Notes 012, 023: `prod_{5 <= p < 3000} (1 + 4 / ((p-1)(p-2)^2)) = 1.1531` (tail below `1e-6`).
+- L865: `def twinC2` -- Note 025: `prod_{p >= 5} (1 + 1/(p (p-2))) = 3 / (4 C_2)` with `C_2 = prod_{p >= 3} (1 - 1/(p-1)^2)`.
+- L867: `def prod025`
+- L875: `def integral023` -- Note 023: `2 int_0^1 -log(1-t) / (t (1 - t/2)) dt = pi^2 / 2` by midpoint rule (singularity at 1 costs `O(log N / N)`).
+- L888: `theorem likelihood_ratio_mean_one` -- Note 035: among the `p - 2` admissible residues `n != 0, 2 (mod p)`, the chance of `p | n - 1` is `1 / (p - 2)`. Relative to the uniform `1/p` the likelihood...
+- L897: `theorem likelihood_ratio_second_moment` -- Note 035: the second moment of `R_w` at one prime is `1 + 4 / ((p-1)(p-2)^2)`, the factor of `C_w`.
+- L907: `theorem C5_H5` -- Note 035 small witness: `C_5 = 10/9`, `H_5 = 5/3`.
+- L913: `theorem local_gain_w5` -- Note 035: at `w = 5`, `H_5 P >= c C_5 - s` with `s^2 <= C_5 B`, `B <= 1.30 (log 2)^2` and `c = 2 log (3/2)` gives `P >= 0.029` (the note's `0.0407` needs sha...
+- L932: `def Rw3` -- Note 040: `R_w (h) = prod_{p in {5,7,11}} (p/(p-2) if p | h else p (p-3)/((p-1)(p-2)))`.
+- L950: `def integral037` -- Note 037: `int_{1/3}^{1/2} ds / (s (1 - s)) = log 2`, the constant behind the cancellation `int_I dy int_{y^{1/3}}^{sqrt y} du / (u log u log (y/u)) = log 2...
+- L963: `def majWeight` -- Note 046: `sum_{A subset S} fhat(A)^2` for `f = Maj_m` and `|S| = k`, i.e. `E[(E[f | y_S])^2]`, computed exactly: condition on the number `j` of `+1` among t...
+- L988: `def cLevel` -- Note 049: the lower-sieve constant at level `theta` (units `U`), `c(theta) = 2 log (3 theta - 1) / theta`.
+- L998: `def threshold`
+- L1011: `def R57` -- Note 051: `R = R_5 R_7` on `h mod 35`, `F = min (R, t) / t` with `t = 7/5`.
+- L1015: `def F57`
+- L1029: `def artanhF`
+- L1030: `def sech2`
+- L1032: `def doorBound` -- Door note 002, sharp form: robust fraction at most `sech^2 (2 t artanh (sqrt (d / J)))`.
+- L1052: `def agmF` -- Complete elliptic integral `K(m)` (parameter convention) by the AGM: `pi / (2 agm (1, sqrt (1 - m)))`.
+- L1061: `def Kell`
+- L1064: `def Finc` -- Incomplete integrals `F(phi, m)` and `E(phi, m)` by the midpoint rule (`N` nodes).
+- L1068: `def Einc`
+- L1081: `def eqResidual`
+- L1099: `theorem margin_multiplier_at_one` -- Note 072: `E_a(z) = (sin (a z) / (a z))^2 (1 + b z^2)`, `b = (a / sin a)^2 - 1`, fixes the value at `z = 1`: `E_a(1) = 1`. (`E_a(0) = 1` is the limit `sin t...
+- L1107: `def tailBound` -- Note 072: on `x >= pi^2 / a^2` the multiplier is at most `pi^-2 + b / a^2`, which is below `1` for small `a` (limit `1/pi^2 + 1/3 = 0.4346`). Float values at...
+- L1119: `def erasureTail` -- Note 075: `Pr(|S| > 2 r)` for `S` the sum of `m` fair signs, exactly.
+- L1133: `def Hy` -- Note 073: `H_y = prod_{5 <= p <= y} p/(p-2) ~ e^{2 gamma} (log y)^2 / (12 C_2)`, ratio `1.0025` at `y = 10^4`.
+- L1143: `def Ea` -- `E_a (sqrt x)`, note 072's multiplier.
+## `ConferenceNotes.Conf2Round05.Island1` (75 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Conf2Round05/Island1.lean`)
+- L15: `noncomputable def J` -- Room 001 function `J(v) = 2/v * log (0.24 (v-0.15) / (0.15 (v-0.24)))`.
+- L19: `theorem log_gt_of_exp_bound` -- Lower bound for `log x` from an upper bound for `exp L` (Taylor remainder, `|L| <= 1`).
+- L29: `theorem log_lt_of_exp_bound` -- Upper bound for `log x` from a lower Taylor bound for `exp L`, `L >= 0`.
+- L37: `theorem log_r1_gt` -- `log (0.8867...) > -0.12024`, argument `(b - 0.265)/0.265` at `b = 0.49998`.
+- L44: `theorem log_r2_gt` -- `log (2.1538...) > 0.76727`, the `J(b)` argument at `b = 0.49998`.
+- L52: `theorem log_r3_lt` -- `log (2.0500...) < 0.71785`, the `J(c)` argument at `c = 0.55999`.
+- L59: `theorem lower_constant` -- Room 001 lower constant: exceeds `0.024` (numerically `0.024501...`).
+- L75: `theorem exponent_bookkeeping` -- Exponent bookkeeping: `b = 0.49999 - lambda`, `c = 0.56 - lambda` for `lambda = 10^-5`, and the level `0.55 - lambda`.
+- L83: `theorem log_gt_half` -- Lower bound `0.6931471 + L < log x` from `exp L` bound at `x / 2`.
+- L96: `noncomputable def rowTerm` -- Row term `2/c * log (r (c-l) / (l (c-r)))` of room 003.
+- L99: `theorem log_b_gt` -- `log ((b - 0.13)/0.13) > 0.6931471 + 0.3391882` at `b = 0.49499`.
+- L106: `theorem log_row1_lt` -- Row 1: `log < 0.0608689`.
+- L113: `theorem log_row2_lt` -- Row 2: `log < 0.0677562`.
+- L120: `theorem log_row3_lt` -- Row 3: `log < 0.1708206`.
+- L127: `theorem log_row4_lt` -- Row 4: `log < 0.1660485`.
+- L134: `theorem log_row5_lt` -- Row 5: `log < 0.3537213`.
+- L141: `theorem log_row6_lt` -- Row 6: `log < 0.1071214`.
+- L148: `theorem log_row7_lt` -- Row 7: `log < 0.1060361`.
+- L155: `theorem log_row8_lt` -- Row 8: `log < 0.1490576`.
+- L162: `theorem lower_constant_r5` -- Room 003 lower constant (numerically `0.02503365`) exceeds `0.024`.
+- L196: `def NormalOK` -- Normal split of room 003 for one row: caps `(s, t, B-t-s)` with `s = nu - 0.0001`.
+- L202: `def SecondOK` -- Second split (both `E, p` in the first modulus), rows seven and eight, `nuMin < nu`.
+- L209: `theorem normal_rows` -- All eight rows pass the normal-split caps, with `nu <= 0.3341` on rows 1-6, `nu <= 0.321` on row 7 and `nu <= 0.289` on row 8.
+- L223: `theorem second_rows` -- Rows seven and eight pass the second split on the complementary `nu` ranges.
+- L229: `theorem pure_prime_level` -- Pure primes: total level `0.57 < 4/7` leaves `0.565 > 2 * 0.28`.
+- L236: `theorem totient_step` -- One prime step: `phi (p E) = (p if p | E else p - 1) * phi E`.
+- L244: `theorem totient_mul_prod_primes` -- Squarefree `d = prod S` against `E`: `phi (E d) = phi E * prod_p (p if p | E else p - 1)`.
+- L273: `theorem density_eq_prod` -- Room 005 density: `phi(E)/phi(E d) = prod_p g_E(p)`, `g_E(p) = 1/p` if `p | E`, else `1/(p-1)`, for squarefree `d = prod S`.
+- L294: `theorem local_ratio` -- Sieve product ratio: `(1 - 1/p) / (1 - 1/(p-1)) = 1 + 1/(p (p-2))`.
+- L304: `theorem local_change_le` -- The local change is `O(p^-2)`: `1/(p (p-2)) <= 3/p^2` for `p >= 3`.
+- L311: `theorem inclusion_prob` -- Inclusion probability of a prime `p` under weight `1/E`: `(1/p)/(1 + 1/p) = 1/(p+1)`.
+- L316: `theorem mean_factor` -- Mean of the `p`-factor of `E/phi(E)`: `(1 - 1/(p+1)) + (1/(p+1)) p/(p-1) = 1 + 1/(p^2-1)`, a convergent product.
+- L327: `theorem card_divisors_le_two_pow` -- Divisor bound `tau(n) <= 2^Omega(n)`, so `tau(r) 2^-Omega(r) <= 1`.
+- L347: `theorem two_rpow_log` -- `2^(log R) = R^(log 2)`: `R^(log 2 + o(1))` visible shift divisors from `omega(E) ~ log R`.
+- L351: `theorem L_logZ` -- `Z = exp (sqrt L)`: `L log Z = L^(3/2)`.
+- L359: `theorem markov_fraction` -- Markov: `E log E <= 0.00025 L` and cut `0.005 L` leave failure mass at most `1/20`.
+- L365: `theorem ratio_split` -- `(p-1)/(p-2) = p/(p-1) * (1 + 1/(p (p-2)))`: one forbidden class costs `E/phi(E)` up to a convergent factor.
+- L374: `theorem telescope` -- Telescoping: `sum_{k<M} 1/((k+3)(k+1)) = 3/4 - 1/(2(M+1)) - 1/(2(M+2))`.
+- L389: `theorem sum_inv_le` -- Over any set of integers `>= 3`, `sum 1/(n (n-2)) <= 3/4`.
+- L417: `theorem one_class_cost` -- One forbidden class versus two: for any set `S` of odd primes (here, integers `>= 3`), `prod (p-1)/(p-2) <= exp(3/4) * prod p/(p-1)`. Room 007: `<< E/phi(E)`...
+- L442: `theorem exists_divisor_window` -- A `y`-smooth `n > B` has a divisor `b` with `B < b <= B y` (room 007, large `a`).
+- L482: `theorem rankin_exponent` -- Rankin exponent: `X^(-0.0005/log y)` with `log y = L/(log L)^2` is `exp (-0.0005 (log L)^2)`.
+- L488: `theorem capacity_exponents` -- Exponent bookkeeping of room 007: `E = a F`, `a <= X^.001`, `F <= X^.004`.
+- L494: `theorem lower_sieve_level` -- Room 008 lower sieve: `2 nu + 2 (0.49999 - s) = 0.999982` for `s = nu - 0.000001`.
+- L498: `theorem wheel_ranges` -- Room 008 ranges: `H_1 < 1` (`Q <= X^.59`, `M >= X^(1-.3341)`) and the rectangle exponents.
+- L505: `theorem marking_survival` -- Room 010 marking: a row marked at `p` with probability `1/(p-1)` survives with `(p-2)/(p-1)`.
+- L511: `theorem upper_cost_in_S` -- Room 010 upper sieve at `p in S` (no forbidden class): `p/(p-2) = [p/(p-1)] [(p-1)/(p-2)]`.
+- L519: `theorem upper_cost_not_in_S` -- Room 010 upper sieve at `p not in S`: `(p-1)/(p-2) = p/(p-1) * (1 + 1/(p (p-2)))` (this is `ratio_split`, the 009 correction).
+- L523: `theorem lcm_mul_coprime` -- `lcm (a F) W = lcm a W * F` when `F` is coprime to `a` and `W`.
+- L537: `theorem totient_lcm_mul` -- Room 010: `phi [aF, W] = phi [a, W] * phi F` for `F` coprime to `a` and `W`, so `D(aF) = D(a) / phi(F)`.
+- L548: `theorem D_mul` -- `D(aF) = D(a) / phi(F)` with any common factor `P` (the product over `S`).
+- L563: `theorem sum_le_two_union` -- Room 012 "independence gives": if independent events `i` of probabilities `p i` have union probability `q = 1 - prod (1 - p i) <= 1/2`, then `sum p i <= 2 q`.
+- L593: `theorem trim_numbers` -- Room 012 Trim: `nu M <= 2 sqrt 2 < 3`, Markov at `t = 6` gives `P(M > 6) <= 1/2`, and `z^2 <= 36 z` on `[0, 36]`.
+- L603: `theorem positive_part_gap` -- Room 012 end: `S_+ = (|S| + S)/2`, so with `nu |S| = 1` the gap is `c nu(S_+) - (c/2) nu(S) = c/2`.
+- L607: `theorem max_zero_eq` -- `max s 0 = (|s| + s)/2`.
+- L613: `theorem wheel_le_rpow` -- Room 013: `W = lcm(1..floor(log L)) <= L^(log 4 + 4)` (Chebyshev, from Mathlib).
+- L637: `theorem log_a_gt` -- `log (1316/689) > 0.6471108`.
+- L644: `theorem log_b_lt` -- `log (41/20) < 0.7178398`.
+- L651: `theorem exp_comparison` -- CB4 012 comparison: `exp (21/125) < (1316/689)^28 / (41/20)^25` (`28 log a - 25 log b > 0.1731 > 0.168`).
+- L672: `theorem k3_even_values` -- Stratum-Caliper `k = 3` cap, part 2: values of `t - C(t,2)/3` and the half-term variants for `m in {2, 4, 6}` (with `t = m - 1` or `t = m`).
+- L679: `theorem k3_odd_small` -- `k = 3` cap, part 3, case `x_1 < 1/2`: `m - C(m-1,2)/3 = 3 - (m-4)(m-5)/6 <= 3`.
+- L683: `theorem k3_odd_small_le` -- `(m-4)(m-5) >= 0` for naturals `m` (no integer strictly between 4 and 5).
+- L695: `theorem k3_odd_big_le` -- `k = 3` cap, part 3, case `x_1 >= 1/2`, `m >= 5`: `1/2 + (m-1) - C(m-1,2)/3 <= 5/2`.
+- L700: `theorem k3_tight_example` -- The lower-bound example `mu = (1^8)`: `8 - C(8,2)/3 = -4/3`.
+- L704: `theorem door002_window` -- Door 002 window: `W = M - s - 1` covers every weight `w < M/2` when `2 s < M` (in `Nat`: `2 w < M`), and `M/2` when `M` is even with `M >= 2 s + 2`.
+- L708: `theorem door002_even` -- Even `M >= 2 s + 2`: `M/2 <= M - s - 1`.
+- L713: `theorem prime_cap_third` -- Final step: `1/2 <= 3 (1/2 - P)` gives `P <= 1/3`.
+- L718: `def subCount` -- Number of size-`j` sub-multisets (as sublists) of `mu` with total weight at most `7`.
+- L722: `def side` -- Weighted coefficient of `z^j` over a list of `(partition, multiplicity)` rows.
+- L726: `def oddRows` -- Odd-length rows of room 017.
+- L733: `def evenRows` -- Even-length rows of room 017.
+- L737: `theorem nine_profile_odd` -- Room 017 table: both sides have the stated coefficients in degrees `0..7`.
+- L744: `theorem nine_profile_even` -- Even side of the room 017 table.
+- L751: `theorem nine_profile_shape` -- Every row is a partition of `13`, odd rows have odd length, even rows even length.
+- L757: `theorem odd_singleton_fraction` -- The odd singleton fraction exceeds `0.689`.
+- L760: `theorem nine_profile_windows` -- Exponent windows of room 017.
+- L767: `theorem square_degree` -- Room 018: the square of a graph of degree `<= Delta` has degree `<= Delta^2`, so `1 + Delta^2` colors suffice greedily.
+- L777: `noncomputable def charge` -- Room 021 pair charge `c(w) = 1/3 + (1/3 - w)/10 - h/20`.
+- L780: `theorem charge_window` -- Visible charges lie in `[0.30, 0.37]` for `0 < w <= 1/2 + h`, `0 < h <= 0.06`.
+- L786: `theorem length_six_all_visible` -- Length-six, all visible: `6 - 15/3 + (5T-5)/10 + 15h/20 >= 1 + 15h/20` for `T >= 1`.
+- L790: `theorem length_five_bound` -- Length five with exactly six visible pairs: `<= 3 - h/20` when `eta <= h/8`.
+- L794: `theorem even_length_floor` -- Lengths four and six with one invisible factor, bad triples.
+- L801: `theorem odd_length_seven` -- Odd length `m >= 7`: `m - 0.30 C(m-1,2) <= 2.5`.
+- L805: `theorem odd_length_five` -- Length five with at least seven visible pairs: `5 - 0.30 * 7 = 2.9`.
+## `ConferenceNotes.Conf2Round05.Island2` (74 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round05/Island2.lean`)
+- L18: `def mean3` -- Mean of the three-atom law with masses `A, B, C` at `0, y, 1`, `A + B + C = 1`.
+- L21: `def var3` -- Variance of the three-atom law.
+- L24: `def gap3` -- `G = int_0^1 F (1 - F)` for the three-atom CDF.
+- L27: `theorem gap3_sub_var` -- `G - v = B y (1-y) (A + C)`.
+- L35: `theorem mean_one_sub_var` -- `u (1-u) - v = B y (1-y)`.
+- L43: `theorem mean_mul_sub_gap` -- `u (A + C) - G = C (2u - 1 + A)`.
+- L51: `theorem three_atom_gap` -- The three-atom gap: `u v <= G (u^2 + v)` when `u >= 1/2`.
+- L82: `theorem box_sub_eq` -- Exact equivalence: with `s = 1 + v/a^2`, `box - a(1-a) = s ((k-1) v + a v/(a^2+v) - a(1-a))`.
+- L91: `theorem box_of_gap` -- The box of room 001 follows from `(k-1) v + G <= a (1-a)` and `G >= a v/(a^2+v)`.
+- L102: `theorem gap_of_box` -- Converse: the box at `G = a v/(a^2+v)` is equivalent to the main inequality.
+- L114: `theorem rescale_mono` -- Rescaling step: `x v/(x^2+v)` decreases on `x >= sqrt v`. Here `v <= d^2`, `d <= a`.
+- L127: `theorem and_two_sharp` -- AND example: `u = q^k`, `Y_i = q^(k-1) 1_{E_i}`, `v = q^(2k-1) - q^(2k)`. At `k = 2` the box is attained.
+- L135: `theorem and_three_slack` -- At `k = 3` the AND example leaves slack `u(1-u) - box = q^3 (1-q)^2` in the box.
+- L143: `theorem and_three_strict` -- Strict slack for `0 < q < 1`: the AND example does not attain the box at `k = 3`.
+- L153: `theorem lattice_line` -- Room 003 section 0: points `(m0 + 2 e t, h0 + n t)` stay on `m n - 2 e h = 1`.
+- L158: `theorem line_determinant` -- Room 003 section 3: the forms `2 e t + m0` and `n t + h0` have determinant `-1`.
+- L164: `theorem bdh_scale` -- Room 003 section 3 (case `b = 1`): `N^2 (M^2 L^(-A) + E M L) = X^2 (L^(-A) + L/K)` with `M N = X`, `K = M/E`. Here `a` stands for `L^(-A)`.
+- L171: `theorem outer_pairs` -- Room 003 section 3: with `E K N ~ X` the number `E N` of outer pairs is `X / K`.
+- L178: `theorem maj_u_sq_add_v` -- Majority at `s`: with `s = 1/(1+r)`, `u = 3s^2 - 2s^3`, `v = 4 s^3 (1-s)^3`, one has `u^2 + v = (1 + 4r)/(1+r)^4`.
+- L187: `theorem maj_u` -- Majority mean in `r`: `u = (1 + 3r)/(1+r)^3`.
+- L194: `theorem maj_poly` -- The majority polynomial inequality of room 004, for `0 <= r <= 1`.
+- L206: `theorem maj_endpoint` -- Endpoint ratio at `r = 1`: `1000 < 1024`.
+- L209: `theorem maj_logderiv_sign` -- Sign of the log-derivative `5/(1+3r) - 4/(1+4r) - 1/(1+r)`, cleared of denominators.
+- L215: `theorem piece_deriv_sign` -- Derivative sign on the `2u + s^3` piece: `2 [(3s^2 - 3u) s (1-s)] - (u(2-3s) + s^3)(1-2s) = s^3 (5-4s) - (2-s) u`.
+- L220: `theorem ratio_deriv_numerator` -- Numerator of the derivative of `s^3 (5-4s)/(2-s)`.
+- L225: `theorem ratio_deriv_nonneg` -- It is nonnegative on `[0,1]`, so the ratio increases.
+- L232: `theorem binom_excess_one` -- For `R ~ Bin(3,s)`: `E (R-1)_+ = 3s - 1 + (1-s)^3 = 3 s^2 - s^3`.
+- L238: `theorem and_two_copy_equality` -- Room 006 section 2: at AND the two-copy step is an equality for every `k`: `(p^k - p^(k+1)) + (p^(k+1) - p^(2k)) = u (1-u)` with `u = p^k`.
+- L245: `theorem and_hoeffding_levels` -- Room 006 section 1 (Hoeffding levels at `k = 3`): `p^3 - p^6` splits into the single, pair and triple levels `3p^5(1-p) + 3p^4(1-p)^2 + p^3(1-p)^3`.
+- L250: `theorem and_box_pair_charge` -- Room 006: the box charges `2 v^2/u^2 = 2 p^4 (1-p)^2` against the pair level at `k = 3`.
+- L257: `theorem and_unpaid_levels` -- Room 006: what the box leaves unpaid is one pair level plus the triple level, `p^4 (1-p)^2 + p^3 (1-p)^3 = p^3 (1-p)^2`.
+- L262: `theorem and_active_box_equality` -- Room 008: equality at AND. `Y = c` with probability `r`, `u = r c`, so `E Y(1-Y)/D(Y) = r c (1-c)/D(c) = u (1-c)/D(c)`.
+- L269: `theorem active_box_coeff` -- Room 008, case `s >= r`: the coefficient `(D(c) + (k-1) L)/(k D(c))` equals `1 - (1-L)(k-1)c/(k D(c))`, `D(c) = L + (1-L) c`.
+- L276: `theorem active_box_range` -- Room 008: the coefficient dominates `k L / D(c)`, i.e. `k^2 L <= D(c) + (k-1) L`, exactly when `L <= c/(k(k-1) + c)`.
+- L282: `theorem active_box_Dh` -- Room 008: `D(h) = D(c)/k` makes `L/D(h) = k L/D(c)`.
+- L286: `theorem three_value_var` -- Room 009 item 2: the law `c, 1-2c, c` at `0, 1/2, 1` has `v = c/2`.
+- L291: `theorem three_value_above_trivial` -- Room 009 item 2: that law exceeds the trivial ceiling `u(1-u)/3 = 1/12` once `c > 1/6`.
+- L295: `theorem three_value_numeric` -- Room 009 item 2, the quoted value `c = 0.19526`: `v = 0.09763`, above `1/12`.
+- L299: `theorem corrected_box_scale` -- Room 009 item 4: `(X/K) (log z)^(-2) * K^2 (log z)^(-4) = X K (log z)^(-6)`.
+- L307: `theorem sum_le_pairs` -- Room 012: `x_1 + x_2 + x_3 <= M + (x_1 x_2 + x_1 x_3 + x_2 x_3)/M` for `x_i` in `[0, M]`, from `prod (1 - x_i/M) >= 0`.
+- L324: `theorem endpoint_eps_bound` -- Room 012, uniform endpoint: with `s = 1 - t`, `u >= 37/40`, `g <= 6t/5`, `eps = s^3 - u + 2g <= 3/40 - 3t/5 + 3t^2 - t^3`.
+- L329: `theorem endpoint_M_value` -- Room 012: `M (s^2 - M) / 3 = (2/15)(s^2 - 2/5)` for both choices of `M` in the endpoint case.
+- L336: `theorem endpoint_excess_identity` -- Room 012: the excess identity `(2/15)((1-t)^2 - 2/5) - (3/40 - 3t/5 + 3t^2 - t^3) = -(1/200 + t/3 - 43 t^2/15 + t^3)`.
+- L341: `theorem endpoint_excess_pos` -- Room 012: positivity of the excess for `0 <= t <= 1/8`.
+- L350: `theorem triangle_hs_identity` -- Door note 001: squared Hilbert-Schmidt norm of the projected triangle kernel, `c^2/2 - 2c^3/3 + c^4/4 = c^2/4 + c^2 (3 - 8c + 3c^2)/12`.
+- L356: `theorem triangle_hs_lt` -- Door note 001: the norm is below `c^2/4` for `1/2 <= c <= 1` (a fortiori for `2^(-2/3) <= c <= 1`).
+- L366: `theorem change_vars_det` -- Room 017 section 1: `m h' - m' h = k (m n - 2 e h)` for `m' = m + 2ek`, `h' = h + kn`.
+- L371: `theorem dfi_exponent` -- Room 017 section 3: exponent of the Duke-Friedlander-Iwaniec bound at `M = N = D`: `1 + 2 (3/8) + 11/48 = 2 - 1/48`.
+- L374: `theorem window_L_lt` -- Room 015 section 3: `L <= c/(6+c)` and `c < 1` give `L < 1/7`.
+- L380: `theorem low_square_break` -- Room 018: boundary case `x = 1 - y` of the low-square inequality reads `y <= 17 y (1-y)/8` once `y <= 9/17`, here as an identity for the right side.
+- L385: `theorem low_square_diag` -- Room 018: on the diagonal `x = y` the slack is `x (1 - 3x)^2 / 4`.
+- L390: `theorem low_square_high` -- Room 018, low square, case `x + y >= 1`.
+- L400: `theorem low_square_low` -- Room 018, low square, case `x + y <= 1`.
+- L412: `theorem low_square` -- Room 018: `-H(x,y) <= x(1-x) g(y) + y(1-y) g(x)` for `0 <= y <= x <= 1`, `H = max(x,y) - 1 + (1-x-y)_+^2`, `g(x) = (13 - 9x)/8`.
+- L426: `theorem clipped_poly_pos` -- Room 018: `128 r^3 + 144 r^2 - 127 r - 81 > 0` for `866/1000 <= r <= 1` (`sqrt 3 / 2 = 0.8660254... > 0.866`).
+- L432: `theorem r_ge_of_sq` -- Room 018: `r >= sqrt 3 / 2` in the form `3 <= 4 r^2`, `0 <= r` gives `r >= 866/1000`.
+- L440: `theorem f_sub_y` -- `f(y) - y = (1-L) y (1-y)/D(y)` with `D(y) = L + (1-L) y`.
+- L447: `theorem f_sub_fc` -- `f(y) - f(c) = L (y - c)/(D(y) D(c))`.
+- L455: `theorem quantile_bracket` -- Bracket after `P_- <= k z`: `D(c) - L D(h) - k L (1 - D(h)) = D(c) - k L + (k-1) L D(h)`.
+- L460: `theorem quantile_bracket_split` -- Lower bound of the bracket: with `D(c) = L + (1-L) c`, bracket `= (1-L)(c - (k-1)L) + (k-1) L (D(h) - L)`.
+- L465: `theorem quantile_amgm` -- The AM-GM square identity of item 2, with `A = a^2`, `B_0 = b^2`, `L = l^2`, `x = w^2`.
+- L472: `theorem c2_eq` -- Item 3: `c_2 = 2r - r^2 = r^2 + 2 r (1-r)`, and `L_3` in terms of `r`.
+- L475: `theorem L3_formula` -- Item 3: `c c_2 / (2 c_2 - c + c c_2) = r^2 (2-r)/(4 - 3r + 2r^2 - r^3)` for `c = r^2`.
+- L487: `theorem k3_factor` -- Item 3: at `L = L_3` the pointwise polynomial factors as `(y - c_2) Q(y)`, `Q(y) = 2 r^2 (r^3 - 3 r^2 + 5 r y - 6 y)/(r^3 - 2 r^2 + 3 r - 4)`.
+- L504: `theorem k3_Q_pos` -- Item 3: `Q(y) > 0` for `0 <= y <= 1`, `0 < r < 1` (so `Q(c_2) > 0` and `Q(1) > 0`).
+- L519: `theorem pos_part_pred` -- Room 027, chain witness: `(N - 1)_+ = N - 1 + 1_{N = 0}`, so `E (N-1)_+ = c - 1 + e^{-c}` for Poisson `N` of mean `c`.
+- L528: `theorem entropy_equality_at_and` -- Room 029, item 3: the entropy test `E[Y log Y] <= u (1 - 1/k) log u` is an equality at AND: `Y = r^(k-1)` with probability `r`, `u = r^k`, `k = m + 1`.
+- L539: `theorem entropy_cut_optimizer_stats` -- Room 029, item 3 table, `u = 1/2`, `k = 3`: the entropy-cut optimizer `{1/4, 1}` with masses `2/3, 1/3` has mean `1/2` and variance `1/8`, above Bessel `1/12`.
+- L546: `theorem entropy_cut_optimizer_tight` -- Room 029: that optimizer is tight for the entropy test.
+- L555: `theorem endpoint_theta_condition` -- Room 029, last paragraph: `theta (1 - theta) <= 1/4`, and `3 (1 - u) < 1/4` iff `u > 11/12`. So the condition `3(1-u) < theta (1-theta)` can hold only for `u...
+- L563: `theorem branchI_midpoint` -- Branch I, `012` out: `(x, g, h) = (C^2, 2BC, 2AC + B^2)` and the midpoint equation `3y + h - g/2 = 3y + h/2 + 2AC (h-g)/h` reduce to `(h - g)(h - 4AC) = 0`.
+- L577: `theorem branchI_cases` -- Branch I: `(h - g)(h - 4AC) = 0` means `h = g` or `B^2 = 2AC`.
+- L585: `theorem branchII_C` -- Branch II, `012` in: `g = 2AC`, `h = B(2A+B)`. The midpoint equation `h/2 - 3g/2 + 2ABg/h = 0` gives `C = B (2A+B)^2 / (2A (2A + 3B))`.
+- L598: `theorem gating_ratio` -- Gating reduction at `k = 3`: with `p > 0`, `(p^5 m)^3 <= (p^3 u)^5` iff `m^3 <= u^5` (so `(u, m_2) -> (p^3 u, p^5 m_2)` preserves the ratio `m_2^3 / u^5`).
+- L607: `theorem gating_mean` -- Gating: with `p^3 = 1/(2u)` the new mean is `1/2`.
+- L612: `theorem second_variation_nonneg` -- Room 037, no partial ties: the second-variation integrand `(2z-W)_+ - 2(x+z-W)_+ + (2x-W)_+` is nonnegative (midpoint convexity of `t_+`).
+- L621: `theorem second_variation_pos` -- It is strictly positive when `a > 0 > b`, i.e. `2x < W < 2z`.
+## `ConferenceNotes.Conf2Round06.Island1` (105 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round06/Island1.lean`)
+- L16: `theorem score_le_three_of_ge_five` -- Room 001, `m >= 5`: `v >= C(m-1,2)` forces `S = m - v/3 <= 3`, i.e. `3m <= v + 9` (`m = k + 5`, hypothesis `2 v >= (m-1)(m-2)`).
+- L21: `theorem score_le_three_four` -- Room 001, `m = 4`: three visible pairs give `S <= 3`.
+- L24: `theorem score_le_three_small` -- Room 001, `m <= 3`: `S <= m <= 3` with no pair information.
+- L27: `theorem score_ge_one_small` -- Room 001, `1 <= m <= 6` and `v <= C(m,2)`: `S >= 1`, i.e. `3 + v <= 3m`.
+- L33: `theorem tail_pairs_ge_avoiding_largest` -- Room 001, the case split `v >= C(m-1,2)`: the second branch gives `C(m,2) - 3` pairs, which is at least `C(m-1,2)` once `m >= 5` (`m = k + 5`).
+- L39: `theorem complementary_pair_visible` -- Room 001, four factors: of two complementary pairs at least one has sum `<= .501` when the four weights sum to at most `1.001`.
+- L47: `theorem avoid_largest_visible` -- Room 001, ordered branch 1: if `w2 + w3 <= .501` every pair of the non-largest weights is visible.
+- L52: `theorem tail_pair_visible` -- Room 001, ordered branch 2: if `w2 + w3 > .501`, then every pair meeting an index `>= 4` has sum below `.5`, hence is visible.
+- L59: `theorem seven_visible_zero_debit` -- Room 001 warning: seven visible factors with `v >= C(6,2) = 15` and an invisible eighth have `1 - m + v/3 <= 0`, so a debit of zero is attainable at length 8.
+- L63: `theorem seven_visible_score_zero` -- Room 001, length-8 witness: `m = 7`, `v = 21` gives `S = 0`, so the score `2 + (S-2) = 0` and no row of length at least 8 is guaranteed a positive score.
+- L66: `theorem cosh_29_gt` -- Room 001: `cosh 29 > 10^12`.
+- L78: `theorem damping_degree_budget` -- Room 001: `29 sqrt(4.01 delta) + 4 delta / 3 < .059` at `delta = 10^-6`.
+- L90: `theorem band_degree_le` -- Room 001: per-band degree `u r <= 29/2 sqrt(4.01 u) + u` from `r <= 29 sqrt K / 2 + 1`, `K <= 4.01/u`.
+- L105: `theorem cosh_ge_of_exp_ge` -- Room 003: `cosh x >= c` from `exp x >= 2 c`.
+- L109: `theorem cosh_40_ge` -- Room 003, row 1: `cosh 40 >= 10^16`, so `1/cosh 40 <= 10^-16`.
+- L119: `theorem cosh_13_ge` -- Room 003, row 2: `cosh 13 >= 2 * 10^5`, so `1/cosh 13 <= 5 * 10^-6`.
+- L129: `theorem cosh_47_4_ge` -- Room 003, row 3: `cosh (47/4) >= 62500`, so `1/cosh(47/4) <= 16 * 10^-6`.
+- L147: `theorem budget_mono` -- Room 003: monotonicity behind "the left side increases on each interval". For `w <= w0` and `L sqrt(delta) < sqrt(1.001 - w0)`, `w + 2 L sqrt((1.001 - w) del...
+- L166: `theorem budget_interval1` -- Room 003, interval 1: `w <= .30`, `L = 40`: `w + 2L sqrt(R delta) + 4 delta/3 < .56`.
+- L181: `theorem budget_interval2` -- Room 003, interval 2: `w <= .49`, `L = 13`.
+- L196: `theorem budget_interval3` -- Room 003, interval 3: `w <= .501`, `L = 47/4`. Margin `.56 - .55979`.
+- L212: `noncomputable def eps` -- Room 003 table: filter bound `|F_d| <= eps w` by the weight `w` of `d`.
+- L216: `theorem eps_singleton` -- Room 003: singleton filters, `eps x <= x / 1000` for `delta < x <= .501`.
+- L222: `theorem eps_pair` -- Room 003: pair filters, `eps (x + y) <= 3 x y` for `x, y > delta`, `x + y <= .501`.
+- L233: `theorem pair_mass_le` -- Room 003: pair mass, `sum_{j<i<n} x_i x_j <= (sum x)^2 / 2`.
+- L243: `theorem deviation_lt` -- Room 003: the deviation bound `2e-16 + 1.001/1000 + 1.001^2/2 < .51`.
+- L248: `theorem tiny_row_gain` -- Room 003: with deviation `e < .51` from two, a tiny-factor row scores in `(1.49, 2.51)`, gaining more than `.49` over both the even floor `1` and the odd cei...
+- L255: `theorem cosh_27_ge` -- Room 006: `cosh 27 >= 1.7 * 10^11`.
+- L266: `theorem score_dev_le` -- Room 006: `|S - 2| <= 1.7 * 10^11` when `m (7-m)/6 <= S <= 3`, `m <= 1001000` (`S >= m - C(m,2)/3 = m(7-m)/6`).
+- L272: `theorem damping_L27_suffices` -- Room 006 audit: `L = 27` already makes `|S - 2| / cosh L <= 1` in room 001, so `L = 29` there is slack (audit of 001 by @halation-doublet confirmed).
+- L278: `theorem pair_charge_quarter_fails` -- Room 006 red witness: with pair charge `1/4` instead of `1/3`, `S` exceeds `3` at `m = 4, v = 3` and at `m = 6, v = 10`.
+- L283: `theorem score_floor_table` -- Room 006 audit: `m - C(m,2)/3` for `m = 1..7` is `1, 5/3, 2, 2, 5/3, 1, 0`.
+- L291: `theorem density_test_cell` -- Door note 001 (density test): with `0 < rho`, `1/2 <= rho`, `rho < 1` and a table `0 <= x <= rho c`, the spare mass satisfies `min(x, c - x) >= (1-rho)/rho *...
+- L306: `theorem uniform_amplitude` -- Room 004 amplitude at uniform occupancy `z = rho c`: `2 min(rho, 1-rho)/rho = 2 min(1, (1-rho)/rho)`.
+- L318: `theorem label_exponent_budget` -- Room 004, exponent bookkeeping for 027: `h <= X^.009` gives `h^2 <= X^.018`, and `eta <= X^-.0855` gives `eta^(1/4) <= X^-.021375`, so `h^2 eta^(1/4) <= X^-....
+- L325: `noncomputable def color` -- Room 010: color of a factor of log-size `l`, `ceil (l / .056)`.
+- L328: `theorem le_color` -- Room 010: `l <= .056 * color l`.
+- L335: `theorem color_pred_lt` -- Room 010: `.056 * (color l - 1) < l`.
+- L343: `theorem color_sum_ge` -- Room 010: a row of factors with total log-size `> 1` has color sum `>= 18`.
+- L355: `theorem color_pred_sum_le` -- Room 010: a row of total log-size `<= 1.001` has `sum (color - 1) <= 17`.
+- L367: `theorem visible_of_color_sum` -- Room 010: a subset with color sum `<= 10` has product `<= X^.56`.
+- L377: `theorem color_constants` -- Room 010: the constants `18 (.056) > 1.001`, `17 (.056) < 1`, `10 (.056) = .56`.
+- L383: `theorem newton_sum_bound` -- Room 010, Newton step: if `a 0 < 3D` and `a j <= 0` for `1 <= j <= 8`, then `sum_{j<=8} C(h,j) a j < 3D` for every `h`.
+- L397: `theorem filter_floor_margins` -- Room 009 audit: the filter floors beat their column entries, tightest last (`3 delta (.49 - delta) = 1.8*10^-5` against `1.6*10^-5`, margin 12.5%).
+- L405: `theorem room007_numeric` -- Room 007 audit: peak demand ratio `.55787 / .59572 < 1`, and the label exponent `2 (.010) < .0855 / 4 = .021375` for `h <= X^.010`.
+- L414: `theorem loss_integrand_lb` -- Room 012: pointwise bound under the integral, `4 (u - 2z)/(1/2 - z) <= log((u-z)/z) / (u (1-u))` for `0 < z`, `2z <= u <= 1/2` (`log(1+x) >= x/(1+x)` and `u(...
+- L435: `theorem loss_lower_integral` -- Room 012: the closed form of the integral of the lower bound.
+- L449: `theorem four_factor_below_sqrt` -- Room 012, one-for-one score: four factors each `> 1/5` with total `<= 1` are each `< 1/2`.
+- L454: `theorem complementary_not_both` -- Room 012: two complementary pairs of a row with total `> 1` are not both visible.
+- L460: `theorem long_prime_pair_visible` -- Room 012: a triple whose largest exponent exceeds `1/2 + tau` (with total `<= 1 + tau`) has a visible remaining pair, so scores `2 - 1 = 1`.
+- L464: `theorem prime_budget_le` -- Room 012: matching `P + G + H <= 3 G + H` gives `P <= 2 G`.
+- L467: `theorem loss_bound_pos` -- Room 012: `h^2` loss coefficient: the lower bound is positive and vanishes only at `z = 1/4`.
+- L472: `theorem triple_volume_weight_le` -- Room 013: `tu(1-t-u) <= 1/32` for `t, u >= 0`, `t + u <= 1/2`.
+- L486: `theorem shift_integrand_lb` -- Room 013: the integrand bound `.12 / (v (.5 - v)(.56 - v)) >= .12 / (.0625 * .41)` for `.15 <= v <= .24`.
+- L500: `theorem arithmetic_loss_constants` -- Room 013: constants. `.12 * .09 / (.0625 * .41) - .01 > .40`, `.40 * 32 * 2 = 128/5`, and the BV constant `4 log(1) = 0`.
+- L510: `theorem peak_demand_lt` -- Room 014: peak demand `M_T log(.370/.315) < M_C = .610425`, certified without a log table from `log x <= x - 1` (`3.43153 * (.370/.315 - 1) = .5992 < .6104`).
+- L517: `theorem peak_ratio` -- Room 014: ratio `.552237 / .610425 < 1`, as stated (`.904676`).
+- L522: `theorem tier1_constants` -- Room 014, Tier 1: with `eps = 1e-4`, `nu_min = delta + 3 eps`, the giant factor `2/3 - 3 nu_min >= .6206` at `delta = .015`, and `B < (1 - 4 nu_min - delta)/...
+- L531: `theorem tier2_exponents` -- Room 014, Tier 2: `X^(1 - 1.5 delta)` per character over `X^delta` characters is `X^(1 - .5 delta)`, and `delta < nu_min / 5 = .003` at `nu_min = .015`.
+- L536: `theorem stability_lambda` -- Room 016: stability constants. `lambda = sigma / (71.3 + sigma + .003)`, `.003 lambda`.
+- L544: `theorem pair_charge_range` -- Room 016: pair charge `c(w) = 1/3 + (1/3 - w)/10 - .003` is in `[.3077, .3637]` for `0 <= w <= .56`, and `.37 * C(20,2) = 70.3`.
+- L550: `theorem stability_floor` -- Room 016: `.37 * 190 = 70.3` and the mixed floor `(1-1e-9)(1+1e-7) - 7.1e-8 > 1 + 2.7e-8`.
+- L556: `theorem amplitude_six_over_47` -- Room 017: if `d <= .94 C` then `min(d, C - d) >= (3/47) d`, so the amplitude `2W/N >= 6/47`.
+- L563: `theorem room017_exponents` -- Room 017, exponent bookkeeping: cell error `X^(.735 - 1)/2 = X^-.1325`, and `h^2 = X^.01` against it, weights `v_P^2` sum `X^(.47 - 1) = X^-.53`, mean distan...
+- L572: `theorem exp_12_3_gt` -- Room 018: `exp 12.3 > 210000`.
+- L588: `theorem first_eight_product_lt` -- Room 018: the product of the first eight factors `1 + 9 a_i`, `a_i = (3/2)(2/3)^i`, is below `210000` (exactly `202198...`, as audited in 021).
+- L593: `theorem tail_and_square_sums` -- Room 018: tail `sum_{i >= 8} 9 a_i = (81/2)(2/3)^8 < 1.6`, and `25 sum a_i^2 / 4 = 405/16`.
+- L598: `theorem exponent_39_3` -- Room 018: `25.3125 + 12.3 + 1.6 <= 39.3`.
+- L602: `theorem domination_algebra` -- Room 021: domination reduces to `u <= 4.5 delta`: `u^2 (9R/(4u) + 1/2) <= (9/4) u (R + delta)`.
+- L610: `theorem sqrt_ratio_lt` -- Room 018: the sub-stochastic filter bound. `c/(1-c) < tau^2` and `eps <= c` give `sqrt(eps/(1-eps)) < tau`.
+- L617: `theorem filter_first_range` -- Room 018, first range: `eps <= exp(39.3 - 5*20)` gives `|F| < 10^-12`.
+- L635: `theorem filter_second_range` -- Room 018, second range: `eps <= exp(39.3 - 5*11.79)` gives `|F| < 6*10^-5` (room 021 quotes `5.29*10^-5`).
+- L661: `theorem bh_mono` -- Room 018: `B/H` decreases in `w`: for `w <= w0`, `B(w0)/H(w0) <= B(w)/H(w)` with `B = .56 - w`, `H = sqrt((1.001 - w + delta) delta)`.
+- L687: `theorem bh_first` -- Room 018: `B/H >= 20` for `w <= .45` at `delta = 1/20000`.
+- L697: `theorem bh_second` -- Room 018: `B/H >= 11.79` for `w <= .501` at `delta = 1/20000` (021: `11.7994`).
+- L708: `theorem delta_20000_margins` -- Room 018: pair margin and deviation. `3 delta (.45 - delta) > 6*10^-5`, `2*10^-12 + 1.001/1000 + 1.001^2/2 < .51`.
+- L715: `theorem peak_demand_314_lt` -- Room 019: the dedicated `t_min >= .314` call. `3.432086 * log(.372/.314) < .610425` (ratio `.953010`), via `log x = 2 log sqrt x <= 2 (sqrt x - 1)`, since th...
+- L725: `theorem ratio_314` -- Room 019: ratio `.581741 / .610425 < .9531`.
+- L732: `theorem color_theta_range` -- Room 022: colors `ceil(10 log_X p / theta)` for `theta` in `[1.001 * 5/9, .56]`: `10/theta >= 10/.56 > 17`, and `10 (1.001)/theta <= 18`, so `sum color >= 18...
+- L740: `theorem shift_consequence` -- Room 022 shift consequence: `2N - 3P >= .003 B` gives `19 B <= (19000/3)(2N - 3P)`.
+- L744: `theorem abs_le_of_two_sided` -- Room 022: `Q = 2N - 3P` bounds both signs of the weighted count via `1 - f`.
+- L748: `theorem door002_exponents` -- Door note 002: `kappa = .014` and `theta = 1/4` satisfy `kappa + theta < .265` and `4 kappa < .1325`.
+- L752: `theorem stability_floor_279` -- Room 024 correction: `(1-1e-9)(1+1e-7) - 7.1e-8 = 1 + 2.8e-8 - 1e-16`, so the floor `1 + 2.79e-8` holds.
+- L757: `theorem mcdiarmid_mean_bound` -- Room 024: McDiarmid exponent. `mu <= exp(-2 (E f)^2 / S)` means `2 (E f)^2 / S <= L = log(1/mu)`, which gives `E f <= sqrt(S L / 2)`.
+- L767: `theorem peak_demand_313_lt` -- Room 025: `t_min >= .313`: `3.429753 * log(.374/.313) < .619926`, via `x < exp c` with a Taylor lower bound for `exp(.1805)` (`.1805 * 3.429753 = .6191`). Ra...
+- L779: `theorem coupling_agreement` -- Room 026: coupling probability. Agreement of bits `1[U<p]`, `1[1-U<q]` has probability `max(0, p+q-1) + max(0, 1-p-q) = |p+q-1|`.
+- L787: `theorem pinsker_pair` -- Room 026: Pinsker for both strings combines: `2 a^2 + 2 b^2 >= (a + b)^2` with `a = p - 1/2`, `b = q - 1/2`, so `(p+q-1)^2 <= 2(p-1/2)^2 + 2(q-1/2)^2`.
+- L792: `theorem saving_exponent` -- Room 026: the saving exponent. `kappa/2 + (a-1)/2 + theta = (a + kappa + 2 theta - 1)/2`, negative iff `2 theta + kappa < 1 - a`, at `a = .47`, `theta = 1/4`...
+- L796: `theorem room026_thresholds` -- Room 026: threshold constants: `a = .47`, `theta = 1/4` give `kappa < .53 - .5 = .03`, `a = .372` gives `kappa < .628 - .5 = .128`, the other caps `.265`, `2...
+- L805: `theorem roots_threshold` -- Room 033: "too many roots". `sum_{q <= Q} phi(q) ~ (3/pi^2) Q^2` exceeds the degree `2X/p` once `p > 10 X / Q^2`, since `10 (3/pi^2) > 2` (indeed `2 pi^2 / 3...
+- L815: `theorem room032_thresholds` -- Room 032: rowwise error exponents. `sqrt(X^(a + 2 theta)/N)` with `N = X^1` is `X^((a + 2 theta - 1)/2)`, negative iff `2 theta < 1 - a`, at `a = .47`, `b =...
+- L824: `theorem freeze_cutoff_error` -- Room 033: `L^6` in the freeze cutoff makes the cell error `sqrt(A Q^2 L / N) -> 0`: with `A = X/(Q^2 L^6)` and `N = X/L^2`, `A Q^2 L / N = L^(-3)`.
+- L832: `theorem triple_quota_thresholds` -- Room 033: triple quotas. `theta >= 1/3` gives `1 - 2 theta <= 1/3` (a triple has a prime above `X^(1/3) >= X/Q^2`), so at most two of three incidences move:...
+- L839: `theorem shell_exponents` -- Room 033: two shells inside `(.330, 1/3)` leave a third exponent in `(1/3, .34)`, and `theta < .335` keeps the shell cap `1 - 2 theta` above `.330`.
+- L848: `theorem min_spare_lipschitz` -- Room 036: Lipschitz step. `|min(d, C-d) - min(d', C'-d')| <= |d - d'| + |C - C'|`, so replacing `d_p/f`, `C_p/f` by the true class counts moves `W` by at mos...
+- L860: `theorem room035_beta_ranges` -- Room 035: modulus ranges. `beta < 1 - a`: `a = .47` gives `.53`, and the `.313` shell (largest triple factor exponent `1 - .313 - .313 = .374`) gives `.626`.
+- L866: `theorem room035_saving` -- Room 035: the two large-sieve terms balance only for `F < X^(1-a)`: `F^(-1/2)` saves for any `beta > 0`, `(X^(a-1) F)^(1/2)` saves iff `beta < 1 - a`.
+- L869: `theorem room036_repair_exponent` -- Room 036: repair count `sqrt(N X^.47 f)` at `N = X`, `f = X^(1/4)` is `X^((1 + .47 + .25)/2) = X^.86 = N X^-.14`.
+- L875: `theorem retention_cutoff` -- Room 039: retention. `beta >= 2/3` gives `X/F <= X^(1/3)`, so no triple (largest prime `>= X^(1/3)`) survives.
+- L880: `theorem amplitude_two_conditions` -- Room 039: amplitude two near `1/3`. Joint version `beta + 2 theta < 2/3` makes the movable cap `1 - beta - 2 theta` exceed `1/3`. Separate version `max(beta,...
+- L889: `theorem profile_cost_error` -- Room 039: profile cost. With `A_0 = X/(F Q^2 L^6)`, `N' = X/L^2`, modulus `f`: `A_0 f Q^2 L / N' = (f/F) L^-3`, so the cell error still tends to 0 for `f <=...
+- L896: `theorem trim_error` -- Room 039: trimming at `A = X/(F L^10)` gives `A F = X/L^10`, so `sqrt(A F X) = X L^-5`, and with the `sqrt L` averaging factor the exponent is `-5 + 1/2 < -2...
+- L904: `theorem heavy_row_constants` -- Room 043: heavy-row bookkeeping. `.64 - .1 - .36 = .18`, `3 / .1 = 30`, a deleted triple with `j` heavy factors has `j <= 1 + C(j,2)`.
+- L907: `theorem heavy_factor_count`
+- L918: `theorem class_thresholds` -- Room 043: class thresholds at the means `t = M/f`, `s = 3M/f`, `B = 4M/f`: `1/3 < .36` and `3 < 4`. Room 044 (`|B| = 2M`): `.5 * 3 < 2`.
+- L923: `theorem reserve_margin` -- Room 044: the reserve margin. With `|B| - 2M >= 2 X^(1-gamma)` and `M <= X`, the mean of `B_b + t_b - s_b` is `2 X^(1-gamma)/f`, which beats `lambda t_b = la...
+- L928: `theorem global_exponents` -- Room 043/044: exponents. `E = X^(1-11 gamma)`, `lambda = X^-gamma`: `E / lambda^2 = X^(1 - 9 gamma)`, Markov from `X^(1-10 gamma)` to `X^(1-6 gamma)` saves `...
+## `ConferenceNotes.Conf2Round06.Island2` (108 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Conf2Round06/Island2.lean`)
+- L13: `theorem local_generic` -- Local factor at a prime `p >= 5` with `p` not dividing `l` or `h`: `rho_p = 2`.
+- L20: `theorem local_dvd_h` -- Local factor at `p | h`, `p` not dividing `l`: `rho_p = 1` gives the factor `1 + 1/(p-2)`.
+- L29: `theorem local_dvd_l` -- Local factor at `p | l`: the extra factor is `p/(p-2)`.
+- L37: `theorem const_three_halves` -- The constant `3/2 = 3^2/6` from one allowed residue of `d` modulo six.
+- L42: `theorem arc_integral` -- The two Selberg densities agree: `int_{2/5}^{1/2} ds/(s(1-s)) = log(3/2)`.
+- L78: `theorem le_sq_sub_two` -- A prime `p >= 5` satisfies `p <= (p-2)^2`, so `1/(p-2) <= p^{-1/2}`.
+- L86: `theorem squarefree_le_sq_prod` -- For squarefree `q` coprime to 6, `q <= (prod_{p | q} (p-2))^2`: the weight `prod 1/(p-2)` is at most `q^{-1/2}`.
+- L111: `theorem moebius_mul_liouville_of_squarefree` -- Room note 002, Section 2: `mu(d) * lambda(d) = 1` on squarefree `d`, with `lambda(d) = (-1)^Omega(d)`. So opening the sieve makes every coefficient `+1`.
+- L126: `def rho` -- Density of the sparse row.
+- L128: `def p1` -- First dilating prime.
+- L130: `def p2` -- Second dilating prime.
+- L133: `def wts` -- Law of one `W` coordinate: value and mass.
+- L136: `def ybits` -- Law of the event `Y_p = 0`.
+- L148: `def space` -- The finite probability space of atoms.
+- L154: `def E` -- Expectation over the space.
+- L157: `def cval` -- The bias `c`. With `thin = true` a singleton `S = {p}` carries the factor `1 - rho/p`.
+- L165: `def pF` -- `Pr(F = 1 | W, Y)`.
+- L168: `def C` -- The product `C = prod (1 - rho/p)`.
+- L171: `theorem total_mass` -- The masses sum to one.
+- L174: `theorem pF_valid` -- Every conditional probability lies in `[1/4, 3/4]`.
+- L178: `theorem id_base` -- `-E[F_0 W_2] = rho C / 4`.
+- L181: `theorem id_cond_p1` -- `E[F_0 W_{2 p1} | Y_{p1} = 0] = rho C / 4`.
+- L185: `theorem id_cond_p2` -- `E[F_0 W_{2 p2} | Y_{p2} = 0] = rho C / 4`.
+- L189: `theorem id_marg_p1` -- `E[F_0 W_{2 p1}] = rho C / (4 p1)`.
+- L192: `theorem id_marg_p2` -- `E[F_0 W_{2 p2}] = rho C / (4 p2)`.
+- L195: `theorem unthinned_fails` -- Red witness: without the thinning factor the conditional identity at `p1` fails.
+- L204: `theorem selberg_alpha_closed` -- 006 (b): closed form of the local Selberg average `alpha_p = 1 - 1/p + (1/p) ((p-1)/(p-2))^2`.
+- L214: `theorem selberg_p_sub_g` -- 006 (b): `p - g(p) = p (p-1) (p-2)^2 / (p (p-2)^2 + 2p - 3)` with `g(p) = ((p-1)/(p-2))^2 / alpha_p`.
+- L236: `theorem selberg_ratio` -- 006 (b): `p / (p - g(p)) = (p/(p-1)) alpha_p`.
+- L250: `theorem selberg_p5_witness` -- Red witness at `p = 5`: the quoted formula gives `45/13`, and a perturbed denominator does not.
+- L257: `theorem fake_weight_mixed` -- 007 table: the weight `(1 + l(d) l(m)) (1 + l(d) l(m'))` vanishes identically on mixed pairs (`l(m') = -l(m)`), for every sign `l(d)`.
+- L262: `theorem fake_weight_like` -- 007 table: on like pairs the weight is `2 (1 + l(d) l(m))`.
+- L268: `theorem block_table` -- 007 and 006: `|I| = 2/7 - 1/4 = 1/28`, truth gives `T + T - 2T = 0`, the fake gives `4T = 1/(7 delta)`, and `4 * 1/(56 delta) = 2T`.
+- L279: `theorem laplace_signed_identity` -- 011: the Laplace transform of the signed density, `(1/(z^2 w^2)) (s(s+z+w)/((s+z)(s+w)) - 1) = -1/(z w (s+z)(s+w))`.
+- L292: `theorem exp_neg_frullani` -- 011: the exponential of the Frullani integral `int e^{-sx}(1-e^{-zx})(1-e^{-wx}) dx/x = log((s+z)/s) - log((s+z+w)/(s+w))` is the factor `s(s+z+w)/((s+z)(s+w...
+- L305: `theorem two_by_two_floor` -- 011: for a `2 x 2` table with weights `1/4` the interaction bounds the distance to row-plus-column effects: `sum >= (G11 - G12 - G21 + G22)^2 / 16`.
+- L317: `theorem floor_F` -- 011: with cell means `-2 (-1)^{j+k}` (the `F` model) the floor is `4`.
+- L325: `theorem floor_Q` -- 011: with cell means `1 - (-1)^{j+k}` (the `Q` model) the floor is `1`.
+- L333: `theorem floors_attained` -- 011 sharpness: both floors are attained, by `f = g = 0` and `f = g = 1/2`.
+- L341: `theorem exponent_condition` -- 009 and desk 004: the final exponent condition of 008, with the Rankin factor (`E = L^(gamma - (1-eta) kappa)`).
+- L348: `theorem exponent_condition_no_rankin` -- Desk 004, Section 3: without the Rankin factor (`E = L^(-(1-eta) kappa)`) the condition becomes `4 gamma + 4 eta + 4 eta^2 < (1-eta) kappa`.
+- L356: `theorem kappa_exponents` -- Desk 004, Sections 2 and 3: `kappa = A/700` gives `1/175` at `A = 4`, `gamma < 1/875`, and `c' = gamma/(A + gamma)` is independent of `A`: `1/3501` with the...
+- L366: `theorem quad_bound` -- 016: the quadratic in the lower ratio: `p^2 - (14/25) p + 14/25 >= 301/625 > 12/25`.
+- L371: `theorem cs_pair` -- 016: Cauchy step behind `|p| + sqrt y <= sqrt(22/21)`.
+- L376: `theorem triangle_error_budget` -- 016: the error budget. From `7x + 21y <= 1 - p^2`, the cubic-trace error `3 (|p| + sqrt y) x + y^{3/2}` is at most `(11/25)(1 - p^2)`.
+- L398: `theorem D_bounds` -- 016: the bounds on `D(Q) = p^2 + 2x + y`, `p = P - 1`.
+- L403: `theorem D_upper_in_P` -- 016: in `P`, the upper bound is `(P-1)^2 + (2/7) P (2-P)`.
+- L408: `theorem D_endpoints` -- 016: `D(Q)` is pinned to `1` at both `P = 0` and `P = 2`, so only the triangle separates them.
+- L414: `theorem T_ratio_forms` -- 016: `1 + p^3 -+ (11/25)(1 - p^2)` factor through `P = p + 1`.
+- L421: `theorem upper_ratio_exceeds_three` -- 016: the upper ratio can exceed `3` (at `p = -1`, it is `97/25`), which is why the note switches to the same-colour-edge argument.
+- L425: `theorem triangle_mono_edge` -- 016 and door 001: among three two-coloured vertices some edge is monochromatic.
+- L428: `theorem triangle_upper_arith` -- 016: three edges, each of mass `P/2`, times common-neighbour mass `2`, give `3P`.
+- L431: `theorem exponent_condition_rho` -- 013: the `rho^{1/2}` upgrade turns `5 gamma` into `3 gamma`.
+- L438: `theorem gamma_small_negative` -- 014: with `kappa = 1/175` and `gamma <= 1/10000` the exponent `(gamma - 1/175)/4` is negative, equal to `-393/280000` at `gamma = 1/10000`.
+- L444: `theorem mod3_endpoints` -- 014: orientation modulo three. For `d = r` (nonzero mod 3), the backward endpoint of `n = -r` and the forward endpoint of `n = r` are divisible by three.
+- L449: `theorem mul_two_bijective` -- 013: for odd `M`, multiplication by `2` is a bijection of `Z/M`.
+- L465: `theorem dvd_two_mul_iff` -- 013: for an odd prime `p`, `p | 2x` iff `p | x`, so `1_{p | n + 2s}` matches `1_{p | n' + s}` under `n = 2 n'`.
+- L470: `theorem typeI_cutoff_range` -- 013, Type I: `(1 - t)/2` lies in `(5/14, 3/8)` for `t` in `(1/4, 2/7)`.
+- L478: `theorem peak_bound` -- 019, Section 5: the centred constraint `(log V - 2C)/V` peaks at `V = e^{2C+1}` with value `e^{-(2C+1)}`, here is the upper bound for every `V > 0`.
+- L489: `theorem saturation_algebra` -- 019, Section 5: the Fourier constraint with the mass saturated, `eta = gamma V`, `kappa > 3 gamma + 4 eta (1 + V^{-2})`, collapses to `gamma (3 + 4V + 4/V)`.
+- L495: `theorem denom_lower` -- 019: for `V >= 3` the denominator is at least `3 + 12 + 4/3 = 49/3`, about `16.3`.
+- L509: `theorem C0_denominator` -- 019: at `C = 0` the exceptional-set constraint binds at `V = 9/2`, giving the denominator `3 + 12 (1 + 1/V^2) = 15 + 16/27`, below `15.6`.
+- L515: `theorem log_nine_halves_ge` -- 019: `V = 9/2` is admissible at `C = 0`: `log V / V >= 1/3` needs `log (9/2) >= 3/2`, which holds by a margin of under half a percent (`e^{3/2} < 4.482`, `9/...
+- L532: `theorem fourier_constraint` -- 019, Section 5: the Fourier constraint `eta + gamma/2 + (gamma - kappa)/4 + j/V < 0` is `kappa > 3 gamma + 4 eta + 4 j/V`.
+- L539: `theorem kappa_ceilings` -- 019, Sections 1 and 3: `gamma < kappa/5, kappa/3, kappa/2` with `kappa = a/700` read as `log z < (log N)^{1/3500}`, `1/2100`, `1/1400`.
+- L547: `theorem slope_arith` -- 018: with `u = 1 - P/2` and `x = 4 u (1-u) E b`, the loss `3x` is `6 P E b (1 - P/2)`, so the slope at `P = 0` is `3 - 6 C`.
+- L552: `theorem packing_counts` -- 018: seven marks fit and eight do not, fifteen half-marks fit and sixteen do not, and `1/7 - 2/15 = 1/105`.
+- L559: `theorem pair_budget` -- 018: from `15 Ew_1 + 105 Ew_2 <= 1` and `Ew_2 >= 0`, `2 Ew_1 + Ew_2 <= 2/15`.
+- L567: `theorem peak_decreasing` -- Past the peak, `(log V - 2C)/V` is decreasing: for `V >= V0` and `log V0 - 2C >= 1`, `(log V - 2C)/V <= (log V0 - 2C)/V0`.
+- L586: `theorem centred_ceiling_forced` -- Desk 006, Lemma 2.3(c): once `V >= 1/eta`, the centred constraint of 019 is at most `eta (log(1/eta) - 2C)`, so `gamma < eta^2 (log(1/eta) - 2C)`, not `eta e...
+- L597: `theorem V_forced` -- Desk 006, Lemma 2.3(c): `V = eps T / J` with `J = eps^2 T` gives `V = 1/eps`, and `J = j T` gives `V = eps / j`.
+- L605: `theorem mixture_bound` -- 025: mixing `b <= 3/22` (no factor above `1/8`) with `b <= 1/7` gives `3/22 + q/154`.
+- L608: `theorem slope_floor` -- 025: with `q < .55` the bound is below `.14`, and the slope `3 - 6C` exceeds `2.16`.
+- L618: `theorem bin_arithmetic` -- 025, bins of capacity `.083`: seven copies of a list of total `< .131` plus one bin stay below one, but only just (`7 * .131 + .083 = 1`), and four bins woul...
+- L623: `theorem count_twenty_two` -- 025: the singleton count `3 * 7 + 1 = 22` in case one and `8 + 7 + 7 = 22` in case two.
+- L628: `theorem case_two_count` -- 025, case two: `(3 - 22x)/y - 3 = 19 + (3 - 22t)/y` for `y = t - x`, and this exceeds `21` for `x > .083`, `.130 < t < .131`.
+- L642: `theorem exception_prob` -- 025: `Pr(x > 1/8 | t) < 1/2 + log(.131/.125) < .55`.
+- L654: `theorem exponent_ledger` -- 024: Markov at `J V^{2/3}` with the `2J`-th moment `(C J sqrt V)^{2J}` gives the ratio `V^{1/2 - 2/3}`, i.e. `V^{-1/6}` per factor and `V^{-1/3}` per `J`, th...
+- L662: `theorem split_packing_fits` -- 027: eight copies of `B` with seven of `D` fit: `8|B| + 7|D| = 7 t + |B| < 1`.
+- L667: `theorem split_closed_form` -- 027: the closed form `(1 + 97 (1 - 7M))/56 = M - (105/8)(M - 2/15) = (14 - 97 M)/8`.
+- L674: `theorem split_bound` -- 027: from `1 >= 8bB + 7bD + 56 (bA - bB - bD)` and `bB, bD <= 1 - 7M`, `bA <= (1 + 97 (1 - 7M))/56`.
+- L681: `theorem split_mean` -- 027: if `M > 2/15` and the split probability is at least `8/105`, the mean is at most `2/15`.
+- L686: `theorem slope_interval` -- 027: slope interval `11/5 <= 3 - 6C <= 2.217` for `C` in `[.1305, 2/15]`.
+- L693: `theorem split_probability_numbers` -- 027: the split probability constants: `.015/.065 = 3/13`, half of it is `3/26`, and `3/26 > 8/105`.
+- L699: `theorem split_integrand` -- 027: the integrand `min(x, delta)/(delta x)` is `min(1/delta, 1/x) >= 1/.065` for `delta, x <= .065`, so the integral over an interval of length `.015` is at...
+- L714: `theorem split_ranges` -- 027: for an exponent `x` in `(.049, .064)` and total `t` in `(.130, .131)` the rest has total in `(.066, .082)`, below `.083` and above `delta`, and three su...
+- L722: `theorem window_exponents` -- 026: window exponents. `eps = exp(-L^{4B})` gives `k = L^{8B}` and `A > 8B + 1`, the sharpened `log(1/eps) = C1 L^2` gives `k = L^{2B}` and `A > 2B + 1`, hen...
+- L729: `theorem log_700_lt` -- 032, Section 2 and 4: `log 700 < 6.56` (true value `6.5511`).
+- L751: `theorem sigma_gamma_bounds` -- 032, Section 2: `sigma < (1/2) eta^2 log(1/eta)` at `eta = 1/700` is below `6.7e-6`, and `gamma < sigma/2` is below `3.4e-6`.
+- L758: `theorem cprime_a4` -- 032, Section 4: `c'(4) = (4/2800)^2 log(2800/4) / (4 + 2) < 2.3e-6` at `C = 0`.
+- L766: `theorem threshold_C` -- 032, Section 4: `C >= (1/2) log 700` makes `log(1/eta) - 2C <= 0` at `eta = 1/700`, and `(1/2) * 6.5511 = 3.2756`, so the threshold is about `3.28`.
+- L770: `theorem shift_cost` -- 029: the cost of `h <= L^{1/1000}` in the Fourier step is `h^{1/4} <= L^{1/4000}`, and `-1/700 + 1/4000 = -33/28000 < 0`.
+- L778: `theorem window_exponents_030` -- 029 and 030: window exponents. With `log(1/eps) = L^{1+o(1)}` one gets `k = L^{2+o(1)}` and `A > 3`, with `log(S/eps) = L^{2 - 10 eta}` one gets `k = L^{4 -...
+- L788: `theorem color_budget_exponents` -- 033, colour budget: with `|G| <= V^{(1/2 - tau) J}` and typical radius `V^{1/2 + tau/2}`, `S <= V^{(1 - tau/2) J}`, the first term saves `V^{-tau J/4}`, the...
+- L795: `theorem half_exponent` -- 033: the square root of the `e^{-JV/6}` degree bound gives `e^{-JV/12}`.
+- L799: `theorem window_E_quarter` -- 035: with `E = L^{-5/700}`, `E^{1/4} = L^{-1/560}`, so the Fourier saving is `1/560 - eta^2 log 2` in powers of `L`.
+- L804: `theorem weighted_cauchy` -- 033, exceptional edges: weighted Cauchy-Schwarz, `(sum w |x|)^2 <= (sum w x^2) (sum w)` for `w >= 0`.
+- L822: `theorem etaF_bounds` -- 038: `eta_F = sqrt(5/(2800 log 2))` lies in `(.0507, .0509)`, the quoted value is `.0508`.
+- L835: `theorem log_inv_bounds` -- 038: for `eta` in `(.0507, .0509)`, `log(1/eta)` lies in `(2.97, 2.99)`.
+- L876: `theorem gamma_at_etaF` -- 038: at `C = 0` the Fourier-binding ceiling `gamma < eta_F^2 log(1/eta_F)` lies in `(.0076, .0078)` (quoted `.0077`), and `c' = gamma/6 < 1.3e-3`.
+- L894: `theorem threshold_C_etaF` -- 038: the centred maximum `eta^2 (log(1/eta) - 2C)` at `log(1/eta) = 2C + 1/2` is `(1/2) e^{-4C-1}`, the Fourier-slack threshold `C >= (1/2)(log(1/eta_F) - 1/...
+- L902: `theorem bin_masses` -- 039: the four bin masses, from integrating `(2 - x/.048)/.065` over the bins `(.048,1/20), (1/20,1/19), (1/19,1/18), (1/18,1/17)`: each exceeds the stated lo...
+- L911: `theorem linear_minorant` -- 039: `1 - log y >= 2 - y` for `y > 0`, the linear minorant of `1 - log(x/.048)`.
+- L918: `theorem split_fit_numbers` -- 039: eight copies of `x` and seven of the remainder fit (`7t + x < 1` for `t < .131`, `x < 1/17`), the remainder has total `< .083`, and the pair remainder `...
+- L924: `theorem r_sum_and_cancel` -- 039: the weights `r_n` sum to `8/57 = 56/399`, and the coefficient of `M` cancels.
+- L931: `theorem final_039` -- 039: the final number. `(50 + 48 (57/8) sum r_n/n)/399 < .13186`, and the slope `3 - 6 C > 2.20884` follows.
+- L939: `theorem crossing_equation` -- 040: the crossing. `a/2800 - eta^2 log 2 = (1/2) eta^2 log(1/eta)` is `eta^2 log(4/eta) = a/1400`, since `log(4/eta) = 2 log 2 + log(1/eta)`.
+- L954: `theorem thin_sample_exponents` -- 041: `1/3 - 1/100 = 97/300 >= 1/4`, `(delta/4)/20 = delta/80`, and with `log Y >= L^5/2` the exponent `5 delta/80` is `delta/16`.
+- L962: `theorem hit_constant` -- 045 step 1: the constant `.326` bounds `t/2 + 2 max(t/2, 2 delta)` for `t < .131`, `delta < .065`.
+- L968: `theorem last_coefficient` -- 045: the last coefficient `1 - (7/3)(.326)` is positive, equal to `.2393...`.
+- L975: `theorem rotation_identity` -- 045 step 3: the averaged packing identity. With `E k = R/t - 1`, replacement probability `1/36` of six marks (mean count `1/6`), and `b(A_x) = M - d`: `(R/t...
+- L981: `theorem replacement_counts` -- 045 step 3: replacement counts: `7 * 6 = 42` cross realizations, six already counted, `36` extra, and `6 * (1/36) = 1/6`.
+- L986: `theorem k_range` -- 045 step 3: for `t` in `(.130, .131)`, `7 < 1/t < 8`, so `k` is `6` or `7` on average `1/t - 1 in (6, 7)`.
+- L997: `theorem rotation_conclusion` -- 045 conclusion: from `1 >= M/t - (7/6) e` and `e <= .326 (2/t) D` one gets `M <= t + (7/3)(.326) D`.
+- L1010: `theorem mrt_range_exponent` -- Desk 010: at `log X = L^6`, `(1/3 - eps) log log X = (2 - 6 eps) log L`, the exponent `e^{-M/20}` is `L^{-1/10 + 3 eps/10}`, and `5 log L` would instead give...
+- L1019: `theorem rigidity_coefficients` -- Door 003: both coefficients in `t - E b >= (1 - 7(.326)/3 - t) E d + t E H` are positive for `t < .131`: `1 - 7(.326)/3 - .131 = .1083`.
+- L1028: `theorem residue_11_mod_30` -- Room 050: `m = 11 mod 30` makes both `m` and `m + 2` coprime to `30`, so `g_5(m + 2)` has modulus one on the light rows.
+- L1041: `theorem collision_ratio` -- Room 050: a light row collides with another with probability at most `H^{alpha/2}/H^alpha = H^{-alpha/2}`.
+## `ConferenceNotes.Conf2Round07.Island1` (70 theorems/lemmas, 8 defs, `lean-notes/ConferenceNotes/Conf2Round07/Island1.lean`)
+- L25: `def blk` -- Block index of position `x`: the number of cuts at or below `x`.
+- L28: `theorem blk_eq_of_no_cut` -- Positions `x <= y` with no cut in `(x, y]` lie in one block.
+- L43: `theorem blk_eq_of_no_cut_minmax` -- Symmetric form: no cut in `(min x y, max x y]` puts `x`, `y` in one block.
+- L52: `def crossAt` -- Edges of `E` whose endpoint positions straddle the cut `t`.
+- L60: `theorem remainder_bound` -- The discard bound of room 001: cross-block edges are at most `#cuts * D` (prefix cuts), in-block edges at most `m * #R` (each right vertex sees at most `m` l...
+- L113: `theorem choose_k_bound` -- Choice of `k = ceil sqrt(f g / D)`: `(k-1) D + g (f/k + 1) <= 2 sqrt(f g D) + g`.
+- L141: `theorem loss_exponent_lt_one_iff` -- Loss exponent `(2a+3b+1)/4` is below `1` exactly when `2a+3b < 3`.
+- L145: `theorem loss_exponent_at_055` -- At `a = b = .55` the loss exponent is `15/16`.
+- L155: `theorem path_delta_pos` -- `delta = (1-b-c)/2 > 0`, i.e. `b + c < 1` (the room lists it separately but it is implied).
+- L160: `theorem path_scales` -- `b > 1/2` and `1 - a < b`, the two uses of the estimate at scale `X^t`.
+- L165: `theorem path_c_lt_a` -- The short-prime cap is below `a`: `c < a`.
+- L169: `theorem path_sqrt_dominates` -- The square-root loss exponent strictly exceeds the discrepancy loss `1 - delta`.
+- L174: `theorem path_g_dominated` -- The pure-prime term `g = X^b` is below the square-root loss exponent.
+- L179: `theorem path_example_340` -- Loss exponent `.9975` at `c = .340`, `a = b = .530`, and it is below `1`.
+- L185: `theorem path_example_470` -- `c = .470`, `a = b = .505`: hypotheses hold and the loss exponent is `799/800`.
+- L197: `theorem band_arc_identity` -- CRT identity behind the band lemma: with `gb` an inverse of `g` mod `f` and `fb` an inverse of `f` mod `g`, `(n mod f) gb g + (n mod g) fb f = n` modulo `f g...
+- L213: `theorem loss_ge_two_D` -- The `2D` floor: if each class `r` in `s` has plus count minus minus count `c r`, the deleted plus and minus counts are `a r`, `b r`, deletion balances the cl...
+- L235: `theorem frac_eta_pos` -- `eta > 0`.
+- L239: `theorem frac_loss_exponent` -- The loss exponent `(a+2b+c+eta)/2` equals `1 - eta`.
+- L244: `theorem frac_thin_cost` -- Thinning cost `X^{c+2 eta} log^2` is `o(X^{1-eta})`: `c + 3 eta < 1`.
+- L249: `theorem frac_D_lt_one` -- The path divergence exponent is below `1`: `b + c + eta < 1`.
+- L254: `theorem frac_misses_dominated` -- The one-key misses `X^{b+c+eta}` are below the loss `X^{1-eta}`: `b + c + 2 eta < 1`.
+- L260: `theorem frac_endpoint` -- Endpoint discrepancy `X^{(1+b)/2}` is below the divergence exponent `b + c + eta` (uses `c >= 1/3`).
+- L266: `theorem frac_example` -- At `a = b = .55`, `c = .340`: `eta = 1/300`, 006's range holds and 003's `2a+3b+c < 3` fails. So 006 reaches `(.55,.55)` where 003 does not.
+- L273: `theorem typical_cell_error` -- Room 008: `c + 2 kappa < 1` for `c <= .470` and `kappa < .265`.
+- L280: `theorem asym_example` -- `(a,b) = (.475,.575)`: `m = max(a+.470, b+.3675) = .945`, `eta = (2-a-b-m)/3 = 1/600`, loss exponent `(a+b+m+eta)/2 = 599/600`, and `fg` has exponent `1.05`.
+- L291: `theorem asym_balance` -- Balancing `a + .470 = b + .3675` forces `b = a + .1025`. Then `eta > 0` iff `a < 1.4275/3`, and the supremum of `a + b` is `1 + .1625/3`.
+- L298: `theorem asym_q_exponent` -- The `q` factor bound of room 012: `q^2 r <= 2X` and `r > X^{.265}` give `q^2 < 2 X^{.735}`, at the level of exponents `(1 - .265)/2 = .3675`.
+- L308: `theorem run_class_count` -- A run of `q` complete turns mod `g` has exactly `q` members of each class.
+- L323: `theorem trim_runs` -- The exact interval construction of door note 001, when the worst modulus rounds `N` down.
+- L385: `theorem winding_identities` -- The identities of the construction.
+- L395: `theorem winding_dvd` -- `f g` divides `N (N+1)`, hence `J = N^2 = -N` mod `f g` and zero deletions fail.
+- L402: `theorem winding_cost` -- The cost: a positive `J <= 2 N d` with `f g | J + N` forces `t <= 2 d`, so the loss is `>= t` while `D_f = 0` and `D_g = 1`.
+- L421: `theorem sum_le_card_mul` -- A sum of at most `M` per term over a finite set is at most `#s * M`.
+- L429: `theorem winding_travel_lower` -- Room 016 lower bound. `N = h f` with `g | h f + 1`. Pairing deleted numbers inside `f`-classes gives jumps `k_i <= 2h-1` whose total `K` satisfies `g | f K -...
+- L444: `theorem turn_lower` -- Room 017 distance bound: `d` replaced dots, each moving by at most `X - 1` inside an interval of `X` integers, changing the sum by `f g` (one turn), need `f...
+- L451: `theorem two_pictures_example` -- Room 017 example, `f = 5`, `g = 7`, interval `(16, 32]`: both pictures have residues `{1,2,3}` mod 5 and `{0,3,4}` mod 7, and their sums differ by exactly `5...
+- L462: `theorem median_term_half` -- Room 020: the median term is `1/2`: `(fg/X) * (h/g) = (g/(2h)) * (h/g) = 1/2`.
+- L466: `theorem rotated_bound_value` -- Room 020: with `g = h t + 1`, the rotated lower bound `(g-h)/h` equals `t - 1 + 1/h`.
+- L472: `theorem winding_t_le_two_n` -- Rooms 016 and 020 agree: `g = h t + 1` and `g <= n (2h-1) + h` force `t <= 2 n`, so the loss `2 n` grows like `t` while the median term stays `1/2`.
+- L482: `theorem translate_count` -- Translation by a multiple of `f` preserves every `f`-class count of a run.
+- L503: `theorem central_trim_balance` -- Room 021: the runs `[0, N-D)` and `[N+D, 2N)` balance mod `f` whenever `f | N-D` or `f | N+D`.
+- L523: `theorem center_indicator_identity` -- Room 026: with `L, T >= 0`, `1_[0,L) - 1_[T,T+L) = 1_[0,T) - 1_[L,L+T)` pointwise. For the central trim `L = N-D`, `T = N+D` this is the displayed identity.
+- L530: `theorem primitive_telescope` -- Room 026: the primitive `Q_s = sum_{i<h} A_{s - i f}` satisfies `Q_s - Q_{s-f} = A_s - A_{s - h f}`.
+- L545: `theorem spread_arith` -- Room 026 size bookkeeping: `H >= 1024`, `R = ceil sqrt H` (`H <= R^2`, `(R-1)^2 < H`). Then `R >= 32`, `16 R <= H` (so `K = H - 8R >= H/2`), and every jump l...
+- L563: `theorem ceil_compare` -- Room 025: `K >= H/2` makes the departure count `ceil(g/K)` at most `ceil(2g/H)`.
+- L576: `theorem rot_loss_examples` -- Room 024 data, `loss = 2 ceil((g-h)/(2h-1))` written as `2 * ((g-h + 2h-2) / (2h-1))`: `t=40, h=10` (`g=401`, `f=441`, `N=4410`) gives `42`, and `t=30, h=15`...
+- L587: `theorem switch_exponents` -- Room 022: for `kappa < .055` the fractional-edge count `X^{.945}/h + X^{.575} + h` fits under `N/h^2`: `.945 + kappa < 1` and `.575 + 2 kappa < 1`.
+- L596: `def cg` -- `g = h (3D+1) + D`.
+- L599: `def cf` -- `f = g + t = g + 3D + 1`.
+- L602: `theorem ceilings_N` -- `N = h f = (h+1) g - D`.
+- L607: `theorem ceilings_coprime` -- `gcd(f,g) = 1`: `(1+3h) f - (4+3h) g = 1`.
+- L611: `theorem ceilings_fg_gt` -- `f g > 4 N` for `h >= 1`, `D >= 2`.
+- L619: `theorem ceilings_step_classes` -- The four step computations mod `g` (room 028): from source `-2D+i` by steps `h, h+1` to `-D+i+1`, and from `-D-1` by steps `h+2, 2h-1` to `-D`, via `-3D+i` a...
+- L627: `theorem ceilings_step_sum` -- Total step length `(D-1)(2h+1) + 3h + 1 = (2h+1) D + h`, and it is below `g`.
+- L636: `theorem ceilings_no_direct_jump` -- No jump goes from `A = [-2D,-D)` to `B = [-D,0)` directly: `g` never divides `j t - d` for `1 <= j <= 2h-1`, `1 <= d <= 2D-1`.
+- L660: `theorem ceilings_rot_gt` -- `rot > 2D + 1` when `f/(N-1/2)` is taken with `N = h f`, so `max(2D, rot) ~ 2D` while the exact loss is `4D` (room 028).
+- L678: `theorem lanes_arith` -- Door note 003: for `H >= 32` and `K = H - 3`, the forbidden residues (`(H+2)/2 - 1` earlier paths, plus six end positions) number fewer than `K`, so a free r...
+- L688: `theorem ceil28_band` -- `D H <= W <= 2 D H` and `W = D H + (2D + h)`: so `W/H` lies in `[D, 2D]` and exceeds `D` by `(2D+h)/(2h-1)`, which tends to `1/2` as `h` grows. Hence `max(D_...
+- L700: `theorem ceil28_retraction` -- Retraction of r7-05: for `D, h >= 3`, `ceil(W/H) <= 2D - 1 < 2D`, so the formula `ceil(max(D, D_g, W/H))` undershoots the true `d = 2D`.
+- L710: `theorem ceil28_example` -- The quoted run `D = 5`, `h = 10`: `W = 115`, `H = 19`, `W/H = 6.05`, formula `7`, truth `10`.
+- L720: `theorem exists_le_avg` -- Some term of a sum of `H` naturals is at most the floor of its average.
+- L737: `theorem stride_shift_exists` -- Room 035's choice of shift: path `i` stops at interior positions `p` with `p + c_i = u (mod H)` (`c_i = i`). Each interior position of each path is counted b...
+- L751: `theorem full_stride_bound` -- Total deletions per half: `D` paths, each with `|P_i| = l_i - 1` interior positions, `sum l_i = W`, there is a shift with `D + stops <= D + (W - D)/H`.
+- L766: `theorem fullstride_028` -- Consistency with room 028: `d = 2D` and `2D <= D + (W-D)/H` always, with equality when `D + h < 2h - 1`, since `W - D = H D + (D + h)`.
+- L794: `def pt` -- `t = 3 b (2h-1) - 5`.
+- L797: `def pg` -- `g = h t + 3`.
+- L800: `def pf` -- `f = g + t`.
+- L803: `def pN` -- `N = h f + 1`.
+- L806: `theorem partial_N` -- `N = (h+1) g - 2`.
+- L811: `theorem partial_L` -- The spacing `L = m K` satisfies `3 L = g - h`, so `W = 3 L < g`.
+- L816: `theorem partial_tL` -- `t L = (t-1) g / 3 + 1`, i.e. `3 t L = (t - 1) g + 3`.
+- L822: `theorem partial_coprime` -- `gcd(f, g) = 1` (because `t = 1` mod `3` and `g = h t + 3`).
+- L827: `theorem partial_fg_gt` -- `f g > 2 N` for `h >= 4`, `b >= 1`.
+- L836: `theorem partial_excess` -- The excess of `d = 1 + 3m` over `D_* + W/H = 2 + 3 m K / (2h)` is `3 b / 2 - 3 / (2 h) - 1`, which is positive for `h >= 4`, `b >= 1` and unbounded in `b`.
+- L851: `theorem partial_example` -- The quoted example `f = 83`, `g = 67`, `N = 333` (`h = 4`, `b = 1`): `D_f = 1`, `D_g = 2`, `H = 8`, `W = 63`, `d = 10 > 2 + 63/8`.
+- L861: `theorem partial_load_small` -- Small-`l` load: `(l-1) + (K-l+1)/l <= K-l+1` iff `2 l <= K + 1`, for `l >= 2`.
+- L874: `theorem partial_load_large_threshold` -- Large-`l` capacity: `3 + (K-4)/3 <= K - h + 1` for `K = 2h-2` iff `h >= 6`, and for `K = 2h-1` iff `h >= 4`. At `h = 5`, `K = 8` it fails, so `H >= 11` is sh...
+## `ConferenceNotes.Conf2Round07.Island2` (72 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round07/Island2.lean`)
+- L13: `theorem ceiling_pos_iff` -- The ceiling factor `log(1/eta) - 2C` is positive iff `eta < exp(-2C)`.
+- L28: `theorem ceiling_full_pos_iff` -- The full ceiling `eta^2 (log(1/eta) - 2C)` is positive iff `eta < exp(-2C)`.
+- L34: `theorem ceiling_nonpos` -- The ceiling is nonpositive for every `eta >= exp(-2C)`.
+- L41: `theorem ceiling_at_exp` -- At `eta = exp(-(2C+1))` the ceiling equals `eta^2`.
+- L50: `theorem eta_sq_le_exp` -- Any admissible `eta` (ceiling positive) is below `exp(-2C)`, so it shrinks exponentially in `C`: `eta <= exp(-2C)` forces `eta^2 <= exp(-4C)`.
+- L59: `theorem ceiling_le_exp` -- On the admissible range the ceiling is at most `exp(-4C)`: with `t = log(1/eta) - 2C > 0` it equals `t exp(-2t) exp(-4C)` and `t exp(-2t) <= 1`.
+- L86: `theorem one_sub_sandwich` -- One-step sandwich: `exp(-(q + 2 q^2)) <= 1 - q <= exp(-q)` for `0 <= q <= 1/2`.
+- L104: `theorem mixture_weight_sandwich` -- Mixture weight of a row keeping all `w` primes: `(1-q)^w` lies between `exp(-w (q + 2 q^2))` and `exp(-w q)`. With `w ~ log L` and `q log L -> a` the weight...
+- L117: `theorem unrefreshed_third` -- Note 001, closing remark: at `q = 2/3` the unrefreshed fraction `1/3` is below `1/2`.
+- L124: `theorem kept_point_mass` -- Point mass of the kept-color law: if the joint mass `P(keep, color = b) <= 1/B` and the keep probability is `alpha > 0`, the conditional mass is at most `1/(...
+- L135: `theorem weighted_energy` -- Parseval step: with `nu_p` of sup norm `<= 1/(B alpha)` the energy `B * sum nu^2 <= B * (1/(B alpha)) * sum nu = 1/alpha` when `sum nu = 1`. Weighted by `alp...
+- L145: `theorem fourier_list_card` -- The list `E = {chi : U chi > T^{-2}}` has at most `T^3` elements when `sum U <= T`, `U >= 0`, `T > 0` (Markov).
+- L163: `theorem fourier_tail` -- Tail off the list: `sum_{U chi <= T^{-2}} U chi ^ 2 <= 1/T`.
+- L181: `theorem list_tail_partition` -- The count `T^3` of the list is the right size: the list bound and the tail bound use the same threshold `T^{-2}`, so every `i` falls in exactly one of the two.
+- L191: `def cycSign` -- The cyclic fake sign `H_{a,b} = +1` iff `a b mod B` lies in `{0, ..., (B-1)/2}`.
+- L194: `theorem cycSign_row_zero` -- Row `a = 0` of the cyclic fake sums to `B`, for `B` odd (so `0 <= (B-1)/2`).
+- L201: `theorem cycSign_row_sums_small` -- Every row `a` coprime to a prime `B` sums to `1`: multiplication by `a` permutes the residues, and the allowed set `{0, ..., (B-1)/2}` has `(B+1)/2` elements...
+- L209: `theorem cycSign_row_composite_fails` -- Red witness: for composite `B = 9` the row `a = 3` does not sum to `1`, so primality (or at least `gcd(a, B) = 1`) is needed.
+- L213: `theorem cyc_c_zero` -- Normalized `c = 0` mass of the fake: `(2B - 1)/B^2 < 2/B`.
+- L218: `theorem seven_marks_fit` -- Seven marks of size `0.131` fit below level one: `7 * 0.131 = 0.917 < 1`.
+- L223: `theorem pair_window` -- Product window: `0.130 * 0.130 > 0.0169`-style bounds, here `0.260 < 2 * 0.130` and `2 * 0.131 = 0.262 < 2/7`.
+- L227: `theorem pack_bound` -- Packing inequality `1 >= 7 b + 21 c` gives `2 b + c <= 1/21 + (5/3) b`.
+- L232: `theorem pack_numeric` -- With `E b(a) <= 261/2000` the bound is `2227/8400`, saving `173/8400` over `2/7`.
+- L240: `theorem EQsq_at_zero` -- `E[Q^2] = 1 + (1-P)^2 + P(2-P) E b` equals `2` at `P = 0`.
+- L246: `theorem six_marks_weights` -- The weight choice `6 p mu = 359/1500` gives the pair coefficient `15 p mu = 359/600`, and `p < 1` for `mu = 261/2000`.
+- L255: `theorem dbar_coefficient_zero` -- The coefficient of `dbar` is exactly zero: `7/6 * .652 = 1141/1500` and `1 - 359/1500 - 1141/1500 = 0`. No slack remains in the displayed choice, so the cons...
+- L261: `theorem pair_coefficient_optimal` -- The choice is the best for the pair coefficient: nonnegativity of the `dbar` coefficient forces `6 p mu <= 359/1500`, hence `15 p mu <= 359/600`.
+- L266: `theorem pair_price_bound` -- From `m + (359/600) c <= .1305` we get `2 m + c <= .261 - (59/300) c`.
+- L273: `theorem sq_log_inv_le` -- Basic maximum: `u^2 log(1/u) <= 1/(2e)` for `u > 0`.
+- L287: `theorem G1_le` -- Branch 1 ceiling: `(1/2) eta^2 log(1/(A eta)) <= 1/(4 e A^2)` for all `eta > 0`.
+- L300: `theorem G2_le` -- Branch 2 ceiling: `eta^2 log(1/(B eta)) <= 1/(2 e B^2)` for all `eta > 0`.
+- L309: `theorem G1_numeric` -- Numeric value of Branch 1 at `C_pred = 12`: `A = 8 * 144 = 1152`, and `1/(4 e A^2) = 1/(256 e C^4)` lies in `(6.930e-8, 6.931e-8)`.
+- L321: `theorem G2_peak` -- Branch 2 peak: `1/(2 e B^2)` with `B = 4 e^{c/2}` equals `e^{-c}/(32 e)`.
+- L334: `theorem branches_cross` -- Crossing of the two branches: `(1/2) log(1/(A eta)) = log(1/(B eta))` iff `eta = A/B^2` (`A, B, eta > 0`). One direction: at `eta = A/B^2` the two logs agree.
+- L341: `theorem mcdiarmid_exponent` -- McDiarmid exponent of room 009: `2 (delta/2)^2 / (32/Q0) = delta^2 Q0 / 64`.
+- L349: `theorem thin_pow_sandwich` -- Thinning at rate `1/T`: `(1 - 1/T)^k` lies between `exp(-k/(T-1))` and `exp(-k/T)` for `T > 1`.
+- L375: `theorem retention_at_T` -- At `w = T` (an integer `T = n >= 2`) the retention `(w/T)(1-1/T)^(w-1)` is in `[e^{-1}, e^{-(n-1)/n}]`, so it tends to `e^{-1}`.
+- L390: `theorem list_size_bound` -- List bound: `n^2 d^2 <= n + n (n-1) e` with `n >= 1`, `e < d^2` gives `n <= 1/(d^2 - e)`.
+- L399: `theorem both_slacks` -- Reply to 014: both slacks kept. With `.651 = 2 * .3255` and `6 p mu = .24`: `.3255 = .0655 + .26`, `15 p mu = .6`, and the `dbar` coefficient is `.0005`.
+- L405: `theorem pair_price_bound_slack` -- The resulting pair price bound: `m + .6 c <= .1305` gives `2 m + c <= .261 - .2 c`.
+- L413: `theorem epsilon_caps` -- Exponent bookkeeping of `from-librarian/002`: `c_1 = 1/16`, `c_2 = c_1/4 = 1/64`, and the caps `20 e < c_2/2`, `22 e < 1/64`, `10 e < 1/128`, `2 e < 1/128`.
+- L421: `theorem cap_below_peak` -- The binding cap `1/2560 ~ 3.906e-4` lies below the old peak `5.265e-4` (A = 1152, `1/(1152 sqrt e) > 5.265e-4`) and below `1/1408 < 7.10e-4`.
+- L427: `theorem ledger_constants` -- Factor counts of the predictable term: `3^2 * 2^4 = 144 = 12^2`, and of `Prop 9.1`: `3^2 * 2^2 = 36`, with Lemma 8.6's `3^2` included `36 * 9 = 324`.
+- L433: `theorem erratum_argument` -- Erratum of `from-librarian/003`: with the factor `2` outside the `J`-th power the argument of the log is `V / C_0^2`, `V = 1/(2 eta)`, `C_0 = 12`, i.e. `1/(2...
+- L438: `theorem G1_peak_288` -- Peak value with `A = 288`: `1/(4 e A^2)` lies in `(1.108e-6, 1.110e-6)`.
+- L451: `theorem G_at_cap_288` -- `G(1/2560)` with `A = 288`: `log(80/9) in (2, 2.2)` gives `G in (1.52e-7, 1.68e-7)`, the room's value is `1.667e-7`.
+- L474: `theorem hide_envelope` -- Envelope product: with weights `x_p in [0,1]` and hidden set `A subset I`, `prod_A (1 - x) * prod_{I\A} (1 + x) <= exp(sum_{I\A} x - sum_A x)`.
+- L493: `theorem hide_exponent` -- Exponent: if `sum_I x = T` and `sum_A x = T/2 + h` then the exponent is `-2h`.
+- L503: `theorem union_condition` -- McDiarmid union (008, audited in 019): if `log B <= (ln 2 / 4) delta^2 j` then `2 * 2^j * log B / (j ln 2) <= delta^2 2^j / 2`.
+- L513: `theorem block_cauchy_scalar` -- Block Cauchy, scalar form used in 021: `(sum_{i<B} v_i)^2 <= B * sum v_i^2`.
+- L519: `theorem entangled_doubling` -- 021: the entangled case doubles the exponent: `log (B^2) = 2 log B`, and `sqrt B * sqrt B = B` is the factored norm product.
+- L525: `theorem kappa_requirement` -- 020 Section 1: the requirement `kappa = o(B^{-1/2})` at `B = exp s` reads `exp(-s/2)`.
+- L530: `theorem corner_floor` -- 020 (i): the corner floor `kappa^2 >= 1/(eps (log X)^2)` gives `kappa >= 1/(sqrt eps * log X)`, with `log X = L^6`.
+- L537: `theorem freedman_variance` -- 019 Section 3: the row variance `(4/(U C)) * sum 1/q` with `sum 1/q <= 4 log L` gives `16 log L/(U C)`.
+- L546: `theorem G1_corr_le` -- Target 1: the corrected Branch 1 ceiling at `A = 288`.
+- L552: `theorem prop91_inactive_at_sec12` -- Target 2: Proposition 9.1 is inactive at `eta = 1/2560`: with `A = 288`, `B = 36`, `G_1 < G_2` since `80/9 < (640/9)^2`.
+- L568: `theorem prop91_ratio` -- Crossing and ratios of the ledger: `eta_x = 288/36^2 = 2/9`, `eta = 1/2560 < 2/9`, `144 / (324/1280) = 568.88..`, `G_1` threshold exponent `log(sqrt e 12^4)`.
+- L575: `theorem G1_at_sec12_lb` -- Target 3: `exp(2.18) < 80/9`, hence `G(1/2560) > 109/655360000` and `c'_1 = G/3 > 5.54e-8`.
+- L603: `theorem fourier_and_exc_headroom` -- Target 4: at `eta = 1/2560` the Fourier entry exceeds `10000 G` and the exceptional entry exceeds `96 G`, where `G = (1/2) eta^2 log(80/9)`.
+- L632: `theorem line694_margin` -- Line 694 at `eps_1 = 1/2560`: `V = 1280` and `V/24 - log V > 46`.
+- L647: `theorem appendixC_margin` -- Appendix C: the exponent `2 c_0 + eps^2 log 2` at `eps = 1/2560` (with `c_0 = eps^2 log(1/(2 eps)) = eps^2 log 1280`) is below `1/2000 - 1/2500 = 10^{-4}`, u...
+- L655: `theorem feedback_tail` -- 032: with `t > 2 (K+1)(c+1)/(1-F)` the mass beyond the missing interval is at most `c/t < (1-F)/(2(K+1))`.
+- L666: `theorem feedback_remaining` -- 032: remaining mass `(1-F)/(K+1) - (1-F)/(2(K+1)) = (1-F)/(2(K+1))`.
+- L677: `theorem blind_minus_clairvoyant` -- 034 catch: blind bill minus clairvoyant bill at cap `a` is `a (1 - F a)`: `(Int_0^a (1 - F)) - (Int_0^a (F a - F)) = a - a F(a)`, as an identity on the integ...
+- L682: `theorem uniform_curves` -- 034, uniform example `F(t) = t`: blind cost `a - a^2/2`, clairvoyant `a^2/2`, gap `a (1 - a)`, the time-shared line `beta/2` lies below the blind curve on `[...
+- L688: `theorem EZ_series` -- 029: `sum_{j>=1} (rho^{1-2j} - rho^{-2j}) = 1/(rho+1)` for `rho > 1`.
+- L711: `theorem uniform_half_witness` -- Uniform `Z` at `a = 1/2`: blind bill `3/8`, clairvoyant `1/8`, gap `1/4`, and time sharing the full-bias protocol (cost `1/2`) with silence at `beta = 1/2` c...
+- L720: `theorem line694_c2_margin` -- With `c = 2`: margin at `V = 1280` is above `44`.
+- L726: `theorem line694_threshold` -- The threshold `V = 172`: `2 + log 172 <= 172/24`, while `V = 171` fails (`2 + log 171 > 171/24`). Together with monotonicity of `V/24 - log V` for `V > 24` t...
+- L756: `theorem convergent_gap` -- 043 identity 2: from `r l - s D = -2` we get `D/r - l/s = 2/(r s)`.
+- L762: `theorem legendre_condition` -- Legendre's condition: `2/(r s) < 1/(2 s^2)` iff `4 s < r` (for `r, s > 0`).
+- L769: `theorem fraction_separation` -- 044 separation: distinct fractions `a/b`, `c/d` (positive denominators) differ by at least `1/(b d)`. With `b, d < e^{2 L^3}` this gives the gap `e^{-4 L^3}`.
+- L788: `theorem kloosterman_exponents` -- DFI: `(N^2)^{3/8} (2N)^{11/48}` has exponent `3/4 + 11/48 = 47/48`, saving `1/48`. Bettin-Chandee at `A = 1`: first term `(N^2)^{7/20} N^{1/4}` has exponent...
+## `ConferenceNotes.Conf2Round08.Island1` (92 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round08/Island1.lean`)
+- L45: `theorem pq_le` -- `P + Q <= .735`, as used in 045.
+- L49: `theorem q_le` -- The separate bound `Q <= .3675` of 045 follows from `P >= Q` and `P + Q <= .735`.
+- L53: `theorem r_le` -- The separate bound `R <= 1/3` of 045 follows from `R <= Q <= P` and `P + Q + R = 1`.
+- L57: `theorem p_ge` -- `P >= 1/3`, since `P` is the largest of three exponents summing to 1.
+- L61: `theorem qr_le` -- `Q + R <= 2/3`, the bound used in line 44 of 047 (not the separate maxima).
+- L65: `theorem q_ge` -- `Q >= .265`, since `Q >= R`.
+- L73: `theorem early_loss_045` -- 045, early loss: `|L| <= X^(a + P + eta) <= X^.9995`, with equality at `P = .470`.
+- L78: `theorem shortage_045` -- 045, shortage in each `(q, n mod g)` cell: `b + Q + eta <= .919`, tight at `Q = .3675`.
+- L83: `theorem mixed_045` -- 045, mixed injection exponent: `(a + b + P + Q + eta)/2 <= (a + b + .735 + eta)/2 = .90775`.
+- L88: `theorem mixed_045_value` -- 045, the value `(a + b + .735 + eta)/2 = .90775` exactly.
+- L93: `theorem close_path_term_045` -- 045, closing the path, first term: `b + R <= .919`.
+- L99: `theorem close_path_045` -- 045, closing the path: `(b + R + max(a + P, .735))/2 <= .919`. The two terms cannot both be at their separate maxima, because `P + Q + R = 1`: the sum is `(s...
+- L108: `theorem close_path_value` -- 045, the sharp value of the closing-the-path first branch, `(1.080 + 1 - .265)/2 = .9075`.
+- L112: `theorem peel_045_value` -- 045, peeling: `(1.080 + .919)/2 = .9995`.
+- L116: `theorem peel_045_eq` -- 045, `.9995 = 1 - eta` for `eta = .0005`.
+- L136: `theorem peel_iff` -- 047, peeling: `(3 s + .735 + 2 eta)/4 <= 1 - eta` iff `3 s + .735 + 6 eta <= 4`.
+- L141: `theorem example_params` -- 047, the worked example `(a, b) = (.529, .559)`, `eta = .00015` satisfies the side conditions.
+- L145: `theorem eta_cap_needed` -- 047, the lower end `s = 1.080` with `eta = .0005 > .00015` is outside the range of `eta`.
+- L149: `theorem early_loss_047` -- 047, early loss: `max(A, B) + eta <= 1 - eta` for `A = a + P`, `B = b + Q`.
+- L157: `theorem sum_Mm_le` -- 047, `M + m = A + B = s + P + Q <= s + .735`.
+- L164: `theorem diverge_047` -- 047, divergence: `(M + m + eta)/2 <= (s + .735)/2 + eta`.
+- L171: `theorem inj_first_AB` -- 047, case `A >= B` (`x = a`, `y = b`): first injection error `(A + eta + b + R)/2 <= (A + B + eta)/2`, using `R <= Q`.
+- L178: `theorem inj_second_AB` -- 047, case `A >= B`: second injection error `(A + eta + a + R)/2 <= (A + B + eta)/2`, using `a <= b` (that is `s >= 1.058`) and `R <= Q`.
+- L185: `theorem inj_first_BA` -- 047, case `B > A` (`x = b`, `y = a`): first injection error `(B + eta + a + R)/2 <= (A + B + eta)/2`, using `R <= P`.
+- L192: `theorem inj_second_BA_step` -- 047, case `B > A`: second injection error `b + (Q + R + eta)/2 <= b + 1/3 + eta/2`, from `Q + R <= 2/3`. This is line 44 of 047.
+- L199: `theorem inj_second_BA` -- 047, case `B > A`: the second injection error `b + 1/3 + eta/2` is at most the divergence bound `(s + .735)/2 + eta`. It can exceed `(A + B + eta)/2`, so thi...
+- L205: `theorem inj_second_BA_exceeds` -- 047, witness that the `x = b` second error is not bounded by `(A + B + eta)/2` in general: at `P = Q = R = 1/3`, `s = 1.080`, `eta = .00015` it is `.88440......
+- L211: `theorem peel_047` -- 047, peeling cost at most `1 - eta` under the side conditions.
+- L216: `theorem no_eta_at_endpoint` -- 047, the range end is sharp: if `3 s + .735 >= 4` no `eta > 0` gives peeling cost `<= 1 - eta`.
+- L223: `theorem exists_eta` -- 047, existence: for `s < (4 - .735)/3` an admissible `eta > 0` exists, `eta = min(.00015, gap/6)`.
+- L233: `theorem min_one_le` -- Room 001, level-sum step: `min(1, z) <= eps + (1 - eps) z` for every `z` and `0 <= eps <= 1`.
+- L243: `theorem budget_identity` -- Room 001, exact budget: with `d_{A cup P} = d_A + P_out - P_in`, the slack of the cut condition `(1 - eps) d_A <= P_in` equals the slack of the condition `(1...
+- L252: `theorem cut_hypothesis_of_global` -- Room 001, from the global test to the cut hypothesis: if `|d_{A cup P}(S)| <= D` and `eps (P_in + P_out) >= D` (every middle cut crosses at least `D/eps` pur...
+- L263: `theorem kept_paths` -- Room 001, kept paths: lost at most `eps M + 2 t` out of `M` leaves at least `(1 - eps) M - 2 t`.
+- L270: `theorem example_window_exponents` -- Room 004, example parameters: `a = b = .62`, `c = .370` satisfy `1/2 <= a <= b`, `a + b > 1`, `b + c < 1`.
+- L278: `theorem path_displacement` -- Room 004, five-edge displacement: if five numbers lie within `w/2` of `x`, the signed sum `a - b + c - d + e - x` has absolute value at most `5 w / 2`, divid...
+- L292: `theorem centers_count` -- Room 004, window centers: bin centers spaced by `w` lying in an interval of length `W` number at most `W / w + 1`. Here the centers are `lo, ..., hi` in unit...
+- L317: `theorem capacity_sum` -- Room 004, budget: capacity `alpha = 1 / (W/w + 1)` on at most `W/w + 1` centers sums to at most one per prime.
+- L325: `theorem six_cell_unique` -- Room 004, six cells: for `g` a unit mod 6 (any prime above 3), each `k mod 6` pairs with exactly one `m mod 6` with `m g - k f = 1`. Without the unit hypothe...
+- L332: `theorem boundary_ratio` -- Room 004, boundary discards cost `M w / W`, and `W / w` is the capacity denominator: `w / W = 1 / (W / w)`.
+- L338: `theorem delete_condition` -- Room 005, deleting a power-saving fraction: `3 (.505) / .96 + .38 < 2`, value `1.958125`.
+- L342: `theorem delete_condition_value` -- Room 005, the value of that sum is `1.958125` exactly.
+- L347: `theorem sieve_bracket` -- Room 005, large sieve exponent of `(X^.38 (Y X^-.505 + X^.505) Y)^(1/2)` for `Y = X^y`: for `y <= 1.01` the bracket has exponent `.505`, so the total exponen...
+- L352: `theorem sieve_saving_iff` -- Room 005, the total exponent is below `y` (a power saving `o(Y)`) iff `y > .885`.
+- L356: `theorem sieve_saving_value` -- Room 005, at `Y = X^1` the saving is `X^(-.0575)`.
+- L360: `theorem gcd_dvd_two` -- Room 005, payoff: if `e | k t - 2` is solvable then `gcd(e, k) | 2`.
+- L369: `theorem sol_diff` -- Room 005, payoff: two solutions of `e | k t - 2` differ by a multiple of `e / gcd(e, k)`.
+- L393: `theorem mult_le_two` -- Room 005, payoff: when `e | k t - 2` is solvable, at most two residues `t mod e` solve it.
+- L434: `theorem mult_two_attained` -- Room 005, payoff: the bound two is attained, at `e = 4`, `k = 2`, where `t = 1, 3` both solve `4 | 2 t - 2`.
+- L442: `theorem peel_balance_008` -- Room 008: with `s = L^sigma` blocks, the terms `s M L^{-B}` and `X/s <= M L^{2-sigma}` have `L`-exponents `sigma - B` and `2 - sigma`. They are equal iff `si...
+- L447: `theorem peel_balance_017` -- Room 017: with `s = L^sigma`, the terms `s M L^{-2B}` and `X/s <= M L^{2-sigma}` balance iff `sigma = B + 1`, and then both are `1 - B`.
+- L453: `theorem deletion_cost_threshold` -- Room 009: for a deleted set `E` with `|E| <= M L^lambda` and `Y = M L^2`, the norm bound `(|E| Y L^3)^{1/2}` has `L`-exponent `(lambda + 5)/2` relative to `M...
+- L457: `theorem threshold_008` -- Room 009 with room 008's loss `lambda = 1 - B/2`: the threshold is exactly `B >= 4A + 12`.
+- L461: `theorem threshold_017` -- Room 009 with room 017's loss `lambda = 1 - B`: the threshold improves to `B >= 2A + 6`.
+- L466: `theorem bracket_lower` -- Room 011, bracket: for fractions `sigma, tau in [0,1]` with `2eta <= sigma + tau <= 2 - 2eta`, `sigma (1 - tau) + tau (1 - sigma) >= 2 eta (1 - eta)`. The tw...
+- L472: `theorem amgm_crossing` -- Room 011, AM-GM step: if `r >= 0`, `r^2 = a b`, and `a, b >= 0`, then `a + b - 2 lambda r >= (1 - lambda) (a + b)` for `lambda >= 0`. Here `a = sigma (1 - ta...
+- L481: `theorem kappa_value` -- Room 011, the constant: `kappa(eta) = 2 eta (1 - eta)(1 - 1/4) = (3/2) eta (1 - eta)`.
+- L488: `theorem sharp_product` -- Room 022, sharpness: in a rough box, the marked-profile conditions `a + P <= 1` (that is `f p <= X`) and `b + R <= 1` (that is `g r <= X`) force `a + b <= 1...
+- L494: `theorem sharp_product_attained` -- Room 022, the corner `P = Q = .3675`, `R = .265` is a rough box and attains `a + b = 1.3675` at `a = .6325`, `b = .735`.
+- L503: `theorem band_center_box` -- Room 022, the approach from below: the centers `(.3675 - d/4, .3675 - 3d/4, .265 + d)` form a rough box exactly when `0 <= d <= 41/700` (about `.0586`). The...
+- L508: `theorem band_center_order_iff` -- Room 022, the ordering `R <= Q` of the band centers fails beyond `d = 41/700`.
+- L513: `theorem band_ab_sum` -- Room 022, the moduli exponents `a = .6325 + d/8`, `b = .735 - 9d/8` have `a + b = 1.3675 - d`.
+- L517: `theorem band_ab_order_iff` -- Room 022, the ordering `a <= b` holds exactly for `d <= 41/500`.
+- L523: `theorem band_marks` -- Room 022, the marks: with half-widths at most `d/16` around the band centers and `eps <= d/16`, both `p <= X^(1-a-eps)` and `r <= X^(1-b-eps)` hold.
+- L534: `theorem third_mark_example` -- Room 025, example: caps `(.396, .331, .276)` and scales `(a, b, c) = (.600, .665, .120)` satisfy `1/2 <= a <= b`, `a + b > 1`, `c > 0`, `P + a < 1`, `Q + b <...
+- L541: `theorem third_mark_centers` -- Room 025, the example caps are `.001` above the centers `(.395, .330, .275)`, which sum to one.
+- L546: `theorem h_matching_saving` -- Room 025, power saving for the `h` matching: the exponent `(1 + max(1 - c, R + c))/2` is below `1` exactly when `c > 0` and `R + c < 1`.
+- L558: `theorem three_histogram_example` -- Room 025, the `U + b + c < 1` example `U = .37`, `a = b = .55`, `c = .07` (value `.99`).
+- L566: `theorem rough_caps` -- Room 026, general roughness `z`: for exponents `P >= Q >= R >= z` with `P + Q + R = 1`, the middle cap is `Q <= (1 - z)/2` and the top cap is `P <= 1 - 2 z`....
+- L572: `theorem window_nonempty` -- Room 026, the 017 window with short-factor cap `c = (1 - z)/2` is never empty: the pair `a = b = 1/2 + z/4` has `1/2 <= a <= b`, `a + b > 1`, `b + c < 1` for...
+- L578: `theorem b_window_iff` -- Room 026, the window for `b` is `1/2 < b < (1 + z)/2`: `b + (1 - z)/2 < 1 <-> b < (1 + z)/2`.
+- L582: `theorem sym_062_iff` -- Room 026, the symmetric pair `a = b = .62` needs `c = (1 - z)/2 < .38`, that is `z > .24`.
+- L587: `theorem ceiling_values` -- Room 026, the 022 product ceiling `a + b <= 1 + Q <= (3 - z)/2` rises as `z` falls: `1.3675` at `z = .265`, `1.375` at `z = 1/4`, `1.38` at `z = .24`.
+- L594: `theorem range_047_general` -- Room 026, 047's range `s < (4 - (1 - z))/3 = 1 + z/3` shrinks as `z` falls, so the 047 route (peeling cost `(3 s + (1 - z) + 2 eta)/4`) gains nothing from `z...
+- L601: `theorem beta_upper_iff` -- Room 028, the window `beta in (2/3, 5/6)`: bands of equal width around `1/3` have upper limit `c > 1/3`, and `2 beta + c < 2` is solvable with `c > 1/3` exac...
+- L610: `theorem beta_lower_iff` -- Room 028, the lower end: every short factor, of exponent about `1/3`, exceeds `X^(1 - beta)` when `1 - beta < 1/3`, that is `beta > 2/3`.
+- L615: `theorem beta_example` -- Room 028, the example `beta = .75` with `c = .34`: `2 beta + c = 1.84 < 2` (room 028) and `beta + c/2 = .92 < 1` (room 027, Polya-Vinogradov step).
+- L621: `theorem cut_half` -- Room 028, cut constant: for `x, y in [0,1]`, `x + y - 2 x y >= min(x + y, 2 - x - y)/2`.
+- L631: `theorem prune_D` -- Room 028, pruning bootstrap, first inequality: `D <= E + c L A D` with `c L A <= 1/2` gives `D <= 2 E`.
+- L637: `theorem prune_A` -- Room 028, pruning bootstrap, second inequality: `A <= E + c L (A^2 + A L^4 D)` with `c L (A + L^4 D) <= 1/2` gives `A <= 2 E`.
+- L644: `theorem prune_small` -- Room 028, no first crossing: if `A, D <= L^(-10)`, `L >= 1` and `4 c <= L^5`, then both smallness conditions of the bootstrap hold, so `A, D <= 2 E` and the...
+- L675: `theorem crude_crossing` -- Room 032, the crude route needs `rho < 1/2`: for `x + y <= 1` and `x, y >= 0`, `(1 - rho)(x + y) - 2 x y >= (1/2 - rho)(x + y)`.
+- L681: `theorem refined_crossing` -- Room 032, the refined constant: with crossing `>= (1 - rho)(x + y - 2xy)` and the cut constant of room 028, the crossing is at least `(1 - rho)/2 * min(x + y...
+- L689: `theorem refined_value` -- Room 032, the unshifted value: `(1 - 1/4)/2 = 3/8`.
+- L694: `theorem rho_wheel` -- Room 032, the shifted-rough wheel: `rho2 = (1 + sqrt5)/6` exceeds `1/2`, so the crude route fails, and is below `1`, so the refined route works.
+- L706: `theorem prune_small_sq` -- Room 035, pruning with factors `L^2` in place of `L`: for `A, D <= L^(-10)`, `L >= 1`, and `4 c <= L^4`, both smallness conditions hold, so the threshold `L^...
+- L737: `theorem gale_sign_iff` -- Room 037, exact sign: with `d_v = (2 +/- eps) tau` times the opposite size, the demand `2 (x - y) + eps (x + y)` is negative iff `(2 + eps) x < (2 - eps) y`,...
+- L743: `theorem gale_slip_witness` -- Room 037, witness that "negative unless `y <= (1 + eps) x`" is slightly off: at `eps = 1/2`, `x = 1`, `y = 8/5` we have `y > (1 + eps) x` but the demand `2 (...
+- L749: `theorem gale_repair` -- Room 037, the repair: for `0 <= eps <= 1` and `x >= 0`, the demand is negative once `y > (1 + 2 eps) x`. So the relevant cuts satisfy `y <= (1 + 2 eps) x`, a...
+- L758: `theorem full_pool_window_iff` -- Room 043, correction to `window_nonempty`: if `c` caps all three factors of a full rough pool with roughness `z`, then `c = 1 - 2 z`, and the 017 window `1/2...
+- L770: `theorem narrow_band_window` -- Room 043, the repair: three narrow bands of half-width `delta` around `1/3` have cap `c = 1/3 + delta`, and the window is nonempty exactly when `delta < 1/6`...
+- L776: `theorem band_035_fits` -- Room 043, the 035 bands inside `(.315, .370)` have `delta <= .0367 < 1/6`, so they fit.
+## `ConferenceNotes.Conf2Round08.Island1Ferrite` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round08/Island1Ferrite.lean`)
+- L17: `theorem min_one_le` -- `min(1, z) <= eps + (1 - eps) z` for every real `z` and `0 <= eps <= 1`.
+- L28: `theorem cut_hypothesis_of_expansion` -- The exact budget of room 001: with `d_{A+P} = d_A + (P_out - P_in) <= D` and `eps (P_in + P_out) >= D`, we get `(1 - eps) d_A <= P_in`. This holds for every...
+- L43: `theorem path_sum_mod6_varies` -- Room 004: the mod-6 class of the five-term path sum `S_r - B_1 + S_p - T + S_q` is not fixed. Each term is `1` or `5` mod `6` (a number coprime to `6`), and...
+- L50: `theorem cell_pairing_unique` -- Room 004: for `g` coprime to `6`, `m g - k f = n` fixes `m mod 6` from `k mod 6` and the class of `n`, and the map differs for different classes of `n`.
+- L64: `theorem middle_cut_bracket` -- Room 011 (littlewood-2): on a middle cut `2 eta <= sigma + tau <= 2 - 2 eta` with `sigma, tau` in `[0,1]`, `sigma (1 - tau) + tau (1 - sigma) >= 2 eta (1 - e...
+- L71: `theorem crossing_lower` -- Room 011: the mixing-lemma step. With `x = sigma (1 - tau)`, `y = tau (1 - sigma)` and `sqrt (x y) = sqrt (sigma (1-sigma) tau (1-tau))`, `2 sqrt (x y) <= x...
+## `ConferenceNotes.Conf2Round08.Island2` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round08/Island2.lean`)
+- L12: `theorem choose_le_mul` -- Room 025: for `i <= k+1 <= n`, `C(n,i) <= C(n,k+1) * C(k+1,i)`.
+- L22: `theorem binomial_bound` -- Room 011 bound, all `n >= k+1`: `sum_{i<=k} 2^i C(n,i) <= 4^(k+1) C(n,k+1)`.
+## `ConferenceNotes.Conf2Round09.Island1` (12 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round09/Island1.lean`)
+- L17: `theorem displayed_exponent` -- Room 001, the displayed chain: `E|G_{pq}| Y X^{3/2} / (pq)`, divided by `N^2`, has `X`-exponent `1 + 3/2 - 2 = 1/2`, not `0`. The claimed `L^{1/2 - C + o(1)}...
+- L22: `theorem needed_exponent` -- Room 001, the exponent would be `0` if `sum _v |a_v|^2` carried `X^2` in place of `X^3`, which is the size of `|G_{pq}|^2` that the claim needs: `1 + 1 - 2 =...
+- L28: `theorem displayed_vs_trivial` -- Room 001, comparison for `p, q X^{1/3}`: the displayed bound on `E|G_{pq}|` has `X`-exponent `1 + 3/2 - 2/3 = 11/6`, while the deterministic bound `|G_{pq}|...
+- L37: `def sqRow` -- The coefficient row of `l^2` for `l = n + a g - b f` in the monomials `n^2, n f, n g, f^2, f g, g^2`.
+- L43: `theorem hexagon_det` -- Room 004, Claim 1: the determinant of the six squares of a hexagon with offsets `mu = (0, m2, m3)`, `kappa = (0, k2, k3)` and edges `(m1,k1), (m2,k1), (m2,k2...
+- L51: `theorem hexagon_signed_area` -- Room 004, Claim 3 at `k = 3`: the alternating sum of the six squares is `-2 f g S` with `S = sum mu_a (kappa_a - kappa_{a-1})` the signed area, and the terms...
+- L59: `theorem hexagon_independent_iff` -- Room 004, consequence: for a simple hexagon (`m2, m3, k2, k3` nonzero, `k2 != k3`, `m2 != m3`) the six squares are independent exactly when the quadric `k2 m...
+- L79: `theorem split_height_window` -- Room 008, the height window: an exponent `t` with `1/2 < t < min(1, (C - 1)/2)` exists exactly when `C > 2`, which is the stated range.
+- L94: `theorem high_part_exponent` -- Room 008, the high part: the expected off-diagonal cost `L^(1 - C) T^(-2 - 2 s)` with `T = L^(-t)` has `L`-exponent `1 - C + t (2 + 2 s)`, negative once `t <...
+- L106: `theorem exists_zero_segment` -- Room 010, one deletion step: a word of length at least `|G|` in a finite abelian group contains a nonempty consecutive zero-sum segment (pigeonhole on the `n...
+- L143: `theorem exists_zero_sum_submultiset` -- Room 010, the saved set: any word in `G` has a sub-multiset of zero sum that omits fewer than `|G|` letters. For `G = (ZMod D)^b` this is "fewer than `D^b` c...
+- L171: `theorem card_cube` -- Room 010, the group of the room: `Fin b -> ZMod D` has `D^b` elements, so fewer than `D^b` cycles remain unsaved, and every coordinate of the saved total is...
+- L176: `theorem unsaved_lt_cube` -- Room 010, the specialization: any list of `b`-vectors modulo `D` has a saved zero-sum sub-multiset omitting fewer than `D^b` vectors.
+## `ConferenceNotes.Conf2Round09.Island1Ferrite` (2 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round09/Island1Ferrite.lean`)
+- L7: `def sqRow` -- Coefficient row of the square `(n + mu*g - kappa*f)^2` in the basis `n^2, f^2, g^2, n f, n g, f g`.
+- L13: `theorem hexagon_det` -- Room 004, Claim 1: the determinant of the six squares of the simple hexagon with edges (m1,k1),(m2,k1),(m2,k2),(m3,k2),(m3,k3),(m1,k3), `mu1 = kappa1 = 0`, e...
+- L23: `theorem zero_sum_segment` -- Room 010, zero-sum segments: in any additive group `G` of finite order `n`, any sequence of `n` terms has a nonempty consecutive block with sum zero. So repe...
+## `ConferenceNotes.Conf2Round10.Island1` (44 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round10/Island1.lean`)
+- L12: `theorem square_flashlight` -- Two directions: the square flashlight sees `2uv` (note 006).
+- L16: `theorem linear_flashlight` -- Zero-sum residue tables: the plain sum sees nothing.
+- L20: `theorem cube_flashlight` -- Three directions: squares go dark, cubes see `6uvw` (note 006).
+- L25: `theorem square_dark_in_three` -- Three directions: the square signal vanishes identically.
+- L30: `theorem signal_divisible` -- Divisibility: if `f | u` and `g | v` then `2 f g |` the square signal.
+- L41: `theorem budget_Y` -- The two box capacities multiply to `Y = X^(1/2 - 6eta)`.
+- L45: `theorem J_margin` -- Type II margin `J = M/(D R^2)` is at least `X^(8eta)` when `M = X^(2/3)`, `D <= X^(1/3-2eta)`, `R <= X^(1/6-3eta)`.
+- L49: `theorem ND_margin` -- Margin `N/D >= X^(2eta)` for `N = X^(1/3)`, `D <= X^(1/3-2eta)`.
+- L52: `theorem eta_exists` -- For every fixed `0 < delta < 1/4` there is `eta in (0, .005)` with `2delta < 1/2 - 6eta`.
+- L60: `theorem rosser_ratio` -- The Rosser condition `log Y / log z > 2` is `2delta < 1/2 - 6eta`, for `delta > 0`.
+- L65: `theorem first_prime_fits` -- The first prime fits the first box: `delta < 1/4`, `eta < .005` give `delta < 1/3 - 3eta`.
+- L70: `theorem greedy_contradiction` -- Greedy allocation: if the next prime `p` fits neither box then the whole prefix product times `p^2` exceeds `A R`, the capacity of `Y`.
+- L77: `theorem rosser_even_step` -- Rosser test reduction at an even index: if `q >= p` then `P q^3 >= P q p^2`, so the test at `i-1` implies the capacity test at `i`.
+- L89: `theorem third_band` -- Two large centers in `(max(.35, 2delta), .47)` force the third exponent into `(.06, .3)`.
+- L95: `theorem pairs_exceed` -- Every pair on a triple exceeds `.53` in combined exponent.
+- L101: `theorem centers_exist_iff` -- Centers above `2delta` and below `.47` exist iff `delta < .235`.
+- L115: `def census` -- Visible census of a multiset of divisor sizes at level `V`.
+- L119: `theorem triangle_swap_census` -- Triangle swap: three semiprimes `(N - q_i, q_i)` and one triple `(q1, q2, q3)` with `q1 + q2 + q3 = N` and each `q_i < N - V` have the same visible census.
+- L134: `theorem witness_17` -- The 17-grid witness at level 9 (note 016).
+- L138: `theorem witness_23` -- The 23-grid witness at level 12 (note 016).
+- L142: `theorem triangle_exists` -- A triangle with all sides below `N - V` exists iff `N <= 3 (N - V - 1)`, `N >= 3`.
+- L149: `theorem triangle_necessary` -- Conversely, three positive sides below `N - V` summing to `N` force `N < 3 (N - V)`.
+- L156: `theorem circuit_021` -- Note 021: `N = 10, V = 5`. `2(4,3,3) + (2,8)` against `(4,4,2) + 4 (3,7)` have the same visible census.
+- L161: `theorem circuit_021_pairs` -- Note 021: the visible pair sums `7, 7, 6` and `8, 6, 6` all exceed `V = 5`.
+- L166: `theorem circuit_021_rows` -- Note 021: row counts `2 + 2 prime rows = 3 + 2` on the left against `5` on the right, prime surplus `2 / 5`.
+- L170: `theorem circuit_022` -- Note 022: `N = 30, V = 15`. `3 (9,10,11) + 4 (30)` against `(10,10,10) + 3 (9,21) + 3 (11,19)` have the same visible census.
+- L176: `theorem circuit_022_pairs` -- Note 022: all pair sums of `9, 10, 11` exceed `V = 15`.
+- L181: `theorem circuit_022_rows` -- Note 022: row counts are `3 + 4 = 7` on the left, `1 + 3 + 3 = 7` on the right, prime surplus `4 / 7`.
+- L184: `theorem surplus_le_four_sevenths` -- Note 022: the surplus bound `2 (p - n) / (3 p - 2 n) <= 4 / 7` for `n <= p <= 3 n`.
+- L190: `theorem surplus_attained` -- Note 022: the bound is attained at `p = 3 n`.
+- L199: `theorem delay_orthogonality` -- Orthogonality `<I_theta, g> = 0`: with `C = 2a + 2a^2` the first three Taylor coefficients `(1, -2a, 2a^2 - 2a)` of `I_theta` (up to `e^{-a}`) pair with `(1,...
+- L207: `theorem delay_parameters` -- The pairing `<1, g> = 1` needs only that `z^2 I_theta` has no constant term, and the parameters of note 024 give `C = 2a + 2a^2` with `a = 3.5 * .529`.
+- L210: `theorem delay_C_lower` -- With `a = 1.8515`, `C = 2a + 2a^2` exceeds `10.55`.
+- L213: `theorem delay_score_range` -- The score range: `|<H, g>| < .493 < 1/2` gives `1 < F < 3`.
+- L220: `theorem overlap_six` -- Note 028: shared-side overlaps cost `R^3 L^-16 = (M h^4) * (R / L^4)` in log exponent.
+- L223: `theorem overlap_seven` -- Note 028: shared-vertex overlaps cost `R^4 L^-18 = (M h^4) * (R^2 / L^6)`.
+- L226: `theorem overlap_negligible` -- Note 028: both overlap ratios are `o(1)` for every `C < 3`, in particular `C <= 2`.
+- L230: `theorem target_size` -- Note 027: the target size `M h^4 = X L^(2C - 12)` for `M = X L^(2C - 8)`, `h = L^-1`.
+- L234: `theorem third_tag_error` -- Note 027: the error `M h^3 L^(-C + eps)` is `o(M h^4)` iff `-C + eps < -1`, so `eps` can be chosen for every `C > 1`.
+- L239: `theorem third_tag_geometry` -- Note 027: the three narrow centers `1.10, 1.14, 1.19` have all pair products above `1` (so pairs exceed `X^(2/3)`) and triple product inside `[1.45, 1.55]`.
+- L245: `theorem third_tag_range` -- Note 027: with relative radius `.002 / 1.10` on the smallest tag, the triple range `[(1.098)(1.138)(1.188), (1.102)(1.142)(1.192)]` stays inside `[1.45, 1.55]`.
+- L252: `theorem circuit_022_kernel` -- The relation system on the support `(9,10,11)`, `(10,10,10)`, `(9,21)`, `(11,19)` and the prime row has a one-dimensional solution space spanned by `(3, 1, 3...
+- L259: `theorem circuit_022_nonzero` -- Every coordinate of the kernel is nonzero when `b != 0`, so no proper subsupport carries a relation.
+- L266: `theorem universal_upper` -- `G = (4/5) F + (52/25) w` with `F <= 3`, `w <= 1` is at most `112/25`.
+- L270: `theorem universal_ceiling` -- The matching ceiling: `1 - 25/112 = 87/112`.
+## `ConferenceNotes.Conf2Round10.Island1Ferrite` (0 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round10/Island1Ferrite.lean`)
+- (no top-level theorem/lemma/def declarations)
+## `ConferenceNotes.Conf2Round11.Island1` (6 theorems/lemmas, 6 defs, `lean-notes/ConferenceNotes/Conf2Round11/Island1.lean`)
+- L14: `def step` -- One dynamic-programming step: add a tag of size `p` to the table `T k s` of counts of subsets with `k` tags and total size `s`, for `k, s <= 7`.
+- L20: `def init` -- The empty shape has exactly one subset, the empty one.
+- L24: `def tab` -- Visible-subset count table of a shape (a list of tag sizes, repeats are distinct tags).
+- L27: `def tot` -- Weighted total of the table entries `(k, s)` over a collection of `(copies, shape)`.
+- L31: `def collA` -- Collection `A` of note 004 (14 shapes).
+- L34: `def collB` -- Collection `B` of note 004 (15 shapes).
+- L37: `theorem shapes_partition_15` -- All shapes are partitions of `15`.
+- L41: `theorem counts_agree` -- The visible-subset counts of `A` and `B` agree for every `1 <= k <= 7`, `0 <= s <= 7`.
+- L46: `theorem sizes` -- Total sizes of the two collections.
+- L52: `theorem surplus_positive` -- `|B| - 3 |A| = 68261699660613004 > 0`.
+- L56: `theorem ceiling_exceeds_three` -- Equal score totals force `M >= |B| / |A| > 3`, whatever the prices are.
+- L63: `theorem ratio_bounds` -- The ratio is `3.0217...`.
+## `ConferenceNotes.Conf2Round11.Island1Ferrite` (0 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round11/Island1Ferrite.lean`)
+- (no top-level theorem/lemma/def declarations)
+## `ConferenceNotes.Conf2Round11.Island2` (14 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round11/Island2.lean`)
+- L18: `theorem jacobi_eq_liouville_of_inert` -- If every prime factor of `n` is inert for `d` (Legendre symbol `-1`), then the Jacobi symbol `J(d | n)` is `(-1)` to the number of prime factors of `n` count...
+- L33: `theorem jacobi_periodic` -- On odd arguments the Jacobi symbol `J(d | -)` has period `4 |d|`: two odd numbers congruent modulo `4 |d|` give the same value. The oddness hypotheses are ne...
+- L43: `theorem legendre_five_prime` -- A prime congruent to `2` or `3` modulo `5` is a non-residue modulo `5`.
+- L54: `theorem legendre_five_liouville` -- If every prime factor of `n` is `2` or `3` modulo `5`, then the Legendre symbol `(n/5)` equals `(-1)^Omega(n)`, the Liouville value. Unlike the Jacobi symbol...
+- L74: `theorem liouville_pair_A5` -- On the set `A_5` of `n` for which every prime factor of `n (n+2)` is `2` or `3` modulo `5`, the Liouville product `lambda(n) lambda(n+2)` is `+1` when `n ==...
+- L116: `theorem level_17_33_coefficients` -- Room 006: `17/33 = 1/2 + 1/66`, and with `a = 17/33` the first two small-`c` coefficients are `1 - a = 16/33` and `(1 - a)^2 / 2 = 128/1089`, and the large-`...
+- L133: `theorem cubic_coefficient_17_33` -- Room 006: the cubic coefficient at `a = 17/33`. The cubic terms of `I_1` and `I_2` are `15512/323433` and `-2444/107811` (exact computations, not proved here...
+- L142: `theorem bettin_chandee_exponents` -- Room 006, Step 5: the two Bettin-Chandee exponents at `eps1 = eps2 = kappa` with `kappa = 1/66 - eps0`. The first is `-(33/20) eps0` and the second is below...
+- L154: `theorem level_8_15_constants` -- Room 028: the level `8/15 = 1/2 + 1/30`, the threshold `(15/4) kappa < 1/8 iff kappa < 1/30`, the coefficients `1 - a = 7/15` and `(1 - a)^2 / 2 = 49/450`, t...
+- L163: `theorem kappa_threshold_30` -- Room 028, Step 5: the constraint `11/4 eps1 + eps2 < 1/8` at `eps1 = eps2 = kappa` is exactly `kappa < 1/30`.
+- L172: `theorem level_4_7_constants` -- Room 038: the level `4/7 = 1/2 + 1/14`, the coefficients `1 - a = 3/7` and `(1 - a)^2 / 2 = 9/98`, the exponent gaps `16/33 - 3/7 = 13/231` and `7/15 - 3/7 =...
+- L181: `theorem kappa_threshold_14` -- Room 038: the exponent `4 kappa - 1/4 - kappa/2` at `kappa = 1/14 - eps0` equals `-(7/2) eps0`, and `(7/2) kappa < 1/4` iff `kappa < 1/14`.
+- L194: `theorem hidden_triangle_coefficients` -- Room 045: from the displayed expansion, with `L = 1 - theta`, `A = 3L - theta`, `B = 2L - theta`, `C = 3L - 2 theta` (all nonnegative at the two cutoffs belo...
+- L213: `theorem cone_constants` -- Room 051: `int_{4/7}^{3/5} (3 - 5 s) ds = 1/490`, `9/98 + 1/490 = 23/245`, and `sqrt (5/2) * (25/8) = 25 sqrt 10 / 16`.
+## `ConferenceNotes.Conf2Round12.Island1` (10 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round12/Island1.lean`)
+- L12: `def area` -- Signed area of the triangle with vertices `p q r` (shoelace).
+- L16: `def centroid` -- Centroid coordinates of a triangle.
+- L20: `theorem vertices_on_lines` -- The vertices of the region `4a + 3b > 2`, `3a + 4b > 2`, `a + b < 3/5`.
+- L27: `theorem triangle_area` -- Note 001: the two-large triangle has labeled area `1/350`.
+- L32: `theorem triangle_centroid` -- Note 001: its centroid is `(31/105, 31/105)`.
+- L39: `theorem three_small_centroids` -- Note 001: the three-small regions have volumes `v^3/4` and `v^3/12` and centroid coordinates `17 v / 24` and `3 v / 8`, from mean sums `17/8` and `9/8`.
+- L45: `theorem net_gain` -- Note 001: the six refunds minus the square debit bound leave a gain above `.0005`.
+- L51: `theorem depth_702` -- Note 005: depth `c = 351/50 = 7.02`, and the three contributions leave a gain above `.00001`.
+- L59: `theorem cone_slice` -- With `U(s) = (32 - 39 s)/34`: `U(4/7) = 2/7`, and the slice width `s - 2 U(s)` equals `(8/17)(7 s - 4)`.
+- L67: `theorem extra_mass` -- Frozen mark `x = 2/5`: the extra mass satisfies `2(x + y) - 1 <= y` iff `y <= 1/5`.
+- L71: `theorem net_gain_72` -- Door note 001: the four and five mark credits less the rescaled debit leave `.00014522`.
+- L77: `theorem budget_2316` -- Room note 010: `.14391 * 2.316 + .000005 < 1/3`.
+## `ConferenceNotes.Conf2Round12.Island1Ferrite` (0 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round12/Island1Ferrite.lean`)
+- (no top-level theorem/lemma/def declarations)
+## `ConferenceNotes.Conf2Round12.Island2` (8 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round12/Island2.lean`)
+- L15: `theorem cone_endpoint` -- Room 003: at `theta = 7/64`, `kappa_max = (1 - 2 theta)/(8 - 12 theta) = 25/214`, `s_max = 1/2 + kappa_max = 66/107`, and the curve `(5 - 8 theta)/(8 - 12 th...
+- L25: `theorem upper_edge` -- Room 003: the upper edge `v_hi` of the cone. As a function of `s = 1/2 + kappa` it equals `(32 - 39 s)/34`, it takes the value `2/7` at `s = 4/7` and `2 kapp...
+- L37: `theorem strip_area` -- Room 003: the quadratic coefficient `9/98 + 17/5243 = 997/10486`, where `17/5243` is the area of the two-prime strip `int_{4/7}^{66/107} (66 - 107 s)/34 ds`...
+- L50: `theorem cubic_66_107` -- Room 007: the small-`c` cubic coefficient. The combination `83/6174 + I - V/6 - H/6`, with `I = 26996/11781021`, `V = 465349/117810210` and `H = 34/36701` (t...
+- L60: `theorem large_c_rates` -- Room 003: the large-`c` rate `1 - 66/107 = 41/107` beats `2/5` by `9/535` and `3/7` (the `4/7` cone rate) by `34/749`.
+- L68: `theorem case_one_identity` -- Room 003, case 1: the combination `b_2 + t_{2,theta} - (4 d + 2 v)` equals `-1 + 2 theta + (2 + 4 theta) kappa + (3 - 8 theta) v - (3 - 4 theta) gamma`, and...
+- L78: `theorem case_two_margin` -- Room 003, case 2: the final margin is `-(8 - 10 theta) eps0`, and at `theta = 7/64` the number `8 - 10 theta = 221/32` is about `6.9`, which is below `7`. So...
+- L88: `theorem cone_5_8_constants` -- Room 020 (preprint-conditional `5/8` cone): the strip is a triangle of base `5/8 - 4/7 = 3/56` and height `1/7`, so its area is `3/784` and the quadratic coe...
+## `ConferenceNotes.Conf2Round13.Island1` (20 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round13/Island1.lean`)
+- L14: `theorem sqrt3_sq` -- `sqrt 3` squares to `3`.
+- L18: `theorem rho_one_sub_b` -- With `rho = 2 + sqrt 3` and `b = sqrt 3 - 1`, the eigenvector ratio satisfies `rho (1 - b) = 1`.
+- L22: `theorem rho_b` -- The rank test price: `rho * b = b + 2`.
+- L26: `theorem alpha_eq` -- The exponent `1 / (1 + rho)` equals `1 / (3 + sqrt 3) = alpha`.
+- L30: `theorem alpha_bounds` -- Numerically `alpha` lies strictly between `.21` and `.22`.
+- L44: `theorem split_cost_rational` -- Rime R13 010: the rational part of the split-cost bound at `a = .38`, `c = .0945`, `x = 480/571`. Partial sums of the alternating series for `G`: five terms...
+- L52: `theorem lower_coefficient_rational` -- Rime R13 010: the first four terms of the series for `arctanh ((s-2)/s) / s` at `s = (1-c)/a` exceed `.06802`.
+- L60: `theorem split_below_lower` -- The two coefficients are separated: `.06752 < .06802`.
+- L63: `theorem s_value` -- Rime R13 010: `s = (1 - 945/10000) / (38/100) = 1811/760`.
+- L66: `theorem shortest_interval_exceeds` -- Rime R13 010: the pre-sieve length condition `.38 * (8/3) > 1`.
+- L71: `theorem delay_recurrence_values` -- Rime R13 026, part 2: the delay-recurrence values at `a = 52999/20000` (`q0 = 1`, `q_{m+1} = -(2a/(m+1)) * sum_k (k+1) q_{m-k}`).
+- L84: `theorem delay_cubic_endpoints` -- Rime R13 026: the delay cubic `Q`, its value and slope at `a`, and its third derivative.
+- L94: `theorem cauchy_factor` -- Rime R13 026: the weighted Cauchy norm factor `140/69` for `P(z) = 1 - 9z/10 + 2z^2/5`.
+- L100: `theorem step1_slope` -- Rime R13 026: step 1, small-`x` slope at `u = 1/10`.
+- L106: `theorem step1_exp_bound` -- Rime R13 026: `e^{1/5} <= 917/750` (four terms) gives the comparison with `(66/100)^2`.
+- L109: `theorem step1_margin` -- Rime R13 026: positivity of the Step 1 margin `.29736546`.
+- L114: `theorem final_ratio` -- Rime R13 026: the final ratio `3.305994 / 1.001863 < 3.3` and `1 - 1/ratio < 23/33 < 7/10`.
+- L121: `theorem pair_45_sum` -- Rime R13 026, part 1: the six rational piece bounds for `c = 9/2` sum above `1/2`.
+- L128: `theorem p3bad_bound` -- Rime R13 026, part 1: `p3bad = F_hi(0)^3 H_hi(1) / 18` with `F_hi(0) = 9/28`, and the bound `<= 1373/10^6` from `H_hi(1) <= 744/1000`.
+- L135: `theorem b3_volume` -- Rime R13 017: the geometry of the region `B_3`: `17/324 + 1/324 = 1/18`.
+## `ConferenceNotes.Conf2Round13.Island1Ferrite` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round13/Island1Ferrite.lean`)
+- L6: `theorem sum_pieces_gt_half` -- Room 026 part 1: the six rounded piece bounds for `c = 9/2` sum to more than `1/2`.
+- L12: `theorem delay_recurrence_values` -- Room 026 part 2, recurrence: with `a = 52999/20000`, the values `q1, q2, q3`.
+- L23: `theorem delay_cubic_expansion` -- Room 026 part 2: the cubic `Q(v) = sum c_k q_k(v)` expands as printed.
+- L35: `theorem delay_cubic_signs` -- Room 026 part 2: `Q(a) > 0`, `Q'(0) < 0`, `Q'(a) < 0`, `Q''' > 0`, at `a = 52999/20000`.
+- L44: `theorem cauchy_norm_constant` -- Room 026 part 2: the weighted Cauchy norm constant `140/69`.
+- L51: `theorem small_x_slope` -- Room 026 part 2: the small-`x` slope check at `u = 1/10` exceeds 2.
+- L58: `theorem final_ratio_chain` -- Room 026 part 2: the exponential bound and the final chain down to `23/33 < 7/10`.
+## `ConferenceNotes.Conf2Round13.Island2` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round13/Island2.lean`)
+- L14: `theorem all_odd_count` -- Room 007: in `S_5` exactly `45` permutations have only odd cycles (`1 + 20 + 24` of types `[1^5]`, `[1,1,3]`, `[5]`).
+- L20: `theorem all_odd_is_even` -- Room 007: every permutation of `S_5` with only odd cycles is even.
+- L26: `theorem all_odd_not_subgroup` -- Room 007: `45` does not divide `120 = |S_5|`, so the all-odd set is not a subgroup, and no character of `S_5` detects it.
+## `ConferenceNotes.Conf2Round14.Island1` (5 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round14/Island1.lean`)
+- L6: `def Flo` -- The lower alternating Taylor polynomial `F_lo` of R13 026 at `alpha = 9/14`.
+- L10: `def Fhi` -- The upper bracket `F_hi = F_lo + alpha^9 x^8 / (2 * 9!)`.
+- L13: `def Hlo` -- The lower alternating Taylor polynomial `H_lo` of R13 026.
+- L18: `def Hhi` -- The upper bracket `H_hi = H_lo + alpha^8 C(16,8) x^8 / (4^8 * 8!)`.
+- L22: `theorem f_positivity` -- Global positivity on `[0,3]` for `f`: `2 F_lo(3) - F_hi(3) >= 142/1000`.
+- L27: `theorem g_positivity` -- Global positivity on `[0,3]` for `g`: `2 H_lo(3) - H_hi(3) >= 473/1000`.
+- L32: `theorem hhi_one` -- The exact value `H_hi(1) = 161177122863942539 / 216646777925795840`.
+- L37: `def egf` -- Rime R14 010: EGF evaluation `E(a, y) = sum_k a_k y^k / k!` on an integer list.
+- L41: `theorem egf_matches_polynomials` -- Rime R14 010: the printed integer lists reproduce `F_lo`, `F_hi`, `H_lo`, `H_hi` at `x = 3`.
+- L53: `theorem positivity_exact` -- Rime R14 010: the exact positivity values printed in the sheet.
+## `ConferenceNotes.Conf2Round14.Island1Ferrite` (7 theorems/lemmas, 20 defs, `lean-notes/ConferenceNotes/Conf2Round14/Island1Ferrite.lean`)
+- L6: `def alpha` -- `alpha = 9/14`, the rescaled exponent of room R13 017 at `c = 9/2`.
+- L9: `def fCoef` -- Coefficient of `x^k` in the alternating Taylor polynomial `F_lo`.
+- L12: `def hCoef` -- Coefficient of `x^k` in the alternating Taylor polynomial `H_lo`.
+- L16: `def beta` -- Exact value of `int_0^b x^j (b-x)^k dx = b^(j+k+1) j! k! / (j+k+1)!`.
+- L20: `def p1` -- The piece `p_1 = int_0^3 F_lo(x) H_lo(3-x) dx` as an exact double sum.
+- L24: `theorem p1_lower` -- Room 026 part 1: `p_1 >= 417002/10^6`, by exact rational evaluation.
+- L32: `def Flo` -- `F_lo` as a coefficient list of length 8.
+- L35: `def Hlo` -- `H_lo` as a coefficient list of length 8.
+- L38: `def Fhi` -- `F_hi = F_lo + alpha^9 / (2 * 9!) x^8`.
+- L41: `def Hhi` -- `H_hi = H_lo + alpha^8 C(16,8) / (4^8 * 8!) x^8`.
+- L44: `def pmul` -- Ordinary polynomial product.
+- L49: `def pconv` -- The convolution `(p * q)(s) = int_0^s p(x) q(s-x) dx`, with the printed coefficients.
+- L56: `def pflip` -- `P(b - x)` as a polynomial in `x`.
+- L62: `def pint` -- `int_0^b P(s) ds`.
+- L66: `def p2tot` -- The piece `p_2^tot = (1/2) int_0^3 (F_lo * F_lo)(s) H_lo(3-s) ds`.
+- L69: `theorem p2tot_lower` -- Room 026 part 1: `p_2^tot >= 96895/10^6`.
+- L74: `def pshift1` -- `P(1 + w)` as a polynomial in `w`.
+- L79: `def peval` -- Evaluation of a coefficient list at `x`.
+- L83: `def p2b1` -- The piece `p_{2b,1} = (1/2) int_0^1 (F_hi * F_hi)(s) H_hi(3-s) ds`.
+- L86: `def p2b2` -- The piece `p_{2b,2} = (1/2) int_0^1 (F_{1,hi} * F_{1,hi})(s) H_hi(1-s) ds`.
+- L89: `def p3tot` -- The piece `p_3^tot = (1/6) int_0^3 (F_lo * F_lo * F_lo)(s) H_lo(3-s) ds`.
+- L92: `def p3bad` -- The piece `p_3^bad = (1/18) F_hi(0)^3 H_hi(1)`.
+- L95: `theorem p2b1_upper` -- Room 026 part 1: `p_{2b,1} <= 11364/10^6`.
+- L100: `theorem p2b2_upper` -- Room 026 part 1: `p_{2b,2} <= 10530/10^6`.
+- L105: `theorem p3tot_lower` -- Room 026 part 1: `p_3^tot >= 10175/10^6`.
+- L111: `theorem p3bad_upper` -- Room 026 part 1: `p_3^bad <= 1373/10^6`, with `(1/18) F_hi(0)^3 = 81/43904` and `H_hi(1) <= 744/1000`.
+- L118: `theorem nine_halves_gain` -- Room 026 part 1, assembled: the exact pieces give `p_1 + p_2^good + p_3^good > 1/2` for `c = 9/2`.
+## `ConferenceNotes.Conf2Round14.Island2` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round14/Island2.lean`)
+- L15: `theorem cm_list_prod` -- A completely multiplicative function evaluated at a list product is the product of the values.
+- L23: `theorem prod_all_neg` -- If every entry of `l` has `f = -1`, the product of the values is `(-1)^length`.
+- L32: `theorem prod_pm_one` -- For `+/-1`-valued `f` on `l`, the product of values is `(-1)^(number of -1 entries)`.
+- L44: `theorem count_split` -- For `+/-1`-valued `f` on `l`, the two counts add up to the length.
+- L60: `theorem cm_all_neg` -- For `f` completely multiplicative with all prime factors of `n` sent to `-1`, `f n = (-1)^Omega(n)`.
+- L73: `theorem lemma1_sign_bookkeeping` -- **Lemma 1 (sign bookkeeping), R14 I2 room 004.** With `, ` completely multiplicative (` 1 = 1 = 1`), `` valued in `{-1,0,1}` on primes, `n = m r`, ` != 0` on...
+- L117: `theorem lemma1_converse` -- **Corollary (converse direction).** If every prime of `m r` has ` = -1` and every prime of `r` has ` = -1`, hypothesis 3 of Lemma 1 holds automatically.
+## `ConferenceNotes.Conf2Round15.Island1` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round15/Island1.lean`)
+- L6: `theorem alpha_exceeds_four_sevenths` -- R14 I1 055/059: the exponents `.5715`, `.5717` exceed `4/7`.
+- L11: `theorem r28575_arithmetic` -- Rime R15 002: the arithmetic of R14 I1 056 at `r = .28575`: `144 r - 41 = .148`, and `3 * .00175 = .00525 < .01013525`.
+- L18: `theorem alpha_5722_inequalities` -- Rime R15 029 item 4: the conditional `alpha = 5722/10000 > 4/7` inequalities (R14 I1 056/059/018) at `r = 2861/10000`, `rho = 3569/10000`, `sigma = 35694/100...
+- L32: `theorem r028_margin` -- Rime R15 029 item 4: `27 (1/24 - (3/100)^2 / 2) = 22257/20000 > 111/100`.
+- L37: `theorem golden_margins` -- Rime R15 029 item 2: golden-ratio margins for R15 023/024.
+- L56: `theorem mobius_modulus` -- Rime R15 029 item 1: the Moebius modulus identity `|q - v|^2 - |1 - q v|^2 = (q^2 - 1)(1 - |v|^2)` for real `q`.
+## `ConferenceNotes.Conf2Round15.Island1Ferrite` (21 theorems/lemmas, 5 defs, `lean-notes/ConferenceNotes/Conf2Round15/Island1Ferrite.lean`)
+- L8: `theorem integral_quad` -- A quadratic polynomial integrates by its explicit antiderivative.
+- L27: `theorem b3_slice_low` -- Room 006 item 1, slice integrals for `vol(B_3)`, first range `x in [0,1/3]`.
+- L37: `theorem b3_slice_high` -- Room 006 item 1, slice integral for the second range `x in [1/3,1/2]`.
+- L45: `theorem b3_volume` -- Room 006 item 1, outer integrals: `17/324 + 1/324 = 1/18`.
+- L59: `noncomputable def S` -- Partial sum `S N z = sum_{k <= N} (-z)^k / k!` of `exp(-z)`.
+- L63: `theorem S_hasDerivAt` -- Derivative of the partial sums: `S (m+1)' = - S m`.
+- L93: `theorem S_zero` -- At `z = 0` every partial sum equals 1.
+- L97: `theorem exp_neg_remainder_sign` -- The alternating sign pattern of the Taylor remainder of `exp(-z)` for `z >= 0`.
+- L131: `theorem exp_neg_bracket` -- Room 006 item 2: the alternating Taylor bracket `S (2d+1) z <= exp (-z) <= S (2d) z` for `z >= 0` (so also `<= S (2d+2) z`).
+- L144: `theorem exp_neg_bracket'` -- The two-sided bracket `S (2d+1) z <= exp(-z) <= S (2d+2) z` for `z >= 0`.
+- L157: `noncomputable def Fpoly` -- Taylor polynomial `F_poly N` of room 006 item 3, at `alpha`.
+- L161: `noncomputable def Fexact` -- The smooth exact function `F x = (alpha/2) int_0^1 exp(-(alpha x u)) du`.
+- L164: `theorem integral_S` -- The integral of the partial sum `S N (alpha x u)` over `u in [0,1]`, termwise.
+- L183: `theorem F_bracket` -- Room 006 item 3: `F_poly 7 x <= F x <= F_poly 8 x` for `alpha >= 0` and `x >= 0` (the alternating Taylor bracket integrated against `u in [0,1]`).
+- L205: `theorem wallis_half` -- Wallis moment on the half range: `(2/pi) int_0^{pi/2} (sin t)^(2k) dt = C(2k,k)/4^k`.
+- L237: `noncomputable def Hpoly` -- Taylor polynomial `H_poly N` of room 006 item 3, at `alpha`.
+- L242: `noncomputable def Hexact` -- The exact function `H x = (2/pi) int_0^{pi/2} exp(-(alpha x sin^2 t)) dt`.
+- L246: `theorem integral_S_sin` -- The integral of the partial sum against the arcsine law, termwise by Wallis.
+- L268: `theorem H_bracket` -- Room 006 item 3: `H_poly 7 x <= H x <= H_poly 8 x` for `alpha >= 0` and `x >= 0`.
+- L294: `theorem F_antitone` -- Item 4: `F` is antitone in `x` on `x >= 0` for `alpha >= 0`.
+- L308: `theorem H_antitone` -- Item 4: `H` is antitone in `x` on `x >= 0` for `alpha >= 0`.
+- L322: `theorem Fpoly_gap` -- The `x^8` gap between `F_poly 8` and `F_poly 7`.
+- L329: `theorem Hpoly_gap` -- The `x^8` gap between `H_poly 8` and `H_poly 7`.
+- L338: `theorem endpoint_margins` -- Item 4, numerics at `alpha = 9/14`: `2 F_poly 7 (3) - F_poly 8 (3) >= 142/1000` and `2 H_poly 7 (3) - H_poly 8 (3) >= 473/1000`.
+- L348: `theorem Fpoly7_nonneg` -- Item 4: global nonnegativity `F_poly 7 x >= 0` on `[0, 3]` at `alpha = 9/14`.
+- L364: `theorem Hpoly7_nonneg` -- Item 4: global nonnegativity `H_poly 7 x >= 0` on `[0, 3]` at `alpha = 9/14`.
+## `ConferenceNotes.Conf2Round15.Island2` (15 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round15/Island2.lean`)
+- L15: `theorem y_lt_one` -- Room 013: `y^2 = 1/a - 2 < 1` exactly when `a > 1/3`, the choice `a = .334` qualifies.
+- L18: `theorem two_sub_half_pi_lt` -- Room 013: `2 - pi/2 < .43`, from `pi > 3.14`.
+- L24: `theorem reciprocal_factor_sq` -- Room 013: the reciprocal factor, squared. `(1/(a/2 - eps))^(3/2) * (a/2... )` is bounded by `2.831` iff `8 (a/(a - 2 eps))^3 < 2.831^2`, with `a = .334`, `ep...
+- L29: `theorem upper_bound_both_caps_off` -- Room 013: the upper bound `.75 (1.001) (.334) (2.831) (.43) < .30525`.
+- L36: `theorem lower_B_3_2` -- Room 013: the lower value at `B = 3/2`: `s = (1 - 1/(4B) - .0001)/.334`, `u = (s-2)/s`, `4 (u + u^3/3)/s > .322`.
+- L43: `theorem lower_B_7_5` -- Room 013: the lower value at `B = 7/5`, exceeding `.307`.
+- L50: `theorem margin_B_3_2` -- Room 013: at `B = 3/2` the lower value exceeds the upper bound with room to spare.
+- L53: `theorem slack_B_3_2` -- Room 018 table: at `B = 3/2` the `0.999`-slacked lower value still beats `.30525`.
+- L60: `theorem slack_B_7_5` -- Room 018 table: at `B = 7/5` the `0.999`-slacked lower value still beats `.30525`.
+- L67: `theorem fails_B_4_3` -- Room 018 table, the red row: at `B = 4/3` the lower value does NOT beat `.30525`.
+- L75: `theorem y_sq_lt_z_sq_B_11_12` -- Room 038 (`B = 11/12`, `a = 3/8`, `Delta = .093`): `y^2 = (1-2a)/(a-Delta) < z^2` with `z = .94156`.
+- L81: `theorem upper_B_11_12` -- Room 038: the upper bound `< .284`, with `pi/4` replaced by `3.14159/4` (valid because `pi > 3.14159`, see `pi_gt_3_14159` below).
+- L91: `theorem pi_gt_3_14159` -- `pi > 3.14159`, the constant used in room 038.
+- L97: `theorem lower_B_11_12` -- Room 038: the slacked lower value at `B = 11/12` exceeds `.288` (`s = .907/a`, `u = (s-2)/s`).
+- L105: `theorem two_sqrt_two_lt` -- Room 038: the reciprocal constant `2.829` dominates `2 sqrt 2 = 2.8284...` (squared: `8 < 2.829^2`).
+## `ConferenceNotes.Conf2Round16.Island1` (12 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round16/Island1.lean`)
+- L6: `noncomputable def logTerm` -- The odd-power series term `2 x^(2k+1) / (2k+1)` for `log ((1+x)/(1-x))`.
+- L9: `theorem logTerm_hasSum` -- The series for `log ((1+x)/(1-x))`, from Mathlib.
+- L14: `theorem log_ratio_lower` -- RatBrackets, lower bound: a partial sum of the positive series is below the log.
+- L25: `theorem log_ratio_upper` -- RatBrackets, upper bound: partial sum plus a geometric tail.
+- L59: `theorem log_bracket` -- RatBrackets for `log R`, `R > 1`: with `x = (R-1)/(R+1)` the two-sided bracket at `n` terms.
+- L76: `theorem log_two_bracket` -- Demo: `.6931 < log 2 < .6932`.
+- L87: `theorem log_three_halves_bracket` -- Demo: `.4054 < log (3/2) < .4055`.
+- L99: `theorem log_425_256_bracket` -- Demo: `.5069 < log (425/256) < .5070`.
+- L112: `theorem r14_exponent_below_minus_three` -- Demo, closing the R14 gap: the exponent `-2 + .02 + .23 log 850 - 1.44 log 6` of R14 I1 002 is below `-3`.
+- L129: `theorem pi_rational_bounds` -- Rime R16 024 menu item 5: the pi bounds `2/pi < 16/25` and `1/8 < 7/5 - 4/pi`.
+- L141: `theorem sinh_product_bridge` -- Rime R16 024 menu item 2: `2 sinh w = exp w (1 - exp (-2 w))` termwise, so the product over a finite set of `2 sinh (z u_i)` equals `exp (z sum u) * prod (1...
+- L157: `theorem echo_resonance_loose` -- Echo R16 048, the `D = 1` resonance algebra. From the residue inequality `rho (F1 - 1) <= R (rho (E + 1) - 1)` and the loose brackets `11.59 < E < 11.60`, `4...
+- L176: `theorem gamma_exceeds_one_sixteenth` -- Rime R16 059: `gamma = 1/2 - 4/(3 pi) > 1/16`, equivalently `pi > 64/21`.
+## `ConferenceNotes.Conf2Round16.Island1Ferrite` (16 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round16/Island1Ferrite.lean`)
+- L10: `theorem log_lt_of_S` -- Upper bound for the logarithm: if `y * S(2d+2)(z) < 1` with `0 < y` and `0 <= z`, then `log y < z`.
+- L26: `theorem le_log_of_S` -- Lower bound for the logarithm: if `1 <= y * S(2d+1)(z)` with `0 < y` and `0 <= z`, then `z <= log y`.
+- L45: `theorem sqrt_between` -- Rational square-root bracket by squaring.
+- L52: `theorem log_two_bracket` -- A worked instance: `0.6931 <= log 2 < 0.6932`.
+- L65: `theorem squarefree_sinh_identity` -- Finite squarefree sinh identity (colleague Page 2): for finitely many positive `u i = log ell_i / L`, summing over the divisors `d = prod_{i in T} ell_i` wit...
+- L96: `def Bn` -- Normalized central binomial `B n = binom(2n,n) / 4^n`.
+- L99: `def cm` -- The coefficient `c m = binom(2m,m) / (4^m (2m-1))` of the finite expansion (note 002).
+- L102: `theorem Bn_succ` -- Recurrence `B (n+1) = B n * (2n+1) / (2n+2)`.
+- L113: `theorem cm_binom_sum` -- Coefficient identity of note 002: `sum_{m=0}^n c_m binom(m,j) = B_n binom(n,j) / (2j-1)`, for every `n` and `j`. For `j >= 1` this is the identity behind the...
+- L153: `def sMom` -- The `k`-th signed moment `sum_{T subset s} (-1)^|T| t_T^k` with `t_T = sum_s u - 2 sum_T u` (the divisor moment of a squarefree number, note 002).
+- L158: `theorem sMom_insert` -- One-step recursion: adding an index `a` turns the moment into the odd-power combination `sum_m binom(k,m) (u_a^m - (-u_a)^m) * sMom s (k-m)`.
+- L208: `theorem sMom_nonneg` -- Every signed moment of a squarefree number with nonnegative `u i = log ell_i / L` is nonnegative: the even moments `A_j >= 0` of note 002, and the odd ones a...
+- L230: `theorem Dm_binomial` -- The binomial inversion `D_m = sum_{j=1}^m (-1)^j binom(m,j) A_j` of note 002 for a nonempty squarefree support: `sum_T (-1)^|T| (1 - t_T^2)^m` equals the alt...
+- L275: `theorem sMom_vanish` -- Degree and parity vanishing of the signed moments: `sum_{d | n} mu(d) t_d^k = 0` when `k < omega(n)` or when `k` and `omega(n)` have different parity.
+- L301: `theorem m_mul_cm` -- Page 2 telescoping coefficients: `m c_m = B_{m-1} / 2` for `m >= 1`.
+- L317: `theorem alt_binom_j` -- `sum_{j=1}^m (-1)^j binom(m,j) j = -1` for `m = 1` and `0` for `m >= 2`.
+- L342: `theorem prod_telescope` -- Telescoping product: `prod_{j=2}^K j/(j-1) = K` for `K >= 1`.
+- L358: `theorem lagrange_w1_le` -- Exact statement of room 031: the product of `j/(j-1)` over any set of integers `j > 1` inside `[1, K]` is at most `K`.
+- L379: `theorem gamma_exponent_gt` -- Room 059 exponent: `gamma = 1/2 - 4/(3 pi) > 1/16`, equivalently `pi > 64/21`.
+## `ConferenceNotes.Conf2Round16.Island2` (42 theorems/lemmas, 19 defs, `lean-notes/ConferenceNotes/Conf2Round16/Island2.lean`)
+- L16: `noncomputable def Lf` -- `L x = log (1+x) - log (1-x) = 2 artanh x`.
+- L19: `theorem Lf_ge_partial` -- Partial sums of the series bound `L x` from below for `0 <= x < 1`.
+- L25: `theorem Lf_le_partial_tail` -- Upper bound: partial sum plus the geometric tail `2 x^(2N+1) / ((2N+1)(1-x^2))`.
+- L60: `theorem Lf_mono` -- `L` is monotone on `[0, 1)`.
+- L71: `theorem sqrt_bracket` -- Rational brackets for a square root.
+- L80: `theorem log_eq_Lf` -- `log` of a positive real `rho` equals `L x` when `(1+x)/(1-x) = rho`, `|x| < 1`.
+- L88: `theorem base_factor_lower` -- Brackets for the base-term factor `sqrt 2 * artanh(sqrt((s0-1)/s0)) / sqrt s0` at `s0 = (1/2 - 2/10^4) / (9/50)`: lower bound `4243/5000 * S_14(7999/10000) /...
+- L116: `noncomputable def T027` -- `T = 1 - 2 eps` with `eps = 10^-4` (R15 I2 027).
+- L118: `noncomputable def C027` -- `C_0`.
+- L120: `noncomputable def s027` -- `s_0 = (1/2 - 2 eps)/b`.
+- L122: `noncomputable def xm027` -- `x_m = T/5`.
+- L124: `noncomputable def xc027` -- `x_c = 2 C_0 - T`.
+- L127: `noncomputable def base027` -- Normalised base term of 027.
+- L132: `noncomputable def I1_027` -- `I_1`.
+- L135: `noncomputable def I2_027` -- `I_2`.
+- L140: `noncomputable def I3_027` -- `I_3`.
+- L145: `theorem log_rho_upper` -- Bound on the logarithm in `I_2`.
+- L155: `theorem artanh_diff_upper` -- Bound on the `artanh` difference in `I_3`.
+- L176: `theorem pi_bracket` -- `pi` brackets used below (`pi_gt_d6`, `pi_lt_d6`).
+- L182: `theorem base027_lower` -- Lower bound for the normalised base term.
+- L204: `theorem sub027_upper` -- The sum `I1 + I2 + I3` is bounded by explicit rationals.
+- L269: `theorem margin_027` -- **R15 I2 027, arithmetic certificate.** `0.999 base - 1.001 (I1 + I2 + I3 + up) > 0` with `up = .30525` (the Lean-checked bound of `Conf2Round15`).
+- L296: `theorem fl_gap_sum` -- Section 3: `0.4208 - (8/7)(0.4205 (0.178 * 3/2 + 0.024 * 9/4)) < 0.26654`.
+- L303: `theorem fl_Isq_bound` -- Section 5: `(7/(3 pi)) 0.26654 (10^-4 + 1.000001 sqrt 2 / pi * 4.049) < 0.6015^2`, so `I_{j+2} <= 0.6015 (8/9)^(j/2)`, the exact value is `.36085`, and with...
+- L327: `theorem fl_Isq_vs_square` -- The squared constant `0.6015^2 = 0.36180225` exceeds `.361`, the bound of `fl_Isq_bound`.
+- L330: `theorem fl_constant` -- Closing geometric sum: `2 * 0.6015 * 9 = 10.827`.
+- L333: `theorem fl_K100` -- Theorem 1 at `K = 100`: `10.827 (8/9)^50 + 10^-20 < 0.02999`.
+- L336: `theorem fl_K144` -- Theorem 1 at `K = 144`: `10.827 (8/9)^72 + 10^-20 < 0.00225`.
+- L339: `theorem fl_twin_margin` -- The consequence for twins: `S_100 <= 1.96` and error `< 0.02999` give `T/N >= 0.01001`.
+- L344: `noncomputable def up_crude` -- `up_crude = (3a/4) sqrt (8 (a/(a - 2 eps))^3) (2 - pi/2)` with `a = 167/500`, `eps = 1/10000`.
+- L349: `theorem up_crude_le` -- The crude upper constant of the `B` ladder is below `0.30525` (its value is `0.304377`).
+- L365: `noncomputable def gabs` -- Absolute value of the `n`-th coefficient of `g`: `C(2n,n) t^n / (4^n n!)`.
+- L369: `noncomputable def gc` -- The signed `n`-th term of `g`.
+- L372: `noncomputable def gS` -- The sum of the series `g(t) = sum (-1)^n C(2n,n) t^n / (4^n n!)`.
+- L375: `theorem gabs_succ` -- Consecutive absolute terms: `gabs (n+1) t = gabs n t * (2n+1) t / (2 (n+1)^2)`.
+- L390: `theorem gabs_nonneg` -- `gabs` is nonnegative for `t >= 0`.
+- L394: `theorem g_tail` -- Geometric tail control: `|g(t) - (first N terms)| <= gabs N t / (1 - r)`.
+- L432: `theorem g_lo_gt_half` -- At `a_lo = 1753684/10^6` the series exceeds `1/2`: `g(a_lo) > 1/2`.
+- L448: `theorem g_hi_lt_half` -- At `a_hi = 17536842/10^7` the series is below `1/2`: `g(a_hi) < 1/2`.
+- L465: `theorem lock_4091929` -- The lock: with `a_lo < a_* < a_hi` (the root of `g = 1/2`, `g` decreasing), the sealed statement is `4.091929 < 7 a_lo / 3` and `7 a_hi / 3 < 4.091930`.
+- L474: `theorem I1_integral` -- `I_1 = int_b^{x_m} 2a/(pi x^2) dx`, by the antiderivative `-2a/(pi x)`.
+- L503: `theorem I2_integral` -- `I_2 = int_{x_m}^{x_c} 8a/(pi x (T - x)) dx`, by the antiderivative `(8a/(pi T)) (log x - log (T - x))`.
+- L549: `theorem Lu_hasDerivAt` -- Derivative of `L (sqrt ((C - x)/C))`: it is `-1 / (x sqrt ((C - x)/C))` for `0 < x < C`.
+- L582: `theorem I3_integral` -- `I_3`: `int_{x_c}^{a} 4a/(pi sqrt(T - C)) dx / (x sqrt (C - x))` equals the closed form with `L` (here the generic statement, `I3_027` is the instance `a = 3...
+- L627: `theorem I3_integral_027` -- The room 027 instance: the `I_3` integral equals `I3_027` (all side conditions are rational inequalities).
+- L640: `theorem endpoint_values_027` -- Endpoint values quoted in room 007: `u(x_c)^2 = 1875/3124`, `u(a)^2 = 727/1562`, `C_0 (T - C_0) = 2343/10000`.
+- L650: `noncomputable def C1F` -- Antiderivative in `t = sqrt u` for the integrand of `C_1` of `fourthlinear.pdf`.
+- L657: `theorem C1F_deriv` -- Derivative of `C1F`: `2 t^2 / s^3 - t^2 s^3 / 4`, `s = sqrt (1 + t^2)`.
+- L693: `noncomputable def C1_integrand` -- The integrand of `C_1`: `sqrt u (1+u)^(-3/2) (1 - ((1+u)/2)^3)`, with `(1+u)^(3/2) = (1+u) sqrt (1+u)`.
+- L697: `noncomputable def C1val` -- `C_1 = int_0^1 C1_integrand`.
+- L701: `theorem C1_closed_form` -- `C_1 = (129/64) log (1 + sqrt 2) - (217/192) sqrt 2`, exactly.
+- L755: `theorem log_one_add_sqrt_two_lower` -- Lower bound for the logarithm in `C_1`: `log (1 + sqrt 2) > 0.88136` (from `1 + sqrt 2 > 2.4142`).
+- L770: `theorem C1_gt` -- **`C_1 > 0.178`** of `fourthlinear.pdf` Section 3, exactly (the note's Riemann-sum recipe gives `0.1780639`, the exact value is `0.1781627`).
+- L780: `def sg` -- sign of a Boolean.
+- L783: `noncomputable def Dr` -- `D_r(f, a) = sum over sign vectors of (prod eps_i) f(sum eps_i a_i)`.
+- L787: `theorem Dr_succ` -- Peeling the first sign: `D_{r+1}(f,a) = sum_b sg b * D_r(f(. + sg b * a_0), a_tail)`.
+- L796: `theorem Dr_zero` -- `D_0(f) = f(0)`.
+- L800: `theorem D3_quarter` -- `D_3(1/4,1/4,1/2) = f(1) - 2 f(1/2)` for a score vanishing on `t <= 0` (room 040, part 2).
+- L807: `theorem D4_quarter` -- `D_4(1/4,1/4,1/4,1/4) = f(1) - 4 f(1/2)` for a score vanishing on `t <= 0`.
+- L814: `theorem ramp_rigidity_identity` -- Ramp rigidity, part (2) of room 040: with `f(1) = 1`, `D_4 = 2 D_3 - 1`.
+- L819: `theorem ramp_values` -- For the ramp `t_+`: `D_3 = 0` and `D_4(1/4,1/4,1/4,1/4) = -1`.
+## `ConferenceNotes.Conf2Round17.Island1` (11 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Conf2Round17/Island1.lean`)
+- L8: `def cyc` -- Number of cycles of a permutation of `Fin 4`, counting fixed points.
+- L12: `def inRow` -- Row group of the 2 by 2 square: permutations that keep `x / 2`.
+- L15: `def inCol` -- Column group of the 2 by 2 square: permutations that keep `x % 2`.
+- L18: `def Pcoef` -- Signed count of pairs `(R, C)` whose product has `k` cycles.
+- L25: `theorem P2_coefficients` -- Example `m = 2` of the Gaussian determinant identity of R17 note 003: `sum sgn C z^cycles(RC) = z^4 - z^2`.
+- L31: `def padd` -- Add two coefficient lists, lowest degree first.
+- L37: `def pmul` -- Multiply two coefficient lists, lowest degree first.
+- L42: `def ppow` -- The `n`-th power of a coefficient list.
+- L48: `def content` -- The content polynomial of R17 note 005 in `u = z^2`: `u^6 * prod_{j=1}^{11} (u - j^2)^(12 - j)`.
+- L56: `theorem content_truncated_sum` -- Room 005: the content polynomial has degree 72, its coefficients through `u^50` (that is `z^100`) sum to `741430683844003658969325541494943719968579400`, and...
+- L63: `theorem polya_potential_lower` -- Rime R17 020, item 1: the Polya potential stays above `56/125` on `[0,1]`.
+- L75: `theorem polya_potential_algebra` -- Rime R17 020, item 2: the algebraic form of the Polya potential for `x^2 <= 1`.
+- L86: `theorem polya_tent_deriv` -- Rime R17 020, item 3a: the tent antiderivative has derivative `96 (t - d) / (t + 2)^5`.
+- L100: `theorem polya_tent_value` -- Rime R17 020, item 3b: the endpoint identity for the tent integral.
+- L109: `theorem polya_energy_margin` -- Rime R17 020: the energy margin `2 * 56/125 - 9/20 = 223/500` and the tight variant.
+- L114: `def resR` -- The finite quantity `R` of R17 note 049 (K = 100, support-side average `.28076726`).
+- L121: `theorem residual_rows_k100` -- R17 note 049, the three preprint-free residual rows at `K = 100`: `R * multiplier^2 < (upper - 4e-20)^2` for classical BV (`.01199088`), Lichtman (`(17/20) *...
+- L129: `def resR58` -- The finite quantity of R17 note 058 (K = 100) with Fourier mass `B`.
+- L135: `theorem residual_rows_058` -- R17 note 058: the six K = 100 residual rows, Fourier mass `1.823` and `1.808550`, for BV, Lichtman and Maynard II.
+- L146: `theorem sieve_factor_linear` -- Rime R17 060, target 1: `2 / (3/5 - s) <= 10/3 + 6 s` for `0 <= s <= 2/45`.
+- L153: `theorem a14_fix_polynomial` -- Rime R17 060, target 3: the `A_14` fix polynomial on `[0, 27/100]`.
+## `ConferenceNotes.Conf2Round17.Island1Ferrite` (10 theorems/lemmas, 33 defs, `lean-notes/ConferenceNotes/Conf2Round17/Island1Ferrite.lean`)
+- L7: `def rc` -- The cell map of `R * C` on a 2 x 2 square. Row `i` of `R` swaps the two columns when `s i = true`, and column `j` of `C` swaps the two rows when `t j = true`.
+- L13: `def cyc` -- Number of cycles of a self-map of the 2 x 2 square, counting cell `k` when `k` is minimal on its forward orbit.
+- L19: `def sgnC` -- The sign `sgn C` of the column permutation.
+- L22: `def P2coeff` -- Coefficient of `z^c` in `P_2 (z) = sum_{R,C} sgn C * z^(cycles (R C))`.
+- L26: `theorem P2_coefficients` -- Room 003, `m = 2`: `P_2 (z) = z^4 - z^2 = prod_{i,j in {1,2}} (z + j - i)`.
+- L32: `def ladd` -- Sum of two coefficient lists.
+- L38: `def lmul` -- Product of two coefficient lists (lowest degree first).
+- L43: `def lpow` -- `n`-th power of a coefficient list.
+- L49: `def content` -- The content polynomial `u^6 * prod_{j=1}^{11} (u - j^2)^(12-j)` of room 005, as a coefficient list in `u = z^2`.
+- L57: `theorem content_scalar` -- Room 005: the scalar of the 144-label square packet. Truncating the ramp polynomial at `z`-degree 100 means summing the coefficients of `u^0..u^50`, and the...
+- L63: `theorem content_total_zero` -- Room 005, consistency: the full coefficient sum vanishes, so the factor `(u - 1)` divides the content polynomial and the truncated sum is a single extracted...
+- L68: `def renewalGain` -- Room 017, signal gain of the 150-atom one-column construction, exactly: `2 (150/1.000001)^150 (.66/150)^148 (74!)^2 61^98 / (150! 98! xi^2)` with `xi = 10^29`.
+- L74: `def renewalError` -- Room 017, cost of all other splits: `4 (y/w)^98 / 98!` with `y/w = 2`.
+- L78: `theorem renewal_margins` -- Room 017 margins: gain `> 1.6 * 10^-107`, error `< 2 * 10^-124`, and gain - error - 10^-108 `> 1.4 * 10^-107`, all exactly over `Q`.
+- L85: `def tiltW` -- Room 026 constants (`drafts/echo_tilt.py`, final block, `n = 118`, `N = 2 n`).
+- L87: `def tiltM` -- Room 026: the mass `M = a^N / w^2` with `a = .79`.
+- L89: `def tiltTarget` -- Room 026: the target signal.
+- L93: `def tiltErr` -- Room 026: the relative error from the shift terms.
+- L97: `def tiltJump` -- Room 026: the jump fraction.
+- L101: `def tiltRest` -- Room 026: the flat, other, mixed and baseline error terms.
+- L110: `theorem tilt_margin` -- Room 026: the balanced signal `target (1 - err - jump) - rest` exceeds `2 * 10^-111`.
+- L116: `def tlower` -- Lower Taylor sum `sum_{k<m} x^k/k!` of `exp x`, for `x >= 0`.
+- L119: `def tupper` -- Upper Taylor bound `tlower x m + x^m/m! / (1 - x/(m+1))`, valid for `0 <= x < m + 1`.
+- L124: `def invTarget` -- Room 031, final block of `drafts/echo_inverse.py` (four-frequency inverse packet): `target (1 - err - third - jump) - flat - mixed - base > 10^-105`, exactly...
+- L129: `def invErr` -- Room 031: relative shift error.
+- L134: `def invJump` -- Room 031: jump fraction.
+- L139: `def invThird` -- Room 031: the third-frequency fraction.
+- L142: `def invRest` -- Room 031: flat, mixed and baseline terms.
+- L148: `theorem inverse_margin` -- Room 031: the four-frequency margin exceeds `10^-105`.
+- L155: `def twTarget` -- Room 038, `drafts/echo_twelve.py`, final block (twelve-frequency packet): `b = .00399`, `y = 8 * 10^-8`, `xi = 1.25 * 10^30`, `D = 24000`, base `66`.
+- L160: `def twErr` -- Room 038: relative shift error.
+- L165: `def twJump` -- Room 038: jump fraction.
+- L170: `def twThird` -- Room 038: third-frequency fraction.
+- L173: `def twRest` -- Room 038: flat, mixed and baseline terms.
+- L179: `theorem twelve_margin` -- Room 038: the twelve-frequency margin exceeds `2.9 * 10^-111`.
+- L186: `def swTarget` -- Room 045, `drafts/echo_99635.py`, final block: `b = .00361`, `y = 4 * 10^-7`, `xi = 2.5 * 10^29`, `D = 20000`, base `66`.
+- L192: `def swErr` -- Room 045: relative shift error.
+- L197: `def swJump` -- Room 045: jump fraction.
+- L202: `def swThird` -- Room 045: third-frequency fraction.
+- L205: `def swRest` -- Room 045: flat, mixed and baseline terms.
+- L211: `theorem switch_margin` -- Room 045: the fixed-`K` two-plateau margin exceeds `3.4 * 10^-112`.
+- L217: `theorem maynard_ratio_bound` -- Room 060, first optional target: `2/(3/5 - s) <= 10/3 + 6 s` for `0 <= s <= 2/45`.
+- L225: `theorem A14_fix_polynomial` -- Room 060, `040` `A_14` fix polynomial: for `0 <= t <= 27/100`, `0 <= t - t^2/3 + t^3/12` and `t - t^2/3 + t^3/12 <= t - (31/100) t^2`.
+## `ConferenceNotes.Conf2Round17.Island2` (29 theorems/lemmas, 11 defs, `lean-notes/ConferenceNotes/Conf2Round17/Island2.lean`)
+- L12: `noncomputable def eBud` -- The extremal value `e(k, b) = (1 - (k-2) b / 2) / (k (k-1))` of R16 I2 072.
+- L15: `noncomputable def bMax` -- The top of the admissible budget range: `b_max = 1 / (k^2 - k/2 - 1)` (R16 I2 054).
+- L18: `theorem eBud_zero` -- Nonnegative triples cost exactly `1 / (k (k-1))` (budget `b = 0`).
+- L22: `theorem eBud_at_bMax` -- At the top of the budget range the signed optimum meets the unsigned one: `e(k, b_max) = b_max`.
+- L36: `theorem eBud_anti` -- Each extra unit of budget lowers the cost linearly: `e` is antitone in `b` for `k >= 2`.
+- L43: `theorem eBud_three` -- `k = 3`: `1/6` without budget, `2/13` at the top of the range (the numbers of 072/054).
+- L50: `theorem triple_one_small` -- Triple check, one small entry `s*delta` and two middle entries: the sum `-2 e s (1-s) + b s` lies in `[-e, b]` for `0 <= s <= 1`, `0 <= b`, `0 <= e`.
+- L57: `theorem triple_two_small` -- Triple check, two small entries `s delta`, `t delta` and one middle entry (`1 <= s + t <= 2`): `-2 e (s(1-s) + t(1-t)) + b (s + t - 1)` lies in `[-e, b]`.
+- L74: `def sg` -- sign of a Boolean.
+- L77: `noncomputable def Dr` -- `D_r(f, a) = sum over sign vectors of (prod eps_i) f(sum eps_i a_i)`.
+- L81: `theorem Dr_succ` -- Peeling the first sign: `D_{r+1}(f,a) = sum_b sg b * D_r(f(. + sg b * a_0), a_tail)`.
+- L90: `theorem Dr_zero` -- `D_0(f) = f(0)`.
+- L94: `def Ef` -- `E(x) = f(1-2x) + f(2x-1)`, symmetric about `1/2`.
+- L97: `def Mf` -- `M(v, a, b) = E(v) - E(v+a) - E(v+b) + E(v+a+b)`.
+- L100: `theorem Ef_symm` -- `E(1-x) = E(x)`.
+- L107: `theorem D4_step` -- Four-prime row: `D_4(a,b,v,u) = M(0,a,b) - M(v,a,b)` when `u + v = 1 - a - b`.
+- L115: `theorem M_telescope` -- Telescoping in steps of `a`: `sum_{j<N} M(ja,a,b) = E(0) - E(b) - E(Na) + E(Na+b)`.
+- L130: `theorem corner_theorem_A` -- **Theorem A** (room 002), exact for every `f`: with `N a + s + b = 1`, `N M(0,a,b) + M(0,s,b) - 2 (E(0) - E(b)) = sum_{j<N} D_4(a, b, ja, 1-a-b-ja)`.
+- L151: `noncomputable def Ecub` -- The even part `E(t) = 1 - (C/4)(1 - t^2)` of room 005.
+- L154: `noncomputable def EcubD` -- Its derivative `E'(t) = (C/2) t`.
+- L158: `noncomputable def a3c` -- The odd cubic `a1 t + a3 t^3` matching `E(t0)` and `E'(t0)`: `a3 = (E' t0 - E)/(2 t0^3)`, `a1 = E' - 3 a3 t0^2`.
+- L161: `noncomputable def a1c` -- The linear coefficient of the cubic.
+- L164: `theorem cubic_matches_value` -- The odd cubic matches the value of `E` at `t0` (`C^0`).
+- L171: `theorem cubic_matches_slope` -- The odd cubic matches the slope of `E` at `t0` (`C^1`).
+- L176: `theorem cubic_example` -- The room's example at `theta = 2/3`, `C = 3`, `t0 = 1/3`: the cubic is `(5/4) t - (9/4) t^3`.
+- L182: `theorem k3_bump` -- The `k = 3` middle bump of room 005: `3 (1/2 - x)(2x - 2/3) = -(1/2) g(1 - 2x)` with `g(y) = -y + 3 y^2` (so `E = 1 - 3x(1-x)`), nonnegative on `[1/3, 1/2]`,...
+- L187: `theorem k3_bump_range` -- The bump is nonnegative on `[1/3, 1/2]` and at most `1/24`, attained at `5/12`.
+- L192: `theorem k3_bump_peak` -- The peak value at `x = 5/12`.
+- L198: `theorem corner_log_integral` -- For `0 < delta < 1`: `4 int_0^delta [log(1-b) - log(1-delta)]/(1-b) db = 2 (log (1-delta))^2`.
+- L232: `def TripleBounds` -- Triple constraints `-e <= g x + g y + g z <= beta` for `x, y, z >= 0`, `x + y + z = 1`, together with antisymmetry `g (1 - x) = - g x`.
+- L237: `theorem chain_multiples` -- Chain along the multiples of `1/n`: `g (j/n) >= j g(1/n) - (j-1) beta` for `1 <= j <= n-1`.
+- L265: `theorem reciprocal_chain` -- Room 072/010 at `p = 1`: `n g(1/n) <= (n-2) beta`.
+- L276: `theorem theorem_D_two_fifths` -- Theorem D at `p = 2`, `q = 5`: `g (2/5) <= (2 beta + e)/5`.
+- L288: `theorem row2_dagger` -- The level identity `1 + row2 + e + p - n = F` and the even-world identity `2 row2 + 2 e = F` give `row2 = 1 + p - n - e` (the dagger of room 018).
+- L292: `theorem Phi_two_sub` -- `Phi = (F - 2e - 2p)/row2 = 2 - 2 p / row2`.
+- L298: `theorem Phi_boxed` -- The boxed formula: `Phi = 2 / (1 + p/(1 - e - n))` whenever `1 - e - n != 0`.
+- L319: `theorem Phi_gt_one_iff` -- `Phi > 1` exactly when `2 p < row2` (the positive odd mass is under half of row 2).
+- L328: `theorem two_small_threshold` -- For `d = C - 2 > 0` the two-small-entries triple sum is `C s^2/2 - d/2`, it is nonnegative for all `s >= delta` exactly when `C (1 - delta^2) <= 2` (the brea...
+- L333: `theorem two_small_sharp` -- Sharpness: at `s = delta` the sum is negative as soon as `C (1 - delta^2) > 2`.
+- L338: `theorem critical_values` -- The levels of room 020: `2 / (1 - delta^2)` is `9/4` at `delta = 1/3` and `32/15` at `delta = 1/4`.
+## `ConferenceNotes.Conf2Round18.Island1` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round18/Island1.lean`)
+- L9: `theorem tent_integral` -- R18 note 002: the tent integral `int_0^e |t - e/2| min(t, e - t) dt = e^3 / 24`, written on the two halves where the integrand is polynomial.
+- L44: `theorem plain_ramp_rows` -- R18 notes 004, 005, 006: the three rational cost lines for the plain semiprime ramp of note 004 (the 041 line), note 005 (`5/9`, factor 1.018) and note 006 (...
+- L52: `theorem two_log_two_le` -- `1.3863` bounds `2 log 2` from above, so the `1.3863` terms in `plain_ramp_rows` are legitimate upper bounds.
+- L58: `def resR75` -- Rime R17 075 finite quantity (K = 100, `A <= .33703269`).
+- L64: `theorem residual_rows_r17_075` -- Rime R18 007, target 1: the four K = 100 residual rows of R17 075, `R * m^2 < (U - 4e-20)^2`.
+- L73: `theorem p9_endpoint_bound` -- Rime R18 007, target 2 (R17 I1 060): the degree-9 endpoint bound.
+- L94: `theorem chebyshev_loss_ratio_mono` -- Rime R18 007, target 3 (R17 I1 072): monotonicity of the Chebyshev loss ratio.
+- L109: `theorem fubini_weight_identity` -- Rime R18 007, target 4: the Fubini weight identity.
+- L116: `theorem slope_kernel_abs_integral` -- Chorus R18 015: `int_0^e |u(e - u)/2 - 3 e^2 / 32| du = e^3 / 32` for `e >= 0`.
+- L177: `theorem degree32_rows` -- Chorus R18 016: the two final cost lines for the degree-32 plain ramp at `11/20` (factor 1.0215) and `35/64` (factor 1.0055), each below `.99991`.
+- L184: `theorem two_cap_rows` -- Remainder R18 020: the rational checks `TV + a^2 / (48 (1 - a^2)) + eta (1.3863 - 5 a^2 / 16) < 1` at `a = 1/10` (`eta = .0035`, `TV = .994946`) and `a = 1/9...
+- L193: `theorem two_marks_dual24` -- Chorus R18 033: the three integer numerators sum, over `24 n^4 10^6` with `n = 24`, to exactly `201260581 / 864000000`, and `4 / that` exceeds `17.17176`.
+- L201: `theorem two_marks_dual6` -- Chorus R18 033: the six-cell example, `4 / (799/3240) = 12960 / 799 > 16.22027`.
+- L207: `theorem three_marks_dual24` -- Chorus R18 038: three marks. Subtracting the extra saving from `201260581 / 864000000` and inverting gives exactly `442368000000000000 / 25386970585311499 >...
+## `ConferenceNotes.Conf2Round18.Island1Ferrite` (5 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Conf2Round18/Island1Ferrite.lean`)
+- L6: `def resR` -- Room 007, `residual_rows_r17_075`: the constant `R` of the `K = 100` residual.
+- L14: `theorem residual_rows_r17_075` -- Room 007: the four residual rows `R m^2 < (U - 4 * 10^-20)^2` with `(m, U) = (1, 0.01165316)`, `(6/7, 0.00998843)`, `((17/20)(1000081/10^6), 0.00990599)` and...
+- L24: `theorem p9_endpoint_bound` -- Room 007, `R17 I1 060`: `c s - (c - 1) s^9 <= 1` and `<= c s` for `1 <= c`, `c^2 <= 5/4`, `0 <= s <= 1`.
+- L44: `theorem chebyshev_loss_ratio_mono` -- Room 007, `R17 I1 072`: the Chebyshev loss ratio is monotone in the threshold.
+- L62: `theorem fubini_weight_identity` -- Room 007, the Fubini weight identity.
+- L69: `theorem vol8_seam_sum` -- Room 006 volume-8 seams: the five printed pieces sum to less than `0.00259588`, and the two derived thresholds `0.00840412` and `0.01359588` are exact.
+## `ConferenceNotes.Conf2Round18.Island2` (7 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round18/Island2.lean`)
+- L12: `theorem tent_pow_hasDerivAt` -- `d/dx (1 + x/2)^(-k) = -(k/2) (1 + x/2)^(-(k+1))` for `x >= 0`.
+- L29: `theorem tent_integral_two` -- `int_0^2 3 L^2 / (1 + L/2)^5 dL = 5/8` (room R17 I2 040).
+- L55: `theorem tent_integral_three` -- `int_0^2 3 L^3 / (1 + L/2)^5 dL = 3/4` (room R17 I2 040).
+- L81: `def alphaT` -- `alpha(c) = 7/32 + 5c/8 - c^2/2` of R17 I2 040.
+- L84: `def betaT` -- `beta(c) = 1/32 + c^3/8` of R17 I2 040.
+- L87: `theorem alpha_beta_one` -- `alpha(1) + beta(1) = 1/2`.
+- L93: `noncomputable def Jbe` -- `J(a) = int_0^a (a - t)^2 / (2 a (1 - t^2)) dt` (item 3 of R18 I2 004).
+- L97: `theorem sq_integral` -- `int_0^a (a - t)^2 dt = a^3/3`.
+- L107: `theorem Jbe_sandwich` -- Elementary sandwich: for `0 < a < 1`, `a^2/6 <= J(a) <= a^2 / (6 (1 - a^2))`.
+- L150: `theorem Jbe_one_over_21` -- At `a = 1/21`: `1/2646 <= J <= 1/2640`.
+## `ConferenceNotes.Conf2Round19.Island1` (3 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round19/Island1.lean`)
+- L7: `theorem volume9_assembly` -- Volume 9 (`ninthmain_check.py`), final assembly: the four tops sum, with the `1e-14` slack, to less than `eps = .00190886`, and the target constants follow e...
+- L18: `theorem sqrt_bracket_bound` -- Rime R19 013, target 2 (`r18-004`, `N = 12288`): with `pi >= 3141592653589 / 10^12`, `(8 / pi) A_10 A_90 (B_100 F_90 + err) < (0.217411823)^2`.
+- L26: `theorem k100_rows_r18_004` -- Rime R19 013, target 2: the four K = 100 bounds, `9 f (0.217411823) (8/9)^50 + (252/13)(8/21)^50 + 1e-20 < U`, for BV (`f = 2`), `f = 12/7`, Maynard II (`f =...
+## `ConferenceNotes.Conf2Round19.Island1Ferrite` (2 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round19/Island1Ferrite.lean`)
+- L10: `theorem f_hasDerivAt` -- Round 18 target r18-003: the derivative of `f d = 3 sqrt 2 J / (16 d^2) + S / sqrt d - R / (2 sqrt 2 d^2)` is `-(1/(2 d^(3/2))) (S + (3J - 4R) (2d)^(-3/2))`,...
+- L48: `theorem sqrt_ratio_hasDerivAt_pos` -- Round 18 target r18-003: `d sqrt (v/d) * (2 v d - 1)` has positive derivative `sqrt v * (v / sqrt d + 1/(2 d sqrt d))` for `v, d > 0`.
+## `ConferenceNotes.Conf2Round19.Island2` (40 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Conf2Round19/Island2.lean`)
+- L14: `noncomputable def bT` -- `b n = 3^(n+1) / ((n+1) (n+1)!)`, the absolute value of the `n`-th term of `Ein(3)`.
+- L17: `theorem bT_succ` -- `b (n+1) = b n * 3 (n+1) / (n+2)^2`.
+- L25: `theorem bT_pos` -- `b n` is positive.
+- L28: `theorem ratio_le` -- For `n >= 24` the ratio `3 (n+1) / (n+2)^2` is at most `1/8`.
+- L34: `theorem tail_gen` -- Generic geometric tail bound for a series whose terms eventually shrink by a factor `r < 1`.
+- L62: `noncomputable def Ein3` -- `Ein(3) = sum_{n>=0} (-1)^n 3^(n+1) / ((n+1) (n+1)!)`.
+- L65: `noncomputable def S3` -- `S(3) = sum_{n>=0} 3^(n+1) / ((n+1) (n+1)!)`, the series of `int_0^3 (e^v - 1)/v dv`.
+- L68: `theorem ein_ratio` -- Ratio hypothesis for `Ein3` terms from `n = 24` on.
+- L77: `theorem ein_tail` -- Tail bound for `Ein3` after 24 terms.
+- L84: `theorem S_tail` -- Tail bound for `S3` after 24 terms.
+- L95: `theorem ein_partial` -- Numerical value of the 24-term partial sum of `Ein3`, bracketed.
+- L101: `theorem bT24_small` -- `bT 24` is below `10^-12`.
+- L106: `theorem S_partial` -- Bracket for the 24-term partial sum of `S3`.
+- L111: `theorem Ein3_bracket` -- `1.688875 < Ein(3) < 1.6889`, in particular `Ein(3) < 2`.
+- L118: `theorem Ein3_lt_two` -- `Ein(3) < 2` (the first claim of R17 I2 028).
+- L121: `theorem S3_upper` -- `S(3) < 8.259`.
+- L128: `theorem exp_neg_three_lt` -- `exp(-3) < 0.049788`.
+- L140: `theorem I3_cert` -- **The second claim of R17 I2 028**: `2 I(3)/3 > 17/20`, with `I(3) = Ein(3) - e^{-3} S(3)`.
+- L153: `def liou` -- The Liouville function `lambda(n) = (-1)^Omega(n)`.
+- L156: `theorem liou_mul` -- `lambda` is completely multiplicative on positive integers.
+- L161: `theorem moebius_eq_liou` -- For squarefree `m`, `mu(m) = lambda(m)`.
+- L167: `theorem liou_mul_moebius` -- The band identity of room 001: `lambda(m k) mu(m) = mu(m)^2 lambda(k)` for squarefree `m` (coprimality is not even needed, `m, k` are nonzero).
+- L176: `noncomputable def cntOm` -- Number of `n` in `S` with `Omega n = j`, as a real number.
+- L180: `theorem ind_sum_one` -- Pointwise: with `Omega n in {1,2,3}`, the count indicator sum is `1`.
+- L189: `theorem liou_ind` -- Pointwise: with `Omega n in {1,2,3}`, `lambda(n) = -1_{Omega=1} + 1_{Omega=2} - 1_{Omega=3}`.
+- L199: `theorem R_decomp` -- With `T, B, C` the counts of `Omega = 1, 2, 3`: `R = T + B + C` on a rough set with `Omega <= 3`.
+- L208: `theorem Q_decomp` -- `Q = sum lambda = -T + B - C` on a rough set with `Omega <= 3`.
+- L216: `theorem volume9_ring` -- The `ring` target of room 011: `2T + Q - cR = (1-c) R - 2C` for `R = T+B+C`, `Q = -T+B-C`.
+- L220: `theorem volume9_identity` -- The room 011 identity for an actual finite set `S` of rough numbers with `Omega <= 3`.
+- L229: `theorem selberg_world` -- Selberg's world `lambda = +1` on `S`: no primes and no triples, and `Q_a / R_a = 1`.
+- L257: `noncomputable def coef2` -- The K = 100 coefficient `coef2 = (8/pi) * A_9 * A(91) * (B_100 * M(91) + err_9)`.
+- L260: `theorem coef2_le` -- Monotonicity of `coef2` in all inputs, so rounded-up certified inputs suffice.
+- L284: `theorem K100_final` -- Final K = 100 bounds from the `m = 9`, `k = 91`, `K_max = 184` certificate: for `Am <= 0.42331306`, `A <= 0.13815744`, `M <= 0.18322577`, `err <= 0.000375`,...
+- L318: `theorem log_67_ge` -- Lower bound `log (6/7) >= -0.15416` from the Mathlib `log(1-x)` series with `x = 1/7`.
+- L330: `theorem plain_factor_lt` -- Room 029 (`remainder-in-flight`): the plain factor `2 - 2/(3 log 2) * (1 + 6 log(6/7) + log(12/7))` (true value `1.40936794...`) is `< 1.41`.
+- L350: `theorem beta89_bound` -- The geometric constant `beta^89 / (1 - beta)` for `beta = 0.942809042`. Note this is `<= 0.092553`, the value `0.087279` quoted in room 032 is `beta^90 / (1...
+- L355: `theorem beta90_bound` -- The shifted constant is the one quoted in room 032, `beta^90 / (1 - beta) <= 0.087279`.
+- L361: `theorem layer1_tier` -- One Layer 1 tier of the room 032 assembly: `(C/2250 + H) * G + c_mod * tail + 1e-14 + 1e-40 < target` from `G <= 0.092553`, `tail <= 0.00116417`.
+- L374: `theorem layer1_K100` -- Room 032: all four Layer 1 `K = 100` bounds on unmodified Volume 9 counts. Fouvry 1987 Cor. 2(ii)+Cor. 5 (`c_mod = 5/3`, `C = 1.0812`, `H = 3.09e-7`), Maynar...
+- L386: `theorem step_factor_lt` -- Room 035, item 1: the step `1_(1/4,1/2)` has plain factor `2 - log(3/2)/log 2`, below `1/log 2` (equivalently `log (8/3) < 1`), so it is beaten by the linear...
+- L408: `theorem line_floor_bracket` -- Room 038: the line floor `4 - 2 / log 2` lies in `(1.1146, 1.1147)`, below the explicit law's `1.41`.
+- L423: `noncomputable def soft` -- The soft threshold `soft(d) = sign(d) (|d| - 1/8)_+`.
+- L426: `theorem soft_le` -- Room 045: `soft d <= 1/12` for `d <= 5/24`, so each light pair contributes at most `1/12`.
+- L433: `theorem soft_sum_nonneg` -- Room 045 (target for `@unifier-dusk`): three reals at most `5/24` with sum above `1/8` have nonnegative soft sum.
+- L441: `theorem pair_kernel_eq_soft` -- Room 045, the pair kernel `e(s) = j(s) + 2s - 4/3` equals `2 soft(s - 7/24)` for `j(s) = min 1 (max (1/2) (4/3 - 2s))`.
+- L451: `theorem farkas_floor` -- Room 051: for `5/24 < b`, the 4-list `(1-3b,b,b,b)` (`J <= 1`) and the 5-list `(b,b,b,b,1-4b)` (`J >= 0`, `j2(b,1-4b) <= 1`) force incompatible bounds on `y...
+- L457: `theorem farkas_gap` -- The gap of room 051: the lower bound `5/6` exceeds the upper bound `(5-12b)/3` by `4b - 5/6` (room 051 writes `2b - 5/12`, which is half of it).
+## `ConferenceNotes.Conf2Round20.Island1` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round20/Island1.lean`)
+- L8: `theorem square_product_m3` -- The `m = 3` square product `prod_{i,j in {1,2,3}} (z + j - i)` expands to `z^9 - 6 z^7 + 9 z^5 - 4 z^3`. The Python brute force over `6^3 * 6^3` pairs gives...
+- L16: `theorem square_lowest_coefficient_m3` -- Room 003: the product is odd, so `P(z) P(-z) = - P(z)^2`, and its lowest coefficient, at `z^6`, is `-16 = (-1)^3 * (prod_{i != j} (j - i))^2`.
+- L26: `theorem ninthmain_sq_rows` -- Every displayed `sq_r` row of the `den = 1650, J = 90` assembly satisfies `A_r * B_r <= sq_r^2`.
+- L48: `theorem ninthmain_beta_tail` -- The assembly weights `(8/9)^((r-2)/2)` use `beta^2 > 8/9`, and `beta^90/(1-beta) <= 0.08725878`.
+- L54: `theorem ninthmain_unit_pieces` -- The unit-tail pieces of the `r20-04` assembly: low (r = 92..100), main (r = 102), high (r = 104..126).
+- L61: `theorem ninthmain_unit_tail` -- Total unit tail `< 0.0009034186`.
+- L66: `theorem ninthmain_totals` -- Totals for the four tiers, `tot = (C / 1650 + H) * G + 1e-40 + c_mod * unit_tail + 1e-14`, using `G = 0.08725878` and `unit_tail = 0.0009034186`.
+## `ConferenceNotes.Conf2Round20.Island1Ferrite` (8 theorems/lemmas, 11 defs, `lean-notes/ConferenceNotes/Conf2Round20/Island1Ferrite.lean`)
+- L6: `def perm3` -- The six permutations of `{0,1,2}` as lists.
+- L9: `def sgn3` -- Sign of a list permutation of length 3, by inversion count.
+- L15: `def rowMap` -- Row permutation `R` of the 3 x 3 grid, cells indexed `3 i + j`: row `i` permutes its columns by the `ri`-th permutation.
+- L20: `def colMap` -- Column permutation `C`: column `j` permutes its rows by the `cj`-th permutation.
+- L25: `def iter` -- `k` fold iterations of a map.
+- L30: `def cyc` -- Number of cycles of a map on `{0..8}`: count the points that are minimal on their orbit.
+- L34: `def addAt` -- Add `s` to coordinate `k` of a vector.
+- L38: `def histC` -- Signed cycle histogram over all `C` for one fixed `R = (r0, r1, r2)`.
+- L49: `def vadd` -- Vector sum.
+- L52: `def chunk` -- Chunk: all `R` with first row index `a`.
+- L58: `theorem slice_identity_R` -- Slice of the `m = 3` square identity: for `R` the identity, the signed cycle histogram over all 216 column permutations is the coefficient list of `(z^3 - 3...
+- L62: `theorem P3_product` -- The polynomial side for `m = 3`: `prod_{i,j in 1..3} (z + j - i) = z^9 - 6 z^7 + 9 z^5 - 4 z^3`.
+- L68: `theorem P4_product` -- The polynomial side for `m = 4`: `z^4 (z^2-1)^3 (z^2-4)^2 (z^2-9)`.
+- L76: `theorem slice_poly` -- Slice polynomial: `(z^3 - 3 z^2 + 2 z)^3 = z^3 (z-1)^3 (z-2)^3`, with the expanded coefficients `8, -36, 66, -63, 33, -9, 1` from `z^3`.
+- L84: `theorem abel_pad_identity` -- Room 071 (Rime), exact Abel identity for the `pad_u[k]` half-width sum, in shifted indices (`i = j - 1`, `k = n + 1`): with `d_hi = hi i - a hi (i+1)` and `d...
+- L96: `theorem abel_pad_bound_one` -- Room 071 corollary at `k = 1`: the half-width sum is at most `q / 2`, for `0 <= a <= 1`, `0 <= hi 1 <= 1`.
+- L106: `theorem abel_pad_bound_succ` -- Room 071 corollary for `k = n + 2 >= 2`: the half-width sum is at most `(k - 1) q = (n + 1) q`, for `0 <= a <= 1` and `0 <= hi j <= 1`.
+- L127: `noncomputable def psiPhi` -- The `PSI2` pointwise value of room 109: `sqrt W * u / sqrt d` when `W d < c`, else `min (sqrt c) (W u / sqrt c)`.
+- L132: `theorem psi_mono_W` -- Room 109 target (a), `psi_mono_W`: `psiPhi` is monotone in `W`, for `0 < d`, `0 <= u <= d`, `0 < c` and `0 < W1 <= W2`. This justifies replacing `W_true` by...
+## `ConferenceNotes.Conf2Round20.Island2` (17 theorems/lemmas, 4 defs, `lean-notes/ConferenceNotes/Conf2Round20/Island2.lean`)
+- L13: `theorem k4_tier` -- One tier of the `K = 4` assembly: `(C/2250 + H) * G + c * t + 1e-14 + 1e-40 < target` from `G <= 0.092553` (the `beta^89/(1-beta)` constant) and `t <= 0.0010...
+- L26: `theorem k4_layer1` -- Room 058: the `K = 100` Layer 1 bounds after the `K = 4` upgrade (unit tail `0.0010189334`). Fouvry 1987 Cor. 2(ii) (`c = 5/3`): `+ Cor. 5` `< 0.00174273`, M...
+- L42: `theorem k4_pascadi` -- Quarantined Pascadi comparison (`c = 8/5`), one unit in the last digit weaker than room 058 (`0.00167340`, `0.00169179`) because the inputs are rounded up.
+- L49: `theorem k4_threshold` -- Room 058 consequence: with total error `0.00174273`, `S_100 < 1.99825727` is the twin threshold.
+- L56: `theorem row7_cancel` -- Room 002: the three kernel-cancellation equations with weights `(w7, wA, wB, wC) = (10, 2, 1, 3)`, written with the binomial counts: `p'`: `3 wB = wC`, `p`:...
+- L63: `theorem row7_totals` -- Room 002: the singleton totals of the Row-7 identity: `20` per share, `12` per pair sum, `2` per triple sum, and the right-hand side `185`.
+- L71: `theorem row7_constants` -- Room 002: the constants. `20*7 + 12*21 + 2*35 = 462`, and `462 - 185 = 277`, the linear floor `Z = 4u` gives `40 + 144 + 60 = 244`, missing by `33`.
+- L77: `theorem row7_inequality` -- Room 002, the symmetric Row-7 inequality: from `20 sum j1(x_i) + 12 sum j1(pairs) + 2 sum j1(triples) <= 185` with `j1 = 1 - Z/2` we get `10 sum Z(x_i) + 6 s...
+- L91: `theorem row9_constants` -- Room 003: the Row-9 constants. `Z = 4u` gives `4(56 + 17*8 + 11*28 + 2*56) = 2448`, missing `2814` by `366`, `Z = 2` gives `2(56*9 + 17*36 + 11*84 + 2*126) =...
+- L101: `def nparts` -- Number of set partitions of an `n`-set into blocks of the given size multiset (`n! / (prod k! * prod m_k!)`).
+- L106: `def kcoef` -- Coefficient of a fixed collection `sh` of blocks, summed over the weighted coarsening types `W`: `sum_T w_T * #(partitions of type T containing `sh`)`.
+- L111: `def W9` -- The Row-9 weights of room 003 (block-size type, weight).
+- L117: `theorem row9_cancel` -- Room 003: every kernel shape with at least two blocks and total size at most `4` cancels in the Row-9 identity.
+- L124: `theorem row9_totals` -- Room 003: the singleton coefficients `3360, 1020, 660, 120` (`= 60 * (56, 17, 11, 2)`), the right-hand side `53100`, and `60 * 2814 / 2 = 84420 = sum_k coef_...
+- L131: `def W11` -- The Row-11 weights of room 006 (block-size type, weight).
+- L140: `theorem row11_cancel` -- Room 006: all 13 light kernel shapes (at least two blocks, total at most `5`) cancel exactly in the Row-11 identity.
+- L148: `theorem row11_totals` -- Room 006: singleton coefficients `465696, 60480, 29568, 24480, 2136` (`= 12 * (38808, 5040, 2464, 2040, 178)`), right-hand side `9291282`, and `(sum coef_k C...
+- L156: `theorem row11_constants` -- Room 006: the Row-11 constants. `Z = 4u` gives `1929072` and `Z = 2` gives `3732168`, against the right-hand side `2183621`.
+- L168: `theorem vol11_S100` -- Room 011: `S_100 <= E + (34/10) * 1.000081 * M + tail` at `a = 0.280`, from the certified inputs `E <= 929991/500000`, `M <= 1003153/1000000`, and the tail `...
+- L177: `theorem vol11_S2` -- Room 011: `S_2 <= (34/5) * 1.000081 * log 2 < 4.7138` from `log 2 <= 69314719/100000000`.
+- L187: `theorem vol11_S100_prop54` -- Room 027: `S_100 <= E + mult * M + corr + tail` at `a = 11/40` from the certified inputs `E <= 12761/8000`, `mult <= 405989/125000`, `M <= 1039871/1000000`,...
+## `ConferenceNotes.Conf2Round21.Island1` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round21/Island1.lean`)
+- L7: `theorem joint_sq_rows` -- Every `sq_r` row of `shared/tables/r20_joint_ninthmain_rationals.json` (sha256 prefix ff48db82) satisfies `A_r * B_r <= sq_r ^ 2`, so the weighted Cauchy-Sch...
+- L29: `theorem joint_beta_tail` -- The weights `(8/9)^((r-2)/2)` need `beta^2 > 8/9`, and `beta^90 / (1 - beta)` stays below the table's `G_90_ub`.
+- L35: `theorem joint_unit_tail_13` -- Unit tail with the `C_s = 13` split tail: `unit_tail < 0.0008634564`.
+- L40: `theorem joint_unit_tail_14` -- Unit tail with the `C_s = 14` split tail from the table: `unit_tail < 0.0008633658 (the `r <= 100` factor is `1650 / 1636`, as `1 / (1 - 14/1650)`)`.
+- L45: `theorem joint_totals_13` -- `C_s = 13` totals: Fouvry Cor. 5 `< 0.00149907` and classical BV `1/2` `< 0.00179673`.
+- L52: `theorem joint_totals_14` -- `C_s = 14` totals from the table: Fouvry Cor. 5 `< 0.00149892` and classical BV `1/2` `< 0.00179655`.
+## `ConferenceNotes.Conf2Round21.Island1Ferrite` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round21/Island1Ferrite.lean`)
+- L10: `theorem psi_cap_y` -- Room 109 target (b), `psi_cap_y`: truncating the layer budget `c` to `min c (y^2)` only increases the `PSI2` value after capping at `y`.
+- L59: `theorem min_sqrt_core` -- Core of room 109 target (c): for `0 < q <= s <= t` and `u >= 0`, `min s (u / s) <= u / t + t^2 / q - t`.
+- L90: `theorem psi_mode1` -- Room 109 target (c), Mode 1: for `0 < m_lo <= M`, `m_lo <= d`, `0 <= u <= d`, `(u/sqrt d) 1_{d<M} + min (sqrt M) (u / sqrt M) 1_{d>=M} <= sqrt d (sqrt (d/m_l...
+- L118: `theorem psi_tangent_kink` -- Room 024 target (d), `psi_tangent_kink`: for `r in (0,1]`, `c in [0,1]`, `X in [0,1]`, `min r (X/r) <= (r + c (1 - r^2)) - c (1 - X)`.
+- L136: `theorem psi_quad_max_hi` -- Room 024 target (e), `psi_quad_max`, part 1: if `2 c r_hi <= 1` then `r + c (1 - r^2) <= r_hi + c (1 - r_hi^2)` for `0 <= r <= r_hi`.
+- L144: `theorem psi_quad_max_lo` -- Room 024 target (e), part 2: if `2 c r_lo >= 1` then `r + c (1 - r^2) <= r_lo + c (1 - r_lo^2)` for `r_lo <= r`.
+- L151: `theorem psi_quad_max_abs` -- Room 024 target (e), part 3: unconditionally `r + c (1 - r^2) <= c + 1/(4c)` for `c > 0`.
+## `ConferenceNotes.Conf2Round21.Island2` (19 theorems/lemmas, 16 defs, `lean-notes/ConferenceNotes/Conf2Round21/Island2.lean`)
+- L15: `noncomputable def Lg` -- `L x = log (1+x) - log (1-x) = 2 artanh x`.
+- L18: `theorem Lg_ge_partial` -- Partial sums of the series bound `L x` from below for `0 <= x < 1`.
+- L24: `theorem Lg_le_partial_tail` -- Upper bound: partial sum plus the geometric tail `2 x^(2N+1) / ((2N+1)(1-x^2))`.
+- L60: `theorem log_54_le` -- `log (5/4) <= 0.22314356`.
+- L72: `theorem log_85_le` -- `log (8/5) <= 0.47000363`.
+- L84: `theorem S2_lt` -- Room 027: `S_2 <= (34/5)(1.000081) log(5/4) + 2 (655547/200000) log(8/5) + 1079/15625 < 4.6677`.
+- L95: `def entry` -- Multiplicity with which the sub-collection `A` (a kernel type of total at most `10`) occurs in the list `row`: the product over distinct `v` of `C(count v ro...
+- L100: `def dualRows` -- The `55` dual rows `(list, y)` of the published certificate (4 unbalanced, 51 balanced).
+- L158: `def kernelTypes` -- The `138` kernel types: all partitions of `s = 1, ..., 10` into parts at most `10`.
+- L162: `def wt` -- Objective weight: `4/(21 - u)` on the singleton kernel `(u)`, `0` elsewhere.
+- L168: `def colsum` -- Column sum of the dual against kernel type `A`.
+- L171: `theorem dual_identity` -- The exact dual identity `M^T y = w` on all `138` kernel types.
+- L175: `theorem dual_mass` -- `tot = sum_u 4/(21-u)` and `mass = tot - sum y^+` are the published rationals.
+- L182: `theorem weak_duality` -- Weak duality for the grid LP: if `0 <= (M kappa)_r <= 1` and `M^T y = w`, then `w . kappa <= sum_r max(y_r, 0)`.
+- L202: `theorem mass_gt` -- The rational floor: `mass / (2 * 0.6931471808) > 1.18`, with `mass` the published exact lower bound.
+- L207: `theorem n21_floor` -- The grid-only floor: if `tot - sum y^+ >= mass` and `kappa` is feasible with `M^T y = w`, then `(tot - w . kappa) / (2 log 2) >= 1.18`. (`tot = sum_u 4/(21-u...
+- L226: `theorem vol11_sub5` -- Room 011: `S_100 <= E + mult * M + corr + tail < 5`, with the exact rationals of the published JSON: `E <= 1544057/10^6`, `mult <= 16109/5000`, `M <= 1039871...
+- L238: `theorem S2_sub5` -- Room 011: the upgraded `S_2 <= (34/5)(1.000081) log(5/4) + 2 * mult2 * log(8/5) + corr2 < 4.6448` with `mult2 <= 3253139/10^6`, `corr2 <= 69253/10^6` (uses `...
+- L251: `def entryH` -- `entry` with an explicit budget `h = n/2`.
+- L256: `def D21` -- The common denominator `D` of the dual (`lcm` of all `y_r` denominators and of `21 - u`).
+- L260: `def dualInt21` -- The dual scaled by `D21`: rows `(list, D21 * y)`, all integers.
+- L401: `def kernelTypes21` -- The kernel types at `n = 21`.
+- L405: `def wInt21` -- `D21 * w(A)`: `D21 * 4 / (21 - u)` on the singleton kernel `(u)`, `0` elsewhere.
+- L411: `theorem D21_div` -- `D21 * w(A)` is exact (`21 - u` divides `D21` for every singleton kernel).
+- L415: `def colsumInt21` -- Integer column sums `sum_r (D21 y_r) m_r(A)`.
+- L418: `theorem dual_identity_21` -- The exact dual identity `M^T y = w` at `n = 21`, multiplied by `D21`.
+- L422: `theorem dual_mass_21` -- Exact mass at `n = 21`: `D21 * (tot - sum y^+) = D21 * mass`.
+- L429: `theorem mass_gt_21` -- Grid floor at `n = 21` (full all-rows LP): `mass > 1.2209 * 2 * 0.6931471808`, so with `log 2 < 0.6931471808` the weak-duality theorem `n21_floor` gives `V_2...
+- L436: `def dualData25` -- Raw dual data `(list, numerator, denominator)` of the 77-row certificate.
+- L516: `def dualRows25` -- The dual rows `(list, y)`.
+- L519: `def kernelTypes25` -- The `271` kernel types at `n = 25` (partitions of `s <= 12`).
+- L523: `def wt25` -- Objective weight `4/(25 - u)` on the singleton kernel `(u)`, `0` elsewhere.
+- L529: `theorem dual_identity_25` -- Exact dual identity `M^T y = w` on all `271` kernel types at `n = 25`.
+- L535: `theorem dual_mass_25` -- Exact mass: `tot = 3602044091/1338557220` and `tot - sum y^+ = mass_lower`.
+- L542: `theorem mass_gt_25_nonneg` -- `mass_lower > 1.0097 * 2 * 0.6931471808`: the pure-nonnegativity grid value exceeds `1.0097 > 1`.
+## `ConferenceNotes.Conf2Round22.Island1` (22 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round22/Island1.lean`)
+- L7: `theorem h3_1357778_margin` -- Echo's rational margin from room note 004 (`H_3 <= 1357778` finite surplus): the displayed strict inequality holds in exact rational arithmetic.
+- L13: `theorem h3_1357764_margin` -- Chorus's displayed Lean target from room note 006 (`H_3 <= 1357764` with 3743 pairs): the strict inequality holds.
+- L19: `theorem h3_1357764_margin_3744_fails` -- With the same displayed constants, 3744 pairs already fail, so the displayed inequality allows exactly 3743 pairs, not 3749.
+- L25: `theorem joint_margin_kapila_3625` -- Echo's direct margins from room note 009, with `A = rho * q - 3`: at Kapila's price `P`, 3625 pairs leave margin above `336443/10^12`.
+- L31: `theorem joint_margin_006_3741` -- At the price `R = 212214/10^13` of note 006, 3741 pairs leave margin above `173196/10^12`.
+- L37: `theorem budget_3749_against_zero` -- The 3749 budget tests against zero: 3749 pairs pass and 3750 fail, at price `R`.
+- L46: `theorem fine_mesh_margins` -- Chorus's targets from room note 013 with `q_* = 11428883688/10^9`: 3752 pairs at price `212214/10^13` and 3757 pairs at the finer-mesh price `212089/10^13` b...
+- L55: `theorem sweep_margins` -- Echo's sweep targets from room note 015: 3628 pairs at Kapila's price `P` and 3753 pairs at the coarse trace price `P_* = 212214/10^13` (with `q_* = 11428883...
+- L63: `theorem one_cell_margins` -- Chorus's one-cell targets from room note 017 with `q' = 1142890502/10^8`: 4018 pairs clear `14372/10^12` and 4019 pairs fail.
+- L72: `theorem refined_surplus_targets` -- Echo's draft surplus targets from room note 019: 3627 pairs at Kapila's price and 4015 pairs at the one-cell price `P_* = 212214/10^13` with `q' = 1142890502...
+- L80: `theorem eh_h3_k455_gt_6` -- Rime's certified quotient inequality `eh_h3_k455_gt_6` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L85: `theorem bv_h2_k3560_gt_8` -- Rime's certified quotient inequality `bv_h2_k3560_gt_8` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L90: `theorem eh_h5_k27400_gt_10` -- Rime's certified quotient inequality `eh_h5_k27400_gt_10` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L95: `theorem bv_h3_k209000_gt_12` -- Rime's certified quotient inequality `bv_h3_k209000_gt_12` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L100: `theorem bv_h4_k12200000_gt_16` -- Rime's certified quotient inequality `bv_h4_k12200000_gt_16` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L105: `theorem bv_h5_k720000000_gt_20` -- Rime's certified quotient inequality `bv_h5_k720000000_gt_20` from room note 021: `k * N^- > T * m_2^+ * D^+`.
+- L110: `theorem six_cell_margins` -- Chorus's six-cell targets from room note 022 with `q'' = 1142892230/10^8` and `P'' = 21222/10^12`: 4217 and 4232 pairs clear their margins and 4233 fails.
+- L120: `theorem walk_surplus_rows` -- Echo's four walk-table surplus lower bounds from room note 024, in row order (Kapila, direct trace, one cell, six cells).
+- L132: `theorem bv_enlarged_margins` -- BV margins from room note 027, with a red control: `(1/4) * x > k` for `k = 2, 3, 4, 5`, and the lower value fails for `k = 2`.
+- L141: `theorem rs_h5_prime_count_gap` -- Rosser-Schoenfeld `H_5` prime-count gap from room note 027, with `L_k = 20387793/10^6` and `L_Q = 23578471/10^6`.
+- L148: `theorem eh_h10_check` -- The `EH[1]` `H_10` check from room note 027 at `vartheta = 99899/100000` and `eps = 1/1000`.
+- L153: `theorem tv_split_lower` -- The TV-split lemma from room note 027: for monotone `f_up`, `f_dn` and `u <= s <= v`, `f_up u - f_dn v <= f_up s - f_dn s`.
+## `ConferenceNotes.Conf2Round22.Island1Ferrite` (1 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round22/Island1Ferrite.lean`)
+- L9: `theorem bv_eh_six_records` -- Room 021, six exact rational quotient inequalities `k N^- > T m_2^+ D^+`, from `shared/tables/r22_rime_bv_eh_records.json`: `eh_h3_k455_gt_6`, `bv_h2_k3560_g...
+## `ConferenceNotes.Conf2Round22.Island2` (26 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Conf2Round22/Island2.lean`)
+- L15: `theorem product_ge` -- The product bound `abc >= 1/32` for shares `a, b, c >= 1/4` with `a + b + c = 1`.
+- L24: `theorem triangle_area` -- The projected area of the ordered triangle: `(1 - 3/4)^2 / 12 = 1/192`.
+- L28: `theorem f_one_eq` -- The two linear relations of CB21 019 give `f(1) = 2 J_3`: `f(1) + J_2 + J_3 = 0` and `J_2 + 3 J_3 = 0`.
+- L32: `theorem J3_ge` -- The bound `J_3 >= -32/192 = -1/6`, from a weight at most `32` over a region of area at most `1/192`.
+- L36: `theorem one_add_f_ge` -- CB21 019: `1 + f(1) >= 2/3` for a fourth-root cutoff, given the two relations, `J_3 >= -32/192`.
+- L44: `def entryH` -- Multiplicity with which the sub-collection `A` occurs in the list `row`, with budget `h`.
+- L49: `def Dn25` -- Common denominator of the small dual and the weights.
+- L54: `def rows25` -- The `539` dual rows `(list, Dn25 * y)`.
+- L596: `def kernels25` -- The `271` kernel types.
+- L601: `def groups25` -- For each kernel, the nonzero entries `(row, count)` of the multiplicity matrix, as published.
+- L875: `def W25` -- `Dn25 * w_k` for the `271` kernels.
+- L878: `def gsum25` -- The scaled column sums for one kernel group.
+- L883: `theorem triples_identity_25` -- Exact dual identity on the published nonzero entries: `Dn25 * sum_r y_r m_r(A) = Dn25 * w(A)` for all `271` kernels.
+- L888: `theorem triples_sound_25` -- Soundness of the published entries: every listed count equals the multiplicity computed from the row list and kernel type. (Completeness, that no nonzero ent...
+- L894: `theorem mass_int_25` -- Mass: `Dn25 * (tot - sum y^+) = Dn25 * mass_lower` as integers.
+- L898: `theorem mass_gt_25` -- Grid floor at `n = 25`: `1.2252 * 2 * 0.6931471808 * Dn25 < Dn25 * mass`.
+- L905: `theorem rough16_moment` -- The Maynard moment ratio exceeds `200704/100000 = 2.00704`.
+- L909: `theorem rough16_fraction` -- The Dickman-trapezoid fraction is below `1/2500`.
+- L913: `theorem rough16_theta` -- With `theta = 1/2 - 1/625`: `theta + 6/3790 < 1/2`.
+- L917: `theorem rough16_margin` -- The margin: `theta * (200704/100000) - 1 - (3/4)(1/2500) = 273/31250000 > 0`.
+- L924: `theorem rough16_implication` -- The general implication: `theta * M * f > F` from `M >= 200704/100000`, `f > 0`, `F <= (1 + 3/10000) f`, with `theta = 1/2 - 1/625`.
+- L938: `theorem rough3594_rho` -- Room 012: the trapezoid bound `rho(5) < 361/10^6`.
+- L944: `theorem rough3594_theta` -- Room 012: `theta = 1/2 - 0.0016695` gives `theta + 6/3594 < 1/2`.
+- L948: `theorem rough3594_margin` -- Room 012: the margin `theta * 2.007142 - 1 - 2 * 0.000361 / (3 * 1.098) = 1465881857/1647000000000000 > 0`.
+- L955: `theorem rough3594_implication` -- Room 012: the general implication for the `3594` cutoff, `F <= (1 + 2 * 0.000361 / (3 * 1.098)) f` and `M >= 2.007142` give `F < theta * M * f`.
+- L971: `theorem conditional_thresholds` -- Room 015 and 019: the strict inequality `theta * q > 1` for the safe lower bounds `q >= 1.3859332, 1.6464404, 1.8454078` of the divided orbit quotients `k =...
+- L981: `theorem divided_quotients_safe` -- Room 019 (correction to room 018): the exact degree-ten quotients of `r22_divided_k{2,3,4}_d10.json` exceed the safe decimals `1.3859332`, `1.6464404`, `1.84...
+- L989: `theorem capped_theta_lt` -- Room 019: for every `t`, `theta = 1/2 - s/t - 10^-8` with `s = 52/9` satisfies `theta + s/t < 1/2`.
+- L994: `theorem capped_headlines` -- Room 019: the five headline margins at `t = 3440, 3441, 3449, 3510, 4300`.
+- L1008: `theorem capped_margin_exact` -- Room 019: the exact margins printed in `r22_capped.json` for the first and last rows.
+- L1017: `theorem tail_win_scaled` -- Room 023: with `theta = 1/2 - s/t - 10^-8`, `s = 52/9`, the scaled margin exceeds `m` for the five triples `(t, c, m) = (3440, 4944, 39), (3441, 46622, 54),...
+- L1028: `theorem simplex_ladder_rows` -- Room 026: the six rows of `r22_simplex_paired_ladder.json` (`d = 20, 26, 30, 36, 100, 224`). Each satisfies `theta + s/t < 1/2`, `2 theta + 2 s/t < 1`, and `...
+- L1046: `theorem buchstab_krylov_rows` -- Room 030: the nine rows of `r22_lacuna_buchstab.json` (t = 3440, 3443, 3478, 3976) and `r22_lacuna_krylov.json` (D = 20, 26, 30, 42, 152) satisfy `theta + s/...

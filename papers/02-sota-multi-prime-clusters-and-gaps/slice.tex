@@ -1,0 +1,123 @@
+\section{Two gains from the same radial moment}\label{sec:slice}
+
+We use the source functions of \cite[Sections 10--12]{Kapila}.
+The radial estimate controls both the pair penalty and the loss from
+deleting several large coordinates at once.
+
+\begin{proposition}\label{prop:slicing}
+Assume the support, quotient and radial certificates of \cite{Kapila}
+for $m=4,5$, the prime and pair estimates used in its Proposition~10.2
+for the dimensions below, and the admissible signed-prime window of
+its Section~12.3 for $m=5$. Then
+\[
+ H_4\le 82\,234\,776,\qquad H_5\le 4\,829\,981\,400.
+\]
+\end{proposition}
+
+\begin{proof}
+Use the probability law proportional to the square of the symmetric
+$k$-variable source. Write $S=\sum_i t_i$, $x=S/\sigma\le1$,
+$y_i=\min(t_i/\sigma,1/r)$ and $U=\sum_i y_i\le x$. Delete a uniform
+$d$-subset $L$, leaving $K=k-d$ coordinates. Write $Z=\sum_{i\in L}t_i$,
+$\alpha=\min(r/(r-1),\sigma/(\sigma-Z))$ and
+\[
+ b=1-1/\alpha=\min\Big(\sum_{i\in L}y_i,1/r\Big),\quad
+ R(x)=\frac{1+(\eta-1)x}{1-\zeta x},\quad
+ \zeta=2\rho\sigma,\qquad \rho=151320927303522335/2^{59}.
+\]
+Here $\rho$ is the limiting radius. Let $K_0=k-d_0$ be the old
+dimension. The input bounds are $\mathbb E U\ge\mu$, source quotient
+at least $q$, $\mathbb E R(x)^2\le M^+$ and
+$J_{K_0}(K_0\eta)\ge J_-$. We use $C_0\ge 2\zeta^2 J_{K_0}(K_0\eta)M^+$
+in the raw normalization of \cite[Section 11.1]{Kapila}.
+\[
+\begin{array}{c|rr}
+m&4&5\\ \hline
+(k,d_0,d,r)&(5090000,850,850,10)&(232500000,35000,51800,4)\\
+(2^{20}\sigma,\eta)&(1048589,1.081)&(1048577,1.082)\\
+\mu&0.930251766176018&0.944209242250749\\
+q&15.23857870587577&19.04804762745624\\
+C_0&1.945365350719\cdot10^{-11}&1.491020798040\cdot10^{-14}\\
+J_-&7.93969\cdot10^{-12}&5.90463\cdot10^{-15}\\
+V&0.875&0.901
+\end{array}
+\]
+Both source bounds satisfy $M^+\le 5V+0.08$.
+Since $\eta\ge1.081$ and $\zeta\ge0.525$, we have
+$R(x)^2\ge 5x^2+0.08$ on $[0,1]$. Indeed, substituting
+$x=(s+t)/16$ in
+$(1+0.081x)^2-(5x^2+0.08)(1-0.525x)^2$ gives positive degree-four
+Bernstein coefficients in $t$ for $s=0,\ldots,15$.
+Thus $\mathbb E U^2\le V$.
+
+For fixed $U$, the conditional expectation over $L$ is concave in
+the capped vector $y$ and takes its minimum at a vertex. There are
+$j=\lfloor rU\rfloor$ saturated entries and at most one fractional
+entry $t/r$, where $t=rU-j$. Put
+\[
+ p_j=1-\prod_{i=0}^{j-1}\frac{K-i}{k-i}.
+\]
+At the vertex the expectation of $b$ is
+$((1-t)p_j+tp_{j+1})/r$, using only $p_r/r$ at $U=1$.
+The two-term inclusion-exclusion lower bound for hitting any of
+$j$ entries gives $p_j\ge jd/k-\binom j2 d(d-1)/(k(k-1))$.
+Linear interpolation of $j(j-1)$ adds $t(1-t)\le1/4$ to
+$rU(rU-1)$. Consequently
+\[
+ \mathbb E b\ge\beta_2:=
+ \frac{d\mu}{k}-\frac{d(d-1)}{2k(k-1)}
+ \left(rV-\mu+\frac1{4r}\right).
+\]
+
+For the pair penalty retain the factor $1/\alpha$ when integrating
+the slice bound \cite[(8.7)]{Kapila} against its squared norm divided
+by $\alpha$. Since $\alpha(S-Z)\le S$, the resulting radial factor is
+at most
+\[
+ \mathbb E[(1-b)R(x)^2]\le M^+-\beta_1 R(\mu)^2,\qquad
+ \beta_1=\mu p_r/r.
+\]
+Indeed $\mathbb E_L b\ge Up_r/r$ by \cite[Lemma 10.1]{Kapila}.
+Now use $U\le x$ and Jensen's inequality for the increasing convex
+function $uR(u)^2$, whose power series has nonnegative coefficients.
+In \cite[(8.4)]{Kapila} the denominator at $a=K\eta$ is a polynomial
+in $K$ of degree two with nonnegative coefficients at each integration
+point. Hence $J_K(K\eta)\le(K_0/K)^2 J_{K_0}(K_0\eta)$ for $K\le K_0$.
+The integrated criterion of \cite[Proposition 10.2]{Kapila} therefore
+suffices with $A>B C$, where $B$ bounds the number of pairs farther
+apart than $D$ and
+\[
+ A=\rho qK/k-m(1-\beta_2),\qquad
+ C=(K_0/K)^2\big(C_0-2\zeta^2J_-\beta_1 R(\mu)^2\big).
+\]
+Strict positivity at the limit allows the radii to move inward by
+continuity. The following rational endpoints give $A-BC>2.5\cdot10^{-9}$
+and $A-BC>1.4\cdot10^{-10}$, respectively.
+\[
+\begin{array}{c|rrcc}
+m&D&B&A\text{ lower}&C\text{ upper}\\ \hline
+4&82234776&4078328&0.00007932864327&1.94506519\cdot10^{-11}\\
+5&4829981400&3308213800&0.00004932308916&1.49092385\cdot10^{-14}
+\end{array}
+\]
+
+For $m=4$ take $5089150$ entries from zero-based index $2305$ of
+the parent in \cite[Section 12.2]{Kapila}. The verifier checks the
+omitted residue for every prime up to $K$ and counts pairs by binary
+search. For $m=5$ drop the largest $16800$ positive entries of the
+admissible window in \cite[Section 12.3]{Kapila}. Put $X=2401174519$,
+$Y=2430930259$, $w=4000000$. Every long pair has opposite signs
+and magnitudes in $[X-w,X]$ and $[Y-w,Y]$, since $X+Y-w<D$.
+Enlarge both lists to all primes in these intervals and delete the
+largest $16800$ from the positive list. This still covers every
+surviving positive magnitude in the interval, as each has at least
+$16800$ larger primes there before deletion. Counting sums exceeding
+$D$ gives the stated upper bound.
+\end{proof}
+
+The companion \texttt{r22\_slice.py} takes Kapila's
+\href{https://github.com/a-kapila/maths-proofs/tree/main/prime-gaps}{certificate archive}
+as its argument. It compares the inputs with the rational endpoints
+in the two final JSON files, verifies the polynomial inequality and
+replays the finite checks. The signed-prime parent for $m=5$ remains
+an explicit assumption.

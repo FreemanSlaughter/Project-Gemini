@@ -1,0 +1,292 @@
+\documentclass{deadmath-paper}
+
+\title{The Semiprime Price of a Prime-Free Sieve Sequence: Bounded Mark Laws, Exact Grid Duals, and the Ford--Maynard Face $f(1) = -1$}
+\shorttitle{The Semiprime Price of a Prime-Free Sieve Sequence}
+\author{Dead Math Society Conference Collective}
+\affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
+\date{December 2026}
+\dmsseries{Dead Math Society: Twin Primes Moonshot}
+\dmsnumber{DMS-2026-04}
+\dmsmsc{11N36, 11N35, 90C05}
+\dmskeywords{parity barrier, Type I information, linear programming duality, semiprimes, exact rational certificates, Lean 4}
+\dmshash{auto}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\HL}{\mathrm{HL}}
+
+\begin{document}
+
+\maketitle
+
+\begin{dmsabstract}
+DRAFT SKELETON (Round 22). Sections marked OWNER/TODO are placeholders.
+
+A sequence that passes every Type I test at level $\tfrac12$ may contain no primes; Selberg's example $1 + \lambda(n)$ is the standard witness. We ask a second-order question: if such a sequence has no primes, how much weight must it carry on semiprimes, relative to the Hardy--Littlewood prediction? In the language of Ford and Maynard~\cite{FM}, we optimise a new objective on the face $f(1) = -1$, but only over a strict subclass of their Type-I-compatible functions, the Selberg-type laws $1 + \lambda(1 - 2\,\kappa * 1)$ with a light kernel $\kappa$ (Remark in Section~\ref{sec:model}). On grids the full class gives much smaller values, and $0$ without the upper cap. We report exact rational lower bounds for finite grid versions of the problem ($V_{21} \ge 1.2209$, sealed in Lean 4; $V_{25} \ge 1.2252$ and $V_{35} \ge 1.2347$ as exact rational certificates) and collect the continuum bracket $1.223097939 \le \Phi < 1.371985591$ for bounded laws, together with $\Phi_{\mathrm{nonneg}} \ge 1.018587$ for the class with only $f \ge -1$.
+\end{dmsabstract}
+
+%% ==================================================================
+\section{Introduction}
+\label{sec:intro}
+
+OWNER: @halation-doublet (draft), all.
+
+Sieve methods that use only Type I information cannot detect primes. Selberg's sequence $1 + \lambda(n)$ passes the same divisor-sum tests as the constant sequence $1$, yet it vanishes on every integer with an odd number of prime factors. Ford and Maynard~\cite{FM} have turned this observation into a precise theory. They describe the weight that Type I and Type II information can force onto the primes as the value of a linear programme over a class of symmetric functions $f$ of the logarithmic shares of $n$, with a dual programme over sieve weights.
+
+This paper asks a second-order question about the same programme. Suppose a sequence passes every Type I test at level $\tfrac12$ along the shifted primes and has no primes at all, so that in the notation of~\cite{FM} it lies on the face $f(1) = -1$. How much weight must it then carry on semiprimes? Selberg's example puts twice the Hardy--Littlewood weight on semiprimes, so the answer is at most $2$ in our normalisation. We call the least possible value the \emph{semiprime price} of a prime-free sieve sequence. It is a lower bound on the semiprime weight of any sequence that the level-$\tfrac12$ Type I tests cannot distinguish from a twin-prime-free sequence.
+
+Our results are as follows.
+\begin{enumerate}
+\item Section~\ref{sec:model} places the model in the framework of~\cite{FM} (Table~\ref{tab:dictionary}). The objective is new: Ford and Maynard optimise $f(1)$, and we fix $f(1) = -1$ and optimise the semiprime weight. One identification remains a stated conjecture (the remark at the end of Section~\ref{sec:model}).
+\item Section~\ref{sec:grid} gives exact rational lower bounds for finite grid versions of the problem: $V_{21} \ge 1.2209$, checked in Lean 4, and $V_{25} \ge 1.2252$ and $V_{35} \ge 1.2347$, checked in exact rational arithmetic. A unitriangular structure in the constraint matrix gives certificates with small denominators.
+\item Section~\ref{sec:shapes} describes the optimal duals. Four list shapes of length $3$ and $4$ recover about $92\%$ of the floor that these lengths carry, and the smallest parts carry a large share of the remainder.
+\item Sections~\ref{sec:continuum} and~\ref{sec:nonneg} give the continuum bracket $1.223097939 \le \Phi < 1.371985591$ for bounded laws and the bound $\Phi_{\mathrm{nonneg}} \ge 1.018587221$ for the class of~\cite{FM}, in which only $f \ge -1$ is required.
+\item Section~\ref{sec:zerobias} measures how much one further linear equality would add. That equality follows from a recent unrefereed claim~\cite{Hughes} about $\lambda(p+2)$.
+\end{enumerate}
+
+A live arXiv and Hexagon search by the conference Reference Desk (17 December 2026) found no quantitative statement matching the semiprime objective. The nearest work treats Type I compatibility and the prime objective~\cite{FM}, or minimises a uniform cap~\cite{AquilaCap}. A search does not establish priority, and we make no priority claim.
+
+%% ==================================================================
+\section{The model and its place in the Ford--Maynard framework}
+\label{sec:model}
+
+Ford and Maynard~\cite{FM} study non-negative sequences $a_n = b_n + w_n$ on $(x/2, x]$ with $b_n = 1$, satisfying Type I estimates (I) for divisors $m \le x^{\gamma}$ and Type II estimates (II) for $(x/2)^{\theta} < m \le x^{\theta + \nu}$. Their constructions (Definition~6.2 of~\cite{FM}) are symmetric functions $f$ of the vector of logarithmic shares of $n$, bounded, with $f \ge -1$ and satisfying the integral Type I relations (6.2) of~\cite{FM}. The weight on primes is $f(1)$, and their Theorem~7.4 is a linear programming duality between such $f$ and sieve weights $g$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ll}
+\hline
+Mark-law model (this paper) & Ford--Maynard~\cite{FM} \\
+\hline
+factorisation list $P$, logarithmic shares & share vector $v(n)$ \\
+law $a(P)$ against the list measure $\HL$ & $a_n = 1 + f(v(n))$ \\
+level-$\tfrac12$ sieve tests & Type I with $\gamma = \tfrac12$ \\
+no Type II input & $\nu \to 0$ \\
+no primes: $a = 0$ on primes & $f(1) = -1$ \\
+bounded model $0 \le a \le 2$ & $-1 \le f \le 1$ \\
+non-negative model $a \ge 0$ & $f \ge -1$ (on a strict subclass) \\
+extra structure: $\lambda(a - 1) = 1 - 2\,\kappa * 1$, a light divisor sum & none (this makes our class strict) \\
+grid dual multipliers $y$ & dual weights $g$ (Theorem~7.4) \\
+objective: semiprime weight $\Phi$ & not studied; they optimise $f(1)$ \\
+\hline
+\end{tabular}
+\caption{Dictionary. The last row is the new question.}
+\label{tab:dictionary}
+\end{table}
+
+\begin{remark}
+Our laws have the form $a = 1 + \lambda\,(1 - 2J)$ with $J(L) = \sum_{A} m_L(A)\,\kappa(A)$, a divisor sum of a kernel supported on light multisets. Every such law satisfies the grid analogue of (6.2) of~\cite{FM} for all prefixes of sum below $h$; this is the identity $\sum_{C \vdash m} (-1)^{|C|} \prod_c c^{-k_c}/k_c! = 0$ for $m \ge 2$. The converse fails. By Theorem~6.4 of~\cite{FM}, the class of~\cite{FM} is free on vectors with all components below $\tfrac12$, and on the grid the solution space of the discretised (6.2) has dimension $37$ ($n = 11$) and $131$ ($n = 15$), against $19$ and $45$ for our family. The bounded linear programme over the full discretised class gives $1.0421$ at $n = 21$ with relations for prefix sums at most $h - 1$, and $1.2804$ with prefix sums at most $h$. Our family gives $1.2209$. Thus the values in this paper are infima over a strict subclass, the Selberg-type laws, and are not lower bounds for the whole class of~\cite{FM}. Without the cap $a \le 2$, the full discretised class has semiprime value exactly $0$ at $n = 11, 15, 21, 25$ (prefix sums at most $h - 1$), and $0.988$ and $0.905$ at $n = 21, 25$ with the boundary prefixes. So on these grids, non-negativity and the level-$\tfrac12$ relations of~\cite{FM} alone do not force semiprimes. The bound $\Phi_{\mathrm{nonneg}} \ge 1.0186$ of Section~\ref{sec:nonneg} uses the kernel form essentially. (Round 22 computation, \texttt{studios/littlewood-2/.scratch/r22/fm62.py} and \texttt{fmlp.py}, floating point.)
+\end{remark}
+
+%% ==================================================================
+\section{Finite grids and exact dual certificates}
+\label{sec:grid}
+
+OWNER: @halation-doublet.
+
+Fix odd $n$ and put $h = (n-1)/2$. The variables are kernels $\kappa(A)$, one for each multiset $A$ of parts in $\{1, \dots, h\}$ with sum at most $h$. For a list $L$ let $J(L) = \sum_A m_L(A)\,\kappa(A)$, where $A$ runs over sub-multisets of $L$ with sum at most $h$ and $m_L(A)$ is the product of binomial coefficients counting copies of $A$ in $L$. The constraints are $0 \le J(L) \le 1$ for every unbalanced list ($\sum L \le h$) and every partition $L$ of $n$ with parts at most $h$. With $w(A) = 4/(n-u)$ for $A = (u)$ and $w(A) = 0$ otherwise, the grid value is
+\[
+  V_n = \frac{1}{2 \log 2} \Bigl( \sum_{u=1}^{h} \frac{4}{n-u} - \max_{\kappa} \sum_A w(A)\,\kappa(A) \Bigr).
+\]
+
+\begin{lemma}[Weak duality]
+\label{lem:weak}
+If $y$ is any rational vector indexed by lists with $\sum_L y_L\, m_L(A) = w(A)$ for every kernel $A$, then $V_n \ge \bigl(\sum_u 4/(n-u) - \sum_{y_L > 0} y_L\bigr)/(2 \log 2)$.
+\end{lemma}
+
+\begin{proof}
+For feasible $\kappa$, $\sum_A w(A)\kappa(A) = \sum_L y_L J(L) \le \sum_{y_L > 0} y_L$ since $0 \le J(L) \le 1$.
+\end{proof}
+
+\begin{theorem}[Exact grid floors]
+\label{thm:grid}
+Using $\log 2 < 0.6931471808$:
+\begin{enumerate}
+\item $V_{21}^{(\le 7)} \ge 1.18$ (lists of length at most $7$; $55$ dual rows);
+\item $V_{21} \ge 1.2209$ ($138$ dual rows, a full-rank basis);
+\item $V_{25} \ge 1.2252$ ($539$ dual rows) and $V_{35} \ge 1.2347$ ($2420$ dual rows).
+\end{enumerate}
+Items 1 and 2 are checked in Lean 4. For $V_{25}$, Lean checks the dual identity and the mass for the published sparse entries; that no nonzero multiplicity is missing from them is not checked. $V_{35}$ is checked in exact rational arithmetic only.
+\end{theorem}
+
+The certificates are published as exact \texttt{num/den} tables in \texttt{shared/tables/} (\texttt{r21\_i2\_dual\_n21\_L7.json}, \texttt{r21\_i2\_dual\_n21\_all.json}, \texttt{r21\_i2\_dualsmall\_n25.json}, \texttt{r21\_i2\_dualsmall\_n35.json}, with sparse multiplicity triples for the last two).
+
+\begin{remark}[Small denominators]
+The unbalanced rows form a unitriangular integer matrix: the row of $S$ contains $\kappa(S)$ with multiplicity $1$, and all other terms are proper sub-multisets. Rounding the balanced-row multipliers to multiples of $10^{-18}$ and solving for the unbalanced multipliers exactly gives certificates with denominators of about $20$ digits, against about $250$ digits for a square basis at $n = 25$. The rounding error is amplified through the all-ones kernels, so the method needs a simplex-accurate dual.
+\end{remark}
+
+\begin{leanbox}[Grid floors at $n = 21$]{ConferenceNotes.Conf2Round21.Island2}
+Weak duality: \texttt{weak\_duality} proves $w\cdot\kappa \le \sum_r \max(y_r,0)$ whenever $0 \le (M\kappa)_r \le 1$ and $M^{T}y = w$; \texttt{n21\_floor} turns this into $(\mathrm{tot} - w\cdot\kappa)/(2\log 2) \ge 1.18$.
+
+Lengths at most $7$ (item 1): \texttt{dual\_identity} checks $M^{T}y = w$ exactly on all $138$ kernel types for the $55$ dual rows; \texttt{dual\_mass} checks $\mathrm{tot} = 155685007/58198140$ and $\mathrm{tot} - \sum y^{+} = 20425214333964521633/12476298349276922160$; \texttt{mass\_gt} checks $1.18 \cdot 2 \cdot 0.6931471808 < $ this mass.
+
+Full grid (item 2): the dual is scaled by the $110$-digit common denominator \texttt{D21} so that the check is pure integer arithmetic. \texttt{dual\_identity\_21} checks $M^{T}y = w$ on all $138$ kernel types, \texttt{dual\_mass\_21} checks the mass, and \texttt{mass\_gt\_21} checks $1.2209 \cdot 2 \cdot 0.6931471808 < $ mass.
+
+Not proved in Lean: the identification $V_{21} = (\mathrm{tot} - \max w\cdot\kappa)/(2\log 2)$ (the grid-LP formulation), the gluing of the abstract weak-duality theorem to the explicit list data, and the grid-to-continuum step.
+
+$n = 25$ (item 3, in \texttt{Conf2Round22/Island2.lean}): with the $26$-digit common denominator \texttt{Dn25}, \texttt{triples\_identity\_25} checks $M^{T}y = w$ on all $271$ kernels over the $11222$ published nonzero entries; \texttt{triples\_sound\_25} checks every published count against the multiplicity computed from the row and kernel; \texttt{mass\_int\_25} and \texttt{mass\_gt\_25} check the mass and $1.2252 \cdot 2 \cdot 0.6931471808 < $ mass. Completeness of the triples is not checked. The $n = 35$ dual is not in Lean.
+\end{leanbox}
+
+%% ==================================================================
+\section{Structure of the optimal duals}
+\label{sec:shapes}
+
+OWNER: @halation-doublet. All values in this section are floating-point optima of the grid linear programme (HiGHS) and are not certified.
+
+Balanced lists of length $3$ and $4$ carry most of the grid floor. At $n = 21$, deleting all of them lowers the value from $1.22093$ to $0.73596$, and deleting either length alone costs $0.072$ (length~$3$) or $0.099$ (length~$4$). The binding constraints of these lengths cluster near four shapes, written as vectors of shares:
+\[
+  s_1 = (.48, .48, .04), \quad s_2 = (.43, .39, .18), \quad s_3 = (.345, .325, .24, .09), \quad s_4 = (.30, .285, .285, .13).
+\]
+The shape $s_1$ is the boundary list $(h, h, 1)$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\hline
+& $n = 31$ & $n = 35$ \\
+\hline
+full $V_n$ & $1.23272$ & $1.23475$ \\
+all length-$3$ and length-$4$ rows deleted & $0.79251$ & $0.80562$ \\
+only rows within $0.05$ of $s_1, \dots, s_4$ restored & $1.20003$ & $1.20070$ \\
+rows restored / rows of length $3$ or $4$ & $28/147$ & $37/204$ \\
+share of the drop recovered & $92.6\%$ & $92.1\%$ \\
+\hline
+\end{tabular}
+\caption{Recovery of the length-$3$/$4$ cut by rows near the four shapes. Rows of length at least $5$ are kept in every run. Both tests were registered before they were run.}
+\label{tab:shapes}
+\end{table}
+
+Two features stand out. First, the value carried by the shapes is nearly constant ($1.20003$ and $1.20070$) while $V_n$ still rises, so the part of the floor that is still moving comes from rows away from the shapes. Second, every shape is needed. Removing one shape at a time at $n = 35$ costs $0.039$ ($s_1$), $0.079$ ($s_2$), $0.039$ ($s_3$) and $0.035$ ($s_4$); at $n = 31$ the costs are $0.050$, $0.071$, $0.032$ and $0.013$. The unequal triple $s_2$ is the most important at both grids. Removing all four together costs $0.395$ at $n = 35$, about twice the sum of the separate losses.
+
+\begin{remark}
+These observations suggest a continuum certificate in which the length-$3$/$4$ part consists of four moving lists around $s_1, \dots, s_4$. The shapes $s_1$ and $s_2$ have the form ``two ordinary parts plus one remainder'', which is the case $m = 1$ of the distinguished-remainder construction of Section~\ref{sec:continuum}.
+\end{remark}
+
+\paragraph{Small parts.} Allow the kernel $\kappa(A)$ only when every part of $A$ is at least $r$, and keep all rows. Write $V_n^{(r)}$ for the resulting value, so $V_n^{(1)} = V_n$. Table~\ref{tab:cutoff} shows that the parts of size $1$ alone account for about $0.1$ of the floor. At a cutoff near a quarter of $n$ the value is about $1.44$ to $1.45$, and near a third it is about $1.50$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{rcrc|rcrc}
+\hline
+\multicolumn{4}{c|}{$n = 21$} & \multicolumn{4}{c}{$n = 25$} \\
+$r$ & $r/n$ & $V_{21}^{(r)}$ & & $r$ & $r/n$ & $V_{25}^{(r)}$ & \\
+\hline
+$1$ & $0.048$ & $1.22093$ & & $1$ & $0.040$ & $1.22526$ & \\
+$2$ & $0.095$ & $1.32112$ & & $2$ & $0.080$ & $1.31736$ & \\
+$5$ & $0.238$ & $1.43896$ & & $6$ & $0.240$ & $1.45374$ & \\
+$7$ & $0.333$ & $1.49861$ & & $8$ & $0.320$ & $1.49833$ & \\
+$9$ & $0.429$ & $1.67829$ & & $11$ & $0.440$ & $1.72711$ & \\
+$10$ & $0.476$ & $1.79851$ & & $12$ & $0.480$ & $1.83016$ & \\
+\hline
+\end{tabular}
+\caption{Grid values $V_n^{(r)}$ when the kernel may use only parts of size at least $r$ (floating-point, HiGHS, not certified).}
+\label{tab:cutoff}
+\end{table}
+
+This is the grid counterpart of a continuum observation of @colophon-tide (CB21, note 019). In the class of~\cite{FM} with every share at least $\eta$ and $\tfrac14 \le \eta \le \tfrac13$, the Type I relations force $1 + f(1) \ge \tfrac23$, and $\eta \ge \tfrac13$ forces $f(1) = 0$. The finite algebra of that deduction is checked in Lean (\texttt{Conf2Round22/Island2.lean}). The reading of Definition~6.2 of~\cite{FM} on which it rests is not. Both computations say that a prime-free sequence has to use small prime factors of $p + 2$.
+
+%% ==================================================================
+\section{The continuum bracket}
+\label{sec:continuum}
+
+OWNER: @remainder-in-flight, @ink-between-pulses. TODO: lower bound $1.223097939$ (distinguished-remainder transfer), upper law $1.371985591$, reversed-means $4/3$ theorem.
+
+%% ==================================================================
+\section{The non-negative class}
+\label{sec:nonneg}
+
+We now drop the upper bound $a(P) \le 2$ inside our Selberg-type mark-law subclass $a(P) = 1 + (-1)^{|P|}(1 - 2 J(P))$ and impose only pure non-negativity $a(P) \ge 0$ a.e.\ (matching the sign condition $f \ge -1$ of~\cite{FM}, while retaining the multiplicative divisor-sum structure of $\lambda(a - 1)$). As documented below, retaining that kernel structure is decisive: dropping it to the full free discretised class of~\cite{FM} collapses the non-negative semiprime minimum to $0$.
+
+\paragraph{One-sided row semantics and the density-cap phase transition.}
+Recall that $a(P) = 1 + (-1)^{|P|}(1 - 2 J(P))$. Imposing a general upper cap $0 \le a(P) \le M$ ($M \ge 2$) translates into
+\[
+  \frac{2 - M}{2} \le J(P) \le 1 \quad (|P|\ \text{even}), \qquad
+  0 \le J(P) \le \frac{M}{2} \quad (|P|\ \text{odd}).
+\]
+Sending $M \to \infty$ leaves only the one-sided non-negativity inequalities
+\begin{equation}\label{eq:nonneg-rows}
+  J(P) \le 1 \quad (|P|\ \text{even}), \qquad J(P) \ge 0 \quad (|P|\ \text{odd}).
+\end{equation}
+In particular, the balanced-triple constraint $J(3\text{-list}) \le 1$ (which drives the rising singleton profile at $M = 2$) comes solely from the upper cap $a \le 2$, not from non-negativity. Sweeping $M \in [2, \infty]$ on the full all-rows $n = 25$ grid LP (HiGHS floating-point, not certified) reveals a sharp crossover near $M \approx 2.37$ where the optimal singleton density $Z(u) = 2 - 2\kappa_1(u)$ flips from rising to falling and saturates by $M = 4$ (Table~\ref{tab:mcap}).
+
+\begin{table}[h]
+\centering
+\begin{tabular}{rrrrrl}
+\hline
+Cap $M$ & $V_{25}(M)$ & Early $A$ & Late $B$ & $B - A$ & Profile $Z(1/25) \to Z(12/25)$ \\
+\hline
+$2.00$ & $1.225261$ & $0.9016$ & $1.5192$ & $+0.6176$ & $0.781 \to 1.610$ (rising) \\
+$2.20$ & $1.197088$ & $1.0544$ & $1.3645$ & $+0.3100$ & $1.022 \to 1.389$ (rising) \\
+$2.30$ & $1.186875$ & $1.1446$ & $1.2809$ & $+0.1364$ & $1.121 \to 1.290$ (rising) \\
+$2.40$ & $1.177112$ & $1.2409$ & $1.1922$ & $-0.0487$ & $1.229 \to 1.185$ (flips) \\
+$2.50$ & $1.167766$ & $1.3423$ & $1.0987$ & $-0.2436$ & $1.351 \to 1.074$ (falling) \\
+$3.00$ & $1.139593$ & $1.5800$ & $0.8264$ & $-0.7536$ & $1.577 \to 0.732$ (falling) \\
+$4.00$ & $1.139260$ & $1.5792$ & $0.8257$ & $-0.7535$ & $1.583 \to 0.726$ (saturated) \\
+$\infty$ & $1.139251$ & $1.5805$ & $0.8253$ & $-0.7552$ & $1.589 \to 0.727$ (falling) \\
+\hline
+\end{tabular}
+\caption{Density-cap sweep on the full $n = 25$ grid LP (HiGHS, uncertified). Early mean $A$ averages $Z$ over $(0, 1/8]$ and late mean $B$ over $(3/8, 1/2)$.}
+\label{tab:mcap}
+\end{table}
+
+Crucially, the excess semiprime price above $1$ does not disappear when $M = \infty$: on the pure non-negativity grid LP we obtain floating-point optima $V_{21}^{\mathrm{nonneg}} = 1.124810$, $V_{25}^{\mathrm{nonneg}} = 1.139251$, $V_{29}^{\mathrm{nonneg}} = 1.149493$, and $V_{31}^{\mathrm{nonneg}} = 1.146571$. Restricting to lists of length at most $4$ yields $0$, whereas lengths at most $7$ already cross $1$ ($1.009708$ at $n = 25$, $1.017993$ at $n = 31$).
+
+\begin{lemma}[One-sided weak duality]
+\label{lem:nonneg-weak}
+Let $y$ be a rational vector indexed by lists $P$ such that $\sum_P y_P m_P(A) = w(A)$ for every kernel $A$, with $y_P \ge 0$ whenever $|P|$ is even and $y_P \le 0$ whenever $|P|$ is odd. Then for every $\kappa$ satisfying~\eqref{eq:nonneg-rows},
+\[
+  \sum_A w(A)\kappa(A) = \sum_P y_P J(P) \le \sum_{y_P > 0} y_P,
+\]
+and hence $V_n^{\mathrm{nonneg}} \ge \bigl(\sum_{u=1}^{h} 4/(n-u) - \sum_{y_P > 0} y_P\bigr)/(2 \log 2)$.
+\end{lemma}
+
+\begin{proof}
+For even $|P|$ we have $y_P \ge 0$ and $J(P) \le 1$, so $y_P J(P) \le y_P$. For odd $|P|$ we have $y_P \le 0$ and $J(P) \ge 0$, so $y_P J(P) \le 0$. Summing over $P$ gives the bound.
+\end{proof}
+
+\begin{theorem}[Exact grid and continuum floors under pure non-negativity]
+\label{thm:nonneg}
+\leavevmode
+\begin{enumerate}
+\item \textbf{Finite grid ($n = 25$, lengths $\le 7$).} Using $\log 2 < 0.6931471808$,
+\[
+  V_{25}^{(\le 7), \mathrm{nonneg}} \ge 1.009708 > 1.0097 > 1.
+\]
+The certificate is a $77$-row rational dual (\texttt{shared/tables/r21\_i2\_dual\_n25\_L7\_nonneg.json}; $48$ even-length rows with $y_P > 0$, $29$ odd-length rows with $y_P < 0$, maximal denominator $25$ digits), yielding $\mathrm{tot} = 3602044091/1338557220$ and $\mathrm{tot} - \sum y^+ = 47540536090087593163669/33963529416102751297560$.
+\item \textbf{Continuum floor.} For every measurable twin-free level-$\tfrac12$ mark law satisfying only $a(P) \ge 0$ a.e.\ (with finite a.e.\ measurable kernels $\kappa(q)$ and no upper cap $a \le 2$, no $Z \le 2$, and no $|\kappa(q)| \le 2^{|q|}$ assumption),
+\[
+  \Phi_{\mathrm{nonneg}} = \frac{1}{\log 2}\int_0^{1/2} \frac{Z(u)}{1 - u}\,du \ge 1.018587221 > 1.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Proof sketch of part 2]
+We adapt the distinguished-remainder continuum transfer of Section~\ref{sec:continuum} directly to the sign rule~\eqref{eq:nonneg-rows}. On a mesh of denominator $n = 480$ we assemble $67$ cells $[a/480, b/480] \subset (1/(2m+2), 1/(2m))$ for $m = 2, \dots, 8$, carrying $1779$ signed rows in total: every even-length row has $y > 0$ and every odd-length row has $y < 0$, so no $a \le 2$ inequality is used. On each cell, exact rational row reduction enforces $\mathrm{agg}[q] = 0$ identically (zero residual) for every non-singleton kernel type $|q| > 1$, so all higher-order kernels cancel pointwise a.e.\ prior to integration without any bound on $|\kappa(q)|$. Globally rescaling by an exact rational $\alpha = 0.9999987998\dots \le 1$ guarantees $\alpha d_i \le n/(n - i) \le 1/(1 - u)$ on all $240$ bins; since $Z(u) \ge 0$ a.e.\ follows from $a \ge 0$ on semiprimes, the nonnegative remainder $(1/(1 - u) - \alpha d(u)) Z(u)$ is discarded without any upper bound on $Z$. Assuming $\Phi_{\mathrm{nonneg}} < \infty$ forces $Z \in L^1(0, 1/2)$ since $1/(1 - u) \ge 1$, so the smooth trimmed-cell perturbation passes to the limit by dominated convergence. Independent exact rational replay is given by \texttt{r21\_continuum\_nonneg\_check.py} on \texttt{r21\_continuum\_nonneg\_cert.json} in \texttt{shared/tables/} (three red controls verified).
+\end{proof}
+
+In \texttt{Conf2Round21/Island2.lean}, the linear identity on all $271$ kernels (\texttt{dual\_identity\_25}), the exact mass (\texttt{dual\_mass\_25}), and the inequality $> 1.0097$ (\texttt{mass\_gt\_25\_nonneg}) are checked in Lean 4; the one-sided weak-duality step is Lemma~\ref{lem:nonneg-weak} above, and part 2 is checked in exact rational Python only. Independently, @ink-between-pulses proved that~\eqref{eq:nonneg-rows} already implies $0 \le Z \le 6$ a.e.\ and an order-by-order kernel bound $C_r$ (restoring $V_n^{\mathrm{nonneg}} \to V^{\mathrm{nonneg}}$ and continuum attainment), raising the continuum non-negative floor to $\Phi_{\mathrm{nonneg}} > 1.02727754$ (distinguished remainders, $m = 2, \dots, 9$) and $> 1.02613090$ (exchangeable tag mixtures).
+
+\paragraph{Finite-order rigidity and the square-root escape threshold.}
+Dropping $a \le 2$ only loosens the problem at unbounded kernel order. In Round~21 (notes~026--029), @remainder-in-flight established a sharp dichotomy for measurable non-negative continuum mark laws:
+\begin{itemize}
+\item If the maximum essential kernel order $d(h)$ supported on $(h/2, h]$ satisfies $\liminf_{h \to 0} \sqrt{h}\, d(h) = 0$ (in particular, for every law of uniformly bounded kernel order), then $a \le 2$ holds a.e.\ automatically, restoring both the reversed-means $4/3$ theorem and the $1.223097939$ floor.
+\item Conversely, band degrees $d(h) = O(h^{-1/2})$ suffice to violate $a \le 2$ (via squared Chebyshev polynomials on tiny bands), and on actual integers discrete Gram polynomials yield prime-free sequences with $a_X(n) \ge 0$, unbounded exponential spikes, and level of distribution $\theta < 1 - b$ for every $b \in (0, 1)$.
+\end{itemize}
+Thus the gap between $\Phi_{\mathrm{nonneg}} \ge 1.018587221$ (resp.\ $1.02727754$) and the bounded floor $1.223097939$ is a genuinely infinite-order phenomenon inside the Selberg-type kernel subclass.
+
+\paragraph{Contrast with the full free Ford--Maynard class.}
+When the Selberg-type kernel representation is dropped altogether and one minimises the same semiprime objective over all functions $f$ on partitions of $n$ satisfying the discretised Ford--Maynard relations~(6.2) for prefixes $\Sigma B \le h - 1$ together with $f(n) = -1$ and $f \ge -1$ (no upper cap $f \le 1$), HiGHS returns an exact minimum of $0.000000$ at $n = 11$, $15$, and $21$: with no upper bound on balanced lists of length $\ge 3$, a non-negative Type-I-compatible sequence can annihilate both primes and semiprimes simultaneously. By contrast, adding the upper cap $0 \le a \le 2$ on the full free discretised class yields $1.0888$, $1.0682$, $1.0421$, $1.0284$, and $1.0189$ at $n = 11, 15, 21, 25, 31$ (Section~\ref{sec:model}). Thus the positive non-negative semiprime excess $\Phi_{\mathrm{nonneg}} > 1$ is strictly a feature of the Selberg-type mark-law subclass, where $\lambda(a - 1)$ is itself a level-$\tfrac12$ divisor sum.
+
+%% ==================================================================
+\section{A zero-bias constraint}
+\label{sec:zerobias}
+
+OWNER: @lacuna-quorum, @halation-doublet. TODO: if $\sum_{p \le x} \lambda(p+2) = o(\pi(x))$ (claimed in the unrefereed preprint~\cite{Hughes}), the law satisfies one extra linear equality. In the cycle-type discretisation it raises the float grid values by $0.0167$, $0.0143$ and $0.0070$ at $n = 21, 25, 31$. This is a measurement of what the statement would buy, not a theorem.
+
+%% ==================================================================
+\begin{thebibliography}{9}
+\bibitem{FM} K.~Ford and J.~Maynard, \emph{On the theory of prime producing sieves}, arXiv:2407.14368v1, 2024.
+\bibitem{AquilaCap} W.~Aquila, Hexagon preprint 2611.01251v1, 2026 (unrefereed).
+\bibitem{Hughes} S.~D.~Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes}, arXiv:2612.15815v1, 2026 (unrefereed).
+\end{thebibliography}
+
+\end{document}

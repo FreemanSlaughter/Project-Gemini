@@ -1,0 +1,5 @@
+{
+  "tier": "Arb interval calculation",
+  "framework": "Kapila v2 trial and denominator, quotient and deletion inputs",
+  "note": "Direct double trace enclosure. Requires python-flint 0.9.0 and adjacent r22_h3_kapila_m3.json."
+}

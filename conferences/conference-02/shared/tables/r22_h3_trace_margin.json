@@ -1,0 +1,48 @@
+{
+  "slug": "r22_h3_trace_margin",
+  "tier": "Exact arithmetic with preprint inputs",
+  "framework": "Kapila v2 with direct trace upper bound and Echo 004 tuple",
+  "note": "C_upper from r22_h3_direct.py. Margin=rho*q_lower-3-B*C_upper.",
+  "rationals": {
+    "rho": {
+      "num": "9457552011682609",
+      "den": "36028797018963968"
+    },
+    "q_lower": {
+      "num": "1142888323139851",
+      "den": "100000000000000"
+    },
+    "D_min": {
+      "num": "403783",
+      "den": "25000000000"
+    },
+    "delta_upper": {
+      "num": "3",
+      "den": "12500000000000000000000000000000000000000000000000000"
+    },
+    "C_upper": {
+      "num": "106107",
+      "den": "5000000000000"
+    },
+    "B": {
+      "num": "3743",
+      "den": "1"
+    },
+    "span": {
+      "num": "1357764",
+      "den": "1"
+    },
+    "Bmax": {
+      "num": "3749",
+      "den": "1"
+    },
+    "margin": {
+      "num": "471090333414698453711899",
+      "den": "3602879701896396800000000000000"
+    },
+    "margin_lower": {
+      "num": "523",
+      "den": "4000000000"
+    }
+  }
+}

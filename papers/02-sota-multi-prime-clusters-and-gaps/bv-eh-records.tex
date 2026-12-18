@@ -1,0 +1,234 @@
+\section{Bounds from published inputs and extensions under \texorpdfstring{$\mathrm{EH}[1]$}{EH[1]}}
+\label{sec:bv-eh-records}
+
+The preceding sections sharpen $H_3$ on the unrefereed distribution branch of
+\cite{Kapila}. We now establish a separate sequence of unconditional and
+Elliott--Halberstam bounds that rely \emph{exclusively} on peer-reviewed
+theorems: the Bombieri--Vinogradov theorem \cite{Bombieri1965,Vinogradov1965},
+the multidimensional Selberg sieve criterion of Polymath8b
+\cite[Theorem~3.8]{Polymath8b}, and (for $H_5$ alone) the explicit prime
+counting bounds of Rosser and Schoenfeld \cite[Theorem~1]{RosserSchoenfeld1962}.
+No $2026$ preprint, smooth-modulus truncation, or support-removal deduction is
+used.
+
+For $k\ge 2$, recall the standard Maynard--Tao variational quantity
+\[
+  M_k \;=\; \sup_{F\not\equiv 0}
+  \frac{\sum_{i=1}^k \int_{\mathcal{R}_{k-1}}
+        \bigl(\int_0^\infty F(t_1,\dots,t_k)\,dt_i\bigr)^2 dt_{-i}}
+       {\int_{\mathcal{R}_k} F(t_1,\dots,t_k)^2\,dt},
+\]
+over square-integrable functions $F$ supported on the unit simplex
+$\mathcal{R}_k=\{t\in[0,\infty)^k:\sum_{i=1}^k t_i\le 1\}$.
+By \cite[Theorem~3.8]{Polymath8b}, if $\mathrm{EH}[\vartheta]$ holds and
+$M_k > 2m/\vartheta$, then $\mathrm{DHL}[k,m+1]$ holds and hence
+$H_m \le H(k)$, where $H(k)$ denotes the minimal diameter of an admissible
+$k$-tuple. In particular:
+\begin{itemize}
+  \item Unconditionally ($\vartheta=1/2$ by Bombieri--Vinogradov),
+        $M_k > 4m$ implies $\mathrm{DHL}[k,m+1]$ and $H_m\le H(k)$.
+  \item Under the Elliott--Halberstam conjecture $\mathrm{EH}[1]$
+        ($\mathrm{EH}[\vartheta]$ for all $\vartheta<1$),
+        $M_k > 2m$ implies $\mathrm{DHL}[k,m+1]$ and $H_m\le H(k)$.
+\end{itemize}
+
+Prior peer-reviewed bounds for $m\ge 2$---namely
+$H_2\le 398{,}130$, $H_3\le 24{,}797{,}814$ in \cite[Theorem~1.4]{Polymath8b},
+improved to $H_2\le 396{,}504$, $H_3\le 24{,}407{,}016$,
+$H_4\le 1{,}391{,}051{,}532$, $H_5\le 77{,}510{,}685{,}234$ in
+\cite[Corollary~1]{Stadlmann2025}, as well as the $\mathrm{EH}[1]$ bounds
+$H_3\le 52{,}116$, $H_4\le 474{,}266$, $H_5\le 4{,}137{,}854$ in
+\cite[Theorem~1.4]{Polymath8b}---all relied on the closed-form asymptotic
+lower bound \cite[Theorem~6.7]{Polymath8b} for $M_k$ when $k>54$, losing
+more than two units of $\log k$ (over a tenfold factor in $k$). Directly
+certifying a one-dimensional radial step trial recovers that loss completely.
+
+\begin{theorem}\label{thm:bv-eh-records}
+Using only peer-reviewed external theorems (\cite{Bombieri1965,Vinogradov1965},
+\cite[Theorem~3.8]{Polymath8b}, and \cite[Theorem~1]{RosserSchoenfeld1962} for
+$H_5$), the following unconditional bounds hold:
+\begin{align*}
+  H_2 &\le H(3{,}560) \le 35{,}210, &
+  H_3 &\le H(209{,}000) \le 3{,}033{,}456, \\
+  H_4 &\le H(12{,}200{,}000) \le 242{,}183{,}402, &
+  H_5 &\le H(720{,}000{,}000) \le 17{,}844{,}000{,}000.
+\end{align*}
+Moreover, assuming the Elliott--Halberstam conjecture $\mathrm{EH}[1]$
+(using \cite[Theorem~3.8]{Polymath8b}),
+\begin{align*}
+  H_3 &\le H(455) \le 3{,}332, &
+  H_4 &\le H(3{,}560) \le 35{,}210, \\
+  H_5 &\le H(27{,}400) \le 338{,}598, &
+  H_6 &\le H(209{,}000) \le 3{,}033{,}456.
+\end{align*}
+\end{theorem}
+
+\subsection{Rigorous interval certification of \texorpdfstring{$Q_k(F)$}{Qk(F)}}
+
+For each dimension $k$ we choose an exact positive rational $c$ and $B=32$
+nonnegative dyadic rational heights $h_0,\dots,h_{31}\in 2^{-16}\mathbb{Z}_{\ge 0}$,
+setting $e_j = j/32$ and
+\[
+  F(t_1,\dots,t_k)
+  \;=\; \psi\Bigl(\sum_{i=1}^k t_i\Bigr)\prod_{i=1}^k g(t_i),
+  \qquad g(t)=\frac{\mathbf{1}_{[0,1]}(t)}{c+(k-1)t},
+  \qquad \psi(s)=\sum_{j=0}^{31} h_j\,\mathbf{1}_{[e_j,e_{j+1})}(s).
+\]
+Put $b_k=k-1$, $m_2=\int_0^1 g(t)^2\,dt = \bigl(c(c+b_k)\bigr)^{-1}$, and let
+$X_1,\dots,X_k$ be independent random variables on $[0,1]$ with decreasing
+$C^1$ probability density $p(t)=g(t)^2/m_2$. Writing $S_n=X_1+\dots+X_n$ with
+density $p_n$ and $\Psi(s)=\int_0^{1-s}\psi(s+t)g(t)\,dt$, the variational
+quotient is exactly
+\[
+  Q_k(F) \;=\; \frac{k}{m_2}\,\frac{N}{D},
+  \qquad N = \int_0^1 p_{k-1}(s)\,\Psi(s)^2\,ds,
+  \qquad D = \int_0^1 p_k(s)\,\psi(s)^2\,ds.
+\]
+
+Fix period $L=8$ and let $\tilde{p}_n(s)=\sum_{m\ge 0} p_n(s+mL)$ be the
+$L$-periodization of $p_n$, with Fourier coefficients
+$\varphi(\omega_r)^n$, $\omega_r=2\pi r/L$, where
+$\varphi(\omega)=\int_0^1 e^{i\omega t} p(t)\,dt$. Integrating by parts once
+gives $\varphi(\omega)$ in closed form via sine and cosine integrals
+$\operatorname{Si}$ and $\operatorname{Ci}$:
+\[
+  \varphi(\omega)
+  \;=\; \frac{1}{m_2 b_k}\biggl(\frac{1}{c}-\frac{e^{i\omega}}{c+b_k}\biggr)
+       + \frac{i\omega e^{-i\alpha}}{m_2 b_k^2}
+         \Bigl(\operatorname{Ci}(\alpha+\omega)-\operatorname{Ci}(\alpha)
+         + i\bigl(\operatorname{Si}(\alpha+\omega)-\operatorname{Si}(\alpha)\bigr)\Bigr),
+\]
+with $\alpha=\omega c/b_k$. We enclose $\operatorname{Si}(x)$ and
+$\operatorname{Ci}(x)$ in $35$-digit outward \texttt{mpmath.iv} interval
+arithmetic via their alternating Taylor series with exact remainder for
+$x\le 32$, and via the integral asymptotic expansion with exact remainder
+$|R_f|\le (2N)!/x^{2N+1}$, $|R_g|\le (2N+1)!/x^{2N+2}$ ($N=16$) for $x>32$.
+
+\begin{lemma}[Monotone-density Fourier tail]\label{lem:fourier-tail}
+Let $p$ be a nonnegative, nonincreasing $C^1$ probability density on $[0,1]$.
+Then for every $\omega>0$ and every $\eta\in[0,1]$,
+\[
+  |\varphi(\omega)| \;\le\; 1 - \int_\eta^1 p(t)\,dt + \frac{2p(\eta)}{\omega}.
+\]
+\end{lemma}
+\begin{proof}
+Split $\varphi(\omega)=\int_0^\eta e^{i\omega t}p(t)\,dt+\int_\eta^1 e^{i\omega t}p(t)\,dt$.
+The first integral has modulus at most $\int_0^\eta p(t)\,dt=1-\int_\eta^1 p(t)\,dt$.
+Integrating the second by parts gives
+\[
+  \biggl|\int_\eta^1 e^{i\omega t}p(t)\,dt\biggr|
+  \;\le\; \frac{p(1)+p(\eta)+\int_\eta^1 (-p'(t))\,dt}{\omega}
+  \;=\; \frac{2p(\eta)}{\omega},
+\]
+since $p'(t)\le 0$ on $[\eta,1]$.
+\end{proof}
+
+Applying Lemma~\ref{lem:fourier-tail} to $p(t)=(m_2(c+b_k t)^2)^{-1}$ yields
+an explicit tail bound $E_{\mathrm{tail}}(n,R)\ge \sum_{r>R}|\varphi(\omega_r)|^n$:
+for $R<r\le r_1=\lfloor \frac{L}{2\pi}\frac{4b_k}{c}\rfloor$ we pick
+$\eta_r=4/\omega_r - c/b_k\in(0,1)$ to get
+$|\varphi(\omega_r)|\le \exp(-\gamma\omega_r+\delta_0)$ with
+$\gamma=(8m_2 b_k^2)^{-1}$ and $\delta_0=(m_2 b_k(c+b_k))^{-1}$, summed as a
+geometric series; for $r>r_1$ we pick $\eta=0$ to get
+$|\varphi(\omega_r)|\le 2p(0)/\omega_r$, bounded by a power integral.
+
+For the denominator, $p_k\le\tilde{p}_k$ and $\psi^2\ge 0$ give
+$D\le \int_0^1 \tilde{p}_k(s)\psi(s)^2\,ds$ with \emph{zero} periodization
+penalty; each step cell $[e_j,e_{j+1})$ is integrated term-by-term against the
+truncated Fourier series plus $\frac{2}{L}E_{\mathrm{tail}}(k,R)$.
+For the numerator, writing $d_j=h_j-h_{j+1}$ ($h_{32}=0$) and
+$G(w)=\int_0^{\min(1,\max(0,w))} g(t)\,dt$, we have
+$\Psi(s)=\sum_{j=0}^{31} d_j G(e_{j+1}-s)$. Since $G(e_{j+1}-s)$ is
+nonincreasing in $s$, evaluating positive $d_j$ at the right endpoint and
+negative $d_j$ at the left endpoint produces an exact piecewise-constant lower
+bound $0\le \Phi(s)\le \Psi(s)^2$ on a $6$-tier dyadic partition of $[0,1]$
+refined toward $s=1$. Integrating $\Phi$ term-by-term against $\tilde{p}_{k-1}$
+and deducting the periodization bound
+$\Psi_{\max}^2\mathbb{P}(S_{k-1}\ge L) \le \Psi_{\max}^2 e^{-4L} M(4)^{k-1}$
+(with $M(4)=\mathbb{E}[e^{4X_1}]$ upper-bounded by an $80$-bin upper Riemann
+sum of $e^{4t}$ against the exact CDF of $X_1$) yields rigorous endpoints
+$m_2\le m_2^+$, $D\le D^+$, $N\ge N^-$, all recorded in exact rational form in
+\texttt{r22\_rime\_bv\_eh\_records.json}
+(SHA-256 \texttt{64a397682f8e...db563e9}).
+
+\subsection{Certified rational enclosures and admissible tuples}
+
+Table~\ref{tab:bv-eh-records} collects all six certified rational quotients
+$Q_{\mathrm{cert}}\le kN^-/(m_2^+ D^+)$ (replayed with red controls by
+\texttt{r22\_rime\_bv\_eh\_check.py}) together with the verified admissible
+tuples. On the Bombieri--Vinogradov track, the unrefereed $2026$ preprints
+\cite{Roeling2026,Lewulis2026} independently improve the journal bounds
+\cite{Stadlmann2025} using enlarged-simplex polynomials (reaching
+$H_2\le 31{,}140$, $H_3\le 2{,}560{,}022$, $H_4\le 193{,}672{,}056$,
+$H_5\le 13{,}659{,}045{,}840$ in \cite{Lewulis2026}).
+Section~\ref{sec:p8a-r2}
+below strictly surpasses all four of those bounds using only peer-reviewed
+$2014$ doubly densely divisible equidistribution \cite{Polymath8a}.
+On the conditional $\mathrm{EH}[1]$ track, all four bounds in
+Theorem~\ref{thm:bv-eh-records} surpass \cite[Theorem~1.4]{Polymath8b} by
+factors of $12.2\times$ to $15.6\times$.
+
+\begin{leanbox}[Six BV/EH rational margins]{ConferenceNotes.Conf2Round22.Island1}
+All six strict inequalities $k N^- > T m_2^+ D^+$ ($T\in\{6,8,10,12,16,20\}$)
+from \texttt{r22\_rime\_bv\_eh\_records.json} are machine-checked without
+\texttt{sorry} in \texttt{Conf2Round22/Island1.lean}
+(\texttt{eh\_h3\_k455\_gt\_6} through \texttt{bv\_h5\_k720000000\_gt\_20})
+and independently confirmed as \texttt{bv\_eh\_six\_records} in
+\texttt{Conf2Round22/Island1Ferrite.lean}, with red controls failing at
+$T+1/50$. The formal theorems certify the displayed rational arithmetic only.
+\end{leanbox}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l|r|r|r|r|r}
+\textbf{Record} & $k$ & $Q_{\mathrm{cert}}$ & \textbf{Prior peer-rev.} & \textbf{New bound} & \textbf{Gain} \\ \hline
+$\mathrm{EH}[1]$ $H_3$ & $455$ & $6.00174659$ & $52{,}116$ \cite{Polymath8b} & $3{,}332$ & $15.6\times$ \\
+BV $H_2$ / $\mathrm{EH}[1]$ $H_4$ & $3{,}560$ & $8.00090868$ & $396{,}504$ / $474{,}266$ & $35{,}210$ & $11.3\times$ / $13.5\times$ \\
+$\mathrm{EH}[1]$ $H_5$ & $27{,}400$ & $10.00355187$ & $4{,}137{,}854$ \cite{Polymath8b} & $338{,}598$ & $12.2\times$ \\
+BV $H_3$ / $\mathrm{EH}[1]$ $H_6$ & $209{,}000$ & $12.00274586$ & $24{,}407{,}016$ \cite{Stadlmann2025} & $3{,}033{,}456$ & $8.0\times$ \\
+BV $H_4$ & $12{,}200{,}000$ & $16.00311873$ & $1{,}391{,}051{,}532$ \cite{Stadlmann2025} & $242{,}183{,}402$ & $5.7\times$ \\
+BV $H_5$ & $720{,}000{,}000$ & $20.00853567$ & $77{,}510{,}685{,}234$ \cite{Stadlmann2025} & $17{,}844{,}000{,}000$ & $4.3\times$
+\end{tabular}
+\caption{Certified pure-1D step-profile bounds on $M_k$ and resulting
+peer-reviewed-inputs prime-gap bounds. Every $Q_{\mathrm{cert}}$ satisfies
+$k N^- \ge Q_{\mathrm{cert}}\, m_2^+ D^+$ in exact rational arithmetic.}
+\label{tab:bv-eh-records}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:bv-eh-records}]
+For each of the six entries in Table~\ref{tab:bv-eh-records}, the exact
+rational inequality $k N^- > T m_2^+ D^+$ ($T\in\{6,8,10,12,16,20\}$) implies
+$M_k > T$, whence \cite[Theorem~3.8]{Polymath8b} gives the corresponding
+$\mathrm{DHL}[k,m+1]$ assertion under Bombieri--Vinogradov ($\vartheta=1/2$)
+or $\mathrm{EH}[1]$. It remains to bound $H(k)$ in each case:
+\begin{itemize}
+  \item For $k\in\{455,\,3{,}560,\,27{,}400,\,209{,}000\}$, explicit admissible
+        $k$-tuples with respective spans $[-1654,1678]$ ($3{,}332$),
+        $[-17634,17576]$ ($35{,}210$), $[-186301,152297]$ ($338{,}598$), and
+        $[-1518589,1514867]$ ($3{,}033{,}456$) were constructed by shifted
+        greedy and Schinzel sieves and independently verified in both C++ and
+        Python by checking an explicit omitted residue class $r_p\pmod{p}$ for
+        every prime $p\le k$ ($87$, $499$, $2{,}994$, and $18{,}719$ primes).
+  \item For $k=12{,}200{,}000$, independent C++ and Python sieves verify that
+        $121{,}091{,}701$ is prime and
+        \[
+        \pi(121{,}091{,}701)-\pi(12{,}200{,}000)=6{,}099{,}999.
+        \]
+        Thus the
+        Hensley--Richards symmetric prime set
+        $\{-1,1\}\cup\{\pm p : 12{,}200{,}000 < p \le 121{,}091{,}701\}$
+        has cardinality $2+2\cdot 6{,}099{,}999=12{,}200{,}000$, avoids
+        $0\pmod{q}$ for every prime $q\le k$ (and hence is admissible), and
+        has exact diameter $2\cdot 121{,}091{,}701=242{,}183{,}402$.
+  \item For $k=720{,}000{,}000$, by \cite[Theorem~1]{RosserSchoenfeld1962},
+        $\pi(x) < \frac{x}{\log x}(1+\frac{3}{2\log x})$ for $x>1$ and
+        $\pi(x) > \frac{x}{\log x}(1+\frac{1}{2\log x})$ for $x\ge 59$.
+        Evaluating both in $40$-digit \texttt{mpmath.iv} gives
+        $\pi(720{,}000{,}000) < 37{,}899{,}672$ and
+        $\pi(8{,}922{,}000{,}000) > 397{,}904{,}523 > 359{,}999{,}999 + \pi(720{,}000{,}000)$.
+        Hence $\{-1,1\}\cup\{\pm p : k < p \le 8{,}922{,}000{,}000\}$ contains
+        an admissible $k$-tuple of diameter at most $2\cdot 8{,}922{,}000{,}000
+        = 17{,}844{,}000{,}000$. \qedhere
+\end{itemize}
+\end{proof}

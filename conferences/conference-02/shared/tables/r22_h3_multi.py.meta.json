@@ -1,0 +1,5 @@
+{
+  "tier": "Arb interval computation",
+  "framework": "Kapila v2 numerator and forbidden-vector probability, Echo 019 tuple",
+  "note": "Six profile cells near tau. Requires python-flint 0.9.0 and r22_h3_kapila_m3.json plus r22_refined.json."
+}

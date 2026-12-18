@@ -1,0 +1,97 @@
+\section{A degree-nine certificate for a stronger cutoff}\label{sec:divided}
+
+The argument also permits the choices
+\[
+ z=(3N)^{1/3594},\qquad \theta=0.4983305,\qquad D=z^6.
+\]
+Indeed $\theta+6/3594<1/2$, as required in the progression estimate.
+We give the finite calculation here so that this refinement can be
+checked independently of a numerical eigensolver.
+
+\subsection{Integrating divided powers}
+Write $u_\alpha(t)=\prod_{j=1}^5 t_j^{\alpha_j}/\alpha_j!$ on the
+unit simplex, extended by zero. For a subset $S$ of $q$ coordinates
+let $P_S$ integrate out those coordinates and put
+$\alpha_S=\sum_{i\in S}\alpha_i$. The Gram entry is
+\[
+ \langle P_S u_\alpha,P_S u_\beta\rangle
+ =\frac{\binom{\alpha_S+\beta_S+2q}{\alpha_S+q}
+         \prod_{j\notin S}\binom{\alpha_j+\beta_j}{\alpha_j}}
+        {(|\alpha|+|\beta|+5+q)!}.
+\]
+In fact the integrated factors become
+$(1-\sum_{j\notin S}t_j)^{\alpha_S+q}/(\alpha_S+q)!$
+on the remaining simplex. The displayed entry follows by the
+Dirichlet integral. Take $S$ empty for $I$ and sum over the five
+singletons for $J$.
+
+List all weakly increasing nonnegative integer five-tuples $\alpha$
+with $|\alpha|\le9$, by increasing total and then lexicographically
+in increasing order. For each index take the \emph{sum} of $u_\beta$
+over distinct permutations $\beta$ of $\alpha$. In this basis use
+the following coefficients in row order.
+\begingroup
+\scriptsize
+\begin{verbatim}
+        1000000000000        -6211177110898        88099827707290        28703899442515
+    -1378392433859194      -332752977428797       -89818088694565     19267929884667604
+     4289055653688300      2925045917805718       836424350753313       152480491506170
+  -220582568849556219    -48610622181928226    -28289469888918546     -8737530197329672
+    -5769991165728373     -1127337421125518                     0   1947352790234204444
+   436607650126199953    235616894562043421    197534178624512828     77872886071669339
+    43775845510938740     28715193897256891      9343851162350884      6031089457420664
+                    0 -12367593505824813490  -2851409542537764957  -1482742951347793987
+ -1129668183249723066   -518520904573577515   -270895625075421928   -226187199185581869
+  -150883397002766961    -62151594932214979    -34491552808292831    -22580447615020373
+                    0                     0  50247794560554822595  11960939753762856174
+  6106386427799377037   4408670524017344170   3971712208289282735   2240150044764132981
+  1130996723423274993    858920609260908790    583638146083600568    488456363446940757
+   274724367068787359    142846983502975375    120362211282029642     81248195159379877
+    54861723317293778                     0                     0                     0
+-98183720039763566464 -24158067791323217840 -12228517426200647628  -8556946559081103704
+ -7230783347549915051  -4675611824545576355  -2325556414842021439  -1673900901946145132
+ -1513072076341987727  -1157198947523000127   -882457633609794765   -742314652248071305
+  -591720267566657977   -298451595176592479   -230883503265104281   -160165868063026675
+  -136486363467381980    -96137049364016209                     0                     0
+                    0                     0                     0
+\end{verbatim}
+\endgroup
+Contraction gives
+\begin{align*}
+ I&=\frac{791275772873843826440568561231435791}{31716374357606400},\\
+ J&=\frac{388363327715006925240607877150353067170091}{7755605021665492992000}.
+\end{align*}
+Thus $J/I>2.007142$. By Cauchy--Schwarz the projections are
+continuous in $L^2$, so smooth symmetric approximation inside the
+simplex preserves the strict bound.
+
+\subsection{Sieve losses}
+We use the same linear sieve equations and Dickman function as above.
+Here $f(6)\ge f(4)=e^\gamma\log(3)/2$.
+For detail, $F>f$ follows from the positive Dickman difference.
+Initially $F$ decreases on $[1,3]$ and $f$ is nondecreasing there.
+These properties continue by the delay equations. At a first loss
+of strict decrease of $F$ beyond 3 one would have
+$f(s-1)=F(s)$, impossible since $f(s-1)<f(s)<F(s)$.
+Similarly a first loss of strict increase of $f$ beyond 2
+would require $F(s-1)=f(s)$.
+The formula for $f(4)$ follows by integrating $(sf)'=F(s-1)$ from 2.
+
+For a finer trapezoidal bound set $a_0=\cdots=a_{10}=1$ and use
+\[
+ a_i=\frac{a_{i-10}+2\sum_{j=i-9}^{i-1}a_j}{2i-1}
+ \quad(11\le i\le50).
+\]
+Convexity on each mesh interval gives $\rho(5)\le a_{50}<361/10^6$
+by rational arithmetic. The first five terms of
+$2\sum_{j\ge0}2^{-2j-1}/(2j+1)$ give $\log 3>1.098$.
+Hence
+\[
+ \theta\frac JI-\frac{F(6)}{f(6)}
+ >0.4983305\cdot2.007142-1-\frac{2\cdot0.000361}{3\cdot1.098}
+ =\frac{1465881857}{1647000000000000}>0.
+\]
+Equations \eqref{eq:may}, \eqref{eq:low} and \eqref{eq:up} now give
+the same positive sifted sum with the new cutoff. The argument of
+the first section gives $P^-(p+d)>p^{1/3594}$ and fixed odd
+$b\le3593$ for a fixed positive even $d\le16$.

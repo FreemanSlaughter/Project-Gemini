@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact integer data",
+  "framework": "mark-law grid LP, n=35",
+  "note": "Sparse multiplicity triples (row, kernel, count) for r21_i2_dualsmall_n35.json in its row order; kernels list and exact weights w included; identity re-checked over Fraction. Generator: studios/littlewood-2/.scratch/r21/triples.py"
+}

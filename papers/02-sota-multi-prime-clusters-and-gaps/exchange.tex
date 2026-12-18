@@ -1,0 +1,71 @@
+\section{An exchange using two moduli}\label{sec:exchange}
+
+The preceding restriction on the core matters. A point can be excluded
+by two different primes. In that case, changing either omitted residue
+alone can leave the cardinality unchanged, while changing both can
+release one extra point. We give an example in which the extra point
+allows us to discard a costly endpoint.
+
+\begin{proposition}\label{prop:joint}
+There is an admissible set $U$ of $110070$ integers with the following
+long-pair counts.
+\[
+\begin{array}{c|rrrrrr}
+D&1357776&1357774&1357764&1357762&1357760&1357758\\ \hline
+B_D(U)&3625&3654&3720&3741&3752&3770
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+Start with the attaining set $T$ for $K=110070$ in
+Theorem~\ref{thm:core}. The following table gives two changes of omitted
+residue, the elements of $T$ occupying each new class, and insertions
+using each old class.
+\[
+\begin{array}{c|rr|r|r}
+p&\text{old}&\text{new}&\text{delete}&\text{insert}\\ \hline
+11257&3574&2979&329432,532058&-626818,-289108\\
+14627&9451&642&-57866&228856
+\end{array}
+\]
+The integer $521396$ has residues $3574$ and $9451$, respectively.
+It becomes available after both changes. Insert it and remove
+$-627034$, the left endpoint of $T$, to obtain $U$.
+
+To check admissibility directly, use the original $T_0$ residue table
+with the following seven replacements.
+\[
+\begin{array}{c|rrrrrrr}
+p&11257&14627&19753&29663&30491&71999&78347\\ \hline
+r_p&2979&642&118&27&77&10&1
+\end{array}
+\]
+Mark the elements of $U$ in $[-627014,731882]$. For each $p\le110070$
+prime, the progression starting at the first integer in the interval
+congruent to $r_p$ and continuing by steps of $p$ contains no mark.
+The accompanying \texttt{r22\_joint\_check.py} verifies these tests and
+counts the pairs by summing $\#\{u\in U:u<v-D\}$ over $v\in U$,
+using the data in \texttt{r22\_joint.json} and \texttt{r22\_core.json}.
+
+The saving at $D=1357776$ can also be read off at the left endpoint.
+Only $-627034$ and $-626818$ among the changed entries can participate
+in long pairs. They have $91$ and $73$ partners, respectively, so the
+count falls from $3643$ to $3625$.
+\end{proof}
+
+\begin{corollary}\label{cor:joint}
+Assume the weight hypotheses of Corollary~\ref{cor:weighted} for $U$
+at $m=3$ and $D=1357776$. Then $H_3\le1357776$. With the same
+prime-count hypothesis and a pair upper bound of
+$R+o(1)$ at $D=1357762$, where $R=2.12214\cdot10^{-8}$,
+one has $H_3\le1357762$.
+\end{corollary}
+\begin{proof}
+The two lower bounds for the excess over three before the $o(1)$ term are
+\[
+\rho q-3-3625P>3.36443\cdot10^{-7},
+\qquad
+\rho q-3-3741R>1.73196\cdot10^{-7}.
+\]
+Apply the deletion argument of Corollary~\ref{cor:weighted}.
+\end{proof}

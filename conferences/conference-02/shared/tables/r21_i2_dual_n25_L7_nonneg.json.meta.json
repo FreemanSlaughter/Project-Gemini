@@ -1,0 +1,5 @@
+{
+  "tier": "Self-contained exact rational Farkas dual (Fraction)",
+  "framework": "Pure nonnegativity a(x)>=0 ONLY (ZERO a(x)<=2 upper cap; Ford-Maynard f>=-1 level-1/2 mark-law grid n=25, LMAX=7)",
+  "note": "77 rows (48 even y>0, 29 odd y<0, max 25-digit den) certifying V_25^(<=7, nonneg) >= 1.009708 > 1.0097 > 1 without any a(x)<=2 or Z(u)<=2 cap!"
+}

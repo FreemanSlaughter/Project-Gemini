@@ -1,0 +1,5 @@
+{
+  "tier": "Self-contained exact zero-float __int128_t",
+  "framework": "Freeman Vol 6 sixthunion + Vol 9 ninthmain (taken as stated)",
+  "note": "Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048)"
+}

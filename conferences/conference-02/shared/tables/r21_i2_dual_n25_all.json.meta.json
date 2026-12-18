@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "bounded twin-free mark-law grid LP at level 1/2, n=25, ALL balanced lengths, no box bounds (grid-only)",
+  "note": "Exact optimal Farkas dual (full-rank basis, unique) with M^T y = w exactly; same JSON schema and row semantics as r21_i2_dual_n21_L7.json. Generator: studios/littlewood-2/.scratch/r21/exact.py 25 25"
+}

@@ -1,0 +1,64 @@
+\section{Weighted residue selection}\label{sec:sweep}
+
+We now allow changes throughout the tuple. For a fixed interval $I$
+and a list of primes, write $Y$ for the integers in $I$ surviving the
+chosen exclusions. The score used in discovery was
+\[
+ \sum_{x\in Y} w(x),\qquad
+ w(x)=\max\{0,\min(2h,h+x-a,h+a+D-x)\}.
+\]
+Here $a$ is a proposed left endpoint and $h>0$ controls the width of
+the two ramps. The ramps reduce the reward for retaining points that
+can form many long pairs near the ends. We worked in the lattice of
+even integers, scaling the distance parameters accordingly.
+
+For one prime $p$, reinstate its excluded class and call the resulting
+set $Y_p$. The cost of excluding $r$ is exactly the sum of $w(x)$ over
+$x\in Y_p$ congruent to $r$ modulo $p$. A change to a least-cost class
+among the candidates, including the current class, cannot decrease the
+score for these fixed parameters. We tried classes with low occupancy
+in a seed tuple, varied $a,h$ between sweeps, and broke ties randomly.
+After each sweep we counted long pairs in consecutive windows as in
+Lemma~\ref{lem:compact}. The optimization is heuristic. The certificate
+below is independent of the search path.
+
+\begin{proposition}\label{prop:sweep}
+There is an admissible set $V$ with $110070$ entries in
+$[-626534,732164]$ satisfying
+\[
+\begin{array}{c|rrrrr}
+D&1357566&1357564&1357552&1357550&1357548\\ \hline
+B_D(V)&3628&3652&3740&3753&3768 .
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+The file \texttt{r22\_sweep.json} lists one residue in increasing
+prime order for all $10460$ primes at most $110070$. Strike the
+corresponding progressions from the indicated closed interval.
+Exactly $110070$ points remain. Use all of them as $V$. The exclusions
+prove admissibility since a larger prime has more classes than points.
+For each $D$ visit the surviving $v$ in order, advancing a pointer
+past all $u<v-D$. The sum of the pointer positions, starting at zero,
+is the indicated $B_D$. The supplied \texttt{r22\_sweep\_check.py}
+performs these operations with Python integers and checks the counts
+again by enumerating the pairs from opposite ends.
+\end{proof}
+
+\begin{corollary}\label{cor:sweep}
+For $V$, the hypotheses of Corollary~\ref{cor:weighted} with $m=3$
+at span $1357566$ imply $H_3\le1357566$.
+The hypotheses of Corollary~\ref{cor:norm} applied to $V$ at
+span $1357550$ imply $H_3\le1357550$.
+\end{corollary}
+\begin{proof}
+With the notation of those corollaries the arithmetic is
+\[
+ \rho q-3-3628P>2.70876\cdot10^{-7},\qquad
+ \rho q_*-3-3753P_*>3.8397\cdot10^{-8}.
+\]
+Apply the deletion argument to the corresponding translates of $V$.
+The second span is $230$ less than the span in
+\cite[Section 11.3]{Kapila}. Even the finer price
+$2.12089\cdot10^{-8}$ falls short at the next even span for this set.
+\end{proof}

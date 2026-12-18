@@ -1,0 +1,90 @@
+\section{The numerical margin}
+Write $K_0=2e^\gamma$ and let $\rho$ be the Dickman function:
+$\rho(t)=1$ for $0\le t\le1$ and $t\rho'(t)=-\rho(t-1)$ thereafter.
+The linear sieve equations \cite[(2-5)]{licht} give
+\[
+ s(F(s)-f(s))=K_0\rho(s-1)\qquad(s\ge1)
+\]
+by subtraction and the initial values on $[1,2]$.
+On $[3,4]$ we have $F(s)\ge K_0/4$ and
+$sf(s)\ge K_0(\log 2+(s-3)/3)$.
+In particular both functions exceed $2K_0/9$ there since $\log 2>2/3$.
+Integrating $(sF)'=f(s-1)$ and $(sf)'=F(s-1)$ on successive unit
+intervals propagates this lower bound.
+
+The identity $t\rho(t)=\int_{t-1}^t\rho(v)\,dv$ for $t\ge1$
+follows by differentiation and also implies positivity by a first-zero
+argument. Thus $\rho$ decreases and is convex on $[1,\infty)$,
+since $-\rho(t-1)/t$ is increasing there.
+Use a quarter-step trapezoidal upper sum, with the corner at 1 a mesh point.
+Putting $a_0=\dots=a_4=1$, induction gives
+\[
+ \rho(i/4)\le a_i=\frac{a_{i-4}+2(a_{i-3}+a_{i-2}+a_{i-1})}{2i-1}
+ \quad(5\le i\le20).
+\]
+The last value is $2327194384842209/5937640151728910625<1/2500$.
+It follows that
+\begin{equation}\label{eq:ratio}
+   F(6)/f(6)\le 1+\tfrac34\rho(5)<1+3/10000.
+\end{equation}
+
+For the Maynard integral take all weakly decreasing
+nonnegative integer vectors $\alpha$ of length five and sum at most six.
+Sort first by increasing sum, then lexicographically from largest to smallest
+within a sum. Use the average of the monomials $\boldsymbol t^\alpha$
+over distinct permutations as basis vector, on the unit simplex.
+Take the coefficients, in order,
+\begin{small}
+\begin{verbatim}
+     100000    -2480553    10819083    17078266   -28833023
+ -109318635   -36511387    43223993   207836759   114568365
+  242170352    18283607   -33478695  -201122315  -261124039
+ -295009788  -312683297   -98405210          17    10373437
+   76356524   115422358   139432303    68120184   345308038
+   58177434    58057149    85951710         -68
+\end{verbatim}
+\end{small}
+For each pair of basis indices keep $\alpha$ fixed and average the following
+entries over permutations $\beta$ of the second index. With
+$m=|\alpha|+|\beta|$ and $A=\prod_i(\alpha_i+\beta_i)!$, the entries for
+$I,J$ are
+\[
+ \frac{A}{(5+m)!},\qquad
+ \frac{A}{(6+m)!}\sum_{i=1}^5
+ \frac{(\alpha_i+\beta_i+1)(\alpha_i+\beta_i+2)}
+      {(\alpha_i+1)(\beta_i+1)} .
+\]
+These follow from the simplex integral for monomials, integrating first
+in the chosen coordinate for $J$. Simultaneous permutation invariance
+allows us to fix the first index. Contracting twice with the displayed vector gives
+\[
+ I=\frac{205231914220518089071}{666913927680000},\qquad
+ J=\frac{1235726521181299621811}{2000741783040000}.
+\]
+Hence $J/I>200704/100000$. Smooth symmetric approximation preserves
+this strict inequality by Cauchy--Schwarz and $L^2$ continuity of the
+coordinate integrals.
+
+For this first calculation take $t=3790$ and $\theta=1/2-1/625$.
+Then $\theta+6/t<1/2$ and
+\[
+ \theta\frac{200704}{100000}-1-\frac{3}{10000}
+   =\frac{273}{31250000}>0.
+\]
+By \eqref{eq:may}--\eqref{eq:up} and \eqref{eq:ratio}, the sifted
+sum of $w(T-B)$ is positive for every sufficiently large $N$.
+The argument in the first section gives the preliminary bound $b\le3789$.
+
+\clearpage
+\begin{leanbox}[Scope of the arithmetic checks]{ConferenceNotes.Conf2Round22.Island2}
+The accompanying \texttt{verify.py} reads the coefficients from this
+section and expands the monomials before integrating. It checks both
+moments and the quarter-step recurrence using rational arithmetic.
+The Lean statements \texttt{rough16\_moment} and
+\texttt{rough16\_fraction} compare the resulting fractions with the two
+rational thresholds. The statements \texttt{rough16\_theta},
+\texttt{rough16\_margin} and \texttt{rough16\_implication} cover the
+level inequality, positive surplus and final implication from the bounds
+on $J/I$, $F(6)$ and $f(6)$. The integrations, the analytic sieve estimates
+and the passage to infinitely many primes are outside these Lean statements.
+\end{leanbox}

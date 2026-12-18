@@ -1,0 +1,4 @@
+{
+  "tier": "Exact integers, Python standard library",
+  "framework": "5-simplex, all degree <= 5, endpoint penalty benchmark"
+}

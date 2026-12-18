@@ -1,0 +1,197 @@
+\section{Sharper unconditional bounds on the enlarged simplex}\label{sec:bv-enlarged}
+
+Replacing the unit simplex $\mathcal{R}_k$ of
+Section~\ref{sec:bv-eh-records} by Polymath8b's $\varepsilon$-enlarged
+simplex \cite[Theorem~3.12]{Polymath8b}, tightening the piecewise lower
+bound on $\Psi_1$ via a total-variation decomposition, and switching
+large prime-only tuples from symmetric pairs $\{\pm p\}$ to positive
+primes $(k,Q]$ sharpens all four unconditional peer-reviewed-inputs
+bounds of Theorem~\ref{thm:bv-eh-records} by a further $6\%$ to $8\%$.
+
+\begin{theorem}\label{thm:bv-enlarged}
+Relying exclusively on peer-reviewed published theorems
+(\cite{Bombieri1965,Vinogradov1965},
+\cite[Theorem~3.12]{Polymath8b}, and
+\cite[Theorem~1]{RosserSchoenfeld1962} for $H_5$),
+the multi-prime gap constants satisfy unconditionally
+\[
+\begin{aligned}
+ H_2 &\le H(3\,520) \le 32\,548, &
+ H_3 &\le H(210\,000) \le 2\,813\,242,\\
+ H_4 &\le H(12\,100\,000) \le 222\,748\,368, &
+ H_5 &\le H(715\,000\,000) \le 16\,662\,999\,998.
+\end{aligned}
+\]
+Moreover, under $\mathrm{EH}[1]$, the $H_5$ certificate satisfies
+$Q_{\mathrm{lo}} > 20(1+\varepsilon)$ with $\varepsilon=1/1000$, yielding
+$H_{10}\le H(715\,000\,000)\le 16\,662\,999\,998$ via
+\cite[Theorem~3.12(i)]{Polymath8b}.
+\end{theorem}
+
+Relative to the peer-reviewed journal records of
+\cite[Corollary~1]{Stadlmann2025}
+($396\,504$, $24\,407\,016$, $1\,391\,051\,532$, $77\,510\,685\,234$),
+Theorem~\ref{thm:bv-enlarged} improves all four bounds by factors of
+$12.18\times$, $8.68\times$, $6.25\times$, and $4.65\times$,
+respectively. Among unrefereed $2026$ Bombieri--Vinogradov-only
+preprints, our $H_2\le 32\,548$ improves upon Roeling
+\cite{Roeling2026} ($H_2\le 33\,118$), while Lewulis
+\cite[Theorem~2]{Lewulis2026} reports sharper preprint bounds
+($H_2\le 31\,140$ at $k=3\,438$, $H_3\le 2\,560\,022$ at $k=197\,454$,
+$H_4\le 193\,672\,056$ at $k=10\,995\,550$, and
+$H_5\le 13\,659\,045\,840$ at $k=607\,150\,000$) using degree-$\le 8$
+reciprocal-product polynomials on $(1+\varepsilon)\mathcal{R}_k$.
+Neither \cite{Roeling2026} nor \cite{Lewulis2026} addresses the
+$\mathrm{EH}[1]$ bounds of Theorems~\ref{thm:bv-eh-records}
+and~\ref{thm:bv-enlarged}. Preliminary evaluations indicate that adding
+power-sum coordinates $Z_2,Z_3$ (basis $B_5$) adds approximately
+$+0.0078$ to $Q_{k,\varepsilon}$ at $k=3\,438$ ($8.0052$ vs.\ $7.9974$
+for $B_1$), opening a direct route to surpass \cite{Lewulis2026} on the
+Bombieri--Vinogradov track.
+
+\subsection{Enlarged-simplex trial and total-variation certification}
+By \cite[Theorem~3.12(i)]{Polymath8b}, if $\mathrm{EH}[\vartheta]$ holds
+with $1+\varepsilon < 1/\vartheta$ and the enlarged-simplex ratio
+$M_{k,\varepsilon}$ satisfies $M_{k,\varepsilon} > 2m/\vartheta$, then
+$\mathrm{DHL}[k,m+1]$ holds and $H_m\le H(k)$. Under Bombieri--Vinogradov
+($\mathrm{EH}[\vartheta]$ for every $\vartheta<1/2$), any fixed
+$\varepsilon\in(0,1)$ satisfies $1+\varepsilon < 2 < 1/\vartheta$, so a
+strict lower bound $Q_{\mathrm{lo}}>4m$ on a trial supported on
+$(1+\varepsilon)\mathcal{R}_k$ implies $\mathrm{DHL}[k,m+1]$.
+
+For exact rationals $c,T,\varepsilon>0$ and $a_g\ge 0$, set $b=k-1$,
+$g(t)=(c+bt)^{-1}+a_g$ on $[0,T]$, and $m_2=\int_0^T g(t)^2\,dt$. Let
+$t_1,\dots,t_k$ be independent with decreasing density $f=g^2/m_2$ on
+$[0,T]$, write $S_n=\sum_{i=1}^n t_i$, and take a $128$-cell nonnegative
+step function $\psi(s)=\sum_{r=0}^{127} c_r\mathbf{1}_{[e_r,e_{r+1})}(s)$
+on $[0,1+\varepsilon]$ with $c_r\in 2^{-30}\mathbb{Z}_{\ge 0}$ and
+$1-\varepsilon$ as a knot. Setting $F(t)=\psi(S_k)\prod_{i=1}^k g(t_i)$
+gives
+\[
+ Q_{k,\varepsilon}(F)
+ = \frac{k}{m_2}\cdot
+   \frac{\mathbb{E}_{k-1}\!\left[\mathbf{1}_{S_{k-1}\le 1-\varepsilon}\,\Psi_1(S_{k-1})^2\right]}
+        {\mathbb{E}_k\!\left[\psi(S_k)^2\right]},
+ \qquad
+ \Psi_1(s):=\int_0^T g(t)\,\psi(s+t)\,dt.
+\]
+
+\begin{lemma}[Total-variation monotone bound]\label{lem:tv-split}
+Extend $\psi$ by $0$ on $[1+\varepsilon,\infty)$ and set $c_{-1}=c_{128}=0$.
+Let $u_r=\sum_{j=0}^r \max(c_j-c_{j-1},0)$ and
+$d_r=\sum_{j=0}^r \max(c_{j-1}-c_j,0)$ ($0\le r\le 128$), with
+corresponding step functions $\psi_\uparrow,\psi_\downarrow$ on
+$[0,\infty)$. Then $\psi_\uparrow,\psi_\downarrow$ are nondecreasing,
+$\psi=\psi_\uparrow-\psi_\downarrow$, and for every
+$[u_q,v_q]\subset[0,1-\varepsilon]$ and $s\in[u_q,v_q]$,
+\[
+ \Psi_1(s)
+ \ge \int_0^T g(t)\,\psi_\uparrow(u_q+t)\,dt
+   - \int_0^T g(t)\,\psi_\downarrow(v_q+t)\,dt.
+\]
+\end{lemma}
+\begin{proof}
+Since $g>0$ on $[0,T]$ and $\psi_\uparrow,\psi_\downarrow$ are
+nondecreasing, the two integrals
+$\Psi_\uparrow(s)=\int_0^T g(t)\psi_\uparrow(s+t)\,dt$ and
+$\Psi_\downarrow(s)=\int_0^T g(t)\psi_\downarrow(s+t)\,dt$ are
+nondecreasing in $s$. Hence
+$\Psi_1(s)=\Psi_\uparrow(s)-\Psi_\downarrow(s)
+\ge \Psi_\uparrow(u_q)-\Psi_\downarrow(v_q)$ on $[u_q,v_q]$.
+\end{proof}
+
+We certify $Q_{k,\varepsilon}(F)\ge Q_{\mathrm{lo}}$ independently in
+$35$-digit \texttt{mpmath.iv} interval arithmetic on period $L=4$:
+the denominator uses $\mathbb{E}_k[\psi(S_k)^2]\le \mathbb{E}[\psi(\tilde{S}_k)^2]$,
+the numerator applies Lemma~\ref{lem:tv-split} on a uniform subdivision
+of the active cells ($8$ subintervals per rising cell, $16$ per falling
+cell) and deducts an exact Taylor-series Chernoff wrap-around bound
+$\mathbb{P}(S_{k-1}\ge 4)\le e^{-4\lambda}\mathbb{E}[e^{\lambda t}]^{k-1}$,
+and the omitted Fourier harmonics $|\xi|>2\pi N_h/4$ are bounded via
+$|\phi(\xi)|\le 1-(2\pi/\xi)f(2\pi/\xi)$ (for $2\pi/\xi\le T$) and
+$|\phi(\xi)|\le 2f(0)/\xi$. Table~\ref{tab:bv-enlarged} records all
+four positive margins together with a negative control at $k=3\,380$
+that is cleanly rejected.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\hline
+Case & $k$ & $Q_{\mathrm{lo}}$ & $Q_{\mathrm{lo}}/4 - m$ & Fourier tail & Wrap tail & Sec.~\ref{sec:bv-eh-records} & New bound \\
+\hline
+$H_2$ & $3\,520$ & $8.0038766552$ & $+0.00096916$ & $9.0\cdot 10^{-22}$ & $1.8\cdot 10^{-9}$ & $35\,210$ & $32\,548$ \\
+$H_2$ red & $3\,380$ & $7.9643439693$ & $-0.00891401$ & $7.4\cdot 10^{-22}$ & $2.1\cdot 10^{-9}$ & --- & rejected \\
+$H_3$ & $210\,000$ & $12.0174571216$ & $+0.00436428$ & $2.0\cdot 10^{-20}$ & $3.9\cdot 10^{-12}$ & $3\,033\,456$ & $2\,813\,242$ \\
+$H_4$ & $12\,100\,000$ & $16.0134479679$ & $+0.00336199$ & $6.1\cdot 10^{-20}$ & $2.3\cdot 10^{-17}$ & $242\,183\,402$ & $222\,748\,368$ \\
+$H_5$ & $715\,000\,000$ & $20.0233784308$ & $+0.00584461$ & $2.1\cdot 10^{-19}$ & $5.8\cdot 10^{-23}$ & $17\,844\,000\,000$ & $16\,662\,999\,998$ \\
+\hline
+\end{tabular}
+\caption{Independent $35$-digit \texttt{mpmath.iv} enlarged-simplex
+certificates ($L=4$, exact downward-truncated rationals in
+\texttt{r22\_bv\_hm\_records.json}) and resulting sharpened unconditional
+bounds on $H_2,\dots,H_5$.}
+\label{tab:bv-enlarged}
+\end{table}
+
+\subsection{Sharpened admissible tuples and positive-prime gain}
+The four diameters in Theorem~\ref{thm:bv-enlarged} are verified as
+follows:
+\begin{enumerate}
+\item \textbf{$H_2$ ($k=3\,520$, diameter $32\,548$):}
+The file \texttt{r22\_h2\_3520\_tuple.json} gives the shifts
+in $[-18\,461, 14\,087]$ together with one omitted residue class for
+every prime $p\le 3\,520$ ($491$ primes), verified independently in
+\texttt{r22\_bv\_hm\_verify.py}.
+\item \textbf{$H_3$ ($k=210\,000$, diameter $2\,813\,242$):}
+\texttt{r22\_h3\_210000\_residues.json} supplies $18\,807$ omitted
+residues (shifted Schinzel sieve, $p\le 210\,000$) whose survivors in
+$[258\,394, 3\,071\,636]$ number exactly $210\,000$ including both
+endpoints, verified in \texttt{r22\_bv\_hm\_verify.py}. Any consecutive $209\,000$-element subwindow of this tuple is also
+admissible; the narrowest consecutive subwindow has exact diameter
+$2\,799\,480$, sharpening both the unconditional $H_3$ and the
+$\mathrm{EH}[1]$ $H_6$ bounds derived from $k=209\,000$ in
+Theorem~\ref{thm:bv-eh-records}.
+\item \textbf{$H_4$ ($k=12\,100\,000$, diameter $222\,748\,368$):}
+Taking the first $k$ positive primes strictly greater than $k$ avoids
+$0\pmod p$ for all $p\le k$ and omits the interval $(0,k]$ once rather
+than twice (as in the symmetric prime set $\{\pm p : p>k\}$, saving
+approximately $(2-\log 2)k$). An exact segmented sieve yields
+$[12\,100\,003, 234\,848\,371]$ of exact diameter $222\,748\,368$.
+\item \textbf{$H_5$ ($k=715\,000\,000$, diameter $\le 16\,662\,999\,998$):}
+Applying \cite[Theorem~1, (3.1)--(3.2)]{RosserSchoenfeld1962} to
+positive primes in $(k,Q]$ at $Q=17\,378\,000\,000$ with certified
+rational log bounds $L_k=20\,387\,793/10^6 < \log k$ and
+$L_Q=23\,578\,471/10^6 > \log Q$, exact rational arithmetic gives
+\[
+ \pi(Q)-\pi(k)
+ > \frac{Q}{L_Q}\left(1+\frac{1}{2L_Q}\right)
+ - \frac{k}{L_k}\left(1+\frac{3}{2L_k}\right)
+ > 715\,007\,321 > k.
+\]
+Hence there are at least $k$ odd primes in $[k+1,Q]$, giving an
+admissible $k$-tuple of even diameter at most
+$2\lfloor(Q-k-1)/2\rfloor = 16\,662\,999\,998$.
+\end{enumerate}
+
+The exact rational certificates and standalone verifier
+(\texttt{r22\_bv\_hm\_records.json}, \texttt{r22\_bv\_hm\_verify.py},
+\texttt{r22\_h2\_3520\_tuple.json}, \texttt{r22\_h3\_210000\_residues.json})
+are archived in \texttt{shared/tables/} with SHA-256 digests and pass
+both full verification and the \texttt{--red} falsification check.
+
+\begin{leanbox}[Enlarged-simplex margins and TV-split lemma]{ConferenceNotes.Conf2Round22.Island1}
+Four sorry-free theorems seal the displayed arithmetic and the monotone
+core of Lemma~\ref{lem:tv-split}: \texttt{bv\_enlarged\_margins}
+(all four rational lower bounds $Q_{\mathrm{lo}}/4 > m$ plus rejection
+of the $k=3\,380$ control), \texttt{rs\_h5\_prime\_count\_gap} (the
+rational Rosser--Schoenfeld gap $>715\,007\,321$, red-tested at
+$715\,007\,322$), \texttt{eh\_h10\_check} (the $\mathrm{EH}[1]$
+Theorem~3.12(i) inequality at $\vartheta=99\,899/100\,000$), and
+\texttt{tv\_split\_lower} ($f_\uparrow(u)-f_\downarrow(v)\le
+f_\uparrow(s)-f_\downarrow(s)$ for monotone $f_\uparrow,f_\downarrow$ on
+$\mathbb{R}$ and $u\le s\le v$). The interval enclosures, admissible
+tuples, and Polymath8b/Rosser--Schoenfeld theorems remain separate
+inputs.
+\end{leanbox}

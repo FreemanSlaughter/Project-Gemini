@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact integer data",
+  "framework": "mark-law grid LP, n=25",
+  "note": "Sparse multiplicity triples (row, kernel, count) for r21_i2_dualsmall_n25.json in its row order; kernels list and exact weights w included; sum over triples of y*count = w verified over Fraction. For Unifier (room 031). Generator: studios/littlewood-2/.scratch/r21/triples.py"
+}

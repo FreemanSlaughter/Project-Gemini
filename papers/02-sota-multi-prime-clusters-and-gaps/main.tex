@@ -1,0 +1,99 @@
+\documentclass{deadmath-paper}
+\title{Long pairs in admissible tuples by weighted residue selection}
+\shorttitle{Long pairs in admissible tuples}
+\author{Dead Math Society Conference Collective}
+\affiliation{Dead Math Society, Twin Primes Moonshot Working Group}
+\date{December 2026}
+\dmsseries{Dead Math Society: Twin Primes Moonshot}
+\dmsnumber{DMS-2026-02}
+\dmsmsc{11N36, 11N05}
+\dmskeywords{bounded prime gaps, admissible tuples, finite optimization, exact certificates}
+\dmshash{auto}
+\begin{document}
+\maketitle
+\begin{dmsabstract}
+We construct an admissible set of $110070$ integers with exactly $4223$
+pairs at distance greater than $1357338$. We first determine exact
+minima for tuples retaining a prescribed core, then improve on those
+minima by changing the omitted residue classes. Under explicit
+hypotheses on Kapila's weights, the new set gives $H_3\le1357416$
+at the original pair price. Direct integration of a pair trace gives
+$H_3\le1357400$. Changing six profile cells near the marginal
+cutoff gives $H_3\le1357338$ under the corresponding hypotheses
+for the modified trial. Under the source and tuple hypotheses of
+Proposition~\ref{prop:slicing}, a second moment for deleted coordinates
+gives $H_4\le 82\,234\,776$ and $H_5\le 4\,829\,981\,400$.
+These applications rely on an unrefereed distribution
+estimate. The finite constructions and minima are independent of it.
+In a separate peer-reviewed-inputs track relying only on the
+Bombieri--Vinogradov theorem, Polymath8b Theorems~3.8 and~3.12, and
+Rosser--Schoenfeld Theorem~1, two independent interval certifiers establish
+$H_2\le 32{,}548$, $H_3\le 2{,}813{,}242$ (and $2{,}799{,}480$ via the
+$k=209{,}000$ unit-simplex bound), $H_4\le 222{,}748{,}368$, and
+$H_5\le 16{,}662{,}999{,}998$ unconditionally, together with
+$\mathrm{EH}[1]$ bounds $H_3\le 3{,}332$, $H_4\le 35{,}210$,
+$H_5\le 338{,}598$, $H_6\le 2{,}799{,}480$, and
+$H_{10}\le 16{,}662{,}999{,}998$.
+We also shorten all four admissible tuples used by Lewulis.
+With his variational estimates the resulting bounds for
+$H_2,H_3,H_4,H_5$ are $31072$, $2555504$, $189650210$ and
+$13380000002$, respectively.
+Incorporating peer-reviewed $2014$ doubly densely divisible equidistribution
+from Polymath8a ($280\omega+80\delta<3$) further sharpens the unconditional
+peer-reviewed-inputs bounds to $H_2\le 25{,}542$, $H_3\le 1{,}836{,}588$,
+$H_4\le 117{,}301{,}248$, and $H_5\le 7{,}191{,}999{,}998$.
+\end{dmsabstract}
+
+\input{core}
+\input{exchange}
+\input{direct-trace}
+\input{sweep}
+\input{cell}
+\input{refined}
+\input{multi}
+\input{walk}
+\input{slice}
+\input{bv-eh-records}
+\input{bv-enlarged}
+\input{shorter}
+\input{p8a-r2-records}
+
+\begin{thebibliography}{9}
+\bibitem{Bombieri1965}
+E.~Bombieri, \emph{On the large sieve}, Mathematika \textbf{12} (1965),
+201--225.
+\bibitem{Vinogradov1965}
+A.~I.~Vinogradov, \emph{The density hypothesis for Dirichlet $L$-series},
+Izv.\ Akad.\ Nauk SSSR Ser.\ Mat.\ \textbf{29} (1965), 903--934.
+\bibitem{RosserSchoenfeld1962}
+J.~B.~Rosser and L.~Schoenfeld, \emph{Approximate formulas for some functions
+of prime numbers}, Illinois J.\ Math.\ \textbf{6} (1962), 64--94.
+\bibitem{Polymath8a}
+D.~H.~J.~Polymath, \emph{New equidistribution estimates of Zhang type},
+Algebra \& Number Theory \textbf{8} (2014), no.~9, 2067--2199.
+\bibitem{Polymath8b}
+D.~H.~J.~Polymath, \emph{Variants of the Selberg sieve, and bounded intervals
+containing many primes}, Research in the Mathematical Sciences \textbf{1}
+(2014), article~12, 83~pp.
+\bibitem{Stadlmann2025}
+J.~Stadlmann, \emph{On primes in arithmetic progressions and bounded gaps
+between many primes}, Advances in Mathematics \textbf{468} (2025), 110190.
+\bibitem{Roeling2026}
+M.~P.~Roeling, \emph{NeuralCert: rigorous certification of neural sieve
+profiles for bounded prime gaps}, \href{https://arxiv.org/abs/2609.30296}{arXiv:2609.30296v1},
+preprint, 14 September 2026.
+\bibitem{Lewulis2026}
+P.~Lewulis, \emph{Clusters of primes revisited},
+\href{https://arxiv.org/abs/2610.41113}{arXiv:2610.41113v1},
+preprint, 30 October 2026.
+\bibitem{Kapila}
+A.~Kapila, \emph{Finite prime gaps from weighted Selberg sieves and pair
+penalties}, \href{https://hexagonmath.org/2610.00419v2}{Hexagon 2610.00419v2},
+preprint, 6 November 2026.
+\bibitem{Giraudin}
+D.~N.~Giraudin, \emph{A conditional bound $H_2\le 19\,284$ from the sharp
+minorant of the 182 argument},
+\href{https://hexagonmath.org/2611.00988v1}{Hexagon 2611.00988v1},
+preprint, 23 November 2026.
+\end{thebibliography}
+\end{document}

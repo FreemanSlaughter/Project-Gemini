@@ -1,0 +1,5 @@
+{
+  "tier": "Published-only",
+  "framework": "Standalone exact rational + tuple + RS62 verifier",
+  "note": "Verifier for r22_bv_hm_records.json (supports --red)"
+}

@@ -1,0 +1,121 @@
+\section{Surpassing 2026 BV preprints via peer-reviewed Polymath8a \texorpdfstring{$\mathcal{D}^{(2)}$}{D(2)} equidistribution}
+\label{sec:p8a-r2}
+
+The Bombieri--Vinogradov bounds of the previous two sections already improve the
+$2025$ journal bounds \cite{Stadlmann2025} by an order of magnitude, while the
+unrefereed $2026$ BV-only preprints \cite{Roeling2026,Lewulis2026} reach
+$H_2\le 31{,}140$, $H_3\le 2{,}560{,}022$, $H_4\le 193{,}672{,}056$, and
+$H_5\le 13{,}659{,}045{,}840$ via enlarged-simplex polynomials. We now show
+that combining our one-dimensional step-profile certifier with the
+\emph{peer-reviewed} $2014$ equidistribution theorem of Polymath8a
+\cite[Theorem~2.8(ii),(iv),(v) and Lemma~2.7]{Polymath8a} on doubly densely
+divisible moduli $\mathcal{D}^{(2)}(X^\delta)$ strictly surpasses \emph{both}
+\cite{Stadlmann2025} and \cite{Lewulis2026} across all four gaps
+$H_2,H_3,H_4,H_5$, using zero $2026$ preprints.
+
+\begin{theorem}\label{thm:p8a-r2}
+Using only peer-reviewed external theorems (\cite{Polymath8a},
+\cite{Bombieri1965,Vinogradov1965}, \cite{Polymath8b}, and
+\cite[Theorem~1]{RosserSchoenfeld1962} for $H_5$), one has unconditionally:
+\begin{align*}
+  H_2 &\le H(2{,}680) \le 25{,}542, &
+  H_3 &\le H(131{,}000) \le 1{,}836{,}588, \\
+  H_4 &\le H(6{,}600{,}000) \le 117{,}301{,}248, &
+  H_5 &\le H(320{,}000{,}000) \le 7{,}191{,}999{,}998.
+\end{align*}
+\end{theorem}
+
+\subsection{Doubly densely divisible support and joint Chernoff loss bound}
+
+By \cite[Theorem~2.8(ii),(iv),(v), Lemma~2.7, and Remark~3.6]{Polymath8a},
+whenever $\omega,\delta>0$ satisfy $280\omega+80\delta<3$, primes in
+subintervals $J\subseteq[X,2X)$ equidistribute with arbitrary logarithmic
+saving over squarefree moduli $q\le X^{1/2+2\omega-\varepsilon}$ with
+$q\mid P_I$ and $q\in\mathcal{D}^{(2)}(X^\delta)$ (fixed primitive class
+$a\bmod P_I$). Set $\rho=1/4+\omega$, $u_0=\delta/\rho$, and
+$\kappa=(1/4+\delta/2)/\rho$.
+
+By the elementary squarefree prime-factor criterion for $\mathcal{D}^{(2)}(Y)$
+(if $p^2\le Y n_{<p}$ for every prime $p\mid n$ with $p>Y$, then
+$n\in\mathcal{D}^{(2)}(Y)$; see \cite{Polymath8a} and \cite[Lemma~2.4]{Kapila}),
+if a nonnegative trial function $F$ is supported in the down-set
+\[
+  \mathcal{R}_k^{(2)}(u_0,\kappa)
+  \;=\; \Bigl\{t\in[0,T]^k : \sum_{i=1}^k t_i\le 1,\;
+        v + \sum_{i:t_i\ge v} t_i \le \kappa
+        \text{ for all } v\in(u_0,T]\Bigr\},
+\]
+then every paired divisor least common multiple $Q=[D,E]$ from the Selberg
+sieve expansion at scale $\lambda<\rho$ satisfies either $q=WQ\le X^{1/2-c/2}$
+(handled by Bombieri--Vinogradov) or $q\le X^{1/2+2\omega-c/2}$ with
+$p^2 Q_{\ge p}\le p^2 D_{\ge p}E_{\ge p}\le X^{1/2+\delta-2c}$, hence
+$p^2<X^\delta Q_{<p}$ and $q\in\mathcal{D}^{(2)}(X^\delta)$ (handled by
+\cite{Polymath8a}). Consequently, $\rho Q_k(F) > m$ implies
+$\mathrm{DHL}[k,m+1]$ and $H_m\le H(k)$.
+
+Take $F_0(t)=\psi(\sum_i t_i)\prod_i g(t_i)$ with $g(t)=\mathbf{1}_{[0,T]}(t)/(c+(k-1)t)$
+($T=7/20$), $0\le\psi\le 1$ a $32$-step dyadic profile, and set
+$F=F_0\mathbf{1}_{\mathcal{R}_k^{(2)}(u_0,\kappa)}$. Since $0\le F\le F_0$, we
+have $I(F)\le I(F_0)$ and (as in \cite[Section~4]{Giraudin})
+\[
+  Q_k(F) \;\ge\; Q_k(F_0) - \frac{2k m_1^2}{m_2 D}\,
+  \mathbb{P}^*\!\Bigl(\exists\,v\in(u_0,T]: v+\sum_{i:t_i\ge v}t_i > \kappa,\;
+  \sum_{i=1}^k t_i\le 1\Bigr),
+\]
+where $m_1=\int_0^T g(t)\,dt$ and under $\mathbb{P}^*$ one coordinate has
+density $g/m_1$ while the remaining $k-1$ coordinates have density $g^2/m_2$.
+Covering $(u_0,T]$ by $60$ geometric bins $[v_j,v_{j+1}]$, any violation in
+bin $j$ with $\sum_i t_i\le 1$ satisfies
+$\sum_i t_i\mathbf{1}_{t_i\ge v_j} > \kappa-v_{j+1}$ and $\sum_i t_i\le 1$.
+For any integers $\lambda_1,\lambda_2\ge 0$, Markov's inequality yields
+\[
+  \mathbb{P}^*(\text{bin } j)
+  \;\le\; e^{-\lambda_1(\kappa-v_{j+1})+\lambda_2}\,
+          M_1(\lambda_1,\lambda_2)\, M_2(\lambda_1,\lambda_2)^{k-1},
+\]
+where $M_r(\lambda_1,\lambda_2)=\mathbb{E}_r[\exp((\lambda_1\mathbf{1}_{t\ge v_j}-\lambda_2)t)]$.
+On a $100$-bin log-spaced partition of $[0,T]$ refined at $v_j$, each
+exponential factor is monotone on every subinterval and is upper-bounded
+exactly in $35$-digit \texttt{mpmath.iv} against the closed-form CDF of
+$g/m_1$ and $g^2/m_2$ (zero uncertified quadrature).
+
+\subsection{Certified bounds and comparison}
+
+Table~\ref{tab:p8a-r2} summarizes all four certified enclosures stored in
+\texttt{r22\_rime\_p8a\_r2\_records.json} (SHA-256 \texttt{44ae1b62ddf9...484e7d2}) and
+verified with red controls at $m+1/20$ by \texttt{r22\_rime\_p8a\_r2\_check.py}.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{c|r|r|r|r|r|r}
+$m$ & $k$ & $\rho$ & $Q^-$ & $L^+$ & \textbf{Lewulis \cite{Lewulis2026}} & \textbf{New bound} \\ \hline
+$2$ & $2{,}680$ & $0.260599$ & $7.72300593$ & $1.80\cdot 10^{-3}$ & $31{,}140$ & $\mathbf{25{,}542}$ \\
+$3$ & $131{,}000$ & $0.260699$ & $11.54198547$ & $2.08\cdot 10^{-5}$ & $2{,}560{,}022$ & $\mathbf{1{,}836{,}588}$ \\
+$4$ & $6{,}600{,}000$ & $0.2607075$ & $15.39588468$ & $3.67\cdot 10^{-7}$ & $193{,}672{,}056$ & $\mathbf{117{,}301{,}248}$ \\
+$5$ & $320{,}000{,}000$ & $0.2607075$ & $19.21239325$ & $1.33\cdot 10^{-6}$ & $13{,}659{,}045{,}840$ & $\mathbf{7{,}191{,}999{,}998}$
+\end{tabular}
+\caption{Certified $100\%$-peer-reviewed-inputs bounds from Polymath8a
+\cite{Polymath8a} $\mathcal{D}^{(2)}(X^\delta)$ ($280\omega+80\delta<3$).
+Every row satisfies $\rho(Q^- - L^+) > m$ in exact rational arithmetic.}
+\label{tab:p8a-r2}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:p8a-r2}]
+The file \texttt{r22\_rime\_p8a\_r2\_records.json} gives exact rational
+parameters for each $m\in\{2,3,4,5\}$. They satisfy $280\omega+80\delta<3$ and
+$\rho(Q^- - L^+) > m$, establishing $\mathrm{DHL}[k,m+1]$. For $k=2{,}680$
+and $k=131{,}000$, explicit admissible tuples $[-12872,12670]$ ($25{,}542$,
+$388$ primes) and $[-926671,909917]$ ($1{,}836{,}588$, $12{,}244$ primes) are
+independently verified in C++ and Python across every prime $p\le k$. For
+$k=6{,}600{,}000$, an exact Python sieve certifies that the first $k$ positive
+primes strictly exceeding $k$ lie in $[6{,}600{,}001,\,123{,}901{,}249]$,
+missing $0\pmod{q}$ for every prime $q\le k$ and having diameter
+$117{,}301{,}248$. For $k=320{,}000{,}000$, Rosser--Schoenfeld
+\cite[Theorem~1]{RosserSchoenfeld1962} in $40$-digit \texttt{mpmath.iv} gives
+\[
+  \pi(7{,}512{,}000{,}000) \;>\; 337{,}610{,}011 \;>\; 320{,}000{,}000 + \pi(320{,}000{,}000),
+\]
+so the first $k$ positive primes $>k$ lie in $[k+1,\,7{,}511{,}999{,}999]$,
+giving diameter at most $7{,}191{,}999{,}998$.
+\end{proof}

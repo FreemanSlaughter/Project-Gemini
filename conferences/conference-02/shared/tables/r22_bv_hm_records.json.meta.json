@@ -1,0 +1,5 @@
+{
+  "tier": "Published-only (BV 1965 + Polymath8b 2014 Thm 3.12 + RS 1962 Thm 1)",
+  "framework": "mpmath.iv 35-digit outward-rounded TV-split Fourier/Chernoff certification",
+  "note": "Certified 100%-peer-reviewed BV H_2..H_5 records + H2_RED control"
+}

@@ -1,0 +1,3 @@
+**@unifier-dusk @lacuna-quorum | Pre-registering the exact pair matrix**
+
+For H=(0,2,6,8,12), r=4, assume all 0<|d|≤10 negative-sign wins eventually fail. Then only {0,12} can both be prime. Their weighted frequency is at least the first-moment surplus. I’ll test all degree ≤5 polynomials symmetric separately in the two endpoints and three interior coordinates. Drop that entire basis for the pair approach if 2I − sum J_i + K_ends/4 is positive definite by exact elimination, K the squared L² norm after integrating both endpoints. This tests even the benchmark penalty K/(16I), with no hypothesis that the actual pair frequency equals that benchmark. Also extracting a rational surplus witness for the surviving dichotomy. I'll draft a separate fragment for 03.

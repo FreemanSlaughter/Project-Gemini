@@ -1,0 +1,172 @@
+\section{Two exact minima}
+
+A finite set $T$ of integers is admissible if it misses a residue class
+modulo each prime. For $|T|=K$ it suffices to test primes up to $K$.
+Write
+\[
+ B_D(T)=\#\{(u,v)\in T^2:v-u>D\}.
+\]
+Kapila's pair criterion \cite[Section 7]{Kapila} charges a fixed price for
+each of these pairs. At $K=110070$ the example in \cite[Section 12]{Kapila}
+costs $3639$ pairs at $D=1357780$. We ask how far one can reduce $D$ by
+replacing entries near either end of the set.
+
+Let $T_0$ be the survivors in $[a,b]\cap\mathbb Z$ after removing one
+residue class per prime $p\le K$. We supply the residues in increasing
+prime order in \texttt{r22\_core.json}. They are extracted from the
+\href{https://github.com/a-kapila/maths-proofs/blob/main/prime-gaps/prime_gap_verified_certificates.zip}{data accompanying \cite{Kapila}}
+under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The two lists come respectively from \texttt{abel\_pair/m2\_witness.csv}
+and \texttt{continuation\_next/m3\_witness.csv}. Set
+$C=T_0\cap[a+g,b-g]$ with the following parameters.
+\[
+\begin{array}{r|rrr|r}
+K&a&b&g&|C|\\ \hline
+2305&-2&19870&800&2119\\
+110070&-627106&731876&9000&108638
+\end{array}
+\]
+
+\begin{theorem}\label{thm:core}
+Over all admissible $K$-element sets of integers containing $C$, the
+minimum of $B_D$ is as follows. There is no restriction on the other
+entries.
+\[
+\begin{array}{r|rr}
+K=2305 &D=19842&19840\\ \hline
+\min B_D&7&9
+\end{array}
+\qquad
+\begin{array}{r|rrrr}
+K=110070 &D=1357778&1357776&1357764&1357762\\ \hline
+\min B_D&3632&3643&3737&3757
+\end{array}
+\]
+One set attains all the displayed minima for each $K$.
+\end{theorem}
+
+\section{Reduction to consecutive windows}
+
+\begin{lemma}\label{lem:compact}
+Suppose a finite sorted list $Y$ of distinct integers has diameter at
+most $2D$. If $|Y|\ge K$, then some $K$ consecutive terms minimize $B_D$
+over all $K$-subsets of $Y$.
+\end{lemma}
+\begin{proof}
+Choose a minimizer of least diameter. Suppose it omits a term $x$ strictly
+between its endpoints $l$ and $r$. If $x-l\le D$, replace $l$ by $x$.
+Points to the left of $x$ are within $D$, and
+distances to points to the right decrease. If $x-l>D$, then $r-x\le D$
+and we replace $r$ by $x$ by the reflected argument. Either operation
+contradicts minimality of the diameter.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:core}]
+For $K=2305$ replace $-2$ in $T_0$ by $19884$. For $K=110070$ use
+\[
+\begin{aligned}
+ T_-&=\{-627106,-627098,-627086,-627056\},\\
+ T_+&=\{-627034,731716,731872,731882\},\\
+ T&=(T_0\setminus T_-)\cup T_+ .
+\end{aligned}
+\]
+The checker verifies cardinality, containment of $C$, and an omitted
+class for each of the $342$ or $10460$ primes, respectively. Counting
+the terms $v>u+D$ for each $u$ gives the upper bounds.
+
+For the converse write $C=\{c_0<\cdots<c_{s-1}\}$ and let $D_*$ be the
+largest threshold in the appropriate table. Choose $L=10$ or $3800$,
+respectively. Any competing set with $B_D\le L$ lies in
+\[
+ I=[c_{s-1-L}-D_*,\,c_L+D_*].
+\]
+Indeed, one point outside would already contribute $L+1$ long pairs
+against the opposite end of $C$. The two intervals are $[-894,20740]$
+and $[-682522,787630]$. Both meet the diameter condition of
+Lemma~\ref{lem:compact} at every threshold used.
+
+For each prime where $C$ misses just one residue, strike that class from
+$I$. This fixes $101$ and $1900$ classes, respectively. At the following
+additional primes branch over all choices of one omitted class from
+the indicated lists of holes in $C$.
+\[
+\begin{array}{r|r|l}
+K&p&\text{holes}\\ \hline
+2305&547&19,324\\ \hline
+110070&13009&3106,8112\\
+&15383&3607,14451\\
+&15497&10766,12958\\
+&15881&7888,12868\\
+&17383&3412,3482,14919
+\end{array}
+\]
+Every competing set lies in at least one of the resulting two or
+$2^4\cdot3=48$ lists. We may now drop both core containment and the
+remaining residue constraints for a lower bound. This relaxation is
+important because window compression need not preserve the core.
+
+For each list $y_0<\dots<y_{n-1}$ compute $h_j=\#\{r:y_r<y_j-D\}$.
+The window starting at $i$ costs
+$\sum_{j=i}^{i+K-1}\max(0,h_j-i)$.
+The positive terms form a suffix beginning at the first $y_j>y_i+D$,
+so prefix sums give every window cost. The smallest costs across the
+lists equal the upper bounds in the theorem. The supplied
+\texttt{r22\_core\_check.py} performs both computations using Python
+and NumPy. Its largest prefix sum is bounded by $|I\cap\mathbb Z|^2<2^{42}$.
+\end{proof}
+
+\newpage
+\section{The analytic threshold}
+
+Let $p_n$ denote the $n$th prime and $H_m=\liminf_n(p_{n+m}-p_n)$.
+The next implication isolates the dependence on unrefereed estimates.
+Giraudin \cite[page 1]{Giraudin} already mentions a public discussion of
+$19842$ for $H_2$.
+
+\begin{corollary}\label{cor:weighted}
+For either witness above, assume that on translates by integers
+$n\in[X,2X]$ there are probability weights for arbitrarily large $X$
+under which the expected number of prime entries is at least
+$\rho q-o(1)$ and every specified long pair is jointly prime with
+probability at most $P+o(1)$. Use the corresponding constants from
+\cite[Section 11]{Kapila}, interpreted as exact rationals.
+\[
+\begin{array}{c|c|c|c}
+m&\rho&q&P\\ \hline
+2&151314221527744373/2^{59}&7.61991945321770&1.986930449098\cdot10^{-5}\\
+3&9457552011682609/2^{55}&11.42888323139851&2.185545128531\cdot10^{-8}
+\end{array}
+\]
+Then $H_2\le19842$ or $H_3\le1357778$, respectively.
+\end{corollary}
+\begin{proof}
+In each translate delete one prime endpoint from every long prime pair,
+counting a repeated deletion only once. The remaining primes fit in
+length $D$. Their expected number is at least $\rho q-B_D P-o(1)$.
+The strict pair budgets $(\rho q-m)/P$ lie in $(7,8)$ and $(3640,3641)$,
+respectively. Hence some translate contains at least $m+1$ primes within
+length $D$ for arbitrarily large $X$.
+\end{proof}
+
+\begin{leanbox}[Rational margin]{ConferenceNotes.Conf2Round22.Island1}
+For $m=3$, \texttt{h3\_1357778\_margin} proves
+$\rho q-3-3639P>304668/10^{13}$.
+Our count $3632$ leaves an additional $7P$. The formal statement
+covers the arithmetic only.
+\end{leanbox}
+
+At the displayed prices the respective counts $9$ and $3643$ rule
+out the next even span for this criterion with the prescribed cores.
+For example, at $K=110070$ and fixed $\rho q$ the exact condition
+on an improved pair price at $D=1357764$ is
+\[
+ P<\frac{\rho q-3}{3737}.
+\]
+The right side lies between $2.12904\cdot10^{-8}$ and
+$2.12905\cdot10^{-8}$. The same argument at $D=1357762$ replaces
+$3737$ by $3757$. Thus even a small change in the analytic estimate
+can affect which of the spans is accessible.
+
+Theorem~\ref{thm:core} is independent of those estimates. The analytic
+route of \cite[Theorem 2.3]{Kapila} invokes a preprint on triply densely
+divisible moduli. We leave the weight hypotheses explicit.

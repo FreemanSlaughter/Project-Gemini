@@ -1,0 +1,145 @@
+\section{Three shells at distance sixteen}\label{sec:shell}
+
+\begin{theorem}\label{thm:shell}
+The conclusion of Theorem~\ref{thm:main} also holds for
+$(t,b_0)=(532,17),(540,15),(700,13)$.
+\end{theorem}
+
+We use the fact that, in the absence of a prime pair, $T$ takes only
+the values zero and one. This lets us recover mixed prime terms from
+nonnegative sequences. A short divisor in one factor of a product
+then leaves room for a long divisor in the other.
+
+\subsection{A difference of squares}
+We may assume $T\le1$ throughout each sufficiently large dyadic
+interval, since otherwise a fixed prime pair occurs infinitely often.
+Set $\beta=1/4-10^{-8}$ and $R=N^\beta$. For a profile $P$ use the
+linear divisor sum of Section~2, including the residue class indicator,
+as its amplitude. Its square is the weight for $P$. Use this same $R$
+for every profile. A profile supported on $\sum x_i\le v$ gives
+coefficients supported on $\prod d_i\le R^v$ by the sum over multiples
+in \cite[Proposition 4.1]{may}.
+
+Normalize the degree-ten polynomial $G$ above by $I(G)=1$. Put
+$G_v=G\ind_{\sum x_i\le v}$ and
+\[
+ (v_0,v_1,v_2,v_3)=(1-20/t,1-6/t,1-2/t,1),\qquad
+ P=G_{v_0},\qquad Q_i=c_i(G_{v_i}-G_{v_{i-1}}).
+\]
+Here $c_i$ are scalar coefficients local to this section.
+Write $g,h_i$ for the amplitudes of $P,Q_i$, and $w_*=(g+\sum_i h_i)^2$.
+We first use smooth approximations inside the indicated regions.
+All displayed moments pass to the limit by $L^2$ continuity, and
+the strict margins allow fixed sufficiently close approximations.
+
+For $\alpha_i>0$ let
+\[
+ D_i=\left(\sqrt{\alpha_i}g-\frac{h_i}{2\sqrt{\alpha_i}}\right)^2,
+ \qquad
+ C_i=\left(\sqrt{\alpha_i}g+(2T-1)
+             \frac{h_i}{2\sqrt{\alpha_i}}\right)^2.
+\]
+Since $(2T-1)^2=1$, we have $C_i=D_i+2Tgh_i$.
+With $A=\sum_{j\le b_0,\ j\ {\rm odd}}g_j(n+r)$ as in
+Section~\ref{sec:buch}, on the sifted set
+\[
+ (T-1+A)w_*\ \ge\
+ Tg^2+\sum_i C_i+A w_*-\left(w_*+\sum_i D_i\right).
+\]
+The difference is $T(\sum_i h_i)^2$. The left side is positive
+only for a desired shift.
+
+\subsection{Levels and main terms}
+Write $I(P,Q),J(P,Q)$ for the bilinear forms in \eqref{eq:may}.
+We measure the sums in units of $X_0V$, where
+\[
+ X_0=\varphi(W)^5N(\log R)^5/W^6,\qquad V=V_0V_1.
+\]
+Lower sieve $Tg^2$ at depth $10$ and $C_i$ at depths
+$(s_1,s_2,s_3)=(13/2,11/2,5)$. Upper sieve the ordinary
+squares at depth $12$. Indeed
+\[
+  2\beta v_0+10/t<1/2,\qquad
+  \beta(v_0+v_i)+s_i/t<1/2,\qquad 2\beta+12/t<1.
+\]
+Only the mixed term of $C_i$ requires distribution of primes.
+In \eqref{eq:model} its modulus for the prime in slot $j$ is at most
+$W R^{v_0+v_i}z^{s_i}N^{o(1)}$ because the two divisor tuples have
+these separate supports. Thus the same multiplicity and
+Bombieri--Vinogradov estimates apply. At the unsifted level use
+polarization of \eqref{eq:may} at the common radius $R$,
+which is valid since $2\beta<1/2$.
+
+For clarity, the small-prime step for a signed mixed term uses an
+asymptotic in both directions. In the prime model apply the
+exponential moment argument following \eqref{eq:moment} to the
+same sum $Z$ over hits. The hit probability is at most $5/(\ell-1)$,
+so the same tail estimate holds with $1/\ell$ replaced by
+$1/(\ell-1)$ in the probability bound. The correction product for
+avoidance below $Y$ is $1+O(\eta)$ off this tail and is at most
+$O(\log Y)$ everywhere by Mertens' theorem. The absolute mixed
+amplitude is at most $(g^2+h_i^2)/2$, so \eqref{eq:moment} controls
+the exceptional contribution. The model expectations of both squares
+after multiplication by the prime normalization are $O(X_0)$ by
+\eqref{eq:model} at $q=1$ and \eqref{eq:may}. Let $\eta$ tend to zero.
+This proves that the small-prime main term for $Tgh_i$ is
+$V_0X_0(\beta J(P,Q_i)+o(1))$. The truncation and large-prime
+absolute error estimates use the same square majorant in the model.
+In the truncation on integers the omitted mixed sum is bounded
+using the ordinary squares since $T\le1$, and their counting errors
+are allowed at all these depths. This gives the aggregate remainder
+estimate for $C_i$ by addition. The linear sieve is applied to $C_i$
+itself, which is nonnegative.
+
+Set $K_0=2e^\gamma$, $\bar f=f/K_0$, $\bar F=F/K_0$, and put
+\[
+ B_i=\alpha_i I(P)+I(Q_i)/(4\alpha_i),\qquad
+ B=I(P)+\sum_i I(Q_i).
+\]
+These are the ordinary masses of $D_i,w_*$ by disjoint supports.
+By \eqref{eq:good} for the full profile and the preceding bounds,
+the lower limit of the normalized score, now in units $K_0 X_0 V$,
+is at least $\mathcal L+\mathcal H-\mathcal U$, where
+\begin{align*}
+ \mathcal L&=\bar f(10)\beta J(P)
+    +\sum_i\bar f(s_i)\big(B_i+2\beta J(P,Q_i)\big),\\
+ \mathcal H&=B S_{b_0}(t)/(2t),\qquad
+ \mathcal U=\bar F(12)\left(B+\sum_i B_i\right).
+\end{align*}
+
+\subsection{Rational verification}
+For a pair of monomials with exponents $a,b$, let $n=6+|a|+|b|$.
+Truncating the first at $v$ and the second at $w\ge v$ multiplies
+their ordinary entry by $v^{n-1}$. For the prime entry in coordinate
+$i$ replace the unit-radius entry by its product with
+\[
+ \sum_{\ell=0}^{b_i+1}
+ \binom{b_i+1}{\ell}
+ \frac{(n)_\ell}{(a_i+b_i+2)_\ell}\,
+ v^{n-\ell}(w-v)^\ell ,
+\]
+with falling factorials. Indeed, in the remaining coordinates of
+sum $y$, expand $(w-y)^{b_i+1}$ about $v-y$ and integrate each
+term by the same Dirichlet integral as for the degree-ten certificate.
+
+The following choices list $1000\alpha$ and $1000c$.
+The final three columns are lower, lower and upper bounds respectively
+in units of $10^{-12}$.
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\hline
+$t$ & $1000\alpha$ & $1000c$ & $\mathcal L$ & $\mathcal H$ & $\mathcal U$\\
+\hline
+532 & $(80,41,28)$ & $(913,906,882)$ & 218564323030 & 139388124620 & 357949171801\\
+540 & $(78,40,28)$ & $(916,909,885)$ & 218287721636 & 139425142939 & 357704777394\\
+700 & $(69,36,24)$ & $(934,927,899)$ & 210516558746 & 139597221121 & 350112497432\\
+\hline
+\end{tabular}
+\end{center}
+The script \texttt{verify\_shell.py} uses the preceding monomial
+formula, the degree-22 sieve enclosures on half-unit cells and
+the odd-count recurrence of Section~\ref{sec:buch}.
+The margins in the same units are at least $3275849$, $8087181$
+and $1282435$, respectively. This proves Theorem~\ref{thm:shell}
+by the finite choice of shifts and factor counts.

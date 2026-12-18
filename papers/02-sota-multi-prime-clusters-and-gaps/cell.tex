@@ -1,0 +1,113 @@
+\section{Changing one step of the trial}\label{sec:cell}
+
+The first-moment cutoff $\tau=2-\sigma$ singles out a useful perturbation.
+Keep $g$ unchanged and replace $P$ by $P'=P+h$ in the notation of
+Section~\ref{sec:direct}. In the variable $x=2^{21}(s-\tau)$ take
+\[
+\begin{array}{c|rrrr}
+ x &[34,134)&[134,334)&[334,863)&[863,1323)\\ \hline
+ 10^6h(s)&-370&-160&0&150
+\end{array}
+\]
+and set $h=0$ elsewhere. This divides one cell of the original trial
+into four. It preserves the integral of the constant coefficient.
+Write $L=\mathcal M P$ and $d=\mathcal M h$. The change in the scaled
+numerator before the arithmetic restriction is exactly
+\[
+ E=\frac{k}{m_2}\mathbb E_{k-1}
+ \left[\mathbf 1_{S\le\tau}d(S)\bigl(2L(S,Z)+d(S)\bigr)\right].
+\]
+This identity lets us use the original numerator lower bound and
+compute only the difference, even when $E$ is small.
+
+\subsection{Signed integration}
+Here are details of the enclosures in \texttt{r22\_h3\_cell.py}.
+Use $N=2^{18}$. As in Section~\ref{sec:direct}, enclose every
+coefficient of $L$ by a single convolution, using two bin widths
+for the step argument. To enclose $d(s)$, integrate $h(y)g(y-s)$
+over $s\le y\le s+T$. When the full step is present, $d$ is decreasing
+as $s$ increases. Indeed the kernel derivative $b/(c+b(y-s))^2$
+is decreasing in $y$, and the negative part of $h$ precedes its
+positive part of equal mass. The endpoint integrals use only logarithms,
+since the constant term of $g$ cancels. When the upper limit clips
+the step, use the interval centered at zero with radius
+\[
+ 370\cdot10^{-6}\frac{1289}{2^{21}}g(T-10^{-3}).
+\]
+The width of the step plus one bin is less than $10^{-3}$, so this
+also covers a transition bin. We include zero in the bin crossing
+$\tau$.
+
+For the norm and $E$, use period 8 and $M=16384$ positive frequencies
+$\omega_j=\pi j/4$. The same tail argument with period length $8/j$
+gives a bound $2\cdot10^{-50}$. For $E$ we need pointwise enclosures
+of the densities of the moments, since their linear combination
+can change sign. With Fourier moments $w_j$ as before, evaluate the
+truncated density at each bin midpoint and divide by $N$. Enlarge
+the radius by
+\[
+ \frac{2\cdot10^{-50}}{N}+
+ \frac{1}{8N^2}\sum_{j=1}^M\omega_j |w_j| .
+\]
+This follows by differentiating the finite sum and moving at most
+$1/(2N)$ from the midpoint. Thus all coefficients, densities and
+$d(s)$ can be combined by interval arithmetic before summation.
+
+For the signed calculation we must account for the copies at $S\ge8$.
+Direct integration gives $\mathbb E_k e^{12S}<1.6\cdot10^{10}$.
+For $n=k,k-1$ and $j=2,4$ this implies
+\[
+ \mathbb E_n[S^j\mathbf 1_{S\ge8}]
+ \le 1.6\cdot10^{10}\,8^j e^{-96}.
+\]
+The program checks that for either profile the sum of the maximum
+absolute heights divided by $T^{|A|}$ is below 14. Hence for $S\ge8$
+the wrapped profile with the original power sums is bounded by $14S^2$,
+and with one additional coordinate by $14(S+1)^2$. Since
+$\int g<10^{-3}$, $m_2>10^{-4}$ and $|h|\le370\cdot10^{-6}$,
+the copies change the norm and $E$ by less than $10^{-23}$ each.
+For the pair integral we retain period 4 and use nonnegativity as before.
+
+\subsection{Application to the weighted residue search}
+Write $D'$ and $R'$ for the norm and unnormalized pair integral of the
+new trial before restriction. The resulting enclosures are
+\[
+ \begin{aligned}
+  0.00001615136094 &<D'<0.00001615136095,\\
+  E&>6.972\cdot10^{-10},\qquad R'<3.427518\cdot10^{-13}.
+ \end{aligned}
+\]
+We assume the probability of a forbidden vector with $S\le\sigma$
+under the original independent law is at most $4\cdot10^{-54}$,
+using \texttt{mpfr\_support/m3\_support\_mass.json} of \cite{Kapila}.
+This law and the support test are unchanged. Since $|P'|\le14\sigma^2<15$
+on the support, the removed squared mass is below $10^{-51}$.
+By Cauchy--Schwarz the map $\sqrt{k/m_2}\,\mathcal M$ has operator
+norm at most $\sqrt{kT}$ between the probability spaces. Thus the
+absolute change in the scaled numerator from restriction is at most
+$2kT\sqrt{D'\cdot10^{-51}}<10^{-20}$.
+
+\begin{corollary}\label{cor:cell}
+Assume the original single-marginal numerator lower bound of
+Section~\ref{sec:direct}, the forbidden-vector bound above and the
+first-moment and pair inequalities of \cite[Sections 3 and 8]{Kapila}
+for the modified restricted trial on $V$. Then $H_3\le1357514$.
+\end{corollary}
+\begin{proof}
+Using $m_2<0.000104646101528713$ gives a lower bound for the quotient
+\[
+ \frac{k(1.75495584599945\cdot10^{-13})/m_2
+         +6.972\cdot10^{-10}-10^{-20}}
+ {0.00001615136095}>11.42890502=:q' .
+\]
+Lemma~\ref{lem:trace-cut} with $R'$ gives a price below
+$P_*=2.12214\cdot10^{-8}$. The list of Proposition~\ref{prop:sweep}
+has $4018$ long pairs at $1357514$ and $4028$ at $1357512$ by the
+same counting rule. The script checks both counts against the same
+tuple hash. Since
+\[
+ \rho q'-3-4018P_*>1.4372\cdot10^{-8},
+ \qquad \rho q'-3-4019P_*<0,
+\]
+the deletion argument gives the stated span.
+\end{proof}

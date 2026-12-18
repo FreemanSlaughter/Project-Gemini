@@ -1,0 +1,78 @@
+\section{Shorter tuples at four dimensions of Lewulis}\label{sec:shorter}
+
+The four estimates in \cite[Table~2]{Lewulis2026} separate a
+variational calculation from a finite choice of translates. We improve
+the latter in every row of \cite[(18)]{Lewulis2026}. Write $H(k)$ for
+the least diameter of an admissible $k$-tuple.
+
+\begin{proposition}\label{prop:shorter}
+The following upper bounds hold for $H(k)$.
+\[
+\begin{array}{r|r|r|r}
+ k & \text{Lewulis (18)} & \text{Here} & \text{Decrease}\\ \hline
+3438&31140&31072&68\\
+197454&2560022&2555504&4518\\
+10995550&193672056&189650210&4021846\\
+607150000&13659045840&13380000002&279045838
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+For the first two rows, we varied the starting point and cutoff of
+a shifted greedy sieve, varying the order of the classes in a tie.
+The file \texttt{r22\_short.json} supplies one excluded residue per prime
+through $k$, in increasing prime order. Strike these classes from
+$[3142,34214]$ and $[-1175248,1380268]$, respectively.
+The lists have $3438$ and $197455$ survivors. Taking the narrowest
+consecutive $k$ gives the first two diameters, as verified in
+\texttt{r22\_short\_check.py}.
+
+For the third row use the points $2(j-u)$ for $0\le j\le 2u$,
+where $u=48418000$. For each odd prime $p\le560000$ delete the
+indices $j\equiv u\bmod p$. This leaves $11427352$ points.
+For each successive prime $p$ up to $k$, delete the least populated
+index class among $0,\ldots,8191$ modulo $p$, breaking ties by the
+smaller index. Since $p$ is odd, this also excludes one class of
+points. Stopping a scan when a class is empty, or stopping a
+count when it reaches the best count so far, preserves the choice.
+Exactly $68027$ of these primes require a nonempty deletion.
+Of the $11226289$ remaining points, exactly $10995550$ lie in
+$[-96809386,92840824]$.
+
+For the fourth row, let $a=95000000$ and $u=6690000001$. Form
+\[
+ Y=\{\pm p : p\ \text{prime},\ a<p\le u\}.
+\]
+For each prime $a<q\le k$ test the even residues $r=2,4,\ldots,1024$
+against the original set $Y$. If every tested class occurs, mark
+both $q$ and $-q$ for removal. This makes the zero class vacant
+modulo $q$, since no other member of $Y$ is divisible by $q$.
+Otherwise the empty class stays empty. All primes up to $a$ already
+miss zero. To test $r$, it suffices to check $v\pm r$ for primality
+in $(a,u]$ at positive odd multiples $v$ of $q$ up to $u+r$.
+Indeed $q>r$, and both signs of every prime are present.
+An odd-number Eratosthenes sieve gives $|Y|=609254368$.
+Of $26188834$ tested primes, $984935$ require removal, leaving
+$607284498$ points. Take any $k$ of them.
+
+The last two computations are reproduced by compiling
+\texttt{r22\_large\_check.cpp} with a C++17 compiler and running
+with argument $4$ or $5$, respectively. In each row primes larger
+than $k$ miss a class by cardinality.
+\end{proof}
+
+\begin{corollary}
+Assume for any one row that $M_{k,\varepsilon}>4m$ at the
+corresponding parameters of \cite[Table~2]{Lewulis2026}, where
+$m=2,3,4,5$ in order and
+$\varepsilon=0.004,0.0001,0.00001,0.00001$, respectively.
+Then $H_m$ is at most the corresponding entry in the third column.
+\end{corollary}
+\begin{proof}
+The enlarged-simplex criterion gives $\mathrm{DHL}[k,m+1]$.
+Apply it to the relevant tuple in Proposition~\ref{prop:shorter}.
+The resulting translates each contain at least $m+1$ primes in
+the stated span. The four finite computations do not establish the
+variational hypotheses.
+\end{proof}

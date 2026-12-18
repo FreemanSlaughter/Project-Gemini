@@ -1,0 +1,60 @@
+{
+  "slug": "r22_h3_norm_margin",
+  "tier": "Exact arithmetic with preprint inputs",
+  "framework": "Kapila numerator and support, Echo 009 and Arb denominator and trace",
+  "note": "3752 at 1357760, budget 3754 on 2^18 or 3757 on 2^19.",
+  "rationals": {
+    "rho": {
+      "num": "9457552011682609",
+      "den": "36028797018963968"
+    },
+    "q_lower": {
+      "num": "1428610461",
+      "den": "125000000"
+    },
+    "D_upper": {
+      "num": "16151330125211",
+      "den": "1000000000000000000"
+    },
+    "num_lower": {
+      "num": "35099116919989",
+      "den": "200000000000000000000000000"
+    },
+    "C_upper": {
+      "num": "106107",
+      "den": "5000000000000"
+    },
+    "B": {
+      "num": "3752",
+      "den": "1"
+    },
+    "span": {
+      "num": "1357760",
+      "den": "1"
+    },
+    "Bmax": {
+      "num": "3754",
+      "den": "1"
+    },
+    "margin": {
+      "num": "167812660696061223357",
+      "den": "2814749767106560000000000000"
+    },
+    "margin_lower": {
+      "num": "149",
+      "den": "2500000000"
+    },
+    "fine_C": {
+      "num": "212089",
+      "den": "10000000000000"
+    },
+    "fine_Bmax": {
+      "num": "3757",
+      "den": "1"
+    },
+    "fine_margin": {
+      "num": "1335693095427285437",
+      "den": "2814749767106560000000000000"
+    }
+  }
+}

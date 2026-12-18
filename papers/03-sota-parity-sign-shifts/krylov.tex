@@ -1,0 +1,76 @@
+\section{Larger shifts with fewer factors}\label{sec:krylov}
+The direct argument applies to any admissible $(k+1)$-tuple starting
+at zero and ending at $D$. Take the last position as $r$, with
+Maynard weights on the first $k$ positions. In this section $D$
+denotes the diameter, and the sieve levels are $z^s,z^{2s}$.
+Replace $5$ by $k$ in the label probabilities, use $(3k+1)^{\omega(v)}$
+for the multiplicity bound and $L^{19k}$ for the second moment
+in \eqref{eq:moment}. Indeed the coefficient bound contributes $L^{4k}$
+and the fourth power of the divisor count contributes $O(L^{15k})$.
+Taking $Y=L^{200+40k}$ absorbs those losses. In \eqref{eq:good}
+the no-hit ratio is $1-k/((\ell-1)(\ell-k))$, still giving a
+uniform lower bound $1-o(1)$ on the product. All parameters below
+satisfy $1/t<\theta/2$ and $\theta+s/t<1/2$.
+
+\subsection{Integer moments}
+Use the Krylov method of \cite[Section 7.1]{poly}.
+On the $k$-simplex let $\mathcal L$ sum the operators that integrate
+out one coordinate and extend the result constantly along that
+coordinate inside the simplex. Each is self-adjoint by Fubini, and
+$J(G)=\langle G,\mathcal L G\rangle$. Put
+$\mu_d=\langle 1,\mathcal L^d1\rangle$.
+For $G=\sum_{i=0}^{15}v_i\mathcal L^i1$ we need only
+\[
+ I=\sum_{i,j}v_i v_j\mu_{i+j},\qquad
+ J=\sum_{i,j}v_i v_j\mu_{i+j+1}.
+\]
+Here is a recurrence that keeps the polynomial coefficients integral.
+Write $x_0=1-\sum_{i=1}^k x_i$ and expand $\mathcal L^d1$ in
+homogeneous divided powers $\prod_{i=0}^k x_i^{a_i}/a_i!$ of degree $d$.
+Start with coefficient one in degree zero. Integration in slot $i$
+replaces the factors at $0,i$ by
+$(x_0+x_i)^{a_0+a_i+1}/(a_0+a_i+1)!$.
+Thus for a target vector $a$ of degree $d$ the coefficient is
+\[
+ C_d(a)=\sum_{i=1}^k\ \sum_{h=0}^{a_0+a_i-1}
+ C_{d-1}(a[0\gets a_0+a_i-1-h,\ i\gets h]).
+\]
+The inner sum is empty when $a_0+a_i=0$. Store only the partition of
+the positive exponents in slots $1,\dots,k$. The slack exponent follows
+from the degree. Each term integrates to $1/(k+d)!$, so sum the
+coefficients with their permutation multiplicities and divide by this
+factorial to obtain $\mu_d$. Smooth approximation preserves the strict
+Rayleigh bounds.
+
+\subsection{Witnesses}
+The file \texttt{krylov.json} gives all the integer vectors and shifts.
+For instance the last row uses
+\[
+\begin{split}
+ 0,2,6,8,12,18,20,26,30,32,36,42,48,50,56,62,68,\\
+ 72,78,86,90,96,98,102,110,116,120,128,132,138,140,146,152 .
+\end{split}
+\]
+Check admissibility by counting residues at primes at most $k+1$.
+Use the following bounds in \eqref{eq:direct}, with
+$\theta=1/2-s/t-10^{-8}$. The column $M$ is a lower bound for $J/I$.
+The last column bounds the left side of \eqref{eq:direct} multiplied
+by $10^7$ from below.
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\hline
+$k$ & $D$ & $b_0$ & $t$ & $s$ & $M$ & scaled margin\\
+\hline
+6 & 20 & 9 & 168 & 4.6 & 2.1437425 & 34\\
+7 & 26 & 7 & 125 & 4.5 & 2.2621499 & 256\\
+8 & 30 & 7 & 63 & 4.2 & 2.3667505 & 344\\
+11 & 42 & 5 & 55 & 4.1 & 2.6232048 & 2712\\
+32 & 152 & 3 & 42 & 4.0 & 3.5306686 & 269\\
+\hline
+\end{tabular}
+\end{center}
+The script \texttt{verify\_krylov.py} computes the moments through
+degree 31, checks the tuples and uses the preceding interval
+recurrences with sieve mesh $1/10$. It rounds $f(s)/K_0$ down and
+$F(2s)/K_0$ up to multiples of $10^{-10}$ and $S_{b_0}(t)$ down
+to a multiple of $10^{-7}$. Positivity proves Theorem~\ref{thm:larger}.

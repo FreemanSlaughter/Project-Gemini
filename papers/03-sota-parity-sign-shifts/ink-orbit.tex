@@ -1,0 +1,40 @@
+\section{A degree-ten certificate for the five positions}
+On the unit simplex in five variables take the polynomial $G$ whose
+coefficients are in \texttt{r22orbit5\_10.json}. Each of the 113 sorted
+exponent vectors of total degree at most ten denotes the sum over its
+distinct permutations. The file assigns one integer coefficient per sum.
+Roeling \cite[p.~23]{roeling} reports $M_5\ge2.0071443298$ in this
+same space. We give an independent integer witness for the precision
+needed here.
+
+For monomials with exponent vectors $a,b$, set $c=a+b$ and
+$t=6+\sum_i c_i$. Write $I$ for the squared norm and $J$ for the
+sum of the squared norms of the five coordinate integrals. Their bilinear
+entries are
+\[
+ I_{ab}=\frac{\prod_i c_i!}{(t-1)!},\qquad
+ J_{ab}=\frac{I_{ab}}{t}\sum_{i=1}^5
+ \frac{(c_i+1)(c_i+2)}{(a_i+1)(b_i+1)}.
+\]
+Indeed, integrating the two monomials separately in coordinate $i$
+gives the remaining simplex slack to the power $c_i+2$ divided by
+$(a_i+1)(b_i+1)$. The Dirichlet integral gives the displayed ratio.
+By simultaneous permutation symmetry one can fix $a$, sum over the
+orbit of $b$, and multiply by the size of the orbit of $a$.
+
+Scale both matrices by $26!\operatorname{lcm}(1,\ldots,11)^2$.
+The resulting integer forms satisfy
+\[10^7J(G)>20071443I(G)>0.\]
+Approximation by smooth interior cutoffs preserves this strict inequality
+since each coordinate integration is an $L^2$ contraction.
+
+Under the depth-six criterion $F(6)/f(6)\le 1.0003$, set
+$\theta=1/2-6/3681-10^{-7}$. The surplus is positive since
+\[
+ \theta\,\frac{20071443}{10^7}-\frac{10003}{10000}
+ =\frac{13105779813}{40900000000000000}.
+\]
+With $z=(3N)^{1/3681}$ the level condition $\theta+6/3681<1/2$
+holds. An integer below $3N$ whose prime factors are all at least $z$
+has fewer than 3681 factors counted with multiplicity.
+An odd count is therefore at most 3679.

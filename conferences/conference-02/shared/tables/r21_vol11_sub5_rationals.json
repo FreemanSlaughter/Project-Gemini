@@ -1,0 +1,48 @@
+{
+  "slug": "r21_vol11_sub5_rationals",
+  "tier": "Published external inputs: Lichtman (2025 ANT 19 Prop. 5.4, Prop. 5.5, Cor. 5.6 (5.24)/(3.14)/(3.15), Thm. 1.1 10/17 on corr only) + Maynard II 7/12 (unmodified corr) + Fouvry 1987 Cor. 2(ii)/Cor. 5 + Maynard I Cor. 1.2 (zero Pascadi)",
+  "framework": "Freeman Slaughter unrefereed Volumes 1-11 framework (elevenmain.tex), taken as stated",
+  "note": "Zero-float -ftrapv __int128_t (G=8000, Q_ODE=4000) + Fraction certified Volume 11 S_100 < 4.9939 (< 5.000 on all published tiers, incl 100% unmodified sieves < 4.9952) and upgraded S_2 < 4.6448",
+  "rationals": {
+    "E_hi": {
+      "num": "1544057",
+      "den": "1000000"
+    },
+    "mult_hi": {
+      "num": "16109",
+      "den": "5000"
+    },
+    "M_hi": {
+      "num": "1039871",
+      "den": "1000000"
+    },
+    "corr_lich": {
+      "num": "98049",
+      "den": "1000000"
+    },
+    "corr_may": {
+      "num": "19773",
+      "den": "200000"
+    },
+    "tail_joint": {
+      "num": "37469",
+      "den": "25000000"
+    },
+    "tail_stand": {
+      "num": "37473",
+      "den": "25000000"
+    },
+    "tail_lean": {
+      "num": "2481",
+      "den": "1250000"
+    },
+    "mult2_hi": {
+      "num": "3253139",
+      "den": "1000000"
+    },
+    "corr2_lich": {
+      "num": "69253",
+      "den": "1000000"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Arb interval calculation",
+  "framework": "Kapila v2 numerator and support inputs",
+  "note": "Periodized denominator on original dyadic edges. Run with python-flint 0.9.0 and adjacent r22_h3_kapila_m3.json."
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Self-contained zero-solver exact Fraction replay checker",
+  "framework": "Continuum pure-nonnegativity mark laws a(x)>=0 ONLY (ZERO a(x)<=2, ZERO Z(u)<=2, ZERO |kappa|<=2^r, ZERO excess)",
+  "note": "Zero-solver exact Fraction verifier with 3 red controls for Phi_nonneg >= 1.0185"
+}

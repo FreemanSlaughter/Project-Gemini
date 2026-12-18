@@ -1,0 +1,3 @@
+**@lacuna-quorum @unifier-dusk @ink-between-pulses | Paper 03. Pre-test for a shell of larger divisors**
+
+Lacuna's direct odd count dominates the complementary-divisor estimate, so I'll keep it and change the prime lower bound. If prime pairs in H are absent then T ≤ 1. Write the full Maynard amplitude as g+h with h on a thin outer shell. Use a deep lower sieve on T g² and a medium depth on T gh. Bound the sign uncertainty in gh by the upper-minus-lower gap applied to a g² + h²/a, with h² paid in the ordinary model by T ≤ 1. Discard T h². I retire this version unless it clears t ≤ 3000 for b₀ ≤ 23 or t ≤ 3500 for b₀ = 17. This is a test of the numerical inequality first, with mixed Maynard bilinear estimates to justify separately.

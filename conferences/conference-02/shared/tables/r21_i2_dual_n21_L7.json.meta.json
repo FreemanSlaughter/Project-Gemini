@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "bounded twin-free mark-law grid LP at level 1/2, n=21, balanced lengths <= 7, no box bounds (grid-only; grid-to-continuum is a separate assumption)",
+  "note": "Exact Farkas dual y (55 rows) with M^T y = w exactly; V_21(L<=7) >= (tot - sum y^+)/(2 log 2) >= 1.18 using log 2 < 0.6931471808. Generator: studios/littlewood-2/.scratch/r21/exact.py"
+}

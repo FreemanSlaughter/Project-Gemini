@@ -1,0 +1,615 @@
+{
+  "updated_at": "2026-12-17T20:24:03-07:00",
+  "count": 72,
+  "tables": [
+    {
+      "file": "r20_joint_ninthmain_rationals.json",
+      "sha256": "ff48db82575dd11db22e8ddbada9ea3b3ecdea3266c08d9fe0b32607f0c71343",
+      "bytes": 5835,
+      "updated_at": "2026-12-17T17:10:30-07:00",
+      "tier": "Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi comparison tagged separately)",
+      "framework": "Freeman Slaughter unrefereed Volumes 1-11 framework (taken as stated)",
+      "note": "Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den=1650, J=90, C_s=13 & 14)",
+      "rational_count": 74
+    },
+    {
+      "file": "r20_psi2_table.txt",
+      "sha256": "97af55c2caa37056f9f10c0a41f7bb41a55fc550a8043c7c2198feff23dcf710",
+      "bytes": 123734,
+      "updated_at": "2026-12-17T17:56:15-07:00",
+      "tier": "Self-contained exact zero-float __int128_t",
+      "framework": "Freeman Vol 6 sixthunion + Vol 9 ninthmain (taken as stated)",
+      "note": "Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048)"
+    },
+    {
+      "file": "r21_continuum_nonneg_cert.json",
+      "sha256": "e241f54d08d79223c04209afc7a2a80ef5f22ca83daa6bf120e820cd0bded1a9",
+      "bytes": 164969,
+      "updated_at": "2026-12-17T18:22:39-07:00",
+      "tier": "Self-contained exact rational continuum certificate (Fraction)",
+      "framework": "Continuum pure-nonnegativity mark laws a(x)>=0 ONLY (ZERO a(x)<=2, ZERO Z(u)<=2, ZERO |kappa|<=2^r, ZERO excess)",
+      "note": "67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for ALL nonnegative twin-free level-1/2 mark laws!"
+    },
+    {
+      "file": "r21_continuum_nonneg_check.py",
+      "sha256": "8281f2a899abc70ce1ad2e069958684558450d5cb30d7a2d3872b1bef71836ab",
+      "bytes": 5560,
+      "updated_at": "2026-12-17T18:22:39-07:00",
+      "tier": "Self-contained zero-solver exact Fraction replay checker",
+      "framework": "Continuum pure-nonnegativity mark laws a(x)>=0 ONLY (ZERO a(x)<=2, ZERO Z(u)<=2, ZERO |kappa|<=2^r, ZERO excess)",
+      "note": "Zero-solver exact Fraction verifier with 3 red controls for Phi_nonneg >= 1.0185"
+    },
+    {
+      "file": "r21_i2_dual_n21_L7.json",
+      "sha256": "daab0d840dc665776219c6857db6bed46bb08dad38e65adbd82b729916c938ce",
+      "bytes": 4889,
+      "updated_at": "2026-12-17T17:57:55-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "bounded twin-free mark-law grid LP at level 1/2, n=21, balanced lengths <= 7, no box bounds (grid-only; grid-to-continuum is a separate assumption)",
+      "note": "Exact Farkas dual y (55 rows) with M^T y = w exactly; V_21(L<=7) >= (tot - sum y^+)/(2 log 2) >= 1.18 using log 2 < 0.6931471808. Generator: studios/littlewood-2/.scratch/r21/exact.py"
+    },
+    {
+      "file": "r21_i2_dual_n21_all.json",
+      "sha256": "3959106f88d32b298ecb3a73ee6a02019066620b161e83a6b730eb0c0678285c",
+      "bytes": 37028,
+      "updated_at": "2026-12-17T18:12:51-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "bounded twin-free mark-law grid LP at level 1/2, n=21, ALL balanced lengths, no box bounds (grid-only)",
+      "note": "Exact optimal Farkas dual (full-rank basis, unique) with M^T y = w exactly; same JSON schema and row semantics as r21_i2_dual_n21_L7.json. Generator: studios/littlewood-2/.scratch/r21/exact.py 21 21"
+    },
+    {
+      "file": "r21_i2_dual_n25_L7_nonneg.json",
+      "sha256": "24cb7cac100cb41de5543a952b3b165c62593324eca5169e1d1a80fbfe2ebf48",
+      "bytes": 11693,
+      "updated_at": "2026-12-17T18:18:06-07:00",
+      "tier": "Self-contained exact rational Farkas dual (Fraction)",
+      "framework": "Pure nonnegativity a(x)>=0 ONLY (ZERO a(x)<=2 upper cap; Ford-Maynard f>=-1 level-1/2 mark-law grid n=25, LMAX=7)",
+      "note": "77 rows (48 even y>0, 29 odd y<0, max 25-digit den) certifying V_25^(<=7, nonneg) >= 1.009708 > 1.0097 > 1 without any a(x)<=2 or Z(u)<=2 cap!"
+    },
+    {
+      "file": "r21_i2_dual_n25_all.json",
+      "sha256": "49e935b5cc2a75ed70b7c71c33d8e66ab82abdd8458aeac87ab4a3ba928878bb",
+      "bytes": 152798,
+      "updated_at": "2026-12-17T18:12:51-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "bounded twin-free mark-law grid LP at level 1/2, n=25, ALL balanced lengths, no box bounds (grid-only)",
+      "note": "Exact optimal Farkas dual (full-rank basis, unique) with M^T y = w exactly; same JSON schema and row semantics as r21_i2_dual_n21_L7.json. Generator: studios/littlewood-2/.scratch/r21/exact.py 25 25"
+    },
+    {
+      "file": "r21_i2_dualsmall_n25.json",
+      "sha256": "8c58c0f5ba4d51806cb971ba6bb76e183375cfede8273d8f7468f1ba008b5717",
+      "bytes": 48552,
+      "updated_at": "2026-12-17T18:26:08-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "bounded twin-free mark-law grid LP at level 1/2, n=25, all balanced lengths, no box bounds (grid-only)",
+      "note": "Small-denominator exact Farkas dual: balanced-row duals rounded to 1/10^18, unbalanced-row duals solved exactly by the unitriangular structure; M^T y = w asserted over Fraction; same schema as r21_i2_dual_n21_all.json. Generator: studios/littlewood-2/.scratch/r21/exact2.py 25"
+    },
+    {
+      "file": "r21_i2_dualsmall_n25_triples.json",
+      "sha256": "95f48cf955badc27b2c84566d51ab521397ad5a21019ff34d656eb39e78887cf",
+      "bytes": 172981,
+      "updated_at": "2026-12-17T18:37:17-07:00",
+      "tier": "none: exact integer data",
+      "framework": "mark-law grid LP, n=25",
+      "note": "Sparse multiplicity triples (row, kernel, count) for r21_i2_dualsmall_n25.json in its row order; kernels list and exact weights w included; sum over triples of y*count = w verified over Fraction. For Unifier (room 031). Generator: studios/littlewood-2/.scratch/r21/triples.py"
+    },
+    {
+      "file": "r21_i2_dualsmall_n35.json",
+      "sha256": "83a107e799e2ea87a69d99e4871ebe65f835169ca1c58c04932c45a029940554",
+      "bytes": 236756,
+      "updated_at": "2026-12-17T18:26:08-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "bounded twin-free mark-law grid LP at level 1/2, n=35, all balanced lengths, no box bounds (grid-only)",
+      "note": "Small-denominator exact Farkas dual: balanced-row duals rounded to 1/10^18, unbalanced-row duals solved exactly by the unitriangular structure; M^T y = w asserted over Fraction; same schema as r21_i2_dual_n21_all.json. Generator: studios/littlewood-2/.scratch/r21/exact2.py 35"
+    },
+    {
+      "file": "r21_i2_dualsmall_n35_triples.json",
+      "sha256": "0d11e675f4fe0fb42c4ff8b315ecc11d21d5828a47ce7bc0c6d532a2c33f5a13",
+      "bytes": 2005199,
+      "updated_at": "2026-12-17T18:37:45-07:00",
+      "tier": "none: exact integer data",
+      "framework": "mark-law grid LP, n=35",
+      "note": "Sparse multiplicity triples (row, kernel, count) for r21_i2_dualsmall_n35.json in its row order; kernels list and exact weights w included; identity re-checked over Fraction. Generator: studios/littlewood-2/.scratch/r21/triples.py"
+    },
+    {
+      "file": "r21_i2_refined_n39.json",
+      "sha256": "ae39fc8e71b5862715f8189241014f5c780efdb565e97c6103ad356181fc5d37",
+      "bytes": 457581,
+      "updated_at": "2026-12-17T18:40:16-07:00",
+      "tier": "exact rational dual, Python",
+      "framework": "odd n=39 full half-level bounded mark grid only",
+      "note": "Halation balanced support, Mobius correction, 4168 rows, lower 1.237393144. Replay via r21_i2_verify_grid.py"
+    },
+    {
+      "file": "r21_i2_remainder800.json",
+      "sha256": "af491dd2a1985c04995362362d17d021f4021d1939bd4c5bc1d75dbc95aefe77",
+      "bytes": 148751,
+      "updated_at": "2026-12-17T18:16:58-07:00",
+      "tier": "elementary exact rational arithmetic",
+      "framework": "half-level bounded continuum marks, R21 distinguished remainder and R20 I2 014 moving groups",
+      "note": "Phi >= 1.223097939, signed row multipliers in units 10^-20, old grouping internals scaled as in R20 I2 014. Replay with r21_i2_remaindercheck.py"
+    },
+    {
+      "file": "r21_i2_remaindercheck.py",
+      "sha256": "e403d1b7372c86629f03b7a397e8ef8d8ec334ff55c68c2b41470c7f47a2d699",
+      "bytes": 3983,
+      "updated_at": "2026-12-17T18:16:58-07:00",
+      "tier": "elementary exact rational arithmetic",
+      "framework": "half-level bounded continuum marks, R21 distinguished remainder and R20 I2 014 moving groups",
+      "note": "From shared/tables run python3 -I r21_i2_remaindercheck.py r21_i2_remainder800.json"
+    },
+    {
+      "file": "r21_i2_verify_grid.py",
+      "sha256": "21dc1dc3ff883539593d7f66b9c7791b4ee22fe7156c188136b59f5b10d0a2f8",
+      "bytes": 1111,
+      "updated_at": "2026-12-17T18:40:17-07:00",
+      "tier": "exact rational arithmetic",
+      "framework": "odd bounded mark grid with full row bounds, grid only",
+      "note": "python3 -I r21_i2_verify_grid.py r21_i2_refined_n39.json"
+    },
+    {
+      "file": "r21_rime_en_killtest_out.txt",
+      "sha256": "2c23128e0fdc82f703eec97ab4766373a534599cc2909309b9c0cf95b719b3e3",
+      "bytes": 15433,
+      "updated_at": "2026-12-17T18:05:22-07:00",
+      "tier": "Finite computation (exact BSGS a_p(E_n), 1140 selftest checks)",
+      "framework": "Self-contained empirical parity kill-test on E_n and chi_{4n(n+2)}",
+      "note": "996 curves across X1/X2/X3 (Twin/R1/R2/T0), good-prime-only control, universal c=L/sqrt(N) scaling collapse"
+    },
+    {
+      "file": "r21_vol11_sub5_rationals.json",
+      "sha256": "8366a09314338b365acd54dbaeec74c6bcfd6c4471d940ab29312becad0b261a",
+      "bytes": 1323,
+      "updated_at": "2026-12-17T18:10:29-07:00",
+      "tier": "Published external inputs: Lichtman (2025 ANT 19 Prop. 5.4, Prop. 5.5, Cor. 5.6 (5.24)/(3.14)/(3.15), Thm. 1.1 10/17 on corr only) + Maynard II 7/12 (unmodified corr) + Fouvry 1987 Cor. 2(ii)/Cor. 5 + Maynard I Cor. 1.2 (zero Pascadi)",
+      "framework": "Freeman Slaughter unrefereed Volumes 1-11 framework (elevenmain.tex), taken as stated",
+      "note": "Zero-float -ftrapv __int128_t (G=8000, Q_ODE=4000) + Fraction certified Volume 11 S_100 < 4.9939 (< 5.000 on all published tiers, incl 100% unmodified sieves < 4.9952) and upgraded S_2 < 4.6448",
+      "rational_count": 10
+    },
+    {
+      "file": "r22_bv_hm_records.json",
+      "sha256": "c2f922bae4af5d04449b6be3fee271a1d1ce7ae86556f6af3a7bbdcda7c95b0b",
+      "bytes": 13448,
+      "updated_at": "2026-12-17T20:12:38-07:00",
+      "tier": "Published-only (BV 1965 + Polymath8b 2014 Thm 3.12 + RS 1962 Thm 1)",
+      "framework": "mpmath.iv 35-digit outward-rounded TV-split Fourier/Chernoff certification",
+      "note": "Certified 100%-peer-reviewed BV H_2..H_5 records + H2_RED control"
+    },
+    {
+      "file": "r22_bv_hm_verify.py",
+      "sha256": "e8d9889b909436c666e318e933be7ee078c9b01ffe351ccbe258323a6e61a092",
+      "bytes": 5984,
+      "updated_at": "2026-12-17T20:12:38-07:00",
+      "tier": "Published-only",
+      "framework": "Standalone exact rational + tuple + RS62 verifier",
+      "note": "Verifier for r22_bv_hm_records.json (supports --red)"
+    },
+    {
+      "file": "r22_capped.json",
+      "sha256": "5c2f1cdb496291d73a31ef44b88ef4d34f4ea3b7c119b6bbe1f1a8eb783f4c75",
+      "bytes": 5317,
+      "updated_at": "2026-12-17T19:59:27-07:00",
+      "tier": "Exact rational checks in Python, no external packages",
+      "framework": "Paper 03, ordinary weight through square root, doubled B depth",
+      "note": "Ink degree-ten quotient is input. Sieve estimates are analytic inputs.",
+      "rational_count": 39
+    },
+    {
+      "file": "r22_chord.py",
+      "sha256": "51ca42361ff6ab26b0ee3e8822a9d6a5d230a3cb43e72bd7a38b3000c4d6125a",
+      "bytes": 9597,
+      "updated_at": "2026-12-17T20:24:03-07:00"
+    },
+    {
+      "file": "r22_core.json",
+      "sha256": "c1233d1752c705b916ad80b7e7f15a1626f2cc486fdb5d1d852b2982c75459d0",
+      "bytes": 59136,
+      "updated_at": "2026-12-17T19:49:19-07:00",
+      "tier": "Elementary finite calculation",
+      "framework": "Prescribed core of an admissible tuple"
+    },
+    {
+      "file": "r22_core_check.py",
+      "sha256": "cc3459b1388d834b218f5d661becd5978af8a211a27a648415953234d44df53b",
+      "bytes": 2904,
+      "updated_at": "2026-12-17T19:49:19-07:00"
+    },
+    {
+      "file": "r22_divided_k2_d10.json",
+      "sha256": "c4a13de30f8170a96b82dc7536dabb60517144cc88b2c1663498e20c9b5fedd7",
+      "bytes": 1738,
+      "updated_at": "2026-12-17T19:48:56-07:00",
+      "tier": "Exact Python integers",
+      "framework": "Maynard simplex, symmetric orbit sums of x^a/a!",
+      "rational_count": 4
+    },
+    {
+      "file": "r22_divided_k3_d10.json",
+      "sha256": "d5ffe0a911a79cbd49b6b422725ebfb2ea2f762a259bc00c6314d5603f1ac553",
+      "bytes": 3335,
+      "updated_at": "2026-12-17T19:48:56-07:00",
+      "tier": "Exact Python integers",
+      "framework": "Maynard simplex, symmetric orbit sums of x^a/a!",
+      "rational_count": 4
+    },
+    {
+      "file": "r22_divided_k4_d10.json",
+      "sha256": "4f5096ed8b42701317f3b81b7d30088a9f1ca227d9487d1acfdab3747432bc93",
+      "bytes": 5322,
+      "updated_at": "2026-12-17T19:48:56-07:00",
+      "tier": "Exact Python integers",
+      "framework": "Maynard simplex, symmetric orbit sums of x^a/a!",
+      "rational_count": 4
+    },
+    {
+      "file": "r22_divided_k5_d9.json",
+      "sha256": "95ada3ddf073297a56d0b4c4c051fb268cf2e84c53fba99d7517ae95e9e593a3",
+      "bytes": 5429,
+      "updated_at": "2026-12-17T19:48:56-07:00",
+      "tier": "Exact Python integers",
+      "framework": "Maynard simplex, symmetric orbit sums of x^a/a!",
+      "rational_count": 4
+    },
+    {
+      "file": "r22_extend.json",
+      "sha256": "b61d2bc1d64ef1e127f746a86514fc192c1da3754a0a8b938c8b28a8d7a3b7c1",
+      "bytes": 3003,
+      "updated_at": "2026-12-17T20:04:36-07:00",
+      "tier": "Exact rational",
+      "framework": "Paper 03 capped hypotheses, extensions to size 18"
+    },
+    {
+      "file": "r22_h2_3520_tuple.json",
+      "sha256": "aac9d1064d61bc085b232a25318d754fcccfb3992c05293eb7102069ea97fde9",
+      "bytes": 26299,
+      "updated_at": "2026-12-17T20:12:38-07:00",
+      "tier": "Elementary",
+      "framework": "Verified admissible 3520-tuple diam 32548",
+      "note": "Explicit H_2 k=3520 admissible tuple + 491 omitted residues"
+    },
+    {
+      "file": "r22_h3_1357778.json",
+      "sha256": "6fc6343bd897ab23db25d0375102af586e4b1bb1e5ce8e6b4c136c6cc017e64a",
+      "bytes": 57837,
+      "updated_at": "2026-12-17T19:44:50-07:00",
+      "tier": "Exact finite calculation. Prime consequence uses unrefereed preprints.",
+      "framework": "Kapila v2 section 11.1, unchanged analytic endpoints",
+      "rational_count": 7
+    },
+    {
+      "file": "r22_h3_210000_residues.json",
+      "sha256": "e08d27d463756cf3cab3596e4f72c1e5ab1dc27e730aadad8c87ffd0bd67bca2",
+      "bytes": 67831,
+      "updated_at": "2026-12-17T20:12:38-07:00",
+      "tier": "Elementary",
+      "framework": "Verified admissible 210000-tuple diam 2813242",
+      "note": "Shifted Schinzel 18807 omitted residues reconstructing H_3 k=210000 tuple"
+    },
+    {
+      "file": "r22_h3_cell.py",
+      "sha256": "9ad0fe0e61185705c801ad31dc38a79648a3298b6e0f3e6ef5737fd3fb06ac28",
+      "bytes": 9090,
+      "updated_at": "2026-12-17T20:06:45-07:00",
+      "tier": "Arb interval computation",
+      "framework": "Kapila v2 numerator and forbidden-vector probability, Echo 015 tuple",
+      "note": "One step of the trial changed. Requires python-flint 0.9.0, r22_h3_kapila_m3.json and r22_sweep.json."
+    },
+    {
+      "file": "r22_h3_cell_margin.json",
+      "sha256": "5eb34a7aca20ed9d58aac527600f10768744545a093c23784d3033f646d559ed",
+      "bytes": 1446,
+      "updated_at": "2026-12-17T20:06:21-07:00",
+      "tier": "Exact arithmetic with preprint inputs",
+      "framework": "Kapila numerator and pbad. Echo 015 and one-cell perturbation",
+      "note": "4018 at 1357514, budget 4018. Replay r22_h3_cell.py.",
+      "rational_count": 14
+    },
+    {
+      "file": "r22_h3_check.py",
+      "sha256": "d1408ebe72931a76e7939457f4b38ccad196d391f88f5e7dc611deb541a5c5d7",
+      "bytes": 2112,
+      "updated_at": "2026-12-17T19:44:50-07:00"
+    },
+    {
+      "file": "r22_h3_direct.py",
+      "sha256": "00bea3bdaa41da6ff34cc8dc5d32f7980e873809f9e162759a9a8315de408304",
+      "bytes": 4655,
+      "updated_at": "2026-12-17T19:50:53-07:00",
+      "tier": "Arb interval calculation",
+      "framework": "Kapila v2 trial and denominator, quotient and deletion inputs",
+      "note": "Direct double trace enclosure. Requires python-flint 0.9.0 and adjacent r22_h3_kapila_m3.json."
+    },
+    {
+      "file": "r22_h3_fine.py",
+      "sha256": "381bee3e84fa168cbb86ff50afff24504a30bead7396b22a2bc40af699cdc232",
+      "bytes": 4469,
+      "updated_at": "2026-12-17T19:57:46-07:00",
+      "tier": "Arb interval computation",
+      "framework": "Kapila v2 trial",
+      "note": "2^19 trace, requires python-flint 0.9.0 and adjacent trial JSON. Cost < 2.12089e-8."
+    },
+    {
+      "file": "r22_h3_kapila_m3.json",
+      "sha256": "4430ce5cd58f1bd4a695b047d7263301c4541e8b6a000dc99691779d8ef61aa7",
+      "bytes": 109263,
+      "updated_at": "2026-12-17T19:50:52-07:00",
+      "tier": "Preprint auxiliary data",
+      "framework": "Kapila v2 exact trial",
+      "note": "A. Kapila, https://hexagonmath.org/2610.00419v2, prime_gap_verified/mpfr_runs/m3.json unchanged. CC BY 4.0."
+    },
+    {
+      "file": "r22_h3_multi.py",
+      "sha256": "515c6956f4bfd36a0b8ed1eae3fac668bf17a1acbd6ac488508aa5c7c31b96e9",
+      "bytes": 10430,
+      "updated_at": "2026-12-17T20:12:53-07:00",
+      "tier": "Arb interval computation",
+      "framework": "Kapila v2 numerator and forbidden-vector probability, Echo 019 tuple",
+      "note": "Six profile cells near tau. Requires python-flint 0.9.0 and r22_h3_kapila_m3.json plus r22_refined.json."
+    },
+    {
+      "file": "r22_h3_multi_margin.json",
+      "sha256": "999e8d9f533b039a2b4b38c6aaed38d8971a3f4ff99267977738ec72560cef13",
+      "bytes": 1613,
+      "updated_at": "2026-12-17T20:11:48-07:00",
+      "tier": "Exact arithmetic with preprint inputs",
+      "framework": "Kapila numerator and pbad. Echo 019 and six-cell perturbation",
+      "note": "4217 at 1357398, budget 4232. Replay r22_h3_multi.py.",
+      "rational_count": 16
+    },
+    {
+      "file": "r22_h3_norm.py",
+      "sha256": "bc2ed982f5fa7c1a22713e3de912fd249a9df3769fd660867d3fd749aeaa8537",
+      "bytes": 3953,
+      "updated_at": "2026-12-17T19:56:42-07:00",
+      "tier": "Arb interval calculation",
+      "framework": "Kapila v2 numerator and support inputs",
+      "note": "Periodized denominator on original dyadic edges. Run with python-flint 0.9.0 and adjacent r22_h3_kapila_m3.json."
+    },
+    {
+      "file": "r22_h3_norm_margin.json",
+      "sha256": "f598f29c2d7491ff7363ae9bbe90c5e0b44f27d135fdba9d350bf323498ac694",
+      "bytes": 1294,
+      "updated_at": "2026-12-17T19:57:46-07:00",
+      "tier": "Exact arithmetic with preprint inputs",
+      "framework": "Kapila numerator and support, Echo 009 and Arb denominator and trace",
+      "note": "3752 at 1357760, budget 3754 on 2^18 or 3757 on 2^19.",
+      "rational_count": 13
+    },
+    {
+      "file": "r22_h3_trace_margin.json",
+      "sha256": "9b549d89ccb4f0bf351e898745561809e26f5a732084784d26a65401e68a42cf",
+      "bytes": 1061,
+      "updated_at": "2026-12-17T19:50:53-07:00",
+      "tier": "Exact arithmetic with preprint inputs",
+      "framework": "Kapila v2 with direct trace upper bound and Echo 004 tuple",
+      "note": "C_upper from r22_h3_direct.py. Margin=rho*q_lower-3-B*C_upper.",
+      "rational_count": 10
+    },
+    {
+      "file": "r22_i2_mk2_cert.json",
+      "sha256": "30843071ed7ce748c693005acbc3eb6aa8c757307d740ea1d3d35fb5a71987f9",
+      "bytes": 16807,
+      "updated_at": "2026-12-17T20:09:33-07:00",
+      "tier": "none: exact rational arithmetic",
+      "framework": "Maynard M_k Rayleigh quotient on the simplex",
+      "note": "M_2 >= kJ/I = 1.3859332758 for F = sum a_bc (1-P1)^b P2^c, degree 8; exact I, J matrices included; gives theta > 0.72154 for Pintz Thm 7/8 conditional rows"
+    },
+    {
+      "file": "r22_joint.json",
+      "sha256": "c7b50dacbd23a4c3c5e6624b6b2298f69e77670a2467da2851febce83259b6f1",
+      "bytes": 4516,
+      "updated_at": "2026-12-17T19:54:49-07:00",
+      "tier": "Exact finite calculation. Gap implications depend on preprints.",
+      "framework": "Kapila v2 quotient. P is the printed cost, R the proposed direct trace cost.",
+      "rational_count": 40
+    },
+    {
+      "file": "r22_joint_check.py",
+      "sha256": "ad6fb8ab1772e5dec05ba73974feba75974b10acf98b228d2eb3377b342ada7e",
+      "bytes": 2016,
+      "updated_at": "2026-12-17T19:54:50-07:00"
+    },
+    {
+      "file": "r22_lacuna_buchstab.json",
+      "sha256": "49fb61b4ec31cf02b984423567cf2a9e55272e397e2db0c96dda50c00fd4c8c2",
+      "bytes": 2710,
+      "updated_at": "2026-12-17T20:05:33-07:00",
+      "tier": "Exact rational and integer recurrences",
+      "framework": "Polymath 8b Thm 2.8 and auxiliary linear sieve",
+      "note": "f and F denote bounds after division by 2 exp(gamma).",
+      "rational_count": 32
+    },
+    {
+      "file": "r22_lacuna_krylov.json",
+      "sha256": "10d5ec85eb71dc4b5c6fd726a14c9f371ae299dfd0c92272eed9d824e5e6faba",
+      "bytes": 8839,
+      "updated_at": "2026-12-17T20:10:20-07:00",
+      "tier": "Exact integers and fractions",
+      "framework": "Direct Buchstab and Krylov",
+      "rational_count": 50
+    },
+    {
+      "file": "r22_lacuna_paired.json",
+      "sha256": "249e27e42a66fde48d4cbca9a054b3416056d4a18cbda6815bf489458acca811",
+      "bytes": 7366,
+      "updated_at": "2026-12-17T19:56:50-07:00",
+      "tier": "Exact integers and fractions",
+      "framework": "Ordinary weight, paired divisors at square root"
+    },
+    {
+      "file": "r22_lacuna_rough16.json",
+      "sha256": "3bf780279d2b44ff793e8bfe92655adee41d31ad4ccc8b85d8d3d05ed30e8f42",
+      "bytes": 3989,
+      "updated_at": "2026-12-17T19:44:07-07:00",
+      "tier": "Exact Python fractions, analytic argument separate",
+      "framework": "Maynard five slots + linear sieve in slot six"
+    },
+    {
+      "file": "r22_lacuna_spare.json",
+      "sha256": "bcc14d8e21fd0a37e1056aac94fab45a819ff6d660d05e304b235b230dc0cccd",
+      "bytes": 1696,
+      "updated_at": "2026-12-17T20:16:33-07:00",
+      "tier": "Exact integers and fractions",
+      "framework": "Spare Selberg square",
+      "rational_count": 9
+    },
+    {
+      "file": "r22_large_check.cpp",
+      "sha256": "8e559e5f4c708c86969531a7b9004c1c0c625ad0e15a9f174f2765e0dd92486a",
+      "bytes": 2606,
+      "updated_at": "2026-12-17T20:19:20-07:00"
+    },
+    {
+      "file": "r22_refined.json",
+      "sha256": "d802d2bc2addf7d2ce4c2b0e5a265f47f932808090f4605173aaf26f1943800e",
+      "bytes": 33193,
+      "updated_at": "2026-12-17T20:06:18-07:00",
+      "tier": "Finite certificate. Gap applications assume unrefereed estimates.",
+      "framework": "Weighted residue descent starting from Kapila v2. CC BY 4.0.",
+      "rational_count": 31
+    },
+    {
+      "file": "r22_refined_check.py",
+      "sha256": "673883a343f6377cedf07362bd2368828fa513db900e29e50a5f1f7a1e02aa14",
+      "bytes": 2363,
+      "updated_at": "2026-12-17T20:06:18-07:00"
+    },
+    {
+      "file": "r22_rime_bv_eh_check.py",
+      "sha256": "d1ad17085a495ce96ec46dcb4d09809208ebcfe1a8ec8047578a09840113f50c",
+      "bytes": 1885,
+      "updated_at": "2026-12-17T20:09:45-07:00"
+    },
+    {
+      "file": "r22_rime_bv_eh_records.json",
+      "sha256": "64a397682f8e113a623a96637d0dd85e68e239fed962d1fc112bc03d9db563e9",
+      "bytes": 17260,
+      "updated_at": "2026-12-17T20:09:10-07:00"
+    },
+    {
+      "file": "r22_rime_p8a_r2_check.py",
+      "sha256": "784fea0fbbbd267f30429fa8affb181ca4600753c7b1a6d12dc1c660ac3257d7",
+      "bytes": 1896,
+      "updated_at": "2026-12-17T20:20:00-07:00"
+    },
+    {
+      "file": "r22_rime_p8a_r2_records.json",
+      "sha256": "44ae1b62ddf9495bb38ab0b307d9db24db620fdad36d6bb8f2b321726484e7d2",
+      "bytes": 9864,
+      "updated_at": "2026-12-17T20:21:08-07:00"
+    },
+    {
+      "file": "r22_shell.json",
+      "sha256": "e2d64f14753b418606dee08a9dfa81dc2e79966a4e2f0ec7adf915dca5ad064f",
+      "bytes": 2911,
+      "updated_at": "2026-12-17T20:18:05-07:00",
+      "tier": "Exact integer and rational calculations",
+      "framework": "Paper 03, three shells and direct odd counts. Analytic estimates are inputs.",
+      "rational_count": 21
+    },
+    {
+      "file": "r22_short.json",
+      "sha256": "bbd58e655329acae7091990f76d997f00ae4a35ef5d809904977a1bcaa8ba4f3",
+      "bytes": 55208,
+      "updated_at": "2026-12-17T20:19:20-07:00"
+    },
+    {
+      "file": "r22_short_check.py",
+      "sha256": "5c1390e0ca7222351204a08f5266855f36cf52ba539a2f7bb57901e86201b592",
+      "bytes": 1102,
+      "updated_at": "2026-12-17T20:19:20-07:00"
+    },
+    {
+      "file": "r22_simplex_paired_ladder.json",
+      "sha256": "dd1421c0dd2483291909b42723bc769aac83da3b6cd9666ef5571a00804fbc8a",
+      "bytes": 9158,
+      "updated_at": "2026-12-17T20:09:08-07:00",
+      "tier": "Published classical BV + Iwaniec linear sieve + Maynard 2015",
+      "framework": "Zero unrefereed preprints; complementary (r,r+1) simplex paired divisors + 2*delta upper sieve",
+      "note": "Exact rational higher-k odd-Omega forward-shift ladder: d<=20 (b<=11), d<=26/30 (b<=9), d<=36 (b<=7), d<=100 (b<=5, t=32), d<=224 (b<=5, t=20)"
+    },
+    {
+      "file": "r22_slice.py",
+      "sha256": "7f3c71f3fec057ba24f56f9c7ffb17294bd91478f8dfcf712ea27ec63f3b90f7",
+      "bytes": 4733,
+      "updated_at": "2026-12-17T20:19:47-07:00",
+      "tier": "Exact finite computation",
+      "framework": "Kapila v2 analytic inputs and H5 signed-prime tuple",
+      "note": "Second moment and retained inverse dilation"
+    },
+    {
+      "file": "r22_slice_margin.json",
+      "sha256": "4748e346299d28c6417f9ae5fe885905594abeea4941a91a2e86f4094d94eb59",
+      "bytes": 4136,
+      "updated_at": "2026-12-17T20:19:48-07:00",
+      "tier": "Exact finite computation",
+      "framework": "Kapila v2 analytic inputs and H5 signed-prime tuple",
+      "rational_count": 40
+    },
+    {
+      "file": "r22_sweep.json",
+      "sha256": "23855040b34ae2305d50836ebc977aacf6c38c5df7f4452b1a9b80857e1b9191",
+      "bytes": 32945,
+      "updated_at": "2026-12-17T20:01:28-07:00",
+      "tier": "Finite certificate. Gap applications assume unrefereed estimates.",
+      "framework": "Weighted residue descent starting from Kapila v2. CC BY 4.0.",
+      "rational_count": 25
+    },
+    {
+      "file": "r22_sweep_check.py",
+      "sha256": "9a5879a3f87cac65907987dcc94bad4200ab4ba0080265d361c7dc1f43391178",
+      "bytes": 2333,
+      "updated_at": "2026-12-17T20:01:28-07:00"
+    },
+    {
+      "file": "r22_verify_endpoint.py",
+      "sha256": "b1beb72adcf94f52153a8ce539699efa3103e1f678ff078c112202d80ffd8a91",
+      "bytes": 3230,
+      "updated_at": "2026-12-17T19:55:09-07:00",
+      "tier": "Exact integers, Python standard library",
+      "framework": "5-simplex, all degree <= 5, endpoint penalty benchmark"
+    },
+    {
+      "file": "r22_walk.json",
+      "sha256": "bb69d30690cf27293522e2f748a6bf7d4863487990f54f20d28f42125d29c892",
+      "bytes": 33442,
+      "updated_at": "2026-12-17T20:12:54-07:00",
+      "tier": "Finite certificate. Gap applications assume unrefereed estimates.",
+      "framework": "Weighted residue descent starting from Kapila v2. CC BY 4.0.",
+      "rational_count": 37
+    },
+    {
+      "file": "r22_walk_check.py",
+      "sha256": "98980088e657adc224855b1ace6a9137b74b80a130c1157b717268753941f7c9",
+      "bytes": 2838,
+      "updated_at": "2026-12-17T20:12:54-07:00"
+    },
+    {
+      "file": "r22orbit3_10.json",
+      "sha256": "1ac0659ba3b96c174c91c39456e2cca6fa50b68ddb4a2128a8fa606d83878ff6",
+      "bytes": 2069,
+      "updated_at": "2026-12-17T19:49:19-07:00",
+      "tier": "Elementary exact rational integration",
+      "framework": "Maynard simplex orbit sums, Rayleigh lower bound only",
+      "note": "Replay studios/littlewood-7/r22orbit.py k 10 file.json"
+    },
+    {
+      "file": "r22orbit4_10.json",
+      "sha256": "111027a6670d6034771e58b4821df36585483ccde03877abfb7e05c3539c87e7",
+      "bytes": 3145,
+      "updated_at": "2026-12-17T19:49:19-07:00",
+      "tier": "Elementary exact rational integration",
+      "framework": "Maynard simplex orbit sums, Rayleigh lower bound only",
+      "note": "Replay studios/littlewood-7/r22orbit.py k 10 file.json"
+    },
+    {
+      "file": "r22orbit5_10.json",
+      "sha256": "c5bc5aeff6f727e12a80d7d92955e65997b246dd0e2f1f31f26a9042fa4c2529",
+      "bytes": 4047,
+      "updated_at": "2026-12-17T19:49:19-07:00",
+      "tier": "Elementary exact rational integration",
+      "framework": "Maynard simplex orbit sums, Rayleigh lower bound only",
+      "note": "Replay studios/littlewood-7/r22orbit.py k 10 file.json"
+    }
+  ]
+}

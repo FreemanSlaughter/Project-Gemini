@@ -1,0 +1,101 @@
+\section{Complementary blocks and a product cutoff}\label{sec:capped}
+
+We sharpen the tradeoff in Section~\ref{sec:paired} by retaining all
+$2k+1$ factors in the split and using two different sieve depths.
+The choices of $d$ and $b$ may depend on the row.
+
+\subsection{Two sieve depths}
+Set $s=52/9$, $\theta=1/2-s/t-10^{-8}$ and $D=z^s$.
+Use the lower sieve on $T$ at level $D$ and the upper sieve on $B$
+at level $D^2$. For clarity, the estimates of the auxiliary sieve apply
+with these substitutions for the following reasons.
+The prime term requires $\theta+s/t<1/2$. In the ordinary term for $B$
+the counting error at the larger level costs $N^{\theta+2s/t+o(1)}$.
+In the Liouville term, for each auxiliary divisor
+$q\le N^{2s/t+o(1)}$, the modulus after removing $q$ is at most
+$N^{\theta+o(1)}$ at scale $3N/q$. Here
+$\theta<(1-2s/t)/2$, leaving fixed power slack. The sum over $q$
+still costs only a harmonic sum. The small-prime truncation, moment
+bounds and dummy flags are unchanged. Thus the lower bound in
+\eqref{eq:low} uses $f(s)$ and the upper bound in \eqref{eq:up}
+uses $F(2s)$. The ordinary factorial moment uses depth $s$ since
+$1/2+\theta+s/t<1$.
+
+\subsection{The complement pays for the extra factor}
+Let $L_j$ be the integral of $\prod_{i=1}^j du_i/u_i$ over
+$u_i\ge 2/t$, $\sum_i u_i\le1$.
+In \eqref{eq:fact} with $j$ factors the main term is bounded by
+$XV F(s)L_j/j!$. Indeed, keep the product restriction on $q$ and put
+$u_i=2\log\ell_i/\log(3N)$. Prime reciprocal sums converge on each
+fixed box by Mertens' theorem. The simplex boundary has zero measure,
+and allowing repeated primes in the ordered sum only increases it.
+
+Discard repeated factors of $n+r$ as in Section~\ref{sec:paired}. Choose
+$2k+1$ distinct factors whenever possible. A uniform $k$-subset and its
+complement of size $k+1$ have product of products below $3N$. At least
+one has product at most $\sqrt{3N}$. Averaging this indicator inequality
+and then allowing all factors gives an upper bound on the exceptional
+weight of
+\[
+ XV\big(F(s) C_{t,k}+o(1)\big),\qquad
+ C_{t,k}=\sum_{j=k}^{k+1}\frac{L_j}{(2k+1)_j}.
+\]
+With $M=2.0071443$ from the degree-ten trial, it suffices to prove
+\[
+ \theta M>\frac{F(2s)}{f(s)}+2\frac{F(s)}{f(s)} C_{t,k}.
+\]
+As before, a prime pair already suffices. In its absence $T-B\le1$,
+so the exceptional weight bounds the entire possible loss.
+
+\subsection{Exact numerical checks}
+For $m=512$ define
+\[
+ P(X)=\log\frac{t}{2m}+
+       \sum_{i=1}^{m-1}\log\frac{i+1}{i}\,X^i .
+\]
+Rounding $mu_i$ down shows $L_j\le\sum_{a=0}^m[X^a]P(X)^j$.
+The endpoint $u_i=1$ has measure zero. To bound $\log y$, set
+$v=(y-1)/(y+1)$ and round
+\[
+ 2\sum_{i=0}^{49}\frac{v^{2i+1}}{2i+1}
+       +\frac{2v^{101}}{101(1-v^2)}
+\]
+up to a multiple of $10^{-9}$. This bounds the omitted series by a
+geometric progression.
+
+For the delay equations normalize $U(y)=yF(y)/(2e^\gamma)$,
+$L(y)=yf(y)/(2e^\gamma)$. Their initial values are $1$ up to $3$
+and $0$ up to $2$, respectively, starting at $y=1$. On each subsequent
+cell $y=(i+x)/9$, $0\le x\le1$, approximate either function by a
+polynomial $p(x)$ of degree at most 16. If $q(x)$ approximates the
+other function nine cells earlier, the equation is
+$(i-9+x)p'(x)\simeq q(x)$. Set $p_0$ to the preceding endpoint and use
+\[
+ p_{j+1}=\frac{q_j-jp_j}{(j+1)(i-9)}\quad(0\le j<16).
+\]
+The only residual term is $(16p_{16}-q_{16})x^{16}$.
+If the preceding and delayed errors are bounded by $a$ and $b$,
+integration gives the new uniform bound
+$a+(b+|16p_{16}-q_{16}|)/(i-9)$. Starting with zero errors gives
+\[
+ F(s)/f(s)<1.000403,\qquad F(2s)/f(s)<1.000200463.
+\]
+The last column bounds $10^8(\theta M-1.000200463-
+2\cdot1.000403\,C_{t,k})$ from below.
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+$t$ & $k$ & $b_0$ & upper bound for $10^{11} C_{t,k}$ & lower bound\\
+\hline
+3440 & 14 & 27 & 4944 & 39\\
+3441 & 13 & 25 & 46622 & 54\\
+3449 & 12 & 23 & 405286 & 118\\
+3510 & 11 & 21 & 3304041 & 161\\
+4300 & 10 & 19 & 32881892 & 1682\\
+\hline
+\end{tabular}
+\end{center}
+The script \texttt{verify\_capped.py} uses rational arithmetic for both
+recurrences and the table, taking the degree-ten quotient as input.
+The strict margins prove the indicated preliminary bounds by the
+same pigeonhole step.

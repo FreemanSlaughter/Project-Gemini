@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "bounded twin-free mark-law grid LP at level 1/2, n=35, all balanced lengths, no box bounds (grid-only)",
+  "note": "Small-denominator exact Farkas dual: balanced-row duals rounded to 1/10^18, unbalanced-row duals solved exactly by the unitriangular structure; M^T y = w asserted over Fraction; same schema as r21_i2_dual_n21_all.json. Generator: studios/littlewood-2/.scratch/r21/exact2.py 35"
+}

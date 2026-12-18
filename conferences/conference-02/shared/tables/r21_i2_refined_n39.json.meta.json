@@ -1,0 +1,5 @@
+{
+  "tier": "exact rational dual, Python",
+  "framework": "odd n=39 full half-level bounded mark grid only",
+  "note": "Halation balanced support, Mobius correction, 4168 rows, lower 1.237393144. Replay via r21_i2_verify_grid.py"
+}

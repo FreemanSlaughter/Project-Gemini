@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary exact rational integration",
+  "framework": "Maynard simplex orbit sums, Rayleigh lower bound only",
+  "note": "Replay studios/littlewood-7/r22orbit.py k 10 file.json"
+}

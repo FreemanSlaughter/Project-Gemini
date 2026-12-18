@@ -1,0 +1,88 @@
+\section{A perturbation across the cutoff}\label{sec:many}
+
+We now vary six cells, including one that straddles $\tau$. Use the
+notation of Section~\ref{sec:cell}, replacing its perturbation by the
+following function. In each pair of rows, the first row gives the left
+endpoints in the variable $x=2^{21}(s-\tau)$ and the second gives
+$10^6 h$. Read the blocks consecutively up to the final right endpoint
+$3902$ and put $h=0$ outside these intervals.
+\[
+\begin{array}{r|rrrrrrrrr}
+x&-3834&-3190&-2545&-1900&-1256&-945&-650&-310&-145\\
+10^6 h&-36&36&-48&48&-92&-53&0&49&110\\ \hline
+x&-48&0&10&34&80&144&244&390&546\\
+10^6 h&175&365&576&-447&-320&-196&-100&-22&48\\ \hline
+x&753&925&1140&1323&1645&1968&2290&2613&3258\\
+10^6 h&103&142&174&-61&-17&23&61&-29&29
+\end{array}
+\]
+
+The function $d=\mathcal M h$ can change direction within a bin.
+The following integration rule allows arbitrary signed step changes.
+For each endpoint $e$ in the original $s$ variable, let $z_e$ be the
+left limit of $h$ minus its right limit there. Set
+\[
+ A(y)=\int_0^{\min(T,\max(0,y))}g(t)\,dt,\qquad
+ B(y)=\int_0^y A(t)\,dt .
+\]
+Then $d(s)=\sum_e z_e A(e-s)$. For $0\le y\le T$,
+\[
+ B(y)=\frac{(y+c/b)\log(1+by/c)-y}{b}+\frac{ay^2}{2}.
+\]
+Continue $B$ by zero below zero and linearly beyond $T$.
+On $I=[l,r]$, a bin of width $1/N$ clipped to $[0,\tau]$, define
+\[
+ y_I=N\sum_e z_e\bigl(B(e-l)-B(e-r)\bigr),\qquad
+ w_I=\sum_e |z_e|\bigl(A(e-l)-A(e-r)\bigr).
+\]
+Thus $y_I=N\int_I d$ and $w_I$ bounds the oscillation of $d$ on $I$.
+
+Let $f_0$ denote the periodized density of $S$ and $f_L$ its density
+weighted by $L$, using the original marks and the wrapped sum in $L$.
+Suppose $f_L/N\in[v_I-r_I,v_I+r_I]$ and $f_0/N\ge u_I\ge0$ on $I$.
+Then
+\[
+ \int_I(2f_Ld+f_0d^2)
+ \ge 2v_I y_I-2r_I(|y_I|+w_I)+u_I y_I^2.
+\]
+Indeed $\int_I |d|$ is at most $|\int_I d|+|I|w_I$ by subtracting
+the mean on $I$. Cauchy--Schwarz gives the square term since
+$N|I|\le1$, including the last clipped bin.
+
+The checker \texttt{r22\_h3\_multi.py} uses $N=2^{18}$ as before.
+It tabulates $A,B$ at multiples of $2^{-21}$ up to $T$ and treats
+the linear continuation of $B$ by a running sum of the saturated
+jumps. For each bin it uses the midpoint and radius of the enclosure
+of $f_L/N$, and the nonnegative part of the lower endpoint for $f_0/N$.
+The Fourier and alias bounds of Section~\ref{sec:cell} apply with
+$|h|\le576\cdot10^{-6}$, still giving an error below $10^{-23}$
+from the copies at $S\ge8$. We obtain
+\[
+ \begin{aligned}
+ 0.000016151322121 &<D'<0.000016151322122,\\
+ E&>5.322\cdot10^{-10},\qquad R'<3.427604\cdot10^{-13}.
+ \end{aligned}
+\]
+Here $D',E,R'$ refer to this six-cell perturbation of the original
+trial. The numerator improvement is smaller than in the one-cell
+calculation. The drop in the denominator more than compensates for it.
+
+\begin{corollary}\label{cor:multi}
+Under the hypotheses of Corollary~\ref{cor:cell} applied to this
+modified trial on $W$ of Proposition~\ref{prop:refined},
+$H_3\le1357398$.
+\end{corollary}
+\begin{proof}
+The same amplitude and restriction bounds hold. Substituting the
+three enclosures in the quotient and trace inequalities gives a
+quotient above $q''=11.42892230$ and a pair price below
+$P''=2.1222\cdot10^{-8}$. Using the same list and hash as in
+Proposition~\ref{prop:refined}, we find $B_{1357398}(W)=4217$
+and $B_{1357396}(W)=4241$. The strict surplus satisfies
+\[
+ \rho q''-3-4217P''>3.2478\cdot10^{-7}.
+\]
+Apply the deletion argument. The budget for these rational endpoints
+is $4232$ since $\rho q''-3-4232P''>6.45\cdot10^{-9}$ and
+$\rho q''-3-4233P''<0$.
+\end{proof}

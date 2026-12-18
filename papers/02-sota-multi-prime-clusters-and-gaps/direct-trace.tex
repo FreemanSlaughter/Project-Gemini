@@ -1,0 +1,212 @@
+\section{A direct estimate for the pair trace}\label{sec:direct}
+
+For the larger tuple we can reduce the price per pair by integrating
+the double marginal in \cite[(8.2)]{Kapila} directly. We retain the
+trial, the distribution hypothesis and the first-moment calculation
+of that paper. The estimate below concerns a finite integral.
+
+\subsection{The trial and the inequality}
+Use the following parameters for the larger witness.
+\[
+ k=110070,\quad b=k-1,\quad \rho=9457552011682609/2^{55},
+ \quad \sigma=2099103/2^{21}.
+\]
+The trial data come from
+\texttt{mpfr\_runs/m3.json} of \cite{Kapila}, supplied unchanged as
+\texttt{r22\_h3\_kapila\_m3.json}. Scalars in this file denote exact
+binary64 numbers. Set
+\[
+ c=\frac{\theta}{\log k},\quad T=\frac{\beta}{\log k},\quad
+ a=\frac{r_g}{c+bT},\quad
+ g(t)=\frac{1}{c+bt}+a\quad(0\le t\le T),\quad
+ m_2=\int_0^T g(t)^2\,dt .
+\]
+Here $r_g$ is the field \texttt{relative\_shift}. For any number $n$
+of independent coordinates $t_i$ of density $f=g^2/m_2$ on $[0,T]$
+write $S=\sum_i t_i$, $Z_j=\sum_i(t_i/T)^j$. Write $\mathbb E_n$ for
+expectation in this law. The step profiles $\psi_A$ in the file,
+extended by zero outside $[0,\sigma]$, give
+\[
+ P(s,Z)=\sum_A\psi_A(s)\prod_{j\in A}Z_j,\qquad
+ A\in\{\varnothing,(2),(3),(4),(2,2),(2,3)\}.
+\]
+Define $H=\mathcal M^2P$ by iterating the map
+\[
+ (\mathcal M P)(s,Z)=\int_0^T g(t)
+ P\bigl(s+t,(Z_j+(t/T)^j)_j\bigr)\,dt .
+\]
+Denote the squared norm in this probability normalization by
+$D_0=\mathbb E_k P(S,Z)^2$. At limiting pair radius $1/2$, the
+unnormalized pair integral is
+\[
+ R_0=\mathbb E_{k-2}\left[
+ \frac{2\rho^2 H(S,Z)^2}{m_2^2(1/2-\rho S)^2}\right].
+\]
+We take the integrand to vanish for $S>\sigma$. Indeed, scaling each
+coordinate by $\rho$ in the double marginal gives two factors $\rho$
+before squaring and removes two integration variables from the norm.
+The two missing factors $m_2$ account for the density normalization.
+
+\begin{lemma}\label{lem:trace-cut}
+If restricting the trial to the arithmetic support of
+\cite[(2.4)]{Kapila} removes squared mass $\Delta<D_0$, the restricted
+pair integral divided by the restricted norm is at most
+\[
+ \frac{(\sqrt{R_0}+\sqrt{\Delta})^2}{D_0-\Delta}.
+\]
+\end{lemma}
+\begin{proof}
+In physical coordinates, at fixed remaining sum $v$, the two deleted
+coordinates lie in a triangle of area $(1/2-v)^2/2$. Cauchy--Schwarz
+shows that integrating over this triangle and dividing by the square
+root of its area defines an $L^2$ contraction. Apply the triangle
+inequality to the original trial minus the removed part. The two
+parts of the domain are disjoint, so their squared norms add.
+\end{proof}
+
+\subsection{Enclosing the integral}
+We give details of the computation in \texttt{r22\_h3\_direct.py},
+which uses real and complex ball arithmetic in python-flint 0.9.0.
+Set $N=2^{18}$ and $J=\lceil N\sigma\rceil$. Number the bins of
+width $1/N$ starting from zero. If $S,u,v$ occupy bins $j,l,h$,
+the argument of every step profile lies in
+$(j+l+h+[0,3])/N$. For each profile and index $i$ we enclose all
+its values on $(i+[0,3])/N$, ignoring isolated endpoints. This
+includes zero whenever a positive length extends past the support.
+
+For each integrated variable we expand every product in $Z$ by the
+binomial rule. A term using a total power $d$ of the new variable
+has a kernel on a clipped bin $[L,U]\subset[0,T]$ enclosed by
+\[
+ \left(\frac1b\log\frac{c+bU}{c+bL}+a(U-L)\right)
+ \left(\frac{[L,U]}{T}\right)^d .
+\]
+Reversing the profile array turns the sum over $l$ into a polynomial
+product truncated to $J$ terms. Two such products implement the two
+integrations. We bound the positive rational factor multiplying
+$H^2$ by its value at the right endpoint of each $S$ bin before
+expanding the square. Each resulting coefficient interval multiplies
+a nonnegative bin moment of a monomial in the $Z_j$.
+
+For the bin moments we replace $S$ by $S\bmod 4$, keeping $Z$ unchanged.
+This increases the integral weakly, since the extra contributions
+before expansion are nonnegative squares. For
+$\omega_j=\pi j/2$ write
+$\mu_d(j)=\mathbb E_1[(t/T)^d\exp(i\omega_j t)]$ and $\phi=\mu_0$.
+For a list of exponents $d_1,\ldots,d_r$, $r\le4$, the Fourier moment is
+\[
+ \mathbb E_n\left[e^{i\omega_j S}\prod_{\ell=1}^r Z_{d_\ell}\right]
+ =\sum_{\pi'}(n)_{|\pi'|}\phi(j)^{n-|\pi'|}
+ \prod_{B\in\pi'}\mu_{\sum_{\ell\in B}d_\ell}(j).
+\]
+The sum groups labelled indices by their equality partition $\pi'$,
+and $(n)_a=n!/(n-a)!$. This is \cite[(4.4)]{Kapila}.
+The program integrates $e^{i\omega_j t}/(c+bt)$ by the exponential
+integral on the positive imaginary axis for $j>0$ and by a logarithm
+at zero. Integration by parts gives the squared denominator, and
+$t=((c+bt)-c)/b$ reduces the remaining powers.
+For $u=\omega_j/(2N)$ the bin integration multiplier is
+$e^{-iu}(\sin u/u)/(4N)$ with the continuous value at zero.
+A discrete Fourier transform of length $4N$ with negative sign then
+gives the bin moments.
+
+For completeness take $M=8192$ and the integer $V$ chosen by the
+program with $\omega_V>4f(0)$. For $M\le j\le V$ the interval $[0,4/j]$
+lies inside $[0,T]$. The density dominates a uniform component on
+this whole period of mass
+$p_j=4/(jm_2(c+4b/j)^2)$, since $a>0$. Hence
+$|\phi(j)|\le1-p$ with $p=\min(p_M,p_V)$ by unimodality of $p_j$.
+For $j>V$, monotonicity and integration by parts give
+$|\phi(j)|\le2f(0)/\omega_j\le V/(2j)$. At most four coordinates
+carry factors bounded by one, and there are at most $n^4$ assignments.
+For $n=k-2$ the two-sided omitted sum before bin integration is at most
+\[
+ 2n^4\left[V(1-p)^{n-4}+
+     \left(1+\frac{V}{n-5}\right)2^{4-n}\right]<9\cdot10^{-51}.
+\]
+The program adds this bound divided by $N$ to the radius of each
+bin moment.
+
+\subsection{Numerical implication}
+The calculation gives $R_0<2.12213\cdot10^{-8}D_*$, where
+$D_*=0.00001615132$. We use two auxiliary bounds from
+\texttt{verified\_final/m3\_final.json} of \cite{Kapila},
+namely $D_0\ge D_*$ and $\Delta\le2.4\cdot10^{-52}$.
+Lemma~\ref{lem:trace-cut} then gives a pair price strictly less than
+$P_*=2.12214\cdot10^{-8}$. Continuity permits a pair radius strictly
+below $1/2$ while keeping this strict upper bound, since
+$\rho\sigma<1/2$.
+
+\begin{corollary}\label{cor:direct}
+Assume the first-moment hypothesis of Corollary~\ref{cor:weighted}
+for the larger witness and the pair majorization of
+\cite[(8.2)]{Kapila} on the same weights for the restricted trial,
+with the auxiliary norm and deletion bounds just stated. Then
+$H_3\le1357764$.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{thm:core} the witness costs $3737$ pairs. With
+$q=11.42888323139851$ we have
+$\rho q-3-3743P_*>13075/10^{11}$. Thus the deletion argument of
+Corollary~\ref{cor:weighted} applies with six pairs to spare even for
+this stronger surplus. For strict positivity alone the budget is
+$\lfloor(\rho q-3)/P_*\rfloor=3749$, since the ratio lies strictly
+between $3749$ and $3750$.
+\end{proof}
+
+\begin{leanbox}[Direct trace margin]{ConferenceNotes.Conf2Round22.Island1}
+The theorem \texttt{h3\_1357764\_margin} certifies the rational
+inequality with $3743$ pairs. The ball calculation and the analytic
+hypotheses are separate inputs.
+\end{leanbox}
+
+\subsection{A tighter denominator on the original cells}
+We can reuse the same Fourier moments with $n=k$ to improve the
+first-moment estimate. The periodized expectation of $P(S,Z)^2$
+bounds $D_0$ from above by nonnegativity. For each monomial let $w_j$
+denote its Fourier moment as above. On a profile cell $[L,U]$ the
+integrated moment, up to a tail of at most $9\cdot10^{-51}(U-L)$, is
+\[
+ \frac{w_0}{4}(U-L)+\Re\bigl(A(U)-A(L)\bigr),\qquad
+ A(t)=\sum_{j=1}^{M}\frac{i w_j}{2\omega_j}\exp(-i\omega_j t).
+\]
+The same tail bound holds for $n=k$. This calculation uses the exact
+cell edges, without any grid approximation. To limit growth of the
+interval radii, \texttt{r22\_h3\_norm.py} evaluates the polynomial in
+$\exp(-i\omega_1 t)$ in blocks of 64 terms, evaluating the outer
+polynomial at $\exp(-64i\omega_1 t)$ separately. Summing the cell
+integrals with the coefficients of $P^2$ gives
+\[
+ D_0 < 0.000016151330125211 .
+\]
+Assume the unscaled single-marginal numerator
+$\mathbb E_{k-1}[\mathbf 1_{S\le 2-\sigma}(\mathcal M P)(S,Z)^2]$
+is at least $1.75495584599945\cdot10^{-13}$, as reported in
+\texttt{mpfr\_runs/m3.interval\_certificate.json} with the last digits
+rounded down. Assume also the quotient loss on restriction is below
+$10^{-43}$ as in \cite[Section 5.4]{Kapila}. Equation (4.3) there gives
+a restricted quotient greater than
+\[
+ \frac{k\cdot 1.75495584599945\cdot10^{-13}}
+ {m_2\cdot 0.000016151330125211}-10^{-43}
+ >11.428883688=:q_* .
+\]
+
+\begin{corollary}\label{cor:norm}
+Assume the norm, numerator and support bounds above and the
+first-moment and pair inequalities of \cite[Sections 3 and 8]{Kapila}
+for the same restricted trial on the witness $U$ of
+Proposition~\ref{prop:joint}. Then $H_3\le1357760$.
+\end{corollary}
+\begin{proof}
+There are $3752$ long pairs at this span. The surplus
+$\rho q_*-3-3752P_*$ exceeds $5.96\cdot10^{-8}$.
+Thus the deletion argument applies. With these constants the surplus
+remains positive at $3754$ pairs and becomes negative at $3755$.
+\end{proof}
+
+For comparison, repeating the pair calculation at $N=2^{19}$ with
+\texttt{r22\_h3\_fine.py} gives a price below $2.12089\cdot10^{-8}$.
+Together with $q_*$ this permits $3757$ pairs, exactly the minimum
+of Theorem~\ref{thm:core} at $1357762$. Even this improved budget
+falls short of the $3770$ pairs of $U$ at $1357758$.

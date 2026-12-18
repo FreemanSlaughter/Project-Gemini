@@ -1,0 +1,56 @@
+\section{Restarting from a selected window}\label{sec:refined}
+
+Passing from a residue system to a window can leave additional residue
+classes empty. We used this freedom to restart the search of
+Section~\ref{sec:sweep}. For each prime with at most two empty classes
+in the seed tuple, we chose an empty class and considered replacing it
+by any other class whose occupancy was within one of the minimum among
+the alternatives. We tested low-cost windows against \emph{all} primes
+up to the tuple size. This last test is essential. For example, some
+intermediate windows filled every class modulo $14957$.
+
+\begin{proposition}\label{prop:refined}
+There is an admissible set $W$ of $110070$ integers in
+$[-626482,732164]$ with the following pair counts.
+\[
+\begin{array}{c|rrrr}
+D&1357480&1357464&1357462&1357424\\ \hline
+B_D(W)&3627&3741&3755&4015\\
+B_{D-2}(W)&3641&3755&3762&4026
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+Take all the survivors in the stated interval for the $10460$ residues
+listed in increasing prime order in \texttt{r22\_refined.json}.
+The script \texttt{r22\_refined\_check.py} generates the primes,
+strikes out the progressions and verifies that $110070$ elements remain.
+It then counts the long pairs both by the monotone pointer of
+Proposition~\ref{prop:sweep} and by explicit enumeration from the
+two ends. These computations give the table. Reproduction requires
+only these two files and the Python standard library.
+\end{proof}
+
+\begin{corollary}\label{cor:refined}
+For the set $W$, the respective weight hypotheses of
+Corollaries~\ref{cor:weighted}, \ref{cor:direct} and \ref{cor:cell},
+at the indicated spans with $m=3$, imply respectively
+\[
+ H_3\le1357480,\qquad H_3\le1357464,\qquad H_3\le1357424.
+\]
+\end{corollary}
+\begin{proof}
+The three applications of the deletion argument use
+\[
+\begin{aligned}
+ \rho q-3-3627P &>2.92732\cdot10^{-7},\\
+ \rho q-3-3741P_* &>1.73196\cdot10^{-7},\\
+ \rho q'-3-4015P_* &>7.80365\cdot10^{-8}.
+\end{aligned}
+\]
+The checker treats the stated decimals as exact rationals.
+Each line has strict slack, so the corresponding $o(1)$ losses are
+admissible. The last line saves $356$ relative to the span in
+\cite[Section 11.3]{Kapila}. The improvement in the first line,
+using only the change of tuple at the original prices, is $300$.
+\end{proof}

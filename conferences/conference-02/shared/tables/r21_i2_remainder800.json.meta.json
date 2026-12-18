@@ -1,0 +1,5 @@
+{
+  "tier": "elementary exact rational arithmetic",
+  "framework": "half-level bounded continuum marks, R21 distinguished remainder and R20 I2 014 moving groups",
+  "note": "Phi >= 1.223097939, signed row multipliers in units 10^-20, old grouping internals scaled as in R20 I2 014. Replay with r21_i2_remaindercheck.py"
+}

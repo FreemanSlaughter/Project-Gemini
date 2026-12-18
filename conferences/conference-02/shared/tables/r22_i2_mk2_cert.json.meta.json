@@ -1,0 +1,5 @@
+{
+  "tier": "none: exact rational arithmetic",
+  "framework": "Maynard M_k Rayleigh quotient on the simplex",
+  "note": "M_2 >= kJ/I = 1.3859332758 for F = sum a_bc (1-P1)^b P2^c, degree 8; exact I, J matrices included; gives theta > 0.72154 for Pintz Thm 7/8 conditional rows"
+}
