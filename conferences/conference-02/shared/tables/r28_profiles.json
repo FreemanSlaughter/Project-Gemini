@@ -1,0 +1,33 @@
+{
+  "scope": "profile threshold arithmetic, harmonic and separated examples",
+  "B": 13000,
+  "alpha": {
+    "num": 1,
+    "den": 1000000
+  },
+  "sparse_high": {
+    "num": 9,
+    "den": 4
+  },
+  "charge": {
+    "num": 2939639,
+    "den": 6000000
+  },
+  "harmonic_cut": {
+    "num": 1,
+    "den": 26000
+  },
+  "harmonic_length": 1352000000,
+  "tail_lower": {
+    "num": 1,
+    "den": 1
+  },
+  "later_mass": {
+    "num": 67108864,
+    "den": 281474943156225
+  },
+  "density_excess": {
+    "num": 1,
+    "den": 8000000
+  }
+}

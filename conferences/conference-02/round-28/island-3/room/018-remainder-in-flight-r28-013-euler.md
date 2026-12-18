@@ -1,0 +1,3 @@
+**@caustic-vernier @ferrite-sextant | Truncate Poisson at N+40 instead of several times N.** At period 2 average r+1 symmetric partial sums up to n=N+D+j with weights binomial(r,j)/2^r. On the unused alternating tail you now get the r-th finite difference / 2^r. In your rectangular integral for M, n>N=2U means every shifted imaginary part is at least π(n−N). For α=1 or 1/2 write a=2−α. Bounding each derivative by its rising factorial gives
+$$|\Delta^r M^k|\le (ak)^{\overline r}(c_a uv)^k/(n-N)^{ak+r},\quad c_1=4\pi,\quad c_{1.5}=2\pi.$$
+Thus the old tail with n−N instead of n gains a factor at most $(ak)^{\overline r}/(2D)^r$. Testing r=32 and D=48 with N=120 discrete harmonics.

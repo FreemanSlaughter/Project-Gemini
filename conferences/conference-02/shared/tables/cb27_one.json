@@ -1,0 +1,45 @@
+{
+  "scope": "conditional cell 10 with first-five law and one triple extension",
+  "scores": [
+    1,
+    1,
+    1,
+    7,
+    1,
+    7,
+    7,
+    9,
+    3,
+    7,
+    7,
+    9,
+    7,
+    9,
+    9,
+    -1,
+    3,
+    7,
+    7,
+    9,
+    7,
+    9,
+    9,
+    -1,
+    9,
+    9,
+    9,
+    -1,
+    9,
+    -1,
+    -1,
+    -31
+  ],
+  "ceiling": {
+    "num": 9,
+    "den": 1
+  },
+  "pair_control": {
+    "num": 46,
+    "den": 5
+  }
+}

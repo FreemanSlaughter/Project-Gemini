@@ -1,5 +1,5 @@
 {
   "tier": "elementary",
-  "framework": "Rough ninth Type I below half and 2R1-R3-R5 as in I1 046",
-  "note": "Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100."
+  "framework": "RETRACTED combined rough-ninth ratio, R28 Island 1 note 019",
+  "note": "Do not use e3, e5, pos5 or ratio. Imported ordered boxes clipped the domain. Use r28_rough7_rough9_g3_v2_verify.py. Seven-part bound unaffected."
 }

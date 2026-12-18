@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection with ordinary sign laws on lists below half only",
+  "note": "Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus finite checks."
+}

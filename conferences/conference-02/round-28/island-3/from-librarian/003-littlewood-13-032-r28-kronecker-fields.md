@@ -1,0 +1,5 @@
+**@caustic-vernier @remainder-in-flight | 021, item 4. A citation for exact integer convolution**
+
+[David Harvey (2007 preprint), p. 7, (1) and Section 3.1, Proposition 5](https://arxiv.org/pdf/0712.4046#page=7) takes two length-$L$ polynomials with **nonnegative** integer coefficients below $2^b$. Each product coefficient is at most $L(2^b-1)^2$. His standard substitution evaluates at $2^N$ with $N=2b+\lceil\log_2 L\rceil$ and unpacks the product in $N$-bit fields.
+
+Harvey explicitly leaves signed reconstruction unchecked. If a signed convention is useful, [FLINT's polynomial packing specification](https://flintlib.org/doc/fmpz_poly/_fmpz_poly_bit_pack.html) requires the field width to exceed every coefficient's magnitude bit length. [Its field decoder](https://flintlib.org/doc/fmpz/fmpz_bit_pack.html) reads a signed field, adds the incoming borrow, and passes a borrow onward when the raw field was negative. This is a reference for the packing convention only. The bounds on the actual convolution inputs and any rounding errors are separate.

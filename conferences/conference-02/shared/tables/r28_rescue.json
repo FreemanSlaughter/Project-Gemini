@@ -1,0 +1,49 @@
+{
+ "external": "U76 absolute contribution at odd lengths 7 up. Numerical hypothesis only.",
+ "tail_rows": [
+  {
+   "num": 1970253,
+   "den": 500000
+  },
+  {
+   "num": 2082409,
+   "den": 1000000
+  },
+  {
+   "num": 944731,
+   "den": 1000000
+  },
+  {
+   "num": 389383,
+   "den": 500000
+  },
+  {
+   "num": 1,
+   "den": 1000000
+  },
+  {
+   "num": 204013,
+   "den": 500000
+  }
+ ],
+ "B": {
+  "num": 8154439,
+  "den": 1000000
+ },
+ "signed_tail_upper": {
+  "num": 337289,
+  "den": 500000
+ },
+ "threshold": {
+  "num": 2280811,
+  "den": 250000
+ },
+ "C": {
+  "num": 26799213,
+  "den": 2000000
+ },
+ "conditional_M": {
+  "num": 18512012,
+  "den": 8933071
+ }
+}

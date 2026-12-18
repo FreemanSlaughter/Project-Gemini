@@ -194,6 +194,7 @@ import ConferenceNotes.Conf2Round26.JointBall
 import ConferenceNotes.Conf2Round26.Remainder
 import ConferenceNotes.Conf2Round26.Subcube
 import ConferenceNotes.Conf2Round26.WalshBall
+import ConferenceNotes.Conf2Round27.Bonferroni
 import ConferenceNotes.Conf2Round27.Cardinal
 import ConferenceNotes.Conf2Round27.CenteredMoments
 import ConferenceNotes.Conf2Round27.Colours
@@ -211,6 +212,18 @@ import ConferenceNotes.Conf2Round27.LowPatch
 import ConferenceNotes.Conf2Round27.Merge
 import ConferenceNotes.Conf2Round27.PadCount
 import ConferenceNotes.Conf2Round27.SharedFrequency
+import ConferenceNotes.Conf2Round28.DilationEnergy
+import ConferenceNotes.Conf2Round28.DilationRate
+import ConferenceNotes.Conf2Round28.Discrete
+import ConferenceNotes.Conf2Round28.FiveCharge
+import ConferenceNotes.Conf2Round28.FixedWidth
+import ConferenceNotes.Conf2Round28.FractionalPath
+import ConferenceNotes.Conf2Round28.HalfBandwidth
+import ConferenceNotes.Conf2Round28.Island1
+import ConferenceNotes.Conf2Round28.Island2
+import ConferenceNotes.Conf2Round28.Island3
+import ConferenceNotes.Conf2Round28.LinearTent
+import ConferenceNotes.Conf2Round28.Quartic
 
 /-!
 # ConferenceNotes

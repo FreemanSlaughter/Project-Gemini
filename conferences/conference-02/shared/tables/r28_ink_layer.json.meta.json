@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Rough ninth, seven parts, three modes (2,-1,-1)",
+  "note": "Signed layer curvature. python3 -I r28_ink_layer.py, --red demands C7 below .0002."
+}

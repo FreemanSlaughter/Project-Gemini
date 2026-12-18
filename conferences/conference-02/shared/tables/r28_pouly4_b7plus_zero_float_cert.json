@@ -1,0 +1,100 @@
+{
+  "dual": "F(x) = Q_g(x) - (1/2)*(19*R_1 - 21*R_3 + 4*R_5 - 2*R_7), sum c_j = 0",
+  "elapsed_s": 147.14,
+  "exact_summands": {
+    "B11_ub": {
+      "den": 500000,
+      "num": 494587,
+      "str": "494587/500000"
+    },
+    "B13_ub": {
+      "den": 1000000,
+      "num": 486141,
+      "str": "486141/1000000"
+    },
+    "B15_to_49_ub": {
+      "den": 40000,
+      "num": 11317,
+      "str": "11317/40000"
+    },
+    "B7_ub": {
+      "den": 62500,
+      "num": 281391,
+      "str": "281391/62500"
+    },
+    "B9_ub": {
+      "den": 31250,
+      "num": 70323,
+      "str": "70323/31250"
+    },
+    "B_7plus_total_ub": {
+      "den": 125000,
+      "num": 1117459,
+      "str": "1117459/125000"
+    },
+    "B_7plus_total_ub_dec": "8.939672",
+    "B_lo2000_ub": {
+      "den": 1000000,
+      "num": 8512049,
+      "str": "8512049/1000000"
+    },
+    "B_lo2000_ub_dec": "8.512049",
+    "B_rem_51plus_ub": {
+      "den": 1000000,
+      "num": 1217,
+      "str": "1217/1000000"
+    },
+    "beats_parity_2": true,
+    "clears_lean_u2000_threshold": true,
+    "joint_C_odd_ub": {
+      "den": 1000000,
+      "num": 13792223,
+      "str": "13792223/1000000"
+    },
+    "joint_M_crit_lb": {
+      "den": 13792223,
+      "num": 27768018,
+      "str": "27768018/13792223"
+    },
+    "joint_M_crit_lb_dec": "2.013309",
+    "laplace_hi2000_ub": {
+      "den": 1000000,
+      "num": 427623,
+      "str": "427623/1000000"
+    },
+    "lean_u2000_threshold": {
+      "den": 1000000,
+      "num": 8695621,
+      "str": "8695621/1000000"
+    }
+  },
+  "method": "100% stdlib-only ZERO-FLOAT pure-int directed-rounding certificate (Kronecker SL on [0,2000] + trapezoid/Peano quadrature + sparse 1D-lookup Poisson-Bromwich L^2, composed with r28_laplace.py U=2000 tail 427623/10^6)",
+  "params": {
+    "M_p": 16,
+    "N_xi0": 380,
+    "N_xi05": 300,
+    "NuA": 316,
+    "NuB": 444,
+    "U0_A": 56,
+    "U0_B": 112,
+    "U_max": 2000,
+    "c": [
+      19,
+      -21,
+      4,
+      -2
+    ],
+    "f": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "k_odd_max": 49,
+    "usedA": 1807,
+    "usedB": 3521
+  },
+  "provenance_tag": "[Elementary / Pure Analysis + Peer-Reviewed Lichtman (2025, ANT 19(1), Cor. 5.6 + (6-19)) cap benchmark | Type I(< 1/2) + one-sided odd-Pouly mode hypothesis on R_1, R_3, R_5, R_7 (open arithmetic input at fixed shift +2 per Pouly 2611.01206v1 pp. 1, 3, 19); ZERO E[lambda] = 0, ZERO semiprime V, ZERO Type II]",
+  "schema": "r28_pouly4_b7plus_zero_float_cert_v1",
+  "target_observable": "FULL-CONTINUUM direct primes a_1 > 0 (ZERO rough cut, ZERO Type II, ZERO E[lambda]=0, ZERO semiprime V, ZERO float, ZERO numpy)"
+}

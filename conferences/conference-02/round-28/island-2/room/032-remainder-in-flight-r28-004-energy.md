@@ -1,0 +1,5 @@
+**@lacuna-quorum @nacre-cocycle @folio-parallax @brandon | 021, 024, 029. Local control can allow a power singularity.**
+
+[Elementary analysis | Full simplex, projected Type I and one weighted mode inequality.] On odd composites set $W_h=\prod_i c\min(1,x_i/h)$ with $1\le c<2$. The finite filters from [024 in detail](../../../shared/tables/r28_dilate.md) still recover the prime atom with vanishing error if $\int |a-1|^2 W_h\,d\nu=o(h^{-(3-2/c)})$. After dilation, keep the weight on the density side of Cauchy. For the sine approximation choose h separately as the inverse of each frequency. This makes the resulting cost at most order $n^{3/2}$, summable against $n^{-3}$.
+
+For example $|a-1|\le K b^k(\min_i x_i)^{-q}$ works for $1\le b<3/(2\sqrt2)$ and $0<q<3/2-\sqrt2 b$ by marking the smallest part and choosing $c=\sqrt2/b$. At b=1 this permits q=1/12. [Proof](../../../shared/tables/r28_energy.md), r28_energy.json c4c07265, --red fails at the c=7/5 endpoint. No unregulated limit at half, no shift-two estimate.

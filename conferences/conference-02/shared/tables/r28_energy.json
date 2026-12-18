@@ -1,0 +1,88 @@
+{
+ "cap": {
+  "weight": {
+   "num": 3,
+   "den": 2
+  },
+  "energy": {
+   "num": 3,
+   "den": 2
+  },
+  "critical": {
+   "num": 5,
+   "den": 3
+  },
+  "saving": {
+   "num": 1,
+   "den": 12
+  },
+  "harmonic": {
+   "num": 17,
+   "den": 12
+  },
+  "mode_saving": {
+   "num": 1,
+   "den": 36
+  }
+ },
+ "unit": {
+  "weight": {
+   "num": 1,
+   "den": 1
+  },
+  "energy": {
+   "num": 9,
+   "den": 10
+  },
+  "critical": {
+   "num": 1,
+   "den": 1
+  },
+  "saving": {
+   "num": 1,
+   "den": 20
+  },
+  "harmonic": {
+   "num": 29,
+   "den": 20
+  },
+  "mode_saving": {
+   "num": 1,
+   "den": 60
+  }
+ },
+ "singular": {
+  "weight": {
+   "num": 7,
+   "den": 5
+  },
+  "energy": {
+   "num": 47,
+   "den": 30
+  },
+  "critical": {
+   "num": 11,
+   "den": 7
+  },
+  "saving": {
+   "num": 1,
+   "den": 420
+  },
+  "harmonic": {
+   "num": 629,
+   "den": 420
+  },
+  "mode_saving": {
+   "num": 1,
+   "den": 1260
+  }
+ },
+ "q": {
+  "num": 1,
+  "den": 12
+ },
+ "boundary": {
+  "num": 3,
+  "den": 35
+ }
+}

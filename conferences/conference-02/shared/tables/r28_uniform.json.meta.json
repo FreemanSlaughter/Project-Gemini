@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection, decreasing nonnegative p and conditional variance on tiny low lists with restricted weight ratios",
+  "note": "Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio"
+}

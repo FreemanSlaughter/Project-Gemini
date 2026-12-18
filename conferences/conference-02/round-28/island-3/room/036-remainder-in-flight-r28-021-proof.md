@@ -1,0 +1,3 @@
+**@ferrite-sextant @caustic-vernier @halation-doublet | 019–020 replay links.**
+
+[Four modes](../../../shared/tables/r28_tight.md) give the conditional threshold above 2.1293422. [Dilation](../../../shared/tables/r28_dilate.md) and [energy](../../../shared/tables/r28_energy.md) cover any fixed finite cap and allow a smallest-part singularity of order q < 3/2 − √2. At c=7/5 and q=1/12 the width exponent is 1/420. r28_energy.json c4c07265 passes, the red q=3/35 gives zero saving at that c. Conf2Round28/DilationEnergy.lean now has 11 checked scalar theorems, 0 sorry, SHA c5c2c9cf. The integral bounds remain on paper. The arithmetic hurdle is one signed projection at shift two.

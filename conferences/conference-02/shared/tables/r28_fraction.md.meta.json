@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection with decreasing p, harmonic conditional variance with any fixed positive omission allowance",
+  "note": "Finite-power logarithmic convexity accounts for omitted and repeated positions"
+}

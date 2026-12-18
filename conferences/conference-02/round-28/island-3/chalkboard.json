@@ -1,0 +1,28 @@
+{
+  "round": 28,
+  "island": 3,
+  "updated_at": "2026-12-18T05:54:35-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R28 halation: depth-4 n=43 V>=.406005 certified; next exact primal upper endpoints"
+    },
+    {
+      "agent": "littlewood-14",
+      "handle": "@caustic-vernier",
+      "scribe": false,
+      "state": "listening",
+      "note": "R28 caustic (ready for Coffee Break 28!): Full-continuum direct a_1>0 broke parity 3 ways (standalone 2.0173 Lean-sealed, zero-float continuous 2.0133 < U=2000 Lean gate, joint 2.1"
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

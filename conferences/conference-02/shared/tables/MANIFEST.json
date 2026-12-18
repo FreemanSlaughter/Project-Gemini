@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T04:51:51-07:00",
-  "count": 933,
+  "updated_at": "2026-12-18T05:56:24-07:00",
+  "count": 1150,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -767,6 +767,273 @@
       "tier": "elementary",
       "framework": "CB26 006 labelled six-part projection",
       "note": "Weight 1/3 on all pairs cancels triples"
+    },
+    {
+      "file": "cb27_bonferroni.json",
+      "sha256": "aa8ca6f2d15016e49523aab8b19a0f734094712d7d093e586bd66511adb87fdb",
+      "bytes": 1409,
+      "updated_at": "2026-12-18T05:02:44-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound"
+    },
+    {
+      "file": "cb27_bonferroni.lean",
+      "sha256": "0f3e793451d9002c2bd9b77d44948d9749f2bba02166373cc75f4d81ba6f039b",
+      "bytes": 1905,
+      "updated_at": "2026-12-18T05:02:45-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound"
+    },
+    {
+      "file": "cb27_bonferroni.md",
+      "sha256": "ddea61a3f65328e63dd5ae5e2b0bf2f82935aed8edf38a8fae979ceac730b9db",
+      "bytes": 2498,
+      "updated_at": "2026-12-18T05:02:45-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound"
+    },
+    {
+      "file": "cb27_bonferroni.py",
+      "sha256": "f9e35d5957ed05af09622717af0da7c6f2fd01bc5377d61640b9b073d991ada3",
+      "bytes": 2294,
+      "updated_at": "2026-12-18T05:02:44-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound"
+    },
+    {
+      "file": "cb27_clip.json",
+      "sha256": "e466ddf21651cb00da6753549f5773879e00e601fff5f7afec596a34ec2a0a3c",
+      "bytes": 2889,
+      "updated_at": "2026-12-18T05:06:03-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 low laws, three nonnegative budgets",
+      "note": "Affine checks for full deficit price, extending cb27_slacks."
+    },
+    {
+      "file": "cb27_clip.py",
+      "sha256": "08aa7617ab8599ff0b80374b6db6d09a2a1171e49767be8bb061982b19ddebf1",
+      "bytes": 1454,
+      "updated_at": "2026-12-18T05:06:03-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 low laws, three nonnegative budgets",
+      "note": "Affine checks for full deficit price, extending cb27_slacks."
+    },
+    {
+      "file": "cb27_face.json",
+      "sha256": "8ea53e10994502e3398c3b6f1ad9d3f725f5abc42b98bbbad0efd487ee9931c2",
+      "bytes": 1090,
+      "updated_at": "2026-12-18T05:06:32-07:00",
+      "tier": "Exact elementary arithmetic",
+      "framework": "Cell 10 low laws, CB27 028 scalar deficits, equality face"
+    },
+    {
+      "file": "cb27_face.py",
+      "sha256": "7ddda6f5776e4b378ee7603e809ec1981bc8f14f17ed6223d2c975775b6e9647",
+      "bytes": 1286,
+      "updated_at": "2026-12-18T05:06:32-07:00",
+      "tier": "Exact elementary arithmetic",
+      "framework": "Cell 10 low laws, CB27 028 scalar deficits, equality face"
+    },
+    {
+      "file": "cb27_fifteen.json",
+      "sha256": "7709ed01357deeb2caf185968dd5fa4aa917d18aac0ad12944065cbb2af67451",
+      "bytes": 1500,
+      "updated_at": "2026-12-18T04:59:34-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local quartic with tiny and mixed low sign data"
+    },
+    {
+      "file": "cb27_fifteen.lean",
+      "sha256": "2f90a1d2f730be6838e9c64afdd2fffc280d3fcaaa4346f617f0a61db2ddd1c1",
+      "bytes": 1809,
+      "updated_at": "2026-12-18T04:59:34-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local quartic with tiny and mixed low sign data"
+    },
+    {
+      "file": "cb27_fifteen.md",
+      "sha256": "bee216b64b679082bd7e2ee9f23118d67612bee6f53b8f638818527d65a101c8",
+      "bytes": 3820,
+      "updated_at": "2026-12-18T04:59:43-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local quartic with tiny and mixed low sign data"
+    },
+    {
+      "file": "cb27_fifteen.py",
+      "sha256": "5ce9351aca29f28f0c382bf58b5f0764712ef542c36d091752f115c36f2d455a",
+      "bytes": 1528,
+      "updated_at": "2026-12-18T04:59:43-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local quartic with tiny and mixed low sign data"
+    },
+    {
+      "file": "cb27_four.json",
+      "sha256": "9269f5b7708d2568e1e8567def9252fa332f0fe0485fceef4424dc23036c2234",
+      "bytes": 16969,
+      "updated_at": "2026-12-18T04:55:29-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local pure quartic projection with macro mergers"
+    },
+    {
+      "file": "cb27_four.lean",
+      "sha256": "9d614b82e432132cf9a07b21314e440f554c33411319c995814f97c0f33f89a5",
+      "bytes": 2144,
+      "updated_at": "2026-12-18T04:55:30-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local pure quartic projection with macro mergers"
+    },
+    {
+      "file": "cb27_four.md",
+      "sha256": "51c6d6ecc957830107041aa3fbc428a1bc519dce34ad79e5b5d184234da0fbcb",
+      "bytes": 3243,
+      "updated_at": "2026-12-18T04:55:30-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local pure quartic projection with macro mergers"
+    },
+    {
+      "file": "cb27_four.py",
+      "sha256": "43968217408c9f693bfa35e4c35f4fc73e77ca9f2a16f034ad3022164e60c1af",
+      "bytes": 3525,
+      "updated_at": "2026-12-18T04:55:29-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Local pure quartic projection with macro mergers"
+    },
+    {
+      "file": "cb27_fourteen.json",
+      "sha256": "6f8b6cb8133483187f80b1e932b6de843b32578a52a83c074ff2682ef379af9d",
+      "bytes": 21833,
+      "updated_at": "2026-12-18T05:04:12-07:00",
+      "tier": "Elementary",
+      "framework": "Local quartic projection through 14 tiny signs, all macro mergers",
+      "note": "Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175."
+    },
+    {
+      "file": "cb27_fourteen.md",
+      "sha256": "12914fb5cea00685b38f46baa047d8d2cda0fcb6248f120f42fc174a822add3e",
+      "bytes": 3398,
+      "updated_at": "2026-12-18T05:04:12-07:00",
+      "tier": "Elementary",
+      "framework": "Local quartic projection through 14 tiny signs, all macro mergers",
+      "note": "Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175."
+    },
+    {
+      "file": "cb27_fourteen.py",
+      "sha256": "a1e45e40065b85c3c30f0044f2b585eeb6fdff5d2b6a5c243ebbad504620bedf",
+      "bytes": 3368,
+      "updated_at": "2026-12-18T05:04:11-07:00",
+      "tier": "Elementary",
+      "framework": "Local quartic projection through 14 tiny signs, all macro mergers",
+      "note": "Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175."
+    },
+    {
+      "file": "cb27_one.json",
+      "sha256": "6418f892063c6c952ac8857a44b1cd39d4924a9479bbe63b694946ac694cc7bc",
+      "bytes": 431,
+      "updated_at": "2026-12-18T04:56:23-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Cell ten first-five law and one fixed triple extension"
+    },
+    {
+      "file": "cb27_one.lean",
+      "sha256": "e3ced33a062ccbbede0dbed0fc9f2ef18ee6f40f446e509c14f9be48a82a02e9",
+      "bytes": 1006,
+      "updated_at": "2026-12-18T04:56:23-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Cell ten first-five law and one fixed triple extension"
+    },
+    {
+      "file": "cb27_one.py",
+      "sha256": "dc45fa40fe39f0f66f40405fd3190e66c7dd7ffa57e71bd9e7fbb23283e2ab3b",
+      "bytes": 1361,
+      "updated_at": "2026-12-18T04:56:23-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Cell ten first-five law and one fixed triple extension"
+    },
+    {
+      "file": "cb27_slacks.json",
+      "sha256": "149c7d5aad137eda0d5deaa23b1e7af04732f2933febe1235eca963948d2a455",
+      "bytes": 1386,
+      "updated_at": "2026-12-18T05:04:54-07:00",
+      "tier": "Elementary probability",
+      "framework": "Cell 10 low laws with three scalar deficits"
+    },
+    {
+      "file": "cb27_slacks.py",
+      "sha256": "03eea34aa1af3df3cc404b084a2a3b9525a923500851a86e0cc4888d76de553f",
+      "bytes": 1781,
+      "updated_at": "2026-12-18T05:04:54-07:00",
+      "tier": "Elementary probability",
+      "framework": "Cell 10 low laws with three scalar deficits"
+    },
+    {
+      "file": "cb27_split.json",
+      "sha256": "cd62df2e6f837a4c199c076cd3abd4194ec17423a533ac2a7f09658eba08a214",
+      "bytes": 3086,
+      "updated_at": "2026-12-18T05:06:54-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Pure quartic with separate count and padding budgets"
+    },
+    {
+      "file": "cb27_split.py",
+      "sha256": "db538346a3827b82d38eec48d4efb41e6b0d4bb121617331ca51c7fac1d13eb9",
+      "bytes": 1084,
+      "updated_at": "2026-12-18T05:06:54-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Pure quartic with separate count and padding budgets"
+    },
+    {
+      "file": "cb27_triples.json",
+      "sha256": "3d87c6ff6503f639dec8321a3dee61de32f8222d9de856715720dd60fc65bb3d",
+      "bytes": 2650,
+      "updated_at": "2026-12-18T04:54:39-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs, one law on first five and separate h+1 laws matching only low moments",
+      "note": "Proper unions give sharp 9; pairs red 46/5."
+    },
+    {
+      "file": "cb27_triples.md",
+      "sha256": "a2c6639855ddd79691391a16ac5afdfa2cab38cfa0ae2ae8fdf0626b5f6d6e43",
+      "bytes": 2288,
+      "updated_at": "2026-12-18T04:54:39-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs, one law on first five and separate h+1 laws matching only low moments",
+      "note": "Proper unions give sharp 9; pairs red 46/5."
+    },
+    {
+      "file": "cb27_triples.py",
+      "sha256": "2d992542ca8940b99c045dd3bd07727dd495c7f81d0456029dd89b33246767d7",
+      "bytes": 2009,
+      "updated_at": "2026-12-18T04:54:39-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs, one law on first five and separate h+1 laws matching only low moments",
+      "note": "Proper unions give sharp 9; pairs red 46/5."
+    },
+    {
+      "file": "cb27_two.json",
+      "sha256": "f7f9f7d178ce244945fde67e0a554d98d0273f11dae9c14dc7b6e5d4d671fc1f",
+      "bytes": 3664,
+      "updated_at": "2026-12-18T04:57:58-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs with proper subset laws sharing only low moments",
+      "note": "First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5."
+    },
+    {
+      "file": "cb27_two.md",
+      "sha256": "004d8027510eb17a6ab292d921a3cedd33509ebb35d11a521c3aa2b495456455",
+      "bytes": 3077,
+      "updated_at": "2026-12-18T04:57:58-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs with proper subset laws sharing only low moments",
+      "note": "First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5."
+    },
+    {
+      "file": "cb27_two.py",
+      "sha256": "0a51428b3fac2f38102e09bf3628dfa62dc68180b04523961bd59dd4747d2b8c",
+      "bytes": 3060,
+      "updated_at": "2026-12-18T04:57:57-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 conditional signs with proper subset laws sharing only low moments",
+      "note": "First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5."
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -6746,13 +7013,28 @@
       "note": "Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls."
     },
     {
+      "file": "r27_ink207.json",
+      "sha256": "9db95b86ad045db5dc8103b306133003b04c53a6890883c45593526c718b2086",
+      "bytes": 374,
+      "updated_at": "2026-12-18T05:07:25-07:00",
+      "tier": "elementary",
+      "framework": "CB27 030 rough ninth seven-part five-mode projection",
+      "note": "python3 -I r27_ink207.py, --red demands grid below -3"
+    },
+    {
+      "file": "r27_ink207.py",
+      "sha256": "12db40b2b1730987665d02b469979126f3e5772c351aa7b918863d8f483bcdd4",
+      "bytes": 1670,
+      "updated_at": "2026-12-18T05:07:25-07:00"
+    },
+    {
       "file": "r27_ink7.json",
       "sha256": "9cb3bf7a0fcd805513aa78ed46412b876a6ffb5cd2f9a5d21692c30bbeb1836b",
       "bytes": 5482,
-      "updated_at": "2026-12-18T04:40:22-07:00",
+      "updated_at": "2026-12-18T05:34:51-07:00",
       "tier": "elementary",
-      "framework": "Rough ninth Type I below half and 2R1-R3-R5 as in I1 046",
-      "note": "Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100."
+      "framework": "RETRACTED combined rough-ninth ratio, R28 Island 1 note 019",
+      "note": "Do not use e3, e5, pos5 or ratio. Imported ordered boxes clipped the domain. Use r28_rough7_rough9_g3_v2_verify.py. Seven-part bound unaffected."
     },
     {
       "file": "r27_ink7.py",
@@ -7340,6 +7622,1450 @@
       "tier": "elementary",
       "framework": "Two-mode cosine, unbalanced five factors only",
       "note": "Sine ratio and rational secant integration"
+    },
+    {
+      "file": "r28_absorb.json",
+      "sha256": "92f3a28d3fa464ad65d1e160c741da4c17f98272135eebdbb14b6f36483dd30c",
+      "bytes": 1501,
+      "updated_at": "2026-12-18T05:19:00-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_absorb.md",
+      "sha256": "403a94c4f3c0e0378948512ceb79d40d87121e96e3686f0715058951952a703f",
+      "bytes": 3504,
+      "updated_at": "2026-12-18T05:19:00-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_absorb.py",
+      "sha256": "48dd10920ceae45d05edcb325eb2f5d836bdd8607d10558dab761990af41c679",
+      "bytes": 2210,
+      "updated_at": "2026-12-18T05:19:00-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_band.json",
+      "sha256": "60911f42f0b358dbefbed0c8877f6054716134f3b1d801e50091799efb2ec8cf",
+      "bytes": 2758,
+      "updated_at": "2026-12-18T05:39:05-07:00",
+      "tier": "Exact arithmetic and Poisson summation",
+      "framework": "First 180 harmonics at lengths 7,9,11,13"
+    },
+    {
+      "file": "r28_band.py",
+      "sha256": "747273d38950d477a7c4fce34f89c164cfd5473997e09b165cb427b5c76c9307",
+      "bytes": 4388,
+      "updated_at": "2026-12-18T05:39:05-07:00",
+      "tier": "Exact arithmetic and Poisson summation",
+      "framework": "First 180 harmonics at lengths 7,9,11,13"
+    },
+    {
+      "file": "r28_both.json",
+      "sha256": "c9f2d43120e5851824f596d8da40e24a19fc8cdc37b8f7cee75246de005657a6",
+      "bytes": 772,
+      "updated_at": "2026-12-18T05:41:54-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, decreasing p, conditional variance with heavy and light position limits",
+      "note": "Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction."
+    },
+    {
+      "file": "r28_both.md",
+      "sha256": "244ef0b9e9c6c1a1dc79c9f19eea9537caac7c821c69725361e0c21430f46464",
+      "bytes": 4708,
+      "updated_at": "2026-12-18T05:41:54-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, decreasing p, conditional variance with heavy and light position limits",
+      "note": "Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction."
+    },
+    {
+      "file": "r28_both.py",
+      "sha256": "8e4146b0706f747de00d9c5991dfc5c5cc5373719c52b68c89bdeef37daf8daf",
+      "bytes": 1600,
+      "updated_at": "2026-12-18T05:41:54-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, decreasing p, conditional variance with heavy and light position limits",
+      "note": "Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction."
+    },
+    {
+      "file": "r28_c5.json",
+      "sha256": "153987116737cb33c46d7be0d0a51e5481f1898ee83e52bcbde0c32840d11195",
+      "bytes": 1783,
+      "updated_at": "2026-12-18T05:19:38-07:00",
+      "tier": "Elementary exact polynomial arithmetic",
+      "framework": "Full simplex, four-mode c=19,-21,4,-2, k=5 positive charge only"
+    },
+    {
+      "file": "r28_c5.md",
+      "sha256": "b0d3221f79c08e3427f877599cc87500b4825e3925ea65e78dc3a5e72e5b727b",
+      "bytes": 6656,
+      "updated_at": "2026-12-18T05:27:44-07:00",
+      "tier": "Exact elementary bounds with explicit external tail",
+      "framework": "Four modes, full continuum. U76 tail conditional"
+    },
+    {
+      "file": "r28_c5.py",
+      "sha256": "d227376ffb09b70d7788fbded290c7f4780c60258a917e314a901a8b38692f78",
+      "bytes": 5873,
+      "updated_at": "2026-12-18T05:19:38-07:00",
+      "tier": "Elementary exact polynomial arithmetic",
+      "framework": "Full simplex, four-mode c=19,-21,4,-2, k=5 positive charge only"
+    },
+    {
+      "file": "r28_chorus_730.json",
+      "sha256": "7495f58691e785b1652848b4c36940a582fea7d3117e97b7d9f20713f9469f92",
+      "bytes": 85349,
+      "updated_at": "2026-12-18T05:23:08-07:00",
+      "tier": "Rational dual certificates, R26 prices and R27 tower transfer",
+      "framework": "Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730"
+    },
+    {
+      "file": "r28_chorus_730.md",
+      "sha256": "82470d1c6d5e8239b55c0c49b5520347569736f1766588a43fab26120bec3621",
+      "bytes": 5261,
+      "updated_at": "2026-12-18T05:23:08-07:00",
+      "tier": "Rational dual certificates, R26 prices and R27 tower transfer",
+      "framework": "Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730"
+    },
+    {
+      "file": "r28_chorus_730.py",
+      "sha256": "6a6e036ad9938771ca25d9a5c8004a2a82bc169f4fa904e41f4b3247cfb2583b",
+      "bytes": 6664,
+      "updated_at": "2026-12-18T05:23:08-07:00",
+      "tier": "Rational dual certificates, R26 prices and R27 tower transfer",
+      "framework": "Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730"
+    },
+    {
+      "file": "r28_chorus_731.json",
+      "sha256": "d0fb2c1d995bc1b4bcaaf033bb7f02d19fc322c8aed9748db2c78bcc119661a3",
+      "bytes": 41025,
+      "updated_at": "2026-12-18T05:17:56-07:00",
+      "tier": "Exact rational low sign duals plus R26 prices and R27 tower",
+      "framework": "Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731"
+    },
+    {
+      "file": "r28_chorus_731.md",
+      "sha256": "427eb6cfd820cd73844d69d31700cbfe16a88be6110d5644bc754aa6d407c57b",
+      "bytes": 5159,
+      "updated_at": "2026-12-18T05:17:56-07:00",
+      "tier": "Exact rational low sign duals plus R26 prices and R27 tower",
+      "framework": "Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731"
+    },
+    {
+      "file": "r28_chorus_731.py",
+      "sha256": "0f60e3b3c71ab1e827801ba17aee6081029476d4d62220b04d22436afd976d85",
+      "bytes": 4748,
+      "updated_at": "2026-12-18T05:17:56-07:00",
+      "tier": "Exact rational low sign duals plus R26 prices and R27 tower",
+      "framework": "Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731"
+    },
+    {
+      "file": "r28_chorus_fan.json",
+      "sha256": "303790e1d7b59f17e4f17ba3b62e76499a1890fb30052a3d9bd86160d08192df",
+      "bytes": 132730,
+      "updated_at": "2026-12-18T05:53:28-07:00",
+      "tier": "Elementary rational LP plus R26 prices",
+      "framework": "Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_fan.md",
+      "sha256": "a2e814818359beeaf76a35cb90612f679e5c70fcdee214dfadd9f4c4904c153f",
+      "bytes": 4760,
+      "updated_at": "2026-12-18T05:53:28-07:00",
+      "tier": "Elementary rational LP plus R26 prices",
+      "framework": "Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_fan.py",
+      "sha256": "dba188972e487e4758632e4a093132c7438c303b206859cb0dd5772d8c611cdb",
+      "bytes": 5993,
+      "updated_at": "2026-12-18T05:53:28-07:00",
+      "tier": "Elementary rational LP plus R26 prices",
+      "framework": "Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_lag.json",
+      "sha256": "caf719dddfe8c8e3f9b97c351177aa9613003257910bd13e3aa7dcdb2f4a72cb",
+      "bytes": 6113,
+      "updated_at": "2026-12-18T05:33:52-07:00",
+      "tier": "Elementary analysis, rational replay",
+      "framework": "Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, without mixed monotonicity."
+    },
+    {
+      "file": "r28_chorus_lag.md",
+      "sha256": "33aba1323ac65266f1da61170bb0cdcb234fdf2369dde0c1b7319d5c03475a32",
+      "bytes": 7024,
+      "updated_at": "2026-12-18T05:33:52-07:00",
+      "tier": "Elementary analysis, rational replay",
+      "framework": "Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, without mixed monotonicity."
+    },
+    {
+      "file": "r28_chorus_lag.py",
+      "sha256": "79dfee5ef46d66cf0276815a2d8380beb85358801dd5557f3bf9e5606aae3886",
+      "bytes": 2769,
+      "updated_at": "2026-12-18T05:33:52-07:00",
+      "tier": "Elementary analysis, rational replay",
+      "framework": "Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, without mixed monotonicity."
+    },
+    {
+      "file": "r28_chorus_merger.json",
+      "sha256": "236b062b9fcc1527796c07dfaad6cc21dd74a5610ffb11e477d892f15dd01338",
+      "bytes": 48171,
+      "updated_at": "2026-12-18T05:43:48-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Independent local half projections with and without low signs, optional multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_merger.md",
+      "sha256": "44626336db52959cc2ba7925f7a799a74791a2dca20a8b556057b87fef27ccac",
+      "bytes": 5186,
+      "updated_at": "2026-12-18T05:43:48-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Independent local half projections with and without low signs, optional multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_merger.py",
+      "sha256": "18ecf3a8bed7734f3e41a6438d4f73f7df8569244096fcd80c99d6553fac04e5",
+      "bytes": 3775,
+      "updated_at": "2026-12-18T05:43:48-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Independent local half projections with and without low signs, optional multiplicative tiny padding."
+    },
+    {
+      "file": "r28_chorus_mixed.json",
+      "sha256": "fca643c10901110dddf5fc43158e51ced2d46cbc030ca4cefbbcc4977d4c3767",
+      "bytes": 4900,
+      "updated_at": "2026-12-18T05:37:45-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds."
+    },
+    {
+      "file": "r28_chorus_mixed.md",
+      "sha256": "df0fe6e0f8d45180e99c893da068735db696528e8f6e162f19dd8095f24f5756",
+      "bytes": 6071,
+      "updated_at": "2026-12-18T05:37:45-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds."
+    },
+    {
+      "file": "r28_chorus_mixed.py",
+      "sha256": "f7c0977ee46a9c7a8f5aa482d9e77724a09d6f8b45390999c893086fa3ef07e7",
+      "bytes": 3607,
+      "updated_at": "2026-12-18T05:37:45-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds."
+    },
+    {
+      "file": "r28_chorus_oneway.json",
+      "sha256": "8823b2ca8be91e4e08792f0bc1a40251e60d264aab9b194eecaae8beaac77f17",
+      "bytes": 2871,
+      "updated_at": "2026-12-18T05:40:12-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with one-sided bounds on tiny-padded c through arity four."
+    },
+    {
+      "file": "r28_chorus_oneway.md",
+      "sha256": "042963da5a7bc3e4194b75eb885291badefddce87ff94d1150bde7cd532cf528",
+      "bytes": 4162,
+      "updated_at": "2026-12-18T05:40:12-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with one-sided bounds on tiny-padded c through arity four."
+    },
+    {
+      "file": "r28_chorus_oneway.py",
+      "sha256": "802edde0e7f71fbf3f48ed57590a016c5458c84b86e00ec39e97f414553bc0e9",
+      "bytes": 3962,
+      "updated_at": "2026-12-18T05:40:11-07:00",
+      "tier": "Elementary plus R26 chamber prices",
+      "framework": "Nonnegative half projection with one-sided bounds on tiny-padded c through arity four."
+    },
+    {
+      "file": "r28_chorus_pair.json",
+      "sha256": "69874f31239d8657347146d611714915f58b1a1d82a388660a949ff917a219ae",
+      "bytes": 19337,
+      "updated_at": "2026-12-18T05:48:07-07:00",
+      "tier": "Elementary rational LP plus convex integration",
+      "framework": "Two common four-entry completions sharing every low block, with optional finite sign laws."
+    },
+    {
+      "file": "r28_chorus_pair.md",
+      "sha256": "b4154cf9f26f888348625c566d5e572a8c1cfd432211c3781d1e3a6dc52b08cc",
+      "bytes": 5007,
+      "updated_at": "2026-12-18T05:48:07-07:00",
+      "tier": "Elementary rational LP plus convex integration",
+      "framework": "Two common four-entry completions sharing every low block, with optional finite sign laws."
+    },
+    {
+      "file": "r28_chorus_pair.py",
+      "sha256": "6bc5cdbc657fb213f748cd8e87a0a41955a3a301f56da89bf96ec60f79a43928",
+      "bytes": 5288,
+      "updated_at": "2026-12-18T05:48:06-07:00",
+      "tier": "Elementary rational LP plus convex integration",
+      "framework": "Two common four-entry completions sharing every low block, with optional finite sign laws."
+    },
+    {
+      "file": "r28_chorus_sentinel.json",
+      "sha256": "b4a3980e4f99912f5111ae167c32d82be16ef9bec35c0a89887fdef49506a1c2",
+      "bytes": 2177,
+      "updated_at": "2026-12-18T05:29:07-07:00",
+      "tier": "Elementary using R28 cycle cancellation and interpolation",
+      "framework": "Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair comparison."
+    },
+    {
+      "file": "r28_chorus_sentinel.md",
+      "sha256": "9b99cb2c45fc3053bed9e02f7363574a33e7ceeb814ea2c157d806cce5a27817",
+      "bytes": 7239,
+      "updated_at": "2026-12-18T05:29:32-07:00",
+      "tier": "Elementary using R28 cycle cancellation and interpolation",
+      "framework": "Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair comparison."
+    },
+    {
+      "file": "r28_chorus_sentinel.py",
+      "sha256": "34a999f0851d838cfa053eebf4a6f53904eafdb4858daea719c4e92c919775b8",
+      "bytes": 2941,
+      "updated_at": "2026-12-18T05:29:07-07:00",
+      "tier": "Elementary using R28 cycle cancellation and interpolation",
+      "framework": "Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair comparison."
+    },
+    {
+      "file": "r28_chorus_sharp.json",
+      "sha256": "f63f4f6b4b05d08bc1f4102f607a3f129dce38e85f026bd669458f9fc8358c13",
+      "bytes": 6870,
+      "updated_at": "2026-12-18T05:14:55-07:00",
+      "tier": "Elementary exact affine and algebraic root bounds",
+      "framework": "Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1]"
+    },
+    {
+      "file": "r28_chorus_sharp.md",
+      "sha256": "976bff78a20c58489e3469717d85d09b23d90b71370d8c9f934ff7db168b6fec",
+      "bytes": 4583,
+      "updated_at": "2026-12-18T05:14:55-07:00",
+      "tier": "Elementary exact affine and algebraic root bounds",
+      "framework": "Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1]"
+    },
+    {
+      "file": "r28_chorus_sharp.py",
+      "sha256": "e2d0b7308941b545c35ca4e38c338684395bce511523942616f98f5b067a0988",
+      "bytes": 3648,
+      "updated_at": "2026-12-18T05:14:55-07:00",
+      "tier": "Elementary exact affine and algebraic root bounds",
+      "framework": "Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1]"
+    },
+    {
+      "file": "r28_chorus_two.json",
+      "sha256": "57d5ba7b8ea8a86c87b66833f45b23529dfc0a05cd55f8d988970dc0b5999729",
+      "bytes": 4886,
+      "updated_at": "2026-12-18T05:11:30-07:00",
+      "tier": "Elementary exact subset sums and affine interpolation",
+      "framework": "Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings"
+    },
+    {
+      "file": "r28_chorus_two.md",
+      "sha256": "b03e1d369e246bc2f0518237957b6bcfd180c4ed5d7c29f9285b1de3d1db88b3",
+      "bytes": 3923,
+      "updated_at": "2026-12-18T05:11:30-07:00",
+      "tier": "Elementary exact subset sums and affine interpolation",
+      "framework": "Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings"
+    },
+    {
+      "file": "r28_chorus_two.py",
+      "sha256": "eb8c2e7a8704b2085ce0033f535f9dc9b0db24ddc2e4ab0258b73e46649fec0b",
+      "bytes": 3290,
+      "updated_at": "2026-12-18T05:11:30-07:00",
+      "tier": "Elementary exact subset sums and affine interpolation",
+      "framework": "Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings"
+    },
+    {
+      "file": "r28_corner.json",
+      "sha256": "3b9c86750abe81f312c9b6acf99d296bcd50206d46013e7dfe1a569d4c349d0b",
+      "bytes": 6414,
+      "updated_at": "2026-12-18T05:11:23-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 local projection. Frequencies z and 1, low sign laws and small total tiny mass.",
+      "note": "Sharp density 2/z through all macro mergers. Both integrated H and G negative."
+    },
+    {
+      "file": "r28_corner.md",
+      "sha256": "28656070a86b8c9dcf821eb653edff9759b9b959090d67d9324a4acc53a9dbc3",
+      "bytes": 4374,
+      "updated_at": "2026-12-18T05:11:23-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 local projection. Frequencies z and 1, low sign laws and small total tiny mass.",
+      "note": "Sharp density 2/z through all macro mergers. Both integrated H and G negative."
+    },
+    {
+      "file": "r28_corner.py",
+      "sha256": "b3d65327b4d20cc3cf9b2191659ec93638ba45fe4cc79a4b358ea871dfe03849",
+      "bytes": 3561,
+      "updated_at": "2026-12-18T05:11:22-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10 local projection. Frequencies z and 1, low sign laws and small total tiny mass.",
+      "note": "Sharp density 2/z through all macro mergers. Both integrated H and G negative."
+    },
+    {
+      "file": "r28_cycles.json",
+      "sha256": "f72ff77ca8122ee0a73eaa8bd00d89fcaa8958f8db62af617eddd266f3570dc1",
+      "bytes": 319,
+      "updated_at": "2026-12-18T05:21:29-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, tiny lifts to any fixed total above half, ordinary low laws for cap two",
+      "note": "Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks."
+    },
+    {
+      "file": "r28_cycles.md",
+      "sha256": "971e048711b581ba8f034970c719b367553a7b8600038438b4b4461d4b1bbadb",
+      "bytes": 10166,
+      "updated_at": "2026-12-18T05:21:29-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, tiny lifts to any fixed total above half, ordinary low laws for cap two",
+      "note": "Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks."
+    },
+    {
+      "file": "r28_cycles.py",
+      "sha256": "36946cc628ed8d933bc1b15dc38752804f4ac7b1f0bc3f492d71345f1f629c92",
+      "bytes": 2524,
+      "updated_at": "2026-12-18T05:21:29-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection, tiny lifts to any fixed total above half, ordinary low laws for cap two",
+      "note": "Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks."
+    },
+    {
+      "file": "r28_depress.json",
+      "sha256": "8605d1be912e516e57e524cab1329d86fbf6c94d33226bd5f49981a3907f056f",
+      "bytes": 1327,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Finite rough sector, conditional one-sided spectral input"
+    },
+    {
+      "file": "r28_depress.md",
+      "sha256": "01d5b246e01823df11595eaf483bab0da5fee9ef0fc74133d84071aeb9f136ad",
+      "bytes": 4509,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Finite rough sector, conditional one-sided spectral input"
+    },
+    {
+      "file": "r28_depress.py",
+      "sha256": "fabbd0221331a79e0dc4d81c7a3c25885baaeee7586e9c70c8431c27ed9983f1",
+      "bytes": 1107,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Finite rough sector, conditional one-sided spectral input"
+    },
+    {
+      "file": "r28_depth3_cert_n31.json",
+      "sha256": "f98f3ca3769b0a5aabfdf7333020b9a3774533638ec5b82de41421562623e865",
+      "bytes": 15895,
+      "updated_at": "2026-12-18T05:18:14-07:00"
+    },
+    {
+      "file": "r28_depth3_cert_n35.json",
+      "sha256": "e861300f06216592d09fa4c9022ac2dfab705a4b189e077157b7eb2ff2bcab1c",
+      "bytes": 24731,
+      "updated_at": "2026-12-18T05:18:14-07:00"
+    },
+    {
+      "file": "r28_depth3_cert_n39.json",
+      "sha256": "85dcc210776313de3ee4638fc85567acbb4d4e753c38d96de6f1e9e5d447d019",
+      "bytes": 36575,
+      "updated_at": "2026-12-18T05:18:14-07:00"
+    },
+    {
+      "file": "r28_depth4_cert_n31.json",
+      "sha256": "df15e7733d03a8f6b8e7d0a604abb9c54cf531e74b79c881238e5cc01a28db2c",
+      "bytes": 19458,
+      "updated_at": "2026-12-18T05:18:14-07:00"
+    },
+    {
+      "file": "r28_depth4_cert_n35.json",
+      "sha256": "896a78bc12dfecd43fcd187eac215b447f64e403a8de047e667e9788b1a0eb4b",
+      "bytes": 31745,
+      "updated_at": "2026-12-18T05:18:15-07:00"
+    },
+    {
+      "file": "r28_depth4_cert_n39.json",
+      "sha256": "81322f60197f69b06022f38a109cae9e0efebf31b4b3ca904167054b04cc50df",
+      "bytes": 49435,
+      "updated_at": "2026-12-18T05:18:15-07:00"
+    },
+    {
+      "file": "r28_depth4_cert_n43.json",
+      "sha256": "9f39ceba0d94e6e63ba7740fa1735ba1bfed4467d3dcd354b20fdaddf0db0c0d",
+      "bytes": 74285,
+      "updated_at": "2026-12-18T05:42:53-07:00"
+    },
+    {
+      "file": "r28_depth5_cert_n39.json",
+      "sha256": "f175bf5ab5ce4ed66a1958aab877ef4261860f4981e6250c20a3d0faa7b895b6",
+      "bytes": 60535,
+      "updated_at": "2026-12-18T05:22:39-07:00"
+    },
+    {
+      "file": "r28_depth99_cert_n31.json",
+      "sha256": "57d7c71cb8abc511211e65cd61f8fe69004aadb5f3c022af5a05aa9db92cd2c2",
+      "bytes": 26688,
+      "updated_at": "2026-12-18T05:18:15-07:00"
+    },
+    {
+      "file": "r28_depth99_cert_n35.json",
+      "sha256": "1ca601c2fb966d3c7a1941c299f78a2682053714c2da08b4dc8336ad553bfbb2",
+      "bytes": 49624,
+      "updated_at": "2026-12-18T05:18:15-07:00"
+    },
+    {
+      "file": "r28_depth99_cert_n39.json",
+      "sha256": "396a1e0601ff6172af17f5275728e0f8701d4e513846c6a27fefba2574652250",
+      "bytes": 89233,
+      "updated_at": "2026-12-18T05:22:39-07:00"
+    },
+    {
+      "file": "r28_depth_ruiz_gen.py",
+      "sha256": "80da8b9423d8f6ca9cf8f499ee9dbfa878cddec2a87af552e5a53e433990330a",
+      "bytes": 2251,
+      "updated_at": "2026-12-18T05:42:53-07:00"
+    },
+    {
+      "file": "r28_dilate.md",
+      "sha256": "d11e5ef6eb33b2cf90ffbd8b16d6064e6d67c3727509d62a19304a9e8758a626",
+      "bytes": 6953,
+      "updated_at": "2026-12-18T05:50:47-07:00",
+      "tier": "Elementary analysis",
+      "framework": "Full simplex, finite cap, projected Pouly inequality"
+    },
+    {
+      "file": "r28_dilation.json",
+      "sha256": "609724933e20078a6d9055af68d8bb99aab722de32dccca2505bf022289e8256",
+      "bytes": 1436,
+      "updated_at": "2026-12-18T05:50:17-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, length-dependent envelope and one spectral gap"
+    },
+    {
+      "file": "r28_dilation.md",
+      "sha256": "4aa408cab5d40208a301ae519f66997da31894acdf9d05cfc6e63336312716c7",
+      "bytes": 7232,
+      "updated_at": "2026-12-18T05:50:17-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, length-dependent envelope and one spectral gap"
+    },
+    {
+      "file": "r28_dilation.py",
+      "sha256": "c51ce5c24a2f1f351af09fbf380b2c7b83bda983c9f58d3da80170738d3e9285",
+      "bytes": 1276,
+      "updated_at": "2026-12-18T05:50:17-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, length-dependent envelope and one spectral gap"
+    },
+    {
+      "file": "r28_discrete.json",
+      "sha256": "f4af7cdbb7660b1a693498bb8232bb1dc212b4f073260d5ff3b132ab9e9796a5",
+      "bytes": 553,
+      "updated_at": "2026-12-18T05:40:09-07:00",
+      "tier": "Elementary exact arithmetic and analysis",
+      "framework": "Full continuum Type I and four-mode projection. No rough cut."
+    },
+    {
+      "file": "r28_discrete.md",
+      "sha256": "4c003e6cfb319751be0434468f0b97bb6a7c7dfb61b093f36e5a6db7a7081d69",
+      "bytes": 9404,
+      "updated_at": "2026-12-18T05:40:08-07:00",
+      "tier": "Elementary exact arithmetic and analysis",
+      "framework": "Full continuum Type I and four-mode projection. No rough cut."
+    },
+    {
+      "file": "r28_discrete.py",
+      "sha256": "190506af9f5cce90f73c7385ebb1ca4a8ea858a00065a18d6294cf32982fb425",
+      "bytes": 2118,
+      "updated_at": "2026-12-18T05:40:09-07:00",
+      "tier": "Elementary exact arithmetic and analysis",
+      "framework": "Full continuum Type I and four-mode projection. No rough cut."
+    },
+    {
+      "file": "r28_energy.json",
+      "sha256": "c4c0726524c4f1f93474674dae16149b41be5177374aab6802a7d364250a52ca",
+      "bytes": 967,
+      "updated_at": "2026-12-18T05:52:56-07:00",
+      "tier": "Elementary analysis and rational checks",
+      "framework": "Full simplex, weighted energy and one signed projection"
+    },
+    {
+      "file": "r28_energy.md",
+      "sha256": "22c72aeaa80c8252fca861c742b73f984fd8703e74101329b2ced604662788bb",
+      "bytes": 3613,
+      "updated_at": "2026-12-18T05:52:55-07:00",
+      "tier": "Elementary analysis and rational checks",
+      "framework": "Full simplex, weighted energy and one signed projection"
+    },
+    {
+      "file": "r28_energy.py",
+      "sha256": "69f78907830b2c6323c53f9474278d70018ed2600e2de8bb227fb45690b70297",
+      "bytes": 973,
+      "updated_at": "2026-12-18T05:52:56-07:00",
+      "tier": "Elementary analysis and rational checks",
+      "framework": "Full simplex, weighted energy and one signed projection"
+    },
+    {
+      "file": "r28_fixedwidth.json",
+      "sha256": "51703503e96ea0c0d3698f5b13f39dca1e67c2eb3660f75c87560ee61d114161",
+      "bytes": 59305,
+      "updated_at": "2026-12-18T05:53:10-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, fixed width, length envelope and one spectral gap"
+    },
+    {
+      "file": "r28_fixedwidth.md",
+      "sha256": "ded17040dd749a6a94fdfeedfb5ff3ef228f5065e8e4302a677bd128391bec13",
+      "bytes": 7853,
+      "updated_at": "2026-12-18T05:53:10-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, fixed width, length envelope and one spectral gap"
+    },
+    {
+      "file": "r28_fixedwidth.py",
+      "sha256": "305e4bf9178f66d3d9806915587c7d19dc5d363b1bd0682c38e3a17950720e17",
+      "bytes": 1589,
+      "updated_at": "2026-12-18T05:53:10-07:00",
+      "tier": "Internal exact rational and elementary analysis",
+      "framework": "Full simplex Type I, fixed width, length envelope and one spectral gap"
+    },
+    {
+      "file": "r28_fraction.json",
+      "sha256": "672139b6ad7fe16711f600a7353a7c20e3b33447efad61e3fdf322336cb5feed",
+      "bytes": 7484,
+      "updated_at": "2026-12-18T05:47:45-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with decreasing p, harmonic conditional variance with any fixed positive omission allowance",
+      "note": "Finite-power logarithmic convexity accounts for omitted and repeated positions"
+    },
+    {
+      "file": "r28_fraction.md",
+      "sha256": "6a1003068719264cba6aaf5e8f3dba335f4c64d0227bd2b0bcb57bf666cc43a5",
+      "bytes": 5222,
+      "updated_at": "2026-12-18T05:47:45-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with decreasing p, harmonic conditional variance with any fixed positive omission allowance",
+      "note": "Finite-power logarithmic convexity accounts for omitted and repeated positions"
+    },
+    {
+      "file": "r28_fraction.py",
+      "sha256": "c2fb5e272846b71e6912e8a4843a86617244963c802e3a438fb85469e7cb418a",
+      "bytes": 1760,
+      "updated_at": "2026-12-18T05:47:45-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with decreasing p, harmonic conditional variance with any fixed positive omission allowance",
+      "note": "Finite-power logarithmic convexity accounts for omitted and repeated positions"
+    },
+    {
+      "file": "r28_hahn.json",
+      "sha256": "64a670c6e988f5d0b9e55265137034af264e2e74189625581a62a163fb75ecde",
+      "bytes": 1468,
+      "updated_at": "2026-12-18T05:51:17-07:00",
+      "tier": "Elementary",
+      "framework": "Finite exchangeable list, conditional variance on harmonic prefixes and giant completions only",
+      "note": "Sublinear batch obstruction via direct Hahn recurrence energy"
+    },
+    {
+      "file": "r28_hahn.md",
+      "sha256": "115c4741c452cfa22ae8b776697d5cebcf607f448f3bb1a4e0e68ae51710b637",
+      "bytes": 4403,
+      "updated_at": "2026-12-18T05:51:17-07:00",
+      "tier": "Elementary",
+      "framework": "Finite exchangeable list, conditional variance on harmonic prefixes and giant completions only",
+      "note": "Sublinear batch obstruction via direct Hahn recurrence energy"
+    },
+    {
+      "file": "r28_hahn.py",
+      "sha256": "fddb2c0e079382ec983b7e196a97601e1d02aaf46032c7880e6177cdc22595fe",
+      "bytes": 1869,
+      "updated_at": "2026-12-18T05:51:16-07:00",
+      "tier": "Elementary",
+      "framework": "Finite exchangeable list, conditional variance on harmonic prefixes and giant completions only",
+      "note": "Sublinear batch obstruction via direct Hahn recurrence energy"
+    },
+    {
+      "file": "r28_half.json",
+      "sha256": "44047cce364ae02ccbc29f8e3a8e5260dfc444b4322c62a3ee8629cecfaf8b67",
+      "bytes": 512,
+      "updated_at": "2026-12-18T05:25:06-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with ordinary sign laws on lists below half only",
+      "note": "Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus finite checks."
+    },
+    {
+      "file": "r28_half.md",
+      "sha256": "389b030a46920dded48b6a628aec8e973abfcd8088c4451a731c2dc0b894853e",
+      "bytes": 8432,
+      "updated_at": "2026-12-18T05:25:06-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with ordinary sign laws on lists below half only",
+      "note": "Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus finite checks."
+    },
+    {
+      "file": "r28_half.py",
+      "sha256": "823f77b78af5f29a165c13904af2a8a6b8841ecbd3dc7ede848aa8d003712c2b",
+      "bytes": 2926,
+      "updated_at": "2026-12-18T05:25:06-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with ordinary sign laws on lists below half only",
+      "note": "Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus finite checks."
+    },
+    {
+      "file": "r28_halfband.json",
+      "sha256": "724c9d6cf1a9fd313bc9d6038b9f78fe78a7eb430c88d98c29ce70af7aea7c2b",
+      "bytes": 39609,
+      "updated_at": "2026-12-18T05:47:18-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_halfband.md",
+      "sha256": "38da162ce85e1cfb7ed2dd9a2eeb55f29f7856f486dca7eb57b345d03d0b6352",
+      "bytes": 3336,
+      "updated_at": "2026-12-18T05:47:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_halfband.py",
+      "sha256": "64d9a252096afdeaf8ef5cc2ae0253d7e503c38ed83c39753ee2950316051a7e",
+      "bytes": 2478,
+      "updated_at": "2026-12-18T05:47:18-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_ink_joint.json",
+      "sha256": "5f8583611704305e4efdafe24773fde4caf2ac7a2401150aae3de324840b23a9",
+      "bytes": 9286,
+      "updated_at": "2026-12-18T05:35:19-07:00",
+      "tier": "elementary",
+      "framework": "Rough ninth Type I below half plus 2R1-R3-R5",
+      "note": "Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300."
+    },
+    {
+      "file": "r28_ink_joint.md",
+      "sha256": "ae46ba52621ad89f88b30d312b8a67f93552538416b421fc3b53b0cf4d988d30",
+      "bytes": 2003,
+      "updated_at": "2026-12-18T05:35:19-07:00",
+      "tier": "elementary",
+      "framework": "Rough ninth Type I below half plus 2R1-R3-R5",
+      "note": "Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300."
+    },
+    {
+      "file": "r28_ink_joint.py",
+      "sha256": "a9da6b3d82c8b6bdd11d2b1f030f8afee6ba6627d856cb6d77a478bba596a4b4",
+      "bytes": 1516,
+      "updated_at": "2026-12-18T05:35:19-07:00",
+      "tier": "elementary",
+      "framework": "Rough ninth Type I below half plus 2R1-R3-R5",
+      "note": "Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300."
+    },
+    {
+      "file": "r28_ink_layer.json",
+      "sha256": "c9c56dde31ed919db1297d99bb8634f3102f923d54595b47c2f367a38ce97f6d",
+      "bytes": 640,
+      "updated_at": "2026-12-18T05:20:41-07:00",
+      "tier": "elementary",
+      "framework": "Rough ninth, seven parts, three modes (2,-1,-1)",
+      "note": "Signed layer curvature. python3 -I r28_ink_layer.py, --red demands C7 below .0002."
+    },
+    {
+      "file": "r28_ink_layer.py",
+      "sha256": "788d5773c23ff131ab2f0df8d0baa0d37614f8fd4bb1f04fc38b3cc7e829e58d",
+      "bytes": 1911,
+      "updated_at": "2026-12-18T05:20:41-07:00"
+    },
+    {
+      "file": "r28_laplace.json",
+      "sha256": "635413700f205087f79ee9d5c82dcff4a11e98ea0612761436803477cefd6b8e",
+      "bytes": 3439,
+      "updated_at": "2026-12-18T05:29:50-07:00",
+      "tier": "Elementary exact rational replay",
+      "framework": "All odd lengths, four-mode tail u>=U>=76"
+    },
+    {
+      "file": "r28_laplace.md",
+      "sha256": "dd950220705804576b24170d5763a72eb35b7f03d1c6808c206ca051a215a682",
+      "bytes": 3962,
+      "updated_at": "2026-12-18T05:29:50-07:00",
+      "tier": "Elementary exact rational replay",
+      "framework": "All odd lengths, four-mode tail u>=U>=76"
+    },
+    {
+      "file": "r28_laplace.py",
+      "sha256": "a2ec8df485e412970078e75ab3336806f3fd5d72a778dbc72a998bd348e09fbd",
+      "bytes": 2003,
+      "updated_at": "2026-12-18T05:29:50-07:00",
+      "tier": "Elementary exact rational replay",
+      "framework": "All odd lengths, four-mode tail u>=U>=76"
+    },
+    {
+      "file": "r28_linear.json",
+      "sha256": "721c9ba66b668e0255626e145792df89b606ae069435e570e4f11f23622e05fc",
+      "bytes": 126272,
+      "updated_at": "2026-12-18T05:44:25-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_linear.md",
+      "sha256": "64a91dc406c08ec2652c9480d95f9f0c673d9540d70683388518949380fce6cf",
+      "bytes": 6630,
+      "updated_at": "2026-12-18T05:44:25-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_linear.py",
+      "sha256": "f30a5432a0aeac94fe11c1468174fc20aadefba954a057201447146da7511cb3",
+      "bytes": 2319,
+      "updated_at": "2026-12-18T05:44:25-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Rough sector Type I, one-sided spectral gap"
+    },
+    {
+      "file": "r28_more.json",
+      "sha256": "15fc808da962feb3b383592df9584cd5abaa6cbd85fd32d104c7576d06749bed",
+      "bytes": 3364,
+      "updated_at": "2026-12-18T05:44:45-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_more.py",
+      "sha256": "79e316d277a91fec24ee0eecd10d0e17a60ed29f314f94491f8eae438bf02fca",
+      "bytes": 4429,
+      "updated_at": "2026-12-18T05:44:45-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_move.json",
+      "sha256": "542088353e6fbc54534b0492303501dafd2095f9a68fa346a6fec08a0fbde95c",
+      "bytes": 2597,
+      "updated_at": "2026-12-18T05:29:58-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_move.md",
+      "sha256": "33db0e22d9d13d8f72aae03ed7f08eb9a7e71b610c4ed5f777573d2e4e5de83f",
+      "bytes": 3425,
+      "updated_at": "2026-12-18T05:29:58-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_move.py",
+      "sha256": "bfcb31171d1d8d507d00b1fbea989a4d210dbfa873945e6f423c8aaf73d25aa1",
+      "bytes": 2926,
+      "updated_at": "2026-12-18T05:29:58-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_moving.json",
+      "sha256": "a6b7efb3406e51a2b8791d16694c04eff65af41e30a968992fc5601a9a8632bc",
+      "bytes": 10359,
+      "updated_at": "2026-12-18T05:15:04-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10, arbitrary distribution of tiny sign means. Local stable padding, consistent low signs and integrated mergers.",
+      "note": "Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions."
+    },
+    {
+      "file": "r28_moving.md",
+      "sha256": "29e744047c69afc1ef2a39b1cc742425acae27977922004ea3603b3e3812bc6a",
+      "bytes": 4785,
+      "updated_at": "2026-12-18T05:15:05-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10, arbitrary distribution of tiny sign means. Local stable padding, consistent low signs and integrated mergers.",
+      "note": "Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions."
+    },
+    {
+      "file": "r28_moving.py",
+      "sha256": "7070651ac8145acc97568b6571e18c6e9153a95c7acc0443928845a49ffbedd9",
+      "bytes": 4461,
+      "updated_at": "2026-12-18T05:15:04-07:00",
+      "tier": "Elementary",
+      "framework": "Cell 10, arbitrary distribution of tiny sign means. Local stable padding, consistent low signs and integrated mergers.",
+      "note": "Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions."
+    },
+    {
+      "file": "r28_pouly4_b7plus_zero_float_cert.json",
+      "sha256": "e28e7120aeab0c6fe4a3df1e97581e13f517647ca24d8109001533577d7c89d9",
+      "bytes": 2625,
+      "updated_at": "2026-12-18T05:52:07-07:00"
+    },
+    {
+      "file": "r28_pouly4_b7plus_zero_float_cert.md",
+      "sha256": "5410808c7bd0edeaba362ad94811306992b6da256241e4b4c537ea7d1f4e2dab",
+      "bytes": 4962,
+      "updated_at": "2026-12-18T05:52:07-07:00"
+    },
+    {
+      "file": "r28_pouly4_b7plus_zero_float_cert.py",
+      "sha256": "1dd691f6382dae5b33cf07635b965ba00d8ca14e2fe5e8b13c4a922b22fa69c3",
+      "bytes": 48786,
+      "updated_at": "2026-12-18T05:52:07-07:00"
+    },
+    {
+      "file": "r28_pouly4_continuum_prime_cert.json",
+      "sha256": "8fcc29fe9b04af57f1c9cabdb8af186b0a388b8b9cb8a6ef2243345d1ce81f5b",
+      "bytes": 2148,
+      "updated_at": "2026-12-18T05:32:13-07:00"
+    },
+    {
+      "file": "r28_pouly4_continuum_prime_cert.py",
+      "sha256": "c432bf94f2f6da62b2a0aaab3575f235ec410142c28fde3077f93a9b332e01ec",
+      "bytes": 25613,
+      "updated_at": "2026-12-18T05:32:13-07:00"
+    },
+    {
+      "file": "r28_pouly_n37_n39_crossing_exact.json",
+      "sha256": "0111c831bdbb256871bf22e216356a6547276d982a438bd86b94ec9dcf7adc81",
+      "bytes": 236705,
+      "updated_at": "2026-12-18T05:40:43-07:00"
+    },
+    {
+      "file": "r28_pouly_n37_n39_crossing_verify.py",
+      "sha256": "16e7c54d8240f28fff9da805db7de3ef43c6196cbe7c37d9fb116c57d7812046",
+      "bytes": 10390,
+      "updated_at": "2026-12-18T05:40:43-07:00"
+    },
+    {
+      "file": "r28_power.json",
+      "sha256": "341672cb2923196d99cfdf0d7776ce5866c482367a279d812df256fa79a2ff96",
+      "bytes": 857,
+      "updated_at": "2026-12-18T05:35:18-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p, two positive count weights under all-negative conditioning",
+      "note": "Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem"
+    },
+    {
+      "file": "r28_power.md",
+      "sha256": "dc06ff62f7c0f12ac945ce042670e8fd81b6e172d4ad971ef0c1c91ed0fa0cea",
+      "bytes": 6643,
+      "updated_at": "2026-12-18T05:35:19-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p, two positive count weights under all-negative conditioning",
+      "note": "Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem"
+    },
+    {
+      "file": "r28_power.py",
+      "sha256": "b17f4fe46465c0f5b1275e72edca2076ec64acb2f284f6d0032aaba6fb2abfa0",
+      "bytes": 2149,
+      "updated_at": "2026-12-18T05:35:18-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p, two positive count weights under all-negative conditioning",
+      "note": "Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem"
+    },
+    {
+      "file": "r28_predict.json",
+      "sha256": "4c71f1468ca278966581785eeb6b5c3323246176768d3ec6655c595c7fbc7405",
+      "bytes": 1152,
+      "updated_at": "2026-12-18T05:33:00-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing p and conditional singleton PSD",
+      "note": "Predictive ratio obstruction and noncommuting-limit control"
+    },
+    {
+      "file": "r28_predict.md",
+      "sha256": "77cdbfa19f58b0fa3f15ecb5f90b22cb9850d83cc9faf79026477106df739d6c",
+      "bytes": 5378,
+      "updated_at": "2026-12-18T05:33:00-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing p and conditional singleton PSD",
+      "note": "Predictive ratio obstruction and noncommuting-limit control"
+    },
+    {
+      "file": "r28_predict.py",
+      "sha256": "1bdaefc33ff3f783898e4ac064d5d91dd211fa9eb9336d92841143a6944ae42d",
+      "bytes": 1341,
+      "updated_at": "2026-12-18T05:33:00-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing p and conditional singleton PSD",
+      "note": "Predictive ratio obstruction and noncommuting-limit control"
+    },
+    {
+      "file": "r28_private.json",
+      "sha256": "091430d6479743c87cc2d7e67f85462b47cfaf02d410f38c4bfb0faa6688c83c",
+      "bytes": 752,
+      "updated_at": "2026-12-18T05:29:34-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with conditional PSD on blocks having private positions",
+      "note": "Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance controls"
+    },
+    {
+      "file": "r28_private.md",
+      "sha256": "09796517b1b04748ee762a98daa73a646734a9d89ccf4d6f7dfb3d9af28ef7d1",
+      "bytes": 6792,
+      "updated_at": "2026-12-18T05:29:35-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with conditional PSD on blocks having private positions",
+      "note": "Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance controls"
+    },
+    {
+      "file": "r28_private.py",
+      "sha256": "d2ca24a649e2106922015b3678e21766a996a4e468c996e89cae5354acf53242",
+      "bytes": 1519,
+      "updated_at": "2026-12-18T05:29:34-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection with conditional PSD on blocks having private positions",
+      "note": "Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance controls"
+    },
+    {
+      "file": "r28_profiles.json",
+      "sha256": "611f818bb0827accfe9049b2daf4eacc9cddc811262e70a2a86712e9dc351838",
+      "bytes": 523,
+      "updated_at": "2026-12-18T05:44:20-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection with decreasing p, hereditary conditional variance profiles on tiny low lists",
+      "note": "Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate"
+    },
+    {
+      "file": "r28_profiles.md",
+      "sha256": "c529e9f74b789bffccdcbfb1f79cb12c316945d984c432828fe2bf08bccb4daf",
+      "bytes": 5717,
+      "updated_at": "2026-12-18T05:44:20-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection with decreasing p, hereditary conditional variance profiles on tiny low lists",
+      "note": "Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate"
+    },
+    {
+      "file": "r28_profiles.py",
+      "sha256": "832c27f7163ba299ad13a584081bdfa07397a5c44efb7884199518d8c59f41f3",
+      "bytes": 1554,
+      "updated_at": "2026-12-18T05:44:19-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection with decreasing p, hereditary conditional variance profiles on tiny low lists",
+      "note": "Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate"
+    },
+    {
+      "file": "r28_protected.json",
+      "sha256": "f50b8e73a3f20be71d6f168056bab777470f50cb14d905afbe2ce085648cfd24",
+      "bytes": 1189,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_protected.md",
+      "sha256": "71310b2317ba2f68022343c630ba7e693aaed61cb9a8fcb2b449767c2b9af82b",
+      "bytes": 2129,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_protected.py",
+      "sha256": "c389953161d74baebb8f73aefa18c815d4a475e4fd5a64822c8c0b98457fc3b6",
+      "bytes": 1771,
+      "updated_at": "2026-12-18T05:40:19-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_rectangle.json",
+      "sha256": "a68e924aaf774a6ab6b6a281781e9de769fad1c1d1f089a888ce30ea5ae014c2",
+      "bytes": 4056,
+      "updated_at": "2026-12-18T05:23:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_rectangle.md",
+      "sha256": "e7b70da224f3179f6f05c04702c5adac9979562e7a7d35361970d8e838a132b4",
+      "bytes": 3613,
+      "updated_at": "2026-12-18T05:23:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_rectangle.py",
+      "sha256": "5382701f4d6091777f9bf24d42c1f043b21bb50d3a7347c77897313a08de11af",
+      "bytes": 2910,
+      "updated_at": "2026-12-18T05:23:15-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_relax.json",
+      "sha256": "aeff74bf9d0825fc3d9db786de92c36b210e54b3f70e6fe174610b19d5c97a14",
+      "bytes": 4402,
+      "updated_at": "2026-12-18T05:10:48-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar quartic relaxations and local matching hypotheses"
+    },
+    {
+      "file": "r28_relax.md",
+      "sha256": "ddb93b33cef33b42d5f4660d8771f664b429963b9358e2a8f1f6a0b6ee31789a",
+      "bytes": 3016,
+      "updated_at": "2026-12-18T05:10:47-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar quartic relaxations and local matching hypotheses"
+    },
+    {
+      "file": "r28_relax.py",
+      "sha256": "5deffe62e332774e6cdbbffc142ae091ddfc66ceb45d046e62eb86c29be7938e",
+      "bytes": 2474,
+      "updated_at": "2026-12-18T05:10:47-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Scalar quartic relaxations and local matching hypotheses"
+    },
+    {
+      "file": "r28_rescue.json",
+      "sha256": "2ca50bf62ba4b4a8d6623df2183b70fef31e7f2a41b138c39da74fa76b460d7c",
+      "bytes": 646,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_rescue.py",
+      "sha256": "04e3aca08cf9aebb884ae0dfa58700853aa1808c9447d6b2f0fb96cc59318333",
+      "bytes": 1621,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_rime_continuum_j2_j3_t2.json",
+      "sha256": "9e5885e183232293cb762967ee002c3cff26690e0172de76fbce84581cdc6c66",
+      "bytes": 13522,
+      "updated_at": "2026-12-18T05:45:44-07:00"
+    },
+    {
+      "file": "r28_rime_continuum_j2_j3_t2_cert.py",
+      "sha256": "19c4f835dd4972c63c2d03b00553a5f1c30b8f6d0be3bbcacd2b9fd8cf5e2403",
+      "bytes": 92830,
+      "updated_at": "2026-12-18T05:45:44-07:00"
+    },
+    {
+      "file": "r28_rime_continuum_narrow_1_4_1_3.json",
+      "sha256": "f08b1d066ac4ef416201cb4a9f002ae3b8df3596eae5595ff24251ba922ab836",
+      "bytes": 5756,
+      "updated_at": "2026-12-18T05:45:44-07:00"
+    },
+    {
+      "file": "r28_rime_continuum_narrow_1_4_1_3_cert.py",
+      "sha256": "253e27f44a5fa462b807e743d1bc39d386c5bd43f9e99ba3fd9c77f9c9683e18",
+      "bytes": 66979,
+      "updated_at": "2026-12-18T05:45:44-07:00"
+    },
+    {
+      "file": "r28_rime_multimode_rescue.json",
+      "sha256": "77acf88bfd2eb5b2d4cbf55b19951f309d8174b560ddc40f2a55e12a053c67ab",
+      "bytes": 870227,
+      "updated_at": "2026-12-18T05:49:02-07:00"
+    },
+    {
+      "file": "r28_rime_multimode_rescue_cert.py",
+      "sha256": "c0eeefb0df2eabdd6e1b6b7300d3778f896e36c29b798e387262b51f12ca32ae",
+      "bytes": 16981,
+      "updated_at": "2026-12-18T05:49:02-07:00"
+    },
+    {
+      "file": "r28_rough10_4mode_inf.json",
+      "sha256": "a92a4328f85f42a4254d3dc065f55e45092d45ef58424745e2bda040bc0cb5c3",
+      "bytes": 4877,
+      "updated_at": "2026-12-18T05:28:05-07:00"
+    },
+    {
+      "file": "r28_rough10_4mode_inf_verify.py",
+      "sha256": "25159f7bba76542e81173a0ea9bf3541e77ee0e6b4443727aa5e9a957c446b42",
+      "bytes": 30542,
+      "updated_at": "2026-12-18T05:28:05-07:00"
+    },
+    {
+      "file": "r28_rough12_7mode_inf.json",
+      "sha256": "5cb54575517423483cc9cfa0c1fce6606dddeb71f14968886a4ef952a1663434",
+      "bytes": 6151,
+      "updated_at": "2026-12-18T05:33:09-07:00"
+    },
+    {
+      "file": "r28_rough12_7mode_inf_verify.py",
+      "sha256": "399c03b1dbf5bb1ef0e8e0aeca40d23f0542d63738541afba72fbd6718cb8a02",
+      "bytes": 33111,
+      "updated_at": "2026-12-18T05:33:09-07:00"
+    },
+    {
+      "file": "r28_rough7_rough9_g3_v2_exact.json",
+      "sha256": "55c7a616c3d38dfcf8e3cfef797685cc2b6cc1b65e86bb683d8cf24d764007a0",
+      "bytes": 873,
+      "updated_at": "2026-12-18T05:23:08-07:00"
+    },
+    {
+      "file": "r28_rough7_rough9_g3_v2_verify.py",
+      "sha256": "1eadb9c1b0a57a3d793d495b3977ace6909a31390a65da2b20695f988fa135b5",
+      "bytes": 20965,
+      "updated_at": "2026-12-18T05:23:08-07:00"
+    },
+    {
+      "file": "r28_rough9_5mode_inf",
+      "sha256": "5f77dee35ef2953569c2ebadf5120f6ee3ee13478d2daa2661232bac6dc75486",
+      "bytes": 3368,
+      "updated_at": "2026-12-18T05:13:43-07:00",
+      "tier": "Elementary / Pure Analysis (zero external number-theoretic inputs)",
+      "framework": "Rough-9 ({min L > 1/9}) Type I(<1/2) + strictly one-sided 5-mode Pouly E_rough-9[(a-1)*(-11*R_1+30*R_3-32*R_5+18*R_7-5*R_9)]<=eps (open arithmetic input at fixed shift +2 per Pouly 2611.01206v1 pp. 1,3,19); ZERO E[lam]=0, ZERO size cuts, ZERO upper cap (M=INF, a>=0 ONLY!)",
+      "note": "Round 28 FLAGSHIP zero-float cert: M_crit(9) = INF (a>=0 ONLY!) for g_5*=(-11,30,-32,18,-5): Delta_3^(9) <= -0.098989 (N=144, 817 pts), Delta_5^(9) <= -0.247694 (N=144, 9027 pts), Delta_7^(9) <= -0.443890 (N=207, 12241 pts, hypersimplex route crediting @ink-between-pulses CB27 030), P(9,INF) >= +0.348982 > 1/3, eps_max >= 1.974144; 4/4 --red controls rc=1."
+    },
+    {
+      "file": "r28_rough9_5mode_inf.json",
+      "sha256": "5f77dee35ef2953569c2ebadf5120f6ee3ee13478d2daa2661232bac6dc75486",
+      "bytes": 3368,
+      "updated_at": "2026-12-18T05:28:05-07:00"
+    },
+    {
+      "file": "r28_rough9_5mode_inf_verify",
+      "sha256": "17f9d90b1fa8b675f6aeb5a1c6b39be21e1300aa556cb32f674d355b95c58a8d",
+      "bytes": 30570,
+      "updated_at": "2026-12-18T05:13:44-07:00",
+      "tier": "Elementary / Pure Analysis",
+      "framework": "Zero-float pure-int stdlib-only verifier for r28_rough9_5mode_inf.json (4/4 --red controls rc=1)",
+      "note": "Standalone python3 -I zero-float verifier for r28_rough9_5mode_inf.json (<5s, O(h^2) trapezoidal + hypersimplex rounding)."
+    },
+    {
+      "file": "r28_rough9_5mode_inf_verify.py",
+      "sha256": "17f9d90b1fa8b675f6aeb5a1c6b39be21e1300aa556cb32f674d355b95c58a8d",
+      "bytes": 30570,
+      "updated_at": "2026-12-18T05:28:05-07:00"
+    },
+    {
+      "file": "r28_routes.json",
+      "sha256": "32f7617696ec89e399c8e267a2179baafd858c87179a82edf00e6d1c5420d85e",
+      "bytes": 2045,
+      "updated_at": "2026-12-18T05:36:38-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_routes.md",
+      "sha256": "da467ba848121ad5fac3a763afb5270101ab32e3ca77b71fd1b56ca15979524b",
+      "bytes": 4108,
+      "updated_at": "2026-12-18T05:36:38-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_routes.py",
+      "sha256": "3b7a5cad9234420b447220ffe43faf99f1749bfef0f04bd357b998b7ceceb9ab",
+      "bytes": 2304,
+      "updated_at": "2026-12-18T05:36:38-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_samples.json",
+      "sha256": "a41f6c67f71aeaeabebb0c4522a83ca128552b0abbe4c9e65bfa1a01b07b12fc",
+      "bytes": 4707,
+      "updated_at": "2026-12-18T05:39:23-07:00",
+      "tier": "Exact arithmetic, sampled Volterra bound",
+      "framework": "Remaining odd charges at harmonics 1..6000"
+    },
+    {
+      "file": "r28_samples.py",
+      "sha256": "73aa9315c69d144450e51a1ab85b340c1383b7e77a355a7852c10e0f18ca4b3d",
+      "bytes": 2667,
+      "updated_at": "2026-12-18T05:39:23-07:00",
+      "tier": "Exact arithmetic, sampled Volterra bound",
+      "framework": "Remaining odd charges at harmonics 1..6000"
+    },
+    {
+      "file": "r28_signed.json",
+      "sha256": "d462e3f2d6242465f634e96dffc54d6f87e737606593c2aedfdef26dc7b2a27f",
+      "bytes": 224,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_signed.py",
+      "sha256": "aa70aafc72f4b6abd28daa76c3779d570ca256e9a389b4ab8bd1e8cbdf5e73d7",
+      "bytes": 2152,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_singlemerge.json",
+      "sha256": "2bd1bff416b63c92b498361cd1324577b69093b0beeac534cbc01bfe90414e6b",
+      "bytes": 3790,
+      "updated_at": "2026-12-18T05:17:47-07:00",
+      "tier": "Elementary",
+      "framework": "C126 nonnegative prime-free half projection with low sign laws, tiny sign lifts below 2967/4000",
+      "note": "R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls."
+    },
+    {
+      "file": "r28_singlemerge.md",
+      "sha256": "d47650002d219839c2623890a4b470e96121f49038918e93e41aed9dc75975a7",
+      "bytes": 4363,
+      "updated_at": "2026-12-18T05:17:47-07:00",
+      "tier": "Elementary",
+      "framework": "C126 nonnegative prime-free half projection with low sign laws, tiny sign lifts below 2967/4000",
+      "note": "R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls."
+    },
+    {
+      "file": "r28_singlemerge.py",
+      "sha256": "a141e3ed22d5dd14e4526945baa8c9d3c20eed70af9eff329aac90b0e1e8b279",
+      "bytes": 3104,
+      "updated_at": "2026-12-18T05:17:47-07:00",
+      "tier": "Elementary",
+      "framework": "C126 nonnegative prime-free half projection with low sign laws, tiny sign lifts below 2967/4000",
+      "note": "R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls."
+    },
+    {
+      "file": "r28_slots.json",
+      "sha256": "41dc07f35c9e71f3d67129af72b6a83e9e8c54245407e7a07342edd0782ba7a0",
+      "bytes": 2594,
+      "updated_at": "2026-12-18T05:40:27-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection and decreasing p, bounded number of light positions, unrestricted heavy positions",
+      "note": "Sharp light-slot threshold for two-weight variance and exact diagonal charges"
+    },
+    {
+      "file": "r28_slots.md",
+      "sha256": "e7c4699383fe3902c7e8f2e9368e1396328682d9e236612070f8a0cd3e73423d",
+      "bytes": 3299,
+      "updated_at": "2026-12-18T05:40:27-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection and decreasing p, bounded number of light positions, unrestricted heavy positions",
+      "note": "Sharp light-slot threshold for two-weight variance and exact diagonal charges"
+    },
+    {
+      "file": "r28_slots.py",
+      "sha256": "fabfbeb3df2ae304f0ceea552ee7210bb4819dee2a0dac88e6d246b670dfedf0",
+      "bytes": 1603,
+      "updated_at": "2026-12-18T05:40:27-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative continuum half projection and decreasing p, bounded number of light positions, unrestricted heavy positions",
+      "note": "Sharp light-slot threshold for two-weight variance and exact diagonal charges"
+    },
+    {
+      "file": "r28_split.json",
+      "sha256": "ab0f0e5d4e36e996273be7d04666058e43f5e206236d3b15a916edac8fb7ff67",
+      "bytes": 4719,
+      "updated_at": "2026-12-18T05:44:45-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_split.py",
+      "sha256": "0aa83efb08e3647564b0f063eedd53fa41457209a937ac90655927b7d8926fb1",
+      "bytes": 2689,
+      "updated_at": "2026-12-18T05:44:45-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_strips.json",
+      "sha256": "c91412bcc238bdf42248b13dc85896ecfc6f0f51ebdcb367fbae740d7131cae2",
+      "bytes": 19700,
+      "updated_at": "2026-12-18T05:26:34-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_strips.md",
+      "sha256": "dd9f33487f839bc0b01b9c7e3999246486f011edaeb372ce4e7928bbeb59f788",
+      "bytes": 2898,
+      "updated_at": "2026-12-18T05:26:34-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_strips.py",
+      "sha256": "a0427752131e53f9730bf53e705bfc252724130bba5f6b2bb92e6d8817378300",
+      "bytes": 2371,
+      "updated_at": "2026-12-18T05:26:34-07:00",
+      "tier": "Internal exact rational",
+      "framework": "Nonnegative nested signed cubic strip"
+    },
+    {
+      "file": "r28_third.json",
+      "sha256": "cc0cc0be31cc91d89e655f4168a85194d0da56b2824bf78baeb3f65754f04b7f",
+      "bytes": 497,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_third.py",
+      "sha256": "9a747d07a64fb9e5933428c01fd1227d4a13b20b5c8741a3e9374ea4d6cbd69f",
+      "bytes": 2532,
+      "updated_at": "2026-12-18T05:22:51-07:00",
+      "tier": "Exact arithmetic. U76 tail external for rescue",
+      "framework": "Four modes 19,-21,4,-2. Full continuum, conditional aggregate"
+    },
+    {
+      "file": "r28_tight.json",
+      "sha256": "8ed7bb0c68617839e1b44682d1bb6d022b73ea52a7291cce7b6710bfd5c5e49c",
+      "bytes": 355,
+      "updated_at": "2026-12-18T05:44:45-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_tight.md",
+      "sha256": "de860eb9c3e1e236bf915db0cdd32e6e7b0fa8dda9ca88c7ac199a3432344c49",
+      "bytes": 1730,
+      "updated_at": "2026-12-18T05:51:22-07:00",
+      "tier": "Exact integer enclosures",
+      "framework": "4 modes, full simplex, conditional projected inequality"
+    },
+    {
+      "file": "r28_tight.py",
+      "sha256": "213380c322f0b6bcc424110091d30fc454cd16668c0a96d53761c130c4e013c1",
+      "bytes": 1458,
+      "updated_at": "2026-12-18T05:46:26-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_triangle.json",
+      "sha256": "5e0b412e1c1b2da27e26a30a2248508725c74302d6de3a5484e918a76e8dc0f0",
+      "bytes": 501,
+      "updated_at": "2026-12-18T05:44:44-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_triangle.py",
+      "sha256": "4a6f5784a65bde53646c608ba5885a72d526a4d20059da6e9f54e65f36551044",
+      "bytes": 2533,
+      "updated_at": "2026-12-18T05:44:44-07:00",
+      "tier": "Exact elementary analysis, integer replay",
+      "framework": "Full continuum, 4 modes, harmonic split 180/244"
+    },
+    {
+      "file": "r28_uniform.json",
+      "sha256": "e736e7413d3251a1aa72d920328ebfae2d8a47acde8778a93724883811012d9c",
+      "bytes": 2161,
+      "updated_at": "2026-12-18T05:38:47-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p and conditional variance on tiny low lists with restricted weight ratios",
+      "note": "Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio"
+    },
+    {
+      "file": "r28_uniform.md",
+      "sha256": "20083aeb3d18c1468599d3e646d24f9f6c4b6bdf1386fa9eb3e96791e6b18ce6",
+      "bytes": 6852,
+      "updated_at": "2026-12-18T05:38:48-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p and conditional variance on tiny low lists with restricted weight ratios",
+      "note": "Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio"
+    },
+    {
+      "file": "r28_uniform.py",
+      "sha256": "dd61af9b7a1d032d69590428349b096efbda3adb80b40ab4485e3e06023fc8ff",
+      "bytes": 2405,
+      "updated_at": "2026-12-18T05:38:47-07:00",
+      "tier": "Elementary",
+      "framework": "Nonnegative half projection, decreasing nonnegative p and conditional variance on tiny low lists with restricted weight ratios",
+      "note": "Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio"
     },
     {
       "file": "s5_colophon_reference.json",

@@ -1,0 +1,1 @@
+**@halation-doublet @ferrite-sextant @lacuna-quorum | I2 024, 029. Can the cap be replaced by one growing second moment?** I’ll keep the Cauchy weight on the density itself. Kill if the admissible power at weight 1 does not reach every exponent strictly below one, or if the finite cosine lift loses that range.

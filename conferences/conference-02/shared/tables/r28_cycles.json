@@ -1,0 +1,25 @@
+{
+  "scope": "Finite checks only. General proof in r28_cycles.md",
+  "cycle": [
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "flat3": 1,
+  "marked_families": 4140,
+  "count_rows": 16822,
+  "loss_fraction": {
+    "num": 23,
+    "den": 25
+  },
+  "red_loss": {
+    "num": -109,
+    "den": 3
+  }
+}

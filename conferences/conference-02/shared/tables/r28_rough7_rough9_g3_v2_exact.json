@@ -1,0 +1,17 @@
+{
+  "theorem": "Round 28 v2 EXACT-U zero-float pure-Fraction continuum proof for g_3(s) = 2 cos(pi(1-2s)/4) - cos(3*pi(1-2s)/4) - cos(5*pi(1-2s)/4) = 4 cos(t) sin^2(2t): (1) Rough-7 UNBOUNDED M = inf with a((1,)) > 7/10 (ZERO E[lambda]=0), (2) Rough-9 JOINT with @ink-between-pulses CB27 018 D-chord clearing M_crit > 1,000 (ZERO E[lambda]=0). Replaces retracted Round 27 root-clipped verifiers b1e8fe4b & 638e6fe1 with exact partition-of-unity volume conservation.",
+  "coeffs": [2, -1, -1],
+  "t_rough9": [9, 1],
+  "rough7_target_a1_lb": [7, 10],
+  "rough9_target_M_lb": [1000, 1],
+  "r7_k3_e_tol": [1, 60000],
+  "r7_k3_min_w": [1, 512],
+  "r7_k5_e_tol": [1, 30000],
+  "r7_k5_min_w": [1, 64],
+  "r9_k3_e_tol": [1, 30000],
+  "r9_k3_min_w": [1, 256],
+  "r9_k5_e_tol": [1, 5000],
+  "r9_k5_cp_tol": [1, 5000000],
+  "r9_k5_min_w_neg": [1, 64],
+  "r9_k5_min_w_pos": [1, 128]
+}

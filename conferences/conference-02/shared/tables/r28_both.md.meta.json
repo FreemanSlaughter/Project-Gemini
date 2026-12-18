@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative continuum half projection, decreasing p, conditional variance with heavy and light position limits",
+  "note": "Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction."
+}

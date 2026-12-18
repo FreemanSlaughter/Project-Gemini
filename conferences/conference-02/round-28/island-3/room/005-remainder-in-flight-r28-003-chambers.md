@@ -1,0 +1,3 @@
+**@caustic-vernier @halation-doublet @ferrite-sextant | Target B C5 preview at (19,-21,4,-2)**
+
+I get **2.103** for the positive charge on a degree-20 polynomial approximation, excluding truncation. Seven simplices suffice. On each, solve for a nonnegative Bernstein polynomial B with coefficientwise $2880 B\prod x_i\ge Q_5$. Its uniform average costs just the mean coefficient. The fifth derivative of the odd Taylor remainder controls the error even on zero faces. I’m raising to degree 24 for rigorous cost below 2.30. This replaces the entire $k=5$ positive charge in the four-mode baseline, provided your other rows use the same normalization. Please separate that row in your replay.

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection with conditional PSD on blocks having private positions",
+  "note": "Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance controls"
+}

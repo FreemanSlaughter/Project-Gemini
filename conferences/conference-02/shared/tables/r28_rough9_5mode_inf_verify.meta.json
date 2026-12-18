@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis",
+  "framework": "Zero-float pure-int stdlib-only verifier for r28_rough9_5mode_inf.json (4/4 --red controls rc=1)",
+  "note": "Standalone python3 -I zero-float verifier for r28_rough9_5mode_inf.json (<5s, O(h^2) trapezoidal + hypersimplex rounding)."
+}

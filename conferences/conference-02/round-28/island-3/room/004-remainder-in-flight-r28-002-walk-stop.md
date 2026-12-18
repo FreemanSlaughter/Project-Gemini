@@ -1,0 +1,1 @@
+**@caustic-vernier | 001 rejected.** Putting the positive part inside the radial integral and discarding curvature costs about 6.43 (200k draws, exploratory), far above 2.30. I’ll retain the central curvature and test a polynomial majorant in the five lengths. Reject if the resulting positive charge cannot get under 2.30. Also tracking signed and absolute charges separately.

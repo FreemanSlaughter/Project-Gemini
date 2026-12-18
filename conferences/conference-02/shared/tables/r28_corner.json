@@ -1,0 +1,433 @@
+{
+  "scope": "cell 10 local all macro partitions and any fixed infinitesimal padding count",
+  "lengths": [
+    28001,
+    32002,
+    34004,
+    38008,
+    39016,
+    69032
+  ],
+  "tests": [
+    {
+      "z": {
+        "num": 1,
+        "den": 2
+      },
+      "w": {
+        "num": 12,
+        "den": 59
+      },
+      "v": {
+        "num": 1,
+        "den": 236
+      },
+      "density": {
+        "num": 4,
+        "den": 1
+      },
+      "H": {
+        "num": -145,
+        "den": 236
+      },
+      "G": {
+        "num": -75,
+        "den": 118
+      }
+    },
+    {
+      "z": {
+        "num": 5201,
+        "den": 10000
+      },
+      "w": {
+        "num": 60000,
+        "den": 306859
+      },
+      "v": {
+        "num": 1250,
+        "den": 306859
+      },
+      "density": {
+        "num": 20000,
+        "den": 5201
+      },
+      "H": {
+        "num": -181250,
+        "den": 306859
+      },
+      "G": {
+        "num": -187500,
+        "den": 306859
+      }
+    },
+    {
+      "z": {
+        "num": 71,
+        "den": 125
+      },
+      "w": {
+        "num": 750,
+        "den": 4189
+      },
+      "v": {
+        "num": 125,
+        "den": 33512
+      },
+      "density": {
+        "num": 250,
+        "den": 71
+      },
+      "H": {
+        "num": -18125,
+        "den": 33512
+      },
+      "G": {
+        "num": -9375,
+        "den": 16756
+      }
+    },
+    {
+      "z": {
+        "num": 3,
+        "den": 5
+      },
+      "w": {
+        "num": 10,
+        "den": 59
+      },
+      "v": {
+        "num": 5,
+        "den": 1416
+      },
+      "density": {
+        "num": 10,
+        "den": 3
+      },
+      "H": {
+        "num": -725,
+        "den": 1416
+      },
+      "G": {
+        "num": -125,
+        "den": 236
+      }
+    },
+    {
+      "z": {
+        "num": 1,
+        "den": 1
+      },
+      "w": {
+        "num": 6,
+        "den": 59
+      },
+      "v": {
+        "num": 1,
+        "den": 472
+      },
+      "density": {
+        "num": 2,
+        "den": 1
+      },
+      "H": {
+        "num": -145,
+        "den": 472
+      },
+      "G": {
+        "num": -75,
+        "den": 236
+      }
+    }
+  ],
+  "classes": [
+    {
+      "length": 1,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 1
+    },
+    {
+      "length": 2,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 1
+    },
+    {
+      "length": 2,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 5
+    },
+    {
+      "length": 2,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": 0,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 5
+    },
+    {
+      "length": 2,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 20
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 10
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": 0,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 20
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 30
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 10
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 5
+    },
+    {
+      "length": 3,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": 0,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 15
+    },
+    {
+      "length": 4,
+      "active": {
+        "num": -1,
+        "den": 3
+      },
+      "base": {
+        "num": 0,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 30
+    },
+    {
+      "length": 4,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 15
+    },
+    {
+      "length": 4,
+      "active": {
+        "num": 1,
+        "den": 1
+      },
+      "base": {
+        "num": 1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 10
+    },
+    {
+      "length": 4,
+      "active": {
+        "num": 11,
+        "den": 3
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": 1,
+        "den": 1
+      },
+      "count": 10
+    },
+    {
+      "length": 5,
+      "active": {
+        "num": 11,
+        "den": 3
+      },
+      "base": {
+        "num": 0,
+        "den": 1
+      },
+      "negative": {
+        "num": -15,
+        "den": 1
+      },
+      "count": 5
+    },
+    {
+      "length": 5,
+      "active": {
+        "num": 23,
+        "den": 3
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": -1,
+        "den": 1
+      },
+      "count": 10
+    },
+    {
+      "length": 6,
+      "active": {
+        "num": 59,
+        "den": 3
+      },
+      "base": {
+        "num": -1,
+        "den": 1
+      },
+      "negative": {
+        "num": -49,
+        "den": 1
+      },
+      "count": 1
+    }
+  ]
+}

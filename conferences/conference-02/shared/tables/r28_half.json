@@ -1,0 +1,36 @@
+{
+  "scope": "finite illustrations of cycle-buffer identity and one-sided interpolation",
+  "symbolic_rows": [
+    515,
+    5150,
+    9800,
+    12660,
+    12660
+  ],
+  "weights": [
+    {
+      "num": 1,
+      "den": 341
+    },
+    {
+      "num": 1,
+      "den": 28561
+    },
+    {
+      "num": 1,
+      "den": 52200625
+    },
+    {
+      "num": 1,
+      "den": 506623120463
+    },
+    {
+      "num": 1,
+      "den": 150094635296999121
+    },
+    {
+      "num": 1,
+      "den": 5480386857784802185939
+    }
+  ]
+}

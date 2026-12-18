@@ -1,0 +1,129 @@
+{
+  "scope": "Exponent and center jet checks only. Big O constants unspecified.",
+  "bounded": {
+    "b": {
+      "num": 1,
+      "den": 1
+    },
+    "c": {
+      "num": 7,
+      "den": 5
+    },
+    "first": {
+      "num": 7,
+      "den": 5
+    },
+    "second": {
+      "num": 3,
+      "den": 7
+    },
+    "delta": {
+      "num": 3,
+      "den": 35
+    },
+    "N": {
+      "num": 1,
+      "den": 12
+    }
+  },
+  "growth": {
+    "b": {
+      "num": 21,
+      "den": 20
+    },
+    "c": {
+      "num": 4,
+      "den": 3
+    },
+    "first": {
+      "num": 147,
+      "den": 100
+    },
+    "second": {
+      "num": 1,
+      "den": 2
+    },
+    "delta": {
+      "num": 3,
+      "den": 200
+    },
+    "N": {
+      "num": 7,
+      "den": 480
+    }
+  },
+  "red": {
+    "b": {
+      "num": 17,
+      "den": 16
+    },
+    "c": {
+      "num": 4,
+      "den": 3
+    },
+    "first": {
+      "num": 289,
+      "den": 192
+    },
+    "second": {
+      "num": 1,
+      "den": 2
+    },
+    "delta": {
+      "num": -1,
+      "den": 384
+    },
+    "N": {
+      "num": -35,
+      "den": 13824
+    }
+  },
+  "tail": {
+    "num": 1,
+    "den": 6
+  },
+  "jet": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

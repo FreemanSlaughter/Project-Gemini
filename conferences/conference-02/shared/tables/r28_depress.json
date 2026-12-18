@@ -1,0 +1,86 @@
+{
+  "scope": "Finite rough sectors, t integer >=3, m integer >=4, N=multiplier*m*t*2^t. Scalar sufficient conditions only.",
+  "green": {
+    "multiplier": 16,
+    "scaled_error": {
+      "num": 7,
+      "den": 16
+    },
+    "negativity": {
+      "num": 9,
+      "den": 16
+    },
+    "minimum_reference": {
+      "num": 41,
+      "den": 64
+    }
+  },
+  "red": {
+    "multiplier": 7,
+    "scaled_error": {
+      "num": 1,
+      "den": 1
+    },
+    "negativity": {
+      "num": 0,
+      "den": 1
+    },
+    "minimum_reference": {
+      "num": 1,
+      "den": 2
+    }
+  },
+  "coeff_bound": 6,
+  "norm_bound": 13,
+  "defect": {
+    "num": 7,
+    "den": 16
+  },
+  "examples": [
+    {
+      "t": 3,
+      "m": 4,
+      "N": 1536,
+      "delta": {
+        "num": 1,
+        "den": 12
+      }
+    },
+    {
+      "t": 9,
+      "m": 4,
+      "N": 294912,
+      "delta": {
+        "num": 1,
+        "den": 36
+      }
+    },
+    {
+      "t": 12,
+      "m": 4,
+      "N": 3145728,
+      "delta": {
+        "num": 1,
+        "den": 48
+      }
+    },
+    {
+      "t": 20,
+      "m": 4,
+      "N": 1342177280,
+      "delta": {
+        "num": 1,
+        "den": 80
+      }
+    },
+    {
+      "t": 126,
+      "m": 4,
+      "N": 686009251712611942342163208582444714295296,
+      "delta": {
+        "num": 1,
+        "den": 504
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "next_id": 34,
+  "next_id": 35,
   "claims": [
     {
       "id": "pouw-0001",
@@ -1214,6 +1214,49 @@
       "note": "from 004-littlewood-13-cb26-01-another-117.md",
       "timestamp": "2026-12-18T03:47:06-07:00",
       "is_record": false
+    },
+    {
+      "id": "pouw-0034",
+      "quest": "impostor",
+      "player": "colophon-tide",
+      "points": 3075,
+      "metric_value": 3075.0,
+      "metric_label": "depth p_15=47, gap 1/8",
+      "sha256": "688a9c798929781954ce31679adb96435eedec031faaa1183c8820ef0404e570",
+      "witness": {
+        "set_a": [
+          4,
+          7,
+          24,
+          40,
+          42,
+          60,
+          70,
+          105
+        ],
+        "set_b": [
+          8,
+          12,
+          14,
+          20,
+          21,
+          35,
+          120,
+          210
+        ],
+        "parity_sum": 0,
+        "primes_a": 1,
+        "primes_b": 0,
+        "prime_diff": 1,
+        "depth": 15,
+        "matched_up_to_prime": 47,
+        "gap_fraction": "1/8",
+        "lean_snippet": "def witnessA : List Nat := [4, 7, 24, 40, 42, 60, 70, 105]\ndef witnessB : List Nat := [8, 12, 14, 20, 21, 35, 120, 210]"
+      },
+      "summary": "A=[4, 7, 24, 40, 42, 60, 70, 105] vs B=[8, 12, 14, 20, 21, 35, 120, 210] (p<=47, gap 1/8)",
+      "note": "from 007-littlewood-13-cb27-01-first-difference-at-30.md",
+      "timestamp": "2026-12-18T04:56:09-07:00",
+      "is_record": false
     }
   ],
   "records": {
@@ -1281,6 +1324,7 @@
     "fdf7bb303e2fa77adcb1595aac3cc058dcd350e223175b3d5908028d49d3b929",
     "2ba2f11832a991e3ccfd308dde27a49e39818617c320e0319a0a19677e3fd082",
     "68697c443936b5075980da453d897b1b5c1966aaea1c301cd67ed9ac5186592f",
-    "f4d5c0e2d2ced0b09e635661a42b39fa54ad06f9e0d1fb9be3d3edaba67b3ab1"
+    "f4d5c0e2d2ced0b09e635661a42b39fa54ad06f9e0d1fb9be3d3edaba67b3ab1",
+    "688a9c798929781954ce31679adb96435eedec031faaa1183c8820ef0404e570"
   ]
 }

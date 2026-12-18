@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `212` clean sorry-free Lean 4 modules (`5007` theorems/lemmas, `895` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `225` clean sorry-free Lean 4 modules (`5254` theorems/lemmas, `917` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -144,6 +144,38 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb26schur.py` | 1240 | elementary | Schur weighting for the five-part remainder |
 | `cb26third.json` | 1263 | elementary | Weight 1/3 on all pairs cancels triples |
 | `cb26third.py` | 840 | elementary | Weight 1/3 on all pairs cancels triples |
+| `cb27_bonferroni.json` | 1409 | Elementary exact arithmetic | Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound |
+| `cb27_bonferroni.lean` | 1905 | Elementary exact arithmetic | Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound |
+| `cb27_bonferroni.md` | 2498 | Elementary exact arithmetic | Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound |
+| `cb27_bonferroni.py` | 2294 | Elementary exact arithmetic | Cell 10 four-subset laws, triple hit bounds and scalar Bonferroni bound |
+| `cb27_clip.json` | 2889 | Elementary | Affine checks for full deficit price, extending cb27_slacks. |
+| `cb27_clip.py` | 1454 | Elementary | Affine checks for full deficit price, extending cb27_slacks. |
+| `cb27_face.json` | 1090 | Exact elementary arithmetic | Cell 10 low laws, CB27 028 scalar deficits, equality face |
+| `cb27_face.py` | 1286 | Exact elementary arithmetic | Cell 10 low laws, CB27 028 scalar deficits, equality face |
+| `cb27_fifteen.json` | 1500 | Internal exact rational | Local quartic with tiny and mixed low sign data |
+| `cb27_fifteen.lean` | 1809 | Internal exact rational | Local quartic with tiny and mixed low sign data |
+| `cb27_fifteen.md` | 3820 | Internal exact rational | Local quartic with tiny and mixed low sign data |
+| `cb27_fifteen.py` | 1528 | Internal exact rational | Local quartic with tiny and mixed low sign data |
+| `cb27_four.json` | 16969 | Internal exact rational | Local pure quartic projection with macro mergers |
+| `cb27_four.lean` | 2144 | Internal exact rational | Local pure quartic projection with macro mergers |
+| `cb27_four.md` | 3243 | Internal exact rational | Local pure quartic projection with macro mergers |
+| `cb27_four.py` | 3525 | Internal exact rational | Local pure quartic projection with macro mergers |
+| `cb27_fourteen.json` | 21833 | Elementary | Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175. |
+| `cb27_fourteen.md` | 3398 | Elementary | Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175. |
+| `cb27_fourteen.py` | 3368 | Elementary | Sharpness companion to cb27_fifteen. One tiny marginal passes all 203 partitions, density 526/175. |
+| `cb27_one.json` | 431 | Internal exact rational | Cell ten first-five law and one fixed triple extension |
+| `cb27_one.lean` | 1006 | Internal exact rational | Cell ten first-five law and one fixed triple extension |
+| `cb27_one.py` | 1361 | Internal exact rational | Cell ten first-five law and one fixed triple extension |
+| `cb27_slacks.json` | 1386 | Elementary probability | Cell 10 low laws with three scalar deficits |
+| `cb27_slacks.py` | 1781 | Elementary probability | Cell 10 low laws with three scalar deficits |
+| `cb27_split.json` | 3086 | Internal exact rational | Pure quartic with separate count and padding budgets |
+| `cb27_split.py` | 1084 | Internal exact rational | Pure quartic with separate count and padding budgets |
+| `cb27_triples.json` | 2650 | Elementary | Proper unions give sharp 9, pairs red 46/5. |
+| `cb27_triples.md` | 2288 | Elementary | Proper unions give sharp 9, pairs red 46/5. |
+| `cb27_triples.py` | 2009 | Elementary | Proper unions give sharp 9, pairs red 46/5. |
+| `cb27_two.json` | 3664 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
+| `cb27_two.md` | 3077 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
+| `cb27_two.py` | 3060 | Elementary | First five and any one triple plus sixth suffice. Omission controls 32/3 and 46/5. |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -893,7 +925,9 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r27_frequency.json` | 2698 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
 | `r27_frequency.md` | 7000 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
 | `r27_frequency.py` | 2527 | Elementary | Negative-frequency support, 1/4/17 insertions. 1152 Bernstein coefficients. Three failing controls. |
-| `r27_ink7.json` | 5482 | elementary | Finite-population variance for k=7. Replay python3 -I r27_ink7.py, --red tests 100. |
+| `r27_ink207.json` | 374 | elementary | python3 -I r27_ink207.py, --red demands grid below -3 |
+| `r27_ink207.py` | 1670 |  |  |
+| `r27_ink7.json` | 5482 | elementary | Do not use e3, e5, pos5 or ratio. Imported ordered boxes clipped the domain. Use r28_rough7_rough9_g3_v2_ve... |
 | `r27_ink7.py` | 1258 |  |  |
 | `r27_lowpatch.json` | 7423 | Internal exact rational | Local six-part projection and low giant tests |
 | `r27_lowpatch.md` | 4761 | Internal exact rational | Local six-part projection and low giant tests |
@@ -967,6 +1001,189 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r27inkfive.py` | 2527 | Elementary rational | Dirichlet moments, Cauchy positive part, five possible giants |
 | `r27inksine.json` | 228 | elementary | Sine ratio and rational secant integration |
 | `r27inksine.py` | 791 | elementary | Sine ratio and rational secant integration |
+| `r28_absorb.json` | 1501 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_absorb.md` | 3504 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_absorb.py` | 2210 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_band.json` | 2758 | Exact arithmetic and Poisson summation | First 180 harmonics at lengths 7,9,11,13 |
+| `r28_band.py` | 4388 | Exact arithmetic and Poisson summation | First 180 harmonics at lengths 7,9,11,13 |
+| `r28_both.json` | 772 | Elementary | Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction. |
+| `r28_both.md` | 4708 | Elementary | Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction. |
+| `r28_both.py` | 1600 | Elementary | Exact two-budget criterion by uniform mixing. Includes an explicit failing two-weight direction. |
+| `r28_c5.json` | 1783 | Elementary exact polynomial arithmetic | Full simplex, four-mode c=19,-21,4,-2, k=5 positive charge only |
+| `r28_c5.md` | 6656 | Exact elementary bounds with explicit external tail | Four modes, full continuum. U76 tail conditional |
+| `r28_c5.py` | 5873 | Elementary exact polynomial arithmetic | Full simplex, four-mode c=19,-21,4,-2, k=5 positive charge only |
+| `r28_chorus_730.json` | 85349 | Rational dual certificates, R26 prices and R27 tower transfer | Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730 |
+| `r28_chorus_730.md` | 5261 | Rational dual certificates, R26 prices and R27 tower transfer | Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730 |
+| `r28_chorus_730.py` | 6664 | Rational dual certificates, R26 prices and R27 tower transfer | Common low sign laws, nonnegative prime-free parity projection and tiny lifts below .730 |
+| `r28_chorus_731.json` | 41025 | Exact rational low sign duals plus R26 prices and R27 tower | Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731 |
+| `r28_chorus_731.md` | 5159 | Exact rational low sign duals plus R26 prices and R27 tower | Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731 |
+| `r28_chorus_731.py` | 4748 | Exact rational low sign duals plus R26 prices and R27 tower | Nonnegative prime-free half parity projection, common low laws, tiny lifts below total .731 |
+| `r28_chorus_fan.json` | 132730 | Elementary rational LP plus R26 prices | Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding. |
+| `r28_chorus_fan.md` | 4760 | Elementary rational LP plus R26 prices | Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding. |
+| `r28_chorus_fan.py` | 5993 | Elementary rational LP plus R26 prices | Generic finite families sharing one four-entry core, low sign laws, independent multiplicative tiny padding. |
+| `r28_chorus_lag.json` | 6113 | Elementary analysis, rational replay | Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, withou... |
+| `r28_chorus_lag.md` | 7024 | Elementary analysis, rational replay | Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, withou... |
+| `r28_chorus_lag.py` | 2769 | Elementary analysis, rational replay | Nonnegative continuum half projection with tiny sign laws and nonnegative all-negative coefficients, withou... |
+| `r28_chorus_merger.json` | 48171 | Elementary plus R26 chamber prices | Independent local half projections with and without low signs, optional multiplicative tiny padding. |
+| `r28_chorus_merger.md` | 5186 | Elementary plus R26 chamber prices | Independent local half projections with and without low signs, optional multiplicative tiny padding. |
+| `r28_chorus_merger.py` | 3775 | Elementary plus R26 chamber prices | Independent local half projections with and without low signs, optional multiplicative tiny padding. |
+| `r28_chorus_mixed.json` | 4900 | Elementary plus R26 chamber prices | Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds. |
+| `r28_chorus_mixed.md` | 6071 | Elementary plus R26 chamber prices | Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds. |
+| `r28_chorus_mixed.py` | 3607 | Elementary plus R26 chamber prices | Nonnegative half projection with padded coefficients through order seven, singleton and triple bounds. |
+| `r28_chorus_oneway.json` | 2871 | Elementary plus R26 chamber prices | Nonnegative half projection with one-sided bounds on tiny-padded c through arity four. |
+| `r28_chorus_oneway.md` | 4162 | Elementary plus R26 chamber prices | Nonnegative half projection with one-sided bounds on tiny-padded c through arity four. |
+| `r28_chorus_oneway.py` | 3962 | Elementary plus R26 chamber prices | Nonnegative half projection with one-sided bounds on tiny-padded c through arity four. |
+| `r28_chorus_pair.json` | 19337 | Elementary rational LP plus convex integration | Two common four-entry completions sharing every low block, with optional finite sign laws. |
+| `r28_chorus_pair.md` | 5007 | Elementary rational LP plus convex integration | Two common four-entry completions sharing every low block, with optional finite sign laws. |
+| `r28_chorus_pair.py` | 5288 | Elementary rational LP plus convex integration | Two common four-entry completions sharing every low block, with optional finite sign laws. |
+| `r28_chorus_sentinel.json` | 2177 | Elementary using R28 cycle cancellation and interpolation | Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair compari... |
+| `r28_chorus_sentinel.md` | 7239 | Elementary using R28 cycle cancellation and interpolation | Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair compari... |
+| `r28_chorus_sentinel.py` | 2941 | Elementary using R28 cycle cancellation and interpolation | Nonnegative half projection with low sign laws only for tiny parts. Global cap also uses mixed pair compari... |
+| `r28_chorus_sharp.json` | 6870 | Elementary exact affine and algebraic root bounds | Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1] |
+| `r28_chorus_sharp.md` | 4583 | Elementary exact affine and algebraic root bounds | Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1] |
+| `r28_chorus_sharp.py` | 3648 | Elementary exact affine and algebraic root bounds | Cell 10 shared low sign laws and stable padding at arbitrary means in [.5201,1] |
+| `r28_chorus_two.json` | 4886 | Elementary exact subset sums and affine interpolation | Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings |
+| `r28_chorus_two.md` | 3923 | Elementary exact subset sums and affine interpolation | Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings |
+| `r28_chorus_two.py` | 3290 | Elementary exact subset sums and affine interpolation | Cell 10 local sign laws, two frequencies, stable tiny padding and all macro coarsenings |
+| `r28_corner.json` | 6414 | Elementary | Sharp density 2/z through all macro mergers. Both integrated H and G negative. |
+| `r28_corner.md` | 4374 | Elementary | Sharp density 2/z through all macro mergers. Both integrated H and G negative. |
+| `r28_corner.py` | 3561 | Elementary | Sharp density 2/z through all macro mergers. Both integrated H and G negative. |
+| `r28_cycles.json` | 319 | Elementary | Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks. |
+| `r28_cycles.md` | 10166 | Elementary | Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks. |
+| `r28_cycles.py` | 2524 | Elementary | Permutation-cycle averaging cancels long truncations. General analytic proof plus finite checks. |
+| `r28_depress.json` | 1327 | Internal exact rational | Finite rough sector, conditional one-sided spectral input |
+| `r28_depress.md` | 4509 | Internal exact rational | Finite rough sector, conditional one-sided spectral input |
+| `r28_depress.py` | 1107 | Internal exact rational | Finite rough sector, conditional one-sided spectral input |
+| `r28_depth3_cert_n31.json` | 15895 |  |  |
+| `r28_depth3_cert_n35.json` | 24731 |  |  |
+| `r28_depth3_cert_n39.json` | 36575 |  |  |
+| `r28_depth4_cert_n31.json` | 19458 |  |  |
+| `r28_depth4_cert_n35.json` | 31745 |  |  |
+| `r28_depth4_cert_n39.json` | 49435 |  |  |
+| `r28_depth4_cert_n43.json` | 74285 |  |  |
+| `r28_depth5_cert_n39.json` | 60535 |  |  |
+| `r28_depth99_cert_n31.json` | 26688 |  |  |
+| `r28_depth99_cert_n35.json` | 49624 |  |  |
+| `r28_depth99_cert_n39.json` | 89233 |  |  |
+| `r28_depth_ruiz_gen.py` | 2251 |  |  |
+| `r28_dilate.md` | 6953 | Elementary analysis | Full simplex, finite cap, projected Pouly inequality |
+| `r28_dilation.json` | 1436 | Internal exact rational and elementary analysis | Full simplex Type I, length-dependent envelope and one spectral gap |
+| `r28_dilation.md` | 7232 | Internal exact rational and elementary analysis | Full simplex Type I, length-dependent envelope and one spectral gap |
+| `r28_dilation.py` | 1276 | Internal exact rational and elementary analysis | Full simplex Type I, length-dependent envelope and one spectral gap |
+| `r28_discrete.json` | 553 | Elementary exact arithmetic and analysis | Full continuum Type I and four-mode projection. No rough cut. |
+| `r28_discrete.md` | 9404 | Elementary exact arithmetic and analysis | Full continuum Type I and four-mode projection. No rough cut. |
+| `r28_discrete.py` | 2118 | Elementary exact arithmetic and analysis | Full continuum Type I and four-mode projection. No rough cut. |
+| `r28_energy.json` | 967 | Elementary analysis and rational checks | Full simplex, weighted energy and one signed projection |
+| `r28_energy.md` | 3613 | Elementary analysis and rational checks | Full simplex, weighted energy and one signed projection |
+| `r28_energy.py` | 973 | Elementary analysis and rational checks | Full simplex, weighted energy and one signed projection |
+| `r28_fixedwidth.json` | 59305 | Internal exact rational and elementary analysis | Full simplex Type I, fixed width, length envelope and one spectral gap |
+| `r28_fixedwidth.md` | 7853 | Internal exact rational and elementary analysis | Full simplex Type I, fixed width, length envelope and one spectral gap |
+| `r28_fixedwidth.py` | 1589 | Internal exact rational and elementary analysis | Full simplex Type I, fixed width, length envelope and one spectral gap |
+| `r28_fraction.json` | 7484 | Elementary | Finite-power logarithmic convexity accounts for omitted and repeated positions |
+| `r28_fraction.md` | 5222 | Elementary | Finite-power logarithmic convexity accounts for omitted and repeated positions |
+| `r28_fraction.py` | 1760 | Elementary | Finite-power logarithmic convexity accounts for omitted and repeated positions |
+| `r28_hahn.json` | 1468 | Elementary | Sublinear batch obstruction via direct Hahn recurrence energy |
+| `r28_hahn.md` | 4403 | Elementary | Sublinear batch obstruction via direct Hahn recurrence energy |
+| `r28_hahn.py` | 1869 | Elementary | Sublinear batch obstruction via direct Hahn recurrence energy |
+| `r28_half.json` | 512 | Elementary | Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus fi... |
+| `r28_half.md` | 8432 | Elementary | Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus fi... |
+| `r28_half.py` | 2926 | Elementary | Free part with cycle cancellation and one-sided finite differences forces cap two. Analytic theorem plus fi... |
+| `r28_halfband.json` | 39609 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_halfband.md` | 3336 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_halfband.py` | 2478 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_ink_joint.json` | 9286 | elementary | Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300. |
+| `r28_ink_joint.md` | 2003 | elementary | Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300. |
+| `r28_ink_joint.py` | 1516 | elementary | Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300. |
+| `r28_ink_layer.json` | 640 | elementary | Signed layer curvature. python3 -I r28_ink_layer.py, --red demands C7 below .0002. |
+| `r28_ink_layer.py` | 1911 |  |  |
+| `r28_laplace.json` | 3439 | Elementary exact rational replay | All odd lengths, four-mode tail u>=U>=76 |
+| `r28_laplace.md` | 3962 | Elementary exact rational replay | All odd lengths, four-mode tail u>=U>=76 |
+| `r28_laplace.py` | 2003 | Elementary exact rational replay | All odd lengths, four-mode tail u>=U>=76 |
+| `r28_linear.json` | 126272 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_linear.md` | 6630 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_linear.py` | 2319 | Internal exact rational | Rough sector Type I, one-sided spectral gap |
+| `r28_more.json` | 3364 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_more.py` | 4429 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_move.json` | 2597 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_move.md` | 3425 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_move.py` | 2926 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_moving.json` | 10359 | Elementary | Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions. |
+| `r28_moving.md` | 4785 | Elementary | Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions. |
+| `r28_moving.py` | 4461 | Elementary | Sharp density via 824 X+57 P0<=6651 and quartic tangent. Two atoms attain, all 203 partitions. |
+| `r28_pouly4_b7plus_zero_float_cert.json` | 2625 |  |  |
+| `r28_pouly4_b7plus_zero_float_cert.md` | 4962 |  |  |
+| `r28_pouly4_b7plus_zero_float_cert.py` | 48786 |  |  |
+| `r28_pouly4_continuum_prime_cert.json` | 2148 |  |  |
+| `r28_pouly4_continuum_prime_cert.py` | 25613 |  |  |
+| `r28_pouly_n37_n39_crossing_exact.json` | 236705 |  |  |
+| `r28_pouly_n37_n39_crossing_verify.py` | 10390 |  |  |
+| `r28_power.json` | 857 | Elementary | Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem |
+| `r28_power.md` | 6643 | Elementary | Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem |
+| `r28_power.py` | 2149 | Elementary | Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem |
+| `r28_predict.json` | 1152 | Elementary | Predictive ratio obstruction and noncommuting-limit control |
+| `r28_predict.md` | 5378 | Elementary | Predictive ratio obstruction and noncommuting-limit control |
+| `r28_predict.py` | 1341 | Elementary | Predictive ratio obstruction and noncommuting-limit control |
+| `r28_private.json` | 752 | Elementary | Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance cont... |
+| `r28_private.md` | 6792 | Elementary | Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance cont... |
+| `r28_private.py` | 1519 | Elementary | Cap two from restricted second moments, strict separation from ordinary low sign laws, finite variance cont... |
+| `r28_profiles.json` | 523 | Elementary | Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate |
+| `r28_profiles.md` | 5717 | Elementary | Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate |
+| `r28_profiles.py` | 1554 | Elementary | Exact profile criterion via comparable positions and lighter tail, sparse dyadic fourth-power estimate |
+| `r28_protected.json` | 1189 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_protected.md` | 2129 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_protected.py` | 1771 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_rectangle.json` | 4056 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_rectangle.md` | 3613 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_rectangle.py` | 2910 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_relax.json` | 4402 | Internal exact rational | Scalar quartic relaxations and local matching hypotheses |
+| `r28_relax.md` | 3016 | Internal exact rational | Scalar quartic relaxations and local matching hypotheses |
+| `r28_relax.py` | 2474 | Internal exact rational | Scalar quartic relaxations and local matching hypotheses |
+| `r28_rescue.json` | 646 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_rescue.py` | 1621 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_rime_continuum_j2_j3_t2.json` | 13522 |  |  |
+| `r28_rime_continuum_j2_j3_t2_cert.py` | 92830 |  |  |
+| `r28_rime_continuum_narrow_1_4_1_3.json` | 5756 |  |  |
+| `r28_rime_continuum_narrow_1_4_1_3_cert.py` | 66979 |  |  |
+| `r28_rime_multimode_rescue.json` | 870227 |  |  |
+| `r28_rime_multimode_rescue_cert.py` | 16981 |  |  |
+| `r28_rough10_4mode_inf.json` | 4877 |  |  |
+| `r28_rough10_4mode_inf_verify.py` | 30542 |  |  |
+| `r28_rough12_7mode_inf.json` | 6151 |  |  |
+| `r28_rough12_7mode_inf_verify.py` | 33111 |  |  |
+| `r28_rough7_rough9_g3_v2_exact.json` | 873 |  |  |
+| `r28_rough7_rough9_g3_v2_verify.py` | 20965 |  |  |
+| `r28_rough9_5mode_inf` | 3368 | Elementary / Pure Analysis (zero external number-theoretic inputs) | Round 28 FLAGSHIP zero-float cert: M_crit(9) = INF (a>=0 ONLY!) for g_5*=(-11,30,-32,18,-5): Delta_3^(9) <=... |
+| `r28_rough9_5mode_inf.json` | 3368 |  |  |
+| `r28_rough9_5mode_inf_verify` | 30570 | Elementary / Pure Analysis | Standalone python3 -I zero-float verifier for r28_rough9_5mode_inf.json (<5s, O(h^2) trapezoidal + hypersim... |
+| `r28_rough9_5mode_inf_verify.py` | 30570 |  |  |
+| `r28_routes.json` | 2045 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_routes.md` | 4108 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_routes.py` | 2304 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_samples.json` | 4707 | Exact arithmetic, sampled Volterra bound | Remaining odd charges at harmonics 1..6000 |
+| `r28_samples.py` | 2667 | Exact arithmetic, sampled Volterra bound | Remaining odd charges at harmonics 1..6000 |
+| `r28_signed.json` | 224 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_signed.py` | 2152 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_singlemerge.json` | 3790 | Elementary | R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls. |
+| `r28_singlemerge.md` | 4363 | Elementary | R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls. |
+| `r28_singlemerge.py` | 3104 | Elementary | R26 weights and R27 tower. Chamber 10 alone uses mergers. 160 degree-four controls. |
+| `r28_slots.json` | 2594 | Elementary | Sharp light-slot threshold for two-weight variance and exact diagonal charges |
+| `r28_slots.md` | 3299 | Elementary | Sharp light-slot threshold for two-weight variance and exact diagonal charges |
+| `r28_slots.py` | 1603 | Elementary | Sharp light-slot threshold for two-weight variance and exact diagonal charges |
+| `r28_split.json` | 4719 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_split.py` | 2689 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_strips.json` | 19700 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_strips.md` | 2898 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_strips.py` | 2371 | Internal exact rational | Nonnegative nested signed cubic strip |
+| `r28_third.json` | 497 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_third.py` | 2532 | Exact arithmetic. U76 tail external for rescue | Four modes 19,-21,4,-2. Full continuum, conditional aggregate |
+| `r28_tight.json` | 355 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_tight.md` | 1730 | Exact integer enclosures | 4 modes, full simplex, conditional projected inequality |
+| `r28_tight.py` | 1458 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_triangle.json` | 501 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_triangle.py` | 2533 | Exact elementary analysis, integer replay | Full continuum, 4 modes, harmonic split 180/244 |
+| `r28_uniform.json` | 2161 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
+| `r28_uniform.md` | 6852 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
+| `r28_uniform.py` | 2405 | Elementary | Sharp unbounded-ratio criterion, all-arity counterexample on 255 chamber for every bounded ratio |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

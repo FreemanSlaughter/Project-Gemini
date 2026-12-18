@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `212` clean sorry-free modules (`5007` theorems/lemmas, `895` defs, `59496` lines, `0` sorry).
+Generated from `225` clean sorry-free modules (`5254` theorems/lemmas, `917` defs, `62152` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `122` modules, `2394` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `135` modules, `2641` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -5894,6 +5894,14 @@ Generated from `212` clean sorry-free modules (`5007` theorems/lemmas, `895` def
 - L45: `theorem central_gates` -- The base case and two binomial bounds. The control weakens 1/33 to 1/32.
 - L53: `theorem padding_gates` -- The endpoint cap, longer-direction estimate and sampling exponent.
 - L61: `theorem free_margin` -- The exact remaining gap at the free-density cap 5.91.
+## `ConferenceNotes.Conf2Round27.Bonferroni` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round27/Bonferroni.lean`)
+- L13: `theorem cancellation` -- The pair moments disappear after adding twice the deficit statistic.
+- L18: `theorem rows` -- The ten possible counts give the common supporting line.
+- L23: `theorem count` -- A joint five-sign law gives a nonnegative statistic pointwise.
+- L28: `theorem gate` -- A deficit of eta costs at most twice eta.
+- L32: `theorem sharp` -- Convex interpolation of the two endpoint scores attains the line.
+- L37: `theorem obstruction` -- Uniform triples on each four give positive H and negative putative variance.
+- L42: `theorem hit` -- With separate four-sign laws it suffices to hit every count at least two.
 ## `ConferenceNotes.Conf2Round27.Cardinal` (5 theorems/lemmas, 8 defs, `lean-notes/ConferenceNotes/Conf2Round27/Cardinal.lean`)
 - L13: `def prodN` -- Integer product over indices below n.
 - L16: `def fact` -- Factorial used for the Taylor denominator.
@@ -6124,3 +6132,277 @@ Generated from `212` clean sorry-free modules (`5007` theorems/lemmas, `895` def
 - L45: `theorem prices` -- Uniform curvature and the part independent of frequency.
 - L66: `theorem sign_price` -- One polynomial remainder is paid with the appropriate endpoint sign.
 - L73: `theorem charge` -- Chord remainder and the full budget, in trillionths.
+## `ConferenceNotes.Conf2Round28.DilationEnergy` (11 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/DilationEnergy.lean`)
+- L11: `theorem tail` -- Tail assembly with separate cutoffs at 180 and 244 harmonics.
+- L16: `theorem charge` -- Convert absolute and signed costs into the positive cost.
+- L22: `theorem ratio` -- The ratio passes the announced target and misses the negative control.
+- L28: `theorem at_two` -- Prime floor from the projection, cap two and the rounded prime coefficient.
+- L35: `theorem energy` -- A strictly subcritical energy exponent controls both the average and the finite lift.
+- L44: `theorem unit` -- At unit weight the energy can grow with every exponent below one.
+- L48: `theorem recover` -- The per-length growth envelope recovers the earlier exponent.
+- L52: `theorem atom` -- One scalar implication with signed mode deviation and composite error.
+- L60: `theorem singular` -- At a singularity of order 1/12 the width exponent is 1/420. At 3/35 the same argument just breaks even.
+- L65: `theorem finite_rate` -- Width exponent and the frequency exponent with cutoff of order delta^(-3).
+- L70: `theorem square` -- Optimality of the square root of two for the singular envelope.
+## `ConferenceNotes.Conf2Round28.DilationRate` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/DilationRate.lean`)
+- L10: `theorem bounded` -- At a bounded cap, the two factors of Cauchy give exactly the desired rate.
+- L16: `theorem growth` -- A per-part growth factor 21/20 is allowed with a smaller exponent.
+- L23: `theorem truncation` -- The truncation loses three derivatives and one summation power.
+- L28: `theorem cost` -- The best Cauchy exponent is bounded above by the square completion.
+- L34: `theorem failed` -- A larger base 17/16 fails for every weight in this argument.
+- L45: `theorem positive` -- A coefficient norm at most 3/2 and error at most 1/8 leave mass 1/8.
+## `ConferenceNotes.Conf2Round28.Discrete` (11 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/Discrete.lean`)
+- L15: `theorem chord_error` -- Error when the interpolated function is divided by its positive argument.
+- L32: `theorem weights` -- Antiderivative underlying the two periodic interval weights.
+- L37: `theorem laplace_endpoint` -- The exponential atom at the Laplace cutoff covers the discarded kernel.
+- L45: `theorem displacement` -- A sample may be displaced by a quarter of a unit for the cubic denominator.
+- L50: `theorem power` -- Rational-power upper root for the untwisted tail at U = 3000.
+- L55: `theorem high` -- All odd lengths above sample number 6000, after the Laplace estimate.
+- L60: `theorem tail` -- Four band upper bounds, remaining samples and the infinite remainder.
+- L65: `theorem charge` -- Combine the absolute and signed bounds at the same cutoff.
+- L71: `theorem ratio` -- The guaranteed ratio and the failing higher comparison.
+- L77: `theorem force` -- Positivity below the ratio given the projected density inequality.
+- L85: `theorem cap_two` -- At cap two the projected inequality gives a quantitative floor.
+## `ConferenceNotes.Conf2Round28.FiveCharge` (13 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/FiveCharge.lean`)
+- L14: `theorem transfer` -- A nonnegative basis transfers a coefficient bound to the positive part.
+- L23: `theorem correction` -- Raising every coefficient by at least the weighted residual covers the row.
+- L33: `theorem volumes` -- The seven volume fractions sum to one.
+- L36: `theorem normalization` -- The fifth derivative error contributes at most one part in 180 of its supremum.
+- L39: `theorem means` -- The exact uniform coefficient mean after weighting all seven chambers.
+- L44: `theorem tail` -- Integer upper estimate on the Taylor error, using pi bounded by 22/7.
+- L49: `theorem total` -- Sum of the polynomial and the Taylor upper bounds.
+- L54: `theorem replace` -- Conditional replacement of a separable old charge in the four-mode total.
+- L60: `theorem third` -- Triangle coefficient means plus the third-derivative Taylor bound.
+- L66: `theorem signed` -- Upper bound on the signed odd tail from the two signed Mellin rows.
+- L72: `theorem tail_gate` -- Sufficient absolute tail for a strict margin at two.
+- L78: `theorem u76` -- Sum of the external numerical rows, keeping the pooled tail.
+- L83: `theorem rescue` -- Ratio at the external U76 tail price.
+## `ConferenceNotes.Conf2Round28.FixedWidth` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/FixedWidth.lean`)
+- L11: `theorem jumps` -- The two displaced slope jumps preserve the affine profile past the second knot.
+- L15: `theorem center` -- Subtract a multiple of the smoothing weights at the center.
+- L19: `theorem balanced` -- At the optimal weight, the two terms in the exponent coincide.
+- L26: `theorem rates` -- Strict improvement of both older exponents, including the per-part envelope.
+- L32: `theorem dyadic` -- A factor two in frequency gains at least a factor two in the charged tail.
+- L35: `theorem inverse` -- Closed form of the reciprocal exponent at b=1.
+## `ConferenceNotes.Conf2Round28.FractionalPath` (37 theorems/lemmas, 10 defs, `lean-notes/ConferenceNotes/Conf2Round28/FractionalPath.lean`)
+- L15: `def counts` -- Both first-bin inequalities with the fractional center 6 - p / 200.
+- L21: `theorem counts_ok` -- The positive and negative controls use valid count bounds at every multiplicity.
+- L25: `def row` -- Split center, transfer center and total excess in units of 10^(-11) for the last entry.
+- L43: `theorem gates` -- The split and both transfers pass at 69/200. At 71/200 the tail exceeds budget.
+- L52: `theorem total` -- The price of the routed paths including the direct fallback and the new excess.
+- L67: `theorem absorb` -- The singleton and pair residual coefficients absorb one active prefix occurrence.
+- L78: `theorem one_active` -- For one active occurrence the smaller residual permits fifteen copies.
+- L87: `theorem both_active` -- When both partners are active their shared residual terms disappear. The variables are differences of H-values after inserting a or b.
+- L94: `def saved` -- Reduction of the first split coefficient, per unit of the Dickman tail.
+- L97: `theorem absorb_gates` -- The new centers and the two failing neighboring allowances.
+- L115: `theorem direct_mean` -- Use the original endpoint moments directly to estimate the signed mean.
+- L135: `noncomputable def mixed` -- The normalized mixed increment of a cubic is affine.
+- L138: `theorem isolate` -- Two rectangles isolate the mixed pair coefficient.
+- L144: `theorem corners` -- The empty configuration contributes one, giving unequal bounds.
+- L150: `theorem area_bound` -- After normalizing by the two areas, the positive bound dominates both signs.
+- L157: `theorem change` -- One or two active alternatives cost at most four plus the mixed coefficients.
+- L164: `def bins` -- Upper endpoint, two repetitions, ceiling in hundredths, power of two, gain in hundredths.
+- L169: `def lowerLog` -- First three terms of the odd series for log.
+- L174: `theorem bins_ok` -- Copy margins, coefficient bounds, logarithm reductions and total kernel saving.
+- L187: `def improved` -- Compute the modified center and charge, using the same fourth moment as before.
+- L200: `theorem rectangle_gates` -- Exact control for both new fractional centers, tail, total price and signed mean. The input 120423150 is the old strict direct bound rounded up in strip units.
+- L226: `theorem one_sided` -- Only a lower bound on the mixed coefficient is needed. Here p and q stand for 2/i and 4/k, respectively.
+- L235: `theorem shared_singleton` -- Retain the same nonpositive singleton in both samples. The inputs u and v are the nonnegative corrections (-c_y)/i and (-c_y)/k.
+- L243: `theorem triple_rewrite` -- Replacing the first difference by the mixed pair leaves the other difference intact.
+- L249: `def stripLog` -- Three terms of the log series after scaling by powers of two.
+- L254: `def strip` -- Compute one disjoint box. The old price is the step value from the ratio proof.
+- L268: `theorem strips_ok` -- Sum all fifty-one downward-rounded savings in units of 10^(-8).
+- L275: `theorem strip_gates` -- The improvement affects only the split center and the signed mean.
+- L297: `theorem coupled` -- Subtract the two rectangles before taking absolute values. The common terms for the residual multiset and the empty list cancel.
+- L304: `theorem coupled_area` -- Shared residual bound after the two area normalizations.
+- L311: `theorem two_partners` -- Replace both prefix partners while retaining the same residual. The last two inputs are the mixed coefficients on the old and new pair.
+- L319: `theorem coupled_bins` -- The six coupled bounds, the next bin and both small-prefix bounds.
+- L336: `def moveRow` -- Transfer center and positive excess using the fourth moment for both costs. The split has the same fractional parameter x as before.
+- L354: `theorem move_gates` -- The tighter transfer threshold, rerouted total, and overspend at the old split center.
+- L380: `theorem large_parent` -- The primary transfers and the first fallback move have large sum. A small second sum forces the original labelled child past 16/3.
+- L389: `theorem small_first` -- Choose the smaller child. Whenever the forward route fails, the second transfer sum is large. A short child permits a reverse route for a small anchor.
+- L397: `theorem one_visible` -- At most one of the two partners is visible below half their common sum.
+- L401: `theorem order_control` -- Both partners on the final side of the original fallback can be below two.
+- L410: `theorem excess_shift` -- Excess increases by at most the change in the allowance.
+- L418: `theorem route_gates` -- Centers, cost of the exceptional second move, and both routed prices. The control weakens the Dickman divisor from 16/3 to 5.
+- L448: `theorem forward_protect` -- The forward replacement creates no part below two.
+- L454: `theorem fallback_protect` -- The intermediate partner and its complement both stay above the open bin except when the smaller child lies above 19/3.
+- L470: `theorem protected_gates` -- The protected counts, exceptional charge and total with two moves per large parent.
+- L489: `theorem coefficients` -- Absolute numerator bound for the odd cosine coefficients after two integrations.
+- L501: `theorem negative` -- A depressed endpoint survives the entire alternating error on every odd composite.
+- L507: `theorem reference` -- Odd reference mass at most t and d*t at most one quarter suffice.
+- L512: `theorem truncation` -- After normalization by d the error is 7/16. The multiplier seven loses strictness.
+## `ConferenceNotes.Conf2Round28.HalfBandwidth` (7 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/HalfBandwidth.lean`)
+- L10: `theorem base_mass` -- The larger group size satisfies this bound on the base interval.
+- L14: `theorem tangent` -- Combine a tangent line with the rational logarithm estimate at 5/3.
+- L18: `theorem both_small` -- When neither group reaches 5/3 both exceed 4/3.
+- L25: `theorem moment` -- The exact fourth moment price holds from the smallest kernel n=18.
+- L32: `theorem ceiling` -- A ceiling in the endpoint correction still fits strictly inside the window.
+- L36: `theorem envelope` -- The two signed corrections combine into one envelope.
+- L43: `theorem price` -- Positive margin and failed smaller multiplier for this estimate.
+## `ConferenceNotes.Conf2Round28.Island1` (52 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/Island1.lean`)
+- L13: `theorem corner_scalar_upper_bound` -- Echo's cell-10 scalar bound (R28 room note 001): with `P_j = z^j X + Y`, `P_1 <= 1`, `Y >= -1` and `0 < z <= 1`, one has `z (1 + P_0) <= 2`.
+- L19: `theorem corner_equality_gate` -- Echo's equality gate: `-49 (w/48) - (1 - w - w/48) = -1`.
+- L24: `theorem corner_density_at_three_fifths` -- The value `2/z` at `z = 3/5` is `10/3`.
+- L28: `theorem pouly_complex_identity` -- Complex master identity: `Sigma_S (-1)^|S| exp(itheta(T - 2 Sigma_S x)) = Pi_i (2 i sin(theta x_i))` with `T = Sigma x`, by `Finset.prod_add` and `e^{iy} - e...
+- L59: `theorem pouly_rhs_even` -- For `|s| = 2m` the product `Pi (2 i sin)` is the real number `(-4)^m Pi sin`.
+- L69: `theorem pouly_rhs_odd` -- For `|s| = 2m+1` the product `Pi (2 i sin)` is `i` times the real `2 (-4)^m Pi sin`.
+- L79: `theorem pouly_cos_sum_re` -- Real part of the master sum is the signed cosine sum.
+- L89: `theorem pouly_sin_sum_im` -- Imaginary part of the master sum is the signed sine sum.
+- L99: `theorem even_length_pouly_cos_product` -- Stratum's even-length Pouly cosine identity: for `k = 2m` and `Sigma x = 1`, `Sigma_S (-1)^|S| cos(theta(1 - 2 Sigma_S x)) = (-4)^m Pi sin(theta x_i)`.
+- L109: `theorem odd_length_pouly_cos_zero` -- Odd-length companion: for `k = 2m+1` and `Sigma x = 1` the signed cosine sum is `0`.
+- L118: `theorem odd_length_pouly_sin_full` -- Odd-length Pouly sine identity over all subsets: the signed sine sum is `2 (-4)^m Pi sin(theta x_i)`. The half-sum form in note 022 is half of this by comple...
+- L128: `theorem corner_upper_bound_note002` -- Echo's upper bound (R28 note 002): `z <= 1`, `X >= -1`, `X + zY <= 1` give `z(1+X+Y) <= 2`.
+- L133: `theorem pair_margin_identity` -- Echo's pair margin: if `59 z f = 6` and `z != 0` then `295 z (8/5 - 239 f/30) = 472 z - 239`.
+- L141: `theorem dickman_pouly_coeff_identity` -- Dickman-Pouly coefficient identity: the degree `n+1` coefficient of `(1 - w t)/(1 - w t)`, with `w = e^{itheta}` and `w = e^{-itheta}`, written as `(1 - w t)...
+- L158: `theorem dickman_pouly_coeff_re` -- Real part of the Dickman-Pouly coefficient: `-2 sin theta sin (n theta)`.
+- L171: `theorem residual_sign_split_gate` -- Note 005 residual gate: `g > 0`, `57 g <= 57 r <= 881 g`, `881 P <= W`, `57 P <= W` give `57 r P <= g W`, splitting on the sign of `P`.
+- L180: `theorem corner_sum_gate` -- Note 005 corner-sum gate: `A, B >= -1` and `C, D <= 1` give `3 (1188 - 111 A - 232 B + 111 C + 575 D) <= 6651`.
+- L185: `theorem moving_quartic_factorization` -- Note 006 factorization: `(t - y)2 (t2 + 2 y t + 3 y2) = t4 - 4 y3 t + 3 y4`.
+- L191: `theorem moving_real_gate` -- Note 006 real gate: `824 X + 57 P0 <= 6651`, `3 y4 P0 <= 4 y3 + 1 + C X` and `C >= 0` give `(2472 y4 + 57 C) P0 <= 824 (4 y3 + 1) + 6651 C`.
+- L197: `theorem c126_aggregate_gate` -- Note 009 aggregate: the dot product, its rounded-up quotient, and the final bound.
+- L206: `theorem single_merge_trillionth_sum` -- Note 010 trillionth sum and its margin below `737206463`.
+- L212: `theorem single_merge_pointwise_gate` -- Note 010 pointwise residual gate: for `H, M, f >= 0` and `-M <= P <= H`, `R P - f (824 P+ + 57 P)/881 <= max 0 (max (H (R - f)) (M (57 f/881 - R)))`.
+- L234: `theorem ink_D_chord_le` -- Ink's D-chord: `3 <= D <= H` gives `1/D <= (3 + H - D)/(3H)`, from `(D-3)(H-D) >= 0`.
+- L242: `theorem ink_D_exact_moments` -- Ink's exact D-moments (note 011, target 2).
+- L252: `theorem perm_sign_sum_zero` -- Note 014 cancellation target: on a finite type with at least two elements the signs of all permutations sum to zero, by composing with a transposition.
+- L265: `theorem chorus_730_tail_gate` -- Note 015 arithmetic: `max(732992576, 736939530 + 16908) + 211591 = 737168029 < 737206463`, while the old tail `498875` misses (`737455313 > 737206463`).
+- L271: `theorem odd_pouly_sin_term_compl` -- Complement pairing for the signed sine terms on an odd-size full index set with `Sigma x = 1`.
+- L290: `theorem odd_length_pouly_sin_half` -- Half-sum form of the odd-length Pouly sine identity (closes the pairing noted in R28-002): over subsets with `Sigma_S x < 1/2` the signed sine sum is `(-4)^m...
+- L338: `theorem ink_D_tangent_ge` -- Ink's tangent bound removing Jensen: `(2 d0 - D)/d02 <= 1/D` for `D, d0 > 0`.
+- L344: `theorem rough7_rough9_v2_rational_assembly` -- Note 019 rational assembly for the rough-7 and rough-9 v2 bounds.
+- L353: `theorem propagation_sum_bound` -- Note 017 propagation: `a (i+1) >= a i - c i * E` for `i < b` and `a b = 0` give `a 0 <= (Sigma_{i<b} c i) E`.
+- L372: `theorem group_mass_gate` -- Note 021 group gate: if each `d i` is zero or above `e > 0`, then `Sigma d >= 0`, equality forces every `d i = 0`, and otherwise `Sigma d > e`.
+- L392: `theorem sign_atom_ratio_gate` -- Note 022 ratio gate: for `a, b > 0`, `a (b + (l-1) c) >= l b2` gives `l b / a - 1 <= (l - 1) c / b`.
+- L405: `theorem singleton_increment_gate` -- Note 024 gate: `r > 0`, `(r (y - x))2 <= x (1 - x) r (s - r)` and `r <= s` give `4 r (y - x)2 <= s - r`, since `x (1 - x) <= 1/4`.
+- L415: `theorem lag_patch_gate` -- Note 026 gate: with `u + v = 1`, `0 <= h <= 7u/25`, `0 <= B <= u2 - h` and `D <= 1 - 3/102400 + 104 v/127`, one has `h + B D <= (1 - 1/60000 - 17/3840000) u`.
+- L434: `theorem power_scalar_gate` -- Note 027 scalar target: `u > 0`, `0 <= x <= 1`, `H <= h`, `delta >= 0` and `h + u delta < H + u x` give `delta < x` and `h - u < H`.
+- L446: `theorem separation_covariance_gate` -- Note 027 covariance numbers for the strict-separation example of note 022: `p - p2 = 12/50`, `q - p2 = -11/50` for `p = 3/5`, `q = 7/50`, with eigenvalues `1...
+- L454: `theorem mixed_c126_scalar_gate` -- Note 029 scalar target in trillionths: for `a <= 188103549`, `b <= 49272357`, `c <= 1139484`, `(a-b)*77/20 + 4(b-c) + 7c + 43592503/20 <= 14743751887/20 < 73...
+- L464: `theorem uniform_threshold_gates` -- Note 031 real gates: for `0 < a <= 106`, `72 a/(1-6a)^5 < 100 a` and `1/(1+512 a) + 100 a <= 1 - a`.
+- L480: `theorem oneway_arithmetic_gate` -- Note 032 arithmetic in trillionths: the sum is `460639756196/625 < 737206463`, and replacing `2500` by `2000` loses (the sum then exceeds `737206463`).
+- L488: `theorem both_budget_scalar_gate` -- Note 034 scalar gate: `v > 0`, `3 n2 v >= 1` and `X2 n2 <= 4 B c D` give `2 M X <= v M2 + 12 B c D`.
+- L500: `theorem rough9_joint_layer_v2_assembly` -- Note 035 rough-9 joint-layer assembly: the ratio exceeds `123459/100` and hence `1234`.
+- L506: `theorem merger_203_204_gate` -- Note 037 exact gate: `187897649*797/203 > 737206463 > 188103549*199/51 + 811778`.
+- L512: `theorem weighted_budget_scalar_gate` -- Note 038 scalar gate: `v > 0`, `3 n2 v >= 1` and `16 n2 X2 <= 169 B c D` give `2 M X <= v M2 + (507/16) B c D`.
+- L524: `theorem dickman_prime_budget_gf` -- Note 040 target 1: the degree `n+1` coefficient of `(1 - z X)/(1 - X)` is `1 - z`.
+- L533: `theorem dickman_parity_cancel_gf` -- Note 040 target 2: the degree `n+1` coefficient of `(1 - X) Sigma z^k X^k` is `z^(n+1) - z^n`.
+- L540: `theorem g2_g3_slope_at_zero_cutoff` -- Note 040 target 3: the slope at the cutoff is positive exactly when `alpha < 1/2`.
+- L550: `theorem pair_weight_gate` -- Note 044 gate: for `u, v >= 0`, `x <= 476/67`, `y <= 116/15`, `x + y <= 1386/103`, `u (476/67 - x) + v (116/15 - y) >= min u v * 143006/103515`, and `5380513...
+- L565: `theorem g761_monotone_poly_pos` -- Note 046 target 1: `20u2 - 43u + 18 = 20 (u - 1/2)2 + 23 (1/2 - u) + 3/2`, positive for `u <= 1/2`.
+- L572: `theorem g2_unb_global_sine_ratio_gate` -- Note 046 target 2: `(39/1000)(24/10)(29/10)3 > 228/100 > 1`.
+- L579: `theorem a6_small_tail_bounds` -- Note 046 target 3: ordered `x2 >= ... >= x6`, `x2 + x3 + sT < 1/4` and `x4 + x5 + x6 > b` give `3 sT < 3/4 - 2 b`.
+- L585: `theorem r28_track2_continuum_rational_gates` -- Note 046 target 4, arms 1A and 1B: exact sums and ratios.
+## `ConferenceNotes.Conf2Round28.Island2` (44 theorems/lemmas, 3 defs, `lean-notes/ConferenceNotes/Conf2Round28/Island2.lean`)
+- L8: `noncomputable def k2prof` -- The `k = 2` profile `f(u) = -2 c1 cos u + 2 c3 cos 3u`.
+- L11: `theorem k2prof_deriv` -- The derivative is `2 sin u (c1 - 9 c3 + 12 c3 sin^2 u)`, using `sin 3u = 3 sin u - 4 sin^3 u`. Note the coefficient `9 c3`, not `3 c3`.
+- L26: `theorem k2prof_mono` -- For `c3 >= 0` and `c1 >= 9 c3` the profile is nondecreasing on `[0, pi/4]`, this covers `Xi_32` (`c1 = 103`, `c3 = 10`) and `Xi_25` (`c1 = 82`, `c3 = 8`), si...
+- L42: `theorem k2_coeff_pairs` -- The two coefficient pairs of room 022: `103 >= 9 * 10` and `82 >= 9 * 8`.
+- L49: `theorem g5_coeff_checks` -- The five Pouly coefficients of `g5* = (-11, 30, -32, 18, -5)` sum to zero, their weighted square sum is `2368`, and `592 pi2 < 5850` at the certified bound `...
+- L56: `theorem zero_sum_layer_k5` -- Zero-sum layer identity, k = 5: layers s = 1,2 sum to `4 Sigma di2`.
+- L64: `theorem zero_sum_layer_k7` -- Layer identity, k = 7: layers s = 1,2,3 sum to `16 Sigma di2`.
+- L77: `theorem zero_sum_layer_k9` -- Layer identity, k = 9 (for the t = 10 certificate): layers s = 1..4 sum to `64 Sigma di2`.
+- L90: `theorem r28_L_gate` -- Certified constants: `592 pi_hi2 <= L_hi < 5850`.
+- L96: `theorem r28_simplex_3` -- Simplex `Delta_3^(9)`: rounding error `3*2^(3-3)*L/(8*1442) <= err_hi` and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L102: `theorem r28_simplex_5` -- Simplex `Delta_5^(9)`: rounding error `5*2^(5-3)*L/(8*1442) <= err_hi` and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L108: `theorem r28_simplex_7` -- Simplex `Delta_7^(9)`: rounding error `7*2^(7-3)*L/(8*2072) <= err_hi` and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L115: `theorem r28_rough9_inf_gates` -- `E_odd_lo <= E_Qg5_lo - (1/2) Sigma c_f E_Rf` (upper endpoint of Sigma c_f R_f taken sign-wise), `P_lo > 1/3` and `2 sqrt2_hi * P_lo <= E_odd_lo`, one-sided...
+- L126: `theorem rounding_defect_cauchy` -- Rounding defect (door note 004): if `Sigma pi = m` is an integer then `Sigma pi(1-pi) <= m(k-m)/k` (Cauchy).
+- L141: `theorem odd_layer_integer` -- For odd `k = 2j+1` and integer `m`, `4m(k-m) <= k2-1`, i.e. `m(k-m)/k <= (k2-1)/(4k)`.
+- L151: `def partRow` -- Number of partitions of `n` into parts of size at most `k`, by the standard table recursion `p(n,k) = p(n,k-1) + p(n-k,k)`, one row per `k`.
+- L156: `def partTable` -- Partition table of `n <= N` into at most `K` parts.
+- L160: `theorem partitions_46_le7` -- Door note 004: partitions of 46 into at most 7 parts number 12241 (the N=207 grid size).
+- L163: `theorem partitions_4_le2` -- Sanity of the table: partitions of 4 into at most 2 parts number 3.
+- L167: `theorem defect_factor_le` -- The odd-`k` maximum `(k2-1)/(4k)` of the rounding defect is at most `k/4`, so the verifier's factor `k*2^(k-3)*L/(8N2)` dominates `L*2^(k-3)*(k2-1)/(4k)/(2N2)`.
+- L175: `theorem r28_h4_coeff_checks` -- Coefficients of the sparse jewel for `r28_h4`: sum zero, Sigma f2|c_f| = 2484, and `621 pi_hi2 <= L_hi < 6130`.
+- L181: `theorem r28_h4_simplex_3` -- `r28_h4`, simplex `Delta_3`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 90) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L187: `theorem r28_h4_simplex_5` -- `r28_h4`, simplex `Delta_5`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 90) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L193: `theorem r28_h4_simplex_7` -- `r28_h4`, simplex `Delta_7`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 140) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L199: `theorem r28_h4_simplex_9` -- `r28_h4`, simplex `Delta_9`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 120) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L205: `theorem r28_h4_gates_t10` -- `r28_h4`, sector `t = 10`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `11*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L212: `theorem r28_h4_gates_t9` -- `r28_h4`, sector `t = 9`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `11*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L219: `theorem r28_h7_coeff_checks` -- Coefficients of the sparse jewel for `r28_h7`: sum zero, Sigma f2|c_f| = 9932, and `2483 pi_hi2 <= L_hi < 24510`.
+- L225: `theorem r28_h7_simplex_3` -- `r28_h7`, simplex `Delta_3`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 84) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L231: `theorem r28_h7_simplex_5` -- `r28_h7`, simplex `Delta_5`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 156) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L237: `theorem r28_h7_simplex_7` -- `r28_h7`, simplex `Delta_7`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 120) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L243: `theorem r28_h7_simplex_9` -- `r28_h7`, simplex `Delta_9`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 108) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L249: `theorem r28_h7_simplex_11` -- `r28_h7`, simplex `Delta_11`: sharpened pipage defect `(k2-1)*2^(k-3)*L/(8kN2) <= err_hi` (N = 120) and `max_grid_hi + err_hi <= sup_ub_hi < 0`.
+- L255: `theorem r28_h7_gates_t12` -- `r28_h7`, sector `t = 12`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `71*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L262: `theorem r28_h7_gates_t11` -- `r28_h7`, sector `t = 11`: `E_odd_lo <= E_Qg_lo - 12 Sigma c_f E_Rf` (sign-wise endpoints), `71*sqrt2_hi*P_lo <= E_odd_lo`, and `eps_max = 2 E_odd_lo`.
+- L269: `theorem partitions_10_le11` -- Partitions of 10 into at most 11 parts: 42, the grid size of `Delta_11^(12)`.
+- L272: `theorem volterra_decay_bound` -- Volterra decay step: for `u >= 2`, `(2/u) log(u-1) <= 4(sqrt(u-1) - 1)/u < 1`.
+- L294: `theorem alt_weighted_choose` -- For `p >= 1`, `Sigma_j (-1)^j * j * C(p+1, j) = 0` (second finite difference kills the linear term).
+- L312: `theorem von_mangoldt_tent_vanish` -- Von Mangoldt tent (room 013): the `2m`-th finite difference of the affine profile `1 - 2 j eps` vanishes for `m >= 1`.
+- L332: `theorem cos_odd_quarter_sq` -- For odd frequency `F = 2j+1`, `cos(Fpi/4)2 = 1/2`, so `cos(Fpi/4) != 0` (the sign in the corner-ray limit never vanishes).
+- L342: `theorem gprime0_k3_dichotomy` -- Room 016 dichotomy: `-g'(0)/2 > 0` and `g'(0) >= 0` cannot both hold.
+- L346: `theorem deriv_nonpos_of_right_nonpos` -- If `phi(0) = 0`, `phi` has derivative `d` at `0` and `phi eps <= 0` for small `eps > 0`, then `d <= 0`.
+- L358: `theorem k3_corner_forces` -- Exact k=3 corner (room 016): with `g(1/2) = 0`, the corner value `phi(eps) = g 0 - 2 g(1/2 - eps) - g(2eps)` has derivative `2(g'(1/2) - g'(0))` at `0`, so `...
+- L382: `theorem tent_l1_algebra` -- Room 019: if `S+ + S = pi2/8` and `sqrt2 (S+ - S) = S+ + S` (i.e. `g0(1/2) = 0`), then `(16/pi2)((sqrt2-1) S+ + (sqrt2+1) S) = sqrt2`: the tent's coefficient...
+- L397: `theorem tent_coeff_abs` -- If `c2 = 1/2` (`c = cos(fpi/4)`, odd `f`), then `|2c - 1|` is `sqrt2 - 1` for `c > 0` and `sqrt2 + 1` for `c < 0`.
+- L417: `theorem dilate_exponent_pos` -- The saving exponent `(3 - c - 2/c)/2` is positive for `1 < c < 2`, and equals `1/12` at `c = 3/2`.
+- L430: `theorem dilate_c75_and_margin` -- At `c = 7/5` the dilation exponent is `3/35`, and `17/24 - 1/sqrt2 > 0` (since `(17/24)2 = 289/576 > 1/2`).
+## `ConferenceNotes.Conf2Round28.Island3` (32 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/Island3.lean`)
+- L15: `theorem depth_scalar_gate` -- Scalar gate: if `claim * 0.6931472 <= L` then `claim <= L / 0.6931472`.
+- L21: `theorem depth3_n31` -- depth-3 labels, `n = 31`, `M = 8`: `L(y) >= 0.296750873` gives `V >= 0.428121`.
+- L28: `theorem depth3_n35` -- depth-3 labels, `n = 35`, `M = 8`: `L(y) >= 0.289187251` gives `V >= 0.417209`.
+- L35: `theorem depth3_n39` -- depth-3 labels, `n = 39`, `M = 8`: `L(y) >= 0.281365085` gives `V >= 0.405924`.
+- L42: `theorem depth4_n31` -- depth-4 labels, `n = 31`, `M = 8`: `L(y) >= 0.299974701` gives `V >= 0.432772`.
+- L49: `theorem depth4_n35` -- depth-4 labels, `n = 35`, `M = 8`: `L(y) >= 0.293543681` gives `V >= 0.423494`.
+- L56: `theorem depth4_n39` -- depth-4 labels, `n = 39`, `M = 8`: `L(y) >= 0.287441906` gives `V >= 0.414691`.
+- L63: `theorem depth99_n31` -- the full LP, `n = 31`, `M = 8`: `L(y) >= 0.300897279` gives `V >= 0.434103`.
+- L70: `theorem depth99_n35` -- the full LP, `n = 35`, `M = 8`: `L(y) >= 0.294837787` gives `V >= 0.425361`.
+- L77: `theorem depth99_n39` -- the full LP, `n = 39`, `M = 8`: `L(y) >= 0.289197648` gives `V >= 0.417224`.
+- L84: `theorem depth5_n39` -- depth-5 labels, `n = 39`, `M = 8`: `L(y) >= 0.288804633` gives `V >= 0.416657`.
+- L91: `theorem depth4_n43` -- Depth-4 labels, `n = 43`, `M = 8`: `L(y) >= 0.281421229` gives `V >= 0.406005`.
+- L101: `theorem rescue_signed_tail` -- The signed high-length bound: `27.768019 - 24.041630 - 6.422300 + 3.370489 = 0.674578` (units of `10^-6`).
+- L109: `theorem rescue_ratio_at_tail` -- Exact conditional ratio at the announced tail `B = 8.154439`: `M = 27.768018 / C = 18512012 / 8933071 > 2.0723`, where `C = (2 (C3+ + C5+) + B + S7) / 2` wit...
+- L117: `theorem rescue_gate` -- Monotone form of the gate: for any `C3 <= 6.906942`, `C5 <= 2.078156`, `S7 <= 0.674578` and any absolute tail `B <= 8.154439`, the ratio stays above `2.0723`.
+- L126: `theorem rescue_threshold` -- The pass threshold: any absolute tail `B < 9.123244` gives ratio above `2`.
+- L136: `theorem rescue_threshold_exact` -- Margin check: the threshold `9.123244` is exactly where `2 (C3+ + C5+) + B + S7` reaches the numerator `27.768018`.
+- L142: `theorem rescue_numerator_gt` -- Numerator lower bound `25 pi / (2 sqrt 2) > 27.768018`.
+- L151: `theorem rescue_17sqrt2_gt` -- `17 sqrt 2 > 24.04163`.
+- L160: `theorem laplace_thresholds` -- The two thresholds of room 016: the rescue threshold `9.123244` minus the Laplace tail charge above `U = 6000` (`0.192588`) and above `U = 2000` (`0.427623`).
+- L167: `theorem rescue_with_laplace_tail_6000` -- Composition: an absolute charge `Bmid < 8.930656` through `u = 6000` plus the Laplace tail `T <= 0.192588` above it keeps the ratio above `2`.
+- L175: `theorem rescue_with_laplace_tail_2000` -- Same with the cutoff `u = 2000` and tail `T <= 0.427623`.
+- L186: `theorem pouly4_b_sums` -- The nine absolute-charge rows of the JSON sum to `16.422501`, and the `k >= 7` rows to `7.625800`. The JSON stores `B7, B9, B11, B15` as reduced fractions, t...
+- L200: `theorem pouly4_standalone_gate` -- (a) Standalone gate: `C_odd = C3 + (sum B + S5+)/2 = 5505799/400000` and `27.768018 / C_odd = 55536036/27528995 > 2.0173`.
+- L209: `theorem pouly4_joint_gate` -- (b) Upgraded joint rescue gate: `C_odd = C3+ + C5+ + (B7+ + S7)/2 = 13135287/10^6` and `27.768018 / C_odd = 9256006/4378429 > 2.114`.
+- L217: `theorem pouly4_joint_slack` -- Threshold: the joint gate leaves `9.123244 - 7.625800 = 1.497444` of slack in the tail.
+- L222: `theorem pouly4_kernel_tail` -- (c) Exact kernel tail identity for the vector `(19, -21, 4, -2)` on frequencies `(1,3,5,7)`, for `16 u^2 > 49`.
+- L242: `theorem pouly4_kernel_tail_abs` -- Absolute bound for the tail identity: `|...| <= (168 + 9022/(16 u^2 - 49)) / (256 u^4)`.
+- L286: `theorem discrete_rows` -- The three absolute-tail rows sum to `B7+ = 7.70003432`, which is the JSON's `96250429/12500000`, the signed tail `337289/500000` is `0.674578`, the numerator...
+- L294: `theorem discrete_assembly` -- Discrete assembly: `C = C3+ + C5+ + (B7+ + S7)/2 = 41163763/3125000 = 13.17240416` and `27.768018 / C = 347100225/164655052 > 2.1080447`.
+- L302: `theorem discrete_gate` -- Monotone form: any absolute tail `B <= 96250429/12500000` keeps the ratio above `2.108044`.
+- L311: `theorem discrete_prime_floor` -- The prime floor at `M = 2` in the JSON, `711604840000/12020815280179`, exceeds `0.05919`.
+## `ConferenceNotes.Conf2Round28.LinearTent` (6 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round28/LinearTent.lean`)
+- L12: `theorem correlations` -- The difference of the first two correlations of the triangular sequence is n.
+- L17: `theorem variance` -- Moment control after clearing the positive normalizer.
+- L23: `theorem repair` -- Correct the values at the midpoint and endpoint using signed coefficients.
+- L34: `theorem sign_mass` -- The two signs have equal total magnitude, fixed by the endpoint value.
+- L41: `theorem gap_two` -- Transfer the integrated test using the worst difference of mode errors.
+- L48: `theorem price` -- Positive margin at twelve and failure of this bound at eleven.
+## `ConferenceNotes.Conf2Round28.Quartic` (15 theorems/lemmas, 9 defs, `lean-notes/ConferenceNotes/Conf2Round28/Quartic.lean`)
+- L14: `def poly` -- Evaluate a quartic in the number of tiny parts.
+- L17: `theorem bound` -- The signed rows need no double merger. The common error is per list.
+- L30: `def signs` -- Evaluate the seventeen distinct signs for one padding count.
+- L39: `theorem witness` -- Every sign holds through 35 and the next test fails.
+- L43: `theorem gaps` -- Verify the initial witness density, upper gap and triple merger at count 36.
+- L59: `def doubleSum` -- The double-merger polynomial after eliminating the affine difference.
+- L63: `theorem scalar_38` -- Signed observation bound with a common per-list error through count 38.
+- L74: `def signs0` -- Exact witness for 1 polynomial rows through count 38.
+- L82: `theorem scalar_38_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+- L89: `theorem scalar_39` -- Signed observation bound with a common per-list error through count 39.
+- L100: `def signs1` -- Exact witness for 1 polynomial rows through count 39.
+- L108: `theorem scalar_39_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+- L115: `theorem leading_37` -- Signed observation bound with a common per-list error through count 37.
+- L130: `def signs2` -- Exact witness for 2 polynomial rows through count 37.
+- L139: `theorem leading_37_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+- L146: `theorem leading_38` -- Signed observation bound with a common per-list error through count 38.
+- L161: `def signs3` -- Exact witness for 2 polynomial rows through count 38.
+- L170: `theorem leading_38_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+- L177: `theorem affine_36` -- Signed observation bound with a common per-list error through count 36.
+- L195: `def signs4` -- Exact witness for 3 polynomial rows through count 36.
+- L205: `theorem affine_36_sharp` -- The witness attains the displayed price, with its strict comparison to three.
+- L212: `theorem affine_37` -- Signed observation bound with a common per-list error through count 37.
+- L230: `def signs5` -- Exact witness for 3 polynomial rows through count 37.
+- L240: `theorem affine_37_sharp` -- The witness attains the displayed price, with its strict comparison to three.

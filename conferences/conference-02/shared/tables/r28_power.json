@@ -1,0 +1,54 @@
+{
+  "scope": "Boolean power coefficients and illustrative finite branch cutoffs",
+  "coefficient_checks": 4590,
+  "bounds": [
+    {
+      "slots": 3,
+      "degree": 393,
+      "lower": {
+        "num": 131,
+        "den": 512
+      },
+      "upper": {
+        "num": 65,
+        "den": 256
+      }
+    },
+    {
+      "slots": 7,
+      "degree": 917,
+      "lower": {
+        "num": 131,
+        "den": 512
+      },
+      "upper": {
+        "num": 65,
+        "den": 256
+      }
+    },
+    {
+      "slots": 31,
+      "degree": 4061,
+      "lower": {
+        "num": 131,
+        "den": 512
+      },
+      "upper": {
+        "num": 65,
+        "den": 256
+      }
+    },
+    {
+      "slots": 127,
+      "degree": 16637,
+      "lower": {
+        "num": 131,
+        "den": 512
+      },
+      "upper": {
+        "num": 65,
+        "den": 256
+      }
+    }
+  ]
+}

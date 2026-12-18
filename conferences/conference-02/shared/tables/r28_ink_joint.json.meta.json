@@ -1,0 +1,5 @@
+{
+  "tier": "elementary",
+  "framework": "Rough ninth Type I below half plus 2R1-R3-R5",
+  "note": "Replaces withdrawn r27_ink7 assembly. Run python3 -I r28_ink_joint.py. Scalar --red tests 1300."
+}

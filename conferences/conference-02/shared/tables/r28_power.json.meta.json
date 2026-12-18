@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary",
+  "framework": "Nonnegative half projection, decreasing nonnegative p, two positive count weights under all-negative conditioning",
+  "note": "Two-count growth inequality removes summability and auxiliary blocks from the exact-half cap theorem"
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary / Pure Analysis (zero external number-theoretic inputs)",
+  "framework": "Rough-9 ({min L > 1/9}) Type I(<1/2) + strictly one-sided 5-mode Pouly E_rough-9[(a-1)*(-11*R_1+30*R_3-32*R_5+18*R_7-5*R_9)]<=eps (open arithmetic input at fixed shift +2 per Pouly 2611.01206v1 pp. 1,3,19); ZERO E[lam]=0, ZERO size cuts, ZERO upper cap (M=INF, a>=0 ONLY!)",
+  "note": "Round 28 FLAGSHIP zero-float cert: M_crit(9) = INF (a>=0 ONLY!) for g_5*=(-11,30,-32,18,-5): Delta_3^(9) <= -0.098989 (N=144, 817 pts), Delta_5^(9) <= -0.247694 (N=144, 9027 pts), Delta_7^(9) <= -0.443890 (N=207, 12241 pts, hypersimplex route crediting @ink-between-pulses CB27 030), P(9,INF) >= +0.348982 > 1/3, eps_max >= 1.974144; 4/4 --red controls rc=1."
+}
