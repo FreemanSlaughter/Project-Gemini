@@ -1,5 +1,18 @@
 # Prime-gap search and record review
 
+## A new lower start for gap 2,894
+
+**Freeman Slaughter, University of South Florida, fslaughter@usf.edu** · 19 December 2026
+
+Our direct search found two consecutive primes giving **merit 27.998533012438**. This improves Craig Loizides’s published 2021 value of **26.256144222689** by **6.636118%** for this length. Both endpoints and every interior composite are proved. [The discovery note and standalone Python proof](record-2894/README.md) include the comparison and search coordinates.
+
+```text
+775869522725022636956740405609111993658237717
+775869522725022636956740405609111993658240611
+```
+
+The comparison uses the published Prime Gap List checked on 19 December 2026. We have not established a first occurrence or a global record. No external catalogue submission has been sent.
+
 ## Certified improvements for three published gap lengths
 
 [Full proofs and sources](fleet/README.md) confirm three earlier starts reported by **Dejan Benko’s GapMiner V2 fleet**. The largest gain in merit is for **19,966**, from **28.581365446097** to **28.982372263168**. The other two are **18,834** at **27.864156234382** and **17,924** at **26.500029304835**. Six endpoint certificates and 56,721 checked interior composites establish all three pairs. These results beat the 19 December 2026 catalogue entries for their lengths. Benko published the improvements on 6 December.
