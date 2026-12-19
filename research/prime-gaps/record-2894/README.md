@@ -1,6 +1,7 @@
 # Gap 2,894 at merit 27.998533012437872
 
 Freeman Slaughter, University of South Florida, fslaughter@usf.edu
+
 19 December 2026
 
 A direct search found two consecutive 45-digit primes separated by 2,894. The first is smaller than the 48-digit start listed for this length in the [Prime Gap List](https://github.com/primegap-list-project/prime-gap-list/blob/a68dc29a7667f71e363991addc73060ed9e1f12d/allgaps.sql#L1452). The gain in merit is **1.742388789748442**, or **6.636118%**.
@@ -30,7 +31,7 @@ python3 -I check.py
 
 The [expected output](result.txt) gives both merits to 30 decimal places. The verification has two parts.
 
-1. **Prime endpoints.** For each integer n in the Lucas certificate, the checker verifies a complete product of recursively proved prime powers equal to n − 1, using 2 as the base case. A witness a satisfies a^(n−1) ≡ 1 modulo n. For each prime factor r of n − 1, the checker verifies gcd(a^((n−1)/r) − 1, n) = 1. Thus the order of a modulo any prime divisor of n is n − 1. That divisor must be at least n, proving n prime. The endpoints share a tree of 52 certificates.
+1. **Prime endpoints.** For each integer n in the Lucas certificate, the checker verifies a complete product of recursively proved prime powers equal to n − 1, using 2 as the base case. A witness a satisfies a^(n−1) ≡ 1 modulo n. For each prime factor r of n − 1, the checker verifies gcd(a^((n−1)/r) − 1, n) = 1. Thus the order of a modulo any prime divisor of n is n − 1. That divisor must be at least n, proving n prime. The two proofs use 52 certificates in total.
 2. **Composite interior.** Of the 2,893 interior integers, 1,447 are even and greater than 2. For each of the other 1,446 integers t, the checker verifies 2^(t−1) mod t ≠ 1. Fermat's little theorem therefore rules out every odd interior integer.
 
 For an independent check, PARI validated two ECPP certificates. A separate ledger of 2,818 proper divisors and 75 failed strong probable-prime tests covers the same interior. The Lucas proof can be regenerated with `python3 -B make_proof.py` in a working copy with cypari2 installed.

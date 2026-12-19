@@ -15,15 +15,19 @@ The comparison uses the published Prime Gap List checked on 19 December 2026. We
 
 ## Certified improvements for three published gap lengths
 
-[Full proofs and sources](fleet/README.md) confirm three earlier starts reported by **Dejan Benko’s GapMiner V2 fleet**. The largest gain in merit is for **19,966**, from **28.581365446097** to **28.982372263168**. The other two are **18,834** at **27.864156234382** and **17,924** at **26.500029304835**. Six endpoint certificates and 56,721 checked interior composites establish all three pairs. These results beat the 19 December 2026 catalogue entries for their lengths. Benko published the improvements on 6 December.
+[Full proofs and sources](fleet/README.md) confirm three earlier starts reported by **Dejan Benko’s GapMiner V2 fleet**. Among these three, the largest gain in merit is for **19,966**, from **28.581365446097** to **28.982372263168**. The other two are **18,834** at **27.864156234382** and **17,924** at **26.500029304835**. Six endpoint certificates and 56,721 checked interior composites establish all three pairs. These results beat the 19 December 2026 catalogue entries for their lengths. Benko published the improvements on 6 December.
+
+## Verification of Peter Kaiser's 220,224 gap
+
+Peter Kaiser's 2013 pair runs from **10^13878 − 22767** to **10^13878 + 197457**. It raises the listed merit from **5.480459001102** to **6.891631934188**, an increase of **25.749174%** for this length. Both endpoints passed GMP and 16 strong probable-prime tests each. We checked all 220,223 interior integers using 214,394 proper divisors and 5,829 Fermat witnesses. See the [calculations and replay instructions](gap220224/README.md), [decimal endpoints](gap220224/primes.txt) and [source review](gap220224/SOURCES.md).
 
 ## Primorial candidate
 
 **New catalogue candidate.** We found a lower probable prime at 34913# − 42677 and paired it with the published upper neighbor 34913# + 185069. This gives **gap 227,746**, merit **6.554484302521**, absent from both snapshots. The symbol # denotes the product of all primes up to the indicated bound. Both endpoints passed fresh probable-prime tests. Local checks cover the entire lower side and 220,344 of 227,745 interior integers overall. The remaining 7,401 rely on the upper search reported in [OEIS A005235](https://oeis.org/A005235). See the [candidate note](audit/candidate-227746.md) and [full endpoints](audit/prim-endpoints.txt).
 
-## Extended search
+## Previous direct search
 
-The strongest new [certified result](rounds/results.tsv) has gap **3,792** and merit **26.703998817**, up from 25.331303097 in our initial direct search. The catalogue lists 28.5534 for this length. The new runs checked 4,161,536,000 windows, selected 99,840,290 of them and performed 1,563,604,558 Fermat screens. We proved both endpoints and verified every intervening composite for each of the 5 results above the initial best. [Search ranges and replay instructions](rounds/README.md) are included.
+The strongest [certified result](rounds/results.tsv) has gap **3,792** and merit **26.703998817**, up from 25.331303097 in our initial direct search. The catalogue lists 28.5534 for this length. Those runs checked 4,161,536,000 windows, selected 99,840,290 of them and performed 1,563,604,558 Fermat screens. We proved both endpoints and verified every intervening composite for each of the 5 results above the initial best. [Search ranges and replay instructions](rounds/README.md) are included.
 
 ## Earlier start for a listed length
 
@@ -45,14 +49,9 @@ Merit is the gap length divided by the natural logarithm of the lower prime. For
 
 ## Other leads
 
-Two additional published pairs have earlier starts. We checked both endpoints of each with strong probable-prime tests to bases 2 and 3. Their interiors still rely on the source searches.
+One further published pair, credited to Patrick De Geest and Milton L. Brown, runs from 10^15506 − 82449 to 10^15506 + 89827. That gives **gap 172,276** at merit **4.825133** versus 4.450239 in the list. We checked both endpoints to bases 2 and 3. Its interior still relies on the source search.
 
-| Length | Lower endpoint | Upper endpoint | Listed merit | Proposed merit |
-|---:|---|---|---:|---:|
-| 172,276 | 10^15506 − 82449 | 10^15506 + 89827 | 4.450239 | 4.825133 |
-| 220,224 | 10^13878 − 22767 | 10^13878 + 197457 | 5.480459 | 6.891632 |
-
-The first row credits Patrick De Geest and Milton L. Brown. The second credits Peter Kaiser and is marked “to be verified”. The [filtered table](records/outside_reverted_batch.csv) includes source line numbers and the original notes. It includes 122 absent lengths and all three improvements outside a [withdrawn batch](https://github.com/primegap-list-project/prime-gap-list/commit/d6d3341442fe1193c57adf321731d669bbbbb1b5). The [full comparison](records/REVIEW.md) additionally flags 524 absent lengths whose starts appeared in that batch. These are previously published intervals. Missing entries can reflect verification problems or unrecorded credits.
+The [filtered table](records/outside_reverted_batch.csv) includes source line numbers and the original notes. It includes 122 absent lengths and all three improvements outside a [withdrawn batch](https://github.com/primegap-list-project/prime-gap-list/commit/d6d3341442fe1193c57adf321731d669bbbbb1b5). The [full comparison](records/REVIEW.md) additionally flags 524 absent lengths whose starts appeared in that batch. These are previously published intervals. Missing entries can reflect verification problems or unrecorded credits.
 
 Two [OEIS tables](oeis/README.md) separately give nearest neighbors of powers of two. Matching them gave two lengths absent from both snapshots. All four endpoints passed our base-3 strong test and were free of prime factors through one billion. We verified the following counts of interior divisors. The remaining positions depend on the source searches.
 

@@ -1,0 +1,8 @@
+220223 interior offsets covered: 214394 verified proper divisors and 5829 logged base-3 failures.
+Maximum recorded roundoff 0.087524
+Endpoint tests skipped. Use --ends or --full to repeat them.
+1 recomputed, last offset 5821
+2 recomputed, last offset 60337
+3 recomputed, last offset 114187
+4 recomputed, last offset 169081
+Recomputed 4 of 5829 Fermat residues with GMP.
