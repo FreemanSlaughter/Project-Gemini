@@ -11,7 +11,9 @@ Our search found two pairs of consecutive primes that start earlier than the cor
 | [4,266](record-4266/README.md) | Dana Jacobsen, 2017 | 28.762741390475 | **30.188030432268** | **4.955331%** |
 | [2,894](record-2894/README.md) | Craig Loizides, 2021 | 26.256144222689 | **27.998533012438** | **6.636118%** |
 
-Merit equals the gap divided by the natural logarithm of the lower prime. All four endpoints are proven prime. We checked all 7,158 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record. We have made no external record submission. The [CloudyGo disclosure template](disclosure/README.md) and [two-line log](disclosure/logdata.txt) are ready for review.
+Merit equals the gap divided by the natural logarithm of the lower prime. All four endpoints are proven prime. We checked all 7,158 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record.
+
+**Publication update.** The [Prime Gap List accepted 2,894](https://github.com/primegap-list-project/prime-gap-list/commit/8f7d3d0fd608a336227032332ebc05b97083b51c) under `FreemanS` at 19:43 UTC on 19 December 2026. The table above compares both discoveries to the earlier snapshot. See the [remaining CloudyGo entry](disclosure/README.md) for 4,266.
 
 ## Verify both results
 
@@ -59,7 +61,7 @@ We verified an earlier probable-prime pair for **gap 174,228** than the one in t
 
 The [source table](https://www.worldofnumbers.com/borderprp%2805000-09999%29.txt) is dated 18 December 2016. Its row 9225 has no individual attribution. The current entry is A. Renyer's 10,939-digit lower endpoint. Both numbers in the earlier pair passed GMP 6.3.0 probable-prime tests and strong tests to bases 3 and 5. The smaller endpoint has 9,225 digits. See the [review note](audit/submit-174228.md), [calculation](audit/merit.csv), [verification steps](audit/README.md) and [witness summary](audit/summary.txt).
 
-Merit is the gap length divided by the natural logarithm of the lower prime. For a fixed gap, an earlier starting prime always raises the merit. The comparison used 130,947 entries from the SQL list and its [companion merit table](https://primegaps.cloudygo.com/merits.txt). It does not establish the first occurrence of a gap by exhaustive search. There is no new global merit record, no new maximal gap and no external submission. The highest merit listed is 42.5402 for length 14,282.
+Merit is the gap length divided by the natural logarithm of the lower prime. For a fixed gap, an earlier starting prime always raises the merit. The comparison used 130,947 entries from the SQL list and its [companion merit table](https://primegaps.cloudygo.com/merits.txt). It does not establish the first occurrence of a gap by exhaustive search. There is no new global merit record or new maximal gap. The 174,228 pair has not been submitted by this project. The highest merit listed is 42.5402 for length 14,282.
 
 ## Other leads
 

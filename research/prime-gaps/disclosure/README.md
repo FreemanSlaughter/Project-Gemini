@@ -1,27 +1,34 @@
-# CloudyGo disclosure for two earlier starts
+# CloudyGo disclosure for gap 4,266
 
-The [Prime Gap Records form](https://primegaps.cloudygo.com/) takes the following fields. The [form template](form.txt) contains all three. The [plain log file](logdata.txt) contains just the two lines to paste together into the large text area.
+**Gap 2,894 was accepted** under `FreemanS` in [commit 8f7d3d0](https://github.com/primegap-list-project/prime-gap-list/commit/8f7d3d0fd608a336227032332ebc05b97083b51c) on 19 December 2026 at 19:43:16 UTC. Its merit is listed as 27.9985. Gap 4,266 remained credited to Dana Jacobsen at the time of the check.
+
+## Remaining entry
+
+Use the [official form](https://primegaps.cloudygo.com/) after the waiting period. [form.txt](form.txt) gives the three fields. [pending.txt](pending.txt) contains only the line for the large text box.
 
 | Field | Entry |
 |---|---|
-| Discoverer | `FSlaught` (suggested eight-character abbreviation for Freeman Slaughter) |
-| Date | `2026-12-19` (discovery date from the original runs) |
-| Log data | The two lines below |
+| Discoverer | `FreemanS` |
+| Date | `2026-12-19` |
+| Log data | The single line below |
 
 ```text
-2894 27.998533012438 775869522725022636956740405609111993658237717
 4266 30.188030432268 23551312167636006257383281558685260235803052522916282348313521
 ```
 
-Each line gives the gap, its merit and the lower prime. The site computes the second endpoint from the length. Keep the numbers as plain text to preserve the digits. The form accepts discoverer codes of 3–8 characters. Use an existing code if one has already been assigned. We found no entry for Freeman Slaughter or collision with the suggested code in the archived credits. Only the submitter should select **Add** when ready for public submission.
+The line gives the gap, merit and lower prime. Keep the digits as plain text. Use the original discovery date even if submitting the next day. [Both original rows](logdata.txt) are retained for provenance. Do not resubmit 2,894.
 
-We verified the field names and format on 19 December 2026 against the live form and the [published parser](https://github.com/sethtroisi/prime-gap-record-server/blob/b306f32cfef24cb52f3e064691d9b9ce329e1015/flask_serve.py#L664-L778). The [batch rule](https://github.com/sethtroisi/prime-gap-record-server/blob/b306f32cfef24cb52f3e064691d9b9ce329e1015/flask_serve.py#L632-L661) can delay a second small submission by 23 hours. Both discoveries have the same date and fit a single batch. No submission was made.
+The [published rules](https://github.com/sethtroisi/prime-gap-record-server/blob/b306f32cfef24cb52f3e064691d9b9ce329e1015/flask_serve.py#L632-L661) provide for a 23-hour wait after a small submission. Based on the accepted commit time, 20 December 2026 at 18:44 UTC is a conservative retry time. The server controls the exact timer. Check [status](https://primegaps.cloudygo.com/status) and the [current merit table](https://primegaps.cloudygo.com/merits.txt) before retrying.
+
+## GitHub option
+
+The [project instructions](https://github.com/primegap-list-project/prime-gap-list#submitting-new-records) direct new records to CloudyGo. An issue or proposed pull request needs maintainer action to change the list. A [similar manual review request](https://github.com/primegap-list-project/prime-gap-list/issues/40) remained open without a reply when checked. If the second result was already attempted and the site says “Already processed” despite no queue or catalogue entry, see [issue 39](https://github.com/primegap-list-project/prime-gap-list/issues/39) for a similar report. The [optional issue draft](github-review-4266.md) asks how to proceed. Attach the standalone proof if using it. Do not post duplicate claims.
 
 ## Credit and provenance
 
 The form uses only an abbreviation. A [maintainer's comment](https://github.com/primegap-list-project/primegap-list-project.github.io/pull/9#issuecomment-7226758610) describes how to request full credit separately in the [Prime Gap List repository](https://github.com/primegap-list-project/prime-gap-list). The text below is a draft for that purpose. The email is included in the author line for the author's use. It is unnecessary for the log or public credit table.
 
-> Please associate the discoverer code FSlaught with Freeman Slaughter, University of South Florida. Use Freeman Slaughter as the display name. I used OpenAI Codex and its subagents to develop and run the search and check the results. The gaps of 2,894 and 4,266 have proven prime endpoints and complete interior compositeness checks. I can provide standard Python Lucas certificates, PARI ECPP certificates, and reproducible search coordinates.
+> Please associate the discoverer code FreemanS with Freeman Slaughter, University of South Florida. Use Freeman Slaughter as the display name. I used OpenAI Codex and its subagents to develop and run the search and check the results. The gaps of 2,894 and 4,266 have proven prime endpoints and complete interior compositeness checks. I can provide standard Python Lucas certificates, PARI ECPP certificates, and reproducible search coordinates.
 
 Freeman Slaughter, University of South Florida, fslaughter@usf.edu
 

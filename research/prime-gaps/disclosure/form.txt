@@ -1,11 +1,10 @@
 https://primegaps.cloudygo.com/
 
-Discoverer (suggested code)
-FSlaught
+Discoverer
+FreemanS
 
 Date
 2026-12-19
 
-Log data (paste just the following two lines together)
-2894 27.998533012438 775869522725022636956740405609111993658237717
+Log data (paste only the following line, since 2894 is already accepted)
 4266 30.188030432268 23551312167636006257383281558685260235803052522916282348313521

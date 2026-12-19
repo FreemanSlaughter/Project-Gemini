@@ -36,4 +36,9 @@ if __name__=='__main__':
     if file.read_text(encoding='ascii') != data or not all(
             re.fullmatch(r'[0-9]+ [0-9]+\.[0-9]+ [0-9]+',s) for s in data.splitlines()):
         raise ValueError('The saved lines do not match the verified decimal starts')
-    print(data,end='')
+    outstanding = ''.join(s for s in data.splitlines(keepends=True) if s.startswith('4266 '))
+    if args.write:
+        (HERE/'pending.txt').write_text(outstanding,encoding='ascii')
+    if (HERE/'pending.txt').read_text() != outstanding or not (HERE/'form.txt').read_text().endswith(outstanding):
+        raise ValueError('The pending row or its form copy is incorrect')
+    print(outstanding,end='')

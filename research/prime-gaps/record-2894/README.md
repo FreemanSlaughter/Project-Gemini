@@ -19,7 +19,7 @@ Q − P = 2894
 
 Merit is the gap divided by the natural logarithm of its first prime. We computed both merits from the full starting integers. The [entry accepted on 19 March 2021](https://github.com/primegap-list-project/prime-gap-list/commit/45d752a65fcaf5b13f70ce3f7065e0bfbba88c59) uses 9617706002705 × 97# / 30 − 1388. The [CloudyGo table](https://primegaps.cloudygo.com/merits.txt) also showed 26.2561 for Loizides when checked on 19 December 2026 at 19:30 UTC.
 
-This improves the published record **for this gap length** in the dated snapshot. We found no superseding entry in the public sources checked. These checks cannot establish the first occurrence of this length or priority over unpublished work. No claim of a global merit record or maximal gap is made. No external record submission was sent.
+This improves the published record **for this gap length** in the dated snapshot. We found no superseding entry in the public sources checked. These checks cannot establish the first occurrence of this length or priority over unpublished work. No claim of a global merit record or maximal gap is made. The Prime Gap List [accepted the result](https://github.com/primegap-list-project/prime-gap-list/commit/8f7d3d0fd608a336227032332ebc05b97083b51c) on 19 December 2026 under the discoverer code `FreemanS`.
 
 ## Check the proof
 
