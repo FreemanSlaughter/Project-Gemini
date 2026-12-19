@@ -41,7 +41,7 @@ P = W − 678
 Q = W + 2140
 ```
 
-The fixed congruences left 284 candidates. Sieving through 7,000 left 130, under the cutoff of 137. The first 13 pairs of positions nearest the midpoint were composite. The left side eventually ran out of candidates, so the search extended beyond the window to find P. Restricting the search to pairs inside the window would have missed the improvement.
+The fixed congruences left 284 candidates. Sieving through 7,000 left 130, under the cutoff of 137. The first 13 pairs of positions nearest the midpoint were composite. Q was the 27th surviving position on the right. A 32-pair early stop at this midpoint would have rejected the window. The left side eventually ran out of candidates, so the search extended beyond the window to find P. Restricting the search to pairs inside the window would have missed the improvement.
 
 To reproduce the search block using [GCC, GMP and AVX-512](../highengine/README.md), run from the parent directory.
 
@@ -57,3 +57,9 @@ The block contained 16,384 windows. It selected 959, stopped early on 947 and us
 ```text
 2818 27.231342222589 875788207098494450686130736906191855537137633
 ```
+
+## Additional checks
+
+The [independent verification](independent/README.md) proves both endpoints again with Lucas sequences based on n + 1 and reconstructs the pattern’s predicted probability. Gap 2,818 ranked 19th among 440 lengths with eligible placements on this row. The proof of the gap is independent of that estimate.
+
+The [PARI ECPP certificates](../expansion/proofs/s2-379857900.json) have five and three steps. The [separate compositeness ledger](../expansion/proofs/s2-379857900.tsv) covers all 2,817 intervening numbers with 2,733 proper divisors and 84 strong compositeness witnesses. See [the original search log](../expansion/logs/s2.txt).

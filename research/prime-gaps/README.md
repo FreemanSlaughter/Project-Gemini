@@ -1,32 +1,37 @@
-# Three earlier prime gaps of lengths 4,266, 3,844 and 2,894
+# Four improved prime gaps and a personal best of 34.305851
 
 Freeman Slaughter, University of South Florida, fslaughter@usf.edu
 
 19 December 2026
 
-Our searches found three pairs of consecutive primes that start earlier than the corresponding entries in the [Prime Gap List](https://github.com/primegap-list-project/prime-gap-list/tree/a68dc29a7667f71e363991addc73060ed9e1f12d). All three pairs raise the published merit for their gap length. **Our highest merit is 30.188030432268**, up from 26.703998816685 in our earlier work.
+Our searches found four pairs of consecutive primes that start earlier than the corresponding entries in the [Prime Gap List snapshot](https://github.com/primegap-list-project/prime-gap-list/tree/a68dc29a7667f71e363991addc73060ed9e1f12d). Each improves the published merit for its length. Among these four improvements, gap 4,266 has the highest merit. Our [highest merit across all searches](expansion/README.md) is **34.305850937076** for a separate gap of 12,246. That gap falls below the listed merit for its length.
 
 | Gap and proof | Listed credit | Listed merit | New merit | Increase |
 |---|---|---:|---:|---:|
+| [2,818](record-2818/README.md) | Spielaur, 2015 | 26.658822914313 | **27.231342222589** | **2.147579%** |
 | [4,266](record-4266/README.md) | Dana Jacobsen, 2017 | 28.762741390475 | **30.188030432268** | **4.955331%** |
 | [3,844](record-3844/README.md) | Dana Jacobsen, 2017 | 26.777746605777 | **27.153969354226** | **1.404983%** |
 | [2,894](record-2894/README.md) | Craig Loizides, 2021 | 26.256144222689 | **27.998533012438** | **6.636118%** |
 
-Merit equals the gap divided by the natural logarithm of the lower prime. All six endpoints are proven prime. We checked all 11,001 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record.
+Merit equals the gap divided by the natural logarithm of the lower prime. We proved all eight endpoints prime and checked all 13,818 intervening integers for compositeness. The search does not establish first occurrences, maximal gaps or a global merit record.
 
-**Publication update.** The [Prime Gap List accepted 2,894](https://github.com/primegap-list-project/prime-gap-list/commit/8f7d3d0fd608a336227032332ebc05b97083b51c) under `FreemanS` at 19:43 UTC on 19 December 2026. The table compares all three discoveries to the original snapshot. The [updated CloudyGo form](disclosure/README.md) includes only 3,844 and 4,266 for the next batch.
+**Publication update.** The [Prime Gap List accepted 2,894](https://github.com/primegap-list-project/prime-gap-list/commit/8f7d3d0fd608a336227032332ebc05b97083b51c) under `FreemanS` at 19:43 UTC on 19 December 2026. The [updated CloudyGo form](disclosure/README.md) includes 2,818, 3,844 and 4,266. Omit any lines already submitted or under review.
 
-## Verify all three results
+## Verify the results
 
-Run the following command from this directory using Python 3.11 or newer. The checker requires no third-party packages or network connection.
+Run this command from this directory using Python 3.11 or newer. The checker requires no third-party packages or network connection.
 
 ```sh
 python3 -I check_records.py
 ```
 
-Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [first two discoveries](campaign/results.tsv) and [third discovery](pursuit/results.tsv) also have separate PARI ECPP certificates, proper divisors and strong witnesses.
+Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [first two discoveries](campaign/results.tsv), [third discovery](pursuit/results.tsv) and [latest results](expansion/results.tsv) also have separate PARI ECPP certificates, proper divisors and strong witnesses.
 
 ## Latest search for the overall record
+
+The [four-primorial search](expansion/README.md) examined 9,640,869,888 more windows and certified 88 pairs. Its highest merit was **34.305850937076** for gap 12,246. Gap 2,818 improved from 26.658822914313 to **27.231342222589**. We also tried [367#](larger7/README.md), [recombined historical patterns](cross7/README.md) and [ranking windows by possible gap endpoints](window7/README.md). The latter pilot added 4,194,304 distinct windows.
+
+## Early stopping on 359#
 
 The [359# early stopping search](early359/README.md) tested 3,080,192,000 additional windows. We proved 30 pairs, led by a gap of **10,136** at merit **28.684133967494**. At this lower prime we needed 15,034 to beat the overall record. A [second sieve](cheap6/README.md) eliminated 41,432,430 base-2 tests across eight runs. The [matched trials](early359/depths.tsv) compared eight early stopping depths on the same 20,971,520 windows.
 

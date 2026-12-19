@@ -13,14 +13,15 @@ ACCEPTED = {2894}
 
 def expected():
     rows = {}
-    for name, old in [('campaign','listed_start'),('pursuit','previous_start')]:
+    for name, old in [('campaign','listed_start'),('pursuit','previous_start'),
+                      ('expansion','previous_start')]:
         with (ROOT/name/'results.tsv').open() as f:
             for row in csv.DictReader(f,delimiter='\t'):
                 if int(row['first_prime']) < int(row[old]):
                     gap = int(row['gap'])
                     if gap not in rows or int(rows[gap]['first_prime']) > int(row['first_prime']):
                         rows[gap] = row
-    if set(rows) != {2894,3844,4266}:
+    if set(rows) != {4266, 2818, 3844, 2894}:
         raise ValueError("Unexpected set of earlier starting primes")
     for gap,row in sorted(rows.items()):
         lo, hi = int(row['first_prime']), int(row['second_prime'])
