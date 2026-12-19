@@ -28,6 +28,10 @@ Each proof checks the two endpoints by Lucas certificates and every odd interior
 
 ## Latest search for the overall record
 
+The [next 20 runs](aim/README.md) searched 7,536,640,000 windows and performed 1,973,405,184 base-2 screens. We certified 33 pairs. The highest merit in this batch was **27.060941292984** for a gap of 8,862. A [paired comparison](aim/paired.tsv) found that early stopping used 48.1% fewer screens and kept 36 of 39 candidates above merit 16 in the calibration sample. A [larger pilot](bigger5/README.md) found a proved gap of 14,770 with merit 11.899253529195. The overall record stands.
+
+## First search targeting the overall record
+
 The [18 new runs](pursuit/README.md) examined 8,257,536,000 windows. A new 4,450-offset pattern produced the [3,844 improvement](record-3844/README.md). A separate [three-window pilot](othermerit/README.md) covered 70,647,808 distinct centers. The highest merit in the [130,947-entry snapshot](target42/README.md) belongs to Seth Troisi, whose 14,282 gap has merit **42.540184521014**. We verified the ranking, proved both endpoints prime and checked all 14,281 interior composites. Our searches did not exceed this overall record.
 
 ## Earlier direct search over 12.03 billion windows
