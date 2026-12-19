@@ -1,6 +1,6 @@
-# Searching with primorials through 367#
+# Searching with primorials through 401#
 
-The [builder](../filter5/build.py) supports 97#, 131#, 137#, 331#, 359# and 367#. With 97# the search uses the [154-bit engine](../vector/test.h). The 131# and 137# searches use the [205-bit engine](../rounds/vector205/test.h). The larger three profiles use [517-bit arithmetic](../prime517/README.md). Each build rejects a multiplier range if its conservative upper bound is too large.
+The [builder](../filter5/build.py) supports 97#, 131#, 137#, 331#, 359#, 367# and each prime bound from 373 to 401. With 97# the search uses the [154-bit engine](../vector/test.h). The 131# and 137# searches use the [205-bit engine](../rounds/vector205/test.h). The profiles from 331# to 367# use [517-bit arithmetic](../prime517/README.md). Above 367# the same nine input words feed the [569-bit screen](../wide8/README.md). Use `-DPROFILE331` together with `-DPRIMORIAL_BOUND=401` to select 401# directly. Each build rejects a multiplier range if its conservative upper bound is too large.
 
 This search accepts variable window lengths, including the 5,900-integer windows used to look for high-merit gaps. The default wheel is 137#. Build with GMP and C++17 on x86-64 Linux supporting AVX-512F/DQ/IFMA, BW and BITALG.
 
@@ -58,4 +58,4 @@ For a scalar check including the larger strike offsets, compile `check.cpp` with
 
 ## Alternate prime bounds
 
-The optional `-DPRIMORIAL_BOUND=p` overrides the bound used for the input filename and prime residues. It leaves both the arithmetic width and the upper sieve bound unchanged. The [359# search](../bigger5/README.md) uses `-DPROFILE331 -DPRIMORIAL_BOUND=359` for a 517-bit screen and a sieve through 16,384. The default builds still use 137# and 331#. The [early-stop variant](../filter5/README.md) accepts the new profile as well.
+The optional `-DPRIMORIAL_BOUND=p` overrides the bound used for the input filename and prime residues. The upper sieve bound stays fixed. In the PROFILE331 build, a prime bound above 367 switches the arithmetic limit to 569 bits. The [359# search](../bigger5/README.md) uses `-DPROFILE331 -DPRIMORIAL_BOUND=359` for a 517-bit screen and a sieve through 16,384. The default builds still use 137# and 331#. The [early-stop variant](../filter5/README.md) accepts the new profile as well.

@@ -1,0 +1,8 @@
+GMP agreement on 24576 lanes, 3066 positives.
+GMP agreement on 4096 full Montgomery step results.
+bits input_lanes AVX512_us GMP_us speedup
+517 4096 8.386 55.516 6.620
+528 4096 9.002 55.432 6.158
+540 4096 8.652 63.149 7.299
+552 4096 8.308 62.464 7.519
+569 4096 8.245 73.358 8.897
