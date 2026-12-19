@@ -1,6 +1,8 @@
-# Dynamic 137# and 331# searches
+# Searching with primorials through 367#
 
-This search accepts variable window lengths, including the 5,900-integer windows used to look for high-merit gaps. It reuses the [205-bit Fermat screen](../rounds/vector205/test.h). Build with GMP and C++17 on x86-64 Linux supporting AVX-512F/DQ/IFMA, BW and BITALG.
+The [builder](../filter5/build.py) supports 97#, 131#, 137#, 331#, 359# and 367#. With 97# the search uses the [154-bit engine](../vector/test.h). The 131# and 137# searches use the [205-bit engine](../rounds/vector205/test.h). The larger three profiles use [517-bit arithmetic](../prime517/README.md). Each build rejects a multiplier range if its conservative upper bound is too large.
+
+This search accepts variable window lengths, including the 5,900-integer windows used to look for high-merit gaps. The default wheel is 137#. Build with GMP and C++17 on x86-64 Linux supporting AVX-512F/DQ/IFMA, BW and BITALG.
 
 ```sh
 g++ -O3 -march=native -std=c++17 search.cpp -lgmpxx -lgmp -o fast

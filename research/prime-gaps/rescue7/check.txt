@@ -1,0 +1,2 @@
+97 eight rows, 96 target scores and 6415 endpoint placements verified
+137 eight rows, 96 target scores and 5743 endpoint placements verified

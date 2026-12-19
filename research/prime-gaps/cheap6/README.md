@@ -15,7 +15,7 @@ python3 -B make.py --packed -o packed
 (cd ../aim && ../cheap6/packed 15200 4 3031521523 32 635 32 196607 600)
 ```
 
-The arguments are length, one-based cover line, first multiplier, number of 16,384-multiplier blocks, cutoff, prefix pairs, largest prime to sieve through, and radius. Use even lengths through 32,768, bounds from 16,384 through 262,144 and a positive radius. The defaults for the final two arguments are 262,144 and 1,100. Pass 196607 and 600 explicitly to match the measurements. The inherited search checks the 517-bit limit. Logs retain the existing field positions and add `skipped N` after the rejection count, before the initial histogram. `tests` counts real candidates sent to the Fermat screen, excluding filler lanes. Adding `skipped` recovers the logical test count.
+The arguments are length, one-based cover line, first multiplier, number of 16,384-multiplier blocks, cutoff, prefix pairs, largest prime to sieve through, and radius. Use even lengths through 32,768, bounds from 16,384 through 262,144 and a positive radius. The defaults for the final two arguments are 262,144 and 1,100. Pass 196607 and 600 explicitly to match the measurements. The inherited search checks the 517-bit limit. The default build uses 359#. Add `--wheel 367` to the builder for the [367# profiles](../larger7/README.md). Logs retain the existing field positions and add `skipped N` after the rejection count, before the initial histogram. `tests` counts real candidates sent to the Fermat screen, excluding filler lanes. Adding `skipped` recovers the logical test count.
 
 ## Why the additional sieve is exact
 

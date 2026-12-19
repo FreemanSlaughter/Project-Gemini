@@ -33,9 +33,9 @@ def build(wheel,early,output,gmp=False,model=False):
     subprocess.run(cmd,check=True)
 
 
-def build_packed(output):
+def build_packed(output,wheel=359):
     subprocess.run([sys.executable,ROOT/'cheap6/make.py','--root',ROOT,
-                    '--packed','-o',output],check=True)
+                    '--packed','--wheel',str(wheel),'-o',output],check=True)
 
 
 def arguments(binary,length,k,first,blocks,cut,early):
@@ -55,7 +55,7 @@ def main():
         program = opt.binary.resolve() if opt.binary else Path(temp)/'search'
         if not opt.binary:
             if group in PACKED:
-                build_packed(program)
+                build_packed(program,p)
             else:
                 build(p,early,program)
 

@@ -24,9 +24,10 @@ def main():
     with TemporaryDirectory() as directory:
         compiled = {}
         total = 0
-        if PACKED:
-            packed=Path(directory)/'packed'
-            build_packed(packed)
+        packed={}
+        for wheel in sorted({p for group,p,*_ in GROUPS if group in PACKED}):
+            packed[wheel]=Path(directory)/f'packed{wheel}'
+            build_packed(packed[wheel],wheel)
         print('run first_m last_m pairs matched_screens early_exits'
               +(' base2_tests skipped' if PACKED else ''))
         for group,p,n,start,blocks,early,cuts in GROUPS:
@@ -63,7 +64,7 @@ def main():
                     rejected = log[9] if early else '0'
                     tests,skipped=int(log[4]),0
                     if group in PACKED:
-                        cmd=arguments(packed,n,row,first,1,cut,early)
+                        cmd=arguments(packed[p],n,row,first,1,cut,early)
                         trial=run(cmd+list(map(str,PACKED[group])))
                         measured=trial[1].split()
                         tests,skipped=int(measured[4]),int(measured[11])

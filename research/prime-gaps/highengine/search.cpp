@@ -9,11 +9,16 @@
 #endif
 #endif
 constexpr int wheel=PRIMORIAL_BOUND;
-static_assert(wheel>=97 && wheel<=359, "unsupported primorial bound");
+static_assert(wheel>=97 && wheel<=367, "unsupported primorial bound");
 #ifdef PROFILE331
 constexpr int words=9,limit=517;
 #ifndef REFERENCE_GMP
 #include "../prime517/test.h"
+#endif
+#elif PRIMORIAL_BOUND==97
+constexpr int words=3,limit=154;
+#ifndef REFERENCE_GMP
+#include "../vector/test.h"
 #endif
 #else
 constexpr int words=4,limit=205;

@@ -50,7 +50,7 @@ int main(int argc''')
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--engine',type=Path,default=here.parent/'highengine')
-    p.add_argument('--wheel',type=int,choices=[131,137,331,359],required=True)
+    p.add_argument('--wheel',type=int,choices=[97,131,137,331,359,367],required=True)
     p.add_argument('--model',action='store_true')
     p.add_argument('--include24',action='store_true',help='Add a third threshold to the model table')
     p.add_argument('--gmp',action='store_true')

@@ -30,6 +30,7 @@ def add_deep(s):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--root',type=Path,default=here.parent)
+    p.add_argument('--wheel',type=int,choices=(359,367),default=359)
     p.add_argument('--gmp',action='store_true')
     p.add_argument('--packed',action='store_true')
     p.add_argument('-o',default='deep359')
@@ -41,7 +42,7 @@ if __name__=='__main__':
     if args.packed:
         from batch import batching
         s=batching(s)
-    flags=['-DPROFILE331','-DPRIMORIAL_BOUND=359']
+    flags=['-DPROFILE331',f'-DPRIMORIAL_BOUND={args.wheel}']
     if args.gmp:flags.append('-DREFERENCE_GMP')
     subprocess.run(['g++','-std=c++17','-O3','-march=native','-I',str(root/'highengine'),'-I',str(here),*flags,
                     '-x','c++','-','-o',args.o,'-lgmpxx','-lgmp'],text=True,input=s,check=True)

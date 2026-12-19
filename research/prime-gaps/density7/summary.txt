@@ -1,0 +1,15 @@
+maximum_cdf_mean 0.452662
+maximum_uniform_distance 0.137426
+runs 24 windows 3670016000
+selected 33522068
+clear 926672
+predicted_clear 927681.957711
+tests 707905096
+predicted_tests 708095658.682
+above24_ratio_95pct 0.558084 1.213838
+observed_repeat_rows 7
+expected_repeat_rows 9.669512
+upper_rate 1.3432302146e-14
+K56_gain_pct_vs_32 3.331572
+adaptive_gain_pct_vs_56 0.064945
+upper_gain_pct_vs_56 0.071242
