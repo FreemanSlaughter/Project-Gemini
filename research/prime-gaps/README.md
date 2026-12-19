@@ -1,19 +1,33 @@
-# Prime-gap search and record review
+# Two earlier prime gaps of lengths 4,266 and 2,894
 
-## A new lower start for gap 2,894
+Freeman Slaughter, University of South Florida, fslaughter@usf.edu
 
-**Freeman Slaughter, University of South Florida, fslaughter@usf.edu** · 19 December 2026
+19 December 2026
 
-Our direct search found two consecutive primes giving **merit 27.998533012438**. This improves Craig Loizides’s published 2021 value of **26.256144222689** by **6.636118%** for this length. Both endpoints and every interior composite are proved. [The discovery note and standalone Python proof](record-2894/README.md) include the comparison and search coordinates.
+Our search found two pairs of consecutive primes that start earlier than the corresponding entries in the [Prime Gap List](https://github.com/primegap-list-project/prime-gap-list/tree/a68dc29a7667f71e363991addc73060ed9e1f12d). Both pairs raise the published merit for their gap length. **The best merit from the new search is 30.188030432268**, up from 26.703998816685 in our previous campaign.
 
-```text
-775869522725022636956740405609111993658237717
-775869522725022636956740405609111993658240611
+| Gap and proof | Listed credit | Listed merit | New merit | Increase |
+|---|---|---:|---:|---:|
+| [4,266](record-4266/README.md) | Dana Jacobsen, 2017 | 28.762741390475 | **30.188030432268** | **4.955331%** |
+| [2,894](record-2894/README.md) | Craig Loizides, 2021 | 26.256144222689 | **27.998533012438** | **6.636118%** |
+
+Merit equals the gap divided by the natural logarithm of the lower prime. All four endpoints are proven prime. We checked all 7,158 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record. We have made no external record submission.
+
+## Verify both results
+
+Run the following command from this directory using Python 3.11 or newer. The checker requires no third-party packages or network connection.
+
+```sh
+python3 -I check_records.py
 ```
 
-The comparison uses the published Prime Gap List checked on 19 December 2026. We have not established a first occurrence or a global record. No external catalogue submission has been sent.
+Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [search archive](campaign/README.md) also includes separate PARI ECPP certificates, divisors and strong witnesses. See the [exact endpoints and merit comparisons](campaign/results.tsv).
 
-## Certified improvements for three published gap lengths
+## Direct search over 12.03 billion windows
+
+The [23 search runs](campaign/counts.tsv) examined 12,026,511,360 windows and selected 258,425,323 for 3,806,557,176 base-2 screens. We certified 36 pairs, including the best from each run. Two beat the listed starting primes. Both the original and optimized search programs [reproduced all 23 winning blocks](campaign/build-check.txt).
+
+## Independent proofs for three previously reported improvements
 
 [Full proofs and sources](fleet/README.md) confirm three earlier starts reported by **Dejan Benko’s GapMiner V2 fleet**. Among these three, the largest gain in merit is for **19,966**, from **28.581365446097** to **28.982372263168**. The other two are **18,834** at **27.864156234382** and **17,924** at **26.500029304835**. Six endpoint certificates and 56,721 checked interior composites establish all three pairs. These results beat the 19 December 2026 catalogue entries for their lengths. Benko published the improvements on 6 December.
 
@@ -27,7 +41,7 @@ Peter Kaiser's 2013 pair runs from **10^13878 − 22767** to **10^13878 + 197457
 
 ## Previous direct search
 
-The strongest [certified result](rounds/results.tsv) has gap **3,792** and merit **26.703998817**, up from 25.331303097 in our initial direct search. The catalogue lists 28.5534 for this length. Those runs checked 4,161,536,000 windows, selected 99,840,290 of them and performed 1,563,604,558 Fermat screens. We proved both endpoints and verified every intervening composite for each of the 5 results above the initial best. [Search ranges and replay instructions](rounds/README.md) are included.
+The previous campaign’s best [certified result](rounds/results.tsv) had gap **3,792** and merit **26.703998817**, up from 25.331303097 in our initial direct search. The catalogue lists 28.5534 for this length. Those runs checked 4,161,536,000 windows, selected 99,840,290 of them and performed 1,563,604,558 Fermat screens. We proved both endpoints and verified every intervening composite for each of the 5 results above the initial best. [Search ranges and replay instructions](rounds/README.md) are included.
 
 ## Earlier start for a listed length
 

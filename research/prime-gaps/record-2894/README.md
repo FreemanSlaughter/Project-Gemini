@@ -34,11 +34,11 @@ The [expected output](result.txt) gives both merits to 30 decimal places. The ve
 1. **Prime endpoints.** For each integer n in the Lucas certificate, the checker verifies a complete product of recursively proved prime powers equal to n − 1, using 2 as the base case. A witness a satisfies a^(n−1) ≡ 1 modulo n. For each prime factor r of n − 1, the checker verifies gcd(a^((n−1)/r) − 1, n) = 1. Thus the order of a modulo any prime divisor of n is n − 1. That divisor must be at least n, proving n prime. The two proofs use 52 certificates in total.
 2. **Composite interior.** Of the 2,893 interior integers, 1,447 are even and greater than 2. For each of the other 1,446 integers t, the checker verifies 2^(t−1) mod t ≠ 1. Fermat's little theorem therefore rules out every odd interior integer.
 
-For an independent check, PARI validated two ECPP certificates. A separate ledger of 2,818 proper divisors and 75 failed strong probable-prime tests covers the same interior. The Lucas proof can be regenerated with `python3 -B make_proof.py` in a working copy with cypari2 installed.
+For an independent check, PARI validated [two ECPP certificates](../campaign/proofs/m6-336519909.json). A [separate ledger](../campaign/proofs/m6-336519909.tsv) of 2,818 proper divisors and 75 failed strong probable-prime tests covers the same interior. The Lucas proof can be regenerated with `python3 -B make_proof.py` in a working copy with cypari2 installed.
 
 ## Reconstruct the discovery
 
-Run m6 used the sixth 97# mutation, with 97# the product of the primes through 97. The residue choices are listed below in increasing prime order.
+[Run m6](../campaign/logs/m6.txt) used the sixth [97# mutation](../campaign/cover/custom.2850.97#L6), with 97# the product of the primes through 97. The residue choices are listed below in increasing prime order.
 
 ```text
 0 1 2 6 6 11 8 8 13 28 11 32 24 32 25 33 30 37 15 61 17 43 46 39 71
@@ -47,3 +47,15 @@ Run m6 used the sixth 97# mutation, with 97# the product of the primes through 9
 Solving B ≡ −r(q) mod q for every prime q in the cover gives B = 1304761495701003123521324848171640108. With m = 336519909 and A = 97# = 2305567963945518424753102147331756070, the window begins at W = mA + B. We found P = W − 21 and Q = W + 2873. Of 2,850 offsets, 286 survived the initial cover and exactly 135 survived sieving through 7,000, equal to the cutoff. Both endpoints were outside the window, so completing the outward search mattered.
 
 The block of 16,384 windows beginning at multiplier 336508712 reproduced the result with both the original and optimized implementations. It selected 408 windows and performed 5,457 individual base-2 screens.
+
+## Repeat the winning block
+
+From the Project Gemini `research/prime-gaps` directory on a machine meeting the [search requirements](../campaign/README.md), run
+
+```sh
+g++ -O3 -std=c++17 -march=native fast154/search154.cpp -lgmpxx -lgmp -o /tmp/verify-2894-search
+cd campaign
+/tmp/verify-2894-search 6 336508712 1 135
+```
+
+Look for the row containing multiplier 336519909. The [standalone checker](check.py) above works without the search software or a compatible vector processor.
