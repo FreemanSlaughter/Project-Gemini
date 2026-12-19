@@ -1,0 +1,2 @@
+row m gap merit left right coarse depth32 depth65 depth196
+6 17008405 7392 20.669538345015 4187 11579 563 514 480 435
