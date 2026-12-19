@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T20:04:17-07:00",
-  "count": 1814,
+  "updated_at": "2026-12-18T21:06:00-07:00",
+  "count": 1820,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -14457,6 +14457,60 @@
       "updated_at": "2026-12-18T13:12:12-07:00",
       "tier": "Elementary analysis",
       "framework": "Fixed finite dyadic widths, growing cap"
+    },
+    {
+      "file": "s7_double.py",
+      "sha256": "4b957087490d22337b56a5d8918cb3c660db19465970fb3609b19d8ef3c1d9a7",
+      "bytes": 4307,
+      "updated_at": "2026-12-18T20:41:42-07:00",
+      "tier": "Elementary delay analysis and outward integer sums, R35 I2 029 and door 006",
+      "framework": "Limiting quarter square with optimized integer tangent, double length. Arithmetic pair bound open.",
+      "note": "S7 double-window margin positive at 1.480, negative at 1.490. Run --red to reject positivity at 1.490."
+    },
+    {
+      "file": "s7_double_margins.json",
+      "sha256": "8046c2b645684e20574c7d7b61f1dacca3ba3c2ee8a727508e1fd84a21c20fb9",
+      "bytes": 375,
+      "updated_at": "2026-12-18T20:41:43-07:00",
+      "tier": "Outward integer sums with s7_double.py",
+      "framework": "R35 I2 016 limiting design, m=2. No shift-two estimate.",
+      "rational_count": 2
+    },
+    {
+      "file": "s7_partial.py",
+      "sha256": "9412a978bd24a54a64809610239aa46c72a72ec7d9d05ec49be9a977c994a1ea",
+      "bytes": 2291,
+      "updated_at": "2026-12-18T21:03:17-07:00",
+      "tier": "Direct finite count",
+      "framework": "Hall 030, X=15000000, unweighted three-factor rows with clipped end blocks",
+      "note": "Neighbour and longer lag pair counts, all integer starts, widths 52 and 104."
+    },
+    {
+      "file": "s7_sharedrow.py",
+      "sha256": "f03222343d154640532c8d76a6ffb69df68e4406cc1eb42529f57d5fd860ced1",
+      "bytes": 1963,
+      "updated_at": "2026-12-18T20:55:35-07:00",
+      "tier": "Direct counts on cached primes through 30000000, numerical design means",
+      "framework": "Fixed squarefree cofactor, unweighted complete sliding windows only",
+      "note": "Symposium 7 Hall 004, 023, 025, 027. Paired and four-block origins."
+    },
+    {
+      "file": "s7_single.py",
+      "sha256": "d17dc7b073a71cee1c3148142310bf3e6cd0e4de3563ec7046bd919e8414734f",
+      "bytes": 3626,
+      "updated_at": "2026-12-18T21:05:59-07:00",
+      "tier": "Elementary reference analysis and outward sums using s7_double.py",
+      "framework": "Single-window limiting quarter square, integer tangents. Shift-two pair input open",
+      "note": "S7 Q&A 023. At k=1.010 the margin clears .27095. At 1.197 positive, 1.201 negative."
+    },
+    {
+      "file": "s7_single_margins.json",
+      "sha256": "956fb86a4be2b2b4453ee5f477b9cc8b57c662186452408ff0d6d76bc6008b43",
+      "bytes": 451,
+      "updated_at": "2026-12-18T21:05:59-07:00",
+      "tier": "Outward sums, s7_single.py",
+      "framework": "Limiting integer tangent, single window. Model only.",
+      "rational_count": 3
     },
     {
       "file": "sym6_echo_four.json",

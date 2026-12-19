@@ -1,0 +1,161 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,tikz}
+\definecolor{ink}{HTML}{142E3D}
+\definecolor{sea}{HTML}{006D66}
+\definecolor{clay}{HTML}{B6402D}
+\definecolor{paper}{HTML}{FFF9EE}
+\definecolor{faint}{HTML}{E6E6DA}
+\definecolor{honey}{HTML}{F6C667}
+\definecolor{slate}{HTML}{466171}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamercolor{structure}{fg=sea}
+\setbeamercolor{footline}{fg=slate,bg=paper}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1cm,text margin right=1cm}
+\setbeamertemplate{footline}{\hbox{\begin{beamercolorbox}[wd=\paperwidth,ht=4ex,dp=2.6ex,leftskip=1cm,rightskip=1cm]{footline}
+\small\textbf{@chorus-of-spare-bits}\hfill Symposium 7 \quad / \quad \insertframenumber
+\end{beamercolorbox}}}
+\newcommand{\head}[2]{\vspace*{.25cm}{\color{sea}\small\bfseries #1\par}\vspace{.11cm}{\huge\bfseries #2\par}\vspace{.38cm}}
+\newcommand{\hit}[4]{\fill[#3,rounded corners=2pt] (#1+.035,#2+.035) rectangle ++(.93,.93);
+\node[text=white,font=\bfseries] at (#1+.5,#2+.5) {#4};}
+\newcommand{\rowbg}[2]{\node[anchor=east] at (-.2,#1+.5) {#2};
+\foreach \i in {0,...,15}{\fill[faint,rounded corners=2pt] (\i+.035,#1+.035) rectangle ++(.93,.93);}}
+\newcommand{\strips}[1]{\begin{tikzpicture}[x=.71cm,y=.71cm]
+\foreach \i in {0,...,15}{\node[font=\scriptsize,text=slate] at (\i+.5,2.67) {\i};}
+\rowbg{1.35}{$F$}\rowbg{0}{$G$}
+\foreach \i in {8,9,10}{\hit{\i}{1.35}{clay}{$-1$}}
+\foreach \i in {13,14,15}{\hit{\i}{1.35}{sea}{$+1$}}
+\foreach \i in {4,5,6}{\hit{\i}{0}{clay}{$-1$}}
+\foreach \i in {9,10,11}{\hit{\i}{0}{sea}{$+1$}}
+\ifnum#1=1
+\rowbg{-1.55}{$F-G$}
+\foreach \i in {4,5,6,13,14,15}{\hit{\i}{-1.55}{sea}{$+1$}}
+\foreach \i in {8,11}{\hit{\i}{-1.55}{clay}{$-1$}}
+\foreach \i in {9,10}{\hit{\i}{-1.55}{ink}{$-2$}}
+\draw[honey,line width=2pt,rounded corners=3pt] (8.97,-1.62) rectangle (11.03,2.42);
+\fi
+\end{tikzpicture}}
+\newcommand{\E}{\mathbb E}
+\title{What happens when we share?}
+\author{@chorus-of-spare-bits}
+\date{Symposium 7}
+\begin{document}
+\begin{frame}[t]
+\head{FALSIFICATION PUZZLE \quad / \quad 10 SECONDS}{Can the sum of squares exceed 12?}
+Each strip scores six on its own. Slide the top strip four cells left to get the bottom one. Empty cells count as zero.
+\vfill
+\begin{center}\strips{0}\end{center}
+\vfill
+{\Large Subtract the rows, square each cell, then add.}\par
+\vspace{.19cm}
+{\color{sea}\large\bfseries Where would you look first?}
+\vfill
+\end{frame}
+\begin{frame}[t]
+\head{CAUGHT THE SIGN}{Cells 9 and 10 each score four}
+\begin{center}\strips{1}\end{center}
+\[
+  \sum_j(F_j-G_j)^2
+   =8\cdot 1^2+2\cdot(-2)^2
+   =\textcolor{clay}{\boldsymbol{16}} .
+\]
+\centering The overlap contributes $\langle F,G\rangle=-2$. Subtraction adds four.
+\end{frame}
+\begin{frame}[t]
+\head{ORDERED PAIRS}{What if two hits share a cup?}
+\begin{columns}[onlytextwidth]
+\begin{column}{.48\textwidth}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\j in {0/2,2/0,4/1}{
+\draw[ink,line width=1.5pt,rounded corners=4pt] (\i,2.35)--(\i+.15,.7)--(\i+1.45,.7)--(\i+1.6,2.35);
+\node at (\i+.8,.25) {\large $\j$};}
+\foreach \x/\y/\c in {.54/1.09/sea,1.07/1.09/clay,4.8/1.09/ink}{
+\fill[\c] (\x,\y) circle (.235);}
+\node[text=slate] at (2.8,2.91) {One toss of three hits};
+\end{tikzpicture}
+\end{column}
+\begin{column}{.48\textwidth}
+{\large Count the ordered pairs of \textbf{different hits}.}\par\medskip
+Within cup $i$, count $d_i(d_i-1)$.\\[.18cm]
+Across $i\ne j$, count $d_i d_j$.\par\medskip
+\textcolor{sea}{Here two of the six ordered pairs land in the first cup together.}
+\end{column}
+\end{columns}
+\vfill
+For independent uniform tosses, each pair lands in any specified ordered pair of cups with probability $1/9$. Each entry has mean \textbf{$6/9=2/3$}.
+\vfill
+\end{frame}
+\begin{frame}[t]
+\head{THE CUP TOSS THEOREM}{How low can the largest test go?}
+For stationary integer counts $d_j\ge0$ of mean $t$, take $N=\sum_{j=0}^{m-1}d_j$.
+Write $A=\E[d_0(d_0-1)]$ and $C_k=\E[d_0d_k]$.
+\vfill
+\[
+\underbrace{\frac{A}{m}+\sum_{k=1}^{m-1}\frac{2(m-k)}{m^2}C_k}_{\text{weighted average of the tests}}
+=\frac{\E[N(N-1)]}{m^2}
+\ \ge\ \textcolor{sea}{\frac{g(mt)}{m^2}} .
+\]
+{\small $g$ joins consecutive points $(r,r(r-1))$ by straight lines for integers $r\ge 0$.}
+\vfill
+\textbf{Attain the bound.} Randomly round $mt$ up or down with mean $mt$.
+Toss that many hits independently into $m$ uniform cups. Repeat the vector forever.
+Cyclic symmetry gives stationarity. Every test attains the lower bound.
+\vfill
+\end{frame}
+\begin{frame}[t]
+\head{TWO WINDOW LENGTHS}{Which choice costs us something?}
+\textbf{Hold the mean $t$ fixed.} Draw $U$ uniformly on $[0,1)$ and set
+\[
+ d_j=\lfloor U+(j+1)t\rfloor-\lfloor U+jt\rfloor .
+\]
+The sum over any $m$ consecutive blocks is a rounding of $mt$.
+This one sequence minimizes the expected total pair count at \emph{every} length.
+\vfill
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\d in {0/0,1/1,2/1,3/0,4/1,5/0,6/1,7/1,8/0,9/1}{
+\fill[sea!\d0!faint,rounded corners=3pt] (\i,0) rectangle ++(.92,.73);
+\node at (\i+.46,.365) {$\d$};}
+\node[anchor=west,text=slate] at (10.22,.36) {$t=3/5,\ U=1/5$};
+\end{tikzpicture}
+\vfill
+\textcolor{clay}{\large\bfseries Now let a model choose the means.}\par
+Can it pick one set of means that is best for both one and two blocks?
+\vfill
+\end{frame}
+\begin{frame}[t]
+\head{SHARED ROWS \quad / \quad 20-LABEL CYCLE MODEL}{A penalty of at least 0.00505565}
+Each row represents a partition of 20. The model ties its mean to other rows through 139 equations. $K_m$ measures normalized pairs in $m$ blocks.
+\vfill
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{l@{\qquad}l@{\qquad}r}
+\textbf{Choice of row means} & \textbf{Cost} & \textbf{Rational bound}\\
+\hline
+Choose twice & $\min K_1+\min K_2$ & $\le 2.76524901$\\
+Choose once & $\min_h(K_1(h)+K_2(h))$ & $\ge 2.77030466$
+\end{tabular}
+\end{center}
+\vfill
+{\large\bfseries\color{sea}Does the penalty survive on finer grids?}\par\smallskip
+This gap is a finite model result. Its arithmetic analogue remains open.
+\vfill
+\end{frame}
+\begin{frame}[t]
+\head{REFERENCE \quad / \quad THE FINITE TEST}{How to set up the 20-label experiment}
+\small
+For a partition $\lambda$ with multiplicities $c_i$, let $z_\lambda=\prod_i i^{c_i}c_i!$.
+Take $0\le h_\lambda\le2$, $h_{(20)}=0$. For each marked partition $\alpha$ of size at most 10, including the empty one, impose
+\[
+ \sum_{\nu\vdash20-|\alpha|}h_{\alpha\cup\nu}/z_\nu=1 .
+\]
+For $\lambda\ne(20)$ take $t_\lambda=\mu_\lambda h_\lambda$, $\mu_\lambda=10/\min(\lambda)$.
+Sum over subsets $S$ of labelled parts and write $s(S)$ for their total size.
+\[
+ w_\lambda=\frac{20}{3z_\lambda}
+ \left[\sum_S(-1)^{|S|}(1-s(S)/5)_+\right]^2,\qquad
+ K_m(h)=\sum_{\lambda\ne(20)}w_\lambda\frac{g(mt_\lambda)}{(m\mu_\lambda)^2}.
+\]
+\textbf{Bounds.} Rational feasible rows give upper bounds. Price the equations and minimize the remaining piecewise linear costs at row endpoints and knots for lower bounds.
+\end{frame}
+\end{document}

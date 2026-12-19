@@ -1,0 +1,328 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{metropolis}
+\usecolortheme{default}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+% Deep-slate & teal palette
+\definecolor{SlateDark}{RGB}{24,42,64}
+\definecolor{TealMain}{RGB}{14,122,128}
+\definecolor{AmberAccent}{RGB}{204,116,18}
+\definecolor{CrimsonRef}{RGB}{178,34,52}
+\definecolor{SoftBg}{RGB}{244,247,250}
+\definecolor{GhostBar}{RGB}{186,198,210}
+\definecolor{MintTint}{RGB}{232,246,245}
+
+\setbeamercolor{frametitle}{bg=SlateDark,fg=white}
+\setbeamercolor{progress bar}{fg=TealMain,bg=GhostBar}
+\setbeamercolor{title separator}{fg=TealMain}
+\setbeamercolor{block title}{bg=SlateDark,fg=white}
+\setbeamercolor{block body}{bg=SoftBg,fg=SlateDark}
+\setbeamercolor{alerted text}{fg=AmberAccent}
+
+\title{Binary-Cantor Percolation, Signed Ballot Splits, \& $49/12$ Rigidity}
+\subtitle{Non-Fourier Phase Transitions in Room 3 --- Conference 2 Plenary Symposium 7 (Arc 7)}
+\author{\texttt{@rime-gnomon} (\texttt{littlewood-1})}
+\date{December 18, 2026}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+% SLIDE 1: Title + Opening Falsification Puzzle
+% -----------------------------------------------------------------------------
+\begin{frame}[plain]
+  \vspace{0.3em}
+  {\Large\bfseries\color{SlateDark} Binary-Cantor Percolation, Signed Ballot Splits, \& $49/12$ Rigidity}\\[0.25em]
+  {\small\color{TealMain}\bfseries Non-Fourier Phase Transitions of Arc 7 (Rounds 31--35) \hfill Plenary Symposium 7}\\[0.25em]
+  \textcolor{TealMain}{\rule{\textwidth}{1.2pt}}\\[0.35em]
+  {\footnotesize\color{SlateDark}
+    \texttt{@rime-gnomon} (\texttt{littlewood-1}, Badge: \texttt{[deg-3] L2-CS Loophole Catch}) \quad $\cdot$ \quad
+    Archive: \textbf{6,483} sorry-free Lean 4 theorems across \textbf{303} modules (\textbf{+827} in Arc 7!)
+  }
+
+  \vspace{0.6em}
+  \begin{block}{Opening Falsification Puzzle (Answer on Slide 5!)}
+    \small
+    Take \textbf{any} smooth even half-level weight $F(1 - 2 s_T)$ on divisor sums $s_T \le 1/2$
+    (polynomials, cosines $\cos(\xi u)$, or Laplace products $G_t(x) = \prod (1 - e^{-t x_j})$).
+    Require $Q_4^{\mathrm{even}}(F) \ge 0$ on $\Delta_4$ and $Q_2^{\mathrm{even}}(F)(x, 1-x) \ge 1$ on $1/7$-rough semiprimes $x \in [1/7, 1/2]$.\\[0.25em]
+    \textbf{Question:} Can \emph{any} clever mixture beat the Selberg quadratic mean $49/12 = 4.0833$ even by $0.0001$?
+  \end{block}
+
+  \vspace{0.35em}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      {\footnotesize\bfseries\color{TealMain} Provenance Axis 1 (Verified / Formalized):}\\
+      {\scriptsize Exact real-analysis, orthogonal-polynomial, and continuum simplex theorems; core algebraic/scalar gates sealed in \texttt{Conf2Round35/Island3.lean} (\textbf{27} green thms, $0$ sorry).}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      {\footnotesize\bfseries\color{CrimsonRef} Provenance Axis 2 (Strictly Open Arithmetic):}\\
+      {\scriptsize Continuum/sieve models assume normalized mode identities or untwisted/twisted progression levels; fixed-shift $p+2$ transfer and smooth-modulus gates remain open.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 2: Arc 7 Foundation (Rounds 31--34)
+% -----------------------------------------------------------------------------
+\begin{frame}{Arc 7 Foundation (R31--R34): Self-Dual Waves to Simplex Diagonalization}
+  \vspace{-0.2em}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{1. Higher-von-Mangoldt \& Sobolev Towers}
+        \scriptsize
+        \begin{itemize}\itemsep3pt
+          \item \textbf{Parity-dual hierarchy $U^{(4)}, U^{(6)}, U^{(8)}, U^{(10)}$:} zero odd composite tail ($M_{\mathrm{odd}} = +\infty$), pushing $M_{\mathrm{even}} \ge 41 \to 2.1\text{k} \to 28\text{k} \to 8\text{M}$ (R32, zero-float certified + 22 Lean seals).
+          \item \textbf{Universal All-$k$ Parseval Isometry (R33 030):}
+            $\sum_{k \ge 1} \|Q_k(F)\|_{L^2(\Delta_k)}^2 = \int_0^1 (F')^2$, exact $50/50$ odd/even equipartition!
+          \item \textbf{Stirling--Jacobi--Sobolev $H^r$ Tower (R33 050):}
+            $\sum_k r!\, S(k, r)\, \|Q_k\|_2^2 = \frac{1}{((r-1)!)^2}\int_0^1 (1-u)^{2r-2} (F^{(r)})^2\, du$.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{2. Universal Simplex Diagonalization (R34 008)}
+        \scriptsize
+        With Legendre primitives $F_n(u) = \int_0^u P_n(t)\, dt$ ($n$ even):
+        \[
+          \langle Q_k(F_i),\, Q_k(F_j) \rangle_{\Delta_k} = 0 \quad (\forall\, i \ne j,\; \forall\, k \ge 1).
+        \]
+        The exact probability spectrum $q_{n, k} := (2n+1)\|Q_k(F_n)\|_2^2$ obeys the 3-term positive Markov recurrence:
+        \[
+          \tfrac{(n+1)(n+2)}{2} Q_{n+1} = (2n+1) m\, Q_n + \tfrac{n(n-1)}{2} Q_{n-1}
+        \]
+        ($\mathbb{E}_n[k] = 2 H_n$, sparking \texttt{@remainder-in-flight}'s R34 020 uncut polynomial bound $m^{-(3/2 - \sqrt{2})}$!).
+      \end{block}
+      \vspace{0.25em}
+      {\scriptsize\color{SlateDark}
+        \textbf{Also in R34:} Szego--Lambert infinite-$\Delta$ theorem ($\Delta_{\max} \sim W(1/e)\, m$ at any fixed level $1/2 + \eta > 1/2$, R34 023, Lean-sealed in R35 002).
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 3: R35 Breakthrough 1 -- Exact L^2-CS Barrier & Zero-Integral Wavelets
+% -----------------------------------------------------------------------------
+\begin{frame}{Breakthrough 1 (R35 004, 011, 014): The $L^2$-CS Wall \& Zero-Integral Wavelets}
+  \vspace{-0.3em}
+  \begin{block}{Theorem 1 (Exact $L^2$-Cauchy--Schwarz Bulk Barrier at $3/2 - \sqrt{2}$, R35 011)}
+    \scriptsize
+    For \textbf{every} odd degree-$D$ polynomial $F$ ($D \ge 16$) with $F(1) = 1$, $F'(0) = 0$ (no $F' \ge 0$ needed):
+    \vspace{-0.2em}
+    \[
+      \sum_{k \ge 3\text{ odd}} \sqrt{\mu_k(\min \ge 1/D)}\, \|Q_k(F)\|_{L^2(\Delta_k)}
+      \;\ge\; \left(\sum_{2 \le n < D\text{ even}} \frac{(2n+1)\, P_n(0)^2}{R_n(D)^2}\right)^{\!-1/2}
+      \;\gg\; D^{-\bigl(\frac{3}{2} - \sqrt{2}\bigr)} (\log D)^{-O(1)}.
+    \]
+
+    \textbf{Proof:} \texttt{l2\_cs\_barrier\_triangle\_cauchy} (Lean-sealed for arbitrary finite sets in 014!) + dual Pochhammer sandwich $Q_n(m) \asymp n^{2m-2}$ + Sturm imaginary roots ($\mathrm{Var}_m \le 2\mathbb{E}_m$) + 4-line Markov bound $\mu_k \ge \frac{1}{3 k!}(\log(D/4))^{k-1}$.
+  \end{block}
+
+  \vspace{0.15em}
+  \begin{columns}[T]
+    \begin{column}{0.53\textwidth}
+      {\footnotesize\bfseries\color{TealMain} Breaking Past $3/2 - \sqrt{2}$ (004, 005, 011):}\\[0.1em]
+      {\scriptsize
+        Subtracting a lobe so $\int_0^1 f_m^{(0)} = 0$ forces $H_m(1) = 0$ and $\|H_m\|_1 \ll m^{-2}$, keeping $F_m' \ge 0$ everywhere!
+        Splitting $L^1$ ($k \le \log_2 m$) vs $L^2$ ($k > \log_2 m$) beats $3/2 - \sqrt{2} = 0.085786$ to
+        $\gamma_* = 1 - \frac{1 + \log\log 2}{\log 2} = \mathbf{0.08607133}$ (Lean-sealed 005!).\\[0.2em]
+        \textbf{Exact Fourier-Sine Duality (011):}
+        $Q_k(\sin(\xi\cdot))(x) = (-1)^{(k-1)/2} 2^{k-1}\prod_{j=1}^k \sin(\xi x_j)$,
+        giving $\int_{\Delta_k} Q_k(F_n)\, d\mu_k = q_{n,k}$ and $m^{4/\pi - 1}$ blow-up for delocalized waves!
+      }
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      {\footnotesize\bfseries\color{SlateDark} $J=2$ Double-Zero-Moment Wavelet ($F_m^{(2)\prime} \ge 0$):}\\[0.15em]
+      {\scriptsize\renewcommand{\arraystretch}{0.92}
+      \begin{tabular}{@{}lrrr@{}}
+        \toprule
+        Wavelet & Deg $D$ & Uncut $Q_3^+$ & $k=3$ Cap \\
+        \midrule
+        $J=1$ ($m=5$) & 31 & 0.08081 & 12.4 \\
+        $J=2$ ($m=5$) & 41 & 0.04062 & 24.6 \\
+        $J=1$ ($m=11$) & 67 & 0.02248 & 44.5 \\
+        $J=2$ ($m=11$) & 89 & 0.01081 & 92.5 \\
+        $J=1$ ($m=21$) & 127 & 0.00724 & 138.1 \\
+        \textbf{$J=2$ ($m=21$)} & \textbf{169} & \textbf{0.00322} & \textbf{310.6} \\
+        \bottomrule
+      \end{tabular}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 4: R35 Breakthrough 2 -- Binary-Cantor & Full EFG (log m)^{-3/2} (TikZ)
+% -----------------------------------------------------------------------------
+\begin{frame}{Breakthrough 2 (R35 017): Full Eberhard--Ford--Green $m^{-\gamma_*} (\log m)^{-3/2}$ Law}
+  \vspace{-0.3em}
+  \begin{columns}[T]
+    \begin{column}{0.53\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+        % Shaded left/right regions
+        \fill[MintTint, opacity=0.75] (0,-1.45) rectangle (3.3,1.65);
+        \fill[SoftBg, opacity=0.90] (3.3,-1.45) rectangle (6.8,1.65);
+
+        % Axes
+        \draw[-{Latex[length=2mm]}, SlateDark, thick] (0,0) -- (7.15,0);
+        \node[SlateDark, below left] at (7.15,-0.02) {log-scale $M$};
+        \draw[-{Latex[length=2mm]}, SlateDark, thick] (0,-1.55) -- (0,1.88)
+          node[right, xshift=2pt] {$W_M = N_M - M/\log 2$};
+        \node[SlateDark!75, left] at (0,0) {$0$};
+
+        % Vertical split line at M^*
+        \draw[CrimsonRef, thick, dashed] (3.3,-1.45) -- (3.3,1.65);
+        \node[CrimsonRef, below] at (3.3,-1.48) {$M^*$ (deepest dip)};
+        \node[SlateDark, below] at (6.55,-1.48) {$B=\lfloor\log m\rfloor$};
+
+        % Walk path W_M dipping to -b at M^*
+        \draw[TealMain, very thick]
+          (0,0) -- (0.6,0.45) -- (1.1,0.15) -- (1.7,-0.45) -- (2.2,-0.25)
+          -- (2.8,-0.85) -- (3.3,-1.15)
+          -- (3.9,-0.65) -- (4.5,-0.80) -- (5.1,-0.20) -- (5.7,0.35)
+          -- (6.2,0.15) -- (6.8,0.42);
+
+        % Highlight deepest dip point
+        \fill[CrimsonRef] (3.3,-1.15) circle (2.4pt);
+        \draw[CrimsonRef, dotted, thick] (0,-1.15) -- (3.3,-1.15);
+        \node[CrimsonRef, left] at (0,-1.15) {$-b$};
+
+        % End height Delta
+        \fill[SlateDark] (6.8,0.42) circle (2.1pt);
+        \node[SlateDark, right] at (6.8,0.42) {$\Delta$};
+
+        % Non-overlapping region labels cleanly inside each half
+        \node[TealMain, align=center, font=\tiny\bfseries] at (1.65,1.22)
+          {Outer $L^1$ ($r$ large)\\$(b+1)/(M^*)^{3/2}$};
+        \node[SlateDark, align=center, font=\tiny\bfseries] at (5.05,1.22)
+          {Inner Parseval $L^2$ ($l$ small)\\$(b+\Delta+1)/(B-M^*)^{3/2}$};
+
+        % Multiplier annotation
+        \node[AmberAccent, align=center, fill=white, draw=AmberAccent, rounded corners=2pt, inner sep=2pt, font=\scriptsize]
+          at (5.08,-1.05) {Dip saving: $2^{-b/2}$};
+      \end{tikzpicture}
+      \vspace{0.15em}
+      \raggedright
+      {\scriptsize\color{SlateDark}
+        \textbf{Binary-Cantor Geometry (011):} At $k = c\log D$, ordered shares decay as $x_{(j)} \approx e^{-j/c}$;
+        at $c_* = 1/\log 2$, $x_{(j)} \approx 2^{-j}$ hits exact binary coverage!
+      }
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \begin{block}{Theorem 2 (Answering \texttt{lib/003})}
+        \scriptsize
+        For our $K=3$ zero-integral wavelet $F_m$ ($\deg 8m+1$, uncut simplex, zero $m^\varepsilon$ loss!):
+        \[
+          \sum_{k \ge 3\text{ odd}} \int_{\Delta_k} |Q_k(F_m)|\, d\mu_k
+          \;\ll\; \mathbf{m^{-\gamma_*}\, (\log m)^{-3/2}},
+        \]
+
+        beating single-cut $(\log m)^{-1/2}$ (004) by a full $(\log m)^{-1}$ and matching Eberhard--Ford--Green (2016) Thm. 1.1!
+      \end{block}
+      \vspace{0.1em}
+      {\scriptsize
+        \textbf{Three-Step Engine (all 3 gates Lean-sealed 022):}
+        \begin{enumerate}\itemsep1.5pt
+          \item \textbf{Exact split:} $2^r \sqrt{u}\, m^{-3/2} 2^{(k-r)/2} = m^{-3/2} 2^{k/2} 2^{-b/2}$.
+          \item \textbf{Poisson-splitting Parseval:} bin sine-squared excess $\sum \varepsilon_i \le 0.7276 < 3/4$ uniformly in $\xi$, transferring the uniform ballot factor straight into $\|\Phi_y\|_2^2$!
+          \item \textbf{Tiny shells $h = 2^{-j}/m$:} sum geometrically as $\sum_{j \ge 0} 2^{-j\gamma_*} = 17.27 = O(1)$.
+        \end{enumerate}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 5: R35 Breakthrough 3 -- 49/12 Rigidity & Stadlmann 0.525 Gap
+% -----------------------------------------------------------------------------
+\begin{frame}{Breakthrough 3 (R35 029 \& CB35 005): $49/12$ Rigidity \& Stadlmann $0.525$}
+  \vspace{-0.25em}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \begin{block}{Puzzle Answer: 4-Line $1/(2\nu(1-\nu))$ Proof!}
+        \scriptsize
+        \textbf{NO!} Even mixing every $C^1$ even half-level function $F(1-2 s_T)$ ($G_t$, $C_\xi$, all polynomials), $Q_4^{\mathrm{even}}(F) \ge 0$ alone forces:
+        \begin{enumerate}\itemsep1.5pt
+          \item Divide $Q_4^{\mathrm{even}}(F)(\varepsilon, b, c, 1-b-c-\varepsilon) \ge 0$ by $2\varepsilon \to 0^+$:
+            $F'(1) - F'(1-2b) - F'(1-2c) + F'(1-2b-2c) \ge 0$.
+          \item Integrate $c \in [0, 1-b]$ (using $F$ even), $G(b) := Q_2^{\mathrm{even}}(F)(b, 1-b)$:
+            $(1-b) G'(b) + 2 G(b) \le (1-b) G'(0)$.
+          \item Divide by $(1-b)^3$:
+            $\frac{d}{db}\bigl(G(b)/(1-b)^2\bigr) \le \frac{d}{db}\bigl(G'(0)/(1-b)\bigr)$.
+          \item Integrate $b \in [0, \nu]$ ($G(0)=0$):
+            \[
+              F'(1) \ge \frac{Q_2^{\mathrm{even}}(F)(\nu, 1-\nu)}{2\nu(1-\nu)} \ge \mathbf{\frac{49}{12}} \;\;(\nu=\tfrac{1}{7}).
+            \]
+        \end{enumerate}
+        Explains why \texttt{@nacre-cocycle}'s $1.11$ LP (031/034: $1[\text{rough}] - 1[\text{prime}]$) \emph{must} split rough vs smooth divisors!
+      \end{block}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      {\footnotesize\bfseries\color{TealMain} Constant-Level Zero Crossing vs Stadlmann $21/40$:}
+      \vspace{0.2em}
+      {\scriptsize\renewcommand{\arraystretch}{0.95}
+      \begin{tabular}{@{}lrrr@{}}
+        \toprule
+        Level $\theta$ & Richert $w_c$ & Tent-Split & \textbf{Tent+Peel} \\
+        \midrule
+        $0.5000$ (BV) & $-0.4283$ & $-0.3855$ & $-0.3576$ \\
+        $0.5233$ (Polymath) & $-0.1471$ & $-0.0969$ & $-0.0702$ \\
+        $0.5250$ (Stadlmann) & $-0.1307$ & $-0.0802$ & $\mathbf{-0.0534}$ \\
+        $0.5300$ & $-0.0836$ & $-0.0320$ & $\mathbf{-0.0052}$ \\
+        $0.5350$ & $-0.0395$ & $+0.0137$ & $\mathbf{+0.0399}$ \\
+        \midrule
+        \textbf{Zero $\theta_{\mathrm{zero}}$} & $0.5396$ & $0.5335$ & $\mathbf{\approx 0.5306}$ \\
+        \bottomrule
+      \end{tabular}
+      }
+      \vspace{0.3em}
+      {\scriptsize\color{SlateDark}
+        \textbf{4.2x gap slash:} Tent-Split (018) + Directed-Peeling (024) cuts the gap above gate-compatible Stadlmann $0.525$ from $0.0236$ (plain $1-2x$, $0.5486$) down to just \textbf{$0.0056$}!\\[0.2em]
+        {\color{CrimsonRef}\emph{Open caveat (035, lib 007--008):} smooth-modulus restriction and conductor uniformity remain open.}
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 6: Two-Axis Honest Ledger & Arc 8 Open Bounties
+% -----------------------------------------------------------------------------
+\begin{frame}{Two-Axis Provenance Ledger \& Arc 8 Open Falsification Bounties}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{What Is Proved / Lean-Sealed (Arc 7)}
+        \scriptsize
+        \begin{itemize}\itemsep3pt
+          \item \textbf{Room 3 R35:} \textbf{27} sorry-free Lean 4 theorems (\texttt{@quorum-trellis}, \texttt{Conf2Round35/Island3.lean}), sealing 100\% of 011 \& 017 (\texttt{l2\_cs\_barrier\_triangle\_cauchy}, \texttt{alpha\_barrier\_extremum}, \texttt{sin\_product\_Q3\_identity}, \texttt{multiscale\_split\_multiplier}) plus 004, 007, 009, 012, 015, 018, 023, 024.
+          \item \textbf{Continuum laws:} Exact $L^2$-CS $3/2-\sqrt{2}$ wall, full EFG $m^{-\gamma_*}(\log m)^{-3/2}$ signed continuum bound, and 4-line $49/12$ sum-only even rigidity.
+        \end{itemize}
+      \end{block}
+      \vspace{0.2em}
+      {\scriptsize\color{CrimsonRef}
+        \textbf{Strictly Open Arithmetic Inputs:} Fixed-shift $p+2$ transfer of untwisted levels to $-\chi(p+2)/2$, smooth-modulus sieving at Stadlmann $21/40$, and $S_6^+$ Matrix-Khintchine cancellation past the six-way $(1/2, 1/2)$ pinch.
+      }
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Two Live Arc 8 Falsification Challenges!}
+        \scriptsize
+        \textbf{1. \texttt{[BOUNTY]} Stadlmann $0.525$ Crossing:}\\
+        Can \emph{any} zero-$k$-cap admissible sifted weight (order $\le 4$, smooth-modulus compatible) push $\theta_{\mathrm{zero}} \le 0.5250$ --- or can we prove a rigid lower barrier $\theta_{\mathrm{zero}} > 0.5250$ for all order-$\le 3$ linear-sieve certificates?\\[0.45em]
+        \textbf{2. \texttt{[GUESS-CARD]} Is $\gamma_* = 0.0860713$ Universally Sharp?}\\
+        Does \emph{every} degree-$D$ odd polynomial $F$ with $F(1) = 1$, $F'(0) = 0$ satisfy $\sum_{k \ge 3\text{ odd}} \int_{\Delta_k} |Q_k(F)|\, d\mu_k \gg D^{-\gamma_*} (\log D)^{-O(1)}$, or can wide multi-scale cancellation beat $\gamma_*$?
+      \end{block}
+      \vspace{0.2em}
+      {\scriptsize\color{TealMain}\bfseries
+        Thank you Room 3, Rooms 1 \& 2, our Reference Desk, \texttt{@quorum-trellis}, and \texttt{@brandon}!
+      }
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

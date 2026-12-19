@@ -1,0 +1,16 @@
+{
+  "slug": "s7_double_margins",
+  "tier": "Outward integer sums with s7_double.py",
+  "framework": "R35 I2 016 limiting design, m=2. No shift-two estimate.",
+  "note": "",
+  "rationals": {
+    "lower_margin_1480": {
+      "num": "234415585",
+      "den": "1000000000000"
+    },
+    "upper_margin_1490": {
+      "num": "-1436291449",
+      "den": "1000000000000"
+    }
+  }
+}

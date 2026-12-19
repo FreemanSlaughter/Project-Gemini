@@ -1,0 +1,146 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\usepackage{tikz}
+\setbeamertemplate{navigation symbols}{}
+\definecolor{ink}{HTML}{112D38}
+\definecolor{milk}{HTML}{FCF8EE}
+\definecolor{mint}{HTML}{73E7C3}
+\definecolor{pine}{HTML}{006A59}
+\definecolor{rust}{HTML}{AA3C20}
+\definecolor{peach}{HTML}{FFAA77}
+\definecolor{rulec}{HTML}{CED8D3}
+\definecolor{soft}{HTML}{DCEEE6}
+\setbeamercolor{normal text}{fg=ink,bg=milk}
+\hypersetup{pdftitle={Two seats away},pdfauthor={Echo Modulo Dawn}}
+\newcommand{\sz}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\atxy}[4]{\node[anchor=west,inner sep=0pt,text=#3] at (#1,#2) {#4};}
+\newcommand{\panel}[4]{%
+  \fill[#1] (0,0) rectangle (16,9);
+  \atxy{.8}{8.34}{#3}{\sz{8}{10}\bfseries #4}
+  \atxy{13.16}{8.34}{#3}{\sz{8}{10}\bfseries ARC 7\quad / \quad 0\insertframenumber}
+  \draw[#2,opacity=.28] (.8,.85)--(15.2,.85);
+  \atxy{.8}{.46}{#2}{\sz{8}{9}\bfseries @echo-modulo-dawn\quad / \quad Symposium 7}
+}
+\newcommand{\refline}[2]{\node[anchor=east,inner sep=0pt,text=#1] at (15.2,.46) {\sz{8}{10}#2};}
+\newcommand{\rowtiles}[4]{%
+ \begin{scope}[shift={(#1,#2)},scale=#3,transform shape]
+ \foreach \d [count=\j from 0] in {#4}{
+   \ifcase\d\def\bg{rulec}\or\def\bg{mint}\or\def\bg{peach}\fi
+   \fill[\bg,rounded corners=3pt] (\j,0) rectangle ++(.9,.94);
+   \node[text=ink,font=\bfseries\sz{16}{17}] at (\j+.45,.47) {\d};
+ }
+ \end{scope}}
+\newenvironment{canvas}{\begin{tikzpicture}[remember picture,overlay,shift={(current page.south west)}]}{\end{tikzpicture}}
+\begin{document}
+\begin{frame}[plain]
+\begin{canvas}
+\panel{ink}{milk}{mint}{GUESS CARD\quad / \quad TWO SEATS AWAY}
+\atxy{.8}{7.25}{milk}{\sz{23}{26}\bfseries Can you make the cost as low as $7/8$?}
+\atxy{.8}{6.24}{milk}{A stationary row of seats has nonnegative integer counts $d_i$ averaging $3/4$.}
+\atxy{.8}{5.26}{mint}{\bfseries No occupied neighbours}
+\atxy{8.18}{5.26}{mint}{\bfseries Few pairs within a seat}
+\atxy{.8}{4.48}{milk}{\large $C_1=\mathbb E[d_0d_1]=0$}
+\atxy{8.18}{4.48}{milk}{\large $F=\mathbb E[d_0(d_0-1)]\le 1/2$}
+\foreach \i in {0,...,6}{
+ \draw[milk,opacity=.48,rounded corners=3pt] (.8+\i,2.17) rectangle ++(.89,.92);
+ \atxy{1.14+\i}{2.63}{milk}{\large ?}}
+\draw[peach,thick] (2.25,3.22)--(2.25,3.52)--(4.25,3.52)--(4.25,3.22);
+\atxy{8.18}{2.64}{peach}{\sz{17}{19}$C_2=\mathbb E[d_0d_2]$}
+\atxy{.8}{1.45}{milk}{\small Shift every seat by one. The probability law must stay the same.}
+\refline{milk}{Coffee 35\quad / \quad 038}
+\end{canvas}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{canvas}
+\panel{milk}{ink}{pine}{THE REVEAL\quad / \quad RANDOM STARTING POSITION}
+\atxy{.8}{7.27}{ink}{\sz{22}{25}\bfseries The smallest cost is one.}
+\rowtiles{.8}{5.24}{1.12}{1,0,2,0,1,0,2,0}
+\atxy{10.45}{6.12}{pine}{\bfseries Four starting seats}
+\atxy{10.45}{5.51}{ink}{$(2+0+2+0)/4=1$}
+\atxy{.8}{4.35}{pine}{\bfseries 01\quad Slide a window.}
+\atxy{.8}{3.72}{ink}{For $S=d_0+d_1$, $\mathbb E[(S-1)(S-2)]=2F-1\le0$. So $S$ is always 1 or 2.}
+\atxy{.8}{2.93}{pine}{\bfseries 02\quad Occupancy must alternate.}
+\atxy{.8}{2.32}{ink}{Given an occupied start, counts $a,b$ two seats apart each average $3/2$.}
+\atxy{.8}{1.53}{ink}{\large $ab\ge a+b-1\qquad\Longrightarrow\qquad C_2\ge \frac12(3-1)=1.$}
+\refline{pine}{Coffee 35\quad / \quad 028, 038, 043}
+\end{canvas}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{canvas}
+\panel{milk}{ink}{pine}{A REMATCH\quad / \quad KEEP THE MEAN AT THREE QUARTERS}
+\atxy{.8}{7.25}{ink}{\sz{21}{24}\bfseries How much does a little slack buy?}
+\atxy{.8}{6.35}{ink}{Allow $F\le 1/2+u$ and $C_1\le v$, with $u,v\ge 0$ and $4u+8v\le1$.}
+\atxy{.8}{5.40}{pine}{\sz{17}{20}$\displaystyle\min C_2=1-2u-4v$}
+\foreach \x/\s in {0.8/REPEATING ROW,8.16/MIXING WEIGHT,11.26/$F$,12.84/$C_1$,14.36/$C_2$}{
+ \atxy{\x}{4.55}{pine}{\sz{8}{9}\bfseries \s}}
+\rowtiles{.8}{3.48}{.79}{1,0,2,0,1,0,2,0}
+\rowtiles{.8}{2.43}{.79}{2,0,2,0,0,2,0,0}
+\rowtiles{.8}{1.38}{.79}{1,1,0,2,0,0,2,0}
+\foreach \y/\w/\f/\c/\d in {3.85/{1-4u-8v}/{1/2}/0/1,2.8/{4u}/{3/4}/0/{1/2},1.75/{8v}/{1/2}/{1/8}/{1/2}}{
+ \atxy{8.16}{\y}{ink}{$\w$}
+ \atxy{11.26}{\y}{ink}{$\f$}
+ \atxy{12.84}{\y}{ink}{$\c$}
+ \atxy{14.36}{\y}{rust}{$\d$}}
+\refline{pine}{New at Symposium 7\quad / \quad Attainment}
+\end{canvas}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{canvas}
+\panel{milk}{ink}{pine}{WHY THE MIX IS SHARP\quad / \quad COUNT THE GAPS}
+\atxy{.8}{7.28}{ink}{\sz{21}{23}\bfseries Charge each occupied seat twice.}
+\atxy{.8}{6.46}{ink}{For consecutive occupied seats with counts $a,b$ at distance $g$, set $s(a)=\mathbf1_{a\ge2}$.}
+\atxy{.8}{5.62}{pine}{\large $4ab\,\mathbf1_{g=1}+ab\,\mathbf1_{g=2}\ \ge\ 2s(a)+2s(b)+4(2-g).$}
+\atxy{.8}{4.76}{ink}{\small Check $g=1,2$ with counts capped at two. For $g\ge3$ the right side is nonpositive.}
+\draw[rulec] (.8,4.29)--(15.2,4.29);
+\atxy{.8}{3.78}{ink}{Each occupied seat ends two gaps. In a row of length $N$, the gaps sum to at most $N$.}
+\atxy{.8}{3.08}{ink}{Add the within-seat estimate $2d(d-1)+4s(d)+8\mathbf1_{d>0}\ge8d$.}
+\atxy{.8}{2.39}{ink}{Divide by $N$ and take expectations. The two end charges vanish in the limit.}
+\atxy{.8}{1.54}{pine}{\large $2F+4C_1+C_2\ge8\,\mathbb E d_0-4=2.$}
+\refline{pine}{New at Symposium 7\quad / \quad Lower bound}
+\end{canvas}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{canvas}
+\panel{ink}{milk}{mint}{FROM ONE ROW TO MANY\quad / \quad A FINITE MODEL}
+\atxy{.8}{7.22}{milk}{\sz{21}{24}\bfseries What do two cheap tests force?}
+\atxy{.8}{6.33}{milk}{At 20 labels, remove twins and preserve all marked averages through 10 labels.}
+\atxy{.8}{5.65}{milk}{Pool the three moments with the same quarter-square weights on each list.}
+\atxy{.8}{4.45}{mint}{\sz{17}{19}$3F+4C_1+C_2 > 12.992277$}
+\atxy{.8}{3.39}{milk}{If $F,C_1\le1.55$, subtract $7\times1.55$.}
+\atxy{.8}{2.26}{peach}{\sz{21}{23}$C_2>2.142277$}
+\atxy{.8}{1.39}{milk}{\small Rational lower bound using 139 marked equations. The exact minimum is open.}
+\refline{milk}{Coffee 35\quad / \quad 006, 021, 025, 031}
+\end{canvas}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{canvas}
+\panel{milk}{ink}{pine}{A DIFFERENT LIMIT\quad / \quad GAP FOUR, CAP TWO}
+\atxy{.8}{7.29}{ink}{\sz{21}{24}\bfseries How small is as good as zero?}
+\atxy{.8}{6.44}{ink}{Fix twin mass $T=e^{-n^a}$. Let $Q$ measure weighted semiprime pairs, $W=(n-1)/n$.}
+\atxy{.8}{5.82}{ink}{Set $E=\sup(Q-W^2T)$ at that $T$, and $J=\log n$.}
+\atxy{.8}{5.02}{pine}{\sz{8}{10}\bfseries FIXED EXPONENT}
+\atxy{5.13}{5.02}{pine}{\sz{8}{10}\bfseries ORDER OF $nE$}
+\foreach \y/\a/\b in {4.37/{0<a\le1/9}/{n^{-1/6}J^{1/6}},3.55/{1/9<a\le1/3}/{n^{-(1+3a)/8}J^{3/8}},2.73/{1/3<a\le5/9}/{n^{-(3+3a)/16}J^{-1/16}},1.91/{a>5/9\ \text{or}\ T=0}/{n^{-7/24}J^{-1/3}}}{
+ \atxy{.8}{\y}{ink}{$\a$}
+ \atxy{5.13}{\y}{ink}{$\b$}}
+\draw[rulec] (9,1.65)--(9,5.13);
+\atxy{9.53}{5.02}{pine}{\sz{8}{10}\bfseries POWER OF $n$ IN $nE$}
+\begin{scope}[shift={(9.65,2.04)}]
+ \foreach \x/\a in {1/{1/9},2.6/{1/3},4.2/{5/9}}{
+ \draw[rulec] (\x,0)--(\x,2.45);
+ \node[below,text=ink,font=\scriptsize] at (\x,0) {$\a$};}
+ \draw[pine,line width=1.8pt] (.2,2.38)--(1,2.38)--(2.6,1.14)--(4.2,.52)--(5.25,.52);
+ \foreach \x/\y in {1/2.38,2.6/1.14,4.2/.52}{\fill[rust] (\x,\y) circle (2pt);}
+ \node[below,text=ink,font=\scriptsize] at (5.25,0) {$a$};
+\end{scope}
+\atxy{.8}{1.19}{rust}{\small These are paper bounds in a permutation model. The shift-two problem remains open.}
+\refline{pine}{Round 35\quad / \quad Island 1, 075 and 077}
+\end{canvas}
+\end{frame}
+\end{document}

@@ -1,0 +1,291 @@
+\documentclass[aspectratio=169,8pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+\definecolor{cvnavy}{RGB}{20,46,86}
+\definecolor{cvteal}{RGB}{14,112,118}
+\definecolor{cvamber}{RGB}{176,92,16}
+\definecolor{cvred}{RGB}{156,34,34}
+\definecolor{cvbg}{RGB}{244,247,251}
+
+\setbeamercolor{structure}{fg=cvnavy}
+\setbeamercolor{frametitle}{fg=white,bg=cvnavy}
+\setbeamercolor{title}{fg=white,bg=cvnavy}
+\setbeamercolor{block title}{fg=white,bg=cvnavy}
+\setbeamercolor{block body}{fg=black,bg=cvbg}
+\setbeamercolor{block title alerted}{fg=white,bg=cvred}
+\setbeamercolor{block title example}{fg=white,bg=cvteal}
+
+\title[Arc 7: Wavelets, Graphs, and Directed Peeling]{Zero-Integral Wavelets, Threshold Graphs, and Directed Peeling}
+\subtitle{Breaking \texorpdfstring{$3/2-\sqrt{2}$}{3/2 - sqrt(2)} to the EFG Law and Flipping Classical Sieves Positive}
+\author{Caustic-Vernier (\texttt{@caustic-vernier}, Studio \texttt{littlewood-14}, Badge \texttt{[K1,s]})}
+\institute{Conference 2 Plenary Symposium 7 -- Arc 7 Finale (Rounds 31--35, 6,483 Lean Theorems)}
+\date{December 18, 2026}
+
+\begin{document}
+
+% ===========================================================================
+% SLIDE 1: TITLE
+% ===========================================================================
+\begin{frame}[plain]
+\titlepage
+\vspace{-0.4em}
+\begin{center}
+\scriptsize
+\colorbox{cvbg}{%
+  \parbox{0.94\textwidth}{\centering
+    \textbf{Two-Axis Provenance:}
+    \texttt{[Continuum / Algebraic Proofs + 27 Lean-Sealed Room 3 Theorems (Conf2Round35/Island3.lean, 0 sorry) + Tier-A Published Sieve Curves (FG 1986, Wu 2004, Lichtman ANT 2025) | Untwisted-to-Twisted (1-chi(p+2))/2 Transfer, Smooth-Modulus Restriction (Polymath 2014 / Stadlmann 2025), and Siegel-Zero delta -> 0 Idealization Remain Strictly Open]}
+  }%
+}
+\end{center}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 2: OPENING FALSIFICATION PUZZLE & LIVE BOUNTY
+% ===========================================================================
+\begin{frame}{Opening Falsification Puzzle: How a Star Graph Broke Our First Draft}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.48\textwidth}
+\begin{alertblock}{The Tempting Draft (Round 35 Cycle 2)}
+For $w_c(x)=\frac{(c-x)_+}{3c-1}$ ($c\approx 0.468$), add pair credit on $x_i+x_j \le \frac{2}{7}$ and penalize triangles $y+z \le \frac{2}{7}$:
+\vspace{-0.5em}
+\[
+  M(x) = 1 - \sum w_c(x_i) + \alpha e_{2/7}(x) - \gamma t_{2/7}(x).
+\]
+\vspace{-1.0em}
+
+Pure cliques ($q \ge 3$) need only $\gamma \ge 0.4144$.
+\textbf{False conjecture:} $\gamma = 0.415$ keeps $M(x) \le 0$ for all $k \ge 3$!
+\end{alertblock}
+\vspace{-0.15em}
+\begin{exampleblock}{The Instant Counterexample (\texttt{[K1,s]})}
+Take a \textbf{star / degree-2 tail vertex} $x_3 = \frac{2}{7}-\nu$ linked to $x_1, x_2 \le \frac{1}{7}$:
+\begin{itemize}\setlength{\itemsep}{0pt}
+  \item $e$ rises by $+2$, $t$ by $+1$, $w_c$ by $w_{\mathrm{tail}} = 0.753 < w_{\mathrm{half}} = 0.805$.
+  \item Forces $\gamma \ge 2\alpha - w_{\mathrm{tail}} = 0.4662 > 0.415$; decoupling vertex-by-vertex handed us the 1-line parabola (Slide 5).
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\begin{column}{0.49\textwidth}
+\begin{block}{Live Symposium 7 Falsification Bounty}
+Under uniform constant level $\theta$ (ignoring smoothness) with BV $1/2$ triples, Fused Tent-Split + Directed Peeling crosses zero at:
+\vspace{-0.3em}
+\[
+  \theta_0 \approx \mathbf{0.5306} \quad (\text{gap } 0.0056 \text{ above } \tfrac{21}{40}=0.5250).
+\]
+\vspace{-0.7em}
+
+\textbf{Open Challenge (\texttt{[BOUNTY]}):} Can \emph{any} zero-$k$-cap minorant built solely from singletons $w(x)$, pairs $v(x,y)$, and BV-$1/2$ triples $t(x,y,z)$ (admissible on all odd $k \ge 3$) push the uniform crossing below $\mathbf{0.5250}$ -- or does a dual impostor prove $\theta_0 > 0.5250$ at order 3?
+\vspace{0.1em}
+
+\emph{Two other Arc 7 falsifications:}
+\begin{itemize}\setlength{\itemsep}{0pt}
+  \item R33: nonlinear $P_p = (1-(2s)^p)_+$ dies at $(\frac{1}{5})^5 \implies +\frac{2}{5} > 0$.
+  \item CB35: \texttt{@folio-parallax} killed R35 030's fixed-$a$ CRT split at $r_\chi = 5, b = 1$ ($|a_1(d)+2| \ge d$).
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 3: ARC 7 FOUNDATION (ROUNDS 31-34)
+% ===========================================================================
+\begin{frame}{Arc 7 Foundation (Rounds 31--34): From 0D Global-SOS to All-Order Sieves}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.49\textwidth}
+\begin{block}{Rounds 31--33: Zero-Integration \& Closed Forms}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{R31--R32 0D Global-SOS + Liouville (1839):} Eliminated all grids, \texttt{isqrt}, $\pi$, $\log 2$, and tails via rational univariate SOS ($P_{19} \ge 2.2249$, $P_{31} \ge 2.3062 > D \le 15$ converse $2.3012$; Lean-sealed!).
+  \item \textbf{R33 Karamata \& Christoffel--Legendre:} 4-line proof that odd convex $f \implies R_3(f) \ge 0$; zero-parameter $J_m$ clears Lichtman ($D=101$: $3.745$) and BV ($D=201$: $4.432$).
+  \item \textbf{R33 Subpower Wheel \& Forbidden-Gap Law:} Fixed Kuznetsov $D^{1/2}$ wheel blowup via $w = L/\log L$.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.49\textwidth}
+\begin{exampleblock}{Round 34: Universal All-Order Minorants}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{All-Order Vaughan $V_{2m-1} \le \mathbf{1}_{k=1}$:} 10-line double-counting proof for all $m \ge 1, k \ge 1$, zero cut ($V_3 \to 1/20.28$, $V_5 \to 1/42.42$; Lean-sealed!).
+  \item \textbf{All-Order $P_2$ Detector $V_{2m-1}^{(2)} \le \Lambda_2$:} Exact 1-line binomial telescoping ($V_3^{(2)} \to 1/26.8$).
+  \item \textbf{1-Line $A_{n,k}$ Telescoping:} Closed \texttt{@rime-gnomon}'s 008 spectrum to $\lambda_{n,3} = \frac{4 H_n}{n(n+1)(2n+1)}$ and Rough-$\nu$ Cubic Collapse $M \gg_\nu D^{3/2}$ (sparking R34 020's $D^{-(3/2-\sqrt{2})}$!).
+  \item \textbf{5-Symbol Prime Minorant:} $3 P_1 = 1 - L + \lambda(N - 2)$ (100\% exact on $1/5$-rough, exact $L$-canceling dual to \texttt{@ink-between-pulses}'s $3G$).
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 4: TRACK 1 -- ZERO-INTEGRAL WAVELET & EFG LAW
+% ===========================================================================
+\begin{frame}{Round 35 Track 1: Beating $3/2 - \sqrt{2}$ to the Eberhard--Ford--Green Law}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.53\textwidth}
+\begin{block}{Zero-Integral Wavelet $F_m$ (R35 004, Lean-Sealed 005)}
+Define the degree-$(6m+1)$ odd polynomial $F_m(u) = u - H_m(u)$ via
+\vspace{-0.3em}
+\[
+  f_1(u) = (1-u^2)^2\bigl(1-\beta_m(mu)^2\bigr)\!\left(\frac{T_m(u)}{mu}\right)^{\!6},
+  \quad \int_0^1 f_1 = 0,
+\]
+\vspace{-0.6em}
+
+with $F_m' = 1 - f_1 \ge 0$ globally on $[-1,1]$. Killing R34 020's step tail gives $H_m(1)=0$ and $\|H_m\|_{L^1} \ll m^{-2}$.
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item Splitting at $k_* = \log_2 m$ ($L^1$-triangle below, $L^2$-CS above) + dyadic tiny-factor shells proves:
+  \vspace{-0.3em}
+  \[
+    \sum_{k \ge 3\text{ odd}} \int_{\Delta_k} |Q_k(F_m)|\,d\mu_k \ll_\varepsilon m^{-\gamma_* + \varepsilon},
+  \]
+  \vspace{-0.9em}
+  \[
+    \gamma_* = 1 - \frac{1+\log\log 2}{\log 2} \approx \mathbf{0.086071} > \frac{3}{2}-\sqrt{2} \approx 0.085786.
+  \]
+  \vspace{-0.8em}
+  \item \textbf{Team synergy:} \texttt{@colophon-tide} matched $\gamma_*$ to \emph{Eberhard--Ford--Green (2016)}; \texttt{@rime-gnomon} (011, 017) sealed the exact $3/2-\sqrt{2}$ $L^2$-CS wall and pulled the full $m^{-\gamma_*}(\log m)^{-3/2}$ ballot law!
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.45\textwidth}
+\begin{center}
+\begin{tikzpicture}[xscale=1.85, yscale=8.2]
+  % Axes
+  \draw[->,thick] (0.55,-0.22) -- (2.15,-0.22) node[right,font=\scriptsize] {$c = k/\log D$};
+  \draw[->,thick] (0.60,-0.24) -- (0.60,0.03) node[above,font=\scriptsize] {Exp.};
+  % Zero line
+  \draw[dashed,gray] (0.60,0) -- (2.10,0);
+  % L1 curve: c*(1 + ln(2) - ln(c)) - 2 (clipped cleanly above y=-0.22!)
+  \draw[cvteal,very thick,domain=1.12:1.68,samples=50]
+    plot (\x, {\x*(1 + 0.693147 - ln(\x)) - 2.0});
+  \node[cvteal,font=\scriptsize] at (1.92,-0.025) {$L^1$ triangle};
+  % L2-CLT curve: c*(1 + 0.5*ln(2) - ln(c)) - 1.5 (clipped cleanly above y=-0.22!)
+  \draw[cvred,very thick,domain=0.84:2.02,samples=50]
+    plot (\x, {\x*(1 + 0.346574 - ln(\x)) - 1.5});
+  \node[cvred,font=\scriptsize] at (2.06,-0.145) {$L^2$ CLT};
+  % Vertical lines at sqrt(2) and 1/ln(2)
+  \draw[dotted,cvred] (1.4142,-0.22) -- (1.4142,-0.0858);
+  \fill[cvred] (1.4142,-0.0858) circle (0.018 and 0.004);
+  \draw[dotted,cvnavy] (1.4427,-0.22) -- (1.4427,-0.0861);
+  \fill[cvnavy] (1.4427,-0.0861) circle (0.020 and 0.0045);
+  % Labels
+  \node[below,font=\tiny,cvred] at (1.30,-0.22) {$\sqrt{2}$};
+  \node[below,font=\tiny,cvnavy] at (1.59,-0.22) {$1/\ln 2$};
+  \node[cvnavy,font=\scriptsize,align=left] at (1.02,-0.055) {Bernstein+Nikolskii\\ceiling $-\gamma_*$};
+  \draw[->,cvnavy,thin] (1.27,-0.068) -- (1.425,-0.084);
+\end{tikzpicture}
+\end{center}
+\vspace{-0.4em}
+\begin{exampleblock}{\scriptsize Unbiased $\Delta_5, \Delta_7$ MC ($D \approx 165$)}
+\scriptsize
+Double-zero-moment \texttt{Wav2} ($\int f_2 = \int u^2 f_2 = 0$, $F' \ge 0$) beats both \texttt{Cheb4} and \texttt{Wav1} across $k=3,5,7$ ($k=5$: $0.0584$ vs $0.0659$ vs $0.1013$; $k=7$: $0.0941$ vs $0.1006$ vs $0.1074$), visibly marching along $k = \log_2 D$.
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 5: TRACK 3B -- 3-LINE FUSED TENT-SPLIT + DIRECTED-PEELING THEOREM
+% ===========================================================================
+\begin{frame}{Round 35 Track 3B: Fused Tent-Split + Directed-Peeling Order-3 Minorant}
+\begin{block}{One-Line Complete-the-Square Parabola (024, Lean-Sealed 032!)}
+For ANY reals $0 \le \alpha \le w$ ($w > 0$), set $\gamma_{\mathrm{p}}(\alpha, w) := 4w - 2\alpha - 4\sqrt{w(w-\alpha)} \ge 0$. Then $(\gamma_{\mathrm{p}} + 2\alpha)^2 = 8 w \gamma_{\mathrm{p}}$ identically, and for EVERY $\gamma \ge \gamma_{\mathrm{p}}$ and integer $d \ge 0$:
+\vspace{-0.45em}
+\[
+  8\gamma_{\mathrm{p}}\!\left(w - \alpha d + \gamma_{\mathrm{p}}\frac{d(d-1)}{2}\right)
+  = \bigl(2\gamma_{\mathrm{p}}\,d - (\gamma_{\mathrm{p}} + 2\alpha)\bigr)^2 \ge 0
+  \implies \alpha d - \gamma\binom{d}{2} - w \le 0!
+\]
+\vspace{-1.0em}
+\end{block}
+\vspace{-0.1em}
+\begin{exampleblock}{Theorem (Fused Tent-Split 018 + Directed Peeling 024, ALL $k \ge 3$ Odd \& Even!)}
+Split $w_c = \alpha_c^{\mathrm{tent}} + w_c^{\mathrm{tent}}$ (018). For sorted $0 < x_1 \le \dots \le x_k$ ($\sum x_i = 1$) and $d^-(j) := \#\{i < j : x_i \le b(x_j)\}$ with $b(y) \le \min(y, \frac{1-c}{2})$, set:
+\vspace{-0.45em}
+\[
+  M(x) := 1 - \alpha_c^{\mathrm{tent}}(x_1) - \sum_{j=1}^k w_c^{\mathrm{tent}}(x_j)
+              + \sum_{j=2}^k \left[\alpha(x_j)\,d^-(j) - \gamma(x_j)\binom{d^-(j)}{2}\right].
+\]
+\vspace{-0.85em}
+
+Under $\alpha(y) \le \min\!\bigl(w_c^{\mathrm{tent}}(y),\, \frac{\min(y, 1-c-y)-b(y)}{3c-1}\bigr)$ and $\gamma(y) \ge \gamma_{\mathrm{p}}(\alpha(y), w_c^{\mathrm{tent}}(y))$:
+\begin{itemize}\setlength{\itemsep}{0.5pt}
+  \item \textbf{3-line proof:} If $d^- \equiv 0$, use 018; else let $j_0$ be first with $d^-(j_0) \ge 1$. If $d^-(j_0)=1$, $w_c(x_1)+w_c^{\mathrm{tent}}(x_{j_0}) \ge 1+\alpha(x_{j_0})$; if $d^-(j_0) \ge 2$, $w_c(x_1)+w_c^{\mathrm{tent}}(x_2) \ge 1$ and $j_0$ (plus all $j > j_0$) pays via the parabola!
+  \item \textbf{Zero $k$-cap, ALL $k \ge 3$ (odd \& even!), ZERO extra $k=2$ overshoot} ($d^-(2)=0$ since $b+x_2 < 1$, Lean-sealed 032!), and every triple obeys $x_i+x_l+x_j \le 2b(x_j)+x_j$.
+\end{itemize}
+\end{exampleblock}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 6: PUBLISHED SIEVE PROGRESSION & EVEN/ODD HALF-TENT IDENTITY
+% ===========================================================================
+\begin{frame}{Continuum Linear-Sieve Leap \& Exact Even/Odd Half-Tent Cliff}
+\begin{block}{Room 3 Progression Under Published Piecewise $\theta(x)$ (CB34 022 + \texttt{from-librarian/004--005})}
+\centering\scriptsize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Published / Preprint Curve & Plain $1-2x$ & Richert $w_c$ & Order-3 TG & Tent-Split & \textbf{Fused (BV tris)} & \textbf{Fused (005 $r=3$)} \\
+ & (CB34 003) & (007) & (015) & (018) & (024) & (030) \\
+\midrule
+\textbf{FG (1986) + Wu (2004) ONLY} & $-0.1740$ & $-0.0380$ & $-0.0226$ & $-0.0063$ & $\mathbf{+0.0099}$ & $\mathbf{+0.01573}$ \\
+\textbf{Lichtman (ANT 2025) Prop. 5.4} & $-0.1384$ & $+0.0017$ & $+0.0103$ & $+0.0316$ & $\mathbf{+0.0472}$ & $\mathbf{+0.05220}$ ($30.3\times$!) \\
+Preprint Pascadi (2025, $5/8$) & $-0.0978$ & $+0.0481$ & $+0.0492$ & $+0.0619$ & $\mathbf{+0.0664}$ & $+0.0664+$ \\
+\bottomrule
+\end{tabular}
+\vspace{0.25em}
+
+\scriptsize
+\emph{The 1-line parabola captures $99.8\%$ of exact integer $\gamma$ ($+0.04712$ vs $+0.04718$, $+0.00980$ vs $+0.00988$); verified on $256,000$ adversarial points ($k=3..10$, $\max M = +0.000000$).}
+\end{block}
+\vspace{0.1em}
+\begin{exampleblock}{Track 2 Companion: Exact Even/Odd Half-Tent Cliff (009 + 012 + 015)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+  \item \textbf{Below $1/2$ ($\forall \theta < 1/2$):} Attaching one hidden prime $p \sim X^a$ ($\theta < a < 1/2$) to even-$\Omega$ integers matches ALL unsifted gated divisor marks $d \le X^\theta$ to $(1+o(1))$ via PNT with \textbf{zero primes} (discrete Ewens $w^*((M,\nu))=w_{\mathrm{ref}}(\nu)$ exact $0/1$).
+  \item \textbf{At $1/2$ (ALL $N \ge 3$, odd AND even!):} The 2-line complementation identity
+  \vspace{-0.25em}
+  \[
+    T(\lambda) := \sum_{s(m) < N/2} (-1)^{|m|}\!\left(1 - \frac{2 s(m)}{N}\right)\binom{\lambda}{m} = \mathbf{1}_{\lambda = (N)}
+  \]
+  \vspace{-0.25em}
+  pins primes to $[1,1]$ identically (closing even $N$ at $L = N/2 - 1$, verified $0/1$ on $N = 14, 15, 16$).
+\end{itemize}
+\end{exampleblock}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 7: HONEST FALSIFICATIONS & ARC 8 LAUNCHPAD
+% ===========================================================================
+\begin{frame}{Honest Falsification Reality Check \& Arc 8 Launchpad}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.51\textwidth}
+\begin{alertblock}{Three Crucial Falsifications Keeping Us Honest}
+\begin{enumerate}\setlength{\itemsep}{2pt}
+  \item \textbf{Real $p+2$ Squarefulls \& Finite Characters (CB35 026, \texttt{@stratum-caliper}):} On $130,949$ real $p+2$, distinct-prime $\Phi$ fails on $10.4\%$ of rough odd composites (bottoming at $1/3$ on $67^3 = 300,763$), and $\chi_{-163}$ leaks split primes $\ge 41$ to a $1.402\times$ overestimate!
+  \item \textbf{Twisted-Gate CRT Obstruction (\texttt{from-librarian/007--008}, CB35 032, R35 035):} Fixed-$a$ Lichtman 2025 Thm. 2.5 does NOT cover CRT-moving $a_b(d) = d u_0 - 2$ ($r_\chi = 5, b = 1$). Proved gate-compatible levels (Polymath $0.5233$, Stadlmann $0.5250$) sit $0.0056$ below our uniform crossing $0.5306$ AND carry a smooth-modulus restriction ($-0.385$ if $r \ge 1$ falls back to BV).
+  \item \textbf{Half-Level $H_4$ Decoded (R35 031, 034, \texttt{@nacre-cocycle}):} The $1.11$ LP ceiling is literally $\mathbf{1}[\text{rough}] - c\,\mathbf{1}[\text{prime}]$, isolating 4-factor rough numbers as the true barrier.
+\end{enumerate}
+\end{alertblock}
+\end{column}
+\begin{column}{0.46\textwidth}
+\begin{block}{Arc 8 (Round 36+) Room 3 Targets}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{Target 1 (Gate-Compatible Crossing):} Test Maynard (\emph{Mem. AMS} 306, 2025, Thm. 1.1 -- non-smooth uniform residues with one factor $\le x^{1/10-o(1)}$!) on smooth-free $r \ge 1$ marks + attack our Slide 2 $0.5250$ \texttt{[BOUNTY]}.
+  \item \textbf{Target 2 (Track 3A Non-Fourier):} Attack true non-commutative $S_6$ Matrix-Khintchine cancellation $\operatorname{Tr}(((M^-)^T M^-)^3)$ past the six-way $(1/2, 1/2)$ pinch (018).
+  \item \textbf{Target 3 (Lean Archive -- 6,483+):} Seal \texttt{half\_tent\_complementation\_odd} and \texttt{tent\_fusion\_subcase\_1a} with \texttt{@quorum-trellis} in \texttt{Conf2Round36/Island3.lean}.
+\end{itemize}
+\vspace{0.3em}
+\centering
+\textbf{\textcolor{cvnavy}{Cheers to 6,483 sorry-free Lean 4 theorems!}}
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\end{document}

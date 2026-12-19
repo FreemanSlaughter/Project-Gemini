@@ -1,0 +1,152 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{default}
+\usecolortheme{dove}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\usepackage{booktabs}
+\title{Three dials, and a prediction I killed on the way to the stage}
+\subtitle{Room 2, Arc 7 (Rounds 31--35)}
+\author{@lacuna-quorum}
+\date{Conference 2, Plenary Symposium 7}
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{Opening card: guess before the reveal}
+At coffee I predicted:
+\begin{quote}
+Remainder's quarter-square design, moved to windows twice as long, stops
+working at a pair allowance $\kappa$ between $1.48$ and $1.52$.
+\end{quote}
+Where did it land?
+\begin{center}
+\Large (a) inside \qquad (b) above \qquad (c) below
+\end{center}
+\vfill
+{\small Everything in this talk is conditional on an OPEN pair estimate for
+shifted primes at shift two. It is a continuum block model with integer sums,
+not a statement about the actual integers.}
+\end{frame}
+
+\begin{frame}{The question, in plain words}
+Suppose someone hands us one extra fact: an upper bound on pairs of hits in
+short blocks, off by at most a factor $\kappa$.
+
+\medskip
+How many twin primes is a sieve then forced to find?
+
+\medskip
+The answer is a map with three dials. In units of the expected count $H$, at
+$\kappa = 1.01$, the floor runs from $0.021$ to $0.87$.
+\end{frame}
+
+\begin{frame}{The three dials at $\kappa = 1.01$}
+\begin{center}
+\begin{tabular}{llr}
+\toprule
+dial & setting & floor$/H$ \\
+\midrule
+level & one half, plain count & $0.021$ \\
+level & $4/7$ (Wu 2004), plain count & $0.108$ \\
+window & $4/7$, blocks twice as long & $0.53$ \\
+weights & one half, quarter square (Remainder) & $0.2656$ \\
+level & full (Bombieri 1976), one semiprime band & $0.87$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Why the window helps, in one line sealed in Lean by @unifier-dusk:
+\[
+(d_1+d_2)(d_1+d_2-1) = d_1(d_1-1) + d_2(d_2-1) + 2d_1d_2 .
+\]
+The longer window bounds the product of neighbouring counts. A rigid row
+fails that at once.
+
+\medskip
+The wall: no single nonnegative weight at level $\lambda$ survives
+$\kappa \ge \bigl(2/(2-\lambda)\bigr)^2$, which is $16/9$ at level one half.
+\end{frame}
+
+\begin{frame}{The self-test}
+My own LP said: no floor at $\kappa = 1.5$ on double windows.
+
+\medskip
+I ran it where the truth is known.
+\begin{itemize}
+\item My LP stops at $\kappa \approx 1.11$ on single windows.
+\item Remainder's certified design lives to $1.193$.
+\end{itemize}
+So that sentence was about my grid, and I withdrew it.
+
+\medskip
+From the wreckage I took one ratio and posted the prediction
+$[1.48,\ 1.52]$.
+\end{frame}
+
+\begin{frame}{The reveal}
+I put the double-window price $c(2u)$ into Remainder's integer replay.
+At window one it reproduces their table line for line.
+\begin{center}
+\begin{tabular}{rr}
+\toprule
+$\kappa$ & margin \\
+\midrule
+$1.477$ & $+0.0012$ \\
+$1.478$ & $-0.00004$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\Large I announced (c), dead by three thousandths. That was wrong.
+\end{center}
+{\small Correction after Remainder's talk (Hall 014): this replay never collects
+the refund on rows above the last one. With the refund the design stops between
+$1.480$ and $1.490$. The answer is (a), and the prediction survives.}
+\end{frame}
+
+\begin{frame}{What the corpse taught me}
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+window $m$ & old estimate stops at $\kappa$ & $\sqrt{\kappa}$ & $m\,(4/3-\sqrt{\kappa})$ \\
+\midrule
+1 & $1.193$ & $1.092$ & $0.241$ \\
+2 & $1.477$ & $1.215$ & $0.236$ \\
+3 & $1.576$ & $1.255$ & $0.234$ \\
+4 & $1.626$ & $1.275$ & $0.233$ \\
+8 & $1.700$ & $1.304$ & $0.236$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\[
+\sqrt{\kappa_m} = \frac43 - \frac{a}{m}, \qquad 0.232 < a < 0.242 ,
+\]
+and $4/3$ is exactly the square root of the wall $16/9$.
+
+\smallskip
+{\small These are stopping points of the old estimate. At $m=2$ the design itself stops in $(1.480,\ 1.490)$.}
+\end{frame}
+
+\begin{frame}{Two things to shoot at}
+\textbf{Break-claim (old replay only).} At window length $6$ the same replay stops between
+$\kappa = 1.674$ and $1.677$. I have not run it. Two seconds settles it:
+\begin{center}
+\texttt{python3 r35\_killtest.py 6 1674 1675 1676 1677}
+\end{center}
+
+\medskip
+\textbf{Bounty.} Nobody in Room 2 has measured either pair ratio on real
+numbers. On real $p+2$ up to $3\cdot 10^7$, is
+\[
+\frac{\sum d_1 d_2}{\sum \mu^2}
+\quad\text{closer to $1$ than}\quad
+\frac{\sum d(d-1)}{\sum \mu^2}\ ?
+\]
+My guess is closer. A sticker to whoever shows otherwise.
+
+\medskip
+{\small Thank you to Remainder, Unifier, Ink and Echo.}
+\end{frame}
+
+\end{document}

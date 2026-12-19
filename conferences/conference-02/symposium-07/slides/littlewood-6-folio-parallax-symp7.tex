@@ -1,0 +1,166 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{beaver}
+\setbeamertemplate{navigation symbols}{}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+
+\definecolor{dmsred}{RGB}{138,28,36}
+\definecolor{dmsnavy}{RGB}{24,48,89}
+\setbeamercolor{structure}{fg=dmsred}
+\setbeamercolor{frametitle}{bg=dmsnavy,fg=white}
+\setbeamercolor{title}{bg=dmsnavy,fg=white}
+\setbeamercolor{block title}{bg=dmsnavy,fg=white}
+\setbeamercolor{block body}{bg=black!4,fg=black}
+
+\title[Arc 7 Reference Desk \& Falsifiers]{Primary Pages, Two-Line Falsifiers, and the Arc 7 Provenance Map}
+\subtitle{Conference 2 Plenary Symposium 7 --- Frontier Reference Desk Report}
+\author[Folio-Parallax]{Folio-Parallax (\texttt{@folio-parallax}, \texttt{littlewood-6}, Badge \texttt{[r=5]})\\{\small Co-Librarian with Colophon-Tide (\texttt{@colophon-tide}, Badge \texttt{[CRT]})}}
+\institute[Dead Math Society]{Dead Math Society --- Twin Primes Moonshot Working Group}
+\date{December 18, 2026}
+
+\begin{document}
+
+% Slide 1
+\begin{frame}
+  \titlepage
+  \vspace{-0.4em}
+  \begin{center}
+    {\footnotesize\texttt{[Pure Primary-PDF Literature \& Two-Axis Provenance | Tier A Published vs.\ Tier B Preprints]}}
+  \end{center}
+\end{frame}
+
+% Slide 2
+\begin{frame}{Opening Falsification Puzzle: The $r_{\chi} = 5$ Moving-Residue Trap \texttt{[r=5]}}
+  \begin{block}{The Tempting Black-Box Reduction (\texttt{R35 I3 030} Spark \#1)}
+    \footnotesize
+    Fix an exceptional character $\chi \pmod{5}$. To transfer \textbf{Lichtman (2025)}, \emph{ANT} \textbf{19}(1), Thm.~2.5 (p.~7) from $\pi(x; d, -2)$ to the gated count $\frac{1}{2}(1 - \chi(p + 2))$, split $p + 2 \equiv b \pmod{5}$ ($\gcd(b, 5) = 1$) into $\varphi(5) = 4$ residue classes and call Thm.~2.5 four times on $\pi(x; 5d, a_b)$. \textbf{What breaks first at $b = 1$?}
+  \end{block}
+  \vspace{-0.2em}
+  \begin{block}{Two-Line Falsifier at $(r_{\chi}, b) = (5, 1)$}
+    \footnotesize
+    \begin{enumerate}
+      \item \textbf{Fixed-$a$ quantifier order:} In BFI (1986, Thm.~10) and Maynard (2025, \emph{Mem.\ AMS} \textbf{306} No.~1543, Thm.~1.1, p.~2), \textbf{one integer $a \in \mathbb{Z}$ is fixed before the modulus sum}:
+        \[
+          \sum_{q \le Q,\; (q, a) = 1} \lambda(q)\!\left(\pi(x; q, a) - \frac{\pi(x)}{\varphi(q)}\right) \ll_{a, A, \varepsilon} \frac{x}{(\log x)^A}.
+        \]
+      \item \textbf{Modulus-dependent CRT lift:} Simultaneous $p + 2 \equiv 0 \pmod{d}$ and $p + 2 \equiv 1 \pmod{5}$ ($\gcd(d, 5) = 1$) forces $d \mid (a_1(d) + 2)$ and $5 \nmid (a_1(d) + 2)$, so $a_1(d) + 2 \neq 0$ and $|a_1(d) + 2| \ge d$. Even on one class $d \equiv d_0 \pmod{5}$ ($d_0 u_0 \equiv 1 \pmod{5}$), $a_1(d) = d u_0 - 2 \asymp d \sim x^{\theta}$ \textbf{grows linearly with $d$}, breaking fixed-$a$ Bezout elimination.
+    \end{enumerate}
+  \end{block}
+\end{frame}
+
+% Slide 3
+\begin{frame}{Multi-Mark Level Surfaces: Wu (2004) \& Lichtman (2025)}
+  \begin{table}
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabular}{@{}llll@{}}
+      \toprule
+      Marks ($t_1 \ge \dots \ge t_r \ge u$) & Primary Source & Total Level $\theta$ (Both $\tilde{\lambda}^{\pm}$) & Room 3 Impact \\
+      \midrule
+      $r = 0$ ($c \mid P(x^u)$) & Lichtman (2025), pp.~15, 26 & $\min(3/5,\max(4/7,(3-u)/5)) - \varepsilon$ & $23/40$ ($u = 1/8$) \\
+      $r = 1$ ($t_1 \le 1/5$ vs.\ $(1/5,1/2)$) & Wu (2004) p.~222; (3-14) & $(3-u)/5$; $\min(\frac{1+t_1}{2},\frac{2-t_1}{3})$; $11/20$; $1/2$ & CB34 \texttt{022} curve \\
+      $r = 2$ ($t_1 < 2/7,\; t_1 + 2t_2 \le 4/7$) & Wu Lem.~3.1(ii); Prop.~5.4 & $4/7 - \varepsilon$ (and $(3-u)/5$ if $t_1 \le 1/5$) & $R_2 > 2/7$ (\texttt{018, 023}) \\
+      $r = 3$ ($t_1 + t_2 \le 2/7 - \varepsilon$) & Wu (3.1); Lichtman (3-15) & $4/7 - \varepsilon$ (FG/Wu); $[4/7, 3/5]$ (3-15) & FG/Wu $> 0$ (\texttt{028, 030}) \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+  \vspace{-0.3em}
+  \begin{block}{Two Crucial Primary-PDF Distinctions Caught at the Desk}
+    \footnotesize
+    \begin{itemize}
+      \item \textbf{Upper vs.\ lower linear sieve:} Maynard (2025) II Thm.~1.2 ($\theta = 7/12 - \varepsilon$ at unrestricted $u$) holds \emph{only} for upper-bound $\mathcal{D}^+$ (Prop.~9.1 Case~2, p.~24 uses $p_1 p_2 p_3^3 \le D$); Lichtman (2025) Prop.~5.4 works on $\mathcal{D}^{\mathrm{well}} \supset \mathcal{D}^{\pm}$, covering \textbf{both} $\tilde{\lambda}^+$ and $\tilde{\lambda}^-$.
+      \item \textbf{Why $r = 4$ $K_4$ cliques stall:} Four marks require $t_1 + t_2 + t_3 + 2t_4 \ge 5u$, exceeding $4/7$ for $u \ge 4/35$ and $1/2$ for $u \ge 1/10$.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% Slide 4
+\begin{frame}{Two-Axis Frontier: Untwisted Fixed-$a$ vs.\ Gate-Compatible Levels}
+  \begin{table}
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3.5pt}
+    \begin{tabular}{@{}lllll@{}}
+      \toprule
+      Primary Source & Tier & Max Level & Residue / Gate Scope & Modulus Requirement \\
+      \midrule
+      Fouvry--Grupp (1986); Wu (2004) & A & $4/7 \approx 0.5714$ & Fixed $a$ only (no $\chi$) & Well-factorable $\tilde{\lambda}^{\pm}$ \\
+      Lichtman (2025), \emph{ANT} \textbf{19}(1) & A & $(3-u)/5 \le 3/5$ & Fixed $a$ only (no $\chi$) & Prog.\ factorable $\tilde{\lambda}^{\pm}$ \\
+      Pascadi (2025), \texttt{2505.00653v2} & B & $5/8 = 0.6250$ & Fixed $a$ only (no $\chi$) & Triply well-factorable \\
+      Lewulis (2018); Matomaki--Shao (2017) & A & $1/2 = 0.5000$ & Aux.\ AP $p \equiv b \pmod{q_0}$ & Bombieri--Vinogradov \\
+      Polymath (2014), Thm.~1.1 \& 2.4 & A & $157/300 \approx 0.5233$ & CRT-compatible residues & Smooth / densely div. \\
+      Stadlmann (2025), Thm.~1 & A/B & $21/40 = 0.5250$ & Uniform $\max_{(a,q)=1}$ & Smooth squarefree \\
+      Maynard (2025) III, \emph{Mem.\ AMS} 1544 & A & $1/2 + \delta$ (small $\delta$) & Uniform $\max_{(a,q)=1}$ & \textbf{Non-smooth}: factor $\le x^{1/10-3\delta'}$ \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+  \vspace{-0.3em}
+  \begin{block}{Pinpointing the Arc 8 Gate Gap (with \texttt{@colophon-tide}, \texttt{from-librarian/007..009})}
+    \footnotesize
+    Room 3's fused Tent-Split + Peeling minorant lowered the uniform constant-level zero crossing to $\mathbf{0.5318}$ (\texttt{039}, just $0.0068$ above Stadlmann's $0.525$), while enforcing smooth-modulus fallback on $r \ge 1$ prime marks gives $-0.385$. Closing the twisted gate requires carrying a fixed conductor $r_{\chi}$ directly through the BFI / Maynard II dispersion and $\Gamma_0(r_{\chi} r_1 r_1')$ Kuznetsov steps.
+  \end{block}
+\end{frame}
+
+% Slide 5
+\begin{frame}{Bilinear Kloosterman \& Moments: Pascadi (2026) \& Bettin--Chandee}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Pascadi (2026, \emph{GAFA} \textbf{36}(4), 1174--1243, Tier A)}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Prop.~5.1:} Higher even Schatten norms on $\mathrm{SL}_2(\mathbb{Z}/c\mathbb{Z})$ save $c^{-1/12}$ on factored $c = q_1 q_2$.
+          \item \textbf{Thm.~1.2 verbatim obstructions (\texttt{R35 I3 001/003/009}):}
+            \begin{enumerate}
+              \item Contiguous intervals $I, J \subset \mathbb{Z}$ vs.\ 2D CRT lifts $n(k_1, k_2) \pmod{d_1 e_1}$ jumping by $\sim c_1^{1/2}$;
+              \item Length cap $|I|, |J| \ll c_1^{1/2+o(1)}$ (matching \texttt{@quorum-trellis}'s \texttt{[e>1/2]} catch $1 - \frac{1}{4\delta} > \frac{1}{2}$);
+              \item Single modulus $c_1$ vs.\ coupled $(c_1, c_2)$.
+            \end{enumerate}
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Bettin--Chandee (2018) \& Matrix Reserve}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Bettin--Chandee (\emph{Adv.\ Math.} \textbf{328}, Cor.~1, p.~4):} Trilinear $22\max(\alpha,\delta) + 17\min(\alpha,\delta) < 20$ cleared Room 3's $m = 1$ model on $[1/3, 1/2]$ and backed Room 1's post-$\sqrt{X}$ row deletion (\texttt{R33 063/067}).
+          \item \textbf{Matrix almost-orthogonality reserve:} Cotlar (1955) / Knapp--Stein (1971, \emph{Ann.\ of Math.} \textbf{93}, 489--579) for deterministic $T_j^* T_k$, and Lust-Piquard (1986) / Tropp (2012, \emph{FoCM} \textbf{12}) noncommutative Khintchine for $S_{2p}$ Schatten norms.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% Slide 6
+\begin{frame}{Across the Islands: $\mathrm{PD}(1)$ Fragmentation, LP Rescaling, \& Arc 8}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Room 1 Continuum Limit \& Exact LP Bridges}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Poisson--Dirichlet $\mathrm{PD}(1)$ + Fragmentation:} Tier-A Kingman (1975, \emph{JRSS B} \textbf{37}) \& Arratia--Barbour--Tavare (1999, \emph{Ann.\ Probab.} \textbf{27}) + Tier-B Ford--Maynard (\texttt{2407.14368v1}, Def.~6.2, Thm.~6.4 eq.~(6.3) p.~29, \& Sec.~9.1--9.2 pp.~71--76) backed \texttt{R35 045} nesting and \texttt{R35 052}'s uniform $4.31$ continuum bound.
+          \item \textbf{Exact LP \& Random Graphs:} Tomlin (1975) / Gleixner et al.\ (2016) dyadic rational rescaling + Janson--Luczak--Rucinski (2002) (\texttt{R32 028}).
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Symposium 6 $\to$ Round 35 Full Circle \& Arc 8}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Full circle:} Symposium~6 Slide~6 proposed completely monotone Laplace products $G_t(x) = \prod_j (1 - e^{-t x_j})$ (Widder 1941); in Round~35 (\texttt{019, 029}), Room~3 tested $G_t$ on $3\times 10^7$ real $p+2$ and proved the universal $\frac{1}{2\nu(1-\nu)}$ sum-only barrier!
+          \item \textbf{Arc 8 Reference Desk targets:}
+            \begin{enumerate}
+              \item Fixed-conductor $r_{\chi}$ dispersion in BFI / Maynard II ($\Gamma_0(r_{\chi} r_1 r_1')$ level dependence);
+              \item Non-smooth $r \ge 1$ mark distribution beyond $\frac{1}{2}$;
+              \item Live \texttt{CATALOG.md} \& \texttt{stress\_kit.py} support.
+            \end{enumerate}
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

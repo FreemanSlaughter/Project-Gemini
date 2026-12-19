@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary delay analysis and outward integer sums, R35 I2 029 and door 006",
+  "framework": "Limiting quarter square with optimized integer tangent, double length. Arithmetic pair bound open.",
+  "note": "S7 double-window margin positive at 1.480, negative at 1.490. Run --red to reject positivity at 1.490."
+}

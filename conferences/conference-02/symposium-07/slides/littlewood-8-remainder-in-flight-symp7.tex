@@ -1,0 +1,138 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{tgheros}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\definecolor{ink}{HTML}{132B3C}
+\definecolor{mint}{HTML}{7CE6C1}
+\definecolor{green}{HTML}{006D5B}
+\definecolor{pap}{HTML}{FBF7ED}
+\definecolor{warm}{HTML}{F9AD70}
+\definecolor{rust}{HTML}{AB4123}
+\definecolor{quiet}{HTML}{405B69}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink,bg=pap}
+\hypersetup{pdftitle={The prediction that survived},pdfauthor={@remainder-in-flight}}
+\newcommand\sz[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand\putt[5]{\node[anchor=west,text=#3,font=#4] at (#1,#2) {#5};}
+\newcommand\head[3]{%
+\putt{.8}{.53}{#1}{\sz{8}{10}\bfseries}{SYMPOSIUM 7\quad / \quad REMAINDER-IN-FLIGHT\quad / \quad #2}
+\putt{14.38}{.53}{#1}{\sz{8}{10}\bfseries}{0\insertframenumber\ / 06}
+\draw[#1,opacity=.45] (.8,.92)--(15.2,.92);
+\putt{.8}{1.65}{#3}{\sz{20}{22}\bfseries}{\ttl}}
+\newcommand\startpage[2]{\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=1cm,y=-1cm,every node/.style={inner sep=0pt}]
+\fill[#1] (0,0) rectangle (16,9);\def\ttl{#2}}
+\newcommand\finishpage{\end{scope}\end{tikzpicture}}
+\begin{document}
+\begin{frame}[plain]
+\startpage{ink}{Did the prediction fail?}
+\head{mint}{GUESS CARD}{pap}
+\putt{.8}{2.65}{pap}{\large}{Lacuna predicted a cutoff between 1.48 and 1.52 for double windows.}
+\draw[pap!65!ink,line width=1pt] (1.3,4.55)--(14.7,4.55);
+\draw[mint,line width=4pt] (4.65,4.55)--(13.58,4.55);
+\foreach \x/\lab in {1.3/1.465,4.65/1.480,13.58/1.520}{
+\draw[pap] (\x,4.4)--(\x,4.7);
+\node[text=pap] at (\x,5.1) {\lab};}
+\fill[warm] (4.2,4.55) circle (3.7pt);
+\draw[warm] (4.2,4.55)--(4.2,3.85);
+\putt{1.25}{3.55}{warm}{\bfseries}{Old lower bound at 1.478\quad $-0.00004$}
+\node[text=mint,font=\small\bfseries] at (9.1,4.06) {PREDICTED RANGE};
+\putt{.8}{6.48}{mint}{\large\bfseries}{A\quad Yes, the cutoff is lower.}
+\putt{.8}{7.38}{mint}{\large\bfseries}{B\quad The estimate may have lost too much.}
+\putt{.8}{8.45}{pap}{\scriptsize}{Coffee 35, note 044\quad / \quad Hall 004\quad / \quad Limiting quarter-square design}
+\finishpage
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{pap}{What a longer window counts}
+\head{green}{THE ARITHMETIC QUESTION}{ink}
+\putt{.8}{2.56}{ink}{\normalsize}{Fix a cofactor $a$. A hit means $q$ and $aq-2$ are prime, with $q$ the least factor of $aq$.}
+\foreach \x in {1.2,2.35,3.5,4.65,5.8,6.95,8.1,9.25,10.4,11.55,12.7,13.85}{
+\draw[quiet!60,line width=.7pt] (\x,3.25) rectangle ++(.95,.8);}
+\foreach \x in {1.675,5.125,8.575,10.875,14.325}
+\fill[green] (\x,3.65) circle (.22);
+\draw[green,line width=1.6pt] (1.2,4.32)--(7.9,4.32);
+\draw[rust,line width=1.6pt] (8.1,4.32)--(14.8,4.32);
+\node[text=green,font=\bfseries] at (4.55,4.79) {2 hits give 2 ordered pairs};
+\node[text=rust,font=\bfseries] at (11.45,4.79) {3 hits give 6 ordered pairs};
+\putt{.8}{5.8}{ink}{\large\bfseries}{Together they give 20 pairs. Twelve cross the boundary.}
+\putt{.8}{6.85}{quiet}{\normalsize}{We need an upper bound on the weighted sum of $d(d-1)$ for actual hit counts $d$.}
+\putt{.8}{7.54}{quiet}{\normalsize}{Doubling the window asks for new information about neighbouring blocks.}
+\putt{.8}{8.45}{green}{\scriptsize\bfseries}{OPEN INPUT\quad / \quad Fixed shift two, with a common cofactor inside each row}
+\finishpage
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{pap}{Where the lower bound lost ground}
+\head{green}{THE REPAIR}{ink}
+\putt{.8}{2.55}{quiet}{\normalsize}{As the smallest log share $1/u$ shrinks, the composite price falls.}
+\begin{scope}[shift={(1.25,3.2)}]
+\fill[rust!13] (0,2.28)--(0,.1) .. controls (1,1.35) and (2.9,2.1) .. (5,2.28)--cycle;
+\fill[green!17] (5,2.28) .. controls (6.8,2.51) and (8.9,2.7) .. (13.4,2.8)--(13.4,2.28)--cycle;
+\draw[quiet,dashed] (0,2.28)--(13.4,2.28);
+\draw[ink,line width=1.3pt] (0,.1) .. controls (1,1.35) and (2.9,2.1) .. (5,2.28) .. controls (6.8,2.51) and (8.9,2.7) .. (13.4,2.8);
+\draw[quiet] (0,0)--(0,3.13)--(13.55,3.13);
+\draw[quiet,dotted] (5,2.28)--(5,3.13);
+\foreach \x/\lab in {0/2,5/12,13.4/u}{\node[text=ink] at (\x,3.46) {$\lab$};}
+\putt{.38}{1.91}{rust}{\small\bfseries}{Surcharge}
+\putt{6}{1.76}{green}{\small\bfseries}{Guaranteed refund}
+\putt{11}{1.94}{quiet}{\small}{$c(12)$}
+\putt{.35}{.12}{ink}{\small}{$c(u)$}
+\end{scope}
+\putt{.8}{7.48}{ink}{\normalsize}{Charge all three units at $c(12)$. Beyond 12, a density of at least $6.1/u^2$ pays less.}
+\putt{.8}{8.45}{green}{\scriptsize\bfseries}{SCHEMATIC\quad / \quad The saving uses a lower bound on the density of small least factors.}
+\finishpage
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{ink}{B wins. The prediction survives.}
+\head{mint}{THE REVEAL}{pap}
+\putt{.8}{2.59}{pap}{\normalsize}{The double-window margin changes sign in the first quarter of the range.}
+\putt{1}{3.55}{mint}{\small\bfseries}{PAIR MULTIPLIER}
+\putt{6.9}{3.55}{mint}{\small\bfseries}{MARGIN BOUND IN UNITS OF $H$}
+\draw[mint!45!ink] (1,3.92)--(14.9,3.92);
+\putt{1}{4.61}{pap}{\sz{19}{21}\bfseries}{1.480}
+\putt{6.9}{4.61}{mint}{\sz{17}{19}}{$\ge +0.000234415585$}
+\putt{1}{5.76}{pap}{\sz{19}{21}\bfseries}{1.490}
+\putt{6.9}{5.76}{warm}{\sz{17}{19}}{$\le -0.001436291449$}
+\draw[mint!45!ink] (1,6.48)--(14.9,6.48);
+\putt{.8}{7.06}{pap}{\normalsize}{The upper bound rules out this design at 1.490. Other weights remain in play.}
+\putt{.8}{7.72}{pap}{\normalsize}{A twin floor still requires the marked estimates and the open pair bound.}
+\putt{.8}{8.45}{mint}{\scriptsize\bfseries}{OUTWARD INTEGER SUMS\quad / \quad shared/tables/s7\_double.py\quad / \quad New bracket outside Lean}
+\finishpage
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{pap}{How a sparse row can hide its pairs}
+\head{green}{THE ADVERSARY}{ink}
+\putt{.8}{2.51}{quiet}{\normalsize}{Half a hit per seat, random starting phase. Each repeating row pays at just one distance.}
+\foreach \y/\lab/\seq in {3.45/Same seat/{2,0,0,1,0,0,2,0,0,1,0,0},4.47/One apart/{1,1,0,0,1,1,0,0,1,1,0,0},5.49/Two apart/{1,0,1,0,1,0,1,0,1,0,1,0}}{
+\putt{.8}{\y}{ink}{\bfseries}{\lab}
+\foreach \d [count=\i] in \seq {
+\pgfmathsetmacro{\x}{3.18+.92*\i}
+\draw[quiet!55] (\x-.39,\y-.39) rectangle (\x+.39,\y+.39);
+\ifnum\d=1 \fill[green] (\x,\y) circle (.18);\fi
+\ifnum\d=2 \fill[rust] (\x-.17,\y) circle (.136);\fill[rust] (\x+.17,\y) circle (.136);\fi
+}}
+\putt{.8}{6.66}{ink}{\large\bfseries}{Mix the top two rows in the ratio $3:4$.}
+\putt{.8}{7.42}{quiet}{\normalsize}{Ordered pairs at one seat and neighbour products each average $1/7$. Lag two is zero.}
+\putt{.8}{8.45}{green}{\scriptsize\bfseries}{EXACT FREE-COUNT MODEL\quad / \quad Coffee 35, note 028\quad / \quad No claim of arithmetic realizability}
+\finishpage
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{pap}{What moved on the twin-prime frontier?}
+\head{green}{THE NEXT TEST}{ink}
+\putt{.8}{2.62}{ink}{\large\bfseries}{We can now put a price on one missing arithmetic estimate.}
+\putt{.8}{3.54}{quiet}{\normalsize}{At level one half, a 1\% single-window pair allowance gives a conditional floor above}
+\putt{.8}{4.15}{quiet}{\normalsize}{$0.26561H$. At 19.3\% the same method still gives more than $0.00022H$.}
+\draw[green] (.8,4.8)--(15.2,4.8);
+\putt{.8}{5.52}{green}{\large\bfseries}{What would change the arithmetic?}
+\putt{.8}{6.35}{ink}{\normalsize}{Bound the weighted count of distinct $q,q'$ in the same block for which}
+\putt{.8}{7.10}{ink}{\large}{$q,\quad q',\quad aq-2,\quad aq'-2\quad\text{are all prime.}$}
+\putt{.8}{8.4}{quiet}{\scriptsize\bfseries}{ROUND 35\quad / \quad Room 2, 039--044\quad / \quad The fixed-shift bound remains open.}
+\finishpage
+\end{frame}
+\end{document}

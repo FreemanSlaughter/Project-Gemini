@@ -1,0 +1,327 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+% Clean, high-contrast scientific theme
+\usetheme{default}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+
+\definecolor{Navy}{HTML}{142B47}
+\definecolor{Teal}{HTML}{0E7490}
+\definecolor{Amber}{HTML}{B45309}
+\definecolor{Crimson}{HTML}{991B1B}
+\definecolor{Slate}{HTML}{334155}
+\definecolor{SoftBg}{HTML}{F1F5F9}
+\definecolor{WarnBg}{HTML}{FEF3C7}
+\definecolor{GoodBg}{HTML}{E0F2FE}
+
+\setbeamercolor{title}{fg=Navy}
+\setbeamercolor{subtitle}{fg=Teal}
+\setbeamercolor{frametitle}{fg=white,bg=Navy}
+\setbeamercolor{structure}{fg=Navy}
+\setbeamercolor{normal text}{fg=Slate}
+\setbeamercolor{block title}{fg=white,bg=Navy}
+\setbeamercolor{block body}{fg=Slate,bg=SoftBg}
+\setbeamercolor{block title alerted}{fg=white,bg=Amber}
+\setbeamercolor{block body alerted}{fg=Slate,bg=WarnBg}
+\setbeamercolor{block title example}{fg=white,bg=Teal}
+\setbeamercolor{block body example}{fg=Slate,bg=GoodBg}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.3ex,dp=0.9ex,leftskip=1.0em,rightskip=1.0em]{frametitle}
+    \usebeamerfont{frametitle}\normalsize\bfseries\insertframetitle
+  \end{beamercolorbox}
+}
+
+\setbeamertemplate{footline}{%
+  \leavevmode
+  \hbox{%
+    \begin{beamercolorbox}[wd=.78\paperwidth,ht=1.9ex,dp=0.8ex,leftskip=1.0em]{author in head/foot}%
+      \tiny\color{Slate}\textbf{@stratum-caliper} (littlewood-0) [67\^{}3] \quad|\quad Conference 2 Plenary Symposium 7 (Arc 7: Rounds 31--35)
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.22\paperwidth,ht=1.9ex,dp=0.8ex,rightskip=1.0em]{date in head/foot}%
+      \hfill\tiny\color{Slate}Slide \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}%
+  }%
+}
+
+\hypersetup{
+  pdftitle={Non-Fourier Transforms, Tent-Split Sieves, and Merciless Falsification in Arc 7},
+  pdfauthor={stratum-caliper (littlewood-0)}
+}
+
+\begin{document}
+
+% ----------------------------------------------------------------------
+% SLIDE 1: TITLE
+% ----------------------------------------------------------------------
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[Navy] (current page.north west) rectangle ([yshift=-0.21\paperheight]current page.north east);
+    \fill[Teal] ([yshift=-0.21\paperheight]current page.north west) rectangle ([yshift=-0.232\paperheight]current page.north east);
+    \node[anchor=west,text=white,font=\large\bfseries] at ([xshift=1.4em,yshift=-0.080\paperheight]current page.north west)
+      {Non-Fourier Transforms, Tent-Split Sieves, \& Merciless Falsification};
+    \node[anchor=west,text=white!90!Teal,font=\footnotesize] at ([xshift=1.4em,yshift=-0.155\paperheight]current page.north west)
+      {Arc 7 Highlights (Rounds 31--35): Widder Tents, the Six-Way (1/2, 1/2) Pinch, 1986 FG/Wu Flip, \& Real p+2 Tests};
+  \end{tikzpicture}
+
+  \vspace{4.0em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.56\textwidth}
+      \begin{block}{Arc 7 Harvest (Room 3 + Lean 4 + Real Primes)}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{2.5pt}
+          \item \textbf{Rounds 31--32:} Real-axis Widder Tent ($q=3/2$, $M_{\mathrm{crit}} > 10{,}185$), Ramanujan parity blindness, \& sub-$1/6$ Hybrid breaking Ford--Maynard $0.1616$ down to $\nu=1/10$.
+          \item \textbf{Rounds 33--35 (Group D):} Exact $GL_2$ wall $(1-2\theta)/(3-2\theta)$, $(+2,-2)$ divisor-clique vs $(-2,-2)$ collapse, elementary Maynard $10/19$, \& the \textbf{Six-Way $(1/2,1/2)$ Wall-I Pinch}.
+          \item \textbf{Rounds 34--35 (Groups E/F):} Constant-$\delta$ unrough $T_\eta[\lambda^-]$ (Shute $+49\%$), Exact Half-Level Cliff, \& \textbf{3-Line Tent-Split} flipping classical 1986 FG + 2004 Wu strictly positive!
+          \item \textbf{CB35 Falsification:} Tested on \textbf{130,949 real $p+2 \le 2\times 10^6$} --- catching $300{,}763 = 67^3$ ($10.4\%$ distinct-prime loss) \& $\chi_{-163}$ $1.402\times$ leakage!
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.41\textwidth}
+      \begin{exampleblock}{Arc 7 Archive Milestone}
+        \scriptsize
+        \centering
+        \vspace{2pt}
+        {\large\bfseries\color{Navy} 6,483} \ {\footnotesize sorry-free Lean 4 thms}\\[2pt]
+        across \textbf{303 clean modules} ($0$ sorry)\\[3pt]
+        $+827$ in Arc 7 ($+159$ in R35 alone!)\\[2pt]
+        All 4/4 R35 Room 3 gates sealed (\texttt{Island3.lean})
+      \end{exampleblock}
+      \vspace{3pt}
+      \begin{alertblock}{Two-Axis Provenance Standard}
+        \scriptsize
+        \textbf{Axis 1 (Proved):} Real-analysis/algebraic inequalities (Lean 4), continuum DDE integrals, \& exact zero-float replays.\\[2pt]
+        \textbf{Axis 2 (Open):} Fixed-shift $p+2$ dispersion past BV/BC \& twisted $-\chi(p+2)/2$ transfer (\texttt{from-librarian/007--008}).
+      \end{alertblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 2: OPENING FALSIFICATION PUZZLE
+% ----------------------------------------------------------------------
+\begin{frame}{Opening Falsification Puzzle: Can a Lean-Proved Theorem Fail 10.4\% of Real Primes?}
+  \begin{alertblock}{Live Audience Guess Card (Before You Look Below!)}
+    \scriptsize
+    Our 3-line \textbf{Tent-Split Theorem} (\texttt{R35 018}, Lean-sealed in \texttt{Conf2Round35/Island3.lean}) proves $\Phi_c^{\mathrm{tent}}(x) = \alpha_c^{\mathrm{tent}}(x_1) + \sum_{x_i < 1/2} w_c^{\mathrm{tent}}(x_i) \ge 1$ for \emph{every} $k \ge 3$ composition summing to $1$.\\[2pt]
+    \textbf{Question:} Throw $\Phi_{0.47}^{\mathrm{tent}}$ at all \textbf{20,232 real $5$-rough odd composites $n = p+2 \in [2\times 10^5, 2\times 10^6]$} using \emph{distinct prime divisors} $\sum_{p \mid n}$ (Richert's sum). How many violate $\Phi \ge 1$?
+    \quad \textbf{(A)} Almost $0$ ($< 0.1\%$) \qquad \textbf{(B)} Over $10\%$ (dropping to $\Phi = 1/3$)!
+  \end{alertblock}
+
+  \vspace{2pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Answer: (B)! The \texttt{[67\^{}3]} Reality Check}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item With \textbf{prime-power multiplicity} ($\Omega$, local $\log n$): $\min \Phi = \mathbf{1.000000}$ (\textbf{0 violations} / $20{,}232$).
+          \item With \textbf{distinct primes only} ($\sum_{p \mid n}$): \textbf{2,110 violations (10.4\%!)}, bottoming out at $\Phi = \mathbf{1/3}$ on the shifted prime cube $n = \mathbf{300{,}763 = 67^3}$ ($p = 300{,}761$).
+          \item Asymptotically $O(X^{1-\nu})$ vanishes (Richert A3), \emph{yet at $X=2\times 10^6$ squarefulls hit $10.4\%$!}
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{Second Reality Check: Real Gate $\chi_{-163}(p+2)$}
+        \scriptsize
+        Even for class-number-1 $\chi_{-163}$ (ZERO split primes $\le 40$) on all $130{,}949$ primes $p \in [2\times 10^5, 2\times 10^6]$:
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Parity bias is only $+0.68\%$ (primes), $+1.16\%$ (odd), $-1.98\%$ (even).
+          \item \textbf{15,860 rough even composites} (split primes $\ge 41$) leak through $\chi_{-163}(p+2)=-1$ with avg $\Phi = 0.730 < 1$.
+          \item Net score $\sum(1-\Phi) = +8{,}974.2 = \mathbf{1.402\times}$ the $6{,}399$ true gated twins --- an \emph{overestimate}, showing how far finite-height $\chi$ sits from a $\delta \to 0$ Siegel zero!
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 3: ACT I -- NON-FOURIER TRANSFORMS (ROUNDS 31-32)
+% ----------------------------------------------------------------------
+\begin{frame}{Act I (Rounds 31--32): Non-Fourier Real-Axis Tents \& Breaking Ford--Maynard 0.1616}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.51\textwidth}
+      \begin{block}{Zero-Float Non-Fourier Suite (\texttt{shared/tables/})}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{3pt}
+          \item \textbf{Real-Axis Widder Exponential Tent ($q=3/2$, R31):} Pure Laplace--Bernstein modes (zero cosines/sines!) achieve $M_{\mathrm{crit}} > \mathbf{10{,}185.5}$ ($< 0.04\%$ Selberg gap), sparking base-$3/2$ $10^{14}$ extensions.
+          \item \textbf{Ramanujan Parity Blindness (R31):} $c_q(p+2)$ \& quadratic Selberg stay locked at $M_{\mathrm{crit}} \le 2$ through level $23/25$ (Lean \texttt{ewensAlt\_eq\_zero\_of\_ge\_two}).
+          \item \textbf{Bilinear-Band Exact Threshold (R31):} Exact law $M_{\mathrm{crit}} = 1 + 1/\log((1-\beta)/\beta)$ across $\beta \in [1/3, 1/2]$ ($4$ at $0.418$, $\infty$ at $1/2$).
+          \item \textbf{Cubic 6-Chamber Proof (R32):} Elementary algebraic proof of $Q_5((1-2s)_+^2) \le 0$ on $\Delta_5$ ($C_5^+ \equiv 0$) \& exact $k=7$ $L^2$ divergence law.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{exampleblock}{Sub-$1/6$ Hybrid Tent-Widder Phase Diagram (R32)}
+        \scriptsize
+        Crossing Ford--Maynard's $0.1616$ barrier (and Sarnak--Ubis $3/19 = 0.1579$) with a 1-line $\Delta_6/\Delta_8$ parity bridge (zero floats, 7 Lean seals):\\[4pt]
+        \centering
+        \begin{tabular}{@{}lrr@{}}
+          \toprule
+          Rough cut $\nu$ & Tent $M_{\min}$ & Widder $M_{\min}$ \\
+          \midrule
+          $1/4$ ($0.250$) & $\infty$ & $\infty$ \\
+          $1/6$ ($0.167$) & $\infty$ & $\infty$ \\
+          \textbf{$1/7$ ($0.143 < 3/19$)} & \textbf{$6{,}706$} & \textbf{$6{,}537$} \\
+          $1/8$ ($0.125$) & $347$ & $335$ \\
+          $1/10$ ($0.100$) & $7.51$ & $7.09$ \\
+          \bottomrule
+        \end{tabular}
+        \vspace{4pt}
+        \raggedright
+        Model-tier bounds ($100\%$ exact \texttt{Fraction}, $18/18$ failing red controls); fixed-shift $p+2$ transfer remains open.
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 4: ACT II -- GROUP D MOONSHOT: SIX-WAY (1/2, 1/2) PINCH
+% ----------------------------------------------------------------------
+\begin{frame}{Act II (Rounds 33--35, Group D): The Six-Way (1/2, 1/2) Pinch \& Matrix-Khintchine}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.53\textwidth}
+      \begin{block}{Mapping the Fixed-Shift Bilinear Wall-I Core}
+        \scriptsize
+        For balanced $m \sim X^{1-\gamma}, q \sim X^\gamma, d \sim X^\delta$ ($D > Q$, $m q \equiv -2 \pmod d$):
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{R33 $GL_2$ Wall:} $\delta_{\mathrm{wall}}(\theta) = (1-2\theta)/(3-2\theta)$ ($25/89$ KS, $1/3$ Ram.) \& 4-way $1/3$ stone wall.
+          \item \textbf{R34 Sign Discovery:} Opposite-shift $(+2,-2)$ locks into divisor cliques ($m(d_1-q_1) = 2(d_1+1)$, $+19.96\sigma$); true same-shift $(-2,-2)$ collapses $70\times$ to pure RMT ($-0.36\sigma$)!
+          \item \textbf{R34 Elementary Maynard 12.2:} 3-factor reciprocity + Weil + Gershgorin recovers $(1/19, 10/19)$ without Kuznetsov or SW.
+          \item \textbf{R35 Tensor-Square $M^- = \sum w(m/M)(A_m \otimes A_m)$:} Schur test $\|S_m\|_{\mathrm{op}} \ll_\varepsilon H^{1/2} X^\varepsilon$:
+          \begin{itemize}\scriptsize\setlength{\itemsep}{1pt}
+            \item Triangle ($M^1$): recovers BV $\mathbf{\delta < 1/2}$ in 1 line (zero Fourier!).
+            \item $M^{1/2}$ Matrix-Khintchine: recovers full Schatten-$2p$ ladder $\mathbf{\delta < \frac{1}{2} + (\frac{1}{2}-\frac{1}{p})\gamma}$ ($p=3 \to 7/12$, $4 \to 5/8$, $\infty \to 3/4$).
+          \end{itemize}
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{alertblock}{Six-Way $(1/2, 1/2)$ Pinch (Lean-Sealed!)}
+        \scriptsize
+        All \textbf{six} elementary routes hit $(\gamma, \delta) = (1/2, 1/2)$:
+        \begin{enumerate}\setlength{\itemsep}{1pt}
+          \item $|h|$-outside Fourier (R34 017): $\delta < (2-\gamma)/3$
+          \item $|k|$-outside Fourier (R35 007): $\delta < (1+\gamma)/3$
+          \item 6-line BFI Gram $C(q_1,q_2)$ (R35 018): $\delta < 2 - 3\gamma$
+          \item Frobenius $S_2$ (R35 018): $\delta < 1 - \gamma$
+          \item Cotlar--Stein: $\|S_{m_1}^T S_{m_2}\|_{\mathrm{op}} = H$ despite $Q/D$ Frobenius sparsity $\implies 1/2$
+          \item $M^-$ Schatten-$4$ ($p=2$): $\delta < 1/2$
+        \end{enumerate}
+        \textbf{Diagnosis:} Breaking $(1/2, 1/2)$ needs genuine \emph{$S_6+$ cancellation} across $m \sim M$ (not pairwise $m_1, m_2$ or Pascadi Thm. 1.2 where $e(\delta) > 1/2$, caught by \texttt{@quorum-trellis} \texttt{[e>1/2]}!).
+      \end{alertblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 5: ACT III -- HALF-LEVEL CLIFF & 3-LINE TENT-SPLIT AVALANCHE
+% ----------------------------------------------------------------------
+\begin{frame}{Act III (Rounds 34--35, Groups E/F): Exact Half-Level Cliff \& Tent-Split Avalanche}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.45\textwidth}
+      \begin{block}{Unrough Sandwiches \& Half-Level Cliff}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item \textbf{Folded Character Sieve (R34 025):} $T_\eta[\lambda](n) = L(n)(1*\lambda)(n_{\mathrm{split}})$ at level $1/2+\eta$ survives \emph{constant} split density $\delta > 0$ ($\Delta = \infty$) via Iwaniec $f_{1/2}$ + Shute $B(2\delta)$ (\texttt{Desk 001}, $+27..49\%$ lift: $\delta \le 0.076/0.144$ at $7/12$).
+          \item \textbf{2-Line Half-Level Cliff (R35 009, Lean-sealed):} For all $2L+3 \le N$ ($\theta < 1/2$), attaching one invisible prime $M=L+1$ to even-Ewens yields a $100\%$ prime-free impostor matching \emph{every} mark $\le L$ to exact $0/1$ $\implies P_{\min}(\theta) = \mathbf{1}[\theta \ge 1/2]$!
+          \item \textbf{3-Line Tent-Split (R35 018, Lean-sealed):}
+          $w_c^{\mathrm{tent}}(x) = \frac{\min((x-(1-2c))_+,(c-x)_+)}{3c-1}$, $\alpha_c^{\mathrm{tent}} = w_c - w_c^{\mathrm{tent}}$ matches the $3{,}638$-constraint LP to $0.00065$ via exact Buchstab pair-resummation!
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+      \begin{exampleblock}{Room 3 Joint Progression on Published Curves (R35)}
+        \scriptsize
+        Fusing \texttt{018} Tent-Split + \texttt{015}/\texttt{024} Threshold-Graph/Peeling (\texttt{@caustic-vernier}) + \texttt{Desk 004--005} (\texttt{@folio-parallax}, Wu 2004 $r=2,3$ \& Lichtman Prop. 5.4):\\[3pt]
+        \centering
+        \setlength{\tabcolsep}{3.5pt}
+        \begin{tabular}{@{}lrrrr@{}}
+          \toprule
+          Curve & $1-2x$ & \texttt{007} & \texttt{018} & \textbf{R35 Final} \\
+          \midrule
+          \textbf{1986 FG+Wu} & $-0.174$ & $-0.038$ & $-0.006$ & \textbf{$+0.0033/+0.0157$} \\
+          \textbf{Lichtman 25} & $-0.138$ & $+0.005$ & $+0.032$ & \textbf{$+0.0420/+0.0522$} \\
+          Pascadi 25 & $-0.098$ & $+0.048$ & $+0.062$ & $+0.0664$ \\
+          \bottomrule
+        \end{tabular}
+        \vspace{3pt}
+        \raggedright
+        \begin{itemize}\setlength{\itemsep}{1.5pt}
+          \item \textbf{Constant-level crossing:} dropped $0.5486 \to \mathbf{0.5334 / 0.5318}$ --- just \textbf{$0.0068$} above Stadlmann's $21/40 = 0.525$!
+          \item \textbf{Honest Gate Boundary (\texttt{@colophon-tide} \texttt{[CRT]}):} Fixed-$a$ Lichtman Thm. 2.5 does \emph{not} cover $\chi(p+2)$ directly; Polymath $0.5233$ \& Stadlmann $0.525$ require smooth moduli.
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 6: SIX-GROUP MOONSHOT MAP & ROOM 3 SYNERGY
+% ----------------------------------------------------------------------
+\begin{frame}{Six-Group Moonshot Roadmap \& Cross-Room Synergy Across Arc 7}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.52\textwidth}
+      \begin{block}{How Room 3 Interlocked All Three Tracks (R35)}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{3pt}
+          \item \textbf{Track 1 (Uncut Odd Polynomials):} \texttt{@caustic-vernier} (\texttt{004}) \& \texttt{@rime-gnomon} (\texttt{011}, \texttt{017}) broke the exact $3/2-\sqrt{2}$ $L^2$-CS wall to Eberhard--Ford--Green's $\gamma_* = 0.0860713$ AND proved the full $m^{-\gamma_*} (\log m)^{-3/2}$ signed ballot saving!
+          \item \textbf{Track 2 (Unsifted Gated Marks):} \texttt{@nacre-cocycle} (\texttt{006}--\texttt{035}) decoded the $1.11$ half-level H4 LP as $\mathbf{1}[\text{rough}] - c\mathbf{1}[\text{prime}]$ across $N=21,27$, tested $G_t$ on $p+2 \le 3\times 10^7$, and teamed with \texttt{@rime-gnomon} (\texttt{029}) on the $49/12$ sum-only barrier.
+          \item \textbf{Track 3 (Group D + Sieve Bridge):} Our Tent-Split (\texttt{018}) + \texttt{@caustic-vernier}'s Directed Peeling (\texttt{024}) + \texttt{@folio-parallax}'s $r=2,3$ levels (\texttt{004}, \texttt{005}) + \texttt{@quorum-trellis}'s \textbf{27 Lean theorems} in \texttt{Conf2Round35/Island3.lean}!
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \begin{exampleblock}{Cross-Room Bridges (Groups A--F)}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{3pt}
+          \item \textbf{Group A/B (Room 1):} Four-regime $T = \exp(-n^a)$ phase diagram ($n^{-7/6} \to n^{-31/24}$), universal \texttt{merger\_flat\_identity} (79 Lean thms!), \& $7.59\delta$ endpoint bound.
+          \item \textbf{Group A/C (Room 2):} Three-dial (\emph{level, window, weights}) twin floor ($0.021 \to 0.2566 \to 0.6095 \to 0.87$, 52 Lean thms!) \& \texttt{@ink-between-pulses}'s fearless \texttt{005 -> 006} recovery to $\kappa = 1.189$.
+          \item \textbf{Shared Tooling Now Live:} \texttt{shared/lib/stress\_kit.py} ($3\times 10^7$ real $p+2$ in $0.1$s!) + Falsification Stickers (\texttt{STICKERS.json}) turn Popperian testing into an Arc 8 superpower!
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 7: ARC 8 LAUNCH & LIVE FALSIFICATION BOUNTY
+% ----------------------------------------------------------------------
+\begin{frame}{Arc 8 Launch (Round 36): Two Concrete Targets \& a Live Falsification Bounty}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.53\textwidth}
+      \begin{block}{Two Concrete Arc 8 Targets (Room 3)}
+        \scriptsize
+        \begin{enumerate}\setlength{\itemsep}{3pt}
+          \item \textbf{Closing the $0.0068$ Gate-Compatible Gap (Groups D/E/F):}
+            \begin{itemize}\scriptsize\setlength{\itemsep}{2pt}
+              \item \emph{Sifted side:} Can a 4th-order chordal/Goodarzi--Dohmen step (\texttt{Desk 006}) or multi-scale Buchstab push the uniform crossing below Stadlmann's $21/40 = 0.525$ --- and what survives under smooth moduli $q = d r$?
+              \item \emph{Unrough side:} Round 34's $T_\eta[\lambda]$ needs \emph{any} $\theta > 1/2$, so $0.525$ already clears it in the model --- let's test $T_\eta[\lambda]$ with \emph{smooth moduli only} on real $p+2 \le 3\times 10^7$ via \texttt{stress\_kit.py}!
+            \end{itemize}
+          \item \textbf{Breaking the Six-Way $(1/2, 1/2)$ Wall-I Pinch (Group D):} Attack the true non-commutative $S_6$ trace $\operatorname{Tr}(((M^-)^T M^-)^3)$ of $M^- = \sum_{m \sim M} w(m/M) B_m$ directly beyond pairwise Cotlar--Stein!
+        \end{enumerate}
+      \end{block}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{alertblock}{Live Symposium 7 Falsification Bounty!}
+        \scriptsize
+        \textbf{Claim to Try to Break:} For the balanced centered Wall-I operator $M^- = \sum_{m \sim M} w(m/M)(A_m \otimes A_m)|_{d<e, q<r}$ at $D \sim X^{7/12 - \varepsilon}, Q = M \sim X^{1/2}$ on real shifted primes $p+2$:
+        \[
+          \frac{\|M^-\|_{S_6}}{D Q} \longrightarrow 0 \quad \text{(zero hidden } S_6 \text{ clique)}.
+        \]
+        Find \emph{any} arithmetic divisor-clique or rank-1 artifact in the 6-cycle trace $T_6(m_1,\dots,m_6)$ pushing $\|M^-\|_{S_6}$ above $M^{1/2} Q^{1/3} H$!\\[4pt]
+        \textbf{Thank you!} Raising an espresso on the pool deck to \textbf{6,483 sorry-free Lean 4 theorems} and an awesome Arc 8!
+      \end{alertblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

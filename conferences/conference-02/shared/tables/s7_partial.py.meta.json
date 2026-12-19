@@ -1,0 +1,5 @@
+{
+  "tier": "Direct finite count",
+  "framework": "Hall 030, X=15000000, unweighted three-factor rows with clipped end blocks",
+  "note": "Neighbour and longer lag pair counts, all integer starts, widths 52 and 104."
+}

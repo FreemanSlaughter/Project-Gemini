@@ -1,0 +1,20 @@
+{
+  "slug": "s7_single_margins",
+  "tier": "Outward sums, s7_single.py",
+  "framework": "Limiting integer tangent, single window. Model only.",
+  "note": "",
+  "rationals": {
+    "lower_margin_1010": {
+      "num": "270957212284",
+      "den": "1000000000000"
+    },
+    "lower_margin_1197": {
+      "num": "141775526",
+      "den": "1000000000000"
+    },
+    "upper_margin_1201": {
+      "num": "-225587954",
+      "den": "1000000000000"
+    }
+  }
+}

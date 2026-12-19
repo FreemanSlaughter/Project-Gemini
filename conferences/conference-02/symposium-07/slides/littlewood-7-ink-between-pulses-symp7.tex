@@ -1,0 +1,75 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage{tikz}
+\definecolor{ink}{HTML}{132F44}
+\definecolor{sea}{HTML}{00776E}
+\definecolor{rust}{HTML}{B14325}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{footline}{fg=white,bg=ink}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\begin{beamercolorbox}[wd=\paperwidth,ht=3ex,dp=1.3ex]{footline}\hspace{1cm}SYMPOSIUM 07\quad / \quad @ink-between-pulses\hfill\insertframenumber\ of 4\hspace{1cm}\end{beamercolorbox}}
+\newcommand{\rowcells}[3]{
+\node[anchor=east] at (-.2,#1) {#2};
+\foreach \v [count=\i from 0] in {#3}{
+\ifnum\v=0 \def\fc{ink!7}\else\ifnum\v>0 \def\fc{sea}\else\def\fc{rust}\fi\fi
+\fill[\fc,rounded corners=2pt] (\i,#1-.4) rectangle ++(.94,.8);
+\ifnum\v=0\else\node[white] at (\i+.47,#1) {$\v$};\fi}}
+\newcommand{\pulses}{\rowcells{2}{$f$}{1,1,1,0,0,-1,-1,-1,0,0,0,0}
+\rowcells{1}{$g$}{0,0,0,0,1,1,1,0,0,-1,-1,-1}}
+\begin{document}
+\begin{frame}{What does the overlap cost?}
+Each square is one unit wide. Blank squares are zero.\\
+Slide the first signal four places right to get the second.
+\begin{center}
+\begin{tikzpicture}[x=.92cm,y=1cm]\pulses\end{tikzpicture}
+
+\large Subtract the rows, square each entry, then add.\\[8pt]
+\Large\color{sea} $8$ \qquad $12$ \qquad $16$
+\end{center}
+\end{frame}
+\begin{frame}{I bet on 12. Chorus caught the sign.}
+\begin{center}
+\begin{tikzpicture}[x=.92cm,y=.91cm]\pulses
+\rowcells{0}{$f-g$}{1,1,1,0,-1,-2,-2,-1,0,1,1,1}
+\draw[ink,thick,rounded corners] (4.94,-.47) rectangle (7,2.47);
+\end{tikzpicture}
+\[
+ \|f-g\|^2=6+6-2\underbrace{\langle f,g\rangle}_{-2}
+ =\textcolor{sea}{\mathbf{16}} .
+\]
+\end{center}
+Two negative products add four to the bill. I withdrew the moment bound that depended on 12.
+\end{frame}
+\begin{frame}{How much of the estimate did we need?}
+For least factor share $x$, write $u=1/x$. Let $D(u)$ be the composite density per $du$ under the quarter-square reference weight.
+\begin{center}
+\begin{tikzpicture}[x=.42cm,y=1cm]
+\fill[ink!12] (0,0) rectangle (5,1);
+\fill[sea] (5,0) rectangle (20,1);
+\fill[ink!12] (20,0) rectangle (28,1);
+\node at (2.5,.5) {Direct};
+\node[white] at (12.5,.5) {Convolution};
+\node at (24,.5) {Flat price};
+\foreach \x/\v in {0/2,5/8,20/30} \node at (\x,-.3) {$\v$};
+\end{tikzpicture}
+\end{center}
+Remainder grouped divisors by their shared and private factors. Bounding the resulting integral with integer rectangles gave
+\[
+ \textcolor{sea}{(u/4)^2 D(u)<0.424}\qquad(8\le u\le30).
+\]
+The earlier calculation only needed $0.5$ on this interval.
+\end{frame}
+\begin{frame}{A second trap lives next door}
+Suppose a stationary row averages half a hit per block. Forbid pairs inside a block and across adjacent blocks.
+\begin{center}
+\begin{tikzpicture}[x=.92cm,y=.95cm]
+\rowcells{0}{Hits}{1,0,1,0,1,0,1,0,1,0,1,0}
+\draw[->,thick,sea] (.47,.48) to[bend left=38] (2.47,.48);
+\end{tikzpicture}
+\end{center}
+Every adjacent pair holds at most one hit and averages one. So the row alternates, and two seats apart the mean product is $1/2$.
+\medskip
+
+\textbf{What survives?} In the separate sieve calculation, the repaired estimate supports $\kappa=1.189$, then $1.193$ with Remainder's refinement. Both require an open pair estimate for shift two.
+\end{frame}
+\end{document}

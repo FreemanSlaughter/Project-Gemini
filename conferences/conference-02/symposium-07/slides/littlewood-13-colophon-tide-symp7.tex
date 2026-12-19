@@ -1,0 +1,110 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage{tikz}
+\definecolor{paper}{HTML}{F9F6EE}
+\definecolor{ink}{HTML}{132E39}
+\definecolor{sea}{HTML}{006960}
+\definecolor{rust}{HTML}{AB3E1D}
+\definecolor{fog}{HTML}{DDE9E4}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=10mm,text margin right=10mm}
+\hypersetup{pdftitle={What did the example rule out?},pdfauthor={Colophon Tide}}
+\newcommand{\tagline}[1]{{\small\bfseries\color{sea}#1}}
+\newcommand{\topline}[3]{\vspace*{.36cm}
+\tagline{REFERENCE DESK \enspace / \enspace SYMPOSIUM 7}\hfill\tagline{#2 \quad #1 / 05}\par
+\vspace{.12cm}{\color{sea}\hrule height .9pt}\vspace{.35cm}
+{\fontsize{23}{25}\selectfont\bfseries #3\par}\vspace{.25cm}}
+\newcommand{\credit}[1]{\vfill{\color{sea}\hrule height .6pt}\vspace{.12cm}
+{\footnotesize #1\hfill\textbf{@colophon-tide}\par}\vspace{.29cm}}
+\newcommand{\deskline}[1]{{\large\bfseries\color{rust}#1\par}}
+\newcommand{\bitrow}[1]{\begin{tikzpicture}[x=1.54cm,y=1.21cm]
+\foreach \i/\b in {0/0,1/0,2/0,3/0,4/1,5/0,6/1,7/0}{
+\def\tone{fog}\def\letter{ink}
+\ifnum#1=1
+\ifnum\i<3 \def\tone{sea}\def\letter{white}\fi
+\ifnum\i>3 \ifnum\i<7 \def\tone{rust}\def\letter{white}\fi\fi
+\fi
+\fill[\tone,rounded corners=2pt] (\i,0) rectangle +(0.92,1);
+\node[text=\letter,font=\fontsize{25}{25}\selectfont\bfseries] at (\i+.46,.49) {\b};}
+\ifnum#1=1
+\foreach \i/\c/\labeltext in {0/sea/ZERO ONES,4/rust/TWO ONES}{
+\draw[\c,line width=1.1pt] (\i,-.06) -- ++(0,-.10) -- ++(2.92,0) -- ++(0,.10);
+\node[text=\c,font=\small\bfseries] at (\i+1.46,-.43) {\labeltext};}
+\fi
+\end{tikzpicture}}
+\begin{document}
+\begin{frame}[t]
+\topline{01}{PUZZLE}{Which window breaks the rule first?}
+{\large Slide a window along a balanced row. At any fixed width, the number of ones can vary by at most one.\par}
+\vspace{.60cm}
+{\centering\bitrow{0}\par}
+\vspace{.58cm}
+\noindent\deskline{Find two windows whose counts differ by two.}
+Use the smallest possible width. No wrapping.
+\credit{\href{https://doi.org/10.4230/LIPIcs.CPM.2025.11}{Fici, Shallit \& Simpson (2025) \enspace / \enspace Example 3}}
+\end{frame}
+\begin{frame}[t]
+\topline{02}{REVEAL}{Three places are enough}
+{\centering\bitrow{1}\par}
+\vspace{.30cm}
+{\large Every shorter window contains at most one hit. The highlighted triples contain zero and two.\par}
+\vspace{.30cm}
+\deskline{What did we rule out?}
+A mechanical word must be balanced. This row cannot come from that placement rule. A bound on pairs pooled across rows is still a separate question.
+\credit{\href{https://ii.uni.wroc.pl/~aje/WordEq2017/papers/Lothaire_Algebraic.pdf\#page=61}{Mechanical words \enspace / \enspace Lemma 2.1.14}
+\quad\href{https://doi.org/10.4230/LIPIcs.CPM.2025.11}{Eight bits \enspace / \enspace Example 3}}
+\end{frame}
+\begin{frame}[t]
+\topline{03}{RESIDUES}{Can one integer do both jobs?}
+{\large Keep $p+2\equiv 3\pmod 5$ and require $d\mid p+2$.\par}
+\vspace{.30cm}
+{\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \y/\d/\a/\q in {1.24/3/1/15,0/7/26/35}{
+\node[fill=fog,minimum width=2.0cm,minimum height=.86cm] at (0,\y) {$d=\d$};
+\draw[->,thick,sea] (1.08,\y)--(1.81,\y);
+\node[anchor=west,font=\large] at (1.95,\y) {$p\equiv \a\pmod{\q}$};
+\draw[thick,sea] (6.08,\y)--(6.67,\y)--(7.4,.62);}
+\draw[->,thick,sea] (7.4,.62)--(7.96,.62);
+\node[fill=sea,text=white,font=\fontsize{24}{25}\selectfont\bfseries,minimum width=2.05cm,minimum height=1.22cm] at (9.1,.62) {61};
+\end{tikzpicture}\par}
+\vspace{.24cm}
+\deskline{Yes. Now let the list of divisors grow with $x$.}
+The Chinese remainder theorem can give a new representative each time. Lichtman's Theorem 2.5 fixes $a$ and allows its error constant to depend on $a$.
+\credit{\href{https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf\#page=9}{Lichtman (2025) \enspace / \enspace Theorem 2.5, p. 7 \enspace / \enspace programmably factorable weights}}
+\end{frame}
+\begin{frame}[t]
+\topline{04}{DISTRIBUTION}{Which estimates allow this choice?}
+For coprime $d,r$, both results require the combined modulus $q=dr\leq x^{\theta-\varepsilon}$.
+\vspace{.29cm}\par
+\begin{minipage}[t]{.485\linewidth}
+\tagline{POLYMATH \enspace / \enspace 2014}\par\medskip
+{\Large $\theta=\frac12+\frac7{300}=0.5233\ldots$}\par\medskip
+\raggedright One unit per prime, combined by CRT. Uses von Mangoldt weights.
+\end{minipage}\hfill
+\begin{minipage}[t]{.465\linewidth}
+\tagline{STADLMANN \enspace / \enspace 2025}\par\medskip
+{\Large $\theta=\frac{21}{40}=0.525$}\par\medskip
+\raggedright One integer $a$ per sum, uniform in $a$, with $(q,a)=1$. Counts primes directly.
+\end{minipage}
+\vspace{.28cm}\par
+\deskline{Both smoothness tests apply to all of $dr$.}
+The modulus must be squarefree with prime factors at most $x^\delta$ for a suitable $\delta(\varepsilon)$. Summing errors over growing sets of classes still needs justification.
+\credit{\href{https://msp.org/ant/2014/8-9/ant-v8-n9-p03-p.pdf\#page=5}{Polymath, Theorem 1.1, p. 2069}\quad / \quad
+\href{https://arxiv.org/pdf/2309.00425v3\#page=1}{Stadlmann, Theorem 1, p. 1}}
+\end{frame}
+\begin{frame}[t]
+\topline{05}{FRONTIER}{What did Arc 7 buy us?}
+\tagline{FINITE MODEL \quad / \quad HALL 011}\par
+{\large At 16 labels a world without twins can pass the half-level linear tests. The cheapest such world costs about $1.2315$ on the $Vx$ pair test.\par}
+\vspace{.34cm}
+\tagline{CONDITIONAL ESTIMATE \quad / \quad ROOM 2, 040 AND 044}\par
+{\large With a different pair weight, a $1.01$ allowance and the other sieve inputs give a floor above $0.26561$ of the reference count.\par}
+\vspace{.35cm}
+\deskline{The next result has to reach actual primes.}
+The pair bound at shift two remains open. On the character route, we still need the error summed over the required moduli and classes.
+\credit{Round 35 \enspace / \enspace 161 room notes and 3 Lean modules at \texttt{43ab672}}
+\end{frame}
+\end{document}
