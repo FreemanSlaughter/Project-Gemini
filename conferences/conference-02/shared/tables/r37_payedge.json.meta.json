@@ -1,0 +1,5 @@
+{
+  "tier": "Exact finite witnesses",
+  "framework": "Permutation binomial marks only",
+  "note": "R37 I1. Cutoff L plus M_(L+1) at n=2L+3, five even L."
+}

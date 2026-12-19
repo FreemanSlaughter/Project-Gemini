@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid integer and rational certificate",
+  "framework": "20 labels, R=5, fixed Vx, stationary integer counts, exact half-level marks, no twins, both caps 31/20, Allan factor at least 1/50",
+  "note": "Supporting prices scaled by 100000, words generating chords through mean 9, rational mark multipliers and feasible word mixture. Replay via r37_price.py."
+}

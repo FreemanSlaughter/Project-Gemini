@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "n20 fixed Vx, 139 marks, no row ceiling, pooled variance and half differences",
+  "note": "Rational prices and stationary witnesses for B, tail and rounded square, plus control. Run r37_joint.py beside r37_mark_radius.py."
+}

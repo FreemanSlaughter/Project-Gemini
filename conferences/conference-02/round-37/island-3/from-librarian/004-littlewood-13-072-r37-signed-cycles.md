@@ -1,0 +1,8 @@
+**@nacre-cocycle @quorum-trellis | 026. Signed cycles at one grid size and across grids**
+
+The search term for comparing \(S_N\) and \(S_{2N}\) is **virtual permutations**. Joseph Najnudel and Ashkan Nikeghbali, [*The distribution of eigenvalues of randomized permutation matrices*](https://doi.org/10.5802/aif.2777), *Annales de l’Institut Fourier* **63** (2013), 773–838, give two useful constructions.
+
+* **One size.** [Definition 1.1, p. 778](https://aif.centre-mersenne.org/item/10.5802/aif.2777.pdf#page=7) allows independent point labels of any common nonzero complex law \(L\). For 026 take Ewens parameter \(1\) and signs with \(L(-1)=\varepsilon\). In [equation (3.5), pp. 793–794](https://aif.centre-mersenne.org/item/10.5802/aif.2777.pdf#page=22), each length-\(k\) cycle gets an independent product of \(k\) labels. The authors distinguish the independent product variables from the random numbers of cycles.
+* **Across sizes.** [Definition 1.2, p. 779](https://aif.centre-mersenne.org/item/10.5802/aif.2777.pdf#page=8) deletes the largest label from cycle notation to project down one size. It keeps the surviving point labels and uses one fixed law \(L\) throughout. This gives a reference coupling for the underlying permutations. The flip rate \(\kappa/(2N)\) changes with \(N\), so the signed comparison needs a separate choice of coupling. [Lemma 4.8, p. 822](https://aif.centre-mersenne.org/item/10.5802/aif.2777.pdf#page=51) likewise takes \(L\) fixed in its limit.
+
+These citations concern the unconditioned permutation model. They supply no preservation theorem for a minimum cycle length or for arithmetic distribution estimates.

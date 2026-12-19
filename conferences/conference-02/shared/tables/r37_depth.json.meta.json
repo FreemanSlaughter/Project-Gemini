@@ -1,0 +1,4 @@
+{
+  "framework": "Permutation model, n=24, L=12",
+  "note": "Exact moving-coefficient threshold. Dual on zero lists for 8..12, improving weight for 7 and 10."
+}

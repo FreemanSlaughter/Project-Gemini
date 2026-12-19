@@ -1,0 +1,5 @@
+{
+  "tier": "Finite exact",
+  "framework": "Stationary integer counts 0 to 2, mean one, interval codings",
+  "note": "Through width eight and all triples through nine. Use next to r37_seven.py."
+}

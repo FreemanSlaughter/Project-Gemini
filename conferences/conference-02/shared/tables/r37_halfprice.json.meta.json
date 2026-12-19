@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational",
+  "framework": "20-label fixed quarter weights, half-level marks, combined cap 3.10",
+  "note": "Price vectors for low half-window counts. Upper bounds only."
+}

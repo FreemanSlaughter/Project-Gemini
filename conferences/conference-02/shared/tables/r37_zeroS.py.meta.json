@@ -1,0 +1,5 @@
+{
+  "tier": "Paper + sampled probable primes",
+  "framework": "Stationary period-four mixtures, exact rational bounds",
+  "note": "R37 I1, 018 Poisson lift and empirical symmetrized couplings. Uses r37_repairings.json."
+}

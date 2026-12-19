@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid and sampled p+2",
+  "framework": "n=20, pooled F+E <= 3.10, 139 marks, no h ceiling. Saved histograms from r37_repairings.json.",
+  "note": "Eight-residue cosine upper for every empirical pairing and conditional lower for model. Replay beside r37_mark_radius.py."
+}

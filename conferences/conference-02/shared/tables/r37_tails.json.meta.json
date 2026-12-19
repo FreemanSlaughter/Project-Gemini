@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "Stationary n20, fixed Vx, 139 half-level marks, both pair caps 1.55",
+  "note": "Bounded indicator and rounded-square maxima, uniform error radii. Run with r37_mark_radius.py."
+}

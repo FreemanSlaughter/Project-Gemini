@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "n20 stationary twin-free Vx caps 1.55, local S=0 at 021 endpoints",
+  "note": "Reconstruct exact bounded tail endpoints from r37_raw.json. Read after r37_raw.py."
+}

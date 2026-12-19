@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid exact rational extrema",
+  "framework": "n=20 R5 Vx, marks sup error eps, twin deletion, caps F,E=1.55, complete starts or stationary",
+  "note": "B=max normalized D^2 on four rows given eps, eps=min mark error given B. h primal, y mark prices in r37_mark_radius.py setup order."
+}

@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `306` clean sorry-free Lean 4 modules (`6623` theorems/lemmas, `1006` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `309` clean sorry-free Lean 4 modules (`6767` theorems/lemmas, `1013` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -266,6 +266,8 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb32_insertion.py` | 2466 | Elementary exact finite comparisons | Soft factor-count tilt, three marked insertion identities and a one-sided margin |
 | `cb32_slack.json` | 1636 | Elementary algebra and exact rational comparisons | Sharp three-moment slack, two-node bound, insertion and divisor split for twins |
 | `cb32_slack.py` | 4640 | Elementary algebra and exact rational comparisons | Sharp three-moment slack, two-node bound, insertion and divisor split for twins |
+| `cb36_means.json` | 62930 | One grid, rational witness | CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2. |
+| `cb36_pay.csv` | 137927 | One grid, rational witness | CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2. |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1854,6 +1856,60 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r36_third.py` | 3875 | Finite rational certificate | Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json |
 | `r36_walls.py` | 2251 | Finite rational certificate | Four walls of the period catalogue and a forced cycle on 24 lists |
 | `r36_words.json` | 2820 | Finite rational certificate | Exact all-mean faces and optimal period cap 18 |
+| `r37_48.json` | 8943 | 48-label half-level permutation square | Length 13 and 22 coefficients added before normalizing by 169. Gain in units of 48 times mean. |
+| `r37_52.json` | 12650 | 52 labels, half-level permutation marks | 14 and 24 mark additions to K^2 before division by 196. |
+| `r37_D.json` | 1327 | Sampled probable primes | Histogram of abs(a+b-c-d) by part, from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl across all fo... |
+| `r37_allan.json` | 62764 | One-Grid rational witness | Allan factor 1/50 at width two. Entries [partition, [[period, [probability numerator, denominator]], ...]].... |
+| `r37_atmax.py` | 4015 | internal | Reconstruct exact bounded tail endpoints from r37_raw.json. Read after r37_raw.py. |
+| `r37_boundary.json` | 159541 | internal | Exact variance threshold brackets and a sufficient weighted ceiling on 56 zero-weight lists. Run r37_bounda... |
+| `r37_boundary.py` | 2367 | internal | Exact variance threshold brackets and a sufficient weighted ceiling on 56 zero-weight lists. Run r37_bounda... |
+| `r37_brackets.json` | 58280 | Finite rational bounds | Run r37_mark_radius.py alongside r37_brackets.json. m=3, limit=71/45 certifies a necessary condition for S... |
+| `r37_complete.json` | 37669 | internal | Exact bounds on uniform mark error at S >= -1 and both starred caps 1.55, n=12,16,20. |
+| `r37_complete.py` | 2878 | internal | Exact bounds on uniform mark error at S >= -1 and both starred caps 1.55, n=12,16,20. |
+| `r37_cosine.json` | 5001 | One-Grid and sampled p+2 | Eight-residue cosine upper for every empirical pairing and conditional lower for model. Replay beside r37_m... |
+| `r37_cosine.py` | 1383 | One-Grid and sampled p+2 | Eight-residue cosine upper for every empirical pairing and conditional lower for model. Replay beside r37_m... |
+| `r37_depth.json` | 4511 | Permutation model, n=24, L=12 | Exact moving-coefficient threshold. Dual on zero lists for 8..12, improving weight for 7 and 10. |
+| `r37_depth28.json` | 7793 | Permutation model, n=28, L=14 | Positive zero-list witness for 9..14, improving weight for 8 and 12. |
+| `r37_design.json` | 41055 | One-Grid | Sharp common pair allowances with design means, raw 4.98 or Poisson half totals. Replay next to r37_mark_ra... |
+| `r37_design_replay.py` | 1819 | One-Grid | Sharp common pair allowances with design means, raw 4.98 or Poisson half totals. Replay next to r37_mark_ra... |
+| `r37_eight.py` | 3414 | Finite exact | Through width eight and all triples through nine. Use next to r37_seven.py. |
+| `r37_half_bound.py` | 1094 | Exact rational | All integer counts replay for r37_halfprice.json with r37_mark_radius.py. |
+| `r37_halfprice.json` | 23603 | Exact rational | Price vectors for low half-window counts. Upper bounds only. |
+| `r37_histogram.py` | 1860 | Poisson laws of both halves and their total, unrestricted dependence | Exact rational interval calculation for the first ten totals and the sharp pooled tail probability. |
+| `r37_joint.json` | 63314 | internal | Rational prices and stationary witnesses for B, tail and rounded square, plus control. Run r37_joint.py bes... |
+| `r37_joint.py` | 3990 | internal | Rational prices and stationary witnesses for B, tail and rounded square, plus control. Run r37_joint.py bes... |
+| `r37_long.py` | 733 |  |  |
+| `r37_low.json` | 56680 | internal | Low total frequency plus raw square bounds. Run beside r37_mark_radius.py. |
+| `r37_low.py` | 1220 | internal | Low total frequency plus raw square bounds. Run beside r37_mark_radius.py. |
+| `r37_mark_radius.py` | 2138 | Finite rational bounds | Run r37_mark_radius.py alongside r37_brackets.json. m=3, limit=71/45 certifies a necessary condition for S... |
+| `r37_mean_replay.json` | 18096 | One-Grid rational lower bounds | Mark multipliers y, cost multiplier c for pooled mean ratio. Replay using r37_mean_replay.py. |
+| `r37_mean_replay.py` | 1305 | One-Grid replay | Use beside r37_mean_replay.json and r37_mark_radius.py |
+| `r37_pair.json` | 19221 | n=4R permutation square, 4<=R<=11 | Rational improvements moving only marks containing R+1 or 2R-2. Add to K^2 before normalizing. |
+| `r37_parity52.json` | 19920 | 52 labels, half-level permutation marks | Rational certificates of two paired-cycle inequalities via non-prime residual lists. |
+| `r37_payedge.json` | 14818 | Exact finite witnesses | R37 I1. Cutoff L plus M_(L+1) at n=2L+3, five even L. |
+| `r37_payedge_check.py` | 976 | Exact finite witnesses | R37 I1. Cutoff L plus M_(L+1) at n=2L+3, five even L. |
+| `r37_phases.py` | 2087 | Exact algebra on empirical counts | Quadrature signs and scores for 1,2,3 harmonics. Run beside r37_D.json. |
+| `r37_price.json` | 75108 | One-Grid integer and rational certificate | Supporting prices scaled by 100000, words generating chords through mean 9, rational mark multipliers and f... |
+| `r37_price.py` | 2496 | One-Grid replay | Run beside r37_price.json and r37_mark_radius.py with numpy. |
+| `r37_quadrature.py` | 2249 | Algebraic on sampled counts | Optimal supporting polynomials for each degree 1 through 6. Run beside r37_D.json. |
+| `r37_quarter.json` | 1812 | internal | One mark price for empty quarter-thinning and a two-moment score. Run r37_quarter.py beside r37_mark_radius... |
+| `r37_quarter.py` | 2346 | internal | One mark price for empty quarter-thinning and a two-moment score. Run r37_quarter.py beside r37_mark_radius... |
+| `r37_raw.json` | 51467 | One-Grid exact rational extrema | B=max normalized D^2 on four rows given eps, eps=min mark error given B. h primal, y mark prices in r37_mar... |
+| `r37_raw.py` | 2427 | One-Grid replay | Run with r37_raw.json and r37_mark_radius.py |
+| `r37_read4.py` | 1438 | internal | Four-row comparison for shared starts, with exact W. |
+| `r37_repairings.json` | 6364 | Real-p+2 sampled | R37 I2 003,006. Counts by row from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl. Integer couplings... |
+| `r37_repairings.py` | 1297 | Real-p+2 sampled | R37 I2 003,006. Counts by row from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl. Integer couplings... |
+| `r37_seven.py` | 3013 | Finite exact | Binary hull support, 10 and 25 integer graph checks, forced seven-letter support and square-wave gap. |
+| `r37_stat.json` | 105842 | internal | Mark error radius at S >= -1, F,C1 <= 1.55. Use with r36_lag2.cpp and r37_mark_radius.py. |
+| `r37_stat.py` | 1969 | internal | Mark error radius at S >= -1, F,C1 <= 1.55. Use with r36_lag2.cpp and r37_mark_radius.py. |
+| `r37_tails.json` | 103902 | internal | Bounded indicator and rounded-square maxima, uniform error radii. Run with r37_mark_radius.py. |
+| `r37_tails.py` | 1720 | internal | Bounded indicator and rounded-square maxima, uniform error radii. Run with r37_mark_radius.py. |
+| `r37_totals_only.json` | 54170 | One-Grid exact relaxation counterexample | Entries [partition, [[period of Y, [probability numerator, denominator]], ...]]. Uniform phase. Do not inte... |
+| `r37_tv_replay.json` | 10252 | One-Grid and sampled p+2 | Bounded scores and TV separation on pooled half histograms. Use next to r37_mark_radius.py and r37_repairin... |
+| `r37_tv_replay.py` | 1784 | One-Grid and sampled p+2 | Bounded scores and TV separation on pooled half histograms. Use next to r37_mark_radius.py and r37_repairin... |
+| `r37_var.json` | 21095 | internal | Door 002. Rational variance prices beside r37_mark_radius.py. |
+| `r37_var.py` | 850 | internal | Door 002. Rational variance prices beside r37_mark_radius.py. |
+| `r37_zeroS.py` | 3572 | Paper + sampled probable primes | R37 I1, 018 Poisson lift and empirical symmetrized couplings. Uses r37_repairings.json. |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
@@ -1904,6 +1960,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `arratia-tavare-1994-independent`: Richard Arratia and Simon Tavare, Independent Process Approximations for Random Combinatorial Structures, Advances in Mathematics 104 (1994), 90-15...
 - `banks-freiberg-tb-2015-consecutive`: William D. Banks, Tristan Freiberg, and Caroline L. Turnage-Butterbaugh | Consecutive primes in tuples | Acta Arith. 167(3) (2015), 261-266 | https...
 - `benjamini-gurel-gurevich-peled-k-wise`: Itai Benjamini, Ori Gurel-Gurevich, Ron Peled | On K-wise Independent Distributions and Boolean Functions | arXiv submission 2012-01-16 | Selected...
+- `benli-goel-twiss-zaman-2026`: Kubra Benli, Shivani Goel, Henry Twiss, and Asif Zaman | Explicit Deuring-Heilbronn phenomenon for Dirichlet L-functions | Proc. Amer. Math. Soc. 1...
 - `bessas-stefani-2025-nonlocal-bv`: Konstantinos Bessas and Giorgio Stefani, Non-local BV functions and a denoising model with L^1 fidelity, Advances in Calculus of Variations 18(1) (...
 - `bettin-chandee-trilinear`: Sandro Bettin and Vorrapan Chandee | Trilinear forms with Kloosterman fractions | arXiv: 1502.00769v1
 - `bharadwaj-rodgers-2026-large-prime-factors`: Abhishek Bharadwaj and Brad Rodgers, Large prime factors of well-distributed sequences. Canadian Mathematical Bulletin, First View, published onlin...
@@ -1911,6 +1968,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `broadhurst-ohlmeyer-2023-buchstab`: David Broadhurst and Stephan Ohlmeyer, Dickman multiple polylogarithms and the Lindemann-Furry letters | Preprint, 30 April 2023. https://arxiv.org...
 - `brown-halmos-shields-1965-cesaro`: Arlen Brown, P. R. Halmos and A. L. Shields, Cesaro operators, Acta Scientiarum Mathematicarum (Szeged) 26 (1965), 125-137. https://acta.bibl.u-sze...
 - `cantarella-shonkwiler-2016-random-walks`: Jason Cantarella and Clayton Shonkwiler | The symplectic geometry of closed equilateral random walks in 3-space
+- `church-ellenberg-farb-2015`: Thomas Church, Jordan S. Ellenberg, and Benson Farb | FI-modules and stability for representations of symmetric groups | Duke Math. J. 164(9) (2015...
 - `drucker-de-wolf-2011-graduate-survey`: Andrew Drucker and Ronald de Wolf, Quantum Proofs for Classical Theorems, Theory of Computing Library, Graduate Surveys 2 (2011), 1-54. https://the...
 - `dvoretzky-wald-wolfowitz-1951-vector-measures`: A. Dvoretzky, A. Wald and J. Wolfowitz | Relations among certain ranges of vector measures
 - `ebadi-2026-twin-reduction`: Hamed Ebadi, On the Proof of the Twin Prime Conjecture, arXiv:2612.25640v1, submitted 15 December 2026 | https://arxiv.org/pdf/2612.25640 | Fetched...
@@ -1998,6 +2056,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `reichardt-2026-pintz-maynard`: Jasper Ben Reichardt | Pintz's parity theorem via Maynard's sieve: lambda(p+d) = -1 for some even 0 < | d | <= 12
 - `rockafellar-1969-elementary-vectors`: R. T. Rockafellar, The Elementary Vectors of a Subspace of R^N, in Combinatorial Mathematics and its Applications, University of North Carolina Pre...
 - `roeling-2026-neuralcert`: Mark Patrick Roeling | NeuralCert: certified computational discovery of extremal mathematical constructions | arXiv:2609.30296v1 posted 2026-09-14...
+- `sachpazis-2026-siegel`: Stelios Sachpazis | Primes in arithmetic progressions under the presence of Landau-Siegel zeroes | arXiv:2511.16452v2 (Sep 2026 preprint, listed as...
 - `sagara-2019-saturated-measure-spaces`: Nobusumi Sagara | Decomposability, Convexity and Continuous Linear Operators in L^1(mu,E): The Case for Saturated Measure Spaces
 - `sarajian-weingartner-2025`: Garo Sarajian and Andreas Weingartner | An extension of smooth numbers: multiple dense divisibility | 2025 (first posting) | https://arxiv.org/abs/...
 - `sawin-shusterman-2022`: Will Sawin and Mark Shusterman | On the Chowla and twin primes conjectures over F_q[T] | arXiv: 1808.04001v2
@@ -2014,10 +2073,13 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `tao-teravainen-1708.02610`: Terence Tao and Joni Teravainen | The structure of logarithmically averaged correlations of multiplicative functions, with applications to the Chow...
 - `tao-teravainen-siegel-zero`: Terence Tao and Joni Teravainen | The Hardy-Littlewood-Chowla conjecture in the presence of a Siegel zero | arXiv:2109.06291v2
 - `thorner-2014-chebotarev`: Jesse Thorner | Bounded gaps between primes in Chebotarev sets | Res. Math. Sci. 1 (2014), Art. 4 | https://arxiv.org/pdf/1401.6677
+- `thorner-zaman-2024-forum-math`: Jesse Thorner and Asif Zaman | An explicit version of Bombieri's log-free density estimate and Sarkozy's theorem for shifted primes | Forum Math. 3...
+- `thorner-zaman-2024-mathz`: Jesse Thorner and Asif Zaman | Refinements to the prime number theorem for arithmetic progressions | Math. Z. 306 (2024), Article 54 (DOI: 10.1007/...
 - `vatwani-wong-2017-chebotarev`: Akshaa Vatwani and Peng-Jie Wong, Patterns of primes in Chebotarev sets, IJNT 13 (2017) 1651-1677, DOI 10.1142/S1793042117500956 | https://www-math...
 - `wan-wang-2011-spin`: Jinkui Wan and Weiqiang Wang, Lectures on spin representation theory of symmetric groups, arXiv:1110.0263v2, 14 December 2011. Section 3.4, pp. 12-...
 - `wang-dilation-2026`: Liang Wang, Why expansion methods for Chowla do not reach twin primes: a method-limitation theorem and an explicit parity compiler | Zenodo preprin...
 - `wang-wang-2011-mixability`: Bin Wang and Ruodu Wang | The Complete Mixability and Convex Minimization Problems with Monotone Marginal Densities | Journal of Multivariate Analy...
+- `willerton-2015-legendre-fenchel`: Simon Willerton | The Legendre-Fenchel transform from a category theoretic perspective | Theory and Applications of Categories 30 (2015), No. 54, 1...
 - `wu-double-sieve-1`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem | arXiv: 0705.1652v1
 - `wu-double-sieve-2`: Jie Wu | Chen's double sieve, Goldbach's conjecture and the twin prime problem, 2 | arXiv: 0709.3764v1
 

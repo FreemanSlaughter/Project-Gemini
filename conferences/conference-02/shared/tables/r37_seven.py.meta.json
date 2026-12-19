@@ -1,0 +1,5 @@
+{
+  "tier": "Finite exact",
+  "framework": "Stationary counts 0,1,2 at mean one. Widths 2 to 7.",
+  "note": "Binary hull support, 10 and 25 integer graph checks, forced seven-letter support and square-wave gap."
+}

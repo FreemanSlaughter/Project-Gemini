@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid exact relaxation counterexample",
+  "framework": "n=20 stationary double-block totals Y only. No single-block realization. R5 fixed Vx, all half-level marks and twin deletion.",
+  "note": "Entries [partition, [[period of Y, [probability numerator, denominator]], ...]]. Uniform phase. Do not interpret these as single-seat counts."
+}

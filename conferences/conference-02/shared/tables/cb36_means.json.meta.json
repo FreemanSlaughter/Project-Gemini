@@ -1,0 +1,5 @@
+{
+  "tier": "One grid, rational witness",
+  "framework": "CB36 060 n=20 half level F,C1<=31/20, Vx fixed, no arithmetic transfer",
+  "note": "CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2."
+}

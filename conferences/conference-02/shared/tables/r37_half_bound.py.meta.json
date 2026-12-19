@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational",
+  "framework": "20-label fixed quarter weights, half-level marks, combined cap 3.10",
+  "note": "All integer counts replay for r37_halfprice.json with r37_mark_radius.py."
+}

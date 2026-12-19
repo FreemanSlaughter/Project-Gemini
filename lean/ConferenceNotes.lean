@@ -305,6 +305,9 @@ import ConferenceNotes.Conf2Round35.Island3
 import ConferenceNotes.Conf2Round36.Island1
 import ConferenceNotes.Conf2Round36.Island2
 import ConferenceNotes.Conf2Round36.Island3
+import ConferenceNotes.Conf2Round37.Island1
+import ConferenceNotes.Conf2Round37.Island2
+import ConferenceNotes.Conf2Round37.Island3
 
 /-!
 # ConferenceNotes

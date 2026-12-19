@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "R37 I1 complete starts, fixed Vx, half-level marks",
+  "note": "Exact bounds on uniform mark error at S >= -1 and both starred caps 1.55, n=12,16,20."
+}

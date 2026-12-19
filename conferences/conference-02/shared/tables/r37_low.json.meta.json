@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "Fixed Vx, n20, positive h without ceiling. Complete starts, combined cap.",
+  "note": "Low total frequency plus raw square bounds. Run beside r37_mark_radius.py."
+}

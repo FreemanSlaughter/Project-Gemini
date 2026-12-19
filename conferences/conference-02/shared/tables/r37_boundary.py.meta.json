@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "n20 fixed Vx, pooled and individual conditional variance",
+  "note": "Exact variance threshold brackets and a sufficient weighted ceiling on 56 zero-weight lists. Run r37_boundary.py alongside r37_mark_radius.py."
+}

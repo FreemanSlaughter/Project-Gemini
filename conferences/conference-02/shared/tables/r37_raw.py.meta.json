@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid replay",
+  "framework": "n20 R5 Vx raw D squared, four rows",
+  "note": "Run with r37_raw.json and r37_mark_radius.py"
+}

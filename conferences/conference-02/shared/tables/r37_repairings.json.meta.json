@@ -1,0 +1,5 @@
+{
+  "tier": "Real-p+2 sampled",
+  "framework": "Exact finite histogram coupling, probable primes",
+  "note": "R37 I2 003,006. Counts by row from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl. Integer couplings and lower bounds."
+}

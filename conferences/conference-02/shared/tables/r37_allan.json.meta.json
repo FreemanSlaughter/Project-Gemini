@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid rational witness",
+  "framework": "n=20 stationary integer rows, R5 fixed Vx, 139 half-level marks, twin deletion, 0<=h<=2",
+  "note": "Allan factor 1/50 at width two. Entries [partition, [[period, [probability numerator, denominator]], ...]]. Uniform phase per period."
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "n20 fixed Vx, 67 marks through degree eight, no h ceiling, F+E<=3.10",
+  "note": "One mark price for empty quarter-thinning and a two-moment score. Run r37_quarter.py beside r37_mark_radius.py and r37_repairings.json."
+}

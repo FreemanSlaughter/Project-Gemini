@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid and sampled p+2",
+  "framework": "n=20 fixed Vx, mark tolerance .0005, pooled F+E <= 3.10, h>=0. Compare to r37_repairings.json.",
+  "note": "Bounded scores and TV separation on pooled half histograms. Use next to r37_mark_radius.py and r37_repairings.json."
+}

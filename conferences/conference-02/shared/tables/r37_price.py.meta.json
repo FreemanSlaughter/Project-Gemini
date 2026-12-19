@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid replay",
+  "framework": "20 labels, stationary integer counts, fixed Vx, twin deletion, Allan factor >= .02",
+  "note": "Run beside r37_price.json and r37_mark_radius.py with numpy."
+}

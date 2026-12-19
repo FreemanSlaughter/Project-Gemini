@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "Stationary R5 Vx, half-level marks, n=20",
+  "note": "Mark error radius at S >= -1, F,C1 <= 1.55. Use with r36_lag2.cpp and r37_mark_radius.py."
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Finite rational bounds",
+  "framework": "n=12,16,20 half-level marks, cap two, fixed Vx, composite pair terms",
+  "note": "Run r37_mark_radius.py alongside r37_brackets.json. m=3, limit=71/45 certifies a necessary condition for S >= -1."
+}

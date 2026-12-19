@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid replay",
+  "framework": "n20 fixed Vx with optional four-row raw D squared test",
+  "note": "Use beside r37_mean_replay.json and r37_mark_radius.py"
+}

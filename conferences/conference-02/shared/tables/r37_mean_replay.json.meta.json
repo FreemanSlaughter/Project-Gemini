@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid rational lower bounds",
+  "framework": "n20 fixed Vx, degree 8,9,10; nonnegative h unbounded above; eligible arbitrary complete starts",
+  "note": "Mark multipliers y, cost multiplier c for pooled mean ratio. Replay using r37_mean_replay.py."
+}

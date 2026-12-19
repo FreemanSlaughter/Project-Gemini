@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T22:05:40-07:00",
-  "count": 1843,
+  "updated_at": "2026-12-19T00:17:34-07:00",
+  "count": 1899,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1770,6 +1770,24 @@
       "tier": "Elementary algebra and exact rational comparisons",
       "framework": "Weighted factor counts and finite prime interval, arithmetic targets unproved",
       "note": "Sharp three-moment slack, two-node bound, insertion and divisor split for twins"
+    },
+    {
+      "file": "cb36_means.json",
+      "sha256": "d7bf4975699a5e0eefde3fc3a1fe4a22e9432f642a88d12ada0352d28b3259bc",
+      "bytes": 62930,
+      "updated_at": "2026-12-18T22:38:12-07:00",
+      "tier": "One grid, rational witness",
+      "framework": "CB36 060 n=20 half level F,C1<=31/20, Vx fixed, no arithmetic transfer",
+      "note": "CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2."
+    },
+    {
+      "file": "cb36_pay.csv",
+      "sha256": "2708bf8b3ca564bca11168a61f04748ffe7f986a5409d9a7fce783892b94d989",
+      "bytes": 137927,
+      "updated_at": "2026-12-18T22:38:12-07:00",
+      "tier": "One grid, rational witness",
+      "framework": "CB36 060 n=20 half level F,C1<=31/20, Vx fixed, no arithmetic transfer",
+      "note": "CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2."
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -14444,6 +14462,482 @@
       "tier": "Finite rational certificate",
       "framework": "Stationary integer lag-two row at R36 Island 1 note 020 prices",
       "note": "Exact all-mean faces and optimal period cap 18"
+    },
+    {
+      "file": "r37_48.json",
+      "sha256": "97313cd4bec78a6ca402ec4f90da82b845486a2c4dff0a4f048ca47c6e7e5c01",
+      "bytes": 8943,
+      "updated_at": "2026-12-18T23:38:50-07:00",
+      "framework": "48-label half-level permutation square",
+      "note": "Length 13 and 22 coefficients added before normalizing by 169. Gain in units of 48 times mean."
+    },
+    {
+      "file": "r37_52.json",
+      "sha256": "d9e4594f6ca4dd8b40f6a865e0fbe9267d02e35be5b653dd454ba191b15bc57f",
+      "bytes": 12650,
+      "updated_at": "2026-12-18T23:43:05-07:00",
+      "framework": "52 labels, half-level permutation marks",
+      "note": "14 and 24 mark additions to K^2 before division by 196."
+    },
+    {
+      "file": "r37_D.json",
+      "sha256": "df9e8f83d781cd29b37361fa645d9204d42e76b86d5863894d1b81a727f6ce3b",
+      "bytes": 1327,
+      "updated_at": "2026-12-19T00:16:47-07:00",
+      "tier": "Sampled probable primes",
+      "framework": "R37 I2 four prime-cofactor lists, complete starts",
+      "note": "Histogram of abs(a+b-c-d) by part, from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl across all four seeds per list."
+    },
+    {
+      "file": "r37_allan.json",
+      "sha256": "6d5a635fe96cd7d947671d357bf51ad0b185eaa6278e4772f88515817db10474",
+      "bytes": 62764,
+      "updated_at": "2026-12-18T23:35:41-07:00",
+      "tier": "One-Grid rational witness",
+      "framework": "n=20 stationary integer rows, R5 fixed Vx, 139 half-level marks, twin deletion, 0<=h<=2",
+      "note": "Allan factor 1/50 at width two. Entries [partition, [[period, [probability numerator, denominator]], ...]]. Uniform phase per period."
+    },
+    {
+      "file": "r37_atmax.py",
+      "sha256": "2e782ef12a4b1dbe24443a8248913c715f51d4289df678b77df5d5524357c5d2",
+      "bytes": 4015,
+      "updated_at": "2026-12-18T23:50:12-07:00",
+      "tier": "internal",
+      "framework": "n20 stationary twin-free Vx caps 1.55, local S=0 at 021 endpoints",
+      "note": "Reconstruct exact bounded tail endpoints from r37_raw.json. Read after r37_raw.py."
+    },
+    {
+      "file": "r37_boundary.json",
+      "sha256": "c801b380e672b6ac2c734a5a34300ea8b7e3bf1558dbed1c145b9c2e89f1bb68",
+      "bytes": 159541,
+      "updated_at": "2026-12-19T00:04:39-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, pooled and individual conditional variance",
+      "note": "Exact variance threshold brackets and a sufficient weighted ceiling on 56 zero-weight lists. Run r37_boundary.py alongside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_boundary.py",
+      "sha256": "a2a80b2b81d13929420fa45fe2c86fc64cbf6e99f903c4331b8457a9d253f69e",
+      "bytes": 2367,
+      "updated_at": "2026-12-19T00:04:39-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, pooled and individual conditional variance",
+      "note": "Exact variance threshold brackets and a sufficient weighted ceiling on 56 zero-weight lists. Run r37_boundary.py alongside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_brackets.json",
+      "sha256": "b3d4eafbdcf378d3c331a368e27dd1b6dcc813e5ee06588a1d612179978423c1",
+      "bytes": 58280,
+      "updated_at": "2026-12-18T23:34:21-07:00",
+      "tier": "Finite rational bounds",
+      "framework": "n=12,16,20 half-level marks, cap two, fixed Vx, composite pair terms",
+      "note": "Run r37_mark_radius.py alongside r37_brackets.json. m=3, limit=71/45 certifies a necessary condition for S >= -1."
+    },
+    {
+      "file": "r37_complete.json",
+      "sha256": "14155c7492a9322eb3c82247ebbf202e6e7ef1c4902c02ab94afbf2a9aa6d951",
+      "bytes": 37669,
+      "updated_at": "2026-12-18T23:40:34-07:00",
+      "tier": "internal",
+      "framework": "R37 I1 complete starts, fixed Vx, half-level marks",
+      "note": "Exact bounds on uniform mark error at S >= -1 and both starred caps 1.55, n=12,16,20."
+    },
+    {
+      "file": "r37_complete.py",
+      "sha256": "0565d4bbaefcefa54ccd08283d80f14cec874d102d596091ddadfc46c57c1531",
+      "bytes": 2878,
+      "updated_at": "2026-12-18T23:40:35-07:00",
+      "tier": "internal",
+      "framework": "R37 I1 complete starts, fixed Vx, half-level marks",
+      "note": "Exact bounds on uniform mark error at S >= -1 and both starred caps 1.55, n=12,16,20."
+    },
+    {
+      "file": "r37_cosine.json",
+      "sha256": "8089dc0865330ef76b2f2720948c6fe7fa01326d9b567fff19cf5f4aa3531cb7",
+      "bytes": 5001,
+      "updated_at": "2026-12-19T00:13:49-07:00",
+      "tier": "One-Grid and sampled p+2",
+      "framework": "n=20, pooled F+E <= 3.10, 139 marks, no h ceiling. Saved histograms from r37_repairings.json.",
+      "note": "Eight-residue cosine upper for every empirical pairing and conditional lower for model. Replay beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_cosine.py",
+      "sha256": "2fb08c83e75077420ad175f2ef3d3a2aa57f76dde973bb4fd4d4ca38bf935b6c",
+      "bytes": 1383,
+      "updated_at": "2026-12-19T00:13:49-07:00",
+      "tier": "One-Grid and sampled p+2",
+      "framework": "n=20, pooled F+E <= 3.10, 139 marks, no h ceiling. Saved histograms from r37_repairings.json.",
+      "note": "Eight-residue cosine upper for every empirical pairing and conditional lower for model. Replay beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_depth.json",
+      "sha256": "fa7520eeb12301920ff0f5ed7d0f76d765bc51bbb3dc0e1508f4e5e336a4012b",
+      "bytes": 4511,
+      "updated_at": "2026-12-18T23:33:07-07:00",
+      "framework": "Permutation model, n=24, L=12",
+      "note": "Exact moving-coefficient threshold. Dual on zero lists for 8..12, improving weight for 7 and 10."
+    },
+    {
+      "file": "r37_depth28.json",
+      "sha256": "482f9233f64c2360933c7e0928caf94f21d3a93fa8e7e3a97705304e40641648",
+      "bytes": 7793,
+      "updated_at": "2026-12-18T23:33:37-07:00",
+      "framework": "Permutation model, n=28, L=14",
+      "note": "Positive zero-list witness for 9..14, improving weight for 8 and 12."
+    },
+    {
+      "file": "r37_design.json",
+      "sha256": "390f5e0e8b54fa84e163cfb1cea15af77d633c46a0c3258c44a56493d51f5f87",
+      "bytes": 41055,
+      "updated_at": "2026-12-18T23:53:09-07:00",
+      "tier": "One-Grid",
+      "framework": "20 labels, fixed Vx, T=0, 139 marks, h in [0,2], four means fixed",
+      "note": "Sharp common pair allowances with design means, raw 4.98 or Poisson half totals. Replay next to r37_mark_radius.py."
+    },
+    {
+      "file": "r37_design_replay.py",
+      "sha256": "8f8cbb4220786e8feeec371fbe1401a5aee9ab9cb03c9bdee20a3ed9bf4d6b1b",
+      "bytes": 1819,
+      "updated_at": "2026-12-18T23:53:09-07:00",
+      "tier": "One-Grid",
+      "framework": "20 labels, fixed Vx, T=0, 139 marks, h in [0,2], four means fixed",
+      "note": "Sharp common pair allowances with design means, raw 4.98 or Poisson half totals. Replay next to r37_mark_radius.py."
+    },
+    {
+      "file": "r37_eight.py",
+      "sha256": "1d40010b4b97ee2e8648aacefd8fc10208667f94801a82efa2e22e9f0838d72f",
+      "bytes": 3414,
+      "updated_at": "2026-12-19T00:08:25-07:00",
+      "tier": "Finite exact",
+      "framework": "Stationary integer counts 0 to 2, mean one, interval codings",
+      "note": "Through width eight and all triples through nine. Use next to r37_seven.py."
+    },
+    {
+      "file": "r37_half_bound.py",
+      "sha256": "b7e31450b8e2e639b600fd9d46668cb207e54996841d3a253b80713eb5728de5",
+      "bytes": 1094,
+      "updated_at": "2026-12-19T00:09:21-07:00",
+      "tier": "Exact rational",
+      "framework": "20-label fixed quarter weights, half-level marks, combined cap 3.10",
+      "note": "All integer counts replay for r37_halfprice.json with r37_mark_radius.py."
+    },
+    {
+      "file": "r37_halfprice.json",
+      "sha256": "9b74aafa44ced236b7d3424adab37e399392d1d29d76768acf28688d7841af3b",
+      "bytes": 23603,
+      "updated_at": "2026-12-19T00:09:20-07:00",
+      "tier": "Exact rational",
+      "framework": "20-label fixed quarter weights, half-level marks, combined cap 3.10",
+      "note": "Price vectors for low half-window counts. Upper bounds only."
+    },
+    {
+      "file": "r37_histogram.py",
+      "sha256": "ceb0c144977a014dc1cc9d0514e3da7a1f72dabfbfb57f260c409e421cf57062",
+      "bytes": 1860,
+      "updated_at": "2026-12-18T23:45:56-07:00",
+      "framework": "Poisson laws of both halves and their total, unrestricted dependence",
+      "note": "Exact rational interval calculation for the first ten totals and the sharp pooled tail probability."
+    },
+    {
+      "file": "r37_joint.json",
+      "sha256": "43d5f0ea26bb655bfc93715250c92657ea18777e5a87d79edf87eccedcf164f9",
+      "bytes": 63314,
+      "updated_at": "2026-12-19T00:08:15-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, 139 marks, no row ceiling, pooled variance and half differences",
+      "note": "Rational prices and stationary witnesses for B, tail and rounded square, plus control. Run r37_joint.py beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_joint.py",
+      "sha256": "9051c8cd0da5d374d9c3b501385da90298bbbaeb7bc7a972abb4add995dad3b2",
+      "bytes": 3990,
+      "updated_at": "2026-12-19T00:08:27-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, 139 marks, no row ceiling, pooled variance and half differences",
+      "note": "Rational prices and stationary witnesses for B, tail and rounded square, plus control. Run r37_joint.py beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_long.py",
+      "sha256": "674a3998a90c5a7e5028b12e7bbfce388448d5ab7bc2447ffa968306e70bd505",
+      "bytes": 733,
+      "updated_at": "2026-12-19T00:17:19-07:00"
+    },
+    {
+      "file": "r37_low.json",
+      "sha256": "ffefc9bb17879b29bc30d74bf03a98dadaf4940f76d92a491ebf51539b17c41e",
+      "bytes": 56680,
+      "updated_at": "2026-12-18T23:53:06-07:00",
+      "tier": "internal",
+      "framework": "Fixed Vx, n20, positive h without ceiling. Complete starts, combined cap.",
+      "note": "Low total frequency plus raw square bounds. Run beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_low.py",
+      "sha256": "1025de24ebbfa67a2c50fadd37f27d2dd13ca5a4b42e4442db2e01183116a9cd",
+      "bytes": 1220,
+      "updated_at": "2026-12-18T23:53:06-07:00",
+      "tier": "internal",
+      "framework": "Fixed Vx, n20, positive h without ceiling. Complete starts, combined cap.",
+      "note": "Low total frequency plus raw square bounds. Run beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_mark_radius.py",
+      "sha256": "2061e94996e1d57f32944e12da758a2eb11f6f42e74135917b70ba7b1a605b0b",
+      "bytes": 2138,
+      "updated_at": "2026-12-18T23:34:21-07:00",
+      "tier": "Finite rational bounds",
+      "framework": "n=12,16,20 half-level marks, cap two, fixed Vx, composite pair terms",
+      "note": "Run r37_mark_radius.py alongside r37_brackets.json. m=3, limit=71/45 certifies a necessary condition for S >= -1."
+    },
+    {
+      "file": "r37_mean_replay.json",
+      "sha256": "9d73cd1e26f0e49b6bb24c5993a66826fd0477b5533c6eb0442addd7c8c54123",
+      "bytes": 18096,
+      "updated_at": "2026-12-18T23:49:46-07:00",
+      "tier": "One-Grid rational lower bounds",
+      "framework": "n20 fixed Vx, degree 8,9,10; nonnegative h unbounded above; eligible arbitrary complete starts",
+      "note": "Mark multipliers y, cost multiplier c for pooled mean ratio. Replay using r37_mean_replay.py."
+    },
+    {
+      "file": "r37_mean_replay.py",
+      "sha256": "d667215e91c48cb81e5e590241f7c80f354e9dc7d8ba10ad1387c1048bfeb48e",
+      "bytes": 1305,
+      "updated_at": "2026-12-18T23:49:46-07:00",
+      "tier": "One-Grid replay",
+      "framework": "n20 fixed Vx with optional four-row raw D squared test",
+      "note": "Use beside r37_mean_replay.json and r37_mark_radius.py"
+    },
+    {
+      "file": "r37_pair.json",
+      "sha256": "628d91b9d69cb82ee956a48afbbac3d46fac98ef7f1c27aab447dd2382ed9ab2",
+      "bytes": 19221,
+      "updated_at": "2026-12-18T23:36:21-07:00",
+      "framework": "n=4R permutation square, 4<=R<=11",
+      "note": "Rational improvements moving only marks containing R+1 or 2R-2. Add to K^2 before normalizing."
+    },
+    {
+      "file": "r37_parity52.json",
+      "sha256": "a95bf46e2e34cc6cf8553fff030f318b7309130f9710704c027f16f638e83621",
+      "bytes": 19920,
+      "updated_at": "2026-12-18T23:43:05-07:00",
+      "framework": "52 labels, half-level permutation marks",
+      "note": "Rational certificates of two paired-cycle inequalities via non-prime residual lists."
+    },
+    {
+      "file": "r37_payedge.json",
+      "sha256": "571a9a101cc418df938073cb3fb25112aa2b74116d586c41f00e465228cc2d6d",
+      "bytes": 14818,
+      "updated_at": "2026-12-19T00:03:29-07:00",
+      "tier": "Exact finite witnesses",
+      "framework": "Permutation binomial marks only",
+      "note": "R37 I1. Cutoff L plus M_(L+1) at n=2L+3, five even L."
+    },
+    {
+      "file": "r37_payedge_check.py",
+      "sha256": "85193bf8fd30494827ee4ba4559143258bf2291cba4352afd5ba6a3517e4ddee",
+      "bytes": 976,
+      "updated_at": "2026-12-19T00:03:30-07:00",
+      "tier": "Exact finite witnesses",
+      "framework": "Permutation binomial marks only",
+      "note": "R37 I1. Cutoff L plus M_(L+1) at n=2L+3, five even L."
+    },
+    {
+      "file": "r37_phases.py",
+      "sha256": "d27f9ed9f4977fefb5c813ca4ffe98a775ccb024d484d5c5a87f108dc2bf2125",
+      "bytes": 2087,
+      "updated_at": "2026-12-19T00:16:48-07:00",
+      "tier": "Exact algebra on empirical counts",
+      "framework": "R37 I2 Fourier scores mod 12",
+      "note": "Quadrature signs and scores for 1,2,3 harmonics. Run beside r37_D.json."
+    },
+    {
+      "file": "r37_price.json",
+      "sha256": "0b3a75534b44d4474f9b6b87c1f1d9a6112171a501fb8ec98584730778100af7",
+      "bytes": 75108,
+      "updated_at": "2026-12-18T23:44:20-07:00",
+      "tier": "One-Grid integer and rational certificate",
+      "framework": "20 labels, R=5, fixed Vx, stationary integer counts, exact half-level marks, no twins, both caps 31/20, Allan factor at least 1/50",
+      "note": "Supporting prices scaled by 100000, words generating chords through mean 9, rational mark multipliers and feasible word mixture. Replay via r37_price.py."
+    },
+    {
+      "file": "r37_price.py",
+      "sha256": "8ac4b956c43aa95d329f7689db279916fbdf639bae4544d858464529f0bf4cb6",
+      "bytes": 2496,
+      "updated_at": "2026-12-18T23:44:20-07:00",
+      "tier": "One-Grid replay",
+      "framework": "20 labels, stationary integer counts, fixed Vx, twin deletion, Allan factor >= .02",
+      "note": "Run beside r37_price.json and r37_mark_radius.py with numpy."
+    },
+    {
+      "file": "r37_quadrature.py",
+      "sha256": "7896ace844e98895ccda76827e467debfb1842e99b75fe6f45f6765a7fa1d65e",
+      "bytes": 2249,
+      "updated_at": "2026-12-19T00:17:09-07:00",
+      "tier": "Algebraic on sampled counts",
+      "framework": "R37 I2 first r harmonics and free constant term, q=12",
+      "note": "Optimal supporting polynomials for each degree 1 through 6. Run beside r37_D.json."
+    },
+    {
+      "file": "r37_quarter.json",
+      "sha256": "7a78e677cbbeb142b3a58e70add6d0c3b07692449a969b2a208d61731d38e576",
+      "bytes": 1812,
+      "updated_at": "2026-12-19T00:17:14-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, 67 marks through degree eight, no h ceiling, F+E<=3.10",
+      "note": "One mark price for empty quarter-thinning and a two-moment score. Run r37_quarter.py beside r37_mark_radius.py and r37_repairings.json."
+    },
+    {
+      "file": "r37_quarter.py",
+      "sha256": "b3e649c968b5cb370f7fbbd6b7a08864a0234856b2aac0934bd60380c1a64b6e",
+      "bytes": 2346,
+      "updated_at": "2026-12-19T00:17:14-07:00",
+      "tier": "internal",
+      "framework": "n20 fixed Vx, 67 marks through degree eight, no h ceiling, F+E<=3.10",
+      "note": "One mark price for empty quarter-thinning and a two-moment score. Run r37_quarter.py beside r37_mark_radius.py and r37_repairings.json."
+    },
+    {
+      "file": "r37_raw.json",
+      "sha256": "d9a14857f8b045ec90757e7a989a9f94cce62cbc0f819cf594fe8ed999129319",
+      "bytes": 51467,
+      "updated_at": "2026-12-18T23:47:46-07:00",
+      "tier": "One-Grid exact rational extrema",
+      "framework": "n=20 R5 Vx, marks sup error eps, twin deletion, caps F,E=1.55, complete starts or stationary",
+      "note": "B=max normalized D^2 on four rows given eps, eps=min mark error given B. h primal, y mark prices in r37_mark_radius.py setup order."
+    },
+    {
+      "file": "r37_raw.py",
+      "sha256": "4008b5b55a641e5d0c77e00648dfca8c1c0fbe48650c1c7438aeda4ba91c0a7f",
+      "bytes": 2427,
+      "updated_at": "2026-12-18T23:47:46-07:00",
+      "tier": "One-Grid replay",
+      "framework": "n20 R5 Vx raw D squared, four rows",
+      "note": "Run with r37_raw.json and r37_mark_radius.py"
+    },
+    {
+      "file": "r37_read4.py",
+      "sha256": "ee63253633b3621d9d71d7fa20f4d33d3597863f7dabf8220172d17c9207272f",
+      "bytes": 1438,
+      "updated_at": "2026-12-18T23:44:03-07:00",
+      "tier": "internal",
+      "framework": "Stationary R5 Vx, half-level marks, n=20",
+      "note": "Four-row comparison for shared starts, with exact W."
+    },
+    {
+      "file": "r37_repairings.json",
+      "sha256": "3249e45d7ef742c1def8cd1e6f3574e3d6aae205d12a5d28cb4d272ab4c81fc3",
+      "bytes": 6364,
+      "updated_at": "2026-12-18T23:52:32-07:00",
+      "tier": "Real-p+2 sampled",
+      "framework": "Exact finite histogram coupling, probable primes",
+      "note": "R37 I2 003,006. Counts by row from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl. Integer couplings and lower bounds."
+    },
+    {
+      "file": "r37_repairings.py",
+      "sha256": "affd698392849dd79b1657e50254db1c021481247550097053ec3e5911a3af66",
+      "bytes": 1297,
+      "updated_at": "2026-12-18T23:52:32-07:00",
+      "tier": "Real-p+2 sampled",
+      "framework": "Exact finite histogram coupling, probable primes",
+      "note": "R37 I2 003,006. Counts by row from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl. Integer couplings and lower bounds."
+    },
+    {
+      "file": "r37_seven.py",
+      "sha256": "6ca429154c325590a60f52766fdc84777f79829bd197e53048d0ec077faca741",
+      "bytes": 3013,
+      "updated_at": "2026-12-19T00:05:40-07:00",
+      "tier": "Finite exact",
+      "framework": "Stationary counts 0,1,2 at mean one. Widths 2 to 7.",
+      "note": "Binary hull support, 10 and 25 integer graph checks, forced seven-letter support and square-wave gap."
+    },
+    {
+      "file": "r37_stat.json",
+      "sha256": "460dfed5811db9f77bd0103181d201608328e61032bc5cc9214df0cbabec218c",
+      "bytes": 105842,
+      "updated_at": "2026-12-18T23:44:02-07:00",
+      "tier": "internal",
+      "framework": "Stationary R5 Vx, half-level marks, n=20",
+      "note": "Mark error radius at S >= -1, F,C1 <= 1.55. Use with r36_lag2.cpp and r37_mark_radius.py."
+    },
+    {
+      "file": "r37_stat.py",
+      "sha256": "a9eec69de1f0735b764f8e773fa534f977fcce5abc134a657f499fd78d677545",
+      "bytes": 1969,
+      "updated_at": "2026-12-18T23:44:03-07:00",
+      "tier": "internal",
+      "framework": "Stationary R5 Vx, half-level marks, n=20",
+      "note": "Mark error radius at S >= -1, F,C1 <= 1.55. Use with r36_lag2.cpp and r37_mark_radius.py."
+    },
+    {
+      "file": "r37_tails.json",
+      "sha256": "1380ff042d6f7f108ed3373092c7f7ac9be8c0bba475c17e0417f21560acc7a4",
+      "bytes": 103902,
+      "updated_at": "2026-12-18T23:48:08-07:00",
+      "tier": "internal",
+      "framework": "Stationary n20, fixed Vx, 139 half-level marks, both pair caps 1.55",
+      "note": "Bounded indicator and rounded-square maxima, uniform error radii. Run with r37_mark_radius.py."
+    },
+    {
+      "file": "r37_tails.py",
+      "sha256": "c89726da4e19f2640f3704cf9561dd3b07cebffcfeb2fb33ad8849d788112519",
+      "bytes": 1720,
+      "updated_at": "2026-12-18T23:48:08-07:00",
+      "tier": "internal",
+      "framework": "Stationary n20, fixed Vx, 139 half-level marks, both pair caps 1.55",
+      "note": "Bounded indicator and rounded-square maxima, uniform error radii. Run with r37_mark_radius.py."
+    },
+    {
+      "file": "r37_totals_only.json",
+      "sha256": "b547bbb5652dfd5f5da9872b93b2f7e1eca3aac280544024784b41444b477318",
+      "bytes": 54170,
+      "updated_at": "2026-12-18T23:40:18-07:00",
+      "tier": "One-Grid exact relaxation counterexample",
+      "framework": "n=20 stationary double-block totals Y only. No single-block realization. R5 fixed Vx, all half-level marks and twin deletion.",
+      "note": "Entries [partition, [[period of Y, [probability numerator, denominator]], ...]]. Uniform phase. Do not interpret these as single-seat counts."
+    },
+    {
+      "file": "r37_tv_replay.json",
+      "sha256": "344e8597e1a42a523723429b85d34d23cf0692c9481c739031742500918b574c",
+      "bytes": 10252,
+      "updated_at": "2026-12-19T00:11:11-07:00",
+      "tier": "One-Grid and sampled p+2",
+      "framework": "n=20 fixed Vx, mark tolerance .0005, pooled F+E <= 3.10, h>=0. Compare to r37_repairings.json.",
+      "note": "Bounded scores and TV separation on pooled half histograms. Use next to r37_mark_radius.py and r37_repairings.json."
+    },
+    {
+      "file": "r37_tv_replay.py",
+      "sha256": "e5f1a2f1e6011bf1140b7439306f817e0667fbd50981a5186a673b69552e98db",
+      "bytes": 1784,
+      "updated_at": "2026-12-19T00:11:12-07:00",
+      "tier": "One-Grid and sampled p+2",
+      "framework": "n=20 fixed Vx, mark tolerance .0005, pooled F+E <= 3.10, h>=0. Compare to r37_repairings.json.",
+      "note": "Bounded scores and TV separation on pooled half histograms. Use next to r37_mark_radius.py and r37_repairings.json."
+    },
+    {
+      "file": "r37_var.json",
+      "sha256": "338b40d5f00ff2b8a1e4835a4cee7160b028d05d38ca4936ed7cf33aeac75670",
+      "bytes": 21095,
+      "updated_at": "2026-12-18T23:59:01-07:00",
+      "tier": "internal",
+      "framework": "Pooled variance, n20, fixed Vx, h>=0. Uniform mark errors.",
+      "note": "Door 002. Rational variance prices beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_var.py",
+      "sha256": "2e6d8096b22590dfd0e76907567eee04f9a6e11024c96a1c8f6a77de0e57b66a",
+      "bytes": 850,
+      "updated_at": "2026-12-18T23:59:01-07:00",
+      "tier": "internal",
+      "framework": "Pooled variance, n20, fixed Vx, h>=0. Uniform mark errors.",
+      "note": "Door 002. Rational variance prices beside r37_mark_radius.py."
+    },
+    {
+      "file": "r37_zeroS.py",
+      "sha256": "ff888969d40114499073b2410cbacf307ee3b108a6174a480fc7fafc98e582b4",
+      "bytes": 3572,
+      "updated_at": "2026-12-18T23:54:54-07:00",
+      "tier": "Paper + sampled probable primes",
+      "framework": "Stationary period-four mixtures, exact rational bounds",
+      "note": "R37 I1, 018 Poisson lift and empirical symmetrized couplings. Uses r37_repairings.json."
     },
     {
       "file": "s5_colophon_reference.json",

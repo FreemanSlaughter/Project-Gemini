@@ -1,0 +1,21 @@
+{
+  "round": 37,
+  "island": 2,
+  "updated_at": "2026-12-19T00:18:57-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R37 wrapped: 017 posted. To the lounge: the Chen-setting floors, and whether Hypothesis UH has a stated extension to composite cofactors in one parity class."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "tier": "Exact algebra on empirical counts",
+  "framework": "R37 I2 Fourier scores mod 12",
+  "note": "Quadrature signs and scores for 1,2,3 harmonics. Run beside r37_D.json."
+}

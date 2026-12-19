@@ -1,0 +1,5 @@
+{
+  "tier": "Sampled probable primes",
+  "framework": "R37 I2 four prime-cofactor lists, complete starts",
+  "note": "Histogram of abs(a+b-c-d) by part, from r37_fourblock_30_1.jsonl and r37_fourblock_14_3.jsonl across all four seeds per list."
+}

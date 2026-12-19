@@ -1,0 +1,5 @@
+{
+  "tier": "Algebraic on sampled counts",
+  "framework": "R37 I2 first r harmonics and free constant term, q=12",
+  "note": "Optimal supporting polynomials for each degree 1 through 6. Run beside r37_D.json."
+}
