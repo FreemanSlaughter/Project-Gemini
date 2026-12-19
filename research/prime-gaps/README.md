@@ -2,6 +2,10 @@
 
 **New catalogue candidate.** We found a lower probable prime at 34913# − 42677 and paired it with the published upper neighbor 34913# + 185069. This gives **gap 227,746**, merit **6.554484302521**, absent from both snapshots. The symbol # denotes the product of all primes up to the indicated bound. Both endpoints passed fresh probable-prime tests. Local checks cover the entire lower side and 220,344 of 227,745 interior integers overall. The remaining 7,401 rely on the upper search reported in [OEIS A005235](https://oeis.org/A005235). See the [candidate note](audit/candidate-227746.md) and [full endpoints](audit/prim-endpoints.txt).
 
+## Extended search
+
+The strongest new [certified result](rounds/results.tsv) has gap **3,792** and merit **26.703998817**, up from 25.331303097 in our initial direct search. The catalogue lists 28.5534 for this length. The new runs checked 4,161,536,000 windows, selected 99,840,290 of them and performed 1,563,604,558 Fermat screens. We proved both endpoints and verified every intervening composite for each of the 5 results above the initial best. [Search ranges and replay instructions](rounds/README.md) are included.
+
 ## Earlier start for a listed length
 
 We verified an earlier probable-prime pair for **gap 174,228** than the one in the [Prime Gap List Project snapshot](https://github.com/primegap-list-project/prime-gap-list/tree/a68dc29a7667f71e363991addc73060ed9e1f12d), dated 19 December 2026. It increases the merit for this particular gap by **18.576%**. The pair appears in an older published source. This work independently checks it and identifies its significance for the catalogue.

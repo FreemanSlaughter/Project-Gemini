@@ -10,6 +10,10 @@ def run(redo):
     terms=dict(map(int,s.split()) for s in (root.parent/'oeis/b005235.txt').read_text().splitlines() if s.strip() and not s.startswith('#'))
     assert terms[3726]==185069
     records={int(k):float(m) for k,m,*r in map(str.split,(root.parent/'records/merits.txt').read_text().splitlines())}
+    with (root.parent/'records/allgaps.sql').open() as f:
+        sizes={int(m[1]) for row in f if (m:=re.match(r'INSERT INTO gaps VALUES\((\d+),',row))}
+    if len(sizes)!=130947 or sizes!=set(records):
+        raise ValueError('Catalogue snapshots incomplete or inconsistent')
     passes=set()
     fails={}
     for filename in ['combined.log']+[f'backfill{i}.log' for i in range(4)]:
