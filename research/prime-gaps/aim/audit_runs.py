@@ -4,8 +4,9 @@ import csv
 from decimal import Decimal as D
 import math
 import sys
+import groups
 from groups import GROUPS
-from scan import HERE, ROOT
+from scan import HERE, ROOT, PACKED
 
 sys.path.insert(0,str(ROOT/'pursuit'))
 from review import PRIMES, STEP, catalogue, check_progress, cover, cutoff, expand, replay, save, survivors
@@ -13,11 +14,12 @@ from review import PRIMES, STEP, catalogue, check_progress, cover, cutoff, expan
 
 def prior_starts():
     fields = catalogue()
-    with (ROOT/'pursuit/results.tsv').open() as f:
-        for row in csv.DictReader(f,delimiter='\t'):
-            g = int(row['gap'])
-            if int(row['first_prime']) < expand(fields[g]):
-                fields[g] = row['first_prime']
+    for previous in getattr(groups,'PREVIOUS',('pursuit',)):
+        with (ROOT/previous/'results.tsv').open() as f:
+            for row in csv.DictReader(f,delimiter='\t'):
+                g = int(row['gap'])
+                if int(row['first_prime']) < expand(fields[g]):
+                    fields[g] = row['first_prime']
     return fields
 
 
@@ -38,13 +40,14 @@ def check_prefix(origin,n,p,early):
 
 
 def check_separation():
-    """Prove non-overlap of trial windows within this set and against pursuit."""
+    """Prove non-overlap of trial windows within this set and against earlier runs."""
     runs = []
-    with (ROOT/'pursuit/counts.tsv').open() as f:
-        for r in csv.DictReader(f,delimiter='\t'):
-            p,n = int(r['primorial_bound']),int(r['window_length'])
-            a,b = cover(p,n,int(r['run'][1:]),ROOT/'pursuit')
-            runs.append(('prior '+r['run'],a,b,n,int(r['first_m']),int(r['last_m'])))
+    for previous in getattr(groups,'PREVIOUS',('pursuit',)):
+        with (ROOT/previous/'counts.tsv').open() as f:
+            for r in csv.DictReader(f,delimiter='\t'):
+                p,n = int(r['primorial_bound']),int(r['window_length'])
+                a,b = cover(p,n,int(r['run'][1:]),ROOT/previous)
+                runs.append((previous+' '+r['run'],a,b,n,int(r['first_m']),int(r['last_m'])))
     for tag,p,n,start,blocks,early,cuts in GROUPS:
         for i in cuts:
             a,b = cover(p,n,i,HERE)
@@ -61,8 +64,8 @@ def check_separation():
 def collect(partial=False):
     if not partial:
         check_separation()
-        for name,src in [('12000.331','wheel5'),('15200.359','bigger5'),('4400.137','mid5'),
-                         ('13900.331','covers331'),('4450.137','cover4450')]:
+        for name,src in getattr(groups,'DESIGNS',[('12000.331','wheel5'),('15200.359','bigger5'),('4400.137','mid5'),
+                         ('13900.331','covers331'),('4450.137','cover4450')]):
             path='cover/custom.'+name
             if (HERE/path).read_bytes() != (ROOT/src/path).read_bytes():
                 raise ValueError(f'Cover differs from design in {src}')
@@ -93,6 +96,13 @@ def collect(partial=False):
                     previous = rejected
                 if rejected>selected:
                     raise ValueError(f'Too many early exits {tag}')
+            skipped = 0
+            if group in PACKED:
+                for line in lines:
+                    row = line.split()
+                    if row[11]!='skipped' or int(row[12])<skipped:
+                        raise ValueError(f'Invalid skipped count {tag}')
+                    skipped = int(row[12])
             a,b = cover(p,n,i,HERE)
             choices = []
             for line in pairs.read_text().splitlines():
@@ -113,6 +123,8 @@ def collect(partial=False):
                 raise ValueError(f'Maximum differs from log in {tag}')
             counts.append([tag,p,n,start,start+blocks*STEP-1,cut,early,seen,selected,
                            rejected,tests,last[8].removesuffix('s'),f'{best:.12f}'])
+            if PACKED:
+                counts[-1].append(skipped)
             for merit,gap,lo,hi,m,x,y,old in choices:
                 if merit<min(best,D(24)) and lo>=old:
                     continue
@@ -141,7 +153,7 @@ def main():
             print(f'{t} {mult} {g} {m:.12f} {m-prior:+.8f} {goal}')
         return
     rows = [replay(row,args.generate,HERE) for row in hits]
-    save('counts.tsv','run primorial_bound window_length first_m last_m cutoff prefix_pairs windows selected early_exits screens cpu_seconds best_merit',
+    save('counts.tsv','run primorial_bound window_length first_m last_m cutoff prefix_pairs windows selected early_exits screens cpu_seconds best_merit'+(' skipped' if PACKED else ''),
          counts,args.generate,HERE)
     save('results.tsv','run multiplier left_offset right_offset survivors gap first_prime second_prime merit previous_start previous_merit delta minimum_gap_for_overall_record shortfall',
          rows,args.generate,HERE)

@@ -1,0 +1,1 @@
+2243484 fixed-point residues, 1302120 odd positions match GMP

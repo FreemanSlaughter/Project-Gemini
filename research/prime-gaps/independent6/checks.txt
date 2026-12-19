@@ -1,0 +1,12 @@
+bound cases single_K32 union_K32 draws single_controls union_controls
+<=359 203 5 8 25984 225 429
+>359 24 5 8 3072 30 47
+prefix selected screens above16 above18
+0 32295 1335699 14 4
+32 32295 694194 14 4
+K predicted_screens_per_selection
+24 22.5953
+32 21.5464
+40 21.0718
+48 20.8571
+64 20.7160

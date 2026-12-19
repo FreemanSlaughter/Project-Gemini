@@ -6,9 +6,11 @@ from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+import groups
 from groups import GROUPS
 
-HERE = Path(__file__).resolve().parent
+PACKED = getattr(groups,"PACKED",{})
+HERE = Path(groups.__file__).resolve().parent
 ROOT = Path(os.environ.get('GAP_ROOT',HERE.parent))
 
 
@@ -31,6 +33,11 @@ def build(wheel,early,output,gmp=False,model=False):
     subprocess.run(cmd,check=True)
 
 
+def build_packed(output):
+    subprocess.run([sys.executable,ROOT/'cheap6/make.py','--root',ROOT,
+                    '--packed','-o',output],check=True)
+
+
 def arguments(binary,length,k,first,blocks,cut,early):
     extra=[early] if early else []
     return [binary,*map(str,[length,k,first,blocks,cut,*extra])]
@@ -47,12 +54,16 @@ def main():
     with TemporaryDirectory() as temp:
         program = opt.binary.resolve() if opt.binary else Path(temp)/'search'
         if not opt.binary:
-            build(p,early,program)
+            if group in PACKED:
+                build_packed(program)
+            else:
+                build(p,early,program)
 
         def launch(entry):
             row,cut=entry
             tag=group+str(row)
             cmd=arguments(program,n,row,start,blocks,cut,early)
+            cmd.extend(map(str,PACKED.get(group,())))
             with (logs/(tag+'.txt')).open('w') as out,(logs/(tag+'.log')).open('w') as err:
                 subprocess.run(cmd,cwd=HERE,check=True,stdout=out,stderr=err)
             print('Finished',tag,flush=True)
