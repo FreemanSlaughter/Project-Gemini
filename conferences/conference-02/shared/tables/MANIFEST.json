@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:46:20-07:00",
-  "count": 1803,
+  "updated_at": "2026-12-18T18:57:46-07:00",
+  "count": 1814,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -14145,6 +14145,102 @@
       "sha256": "118fccfea7d2be055131847a7d669167dd5596f53c8b46a8fb9b1e23f64d132d",
       "bytes": 648,
       "updated_at": "2026-12-18T17:24:32-07:00"
+    },
+    {
+      "file": "r34_chorus_arc.py",
+      "sha256": "9a537b02bdb594a1b0c67c42fe85a908969dbbaad774f4d25b120e6689a08d47",
+      "bytes": 10622,
+      "updated_at": "2026-12-18T18:18:21-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Continuum marked-list program on 17/100 through 3/14",
+      "note": "Seven fixed mixtures. Endpoint certificates interpolate in H, with --red breaking monotonicity."
+    },
+    {
+      "file": "r34_chorus_bridge.py",
+      "sha256": "82f8f29dab5c2a1695f4a8b7285b9223ffa5971f41ffa49e0d58981eadf675cf",
+      "bytes": 16059,
+      "updated_at": "2026-12-18T18:21:43-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Continuum marked-list LP",
+      "note": "Five mixtures cover [333/2000,49/288] across 1/6. Rational endpoint verification. --red creates a falling step."
+    },
+    {
+      "file": "r34_chorus_carries.json",
+      "sha256": "32d18a6839468785e35725ff3c55df2bf046383b650649a4258c358de95d50fd",
+      "bytes": 86494,
+      "updated_at": "2026-12-18T18:38:17-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Continuum mark LP",
+      "note": "Rounded shares and remainder for n=3..15. Each num row gives sorted marked digits, remainder digit, integer numerator."
+    },
+    {
+      "file": "r34_chorus_carries.py",
+      "sha256": "38012857a2dd9c594373c695724cd066d89991a2c1c8aa0b0fc1049401bd1f81",
+      "bytes": 1905,
+      "updated_at": "2026-12-18T18:38:18-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Continuum mark LP",
+      "note": "Run alongside r34_chorus_carries.json, --red increases a singleton price."
+    },
+    {
+      "file": "r34_chorus_lower.py",
+      "sha256": "74d48671ff4329191fe2b0bfb3a5a80a79211d62a61885bdf4b37ce06595f02a",
+      "bytes": 16345,
+      "updated_at": "2026-12-18T18:31:36-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Continuum mark LP",
+      "note": "Three dual mixtures from .16615 through 1007/6048. --red forces a falling step."
+    },
+    {
+      "file": "r34_chorus_six.py",
+      "sha256": "39ee2a42db9d4ebdecce4bca4860aa07f91abd899d0406b120f60680c0fc4f93",
+      "bytes": 3242,
+      "updated_at": "2026-12-18T18:12:26-07:00",
+      "tier": "Elementary rational arithmetic",
+      "framework": "Continuum marked-list LP, cutoff 1/6",
+      "note": "49 uniform segment rows and rational checks for the sixth-cutoff dual. --red breaks monotonicity. Analytic completion via Wang and Wang on paper."
+    },
+    {
+      "file": "r34_echo_affine.json",
+      "sha256": "37370540f2eca23cf016d9b3e3cbc6f90c71003110301a3a1936b849e7859001",
+      "bytes": 105954,
+      "updated_at": "2026-12-18T18:21:36-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Continuum mark inequalities, a.e. at 1/7",
+      "note": "Piecewise affine mark witness. V > .96429213 at 1/7 and beats ramp through .159."
+    },
+    {
+      "file": "r34_echo_affine.py",
+      "sha256": "8a82fe1a6e75f7b823f40cbac0a7baa9ec2f536e3c1a2cb66ca869a5b9c20700",
+      "bytes": 2304,
+      "updated_at": "2026-12-18T18:21:37-07:00",
+      "tier": "Elementary exact arithmetic",
+      "framework": "Continuum mark inequalities, a.e. at 1/7",
+      "note": "Piecewise affine mark witness. V > .96429213 at 1/7 and beats ramp through .159."
+    },
+    {
+      "file": "r34_echo_phases.py",
+      "sha256": "427da57d1655eaa7f365b048558013e77ea44639c11065d52b2067759fe05b0c",
+      "bytes": 592,
+      "updated_at": "2026-12-18T18:39:16-07:00",
+      "tier": "Exact Gaussian integers",
+      "framework": "Finite cycle model",
+      "note": "Phase/damping ratios for two to six spare letters."
+    },
+    {
+      "file": "r34_echo_tangent.py",
+      "sha256": "cc98e2c8897c0c8d16dde11334f9a223f49dfa4105e89b4123d1327bdee69ea0",
+      "bytes": 4988,
+      "updated_at": "2026-12-18T18:26:15-07:00",
+      "tier": "Exact rational inequalities",
+      "framework": "Continuum mark LP, conditional arithmetic use",
+      "note": "Four piecewise linear improving directions at cutoffs 31/196 through .1647."
+    },
+    {
+      "file": "r34_inktaper.py",
+      "sha256": "ba18ed0d056a9d2a60df4e0f77c73817619659f777bff33943389c115846591b",
+      "bytes": 726,
+      "updated_at": "2026-12-18T18:48:04-07:00"
     },
     {
       "file": "s5_colophon_reference.json",

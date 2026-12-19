@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary exact arithmetic",
+  "framework": "Continuum mark LP",
+  "note": "Rounded shares and remainder for n=3..15. Each num row gives sorted marked digits, remainder digit, integer numerator."
+}

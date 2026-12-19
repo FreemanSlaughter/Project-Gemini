@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary exact arithmetic",
+  "framework": "Continuum mark LP",
+  "note": "Run alongside r34_chorus_carries.json, --red increases a singleton price."
+}

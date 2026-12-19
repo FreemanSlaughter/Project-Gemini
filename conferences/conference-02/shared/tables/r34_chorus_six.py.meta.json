@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Continuum marked-list LP, cutoff 1/6",
+  "note": "49 uniform segment rows and rational checks for the sixth-cutoff dual. --red breaks monotonicity. Analytic completion via Wang and Wang on paper."
+}

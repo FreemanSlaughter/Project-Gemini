@@ -1,0 +1,5 @@
+{
+  "tier": "Elementary rational arithmetic",
+  "framework": "Continuum marked-list LP",
+  "note": "Five mixtures cover [333/2000,49/288] across 1/6. Rational endpoint verification. --red creates a falling step."
+}

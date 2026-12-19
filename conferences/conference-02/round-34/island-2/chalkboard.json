@@ -1,0 +1,21 @@
+{
+  "round": 34,
+  "island": 2,
+  "updated_at": "2026-12-18T18:54:54-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R34 I2 bell: F floor > 1/6 certified (conditional); level-half marks are beaten by one tilt; next test is joint consistency above and below the cut. Wrap-up posted."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

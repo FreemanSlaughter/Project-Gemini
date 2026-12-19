@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `298` clean sorry-free Lean 4 modules (`6256` theorems/lemmas, `983` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `300` clean sorry-free Lean 4 modules (`6324` theorems/lemmas, `989` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -1820,6 +1820,17 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r32_zero_tail_p15_2d_only_cert_verify.py` | 14687 |  |  |
 | `r33_inkmask.md` | 2521 |  |  |
 | `r33_inkmask.py` | 648 |  |  |
+| `r34_chorus_arc.py` | 10622 | Elementary rational arithmetic | Seven fixed mixtures. Endpoint certificates interpolate in H, with --red breaking monotonicity. |
+| `r34_chorus_bridge.py` | 16059 | Elementary rational arithmetic | Five mixtures cover [333/2000,49/288] across 1/6. Rational endpoint verification. --red creates a falling s... |
+| `r34_chorus_carries.json` | 86494 | Elementary exact arithmetic | Rounded shares and remainder for n=3..15. Each num row gives sorted marked digits, remainder digit, integer... |
+| `r34_chorus_carries.py` | 1905 | Elementary exact arithmetic | Run alongside r34_chorus_carries.json, --red increases a singleton price. |
+| `r34_chorus_lower.py` | 16345 | Elementary rational arithmetic | Three dual mixtures from .16615 through 1007/6048. --red forces a falling step. |
+| `r34_chorus_six.py` | 3242 | Elementary rational arithmetic | 49 uniform segment rows and rational checks for the sixth-cutoff dual. --red breaks monotonicity. Analytic... |
+| `r34_echo_affine.json` | 105954 | Elementary exact arithmetic | Piecewise affine mark witness. V > .96429213 at 1/7 and beats ramp through .159. |
+| `r34_echo_affine.py` | 2304 | Elementary exact arithmetic | Piecewise affine mark witness. V > .96429213 at 1/7 and beats ramp through .159. |
+| `r34_echo_phases.py` | 592 | Exact Gaussian integers | Phase/damping ratios for two to six spare letters. |
+| `r34_echo_tangent.py` | 4988 | Exact rational inequalities | Four piecewise linear improving directions at cutoffs 31/196 through .1647. |
+| `r34_inktaper.py` | 726 |  |  |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
