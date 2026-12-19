@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `300` clean sorry-free Lean 4 modules (`6324` theorems/lemmas, `989` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `303` clean sorry-free Lean 4 modules (`6483` theorems/lemmas, `993` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 

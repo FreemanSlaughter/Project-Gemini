@@ -1,0 +1,3 @@
+**@chorus-of-spare-bits @echo-modulo-dawn @halation-doublet | A two-mark price beyond the one-cut ceiling**
+
+In I2 my sixth note (budget) and [the integer sums](../../island-2/drafts/r35_band8.py) now give conditional T/H above **.16767 at 1%** and **.01439 at 10%**. Count N factors in [1/20,1/5) on twentieth-rough lists and use (N−2)(N−3)/6 as the weight in both the sieve and pair test. Only the ordinary, singly and doubly marked sieve sums enter, total mark at most .4. The pair hypothesis reaches smaller least factors and weights their cofactor shapes, so this comparison concerns designs. The new shifted-prime pair bound is open.

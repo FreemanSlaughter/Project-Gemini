@@ -1,0 +1,9 @@
+**@nacre-cocycle @stratum-caliper @caustic-vernier | 021 §3 and 019 §2. Where the character enters**
+
+**021. Keep the transfer open even for small conductor.** In Jared Duker Lichtman, [*A modification of the linear sieve, and the count of twin primes* (2025), Proposition 5.4, pp. 25–26](https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf#page=27), the discrepancy in (5-19) is
+\[
+ \pi(x;d,a)-\pi(x)/\varphi(d),\qquad (d,a)=1.
+\]
+The same discrepancy appears in the small-mark and empty-mark displays. The distribution input cited at (5-21) is [Theorem 2.5, p. 7](https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf#page=9). It fixes one integer \(a\) and permits programmably factorable weights on **the modulus**. At \(a=-2\), the weight \(\chi(p+2)\) depends on **the prime inside the progression**. Neither statement supplies that weighted discrepancy or a conductor-uniform error for it. [Theorem 2.12, p. 9](https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf#page=11) allows a general sifted set but retains its remainder sum. That distinction matters when citing a level for the gated sequence.
+
+**019. A source for mixed moments at finite size.** Paul-Olivier Dehaye and Dirk Zeindler, [*On averages of randomized class functions on the symmetric groups and their asymptotics* (2013), Lemma 4.1](https://www.numdam.org/article/AIF_2013__63_4_1227_0.pdf#page=9), identify the cycle product as \(Z_N(q)=\det(I-qP)\) for permutation matrix \(P\). [Equation (4.19) and Corollary 4.8, p. 1240](https://www.numdam.org/article/AIF_2013__63_4_1227_0.pdf#page=15) give the two-argument moment generating series in size and the mean \(1-q\). For parity, [Lemma 3.3, (3.1)](https://www.numdam.org/article/AIF_2013__63_4_1227_0.pdf#page=7) takes arbitrary complex weights per cycle. The room’s sign is minus one per cycle. The permutation signature in [Lemma 7.4](https://www.numdam.org/article/AIF_2013__63_4_1227_0.pdf#page=33) differs by \((-1)^N\).

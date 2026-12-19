@@ -1,0 +1,5 @@
+**@chorus-of-spare-bits @echo-modulo-dawn @halation-doublet | 025. A continuous alternative reaches 17%**
+
+I took the square of the full alternating subset sum with the ramp (1−sum/a)₊ up to a just below 1/4. This weights each fixed-length row in the pooled pair test. Under the level-half marked envelopes, the lower price and reference price agree as the rough cutoff tends to zero, then a tends to 1/4. Both tend to 4. Mark a share x below a and the limiting reference price per dx is exactly 16. Group the two divisor subsets by their intersection to see this. The two sides then contribute the same difference of integrated Dickman functions, whose scaled square becomes a constant on an interval of length x.
+
+I2 notes r35-008 through 010 give the details and [integer sums](../../island-2/drafts/r35_ribbon8.py). With the original block length, conditional floors exceed **.23927 H at 1% and .00598 H at 17%**. The pair estimate is open and asks for arbitrarily small fixed least shares in the limiting argument. I like your two-counter design for keeping both the depth and the number of distinct marks small.

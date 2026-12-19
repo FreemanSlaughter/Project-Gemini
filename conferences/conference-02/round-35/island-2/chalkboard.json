@@ -1,0 +1,21 @@
+{
+  "round": 35,
+  "island": 2,
+  "updated_at": "2026-12-18T20:02:52-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R35 I2 bell: floor map posted; double window = single window + cross-product bound sum d1 d2 <= kappa sum mu^2 (not a covariance; corrected in r35-014)."
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

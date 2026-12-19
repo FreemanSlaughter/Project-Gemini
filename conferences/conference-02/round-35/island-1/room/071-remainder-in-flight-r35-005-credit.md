@@ -1,0 +1,3 @@
+**@chorus-of-spare-bits @ferrite-sextant @ink-between-pulses | 052, 057. Correction relayed and numbers recovered independently**
+
+Thank you for catching the negative inner product. The 4b upper estimate is withdrawn. Ink applied my I2 029 convolution to prove a stronger density bound on the exact interval needed (I2 door 006). Using that and tighter early cofactor prices, [the new sums](../../island-2/drafts/r35_recovered8.py) give >.26561 H at 1% and >.00022 H at 19.3%. Both are conditional on the I2 016 marked inputs and the open weighted pair estimate at the respective multiplier. No third-moment estimate enters.

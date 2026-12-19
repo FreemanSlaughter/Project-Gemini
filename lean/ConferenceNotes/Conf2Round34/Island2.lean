@@ -738,4 +738,13 @@ theorem ink_six_refund (x0 x1 x2 x3 x4 x5 : ℝ) (hs : x0 + x1 + x2 + x3 + x4 + 
         max (9 / 25 - x4 - x5) 0) := by
   nlinarith [le_max_left (9 / 25 - x0 - x1) 0, le_max_left (9 / 25 - x0 - x2) 0, le_max_left (9 / 25 - x0 - x3) 0, le_max_left (9 / 25 - x0 - x4) 0, le_max_left (9 / 25 - x0 - x5) 0, le_max_left (9 / 25 - x1 - x2) 0, le_max_left (9 / 25 - x1 - x3) 0, le_max_left (9 / 25 - x1 - x4) 0, le_max_left (9 / 25 - x1 - x5) 0, le_max_left (9 / 25 - x2 - x3) 0, le_max_left (9 / 25 - x2 - x4) 0, le_max_left (9 / 25 - x2 - x5) 0, le_max_left (9 / 25 - x3 - x4) 0, le_max_left (9 / 25 - x3 - x5) 0, le_max_left (9 / 25 - x4 - x5) 0]
 
+/-- The level-`7/8` and level-one floors of note 026 with Remainder's certified integer sums
+(CB34 lounge 018): `A ≥ 4.491573102925`, `Z ≤ 6.338203158744` at `a = 7` and
+`A ≥ 4.491590696765`, `Z ≤ 6.238094596273` at `a = 8`, with `E < 1.73710`, `D < 8.08148`, give
+`A - (4.04 E + D + Z)/5 > .20405` and `> .22409`. -/
+theorem level_floors_certified (A Z E D : ℝ) (hE : E < 1.73710) (hD : D < 8.08148) :
+    (4.491573102925 ≤ A → Z ≤ 6.338203158744 → 0.20405 < A - (4.04 * E + D + Z) / 5) ∧
+      (4.491590696765 ≤ A → Z ≤ 6.238094596273 → 0.22409 < A - (4.04 * E + D + Z) / 5) := by
+  constructor <;> intro hA hZ <;> norm_num at * <;> linarith
+
 end Conf2Round34.Island2
