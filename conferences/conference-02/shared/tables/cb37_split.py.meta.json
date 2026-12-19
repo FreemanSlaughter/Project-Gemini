@@ -1,0 +1,5 @@
+{
+  "tier": "internal",
+  "framework": "n20 Vx, 67 marks, mean-only semiprime rows, complementary pair upper bound",
+  "note": "Exact two-mask replay using r37_quarter.json and r37_mark_radius.py. A conditional finite model statement."
+}

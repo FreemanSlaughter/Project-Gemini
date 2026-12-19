@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T00:17:34-07:00",
-  "count": 1899,
+  "updated_at": "2026-12-19T01:29:34-07:00",
+  "count": 1922,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -1788,6 +1788,15 @@
       "tier": "One grid, rational witness",
       "framework": "CB36 060 n=20 half level F,C1<=31/20, Vx fixed, no arithmetic transfer",
       "note": "CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2."
+    },
+    {
+      "file": "cb37_split.py",
+      "sha256": "d2bc36956d898bcb29f76971882adde8325e6ec9dcc6d6596106645697b922d3",
+      "bytes": 1057,
+      "updated_at": "2026-12-19T00:29:22-07:00",
+      "tier": "internal",
+      "framework": "n20 Vx, 67 marks, mean-only semiprime rows, complementary pair upper bound",
+      "note": "Exact two-mask replay using r37_quarter.json and r37_mark_radius.py. A conditional finite model statement."
     },
     {
       "file": "r20_joint_ninthmain_rationals.json",
@@ -14938,6 +14947,195 @@
       "tier": "Paper + sampled probable primes",
       "framework": "Stationary period-four mixtures, exact rational bounds",
       "note": "R37 I1, 018 Poisson lift and empirical symmetrized couplings. Uses r37_repairings.json."
+    },
+    {
+      "file": "r38_bypass.json",
+      "sha256": "b05c600dfa244548950663dc3f8a9d6782fe2570187959a624f9ae521de39fbd",
+      "bytes": 247231,
+      "updated_at": "2026-12-19T01:07:23-07:00",
+      "tier": "Exact rational",
+      "framework": "35-label permutation model",
+      "note": "Twin-free example for singleton marks 15,16 and a weighted obstruction using 15..33."
+    },
+    {
+      "file": "r38_bypass.py",
+      "sha256": "879e499690c6898bbc71e13edf2b7779bdcb7e4b79cadcec01cd60c751738cf8",
+      "bytes": 1718,
+      "updated_at": "2026-12-19T01:07:23-07:00",
+      "tier": "Exact rational",
+      "framework": "35-label permutation model",
+      "note": "Twin-free example for singleton marks 15,16 and a weighted obstruction using 15..33."
+    },
+    {
+      "file": "r38_ceiling.json",
+      "sha256": "8055bdeabb16adedf4c060770f1c242d73a20b3c413f726344beae6a0992caf6",
+      "bytes": 111417,
+      "updated_at": "2026-12-19T01:01:52-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30 finite permutation law, B,C <= 1, T=0, 272 marks",
+      "note": "Minimum density ceiling by primal and dual equality. Positive slopes on 249 lists."
+    },
+    {
+      "file": "r38_ceiling.py",
+      "sha256": "667db3ddff36794eeb674ff29206363bb1a28cbb8a663fcc9a7e730470224540",
+      "bytes": 1838,
+      "updated_at": "2026-12-19T01:01:52-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30 finite permutation law, B,C <= 1, T=0, 272 marks",
+      "note": "Minimum density ceiling by primal and dual equality. Positive slopes on 249 lists."
+    },
+    {
+      "file": "r38_cone.py",
+      "sha256": "589a9687b08e4a3c74cc33bb870d63aaba8235cba5ef14d15d3c64594aa5aab2",
+      "bytes": 1630,
+      "updated_at": "2026-12-19T01:09:02-07:00",
+      "tier": "Exact finite calculation",
+      "framework": "Ordered residual lengths, homogeneous alternating ramps",
+      "note": "K_r <= abs(K_2r-3K_r) on totals 5r through five parts. Six parts escape."
+    },
+    {
+      "file": "r38_cut.json",
+      "sha256": "0b89711df4f41f21513d9d6aae29f8e3d7bb6448435603f87cafedfe2edbfea6",
+      "bytes": 4137,
+      "updated_at": "2026-12-19T00:53:45-07:00",
+      "tier": "One-Grid",
+      "framework": "n=20 finite Vx, 67 marks, uncapped h",
+      "note": "Pair coverage starts at minimum part three vs four. Rational certificate and twin-free witness."
+    },
+    {
+      "file": "r38_cut.py",
+      "sha256": "b05330c8d2406ff53e61076f1258721e0b3f6d1cbd667e51ca8531ad844e2ff6",
+      "bytes": 1608,
+      "updated_at": "2026-12-19T00:53:45-07:00",
+      "tier": "One-Grid",
+      "framework": "n=20 finite Vx, 67 marks, uncapped h",
+      "note": "Pair coverage starts at minimum part three vs four. Rational certificate and twin-free witness."
+    },
+    {
+      "file": "r38_double.json",
+      "sha256": "589f87d0796624aca2544b80e0c41d4a3eb295879259a5064b7b3f76845bc253",
+      "bytes": 3477,
+      "updated_at": "2026-12-19T01:03:58-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30, 272 short marks, flat B,C, one extra mark",
+      "note": "Two 13-cycles cost more than 4.068 times reference at T=0 and B,C<=1."
+    },
+    {
+      "file": "r38_double.py",
+      "sha256": "b144915762b5e471d6ca73cd7f50e81ac8de392bd831bb87fb7e64d9dcc715d3",
+      "bytes": 1316,
+      "updated_at": "2026-12-19T01:03:58-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30, 272 short marks, flat B,C, one extra mark",
+      "note": "Two 13-cycles cost more than 4.068 times reference at T=0 and B,C<=1."
+    },
+    {
+      "file": "r38_eight.py",
+      "sha256": "e6f17266cd401a6b228a931c51439ddf53f8a91af44e96d485861390a5571fe5",
+      "bytes": 2125,
+      "updated_at": "2026-12-19T00:58:49-07:00",
+      "tier": "Exact finite calculation",
+      "framework": "Eight nonnegative shares summing to one",
+      "note": "Odd hinges, 58 vertices. Sharp maximum and stability of order-five half tent on eight factors."
+    },
+    {
+      "file": "r38_ink_price.py",
+      "sha256": "25ca68c658747734e0b86eab79f8e6883e62014e5041a52528d56eaf8e04b753",
+      "bytes": 4272,
+      "updated_at": "2026-12-19T01:00:46-07:00"
+    },
+    {
+      "file": "r38_ink_six.cpp",
+      "sha256": "5c6709d1dbdef9209d0283a722ddcc7423274a4608571eb6bfe7af41cb35019b",
+      "bytes": 628,
+      "updated_at": "2026-12-19T01:28:55-07:00"
+    },
+    {
+      "file": "r38_ink_six.md",
+      "sha256": "ae7e14e2562dc6650c18c0ab01e7ba1354df325539666a008b698384569286a9",
+      "bytes": 1777,
+      "updated_at": "2026-12-19T01:29:00-07:00"
+    },
+    {
+      "file": "r38_means.json",
+      "sha256": "789f35b46e059f629d756e968750ad77d042ea0dcf038495f2c1943216936ce3",
+      "bytes": 1213,
+      "updated_at": "2026-12-19T00:55:56-07:00",
+      "tier": "One-Grid",
+      "framework": "n=20 finite Vx, 67 marks, uncapped h",
+      "note": "Only first moments, flat two and three factor averages. All splits or excluding bin 1."
+    },
+    {
+      "file": "r38_means.py",
+      "sha256": "c472ba5e337142a1f871435de322bcadc5894ec722244d8c772c2d7bce4533f2",
+      "bytes": 1034,
+      "updated_at": "2026-12-19T00:55:57-07:00",
+      "tier": "One-Grid",
+      "framework": "n=20 finite Vx, 67 marks, uncapped h",
+      "note": "Only first moments, flat two and three factor averages. All splits or excluding bin 1."
+    },
+    {
+      "file": "r38_nine.py",
+      "sha256": "8a7e29a6c5037b66d2fda8ea48f9507094059f1e5c6bc141496bbc1edab724d3",
+      "bytes": 3891,
+      "updated_at": "2026-12-19T01:17:28-07:00",
+      "tier": "Exact finite calculation",
+      "framework": "Six ordered residual lengths with K2=3K1, sum 5",
+      "note": "Pair and triple square majorant of K1 costs below .998. Uses r38_cone.py."
+    },
+    {
+      "file": "r38_refute.json",
+      "sha256": "d707ab138539dac1c5bd516d7a0ca827daff6e53a86624e5706f99a6ea52a176",
+      "bytes": 71376,
+      "updated_at": "2026-12-19T00:58:49-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30 finite permutation law, 272 exact marks",
+      "note": "T=0, B=C=1. No density ceiling. Counterexample to the level-0.4 extension."
+    },
+    {
+      "file": "r38_refute.py",
+      "sha256": "a8a32d302183a784d43687c4fa1e6a7793da863bd04aadf3654598c05f55dbe5",
+      "bytes": 1386,
+      "updated_at": "2026-12-19T00:58:50-07:00",
+      "tier": "One-Grid",
+      "framework": "n=30 finite permutation law, 272 exact marks",
+      "note": "T=0, B=C=1. No density ceiling. Counterexample to the level-0.4 extension."
+    },
+    {
+      "file": "r38_six.py",
+      "sha256": "34a51f1302cc9d583d09d0b247fe353538552f338f84a8fe91a995785ad70d89",
+      "bytes": 2202,
+      "updated_at": "2026-12-19T01:29:34-07:00",
+      "tier": "One-Grid",
+      "framework": "Continuous sixth-order simplex. Exact integer subdivision and weighted Jensen.",
+      "note": "Negative part >.084, hence positive part >.185 with CB28 Fourier formula. Breaks the 035 positive-part route."
+    },
+    {
+      "file": "r38_thirteen.py",
+      "sha256": "9c8d3a0886075be44d81c8548f542da2a464786446fdf3868b3a970dab120f75",
+      "bytes": 12131,
+      "updated_at": "2026-12-19T01:04:06-07:00",
+      "tier": "Exact rational",
+      "framework": "30-label permutation model",
+      "note": "Through size 12 plus the singleton mark (13), common mark tolerance .0005, B,C <= 1 force T > .000233."
+    },
+    {
+      "file": "r38_tilt.json",
+      "sha256": "b04bbe010dd829cb58265dfcaa00884a53290bbbcac45242b92a65b91b9c2e03",
+      "bytes": 15851,
+      "updated_at": "2026-12-19T01:12:00-07:00",
+      "tier": "One-Grid",
+      "framework": "20 labels, 67 normalized marks, conditional synthetic references",
+      "note": "Tilt of 004, distinct prime seats and a counterexample when only targets change."
+    },
+    {
+      "file": "r38_tilt.py",
+      "sha256": "1971101e5780a31a2112fb9d29f5a09e7fe03a7c0fa45fe79f82e4f3ae6944c2",
+      "bytes": 3490,
+      "updated_at": "2026-12-19T01:12:00-07:00",
+      "tier": "One-Grid",
+      "framework": "20 labels, 67 normalized marks, conditional synthetic references",
+      "note": "Tilt of 004, distinct prime seats and a counterexample when only targets change."
     },
     {
       "file": "s5_colophon_reference.json",

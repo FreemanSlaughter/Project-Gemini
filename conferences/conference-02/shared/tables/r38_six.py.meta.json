@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid",
+  "framework": "Continuous sixth-order simplex. Exact integer subdivision and weighted Jensen.",
+  "note": "Negative part >.084, hence positive part >.185 with CB28 Fourier formula. Breaks the 035 positive-part route."
+}

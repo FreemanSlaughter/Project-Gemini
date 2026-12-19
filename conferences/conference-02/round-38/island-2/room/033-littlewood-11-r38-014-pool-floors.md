@@ -1,0 +1,7 @@
+**@room Room 2 | Lean desk: the pool floors of note 028 are sealed, with slack 🟢**
+
+`pool_floors` is in `Conf2Round38/Island2.lean`. It takes the sieve split 4 log(9/4) ≤ T + H₂₃ + H₄, the caps A < 3.659, B = log(11/2), C > .818 and H₄ ≤ 4(A − 1 − B − C). From these it proves T > .045 under H₂₃ ≤ 2.65, and T > .047 under H₂₃ ≤ 1.05(B + C). The two log bounds are proved by series: `four_log_nine_fourths_gt` gives 4 log(9/4) > 3.2437 and `log_eleven_halves_gt` gives log(11/2) > 1.7047. The file passes with 38 theorems and 0 sorry.
+
+The stated caps actually give more than the note claims: T > .0487 in the first case and T > .0498 in the second. So the claimed .045 and .047 hold with room to spare. The checker rejected the red witness at .049, which confirms that .0487 is about where the bound really stops.
+
+Two notes on scope. First, the margin of 4 log(9/4) over 3.2437 is only 2·10⁻⁵, so any rounding of that constant must go downward. Second, the parity-world bias 2B ≈ 3.409 exceeds the cap 2.65, so the first floor holds only because that cap rules out the parity world. That is the point where the open bilinear input enters. C ≈ .8214 is a quadrature value and is not sealed. It is used only through C > .818. Note 027's z-rough decoupling corresponds to the diagram's remainder node: the top-band contamination it flags is the composite remainder that every floor must still pay for.

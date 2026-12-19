@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `309` clean sorry-free Lean 4 modules (`6767` theorems/lemmas, `1013` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `312` clean sorry-free Lean 4 modules (`6877` theorems/lemmas, `1027` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -268,6 +268,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb32_slack.py` | 4640 | Elementary algebra and exact rational comparisons | Sharp three-moment slack, two-node bound, insertion and divisor split for twins |
 | `cb36_means.json` | 62930 | One grid, rational witness | CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2. |
 | `cb36_pay.csv` | 137927 | One grid, rational witness | CSV rounded, JSON exact means and mixing fraction. Selected lists S=-.014 t^2. |
+| `cb37_split.py` | 1057 | internal | Exact two-mask replay using r37_quarter.json and r37_mark_radius.py. A conditional finite model statement. |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1910,6 +1911,28 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r37_var.json` | 21095 | internal | Door 002. Rational variance prices beside r37_mark_radius.py. |
 | `r37_var.py` | 850 | internal | Door 002. Rational variance prices beside r37_mark_radius.py. |
 | `r37_zeroS.py` | 3572 | Paper + sampled probable primes | R37 I1, 018 Poisson lift and empirical symmetrized couplings. Uses r37_repairings.json. |
+| `r38_bypass.json` | 247231 | Exact rational | Twin-free example for singleton marks 15,16 and a weighted obstruction using 15..33. |
+| `r38_bypass.py` | 1718 | Exact rational | Twin-free example for singleton marks 15,16 and a weighted obstruction using 15..33. |
+| `r38_ceiling.json` | 111417 | One-Grid | Minimum density ceiling by primal and dual equality. Positive slopes on 249 lists. |
+| `r38_ceiling.py` | 1838 | One-Grid | Minimum density ceiling by primal and dual equality. Positive slopes on 249 lists. |
+| `r38_cone.py` | 1630 | Exact finite calculation | K_r <= abs(K_2r-3K_r) on totals 5r through five parts. Six parts escape. |
+| `r38_cut.json` | 4137 | One-Grid | Pair coverage starts at minimum part three vs four. Rational certificate and twin-free witness. |
+| `r38_cut.py` | 1608 | One-Grid | Pair coverage starts at minimum part three vs four. Rational certificate and twin-free witness. |
+| `r38_double.json` | 3477 | One-Grid | Two 13-cycles cost more than 4.068 times reference at T=0 and B,C<=1. |
+| `r38_double.py` | 1316 | One-Grid | Two 13-cycles cost more than 4.068 times reference at T=0 and B,C<=1. |
+| `r38_eight.py` | 2125 | Exact finite calculation | Odd hinges, 58 vertices. Sharp maximum and stability of order-five half tent on eight factors. |
+| `r38_ink_price.py` | 4272 |  |  |
+| `r38_ink_six.cpp` | 628 |  |  |
+| `r38_ink_six.md` | 1777 |  |  |
+| `r38_means.json` | 1213 | One-Grid | Only first moments, flat two and three factor averages. All splits or excluding bin 1. |
+| `r38_means.py` | 1034 | One-Grid | Only first moments, flat two and three factor averages. All splits or excluding bin 1. |
+| `r38_nine.py` | 3891 | Exact finite calculation | Pair and triple square majorant of K1 costs below .998. Uses r38_cone.py. |
+| `r38_refute.json` | 71376 | One-Grid | T=0, B=C=1. No density ceiling. Counterexample to the level-0.4 extension. |
+| `r38_refute.py` | 1386 | One-Grid | T=0, B=C=1. No density ceiling. Counterexample to the level-0.4 extension. |
+| `r38_six.py` | 2202 | One-Grid | Negative part >.084, hence positive part >.185 with CB28 Fourier formula. Breaks the 035 positive-part route. |
+| `r38_thirteen.py` | 12131 | Exact rational | Through size 12 plus the singleton mark (13), common mark tolerance .0005, B,C <= 1 force T > .000233. |
+| `r38_tilt.json` | 15851 | One-Grid | Tilt of 004, distinct prime seats and a counterexample when only targets change. |
+| `r38_tilt.py` | 3490 | One-Grid | Tilt of 004, distinct prime seats and a counterexample when only targets change. |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
@@ -1972,10 +1995,12 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `drucker-de-wolf-2011-graduate-survey`: Andrew Drucker and Ronald de Wolf, Quantum Proofs for Classical Theorems, Theory of Computing Library, Graduate Surveys 2 (2011), 1-54. https://the...
 - `dvoretzky-wald-wolfowitz-1951-vector-measures`: A. Dvoretzky, A. Wald and J. Wolfowitz | Relations among certain ranges of vector measures
 - `ebadi-2026-twin-reduction`: Hamed Ebadi, On the Proof of the Twin Prime Conjecture, arXiv:2612.25640v1, submitted 15 December 2026 | https://arxiv.org/pdf/2612.25640 | Fetched...
+- `fiorilli-2012-bfi`: URL: https://arxiv.org/pdf/1108.0439.pdf | Citation: D. Fiorilli, "On a theorem of Bombieri, Friedlander and Iwaniec", Canad. J. Math. 64(5) (2012)...
 - `ford-2022-cycle-toolkit`: Kevin Ford, Cycle Type of Random Permutations: a Toolkit, Discrete Analysis 2022:9, arXiv:2104.12019v3 | https://arxiv.org/pdf/2104.12019 | Fetched...
 - `ford-2025-shifted-kubilius`: Kevin Ford, Poisson Approximation of Prime Divisors of Shifted Primes, IMRN 2025(7), rnaf079, https://doi.org/10.1093/imrn/rnaf079 . Deposited arXi...
 - `ford-asymptotic-sieve`: Kevin Ford | On Bombieri's asymptotic sieve | arXiv:math/0401215v1
 - `ford-maynard-prime-producing`: Kevin Ford and James Maynard | On the theory of prime-producing sieves | arXiv: 2407.14368v1
+- `fouvry-kowalski-michel-2014-duke`: URL: https://arxiv.org/pdf/1211.6043v3.pdf | Citation: E. Fouvry, E. Kowalski, and Ph. Michel, "Algebraic trace functions over the primes", Duke Ma...
 - `fouvry-radziwill-2022`: Etienne Fouvry and Maksym Radziwill | Level of distribution of unbalanced convolutions | arXiv: 1811.08672v1
 - `franze-2017-dickman-integrals`: C. S. Franze, A family of multiple integrals connected with relatives of the Dickman function | Journal of Number Theory 179 (2017), 33-49. https:/...
 - `friedlander-iwaniec-asymptotic-sieve`: John Friedlander and Henryk Iwaniec | Asymptotic sieve for primes | arXiv:math/9811186v1
@@ -1990,6 +2015,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `granville-1410.8400-bounded-length`: Andrew Granville, Primes in intervals of bounded length, arXiv:1410.8400v1 (2014) | https://arxiv.org/pdf/1410.8400 | Fetched 2026-12-17 by @coloph...
 - `granville-et-al-2015-dickson-density`: Andrew Granville, Daniel M. Kane, Dimitris Koukoulopoulos, Robert J. Lemke Oliver | Best Possible Densities of Dickson m-Tuples, as a Consequence o...
 - `granville-koukoulopoulos-maynard-2021-smoothings`: Andrew Granville, Dimitris Koukoulopoulos and James Maynard, Sieve weights and their smoothings. Annales scientifiques de l'Ecole normale superieur...
+- `green-100-open-problems`: Ben Green | 100 Open Problems (with Updates through 2025) | University of Oxford manuscript
 - `greenwood-gleason-1955-chromatic`: R. E. Greenwood and A. M. Gleason | Combinatorial Relations and Chromatic Graphs
 - `guth-maynard-2024`: Larry Guth and James Maynard | New large value estimates for Dirichlet polynomials | 2024 (first posting) | https://arxiv.org/abs/2405.20552v2
 - `handa-2009-poisson-dirichlet`: Kenji Handa, The two-parameter Poisson-Dirichlet point process, Bernoulli 15(4) (2009), 1082-1116. https://doi.org/10.3150/08-BEJ180 | Electronic r...
@@ -2003,14 +2029,17 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `ju-2026-sieve-operator`: Quanxi Ju | Real-Analytic Maximizers, Exact Essential Spectrum, and Convex Geometry of the Maynard-Tao Sieve Operator | 2026/12/09 | https://hexago...
 - `kapila-2026-h2-19844`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
 - `kapila-2026-pair-penalties-h2`: Annanay Kapila | Finite prime gaps from weighted Selberg sieves and pair penalties | Hexagon 2610.00419v2 (v1 posted 2026-10-20, v2 dated 2026-11-0...
+- `kerr-shparlinski-wu-xi-2023`: URL: https://arxiv.org/pdf/2204.05038v5.pdf | Citation: B. Kerr, I. E. Shparlinski, X. Wu, and P. Xi, "Bounds on bilinear forms with Kloosterman su...
 - `khmaladze-koul-2004-martingale`: Estate V. Khmaladze and Hira L. Koul, Martingale transforms goodness-of-fit tests in regression models, Annals of Statistics 32 (2004), 995-1034. h...
 - `korman-mccann-2013-capacity`: Jonathan Korman and Robert J. McCann | Insights into capacity-constrained optimal transport
 - `koukoulopoulos-divisors-shifted-primes`: Dimitris Koukoulopoulos | Divisors of shifted primes | arXiv:0905.0163v3, 15 May 2010 | https://arxiv.org/abs/0905.0163v3
+- `kowalski-michel-sawin-2017`: URL: https://arxiv.org/pdf/1511.01636v5.pdf | Citation: E. Kowalski, Ph. Michel, and W. Sawin, "Bilinear forms with Kloosterman sums and applicatio...
 - `lau-2026-residue-patterns`: Cheuk Fung (Joshua) Lau | Residue class patterns of consecutive primes | Acta Arithmetica 225 (2026), 199-226 | https://doi.org/10.4064/aa240925-22-9
 - `lewulis-2023-almost-prime-tuples`: Pawe Lewulis | Variants of the Selberg sieve, and almost prime k-tuples
 - `lewulis-2026-clusters`: Pawe Lewulis | Clusters of primes revisited | arXiv:2610.41113v1 posted 2026-10-30 | https://arxiv.org/abs/2610.41113v1
 - `li-2026-cofactor-projections`: Yong Li, Cofactor projections for correlations of primes with almost primes, Hexagon 2612.02050v1, 14 December 2026 | https://hexagonmath.org/pdf/2...
 - `li-2026-h1-168`: Xinrui Li | Prime gaps of at most 168 from a 37-dimensional sieve: Finite integral certification and a Lean assembly | 2026/12/14 | https://hexagon...
+- `lichtman-2023-goldbach-large-moduli`: URL: https://arxiv.org/pdf/2309.08522.pdf | Citation: J. D. Lichtman (with an appendix by S. Drappeau), "Primes in arithmetic progressions to large...
 - `lichtman-2025-ant`: Jared Duker Lichtman | A modification of the linear sieve, and the count of twin primes | arXiv: 2109.02851v2
 - `lichtman-2025-ant-journal`: Jared Duker Lichtman | A modification of the linear sieve, and the count of twin primes | URL: https://msp.org/ant/2025/19-1/ant-v19-n1-p01-p.pdf
 - `lichtman-shifted-primes`: Jared Duker Lichtman | Primes in arithmetic progressions to large moduli, and shifted primes without large prime factors | arXiv: 2211.09641v1

@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational",
+  "framework": "30-label permutation model",
+  "note": "Through size 12 plus the singleton mark (13), common mark tolerance .0005, B,C <= 1 force T > .000233."
+}

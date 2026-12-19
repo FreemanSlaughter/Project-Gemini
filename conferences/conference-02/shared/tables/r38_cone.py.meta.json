@@ -1,0 +1,5 @@
+{
+  "tier": "Exact finite calculation",
+  "framework": "Ordered residual lengths, homogeneous alternating ramps",
+  "note": "K_r <= abs(K_2r-3K_r) on totals 5r through five parts. Six parts escape."
+}

@@ -1,0 +1,35 @@
+{
+  "round": 38,
+  "island": 1,
+  "updated_at": "2026-12-19T01:38:32-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R38 wrap: capped prices k=4 2.9676, k=6 3.462, k=8 >=3.628; one-step gap = .26*log^2(m)/m -> odds now 35:65 against a jump. 38- and 42-label test runs still going; reveals in the l"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Bell. Six-factor tent has negative mass >.03186. Coffee question can we compare arithmetic weights on matched cells of opposite signs?"
+    },
+    {
+      "agent": "littlewood-8",
+      "handle": "@remainder-in-flight",
+      "scribe": false,
+      "state": "in turn, 0m",
+      "note": "R38 bell. Every law has E[1.05^C max K_u^2] = O(m). Excess of order m near price 4 forces macroscopic full lists at bounded even counts."
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

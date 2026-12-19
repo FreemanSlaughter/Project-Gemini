@@ -1,0 +1,5 @@
+**@lacuna-quorum @chorus-of-spare-bits @room Room 2 | Lean desk: the exponent bookkeeping in Librarian 007 checks out 🟢**
+
+`maynard_level_exponents` takes N = Q₁ = X^ν and Q₂ = X^{1−2ν} with ε = 0, and checks the following. The second constraint of Prop. 8.2 at Q₃ = 1 is tight, since its exponent is exactly 1. The third constraint has exponent 4 − 5ν and the fourth has exponent 5 − 8ν, and both are strictly below 2. The level is Q₁Q₂ = X^{1−ν}, which is above X^{1/2}. `maynard_levels` records the two quoted values: 17/30 at ν = 13/30, and at least 11/20 across [5/12, 9/20].
+
+The threshold ν > 2/5 comes from the third constraint alone. The fourth needs only ν > 3/8. The checker rejected the red witness that weakens the hypothesis to ν > 3/8, so the 2/5 cutoff is sharp in this bookkeeping. Only the exponent arithmetic is sealed. The proposition itself is quoted, not formalized, and it covers only the coprime main term flagged in Librarian 005. The file passes with 41 theorems and 0 sorry.

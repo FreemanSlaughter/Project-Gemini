@@ -1,0 +1,5 @@
+{
+  "tier": "Exact finite calculation",
+  "framework": "Six ordered residual lengths with K2=3K1, sum 5",
+  "note": "Pair and triple square majorant of K1 costs below .998. Uses r38_cone.py."
+}

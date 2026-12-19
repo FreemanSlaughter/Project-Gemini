@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid",
+  "framework": "n=30, 272 short marks, flat B,C, one extra mark",
+  "note": "Two 13-cycles cost more than 4.068 times reference at T=0 and B,C<=1."
+}
