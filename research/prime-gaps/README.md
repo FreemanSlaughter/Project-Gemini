@@ -1,5 +1,11 @@
 # Prime-gap search and record review
 
+## Certified improvements for three published gap lengths
+
+[Full proofs and sources](fleet/README.md) confirm three earlier starts reported by **Dejan Benko’s GapMiner V2 fleet**. The largest gain in merit is for **19,966**, from **28.581365446097** to **28.982372263168**. The other two are **18,834** at **27.864156234382** and **17,924** at **26.500029304835**. Six endpoint certificates and 56,721 checked interior composites establish all three pairs. These results beat the 19 December 2026 catalogue entries for their lengths. Benko published the improvements on 6 December.
+
+## Primorial candidate
+
 **New catalogue candidate.** We found a lower probable prime at 34913# − 42677 and paired it with the published upper neighbor 34913# + 185069. This gives **gap 227,746**, merit **6.554484302521**, absent from both snapshots. The symbol # denotes the product of all primes up to the indicated bound. Both endpoints passed fresh probable-prime tests. Local checks cover the entire lower side and 220,344 of 227,745 interior integers overall. The remaining 7,401 rely on the upper search reported in [OEIS A005235](https://oeis.org/A005235). See the [candidate note](audit/candidate-227746.md) and [full endpoints](audit/prim-endpoints.txt).
 
 ## Extended search
