@@ -1,13 +1,22 @@
 #include <bits/stdc++.h>
 #include <gmpxx.h>
-// Build the same search loop at two different primorial bounds.
+// Keep the original profiles, with an optional alternate primorial bound.
+#ifndef PRIMORIAL_BOUND
 #ifdef PROFILE331
-constexpr int wheel=331,words=9,limit=517;
+#define PRIMORIAL_BOUND 331
+#else
+#define PRIMORIAL_BOUND 137
+#endif
+#endif
+constexpr int wheel=PRIMORIAL_BOUND;
+static_assert(wheel>=97 && wheel<=359, "unsupported primorial bound");
+#ifdef PROFILE331
+constexpr int words=9,limit=517;
 #ifndef REFERENCE_GMP
 #include "../prime517/test.h"
 #endif
 #else
-constexpr int wheel=137,words=4,limit=205;
+constexpr int words=4,limit=205;
 #ifndef REFERENCE_GMP
 #include "../rounds/vector205/test.h"
 #endif

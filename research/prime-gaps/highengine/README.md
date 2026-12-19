@@ -53,3 +53,7 @@ cd ../pursuit
 The [block comparison](../pursuit/compare_builds.py) builds both profiles and rechecks candidate lines, selection counts, screen counts and one-block histograms. The [proof replay](../pursuit/review.py) checks primality and consecutiveness separately.
 
 For a scalar check including the larger strike offsets, compile `check.cpp` with `-DPROFILE331` and the same flags as above. The [extended test](check331.log) passed all 1,638,400 windows using moduli through 16,384.
+
+## Alternate prime bounds
+
+The optional `-DPRIMORIAL_BOUND=p` overrides the bound used for the input filename and prime residues. It leaves both the arithmetic width and the upper sieve bound unchanged. The [359# search](../bigger5/README.md) uses `-DPROFILE331 -DPRIMORIAL_BOUND=359` for a 517-bit screen and a sieve through 16,384. The default builds still use 137# and 331#. The [early-stop variant](../filter5/README.md) accepts the new profile as well.

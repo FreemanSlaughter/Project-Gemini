@@ -17,7 +17,7 @@ def cdf(z):
 
 @lru_cache(maxsize=None)
 def sieve_moments(wheel, span):
-    limit = 7000 if wheel == 137 else 16384
+    limit = 7000 if wheel <= 139 else 16384
     primes = [q for q in PRIMES if wheel < q <= limit]
     survival = math.prod(1-1/q for q in primes)
     base = math.prod(1-2/q for q in primes)
@@ -30,8 +30,8 @@ def sieve_moments(wheel, span):
     return survival, [v - survival**2 for v in joint]
 
 
-def estimate(wheel, length, row, cut, start, windows, samples=40):
-    a,b = cover(wheel, length, row)
+def estimate(wheel, length, row, cut, start, windows, samples=40, folder=HERE):
+    a,b = cover(wheel, length, row, folder)
     density = math.prod(q/(q-1) for q in PRIMES if q <= wheel)
     half = length//2
     radius = max(half, math.ceil(max(TARGETS)*math.log((start+windows)*a+b+length)))

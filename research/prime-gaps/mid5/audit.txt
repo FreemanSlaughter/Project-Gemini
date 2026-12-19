@@ -1,0 +1,5 @@
+Former classes projected to 137# 97 new classes 8
+All windows above 2^154 and below 2^205
+Minimum projected separation from earlier classes 5059457862025885187809359956952591081294646144313
+Minimum projected separation between new classes 152380705401802788337241660705049166498703537834538
+Catalogue starts with 53 to 62 digits 333 minimum projected separation 5238130321839023940877511768913940301162770111334

@@ -67,9 +67,9 @@ def catalogue():
     return fields
 
 
-def cover(p,n,k):
+def cover(p,n,k,folder=HERE):
     qlist=[q for q in PRIMES if q<=p]
-    src=(HERE/f'cover/custom.{n}.{p}').read_text().splitlines()[k-1]
+    src=(folder/f'cover/custom.{n}.{p}').read_text().splitlines()[k-1]
     c,*r=map(int,src.split())
     a=math.prod(qlist)
     b=sum(-x*(a//q)*pow(a//q,-1,q) for x,q in zip(r,qlist,strict=True))%a
@@ -82,7 +82,7 @@ def cover(p,n,k):
 
 def survivors(center,n,p):
     ok=bytearray([1])*n
-    limit=7000 if p==137 else 16384
+    limit=7000 if p<=139 else 16384
     for q in PRIMES:
         if q>limit:
             break
@@ -178,9 +178,9 @@ def results(partial):
     return sorted(hits,reverse=True),counts
 
 
-def replay(row,generate):
+def replay(row,generate,folder=HERE):
     m,tag,mult,x,y,size,g,lo,hi,old,previous,required=row
-    path=HERE/'proofs'/f'{tag}-{mult}'
+    path=folder/'proofs'/f'{tag}-{mult}'
     w=path.with_suffix('.tsv')
     e=path.with_suffix('.json')
     if generate:
@@ -198,12 +198,12 @@ def replay(row,generate):
     return [tag,mult,x,y,size,g,lo,hi,f'{m:.15f}',old,f'{previous:.15f}',f'{m-previous:.15f}',required,required-g]
 
 
-def save(name,columns,rows,write):
+def save(name,columns,rows,write,folder=HERE):
     f=io.StringIO()
     writer=csv.writer(f,delimiter='\t',lineterminator='\n')
     writer.writerow(columns.split())
     writer.writerows(rows)
-    path=HERE/name
+    path=folder/name
     if write:
         path.write_text(f.getvalue())
     elif path.read_text()!=f.getvalue():

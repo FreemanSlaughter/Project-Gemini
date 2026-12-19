@@ -1,0 +1,13 @@
+Additional check against all 22 explicit 331# expressions
+Frozen starting residues 396
+Row 1 survivors 872 nominal center 6169 extra primes [331]
+Row 2 survivors 874 nominal center 6151 extra primes [277]
+Row 3 survivors 870 nominal center 5819 extra primes [317]
+Row 4 survivors 870 nominal center 6239 extra primes [269]
+Row 5 survivors 870 nominal center 5701 extra primes [281]
+Row 6 survivors 867 nominal center 5999 extra primes [277, 331]
+Row 7 survivors 873 nominal center 6155 extra primes [241, 331]
+Row 8 survivors 874 nominal center 6011 extra primes [263]
+Minimum separation from catalogue starts 140924813137094530358781692410529651878154713747125993704265777485323827135295458011895216888791592054720761419571203921678946041
+Minimum separation from earlier runs 1954840562706244778985981197654512846170234603892583916174236266122573185894015324742579431001217580571456914621224626599126510707
+Minimum separation within new classes 60885718882728088752852268326584748748406146340301512457690752315205490577866028078875963002594032711926582988310707328042919700238

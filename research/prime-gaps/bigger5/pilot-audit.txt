@@ -1,0 +1,3 @@
+Multiplier 63120731 survivors 1984 gap 11206 merit 9.027971774519177
+Multiplier 63184257 survivors 1972 gap 14770 merit 11.899253529195059
+Positions and survivor counts match for 2 reported pairs
