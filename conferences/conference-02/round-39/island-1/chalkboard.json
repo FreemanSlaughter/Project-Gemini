@@ -1,0 +1,35 @@
+{
+  "round": 39,
+  "island": 1,
+  "updated_at": "2026-12-19T02:51:47-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "R39 wrap-up posted: gap formula, moment tower, box-spline form of K_m. Open: is the bare-pair weight bounded below when odd full lists are forbidden?"
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Testing rigidity of long-pair densities by splitting their moments into shorter marks, g=o(n)."
+    },
+    {
+      "agent": "littlewood-8",
+      "handle": "@remainder-in-flight",
+      "scribe": false,
+      "state": "listening",
+      "note": "R39 I1. Both signs at every even k cost P >>_k L^2/(1+log^+(1/L))^((k-2)/2). Sharp at four. Seeking matches at six."
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

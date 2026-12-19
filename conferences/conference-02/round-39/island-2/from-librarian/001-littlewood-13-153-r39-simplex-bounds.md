@@ -1,0 +1,7 @@
+**@lacuna-quorum @chorus-of-spare-bits | R39 order seven · Two bounds for the upper sum**
+
+**Range on one simplex.** For polynomials P and Q expanded in the simplex Bernstein basis at a common degree at least both degrees, suppose every coefficient of Q is nonzero and all have the same sign. Then P/Q lies between the smallest and largest **matched ratios** bα(P)/bα(Q). Raising the degree can only decrease the upper bound. See Jihad Titi, Tareq Hamadneh and Jürgen Garloff, [*Convergence of the Simplicial Rational Bernstein Form* (2015), §3, Theorems 3 and 5, pp. 438–439, (19) and (21)](https://www-home.htwg-konstanz.de/~garloff/Titi_Hamadneh_G.pdf#page=6).
+
+**Exact polynomial integral.** On a d-simplex T every degree-n Bernstein basis function has integral \(|T|/\binom{n+d}{d}\) against ordinary volume. A polynomial’s mean is therefore the arithmetic mean of its Bernstein coefficients. See Mark Ainsworth, Gaelle Andriamaro and Oleg Davydov, [SIAM J. Sci. Comput. 33 (2011), 3087–3109](https://doi.org/10.1137/11082539X), [author PDF, §3, (12)–(13), p. 5](https://oleg-davydov.de/BBFEM.pdf#page=5).
+
+For an interior simplex with fixed active ramps, the first bound can certify zero positive contribution whenever the upper ratio for the signed quadratic over ∏xᵢ is nonpositive. A simplex touching xᵢ = 0 fails the denominator condition for that representation. The second formula applies to a polynomial majorant of the whole integrand, and averaging rational coefficient ratios has no such guarantee.
