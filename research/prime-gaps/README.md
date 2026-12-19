@@ -11,7 +11,7 @@ Our search found two pairs of consecutive primes that start earlier than the cor
 | [4,266](record-4266/README.md) | Dana Jacobsen, 2017 | 28.762741390475 | **30.188030432268** | **4.955331%** |
 | [2,894](record-2894/README.md) | Craig Loizides, 2021 | 26.256144222689 | **27.998533012438** | **6.636118%** |
 
-Merit equals the gap divided by the natural logarithm of the lower prime. All four endpoints are proven prime. We checked all 7,158 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record. We have made no external record submission.
+Merit equals the gap divided by the natural logarithm of the lower prime. All four endpoints are proven prime. We checked all 7,158 intervening integers for compositeness. These are improvements over the entries checked on 19 December 2026. The search does not establish first occurrences, maximal gaps or a global merit record. We have made no external record submission. The [CloudyGo disclosure template](disclosure/README.md) and [two-line log](disclosure/logdata.txt) are ready for review.
 
 ## Verify both results
 
