@@ -1,0 +1,6 @@
+GMP agreement on 16384 lanes, 767 positives.
+bits input_lanes AVX512_us GMP_us speedup
+480 4096 8.051 60.246 7.483
+496 4096 8.291 61.134 7.373
+510 4096 8.158 74.343 9.113
+517 4096 8.347 73.628 8.821

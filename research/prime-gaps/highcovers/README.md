@@ -1,0 +1,11 @@
+# Covering classes for merit above 42.541
+
+Each row of `cover/custom.5900.137` describes 5,900 consecutive offsets. The first integer gives the number remaining after excluding one residue for each of the 33 primes through 137. The remaining entries give the excluded residues r(q) in ascending prime order. Solve B ≡ −r(q) modulo q, with 0 ≤ B < 137#. A window starts at B + m × 137#.
+
+The optimizer compares residue patterns directly against the target merit. At each of six multiplier midpoints from 15,000,000 to 711,320,000 it estimates the probability of a large gap straddling the central offset. Each uncovered offset has an independent model prime probability p = 137# / (φ(137#) ln(m × 137#)). Let g be the smallest integer above 42.541 ln(m × 137#). If there are no primes in the g − 1 positions directly left of center, the gap meets the target. Otherwise, for each possible left endpoint x in that range, add p times the probability that no prime occurs strictly between x and x + g. The optimizer adjusts for approximate survival under the later sieve through 7,000 and for the number of offsets to screen.
+
+The search begins with small divisors of 137#, changes a single additional prime residue, and shifts the nominal alignment in steps of 25. It keeps at most one row per set of exceptional primes. The [separation check](audit.txt) includes prior windows, reflections and the listed starts with 53 through 62 digits. Its calculations use circular distance modulo 97#, which divides 137#. This rules out overlaps with those particular windows and starts. It cannot detect all unpublished searches.
+
+The [six-point ranking](preliminary.txt) and [forty-point sensitivity model](model.txt) guide the choice of search parameters. The latter uses exact unconditional sieve-count covariances and a normal approximation to estimate screening rates. It assumes 220 ns per window plus 17.7 screens at 800 ns each per selected window. Costs vary by host. The last two columns give the relative model rates when lowering or raising the model-optimal cutoff by two.
+
+Run `bash reproduce.sh` from here with Python 3 and a C++17 compiler. It regenerates and compares the rows in a staging directory. Run `python3 audit.py /path/to/allgaps.sql` to repeat the optional catalogue comparison.

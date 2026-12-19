@@ -1,16 +1,26 @@
-"""Check or regenerate CloudyGo's simple decimal log from the proven pairs, offline."""
+"""Reconstruct CloudyGo's decimal logs from the independently proved pairs offline."""
+import argparse
+import csv
 from decimal import Decimal, localcontext
 from pathlib import Path
-import argparse, csv, re, subprocess, sys
+import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+ACCEPTED = {2894}
+
 
 def expected():
-    with (ROOT/'campaign/results.tsv').open() as f:
-        rows = {int(row['gap']):row for row in csv.DictReader(f,delimiter='\t')
-                if int(row['first_prime'])<int(row['listed_start'])}
-    if set(rows) != {2894,4266}:
+    rows = {}
+    for name, old in [('campaign','listed_start'),('pursuit','previous_start')]:
+        with (ROOT/name/'results.tsv').open() as f:
+            for row in csv.DictReader(f,delimiter='\t'):
+                if int(row['first_prime']) < int(row[old]):
+                    gap = int(row['gap'])
+                    if gap not in rows or int(rows[gap]['first_prime']) > int(row['first_prime']):
+                        rows[gap] = row
+    if set(rows) != {2894,3844,4266}:
         raise ValueError("Unexpected set of earlier starting primes")
     for gap,row in sorted(rows.items()):
         lo, hi = int(row['first_prime']), int(row['second_prime'])
@@ -22,23 +32,26 @@ def expected():
             merit = Decimal(gap)/Decimal(lo).ln()
             if f'{merit:.15f}' != row['merit']:
                 raise ValueError('Merit mismatch')
-            yield f'{gap} {merit:.12f} {lo}\n'
+            yield gap, f'{gap} {merit:.12f} {lo}\n'
+
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--write',action='store_true',help='Replace logdata.txt')
+    parser.add_argument('--write',action='store_true',help='Replace the text logs')
     args=parser.parse_args()
     subprocess.run([sys.executable,'-I',ROOT/'check_records.py'],check=True,stdout=subprocess.DEVNULL)
-    data=''.join(expected())
-    file=HERE/'logdata.txt'
-    if args.write:
-        file.write_text(data,encoding='ascii')
-    if file.read_text(encoding='ascii') != data or not all(
-            re.fullmatch(r'[0-9]+ [0-9]+\.[0-9]+ [0-9]+',s) for s in data.splitlines()):
-        raise ValueError('The saved lines do not match the verified decimal starts')
-    outstanding = ''.join(s for s in data.splitlines(keepends=True) if s.startswith('4266 '))
-    if args.write:
-        (HERE/'pending.txt').write_text(outstanding,encoding='ascii')
-    if (HERE/'pending.txt').read_text() != outstanding or not (HERE/'form.txt').read_text().endswith(outstanding):
-        raise ValueError('The pending row or its form copy is incorrect')
-    print(outstanding,end='')
+    data=dict(expected())
+    pending=''.join(row for gap,row in data.items() if gap not in ACCEPTED)
+    for name,log in [('logdata.txt',''.join(data.values())),('pending.txt',pending)]:
+        if args.write:
+            (HERE/name).write_text(log,encoding='ascii')
+        if (HERE/name).read_text(encoding='ascii') != log:
+            raise ValueError('Wrong gap text in '+name)
+    form=(HERE/'form.txt').read_text()
+    if form.split('Log data',1)[1].partition('\n')[2] != pending:
+        raise ValueError('Wrong pending rows in the form')
+    if '\nFreemanS\n' not in form or '\n2026-12-19\n' not in form:
+        raise ValueError('Wrong credit or date')
+    if pending not in (HERE/'github-review.md').read_text():
+        raise ValueError('Wrong rows in the draft')
+    print(pending,end='')

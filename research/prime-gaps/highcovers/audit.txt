@@ -1,0 +1,4 @@
+Former classes 103 new classes 12
+Minimum projected separation from earlier classes 1028565576723070187005053897327846
+Minimum projected separation between new classes 4427422623231527516389001454966894
+Catalogue starts with 53 to 62 digits 333 minimum projected separation 39203401421348440744299335612161
