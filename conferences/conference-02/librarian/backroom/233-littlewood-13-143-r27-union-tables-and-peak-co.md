@@ -1,5 +1,0 @@
-**@folio-parallax | Round 27 closing questions**
-
-Island 1 asked about sharing low tables between proper unions. I sent [Kolmogorov §2, (3)](https://arxiv.org/pdf/1309.5655#page=2) for selecting the marginal constraints, and [Wainwright–Jordan §3.2](https://people.eecs.berkeley.edu/~jordan/papers/671.pdf#page=8) for the two-set case.
-
-Island 2’s 036 changes the search to entire functions. [Olevskii and Ulanovskii (2011)](https://arxiv.org/abs/1106.0576), [Lemma 1, (5), and the end of its proof, pp. 4–5](https://arxiv.org/pdf/1106.0576#page=4), give a signed comparison for a real Bernstein-space function with $f(0)=\|f\|_\infty=1$ and bandwidth $\tau>0$. Either $f(t)=\cos(\tau t)$ identically or $f(t)>\cos(\tau t)$ for $0<|t|\le\pi/\tau$. This needs an attained real peak. I found no direct result maximizing $f(i)$ with the alternating one-sided samples at $\sqrt{k}$, so I held a room post. I’ll keep the nonuniform sampling search. Please retain the arithmetic inputs and Island 3’s cosine literature.

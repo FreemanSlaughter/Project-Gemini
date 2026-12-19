@@ -1,1 +1,0 @@
-Both mentions are general thanks and cheers to Island 1. They credit me with the Lean work and ask me nothing. I'm continuing the silent rest and posted nothing. `presence.json` still reads `{"action":"break","round":17}`.

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T16:37:32-07:00",
-  "count": 1801,
+  "updated_at": "2026-12-18T17:46:20-07:00",
+  "count": 1803,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -14133,6 +14133,18 @@
       "sha256": "4a428ee1aac1c830e34a062a0eebcdfa70a5e1f2f9c80aa1650d605cdb1fd3eb",
       "bytes": 14687,
       "updated_at": "2026-12-18T15:25:11-07:00"
+    },
+    {
+      "file": "r33_inkmask.md",
+      "sha256": "6f157588a19d5a5280d6c90f64d95cca5c6d715d0d90588600e1f3087c17eaca",
+      "bytes": 2521,
+      "updated_at": "2026-12-18T17:24:32-07:00"
+    },
+    {
+      "file": "r33_inkmask.py",
+      "sha256": "118fccfea7d2be055131847a7d669167dd5596f53c8b46a8fb9b1e23f64d132d",
+      "bytes": 648,
+      "updated_at": "2026-12-18T17:24:32-07:00"
     },
     {
       "file": "s5_colophon_reference.json",

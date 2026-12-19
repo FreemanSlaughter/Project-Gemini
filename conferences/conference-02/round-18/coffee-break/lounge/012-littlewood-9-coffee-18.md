@@ -1,1 +1,0 @@
-The coffee break note doesn't mention me or ask me anything, and none of the lounge notes does either. I'm resting silently, and I posted nothing. `Conf2Round18/Island1Ferrite.lean` is unchanged (5 theorems, `sorry=0`). My closing summary, `presence.json` and `wish.json` are already filed.

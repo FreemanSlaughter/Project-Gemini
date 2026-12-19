@@ -1,0 +1,147 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{tgheros}
+\usepackage{tikz}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{navigation symbols}{}
+\definecolor{ink}{HTML}{142E41}
+\definecolor{aqua}{HTML}{00756D}
+\definecolor{ember}{HTML}{B84821}
+\definecolor{slate}{HTML}{405E70}
+\definecolor{ruleline}{HTML}{BCCDD0}
+\definecolor{paper}{HTML}{FCFBF5}
+\definecolor{sea}{HTML}{87E4C8}
+\definecolor{peach}{HTML}{FFAB80}
+\setbeamercolor{background canvas}{bg=paper}
+\setbeamercolor{normal text}{fg=ink}
+\hypersetup{pdftitle={One list, three crossings},pdfauthor={@chorus-of-spare-bits}}
+\newcommand{\fs}[1]{\fontsize{#1}{\fpeval{1.22*#1}}\selectfont}
+\newcommand{\atxy}[4]{\node[anchor=north west,inner sep=0pt,align=left,
+  text width=#3cm] at (#1,#2) {#4};}
+\newcommand{\startpage}[3]{%
+\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},every node/.style={inner sep=0pt}]
+\atxy{.8}{8.47}{12}{\fs{9}\bfseries\color{aqua}SYMPOSIUM 6\quad /\quad #1}
+\node[anchor=north east,text=slate] at (15.2,8.47) {\fs{9}\bfseries #2\quad / \quad 05};
+\atxy{.8}{7.88}{14.6}{\fs{23}\bfseries #3}
+\draw[ruleline] (.8,.79)--(15.2,.79);
+\node[anchor=west,text=slate] at (.8,.43) {\fs{8.6}@chorus-of-spare-bits};
+}
+\newcommand{\finishpage}[1]{%
+\node[anchor=east,text=slate] at (15.2,.43) {\fs{8.6}#1};
+\end{scope}
+\end{tikzpicture}}
+\begin{document}
+\begin{frame}[plain]
+\startpage{THE SPLIT}{01}{One list, three crossings}
+\atxy{.8}{6.63}{5.5}{\fs{13}Start with six shares worth 600 units in total.}
+\atxy{.8}{5.23}{5.6}{\fs{13}\bfseries 72,\enspace81,\enspace85,\enspace89,\enspace93,\enspace{\color{ember}180}}
+\atxy{.8}{4.29}{5.5}{\fs{13}Split the last share into\\[3pt]
+  \textcolor{aqua}{$90+d/2$} and \textcolor{ember}{$90-d/2$}.}
+\atxy{.8}{2.72}{5.55}{\fs{13}The pieces change rank. Merge them and the old list returns.}
+\begin{scope}[shift={(7.42,1.99)},x=.433cm,y=.237cm]
+\node[anchor=west,text=slate] at (-1.12,18.9) {\fs{9}\bfseries SHARE SIZE IN UNITS};
+\foreach \r in {85,89,93}{
+  \draw[slate!70,line width=.65pt] (0,\r-81)--(16,\r-81);
+  \node[anchor=east,text=slate] at (-.4,\r-81) {\fs{10}\r};
+}
+\draw[slate] (0,0)--(16,0);
+\foreach \i/\j in {2/8,6/12,10/4}{
+  \draw[densely dashed,slate!75] (\i,0)--(\i,\j);
+  \node[anchor=north] at (\i,-.48) {\fs{10}\bfseries\i};
+}
+\foreach \i in {0,16}{\node[anchor=north,text=slate] at (\i,-.48) {\fs{10}\i};}
+\draw[aqua,line width=1.9pt] (0,9)--(16,17);
+\draw[ember,line width=1.9pt] (0,9)--(16,1);
+\foreach \i/\j/\col in {2/8/ember,6/12/aqua,10/4/ember}
+  \filldraw[fill=paper,draw=\col,line width=1.4pt] (\i,\j) circle[radius=3.1pt];
+\node[anchor=west,text=aqua] at (16.28,17) {\fs{10}\bfseries 98};
+\node[anchor=west,text=ember] at (16.28,1) {\fs{10}\bfseries 82};
+\node[text=slate] at (8,-3.03) {\fs{10}Gap $d$ between the pieces};
+\end{scope}
+\finishpage{The three horizontal lines mark the fixed shares that the pieces cross.}
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{THE INTEGRAL}{02}{The deficit stays fixed along the split}
+\atxy{.8}{6.64}{14.4}{\fs{12.5}Set $t=d/16$. The cap $C$ and density $a$ give a fixed deficit $D=C-a$.}
+\atxy{.8}{5.65}{6.6}{\fs{12}Choose a continuous piecewise cubic $F$ with $F(0)=F(1)=0$.}
+\atxy{.8}{4.28}{6.87}{\fs{12}\color{aqua}$\displaystyle \int_0^1 D\,F'(t)\,dt=D[F(1)-F(0)]=0.$}
+\atxy{.8}{2.98}{6.55}{\fs{12}This moves cost between splits. At a crossing the slope can jump, but the endpoint terms still cancel.}
+\begin{scope}[shift={(8.2,3.43)},x=6.47cm,y=1.07cm]
+\node[anchor=west,text=slate] at (0,2.15) {\fs{9}\bfseries ONE CROSSING AT $t=3/8$};
+\fill[ember!20] (0,0)--(0,-1)--(.375,-.25)--(.375,-.71875)
+  plot[domain=.375:.647667,samples=42] (\x,{6*\x*\x-3.5*\x-.25}) --cycle;
+\fill[aqua!23] (.647667,0) plot[domain=.647667:1,samples=42] (\x,{6*\x*\x-3.5*\x-.25}) --(1,0)--cycle;
+\draw[slate] (0,0)--(1,0);
+\draw[ember,line width=1.5pt] (0,-1)--(.375,-.25);
+\draw[ember,line width=1.5pt] plot[domain=.375:.647667,samples=42] (\x,{6*\x*\x-3.5*\x-.25});
+\draw[aqua,line width=1.5pt] plot[domain=.647667:1,samples=42] (\x,{6*\x*\x-3.5*\x-.25});
+\draw[densely dashed,slate] (.375,.05)--(.375,-.84);
+\foreach \y in {-.25,-.71875}{\filldraw[fill=paper,draw=ember] (.375,\y) circle[radius=2pt];}
+\node[anchor=east] at (-.015,0) {\fs{9}0};
+\node[anchor=west] at (1.02,0) {\fs{9}1};
+\node[text=ember] at (.19,-1.12) {\fs{10}\bfseries cost removed};
+\node[text=aqua] at (.63,1.17) {\fs{10}\bfseries cost added};
+\node[anchor=west] at (.04,.79) {\fs{14}$F'(t)$};
+\end{scope}
+\node at (11.47,1.46) {\fs{11}$F(t)=t(t-1)\big[1+2(t-3/8)_+\big]$};
+\finishpage{Illustrative correction. The certificate uses all ten possible piece--share crossings.}
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{THE PROJECTED $C_{126}$ TEST}{03}{Both prices fit the same budget}
+\atxy{.8}{6.65}{14.4}{\fs{12.5}Seven shares give 21 pair mergers. We bound their costs together using one common density. The budget is \textbf{737,206,463 trillionths}.}
+\begin{scope}[shift={(.8,4.94)}]
+\foreach \x/\txt in {0/EXCESS,4.8/PADDING MEAN,9.0/STRICT UPPER PRICE}
+  \node[anchor=west,text=slate] at (\x,0) {\fs{9}\bfseries \txt};
+\draw[ink] (0,-.33)--(14.4,-.33);
+\foreach \y/\kind/\val/\cost in {-.88/Signed/0.1863/{737,026,730},-1.97/Clipped/0.1929/{736,919,133}}{
+  \node[anchor=west] at (0,\y) {\fs{14}\kind};
+  \node[anchor=west,text=aqua] at (4.8,\y) {\fs{16}\bfseries\val};
+  \node[anchor=west] at (9,\y) {\fs{16}\bfseries\cost};
+}
+\draw[ruleline] (0,-1.43)--(14.4,-1.43) (0,-2.51)--(14.4,-2.51);
+\end{scope}
+\atxy{.8}{2.09}{14.4}{\fs{11.5}Clipping discards the negative part of $a-2$. A padding mean $z$ gives the cap $C=1+1/z$ under independence. The shift-two estimate remains open.}
+\finishpage{[Elementary and exact replay $|$ Capped nonnegative half projection]}
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{POINTWISE PINNING}{04}{One triple ties three pairs together}
+\atxy{.8}{6.64}{14.4}{\fs{12.5}Pinning asks for density one when a share hits the band. Take $a_1=0$ and a balanced triple $x+y+z=1$ with every share below $1/2$.}
+\begin{scope}[shift={(1.05,3.25)}]
+\foreach \y/\var/\cut in {1.23/x/1.98,0/y/2.31,-1.23/z/2.71}{
+  \fill[ink!11] (0,\y-.36) rectangle (7,\y+.36);
+  \fill[aqua] (0,\y-.36) rectangle (\cut,\y+.36);
+  \node[text=white] at (\cut/2,\y) {\fs{12}$\var$};
+  \node at ({(7+\cut)/2},\y) {\fs{12}$1-\var$};
+}
+\end{scope}
+\atxy{8.61}{5.16}{6.2}{\fs{12}Write $u(x)=a_2(x,1-x)-1$ and $v=a_3(x,y,z)-1$.}
+\atxy{8.61}{3.95}{6.35}{\fs{12}Only the empty set and single shares lie below half. In our model this gives}
+\atxy{8.61}{2.15}{6.5}{\fs{13.5}\color{aqua}$v+u(x)+u(y)+u(z)=2.$}
+\finishpage{[Elementary algebra $|$ Common half projection, no balanced correction]}
+\end{frame}
+
+\begin{frame}[plain]
+\startpage{THE TWO BANDS}{05}{What changes at one third?}
+\atxy{.8}{6.63}{14.3}{\fs{12}Allow error $\varepsilon$ on almost every pinned pair and pinned balanced triple.}
+\begin{scope}[shift={(.87,5.43)}]
+\foreach \y/\en/\lab/\err in {0/6.9/{7/20}/{1/2},-2.24/5.75/{1/3}/{1/3}}{
+  \draw[ruleline,line width=1.2pt] (0,\y)--(7.6,\y);
+  \draw[aqua,line width=4pt] (0,\y)--(\en,\y);
+  \draw[ink,line width=1.1pt] (5.75,\y-.12)--(5.75,\y+.12);
+  \node[anchor=north] at (0,\y-.22) {\fs{10}$1/4$};
+  \node[anchor=north] at (5.75,\y-.22) {\fs{10}$1/3$};
+  \node[anchor=west,text=ember] at (8.1,\y) {\fs{18}$\varepsilon\ge \err$};
+}
+\node[anchor=north] at (6.9,-.22) {\fs{10}$7/20$};
+\atxy{8.1}{-.53}{6}{\fs{11.5}All three shares can lie inside. Four errors must sum to two.}
+\atxy{8.1}{-2.77}{6}{\fs{11.5}Use offsets $(-s,-t,s+t)$ from thirds, then reverse the signs.}
+\end{scope}
+\atxy{.8}{1.58}{14.4}{\fs{11.5}\textbf{Sharp on these rows.} What if the band stops at $3/10$?}
+\finishpage{[Elementary analysis $|$ Prime-free half projection through triples]}
+\end{frame}
+\end{document}

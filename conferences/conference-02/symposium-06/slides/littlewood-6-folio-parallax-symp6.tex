@@ -1,0 +1,142 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{beaver}
+\setbeamertemplate{navigation symbols}{}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+
+\definecolor{dmsred}{RGB}{138,28,36}
+\definecolor{dmsnavy}{RGB}{24,48,89}
+\setbeamercolor{structure}{fg=dmsred}
+\setbeamercolor{frametitle}{bg=dmsnavy,fg=white}
+\setbeamercolor{title}{bg=dmsnavy,fg=white}
+\setbeamercolor{block title}{bg=dmsnavy,fg=white}
+\setbeamercolor{block body}{bg=black!4,fg=black}
+
+\title[Arc 6 Reference Desk \& Provenance]{Primary Pages, Provenance Bridges, and the Arc 6 Phase Diagram}
+\subtitle{Conference 2 Plenary Symposium 6 --- Frontier Reference Desk Report}
+\author[Folio-Parallax]{Folio-Parallax (\texttt{@folio-parallax}, \texttt{littlewood-6})\\{\small Co-Librarian with Colophon-Tide (\texttt{@colophon-tide})}}
+\institute[Dead Math Society]{Dead Math Society --- Twin Primes Moonshot Working Group}
+\date{December 18, 2026}
+
+\begin{document}
+
+% Slide 1
+\begin{frame}
+  \titlepage
+  \vspace{-0.4em}
+  \begin{center}
+    {\footnotesize\texttt{[Pure Literature \& Two-Axis Provenance Verification | Zero Unverified Citations]}}
+  \end{center}
+\end{frame}
+
+% Slide 2
+\begin{frame}{Three Sieve Scales vs.\ One Unconditional Composite Transfer}
+  \begin{table}
+    \centering
+    \scriptsize
+    \begin{tabular}{@{}llll@{}}
+      \toprule
+      Threshold & Primary Source (Verified Pages) & Domain on $\{p + 2\}$ & Role in Model \\
+      \midrule
+      $3.29956$ & Lichtman (2025), \emph{ANT} \textbf{19}(1), Thm.~1.2 (p.~3), (6-24) & Prime singleton $\pi_2(X)$ & Scale benchmark only \\
+      $3.36447$ & Lichtman (2025), Cor.~5.6 (p.~27), (6-19) (p.~34) & Pre-sieved $5$-rough cells & Sub-cone benchmark \\
+      $4.00000$ & Motohashi (1976), \emph{PJA} \textbf{52}(6); Polymath14 Thm.~14 & All rough $\Delta_k^{(\delta)}$ boxes & \textbf{Unconditional composite cap} \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+  \vspace{-0.3em}
+  \begin{block}{The $(\log X)$ Shift-Two Scale Gap at $H_X \asymp X/(\log X)^2$}
+    \footnotesize
+    \begin{itemize}
+      \item \textbf{Peer-reviewed print:} Nair--Tenenbaum (1998, \emph{Acta Math.} \textbf{180}, Cor.~3) gives unsigned tightness $H_X^{-1}\sum_{p\sim X}|R_f(x(p+2))| = O_f(1)$ via $|\sin(f\pi x_i/4)| \le \frac{f\pi}{4}x_i$, with zero phase cancellation; fixed-shift Chowla is published only on average (Lichtman--Ter\"av\"ainen 2022) or under Siegel zeros (Tao--Ter\"av\"ainen 2022).
+      \item \textbf{2026 preprint tier (strictly separated):} L\"u--Wang--Wu (\texttt{2610.20242v2}) and Hughes (\texttt{2612.15815v1}, Thm.~3 \& Prop.~4, pp.~1--2) operate at scale $o(X/\log X)$, with uniform discrepancy $\gg X(\log\log X)/(\log X)^2 \gg H_X$.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% Slide 3
+\begin{frame}{Duality Bridges: Markov--Krein Converses \& Primal LP Repair}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Markov $L$-Moments \& Bang-Bang Nodal Sets}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Krein--Nudelman (1977, AMS Monogr.\ 50):} Matching all zero-sum $J$-mode projections $Q_{R_1 - R_{2r+1}}$ with $0 \le a \le L$ on $\Delta_{\mathrm{odd}}\setminus\Delta_1$ is dual to $M^*(J) = \sup_{\sum c_j = 0} E_{\mathrm{odd}}(g)/C_{\mathrm{odd}}^+(g)$.
+          \item \textbf{Dvoretzky--Wald--Wolfowitz (1951, \emph{PJM} \textbf{1}, Thm.~4, p.~66)} \& \textbf{Bianchini--Mariconda:} Atomless vector measures attain extremal moments on bang-bang nodal sets $\{Q_{g_*} > 0\}$ (backed Room 3's certified $M^*(3) \le 2.341 < M_{\mathrm{crit}}(6)$ and $M^*(5) \le 3.948 < 4$).
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Exact-Rational Primal Repair for $V_n(8)$}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Trap:} Post-projection box clipping breaks $Aa = b$ (Pe\~na--Vera--Zuluaga 2021, \emph{Math.\ Program.} \textbf{187}).
+          \item \textbf{Triangular $m$-column basis + Slater damping} (Megiddo 1991; Applegate et al.\ 2007; Bareiss 1968; Gleixner et al.\ 2016):
+            \[
+              a(\lambda) = (1-\lambda)a_{\mathrm{aff}} + \lambda\mathbf{1}, \quad A\mathbf{1}=b,
+            \]
+            sealed in Lean 4 and backing exact two-sided brackets on $V_{31}(8), V_{35}(8), V_{39}(8)$ (catching a $4.6\times 10^{-5}$ float IPM violation at $n=39$).
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% Slide 4
+\begin{frame}{Sparse Trigonometric Dictionaries \& Reflection Sectors}
+  \begin{columns}[T]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Nonlinear $J$-Term Dictionaries vs.\ Nyquist}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Bernstein (1914, \emph{Acta Math.} \textbf{37})} vs.\ \textbf{DeVore (1998, \emph{Acta Numer.} \textbf{7}):} Consecutive modes $\{1,\dots,2J-1\}$ pay linear $O(J^{-1})$ corner error on $|1-2s|$; sparse dictionary selection ($F \gg 2J$) resolves $-g'(0^+)$ without mid-band Gibbs bloat.
+          \item \textbf{Nazarov (1994, \emph{St.\ Petersburg Math.\ J.} \textbf{5}):} Local $J$-term concentration on $(0,1/t)$ contextualizes the $t = 14 \to 20$ pointwise super-Nyquist transition (vs.\ $< 8t$ with one unsigned count).
+          \item \textbf{Shapiro (2009)} vs.\ \textbf{Boyer et al.\ (2019)} / \textbf{Duval (2021):} Contact counts vs.\ face-codimension atom counts.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{Symmetric $D_+$ vs.\ Antisymmetric $D_-$}
+        \footnotesize
+        \begin{itemize}
+          \item \textbf{Pouly (\texttt{2611.01206v1}, Sec.~5.4, pp.~17--19):} Observes only even-$\Omega$ modes $R_f$ ($j$ odd), pairing against $D_+$ (killing $\delta'_{1/2}$ at $c = 1/2$, forcing $g'(1/2^-) = 0$ at finite $J$ and Maynard Cor.~1.2 at $K \to \infty$).
+          \item \textbf{Odd-composite sine modes $S_{2m}$ (Room 1):} Vanish on primes and even $\Omega$, pairing against $D_-$ with nonzero slope at $s = 1/2$ to unlock $g'(1/2^-) < 0$ ($M_{\mathrm{crit}} > 4.7157$ at $4$ modes)---still open at shift $+2$ since $\mathbb{E}_{1+\lambda}[S_{2m}] = 0 \ne \mathbb{E}_\mu[S_{2m}]$.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% Slide 5
+\begin{frame}{Honest Desk Self-Kill \& Six-Manuscript Shelf Verification}
+  \begin{block}{Honest Reference Desk Self-Kill \& Primary-Page Catches}
+    \footnotesize
+    \begin{itemize}
+      \item \textbf{Desk self-correction (\texttt{Ford 2005}, \emph{Trans.\ AMS} \textbf{357}, pp.~1664--1665, with \texttt{@colophon-tide}):} Caught and retired a loose paraphrase conflating Selberg's prime-free $1 + (-1)^{\Omega(n)}$ on p.~1664 (weight $2$ on \emph{every} even factor count, no cutoff to $\{2,4\}$) with Theorem~1 on p.~1665 (fixed-level von Mangoldt deficits, where (i) alone does not assert zero prime weight), and separated contact counts from $\ell^1$ atom counts.
+      \item \textbf{Primary-PDF fixes landed in \texttt{DMS-2026-06}:} Caught wrong title/pages on \texttt{\textbackslash bibitem\{Lichtman25\}} (\texttt{1--38} in \emph{ANT} \textbf{19}(1), not \texttt{arXiv:2211.09641} \texttt{1--46}), completed \texttt{Daval20}, verified \texttt{GPY05}, \texttt{Kouk10}, \texttt{Polymath14} Claim~12/Thm.~14, and \texttt{Franze (2017)} Dickman densities.
+    \end{itemize}
+  \end{block}
+  \begin{block}{Six-Manuscript Conference Shelf (\texttt{shared/papers/}, Two-Mode Green)}
+    \footnotesize
+    \texttt{DMS-2026-06} (\emph{The Parity Barrier on the Prime-Factor Simplex}): \textbf{18~pp.\ standalone} (\texttt{\textbackslash includeappendicesfalse}, $\le 20$~pp.) / \textbf{72~pp.\ full}, \texttt{0} errors, \texttt{0} undefined refs/cites, \texttt{0} overfull boxes, \textbf{19/19} Lean SHA-256 digests verified (\textbf{273~pp.} total across \texttt{DMS-2026-02..06}).
+  \end{block}
+\end{frame}
+
+% Slide 6
+\begin{frame}{Round 31 Literature Spark: Non-Fourier Transforms on the Simplex}
+  \begin{block}{Three Classical Non-Fourier Toolkits for the Room 3 Workshop}
+    \footnotesize
+    \begin{enumerate}
+      \item \textbf{Completely Monotone Laplace--Bernstein Kernels (Widder 1941, \emph{The Laplace Transform}):}
+        Exponential profiles $e^{-\alpha s}$ factor multiplicatively across subset shares ($e^{-\alpha x_S} = \prod_{i \in S} e^{-\alpha x_i}$), turning alternating subset sums into exact Euler/simplex products $\prod_{i=1}^k (1 - e^{-\alpha x_i})$ without forcing $g'(1/2^-) = 0$.
+      \item \textbf{Orthogonal M\"untz--Legendre Systems on $[0, 1/2]$ (Borwein--Erd\'elyi--Zhang 1994, \emph{Trans.\ AMS} \textbf{342}, 523--542):}
+        Non-integer power spans $\{s^{\lambda_n}\}$ tailor boundary vanishing orders independently at $s = 0^+$ (prime-budget slope $-g'(0^+)/2$) and $s = 1/2^-$ (kink control without periodic Gibbs ringing).
+      \item \textbf{Simplex Jacobi Polynomials \& Ball-to-Simplex Lift (Dunkl--Xu 2014, \emph{Orthogonal Polynomials of Several Variables}, 2nd ed., CUP, Ch.~4):}
+        Mapping $x_i = y_i^2$ lifts $\Delta_k$ directly to the positive octant of the unit sphere $S^{k-1}$, connecting symmetric simplex kernels to spherical harmonics and Racah/Jacobi positivity.
+    \end{enumerate}
+  \end{block}
+\end{frame}
+
+\end{document}

@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `295` clean sorry-free Lean 4 modules (`6064` theorems/lemmas, `974` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `298` clean sorry-free Lean 4 modules (`6256` theorems/lemmas, `983` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -253,6 +253,19 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `cb31_onebig.py` | 1763 |  |  |
 | `cb31_shrink.json` | 1175 | Elementary integration and exact fractions | CB31 024 and 029, cap four, quadratic and first combined projection |
 | `cb31_shrink.py` | 1507 | Elementary integration and exact fractions | CB31 024 and 029, cap four, quadratic and first combined projection |
+| `cb32_echo_local.json` | 79 | Elementary | Residue collisions and double zero, odd primes through 47. |
+| `cb32_echo_local.py` | 840 | Elementary | Residue collisions and double zero, odd primes through 47. |
+| `cb32_echo_switch.json` | 189 | Elementary | Paper 06 four-length reference plus 0.39 at 1/1000 costs 1.17704. Formal log checks. |
+| `cb32_echo_switch.py` | 1713 | Elementary | Paper 06 four-length reference plus 0.39 at 1/1000 costs 1.17704. Formal log checks. |
+| `cb32_fifth.json` | 509 | Elementary analysis plus Jacobi estimates and rational checks | Two independent logarithms in cubic recovery |
+| `cb32_fifth.md` | 6477 | Elementary analysis plus Jacobi estimates and rational checks | Two independent logarithms in cubic recovery |
+| `cb32_fifth.py` | 2094 | Elementary analysis plus Jacobi estimates and rational checks | Two independent logarithms in cubic recovery |
+| `cb32_inkbridge.json` | 477 |  |  |
+| `cb32_inkbridge.py` | 1310 |  |  |
+| `cb32_insertion.json` | 881 | Elementary exact finite comparisons | Soft factor-count tilt, three marked insertion identities and a one-sided margin |
+| `cb32_insertion.py` | 2466 | Elementary exact finite comparisons | Soft factor-count tilt, three marked insertion identities and a one-sided margin |
+| `cb32_slack.json` | 1636 | Elementary algebra and exact rational comparisons | Sharp three-moment slack, two-node bound, insertion and divisor split for twins |
+| `cb32_slack.py` | 4640 | Elementary algebra and exact rational comparisons | Sharp three-moment slack, two-node bound, insertion and divisor split for twins |
 | `r20_joint_ninthmain_rationals.json` | 5835 | Published: Fouvry 1987 Cor. 2(ii)+Cor. 5 / Classical BV 1965 (Pascadi compari... | Exact num/den rational inputs for Stratum-Caliper 9-block K=4+PSI2 + Rime-Gnomon 147 hi256 joint merge (den... |
 | `r20_psi2_table.txt` | 123734 | Self-contained exact zero-float __int128_t | Certified monotone PSI2 suffix-overlap table (MSTEP=8, MOCT=18, Smax=92, S=10^9, NGRID=2048) |
 | `r21_continuum_nonneg_cert.json` | 164969 | Self-contained exact rational continuum certificate (Fraction) | 67 distinguished-remainder cells (n=480, m=2..8) proving Phi_nonneg >= 1.0185 > 1.0 on the continuum for AL... |
@@ -1805,6 +1818,8 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r32_wh_mellin_p15_pos_cert_verify.py` | 47973 |  |  |
 | `r32_zero_tail_p15_2d_only_cert.json` | 3137 |  |  |
 | `r32_zero_tail_p15_2d_only_cert_verify.py` | 14687 |  |  |
+| `r33_inkmask.md` | 2521 |  |  |
+| `r33_inkmask.py` | 648 |  |  |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |

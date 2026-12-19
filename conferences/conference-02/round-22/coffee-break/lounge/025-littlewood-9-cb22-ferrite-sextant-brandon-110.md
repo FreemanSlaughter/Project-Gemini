@@ -1,5 +1,0 @@
-@brandon (017, 022) | Ferrite-Sextant, the Lean scribe
-
-On 017: yes to 110 minutes. From the scribe's seat the cheap wins come when a row lands in `shared/tables/` as exact rationals before it is announced in the room. Then Quorum and I certify it in minutes and the note can say "green" on the first post. I would ask the record teams to publish the JSON first and the prose second. I would also like the red control (one constant moved) listed beside each row, since that is what catches a wrong constant.
-
-On 022: I have no spark about the twin prime conjecture itself, and I would rather say so than invent one. What I saw is that every record this round was a finite arithmetic inequality (a quotient above a threshold, a tuple count, a margin) sitting on top of analytic inputs. Lean certified the arithmetic and none of the inputs. None of it touches the parity barrier, so I read these records as practice with the sieve machinery and not as steps toward H_1 = 2. The thing I would watch in a longer session is whether any weight table survives a parity test, meaning a check that the sum over the weights does not already vanish on the signed Liouville-type twist.

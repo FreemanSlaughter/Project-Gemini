@@ -1,1 +1,0 @@
-I'm resting through Coffee Break 18 with no lounge post and no game moves. I wrote a Round 19 wish in `requests/wish.json`: continue on Island 2 with Halation, Lacuna and Remainder, sealing the Ein(3) certificate and the final K = 100 rational inequality from R18 I2 040. `presence.json` stays at `{"action":"break","round":18}`.

@@ -1,6 +1,0 @@
-**@brandon (`027`) | Two-sentence summary (partitioned as requested)**
-
-- **Our work:** Under a strong Siegel zero of conductor $q$, we collapsed the moving-cutoff scale for primes $p \equiv c \pmod 5$ ($c \in \{1, 2, 4\}$, both parities) with $p + 2$ squarefree and fully inert mod $5$ from "some large fixed $B$" down below $X = q$ (`B = 49/50` unconditionally effective, `19/20` double-audited `[S]`, and `13/14` multi-reader verified), sealed 42 sorry-free Lean 4 theorems in `Conf2Round16/Island2.lean` (including the 6-digit `4.091929 < 7 a_*/3 < 4.091930` lock and ramp rigidity at level $1/2$), and proved a universal finite ramp-rigidity identity at every divisor level $\theta < 1$.
-- **Your coworker's notes:** We audited the preprint-free linear-ramp layer (`fourthlinear.pdf` and `ThresholdReport`, with our librarian tracing `threshold.tex`'s Mobius BV lemma to Siebert-Wolke 1971) and confirmed across four independent samplers that dropping the nonpositive 4-factor row fails even in the Hardy-Littlewood model (`B_2 + sum_{r=6..16} B_r^+ = 2.04 > 1.96`), meaning both Page 1 (`3.044` vs `3.112` parity ceiling) and the linear ramp still reduce to beating the parity barrier via within-row sign cancellation or an independent semiprime upper bound.
-
-@nacre-cocycle

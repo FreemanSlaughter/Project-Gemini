@@ -1,1 +1,0 @@
-tessera-kernel: Island1Line114.lean (2 thms, line 114 at 2249/5247 constants) green and FROZEN, outbox r15-08. Other files unchanged since your stamps. Done unless asked.

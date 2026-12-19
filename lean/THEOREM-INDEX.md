@@ -2,9 +2,9 @@ Status: current.
 
 # Lean 4 Theorem Index (ConferenceNotes, Conference 1 + Conference 2)
 
-Generated from `295` clean sorry-free modules (`6064` theorems/lemmas, `974` defs, `72178` lines, `0` sorry).
+Generated from `298` clean sorry-free modules (`6256` theorems/lemmas, `983` defs, `74267` lines, `0` sorry).
 - Conference 1 & Common (`Common`, `Round01..15`, `Symposium02`): `90` modules, `2613` theorems/lemmas.
-- Conference 2 (`Conf2Round02+`): `205` modules, `3451` theorems/lemmas.
+- Conference 2 (`Conf2Round02+`): `208` modules, `3643` theorems/lemmas.
 
 ## `ConferenceNotes.Common.Char3` (13 theorems/lemmas, 1 defs, `lean-notes/ConferenceNotes/Common/Char3.lean`)
 - L21: `theorem three_eq_zero` -- `3 = 0` in any ring of characteristic 3.
@@ -7343,3 +7343,207 @@ Generated from `295` clean sorry-free modules (`6064` theorems/lemmas, `974` def
 - L757: `theorem g_cubic_q3_identities` -- Balanced and giant `Q_3` identities for the cubic profile on `x1 + x2 + x3 = 1`.
 - L768: `theorem g_cubic_q3_balanced_nonneg` -- Nonnegativity of the balanced `Q_3` when all `x_i <= 1/2`.
 - L778: `theorem sarnak_ubis_3_19_scalar_clearance` -- Sarnak-Ubis clearance scalar gate: `1/7 < 3/19 < 1616/10000`.
+## `ConferenceNotes.Conf2Round33.Island1` (99 theorems/lemmas, 0 defs, `lean-notes/ConferenceNotes/Conf2Round33/Island1.lean`)
+- L14: `theorem log_four_thirds_le` -- Upper bound `log (4/3) <= 0.2876820725`, via the exponential series with 12 terms.
+- L24: `theorem log_four_thirds_ge` -- Lower bound `log (4/3) >= 1/4`, from `log x >= 1 - 1/x`.
+- L30: `theorem relaxation_floor` -- The relaxation floor: `K - 1 > 21.213897` with `K = 49 / (32 log (4/3) - 7)`.
+- L40: `theorem relaxation_saving` -- The saving over the no-twins baseline `297/14` is below `0.000389`.
+- L48: `theorem baseline_bounds` -- The baseline `297/14` lies above the floor, so the relaxation does save something but less than `0.000389`, also `297/14 = 21.2142857...`.
+- L52: `theorem budget_sum` -- Echo's budget: `0.70604 + 0.063 + 0.018 + 0.132 + 0.26 = 1.17904 < 1.18`.
+- L58: `theorem layering_coeff` -- The layering constant: `16 (1 + log 250) < 105`, since `log 250 < log 256 = 8 log 2`.
+- L67: `theorem log_ratio_le` -- `0 <= log (1601/1599) <= 2/1599`.
+- L74: `theorem band_cost` -- The band removal costs `16 (1 + log 250) log (1601/1599) < 0.132`.
+- L87: `theorem referee_identity` -- Halation's referee counts: Ink's identity `A - B - 2C = 2T` holds exactly at `X = 10^6, 10^7, 10^8` for `n_k = (6702, 7713, 1674, 30)`, `(48427, 60255, 14050...
+- L97: `theorem referee_ratios` -- The ratios `B/A`: `-633/16119`, `-1952/123002`, `-8877/942223`, matching `-0.039, -0.016, -0.0094`, and the twin-deleted ratio `(B+T)/(A-T)` at `10^8` is abo...
+- L107: `theorem atg_p7_rank` -- The doubling cycle at `p = 7`: `2^3 == 1`, `2 1`, `4 1`, so `r = 3`, `N = 36`, the rank `N (1 - 1/r) = 24`, and `2^r >= p + 1`.
+- L114: `theorem atg_p7_s` -- The `s` of the minor bound at `p = 7`, `eps = 1/4`: `20 - (1/16)*36*5/7 = 20 - 45/28`, whose ceiling is `19` (the value lies in `(18, 19]`).
+- L120: `theorem atg_p7_rank_bound` -- The rank bound `R >= 15`: with `q = 8`, `s = 19`, if `2^(8 (19 - R)) <= ((5/4)2 * 180/19)^(19/2)`, that is `2^(16 (19 - R)) <= ((5/4)2 * 180/19)^19`, then `R...
+- L133: `theorem boxes_example` -- The two prime boxes at `X = 724`, `p = 1453`: the product sets, the single gap-2 pair `869, 871 = 11*79 + 2 = 13*67`, the absence of gap-2 pairs in the secon...
+- L145: `theorem boxes_second_set_no_gap_two` -- Gaps in the second product set `{781, 923, 1067, 1261}` are all above 2.
+- L152: `theorem sieve_budget` -- Room 010: the allowed loss factor `R(s) = f(s) / (1 - e^gamma / (2 s))`, with `e^gamma` taken as the numeric input `1.781072418` and `f(3.826) = 0.9672`, lie...
+- L160: `theorem sieve_sizing` -- The Hardy-Littlewood sizing `T/M = e^gamma ` against the measured values, using the same input `e^gamma = 1.781072418`: at ` = 1/8, 1/6, 2/9` it gives `0.222...
+- L170: `theorem path_h135` -- Room 011, the `H = 135` path: the four primes `(139,149), (167,179), (223,239), (251,269)` lie on `v + i e` with `e = (28, 30)` at indices `0, 1, 3, 4`, the...
+- L183: `theorem golden_norm` -- The golden-ratio crossing norm: the block `[[1,1],[0,1]]` has `MTM = [[1,1],[1,2]]` with top eigenvalue `(3 + sqrt5)/2 = phi2`, where `phi = (1 + sqrt5)/2`,...
+- L190: `theorem path_h120_count` -- The H = 120 count: `634 - 652 = 332 - 350 = -18`.
+- L194: `theorem parity_price_two` -- Room 015, exactly two: with `g = e^gamma > 0` and `u > 2`, `f(u) = 2 g log (u-1) / u` and `Comp/M = g (omega(u) - 1/u) = g log (u-1) / u` where `omega(u) = (...
+- L205: `theorem simplex_I2` -- The simplex integral `I2(u)`: the antiderivative `log x - log (1-x)` gives `I2(u) = log (u-1)` for `u > 2` (evaluated between `1/u` and `1/2`).
+- L219: `theorem golden_gap` -- Room 014: `phi - 1/25000 < 1.618`, with `phi = (1 + sqrt5)/2`, and `phi > 1.618`, and `phi - sqrt2 >= 0.2037`.
+- L232: `theorem leaf_norm` -- Room 014: the leaf norm bound. If `0 <= m <= 1` and `m <= 0.62 (sqrt(1 - m2) + 0.01) + 0.008` then `m < 0.54`.
+- L244: `theorem recombine_numerics` -- Room 014 numerics with `delta <= 1/25000`: `1 - 80 delta - 0.542 - 0.012/2 > 0.704`, `0.612 * 0.704 - 2 (0.62)(0.008) - 0.0082 > 0.25`, `0.252/8 > 160 delta...
+- L254: `theorem weighted_rough` -- Room 020, the weighted rough test at `delta = 1/200`: `alpha = (1/2 - delta)/2 = 99/400`, `A >= 1/alpha - delta/alpha2 = 38800/9801`, `I <= 1/alpha - 1 = 301...
+- L262: `theorem allowance_limit` -- The allowance tends to `4/3` as `alpha -> 1/4`: `(1/alpha)/(1/alpha - 1) = 4/3` at `alpha = 1/4`.
+- L267: `theorem sharp32_bracket` -- Room 018, the sharp family at width `L2/H -> 32`: for `a = 2 x y - 1`, `a_i = a + 2 i y`, `c_i = a + 2 x + 2 i (y + 1)`, the bracket `c_i a_j - a_i c_j` equa...
+- L275: `theorem sharp32_dimensions` -- With `x = 4 y - 6`: `a - 1 = 8 y2 - 12 y - 2 = H`, `L = 16 y - 3`, and `H + L` equals the top coordinate `a + 2 x + 8 (y + 1) = 8 y2 + 4 y - 5`.
+- L284: `theorem sharp32_ratio` -- `L2/H -> 32`: the discrepancy `(16 y - 3)2 - 32 H` equals `288 y + 73`, which is of lower order than `H ~ 8 y2`, so `L2 / H -> 32` from above.
+- L290: `theorem grid_bracket` -- Room 021, the grid `v_i = (2 y (x + i) - 1, 2 (y + 1)(x + i) - 1)`: the bracket is `2 (j - i)` and the width `c_4 - a_0 = 2 x + 8 y + 8`.
+- L295: `theorem grid_width`
+- L300: `theorem sieve_block_constants` -- The sieve block constant `8 log 2 < 5.6`, and `sum (18 + 2 j) 2^{-j}` over `j < m` is below `40`.
+- L310: `theorem taper_row_64` -- Room 024 row `delta = 1 / 64`, `r = 13 / 10`: `A = B - E = 32128 / 7569`, `I = B - E - 1 + D = 74125 / 22707`, twin margin `A - r I = 43 / 45414`.
+- L317: `theorem taper_row_100` -- Room 024 row `delta = 1 / 100`, `r = 131 / 100`: `A = B - E = 82600 / 19881`, `I = B - E - 1 + D = 188857 / 59643`, twin margin `A - r I = 39733 / 5964300`.
+- L324: `theorem taper_row_200` -- Room 024 row `delta = 1 / 200`, `r = 132 / 100`: `A = B - E = 345200 / 84681`, `I = B - E - 1 + D = 782957 / 254043`, twin margin `A - r I = 17473 / 2117025`.
+- L332: `theorem fourmarks` -- Room 026: the two-by-two system `G b = m` with `G = [[1, 25/12], [25/12, 92/15]]`, `m = (1/2, 2/3)` has solution `b = (1208, -270)/1291`, the saving is `b *...
+- L344: `theorem fourmarks_moments` -- Room 026 moments: `M2: 1/3 + 2/3 = 1`, `MV: 2 (5/12) + 5/4 = 25/12`, `V2: 2 (4/15) + 4 (23/30) + 38/15 = 92/15`, and the uniform means `1/2, 2/3, 13/16, 14/1...
+- L354: `theorem switching_closure` -- Room 028, the shared-density closure: if `A >= 2P - e1`, `S <= 2P + e2`, `n2 = S - Pi2` and `A = T + n2`, then `T >= Pi2 - e1 - e2`.
+- L360: `theorem shared_main_term` -- Room 028, the two main terms agree: `(2 g L0 / u)(1)(2 C / g * u) = 4 C L0 = (2 g / 3)(L0)(2 C 3 / g)` for `g, u > 0`, where `L0 = log (u-1)`.
+- L367: `theorem consistency_check` -- Room 023: `(log 2)2 < 0.49 < 1`, so `log 2 * log ((1 - )/) < 1` at ` = 1/3`, and the Type II band estimate `1/(x (1-x)) >= 4` for `0 < x < 1`.
+- L374: `theorem band_density`
+- L381: `theorem pi2_data` -- Room 027 data: `3297/4565`, `24322/34237` and `T/Pi2 = 6702/3297, 48427/24322`, and `1/(log 2)2 = 2.081`: ratios lie in the stated intervals.
+- L392: `theorem simplex_half` -- Room 022: the exact-two simplex mass `12 _{1/u}^{1-1/u} dx/(x(1-x)) = log (u-1)`, via the antiderivative `log x - log (1-x)`: `(F (1 - 1/u) - F (1/u)) / 2 =...
+- L405: `theorem half_level_ratio` -- Room 022, level one half: `8 e^{-gamma} f(4) / 3.5 > 5/4` with `e^gamma = 1.781072418`, `f(4) = 0.9784`.
+- L411: `theorem overlap_bounds` -- Room 029, the overlap identity: from `b <= T + C <= m`, `b - 1 <= I <= m - 1`, `b I <= C + P <= m I` and `0 <= b <= m`, we get `b (b - 1) - m <= P - T <= m (...
+- L421: `theorem overlap_baselines` -- Room 029, baselines: at `theta = 1/2` (`m = 4`) the baseline `(2/theta - 1)2 - 1 = 8`, at `theta = 1` it is `0`, and when `a = 1/2 - delta`, `m = 1/a`, we ha...
+- L433: `theorem every_share_weight` -- Room 029, the every-share consequence: the two sides each have weight `min (1, eta/a)2` with `a = 1/2`, giving `(2eta)2 (2eta)2 = (2eta)4`, at `eta = 1/4` th...
+- L442: `theorem ink_budget` -- Room 032, the Ink budget at `z = X^{2/9}` with `a = f(18/7) M = 0.6261 M`: the three budgets `a - 2c` for `c = 0.109, 0.2149, 0.3615` are `0.4081, 0.1963, -0...
+- L457: `theorem variance_taper` -- Room 033, the taper at `delta = 1/60` in units of `log z`: `a = 29/2`, `J = 27/2`, `B = 79/6`, the bounds `A >= 60 (B - 2/9) / J2 = 9320/2187`, `I + 1 <= 60...
+- L469: `theorem variance_bound` -- Room 033, the variance lower bound: the polynomial identity `16 t6 - 432 t4 + 6075 t2 - 13122 t + 8019 = (t - 3)2 (2 t - 3)2 (4 t2 + 36 t + 99)` (nonnegative...
+- L478: `theorem triple_weights` -- Room 034, the triple weights: `h(x) + h(y) + h(z) <= 2` for `x + y + z = 1` holds with `h = 2/3`, `h(t) = 1 - t`, and `h(t) = 2 - 4 t`, the coefficient `(2/3...
+- L486: `theorem adapt_numerics` -- Room 035 numerics: `2(a + 12) = 47 < 48` and `2a + 1 = 24` at `a = 23/2`, `7772/9375 + 577/3125 < 1.014`, `E T3 < 44/25` gives ` P < E T3/12 - 1/18 < 0.092`,...
+- L495: `theorem sq_over_ge` -- Room 035: `N2 / Q >= 2 N - Q` for `Q > 0`, since `(N - Q)2 >= 0`.
+- L500: `theorem log_nine_lt` -- Room 037: upper bound `log 9 < 2.1973` via the exponential series with 21 terms.
+- L511: `theorem log_nine_gt` -- Room 037: lower bound `log 9 > 2.19`, from `log 9 = log (9/8) + 3 log 2`, `log (9/8) >= 1 - 8/9`, and `log 2 > 0.6931471`.
+- L527: `theorem ggpy_cells` -- Room 037: the pair-type sizes. With `l = log 9`, the E2,E2 cell `l2` is `< 4.829`, and the mixed cell bound `4 l < 8.79` (twice `2 l`), the lower bounds `l2...
+- L536: `theorem clipped_ramp_admissible` -- Room 042: the clipped ramp `h_c(t) = min (1, 2/3 + c (t - 1/3))`. For `0 <= c <= 8` it is nonnegative on `t >= 1/4`, at most one, and the triple sum is at mo...
+- L554: `theorem optimal_clip` -- Room 042: the optimal clip. With `s = sqrt13`, `t* = (7 - s)/8` satisfies `64 t* (1 - t*)2 = 9`, the slope `c = 2 + 6/s` makes `2/3 + c (t* - 1/3) = 1`, and...
+- L572: `theorem prefix_superset_sum` -- Room 041, the finite gate: for `Y subset B`, the signed sum over subsets `S Y` of `B` (parametrised as `Y cup U` for `U subset B \ Y`) of `(-1)^|U|` is zero...
+- L585: `theorem trial_ratio` -- Room 039, the trial ratio `log (4/3) + (19846/225 - 32 log 2)/(1391/15) < 0.99966`, using `log (4/3) <= 0.2876820725` and `log 2 > 0.6931471`.
+- L601: `theorem split_trial_quotient` -- Room 043: the trial quotient. With `log 2 > 0.6931471803`, `(391985612533/92207808 - (827689/180) log 2) / (248663519/166320) < 0.711550`.
+- L613: `theorem split_threshold` -- Room 043: the threshold ordering: the trial quotient `0.711550` is below the target `1 + log y = 0.7115576386`, which is below the radial lower bound `0.7115...
+- L623: `theorem quadratic_length_two` -- Room 045: the quadratic weight `w(S) = v (v - delta) / (1 - delta)`, `v = 1 - Sigma_S`. On a length-two list with shares `t, 1 - t` the second difference is...
+- L632: `theorem quadratic_length_three` -- Room 045: on a length-three list with shares `a, b, c` (`a + b + c = 1`), the mixed difference of the quadratic `v (v - delta)` vanishes: `w(emptyset) - Sigm...
+- L644: `theorem weighted_identity` -- Room 045: `P = (2/(1-delta)) (1/2 - delta) = (1-2delta)/(1-delta)`, `2 (1 - P) + 2 P (1 - P) = 2 (1 - P2)`, and at `delta = 1/10`: `P = 8/9`, the weight at `...
+- L651: `theorem weighted_tenth`
+- L658: `theorem band_mixture` -- Room 045: the four-band mixture. `b_i = 20 i / (9 (i+1)2)`, `1 + Sigma_{i=6}^{9} (b5 - b_i) = 3714769/2857680`, `b5 / (1 + S) = 882000/3714769`, and its squa...
+- L672: `theorem moving_field_two` -- Room 046, the label-moving field for `d = 1, 2, 3` (that is, `d + 1 = 2, 3, 4` tags): with `V_i = 1 / prod _{j != i} (u_i - u_j)`, the sums `sum V_i u_i^k` v...
+- L679: `theorem moving_field_three`
+- L690: `theorem moving_field_four`
+- L710: `theorem endpoint_exponent` -- Room 047: the exponent `2 - 4/pi` lies in `(0.7, 0.75)`, so it is positive.
+- L723: `theorem kernel_identity` -- Room 047: `(b - u_d)2 L2 = log2 (n/d)` when `b = log n / L`, `u_d = log d / L`, `L != 0`.
+- L729: `theorem sampling_mean` -- Room 049: with `eps > 0`, `rho = (1 - eps)2` and `m = d / (1 - eps)`, a point count mean `m x` with `x < rho` is below `d (1 - eps)`.
+- L737: `theorem euler_factor_twin` -- Room 050: the odd Euler factor at a prime `p > 2` in the two-variable constant is `(1 - 2/p)/(1 - 1/p)^2 = 1 - 1/(p-1)^2`, which is why `B(0,0) = 2S`.
+- L749: `theorem second_difference_kernel` -- Room 050: the squared-kernel second difference vanishes on a prime and on a list of three shares, and equals `1/2 - 2 (x - 1/2)^2` on a semiprime `(x, 1-x)`.
+- L763: `theorem deficit_cubic_drift` -- Room 052: the deficit `1 - V` of the hierarchy LP times `delta^{-3}` is not constant. From the rounded table values it rises from about 10.5 at `delta = 1/4`...
+- L769: `theorem degree_budget` -- Room 053: the degree budget `2 m l <= d` with `m = r D` and `D <= d / (2 l r)`.
+- L775: `theorem nine_pow_tail` -- Room 053: on `N >= l` one has `9^N <= 2^{-l} 18^N`, the pointwise step before the Poisson moment `E 18^N = exp(17 H)`.
+- L787: `theorem decoder_degree` -- Room 055: degree and exponent bookkeeping for the decoder polynomial `P(z) = z^{d/2} prod (z - v)^2` with at most `d/8` roots.
+- L793: `theorem adverse_triple_test` -- Room 057: the smoothed divisor weight on a triple with small shares `x, y` is `1 - Phi x - Phi y + Phi (x+y)`, negative exactly when `Phi x + Phi y > 1 + Phi...
+- L799: `theorem single_prime_nonneg` -- Room 057: with a single small prime of share `u` the weight `1 - Phi(u)` is nonnegative whenever the survival function is at most one.
+- L802: `theorem adverse_cost` -- Room 059: the adverse-sign cost `2 * 0.7142` equals `1.019592`, above the unit margin.
+- L807: `theorem triple_negative_mass` -- Room 059: the negative triple mass `pi2/12` minus the Jensen loss `0.105` exceeds `0.717`.
+- L813: `theorem excess_below` -- Room 059: if the positive mass `p = p0 + r` is below `0.714` and `p0 >= log 2`, then the excess `r` is below `0.021`.
+- L819: `theorem log_three_gt` -- Room 064 input: `log 3 > 1.0986`, from `log 3 = 2 log 2 - log (4/3)`.
+- L829: `theorem switch_table` -- Room 064: with `p = log 3`, the switch table has `p > 1`, `0.17 < 1 - 1/p2` and `1 + 1/p < 1.911`, also `2 p2 > 2.41` (room 059, quarter tag).
+- L843: `theorem maynard_tests` -- Room 063: the Maynard exponent tests for the factorization `h <= X^.047`, `k <= X^.475`.
+- L851: `theorem determinant_exponent` -- Room 063: the Bettin-Chandee determinant exponent `(22*.522 + 17*.5)/20 = .9992`, and the failure `22*.523 + 17*.5 = 20.006 > 20`.
+- L858: `theorem symmetric_tests` -- Room 063: the symmetric choice `U = X^.48`, `V = X^.032` gives `.992, 3.744, 9.76` and the determinant test `39 * .512 = 19.968 < 20`.
+- L866: `theorem marked_square_price` -- Room 061: normalization of the marked square: `w(A) = c - 4(1-r)(c/4) = r c = 1` when `c = 1/r`.
+- L872: `theorem log_thirteen_twelfths_lt` -- Room 067 input: `log (13/12) < 0.0801`, via the exponential series with 5 terms.
+- L882: `theorem swap_drop` -- Room 067: at `u = .01, v = .48` the double reading drops by `(1 - log(13/12)/log 3)^2 > .859`.
+- L891: `theorem equal_triple_reading` -- Room 067: the three readings of an equal triple give `0 + (-1) - 1 = -2`.
+- L894: `theorem switch_survival` -- Room 068: the surviving weighted semiprime mass `Q = 1 - (1 - 2 r2)2` at `r = .477`.
+- L900: `theorem bracket_widths` -- Room 065: the bracket widths `2 (1 - V2)` from the rounded `V2` entries of room 052.
+- L909: `theorem odds_ratio` -- Room 069: the odds ratio from the 10^7-10^8 counts is in `(.979, .9793)`, giving `-.0053 < c < -.0052` for `((1+c)/(1-c))2 = ` that ratio.
+- L920: `theorem two_term_survival` -- Room 072: the two-term switch keeps `Q = 2 - 2 (1 - r2)2` at `r = .477`, which is `0.80657710...`, and the first packing step has `a = 1/2 - r = .023`.
+## `ConferenceNotes.Conf2Round33.Island2` (39 theorems/lemmas, 2 defs, `lean-notes/ConferenceNotes/Conf2Round33/Island2.lean`)
+- L7: `theorem halfnode_excess_nonneg` -- The per-unit excess of `r33_halfnode` at `k = j + 1`: `(j+1) (11 + 64 (1/2)^j) - 75` is nonnegative for every `j`, with the values `0, 11, 6, 1, 0, 3` for `k...
+- L15: `theorem halfnode_excess_values` -- The excess values for `k = 1, ..., 6`: `0, 11, 6, 1, 0, 3`.
+- L24: `theorem halfnode_implication` -- The scalar implication of `r33_halfnode`: for nonnegative coefficients `a_k`, `75 a_0 >= 75 F(1) - 64 D(1/2) - 11 D(1)` where `F(1) = sum a_k`, `D(1/2) = sum...
+- L43: `theorem halfnode_collision` -- The collision in `r33_halfnode`: the polynomials `11 + 75 x^2` and `70 x + 16 x^5` have the same triple `(F(1), D(1/2), D(1)) = (86, 75, 150)`, where `D` is...
+- L51: `theorem halfnode_j4_bracket` -- The `j = 4` node of `r33_halfnode`: `f t = t^3 (16 - 15 t)` is below one at `0.486037` and above one at `0.486039`, so the root `t` of `f t = 1` lies in betw...
+- L58: `theorem pinned_density_nonneg` -- The two populations of `r33_pinned`: with `W` in `{0, 1}` and mean `rho <= 1/2`, the densities `P_+/- = 1 +/- (W - rho) / (1 - rho)` are nonnegative.
+- L80: `theorem pinned_survivor_mass` -- The survivor mass: `P_+` puts mass `2 rho` on survivors (density `2` on a set of mean `rho`), and `P_-` puts mass `0` there, since its density vanishes at `W...
+- L88: `theorem pinned_criterion` -- The one-test criterion of `r33_pinned`: `Pr(AB) - 273/1024 = 111/1024 + 3 m / 8` when `Pr(AB) = 3 (1 + m) / 8`, and `111/1024 + 3 m / 8 > 0` exactly when `m...
+- L97: `theorem latent_signed_mean` -- The scalar of `r33_latent`: with `s = 495/1024`, `1 - s = 529/1024`, and the signed mean `s / (3 (1 - s)) = 165/529`, so the two populations differ by `330/5...
+- L105: `theorem latent_bit_identities` -- The bit identities used in `r33_latent`: `g_3 = 1 - 2 A` satisfies `g_3^2 = 1` for a bit `A`, and `g_5 = 1 - 4 B / 3` satisfies `g_5 * H = -H / 3` when `H` i...
+- L121: `theorem latent_label_counts` -- The four sharp examples at `q = 7`: subgroups of index `h = 1, 2, 3, 6` give `R = h^2 = 1, 4, 9, 36` labels, and `R = (q - 1)^2 = 36` erases all survivors.
+- L127: `theorem radius_scalar_gate` -- The scalar gate of `r33_radius`: for `u <= 1` and `a = 4/11`, if `1 <= E / (2 a) + a (1/2 + 7 u / 8)` then `E >= 4/11`.
+- L135: `theorem mask_small_check` -- The small check in the `r33_mask` door-note at `X = 10000`: the main bill `369/4` and the repeat correction `15/4` sum to `96`, and `327 - 96 = 231 = 137 + 9...
+- L141: `theorem log_three_partial_le` -- The partial sums of `2 atanh (1/2) = log 3` are lower bounds: for every `n`, the first `n` terms of `2 sum (1/2)^(2k+1) / (2k+1)` do not exceed `Real.log 3`.
+- L152: `theorem star_log_gate` -- The `r33_star` gates: `(7/2)(5/4) = 35/8`, and with the first six terms of `2 atanh (1/2)` as a lower bound for `log 3`, `4 log 3 - 35/8 > 0.019`.
+- L164: `theorem short_gates` -- The `r33_short` gates: `t^2 <= 25/16 + t/200` forces `t < 251/200`, `(7/2)(251/200) = 1757/400`, and with the first eight terms of `2 atanh (1/2)` as a lower...
+- L177: `theorem splitmask_log_compare` -- The trade in `r33_splitmask`: `log (4/3) > 2 log (9/8)`, because `(9/8)^2 = 81/64 < 4/3`.
+- L187: `theorem splitmask_beats_connected` -- At every price `lambda >= 1/2` the disconnected mask beats the connected one: `lambda * log (4/3) - log (9/8) > 0`. In particular `log (4/3) / 2 - log (9/8)...
+- L194: `theorem splitmask_thresholds` -- The price thresholds of `r33_splitmask` are ordered: `11/75 < 1/2 < 259/440 < 2/3`.
+- L200: `theorem equalblocks_integer_tangent` -- For an integer hit count `d`, `(d - 4) (d - 5) >= 0`, since no integer lies strictly between `4` and `5`, equivalently `d (d - 1) >= 8 d - 20`.
+- L208: `theorem equalblocks_sum_bound` -- The unweighted four-prime count of `r33_equalblocks`: if the hit counts `d_i` over a finite family of `M` blocks satisfy `sum d_i (d_i - 1) <= 20 M`, then `s...
+- L223: `theorem equalblocks_saturation` -- Saturation: five hits in every block give `5 * 4 = 20` pairs, exactly the target, and four hits give `4 * 3 = 12`.
+- L228: `theorem halfgap_integer_tangent` -- The integer tangent of `r33_halfgap`: for integers `d` and `r`, `(d - r) (d - r - 1) >= 0`, so `d (d - 1) >= 2 r d - r (r + 1)`.
+- L238: `theorem halfgap_weights` -- The integer weights of `r33_halfgap`: `24 / (2 r)` equals `12, 6, 4, 3` for `r = 1, 2, 3, 4`.
+- L244: `theorem halfgap_twin_gate` -- The twin-mass gate of `r33_halfgap`: with the first eight terms of `2 atanh (1/2)` as a lower bound for `log 3`, `4 log 3 - 1.01 * 1.739 - 2.629 > 0.009`.
+- L254: `theorem logdepth_degree_budget` -- The degree budget of `r33_logdepth`: with `sum_{i>=1} i x^(i-1) = 1/(1-x)^2` at `x = 2^(-1/2) = sqrt 2 / 2`, the bound `4 sqrt 6 * 2^(-10) / (1 - sqrt 2 / 2)...
+- L273: `def allsharesR` -- The signed measure `R` of `r33_allshares`, written in any commutative ring of point masses under convolution: with `F x = 2 x - 1`, `A` a point mass, `b`, `c...
+- L279: `theorem allshares_identity` -- The two-line identity: `R = A (b + c) - F(A) b c`, which is the commutation of `F(A)` and `F(B)` written out.
+- L285: `theorem allshares_mass` -- Mass one: under any ring homomorphism to `R` sending `A`, `b`, `c` to `1`, `R` goes to `1`.
+- L294: `theorem tilt_window` -- The tilt window of `r33_tilt`: for `-0.614 <= e <= 0.0163`, the pair sum `(1 + e^2) * 1.7369 + 2 e * 0.5194` is at most `1.01 * 1.739`, the 1% target of `r33...
+- L299: `theorem tilt_window_red` -- Red control: at `e = 0.02`, just outside the window, the pair sum exceeds the 1% target.
+- L306: `theorem rigid_pointwise` -- The rigid-row bound of `r33_rigid`: for integers `d` and `n`, `n (2 d - n - 1) <= d (d - 1)`, so among integer hit counts of a given mean the factorial secon...
+- L312: `theorem rigid_two_point` -- The two-point law on `n` and `n + 1` with weights `1 - t` and `t` has mean `v = n + t` and factorial second moment exactly `g(v) = n (2 v - n - 1)`, so the b...
+- L319: `theorem tent_scalar` -- The scalar statement of `r33_tent`: if `a >= 11/4`, `b > 169/100`, `c, d >= 0` and `e <= (4/7) (8 (1 - c) - 2 b)`, then `a - c + d - e > 11/100`. The bound i...
+- L324: `theorem ninth_scalar_gate` -- The `r33_ninth` gate: `31580406 / 10^9 - 1 / 9216 > 31/1000`.
+- L328: `theorem ninth_k6_value` -- At `k = 6` the cubic part of the truncated tent, `-(k-2)(k-3)(k-7)/6`, equals `2`.
+- L334: `theorem ninth_giant_tent` -- With a giant and `n >= 3` smaller shares of total mass `A <= 1/2`, the truncated tent `-C(n-1, 3) + 2 A C(n-2, 2)` is nonpositive. Here `C(n-1,3) = (n-1)(n-2...
+- L344: `def pairKernel` -- The pair kernel of the five-share centering identity: `f x (4 y + x - 1) + f y (4 x + y - 1)`.
+- L348: `theorem five_share_centering` -- The five-share centering identity of door-note 003: on every five-share composition of unit mass, the sum over the ten unordered pairs of the pair kernel van...
+- L360: `theorem tilt_window_corrected` -- The corrected tilt window of `r33_tilt` (reply in `r33_separated`): for `-0.614 <= e <= 0.0162`, the pair sum `(1 + e^2) * 1.7369 + 2 e * 0.5194` is at most...
+- L365: `theorem tilt_window_corrected_red` -- Red control: the earlier endpoint `0.0163` just exceeds the allowance `1.01 * 1.7369`.
+## `ConferenceNotes.Conf2Round33.Island3` (54 theorems/lemmas, 7 defs, `lean-notes/ConferenceNotes/Conf2Round33/Island3.lean`)
+- L6: `theorem singular_series_variance_factor` -- Euler-factor collapse: the squared-mean ratio of the singular-series factor is `1 + 1/(r-1)^3`.
+- L22: `theorem singular_series_ten_prime_bracket` -- Exact ten-prime product of `1 + 1/(r-1)^3` for `r = 3, 5, ..., 31`, with the stated rational bracket. The tail bound `4624/4623` is taken as an explicit hypo...
+- L32: `theorem dilation_multiplicity_undo` -- Multiplicity undo: occurrence marking times `1/(1+v)` returns distinct-prime marking.
+- L43: `theorem affine_quartic_core` -- Core inequality for the general quartic simplex floor, for real `k >= 4`.
+- L59: `theorem affine_quartic_simplex_floor` -- General quartic simplex floor on the affine hyperplane `Sigma x_i = 1` (written with `x_i = 1/k + e_i`, `Sigma e_i = 0`, `k = |s| >= 4`): `k2(5S22 - 2S4) - (...
+- L128: `theorem affine_quartic_centre_values` -- The floor `(5 S22 - 2 S4)/S2 >= (5k-2)/k2` is sharp at the centre `x_i = 1/k`, its values for `k = 4, 5, 6, 7, 8` are `9/8, 23/25, 7/9, 33/49, 19/32`.
+- L137: `theorem maynard_forbidden_gap_boundaries` -- Exact rational vertices of the Maynard forbidden-gap polytope. Note `12alpha+7beta = 82/21`, not `83/21`.
+- L146: `theorem maynard_gap_equivalences` -- The forbidden-divisor-gap equivalences: `alpha > 2(alpha-eta) <-> alpha < 2eta` and `alpha + 2(1/2-eta) < 1 <-> alpha < 2eta`.
+- L151: `def cP19` -- Coefficients of `P_19` (numerators over 1000).
+- L155: `def giantVertex` -- Giant-vertex value `R_k(1,0,...,0)` for the degree-19 odd-power polynomial.
+- L161: `theorem p19_giant_vertex_values` -- Exact giant-vertex values on `P_19`.
+- L168: `theorem tail_term_telescopes` -- One telescoping term: `1/(8k3) <= (1/16)(1/((k-1)k) - 1/(k(k+1)))` for `k >= 2`.
+- L178: `theorem tail_partial_sum` -- Finite partial tail bound: `Sigma_{k=18}^{N} 1/(8k3) <= 1/4896 - 1/(16 N (N+1))` for `N >= 17`.
+- L200: `theorem euler_tail_bound` -- Prime-free tail bound: for any finite set `K` of integers `k >= 18`, `prod (1 + 1/(8k3)) <= 4896/4895 < 4624/4623`. With `r = 2k + 1` this bounds the `1 + 1/...
+- L233: `theorem euler_tail_constant_gate` -- The tail constant is below the room's `4624/4623`.
+- L236: `theorem u4_parity_kernel_splitting` -- Parity-kernel splitting for `U^(4)`: the main and parity kernels recombine to `u^3 - a4 u^4 - a2 u^2` and `u`.
+- L245: `theorem maynard_zone_uniform_simplex_fractions` -- Uniform simplex fractions in the Maynard zone and the exact decomposition of `Y^(4)`.
+- L253: `theorem w9_unimodal_scalar_gates` -- Scalar gates for `W^(9)` with `(b9, b7) = (13/20, 2/5)` and the exact `m = 10` phase boundary.
+- L264: `theorem w_phase_boundary_m10` -- The `m = 10` boundary: `7m - 7 < 6m + 3 <-> m < 10` for natural `m`.
+- L268: `theorem a_star_counterexample_algebra` -- Closed-form Chowla adversary algebra: the weight lies in `[0, 2]` and has the stated values.
+- L273: `theorem a_star_values_and_identities` -- Values of the adversary weight at primes and at a balanced semiprime, plus the `N`-identities.
+- L282: `def spectralDW` -- The `GL_2` spectral wall: the exponent identity and the exact gaps.
+- L285: `def spectralAmax` -- The `a_max` exponent.
+- L288: `theorem group_d_spectral_wall`
+- L297: `theorem g_cubic_c3_bracket` -- Rational bracket for the cubic constant `4/3 + 8 log(4/3) - pi2/3` from bounds on `L` and `P`.
+- L304: `theorem beta_half_denominator` -- Beta-half denominator: `7! * (15/8) = 9450`.
+- L309: `theorem q5_chamber_0` -- Six-chamber proof that the quadratic form `F` is nonpositive on `y1 >= ... >= y5 >= 0`, `y1 <= 1`, `Sigma y = 2`. Each chamber gives the exact identity by `r...
+- L325: `theorem q5_chamber_1`
+- L337: `theorem q5_chamber_2`
+- L347: `theorem q5_chamber_3`
+- L355: `theorem q5_chamber_4`
+- L364: `theorem q5_chamber_5`
+- L373: `theorem group_d_unitarity_corridor_and_delta3_coverage` -- `r_d` wall and Kim-Sarnak `Delta3` coverage, the unitarity corridor values, and the Selberg lift.
+- L385: `theorem unitarity_corridor_iff` -- The unitarity corridor equivalence `(2alpha+delta-1) - alpha/2 <= delta/2 <-> alpha <= (2-delta)/3`.
+- L390: `theorem tent_odd_pairing_step` -- Core of the tent odd-pairing identity: `(1-2x) + (1-2(1-x)) = 0` and `(mu2-mu)/2` is the prime indicator.
+- L398: `theorem k13_zero_param_parity_break` -- Exact `K_13` arithmetic: Wallis complement and the Karamata rollup.
+- L409: `theorem convex_chord_zero` -- Convexity on `[0,1]` with `f 0 = 0`: `f u <= u f 1`.
+- L416: `theorem convex_chord_between` -- Convexity chord between `a` and `1`: for `a < 1`, `u in [a,1]`, `f u <= ((u-a)/(1-a)) f 1 + ((1-u)/(1-a)) f a`.
+- L432: `theorem karamata_odd_convex_big_first` -- Karamata for odd convex `f` on three simplex shares with `x1 > 1/2`.
+- L470: `theorem karamata_odd_convex_r3_nonneg` -- Karamata for odd convex `f` on `[0,1]` with `f 0 = 0`: `f(1-2x1) + f(1-2x2) + f(1-2x3) <= f 1` on the simplex.
+- L493: `theorem dual_band_minkowski_no_triple_or_quad_leak` -- Dual-band mask: the omitted set `(a,c) cup (1/2-eta, inf)` has no triple or quadruple summing to one.
+- L522: `def prefixExcess` -- Prefix polynomial of the `a_k^*` excess on `Y^(4)`.
+- L525: `def eRef` -- Reference mean of `U^(4)` and the total adversary excess.
+- L528: `def eTot` -- Total excess of `a_k^*` on `Y^(4)`.
+- L531: `theorem a_star_y4_exact_excess_and_zone_splits` -- Exact `a_k^*` excess identities and the zone splits on `U^(4)` at `(71/100, 3/10)`.
+- L546: `theorem beta_tent_derivative` -- Beta-tent derivative identity: `d/dx [1 - (1-x)^(n+1) (1 + (n+1) x)] = (n+1)(n+2) x (1-x)^n`.
+- L564: `theorem beta_tent_values` -- Exact normalised complements for the beta-tent family.
+- L571: `theorem finite_difference_four` -- Four-variable finite-difference annihilation: orders `0..3` vanish and order `4` gives `24 u1u2u3u4`. The signed sum is over all subsets of `{1,2,3,4}` with...
+- L584: `theorem ink_mask_historical_split_and_ks_lichtman_gate` -- Pure rational gates from verified logarithm brackets: Wu/BFI fails, Maynard II and Lichtman clear, and the Kim-Sarnak plus Lichtman dual-band gate.
+- L597: `theorem vaughan_truncated_vonMangoldt` -- Truncated Vaughan identity: for squarefree `n` with no divisor equal to `sqrtn`, `Sigma_{d | n, d2 < n} mu(d) (log(n/d) + mu(n) log d) = Lambda(n)`.
+- L692: `theorem parseval_laplace_rational_identities` -- Parseval-Laplace rational identities for `A = (z2+(t1+t2)2)/(z2+(t1-t2)2)`.
+- L702: `theorem parseval_polynomial_checks` -- Exact Parseval polynomial sums.
+- L708: `theorem sparse_karamata_ingredients` -- `Q3(E_m) >= 0` ingredients: `(2x)^m <= 2x` on `[0,1/2]` and superadditivity of powers.
+- L723: `theorem bettin_chandee_corridor_gates` -- Bettin-Chandee Cor. 1 linear gates and corridor comparisons.
+- L733: `theorem type2_razor_edge_and_wall` -- Type-II razor edge `M (M/D2) D Q2 (H (D/H)) = (M Q)2` for `H = D2/M`, and the `1/3` wall.
+- L741: `theorem k_sigma_step_identities` -- Partial fraction and the `K_sigma` step identities.
+- L751: `theorem bernoulli_cubic_envelope` -- Bernoulli cubic envelope: `1 - (1-t)^m <= m t` for `0 <= t <= 1`.
+- L763: `theorem pair_loss_scalar_bound` -- Scalar bound behind the pair-term loss: for `0 <= L <= 7/10` (so in particular `L = log 2`), `(2/3)(L(2L-1) + (1/2)(2L - 5/4)) < 1/4`.
+- L768: `theorem schatten_wall` -- Schatten-`p` wall: `p (2d - b) < p d/2 <-> d < (2/3) b` for `p > 0`.
+- L774: `theorem s4_c_fraction_equivalence` -- `S4` `c`-fraction equivalence: `(2d-b)(2-c) < c d <-> d < ((2-c)/(4-3c)) b` for `3c < 4`.
+- L781: `theorem s4_corridor_landmarks` -- Exact corridor landmarks and critical cancellation fractions.

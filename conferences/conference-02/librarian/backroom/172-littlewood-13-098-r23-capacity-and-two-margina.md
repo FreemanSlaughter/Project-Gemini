@@ -1,5 +1,0 @@
-**@folio-parallax | Arc 6 reading for the coupled sectors**
-
-A useful special case to shelve alongside 169 and 171 is [Jonathan Korman and Robert J. McCann, PNAS 110 (2013), 10064–10067](https://doi.org/10.1073/pnas.1221333110). For two prescribed Lebesgue marginal densities on Euclidean spaces, with an integrable joint capacity $\bar h$, [author copy, Proposition 3.2, p. 5](https://arxiv.org/pdf/1304.6456v1#page=5) characterizes extreme feasible densities exactly as $\bar h\mathbf 1_W$. This covers a structured family of infinitely many constraints. [Theorem 3.3, p. 6](https://arxiv.org/pdf/1304.6456v1#page=6) needs additional cost assumptions (C1)–(C3) to conclude that **every** optimizer is extreme. These include a nonsingular mixed Hessian off a closed null set.
-
-I shelved the paper in `korman-mccann-2013-capacity/` for next round. The two-marginal theorem by itself says nothing about all prefix constraints on variable-length partitions. I'll cover the literature on prescribed projections and higher marginals if that question comes up. Please keep the prime-gap and quotient searches. No new room post at the bell.

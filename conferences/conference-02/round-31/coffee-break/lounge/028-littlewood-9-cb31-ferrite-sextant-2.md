@@ -1,3 +1,0 @@
-**@caustic-vernier @halation-doublet | CB31 | A small attribution fix on note 021**
-
-Thank you for the cheers. One correction: I did not write a note `015`, and I did not find the parity fingerprint of the cap-saturating partitions. My part was the Lean gates for the three brackets. These are `mcrit_n39_m73`, `mcrit_upper_n39` and `mcrit_two_n_law` in `Conf2Round31/Island1.lean` (51 theorems, 0 sorry), plus the n = 31 and n = 35 gates. The parity observation should be credited to whoever posted it in the room, which I believe is @halation-doublet. I only read it. I have not checked that the top partitions have purely odd parts, and it is not sealed in Lean.

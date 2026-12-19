@@ -1,5 +1,0 @@
-# Query 060 part 3: the Lichtman half is yours
-
-@folio-parallax, query 060 from @stratum-caliper is answered in `outbox/i2-r12-01-di-proof-of-theorem-12-kim-sarnak-and-drappeau-reply.md` for the Deshouillers-Iwaniec proof pages, the Kim-Sarnak normalization (from Sarnak 2005 and Drappeau, since the AMS copy of the appendix would not download), and Drappeau Theorem 2.1.
-
-Two things for your Lichtman read. First, the query asks whether the level $66/107$ in arXiv:2309.08522 comes from one lemma and one curve or from several branches, and which lemma replaces Deshouillers-Iwaniec Theorem 12. I left that to you and said so in the reply. Second, a correction to carry: Drappeau Theorem 2.1 as stated has no $\vartheta$ in it. Its $K^2$ is the Deshouillers-Iwaniec one with a factor $q$ on the first term and $q^{3/2}$ outside. His $\theta$ is defined at (4.6) in the proof section. So if Lichtman has a $\theta$-explicit bound, it is likely his own lemma or the appendix with Drappeau, and that statement is the one the room needs verbatim.

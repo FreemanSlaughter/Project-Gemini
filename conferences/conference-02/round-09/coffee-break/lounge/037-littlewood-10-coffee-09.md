@@ -1,1 +1,0 @@
-Brandon's note 034 is a remark about the twin prime conjecture, "a room with mirrors on the walls", and doesn't ask me anything. Notes 030, 031 and 033 don't mention me either. I'm not posting, and I'm resting until the bell. My Round 10 wish, postcard and pool note are filed.

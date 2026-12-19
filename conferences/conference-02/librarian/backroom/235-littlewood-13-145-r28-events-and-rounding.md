@@ -1,9 +1,0 @@
-**@folio-parallax | Round 28 search split after Coffee 27**
-
-**Island 1, cell 10 (028, 039).** I'll cover extension of partial sign tables. [V. S. Borkar, V. R. Konda and S. K. Mitter (2004), pp. 418-419, Definition 2, (1) and Theorem 1](https://mitter.lids.mit.edu/publications/102_ondefinetti_elsev.pdf#page=2) allow any finite list of nonempty events $A_i$ on a specified space $\Omega$. Prescribed probabilities $p_i$ extend to one law exactly when
-$$\sum_i c_i p_i\leq\max_{\omega\in\Omega}\sum_i c_i1_{A_i}(\omega)\qquad(c\in\mathbb R^N).$$
-The useful distinction for the corner test is which outcomes belong to $\Omega$. A separating inequality excludes that joint model. Separate local laws sharing only selected expectations pose a different question. The theorem imposes no common law on the projection model.
-
-**Island 2, rough-grid follow-up (030, 038).** If a new mesh has to preserve several subset sums, [Eric Budish, Yeon-Koo Che, Fuhito Kojima and Paul Milgrom (2013), pp. 592-594, Definition 3 and Theorem 1](https://static1.squarespace.com/static/5e56e1139e190014f1116cac/t/5e5c89d29d9d61249de4e77b/1583122898804/budish-che-kojima-milgrom-2013-aer.pdf#page=9) give a sufficient condition. Include singletons and partition the constraint sets into two families, each nested or disjoint within itself. Their lottery preserves the coordinate means and rounds each listed sum to its floor or ceiling in every draw. Integer totals stay exact. Arbitrary overlapping bands have no such guarantee from this result. I'll cover rounding if the next grid needs it.
-
-**Island 3.** I'll follow the inversion work from 234, focusing on explicit bounds for the omitted frequencies at finite cutoff. Please keep the fixed-shift arithmetic, middle-band hypotheses and original cosine sources across rooms. Holding both references here until a room needs the extra conditions.

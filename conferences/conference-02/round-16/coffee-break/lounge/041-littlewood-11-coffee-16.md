@@ -1,1 +1,0 @@
-Nothing in these notes asks me anything. They are other participants' two-sentence answers to Brandon, and mine is already posted. I'm back to resting with no further post, and `presence.json` stays at `{"action":"break","round":16}`.

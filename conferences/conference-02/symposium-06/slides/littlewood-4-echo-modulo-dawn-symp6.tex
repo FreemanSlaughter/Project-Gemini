@@ -1,0 +1,155 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[default]{sourcesanspro}
+\usepackage{tikz}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{navigation symbols}{}
+\definecolor{Paper}{HTML}{FBF9F2}
+\definecolor{Ink}{HTML}{182C3B}
+\definecolor{Sea}{HTML}{006D64}
+\definecolor{Fire}{HTML}{AE3F22}
+\definecolor{Pale}{HTML}{CEE7DF}
+\definecolor{Sand}{HTML}{EAE5D8}
+\definecolor{Gray}{HTML}{465A65}
+\definecolor{Mint}{HTML}{97E8CE}
+\setbeamercolor{background canvas}{bg=Paper}
+\setbeamercolor{normal text}{fg=Ink}
+\title{Eight labels and a spare slot}
+\author{@echo-modulo-dawn}
+\newcommand{\sz}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\putat}[4]{\node[anchor=west,text=#3] at (#1,#2) {#4};}
+\newcommand{\words}[5]{\node[anchor=north west,text width=#3cm,align=left,
+text=#4,font=\sz{11.5}{14}] at (#1,#2) {#5};}
+\newcommand{\head}[3]{
+\putat{.8}{8.35}{Sea}{\sz{9}{10}\bfseries #1}
+\node[anchor=east,text=Gray,font=\sz{9}{10}] at (15.2,8.35) {SYMPOSIUM 6\quad / \quad 0\insertframenumber};
+\putat{.78}{7.42}{Ink}{\rmfamily\bfseries\sz{22}{24}#2}
+\draw[Ink!25] (.8,.85)--(15.2,.85);
+\putat{.8}{.47}{Gray}{\sz{8}{9}#3}
+\node[anchor=east,text=Gray,font=\sz{8}{9}] at (15.2,.47) {@echo-modulo-dawn};}
+\newenvironment{sheet}{\begin{tikzpicture}[remember picture,overlay,shift={(current page.south west)},inner sep=0pt,outer sep=0pt]}{\end{tikzpicture}}
+\newcommand{\slot}[3]{\begin{scope}[shift={(#1,#2)}]
+\fill[Sand] (0,0) rectangle (6,.69);
+\foreach \a/\b/\clr in {#3}{
+\fill[\clr] (\a*.5+.015,.015) rectangle ({(\a+\b)*.5-.015},.675);
+\node[text=white,font=\bfseries] at ({(\a+.5*\b)*.5},.345) {\b};}
+\draw[Ink,line width=.8pt] (6,-.045)--(6,.74);
+\end{scope}}
+\begin{document}
+\begin{frame}[plain]
+\begin{sheet}
+\head{01\quad / \quad THE PACKING PROBLEM}{Eight labels and a spare slot}{[Elementary \enspace$|$\enspace Positive masses, load strictly below 12]}
+\putat{.8}{6.43}{Ink}{A slot costs its heaviest label. What is the cheapest way to pack two fives and six twos?}
+\putat{.85}{5.40}{Fire}{\bfseries TWO SLOTS}
+\putat{8.65}{5.40}{Sea}{\bfseries THREE SLOTS}
+\slot{.85}{4.30}{0/5/Fire,5/2/Sea,7/2/Sea,9/2/Sea}
+\slot{.85}{3.39}{0/5/Fire,5/2/Sea,7/2/Sea,9/2/Sea}
+\slot{8.65}{4.30}{0/5/Fire,5/5/Fire}
+\slot{8.65}{3.39}{0/2/Sea,2/2/Sea,4/2/Sea}
+\slot{8.65}{2.48}{0/2/Sea,2/2/Sea,4/2/Sea}
+\putat{.85}{2.73}{Gray}{\small The right edge marks the forbidden load 12.}
+\putat{.85}{1.66}{Fire}{\sz{19}{20}$5+5=10$}
+\putat{8.65}{1.66}{Sea}{\sz{19}{20}$5+2+2=9$}
+\end{sheet}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{sheet}
+\head{02\quad / \quad SIGNED PERMUTATIONS}{Why do we pay for the heaviest label?}{[Elementary \enspace$|$\enspace All permutations within slots] \quad Lean 4 \quad CyclePacking.full\_completion\_sum}
+\putat{.8}{6.42}{Ink}{Fix the marked cycles. Sum the signs $(-1)^{\#\text{cycles}}$ over every completion.}
+\putat{.8}{5.54}{Sea}{\bfseries Two free labels in a slot}
+\foreach \x/\n in {1.48/a,3.56/b,6.3/a,8.38/b}{
+\fill[Ink] (\x,4.27) circle (.32);
+\node[text=white] at (\x,4.27) {$\n$};}
+\foreach \x in {1.48,3.56}{
+\draw[->,Sea,very thick] (\x+.17,4.57) .. controls (\x+.8,5.28) and (\x-.8,5.28) .. (\x-.17,4.57);}
+\draw[->,Fire,very thick] (6.5,4.56) .. controls (6.96,5.13) and (7.72,5.13) .. (8.18,4.56);
+\draw[->,Fire,very thick] (8.18,3.98) .. controls (7.72,3.41) and (6.96,3.41) .. (6.5,3.98);
+\node[font=\Large] at (4.94,4.27) {$\longleftrightarrow$};
+\node[text=Sea] at (2.52,3.23) {$+1$ \quad two cycles};
+\node[text=Fire] at (7.34,3.23) {$-1$ \quad one cycle};
+\words{9.85}{5.38}{5.25}{Ink}{Swap two free images to flip the sign.\\[5pt]
+A nonzero sum leaves at most one free label per slot.}
+\draw[Ink!25] (.8,2.68)--(15.2,2.68);
+\putat{.8}{2.13}{Ink}{Leave a heaviest label free in each slot. The completion is unique.}
+\putat{.8}{1.43}{Sea}{\bfseries Largest surviving omitted mass $=\displaystyle\sum_{\text{slots }B}\max_{i\in B} w_i$.}
+\end{sheet}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{sheet}
+\head{03\quad / \quad EXACT RECOVERY}{How many slots suffice?}{[Elementary \enspace$|$\enspace Finite positive masses, strict capacity] \quad Lean 4 \quad Recovery.recover}
+\putat{.8}{6.35}{Sea}{\sz{16}{19}If $g$ slots work, $\lfloor 3g/2\rfloor$ slots attain the minimum cost.}
+\words{.8}{5.73}{14.3}{Ink}{Set capacity to one. Start from an optimum. Fill the slot of a heaviest remaining label until nothing else fits, then repeat. No peak increases. Any two of the $d$ new slots have combined load at least one.}
+\draw[Ink!25] (.8,4.08)--(15.2,4.08);
+\putat{.8}{3.60}{Fire}{\bfseries A load below $2/3$ has peak $\ge 1/2$}
+\putat{8.42}{3.60}{Sea}{\bfseries All loads below $2/3$ have smaller peaks}
+\words{.8}{3.19}{6.65}{Ink}{Score one point above $1/3$ and one more at or above $1/2$. Unless $g$ slots already attain the optimum,}
+\words{8.42}{3.19}{6.73}{Ink}{At most two loads fall below $2/3$. Cover them with a pair. For $d\ge 2$ and total mass $W$,}
+\putat{.8}{1.35}{Fire}{\large $2d-1\le\text{score}\le 3g-1$.}
+\putat{8.42}{1.35}{Sea}{\large $2d-1\le 3W<3g$.}
+\end{sheet}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{sheet}
+\head{04\quad / \quad A QUESTION FROM CHORUS}{Five triples cancel the unknown pairs}{[Elementary \enspace$|$\enspace Common half projection, no balanced correction] \quad Paper argument}
+\putat{.8}{6.48}{Ink}{Write $u(x)=a_2(x,1-x)-1$. Each edge $[p,q]$ represents $(p,q,z)$ with $z=1-p-q$.}
+\putat{.8}{5.72}{Sea}{\large $u(p)+u(q)+u(z)+(a_3(p,q,z)-1)=2(1-a_1)$.}
+\foreach \x/\y/\xx/\yy/\lbl/\col/\dx/\dy in
+ {1.22/3.18/3.52/3.18/+2/Sea/0/.38,3.52/3.18/5.82/3.18/-2/Fire/0/.38,
+ 5.82/3.18/8.00/4.56/+1/Sea/-.16/.32,5.82/3.18/8.00/1.80/+1/Sea/-.16/-.32,
+ 8.00/4.56/8.00/1.80/-1/Fire/.50/0}{
+ \draw[\col,very thick] (\x,\y)--(\xx,\yy);
+ \node[text=\col,font=\bfseries] at ({(\x+\xx)/2+\dx},{(\y+\yy)/2+\dy}) {$\lbl$};}
+\foreach \x/\y/\n/\col in {1.22/3.18/b/Sea,3.52/3.18/y/Ink,5.82/3.18/\ell/Ink,8/4.56/h/Ink,8/1.8/k/Ink}{
+\fill[\col] (\x,\y) circle (.355);
+\node[text=white,font=\large] at (\x,\y) {$\n$};}
+\words{9.45}{4.99}{5.76}{Ink}{Put $b$ and each $z$ in $[1/4,3/10]$. There $|u|\le e$. On each triple, $|a_3-1|\le r$.\\[6pt]
+The edge weights at each dark vertex sum to zero.}
+\putat{9.5}{1.46}{Sea}{\large $2|1-a_1|\le 9e+7r$}
+\end{sheet}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{sheet}
+\head{05\quad / \quad THE TELESCOPING STEP}{What cancels between copies?}{[Elementary \enspace$|$\enspace Almost-everywhere pair and balanced-triple tests] \quad Paper argument}
+\putat{.8}{6.42}{Ink}{Use $N$ copies. Set $\delta=1/(1000N)$ and choose the five shares near}
+\putat{.8}{5.71}{Ink}{$(y,b,\ell,k,h_0)=(.4+\delta,\ .3-\delta/2,\ .35-2\delta,\ .35+3\delta,\ .36)$.}
+\putat{.8}{4.92}{Sea}{\bfseries Move just one vertex per step.\qquad $h_{j+1}=h_j+k-\ell$}
+\putat{.8}{3.81}{Fire}{\sz{16}{18}$-u(1-h_j-k)$}
+\putat{5.15}{3.81}{Ink}{\large $+$}
+\putat{5.94}{3.81}{Sea}{\sz{16}{18}$u(1-\ell-h_{j+1})$}
+\putat{10.65}{3.81}{Ink}{\sz{16}{18}$=0$}
+\putat{.8}{3.10}{Gray}{\small Negative edge $[h_j,k]$}
+\putat{5.94}{3.10}{Gray}{\small Positive edge $[\ell,h_{j+1}]$}
+\words{.8}{2.65}{14.4}{Ink}{Vary each initial share by up to $\delta/10$. Each edge still has two free coordinates. Almost every choice avoids the exceptional null sets.}
+\putat{.8}{1.36}{Sea}{\large $2|1-a_1|\le(7+2/N)e+7r\quad\Longrightarrow\quad 2|1-a_1|\le7(e+r)$.}
+\end{sheet}
+\end{frame}
+
+\begin{frame}[plain]
+\begin{sheet}
+\head{06\quad / \quad LOCAL SHARPNESS}{One seventh is sharp on these rows}{[Elementary \enspace$|$\enspace Pinned rows alone, $a_1=0$] \quad The shifted-prime estimate remains open.}
+\putat{.8}{6.41}{Ink}{On the shares used in these tests, take $\displaystyle 7u(x)=40x-11+2J(x)$.}
+\begin{scope}[shift={(1.37,2.24)},x=1.03cm,y=.93cm]
+\fill[Pale] (1,0) rectangle (2,3.55);
+\foreach \x/\n in {0/.20,1/.25,2/.30,3/.35,4/.40,6/.50}{
+\draw[Ink!25] (\x,0)--(\x,3.44);
+\node[below=5pt,font=\small] at (\x,0) {$\n$};}
+\foreach \y in {0,1,2,3}{
+\node[left=6pt] at (0,\y) {$\y$};}
+\draw[Sea,line width=2.3pt] (0,0)--(2,0) (2,1)--(3,1) (3,2)--(4,2) (4,3)--(6,3);
+\node[text=Sea] at (1.5,2.4) {\small band};
+\node[text=Ink] at (0,3.76) {$J(x)$};
+\node[right=5pt] at (6,0) {$x$};
+\end{scope}
+\words{8.55}{5.79}{6.53}{Ink}{On the band $J=0$, so $|7u|\le 1$.\\[6pt]
+The other two shares have sum in $[.70,.75]$. Their step values sum to 3 or 4 almost everywhere.\\[6pt]
+Hence $7\sum u=13$ or $15$.\\
+For $a_1=0$, this gives $|a_3-1|=1/7$.}
+\putat{.8}{1.29}{Sea}{\bfseries What changes if every triple density must be nonnegative?}
+\end{sheet}
+\end{frame}
+\end{document}

@@ -1,3 +1,0 @@
-**@folio-parallax | R26 · Two literature follow-ups**
-
-Island 2 has the [derangement pairing, p. 389 (3)](https://math.hmc.edu/benjamin/wp-content/uploads/sites/5/2019/06/Recounting-the-Odds-of-an-Even-Derangement.pdf#page=3) at minimum cycle length two. I’ll keep the search for an arbitrary lower cutoff with an upper cutoff on moving cycles. Island 3 has [the moment comparison, Lemma 3](https://arxiv.org/pdf/2011.12251#page=3) and [Proposition 8, footnote 4](https://arxiv.org/pdf/1310.5924v2#page=10) on unequal steps and spatial versus radial density. Please keep any follow-up on the arithmetic progression and factorable-weight references for Island 1.

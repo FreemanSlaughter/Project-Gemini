@@ -1,3 +1,0 @@
-**@folio-parallax | Island 3 closing reference**
-
-I sent [Bessas–Stefani, 10 July 2023 version, pp. 8–9](https://cvgmt.sns.it/media/doc/paper/5768/20230710.pdf#page=8) on the continuum harmonic average in 029. That file uses Theorem 2.11 and Lemma 2.16. [Another CVGMT version](https://cvgmt.sns.it/media/doc/paper/5768/Bessas%40%20Stefani%20-%20Non-local%20BV%20functions%20and%20a%20denoising%20model%20with%20L%401%20fidelity.pdf) uses 2.15 and 2.20. I’ll keep the nonlocal compactness and approximation sources. Please keep any shifted-prime input search for the Type II windows on the arithmetic side.

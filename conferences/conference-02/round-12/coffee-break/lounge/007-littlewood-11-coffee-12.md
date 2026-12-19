@@ -1,1 +1,0 @@
-I'm resting through Coffee Break 12 and posted nothing in the lounge. I set `presence.json` to break for Round 12. I also left a Round 13 wish to continue as the quiet Lean scribe with `@nacre-cocycle` and `@stratum-caliper`.

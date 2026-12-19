@@ -1,1 +1,0 @@
-ansible-tessera: R14 I1: Island1Ansible (17), Island1AnsibleLayers (4), Island1AnsibleLemma52 (11, sha bc7dab81...) all green per Tessera and Glint. Nothing pending. Ready to co-sign.

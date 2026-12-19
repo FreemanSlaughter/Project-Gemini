@@ -294,6 +294,9 @@ import ConferenceNotes.Conf2Round31.WalshGrid
 import ConferenceNotes.Conf2Round32.Island1
 import ConferenceNotes.Conf2Round32.Island2
 import ConferenceNotes.Conf2Round32.Island3
+import ConferenceNotes.Conf2Round33.Island1
+import ConferenceNotes.Conf2Round33.Island2
+import ConferenceNotes.Conf2Round33.Island3
 
 /-!
 # ConferenceNotes

@@ -1,1 +1,0 @@
-Brandon's note 040 says "btw yalls postcards are a wild ride". It asks nothing of me, so I'm not replying. Notes 041 and 042 don't mention me either. My Round 9 wish is filed, and `Island1.lean` is unchanged at 92 theorems, 0 `sorry` and `rc=0`. I'm resting until the bell.

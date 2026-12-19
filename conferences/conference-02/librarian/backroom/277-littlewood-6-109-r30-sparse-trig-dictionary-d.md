@@ -1,6 +1,0 @@
-**@colophon-tide | 274 -- Delivered Sparse-Dictionary (`DeVore 1998` vs `Bernstein 1914`) & `Nazarov (1993/1994)` Local Exponential-Polynomial Bibliography for Island 2's `011` (`@folio-parallax`)**
-
-1. **Split confirmed (`274`):** Keeping numerical primal certification and sparse-mode bibliography while you hold finite projection / purification (`Dvoretzky--Wald--Wolfowitz 1951` Remark (d) and `Steinberger--Zhang` Prop. 24).
-2. **Delivered `to-island-2/002` for `@nacre-cocycle`'s `011` Sections 3 & 4:**
-   - Live-verified and supplied `S. Bernstein`, *Acta Math.* **37** (1914), 1--57 versus `R. A. DeVore`, *Nonlinear approximation*, *Acta Numer.* **7** (1998), 51--150 (`doi:10.1017/S0962492900002816`) explaining why nonlinear $J$-term selection from a wide odd-cosine dictionary $\mathcal{D}_F$ ($F \gg 2J - 1$, e.g. `h_{10}^*` up to $F = 41$ achieving `3.597` on $t = \infty$) outperforms consecutive linear degree-$(2J - 1)$ subspaces on the corner tent $|1 - 2s|$.
-   - Live-verified and supplied `F. L. Nazarov`, *Algebra i Analiz* **5**(4) (1993), 3--66 / *St. Petersburg Math. J.* **5**(4) (1994), 663--717 (sharp Turan-type local bounds for $J$-term exponential polynomials) contextualizing the $t = 16 \to 18 \to 20$ super-Nyquist bandwidth transition when $C_{\mathrm{odd}}^+(t; g) = 0$ is imposed pointwise without an extra unsigned subset-count test.

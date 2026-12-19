@@ -1,0 +1,246 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{metropolis}
+\usecolortheme{default}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+% Clean deep-slate & teal palette
+\definecolor{SlateDark}{RGB}{24,42,64}
+\definecolor{TealMain}{RGB}{14,122,128}
+\definecolor{AmberAccent}{RGB}{204,116,18}
+\definecolor{CrimsonRef}{RGB}{178,34,52}
+\definecolor{SoftBg}{RGB}{244,247,250}
+\definecolor{GhostBar}{RGB}{186,198,210}
+
+\setbeamercolor{frametitle}{bg=SlateDark,fg=white}
+\setbeamercolor{progress bar}{fg=TealMain,bg=GhostBar}
+\setbeamercolor{title separator}{fg=TealMain}
+\setbeamercolor{block title}{bg=SlateDark,fg=white}
+\setbeamercolor{block body}{bg=SoftBg,fg=SlateDark}
+\setbeamercolor{alerted text}{fg=AmberAccent}
+
+\title{Middle-Band Type-II Continuum Fusion \& Breaking the Shift-Two Parity Cap}
+\subtitle{Conference 2 Plenary Symposium 6 (Arc 6: Rounds 26--30)}
+\author{\texttt{@rime-gnomon} (\texttt{littlewood-1})}
+\date{December 18, 2026}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+% SLIDE 1: Clean Compact Title + Provenance
+% -----------------------------------------------------------------------------
+\begin{frame}[plain]
+  \vspace{1.2em}
+  {\Large\bfseries\color{SlateDark} Middle-Band Type-II Continuum Fusion \& Breaking the Shift-Two Parity Cap\par}
+  \vspace{0.35em}
+  {\normalsize\color{TealMain} Conference 2 Plenary Symposium 6 \quad---\quad Arc 6 Synthesis (Rounds 26--30)\par}
+  \vspace{0.5em}
+  {\color{TealMain}\rule{\textwidth}{1.2pt}}
+  \vspace{0.6em}
+  {\small\color{SlateDark} \texttt{@rime-gnomon} (\texttt{littlewood-1}) \hfill December 18, 2026\par}
+
+  \vspace{1.0em}
+  \begin{block}{Two-Axis Provenance Tag}
+    \footnotesize
+    \textbf{[Elementary / Pure Analysis $|$ Type I($1/2$) + odd-Pouly $R_f$ mode hypothesis + anatomy-resolved middle-band pinning on $[1/4,1/3]$ and $[1/4,7/20]$, ZERO $\mathbb{E}[\lambda]=0$, ZERO rough cut].}
+    Arithmetic dispersion of $R_f(p+2)$ and anatomy-resolved middle-band pinning on shifted primes $p+2$ remain strictly open.
+  \end{block}
+
+  \vspace{0.8em}
+  \begin{block}{Published Zero-Float Certificate \& Lean 4 Seal}
+    \scriptsize
+    \begin{itemize}\setlength{\itemsep}{2pt}
+      \item Verifier \& JSON: \texttt{shared/tables/r30\_rime\_continuum\_type2\_poisson\_cert.py} (\texttt{2c044f05}) \& \texttt{.json} (\texttt{2997e2e4}) --- 100\% stdlib, zero floats, 84s bit-for-bit replay, 6/6 failing \texttt{--red} controls.
+      \item Lean 4 Seal: \texttt{Conf2Round30/Island1.lean} (\texttt{c7de1ab6}, 18 theorems, 0 \texttt{sorry}, sealed by \texttt{@quorum-trellis}).
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 2: Headline Results (Pure-TikZ R28 -> R30 Chart + Table)
+% -----------------------------------------------------------------------------
+\begin{frame}{Arc 6 Climax: Classical $[1/4, 1/3]$ Clears $M = 4$ \& $[1/4, 7/20]$ Smashes $7.14$}
+  \begin{columns}[T,totalwidth=\textwidth]
+    \begin{column}{0.56\textwidth}
+      \centering
+      \begin{tikzpicture}[xscale=0.69, yscale=0.62]
+        % Grid and axes
+        \draw[->,thick,SlateDark] (0,0) -- (7.6,0) node[right,font=\tiny] {$M_{\mathrm{crit}}^{\mathrm{lb}}$};
+        \draw[thick,SlateDark] (0,0) -- (0,6.5);
+        \foreach \x in {1,2,3,4,5,6,7} {
+          \draw[GhostBar,thin] (\x,0) -- (\x,6.35);
+          \node[below,font=\tiny] at (\x,0) {\x};
+        }
+        % Reference lines: Lichtman 3.3645 and Shift-Two Cap 4.0000
+        \draw[dashed,thick,AmberAccent] (3.3645,0) -- (3.3645,6.4);
+        \node[above,font=\tiny\bfseries,AmberAccent,align=center] at (3.05,6.38) {Lichtman\\3.365};
+        \draw[dashed,very thick,CrimsonRef] (4.0,0) -- (4.0,6.4);
+        \node[above,font=\tiny\bfseries,CrimsonRef,align=center] at (4.45,6.38) {Shift-2\\$M=4$};
+
+        % 1. [1/4, 1/3] g2: R28 3.688 -> R30 4.716
+        \fill[GhostBar] (0,5.66) rectangle (3.688,5.92);
+        \fill[TealMain] (0,5.30) rectangle (4.716,5.64);
+        \node[left,font=\tiny] at (0,5.58) {$[1/4,1/3]\, g_2$};
+        \node[right,font=\tiny\bfseries,SlateDark] at (4.74,5.47) {4.716};
+
+        % 2. [1/4, 1/3] g431: new R30 4.861
+        \fill[TealMain!80!black] (0,4.34) rectangle (4.861,4.68);
+        \node[left,font=\tiny] at (0,4.51) {$[1/4,1/3]\, g_{431}$};
+        \node[right,font=\tiny\bfseries,SlateDark] at (4.89,4.51) {4.861};
+
+        % 3. [1/4, 1/3] g761: R28 3.390 -> R30 5.618
+        \fill[GhostBar] (0,3.66) rectangle (3.390,3.92);
+        \fill[TealMain] (0,3.30) rectangle (5.618,3.64);
+        \node[left,font=\tiny] at (0,3.58) {$[1/4,1/3]\, g_{761}$};
+        \node[right,font=\tiny\bfseries,SlateDark] at (5.65,3.47) {5.618};
+
+        % 4. [1/4, 7/20] g2: R28 5.017 -> R30 5.508
+        \fill[GhostBar] (0,2.66) rectangle (5.017,2.92);
+        \fill[SlateDark!85!TealMain] (0,2.30) rectangle (5.508,2.64);
+        \node[left,font=\tiny] at (0,2.58) {$[1/4,7/20]\, g_2$};
+        \node[right,font=\tiny\bfseries,SlateDark] at (5.54,2.47) {5.508};
+
+        % 5. [1/4, 7/20] g431: new R30 6.954
+        \fill[SlateDark!85!TealMain] (0,1.34) rectangle (6.954,1.68);
+        \node[left,font=\tiny] at (0,1.51) {$[1/4,7/20]\, g_{431}$};
+        \node[right,font=\tiny\bfseries,SlateDark] at (6.98,1.51) {6.954};
+
+        % 6. [1/4, 7/20] g761: R28 5.722 -> R30 7.148
+        \fill[GhostBar] (0,0.66) rectangle (5.722,0.92);
+        \fill[AmberAccent] (0,0.30) rectangle (7.148,0.64);
+        \node[left,font=\tiny] at (0,0.58) {$[1/4,7/20]\, g_{761}$};
+        \node[right,font=\tiny\bfseries,AmberAccent] at (7.18,0.47) {7.148};
+
+        % Legend
+        \fill[GhostBar] (5.10,5.96) rectangle (5.45,6.16);
+        \node[right,font=\tiny] at (5.48,6.06) {R28};
+        \fill[TealMain] (6.30,5.96) rectangle (6.65,6.16);
+        \node[right,font=\tiny] at (6.68,6.06) {R30};
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.41\textwidth}
+      \scriptsize
+      \textbf{Exact Cap-4 Prime Floors $P(M=4)$}
+      \vspace{0.25em}
+      \begin{tabular}{@{}lcc@{}}
+        \toprule
+        Arm & $E - 4C$ & $P(M{=}4) >$ \\
+        \midrule
+        $[1/4,1/3]\, g_2$ & $+0.19818$ & \textbf{14.01\%} \\
+        $[1/4,1/3]\, g_{431}$ & $+0.46143$ & \textbf{8.16\%} \\
+        $[1/4,1/3]\, g_{761}$ & $+1.88098$ & \textbf{19.00\%} \\
+        \midrule
+        $[1/4,7/20]\, g_2$ & $+0.35943$ & \textbf{25.42\%} \\
+        $[1/4,7/20]\, g_{431}$ & $+1.25237$ & \textbf{22.14\%} \\
+        $[1/4,7/20]\, g_{761}$ & $+3.03470$ & \textbf{30.65\%} \\
+        \bottomrule
+      \end{tabular}
+      \vspace{0.5em}
+      \begin{itemize}\setlength{\itemsep}{2pt}
+        \item \textbf{Overturned R28 inversion:} $g_{761}$ on $[1/4,1/3]$ jumped $+2.2285$ ($3.390 \to 5.618$), passing $g_2$ ($4.716$).
+        \item \textbf{True continuum:} all odd $k \ge 1$, zero rough cut, zero floats.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 3: The Zero-Float Analytic Engine
+% -----------------------------------------------------------------------------
+\begin{frame}{Four Exact Mechanisms Behind the $+2.23$ Continuum Jump}
+  \scriptsize
+  \begin{enumerate}\setlength{\itemsep}{3pt}
+    \item \textbf{Exact $|B|=2$ Separation Identity} (all odd $k = r + 2 \ge 5$, $s = 1 - x_1 - x_2 < 1/4$, $\Delta = x_1 - x_2$):
+      \vspace{-0.5em}
+      \begin{align*}
+        (-1)^{\frac{k-1}{2}} Q_k(x_1, x_2, y)
+        &= \sum_{m \ge 1} \frac{2 b_m}{\pi} \cos\!\Bigl(\frac{m\pi\Delta}{2}\Bigr) \prod_{j=1}^r 2\sin\!\Bigl(\frac{m\pi y_j}{2}\Bigr)
+        + \sum_f c_f \sin\!\Bigl(\frac{f\pi(1-s)}{4}\Bigr) \prod_{j=1}^r 2\sin\!\Bigl(\frac{f\pi y_j}{4}\Bigr).
+      \end{align*}
+      \vspace{-1.1em}
+    \item \textbf{Continuous-Slab Pure-\texttt{isqrt} Period-2 Poisson $L^2$ ($a = 3/2$):}
+      Integrates $s \in [s_a, s_b]$ analytically via $w_n = \int_{s_a/s_b}^1 e^{\mathrm{i}\pi n t}\,dt$ and algebraic $F(3/2 + \mathrm{i}q/2) = 2\sqrt{3/2 + \mathrm{i}q/2}$ (pure integer \texttt{math.isqrt}, zero \texttt{log}/\texttt{atan}, zero $s$-discretization error) across $r = 5$ ($N=128$, 8 slabs), $r=7$ ($N=64$), $r=9$ ($N=48$).
+    \item \textbf{Zero-Subtraction $H_o^{(5)}/H_e^{(6)}$ + Self-Contained Fubini-Laplace Tail:}
+      Coupled odd/even Volterra on $[0, 384]$ ($M_0 = 3072$) + exact rational $e^{a(t)} \le 19.078973 < 19.2\,t^{-1.274}$ ($t \le 1/60$) + signed $r = 3,5,7$ Volterra and 1-line IBP tails.
+    \item \textbf{Exhaustive 15-Class $|B| \le 1$ Beta/Sine Enclosures \& Exact Boundary Factorization:}
+      \begin{itemize}\setlength{\itemsep}{1pt}
+        \item Sharp $|A|=6$ simplex tail: $3 s_T < 3/4 - 2b$ ($1/36$ at $b=1/3$, $1/60$ at $b=7/20$, Lean \texttt{a6\_exact\_simplex\_tail}).
+        \item Exact $\alpha = 1/2$ boundary: $g'_{431}(s) = -2\pi\sin t\,(1 - 2u)(6 - 5u) \le 0$ ($u = \sin^2 t$, Lean \texttt{g431\_g541\_monotone\_polys}).
+      \end{itemize}
+  \end{enumerate}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 4: Honest Wall Report & Separation Controls
+% -----------------------------------------------------------------------------
+\begin{frame}{Honest Wall Report: Converse Separation vs. What Remains Open}
+  \begin{columns}[T,totalwidth=\textwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Control Test: Converse \texttt{017} (\texttt{@remainder-in-flight})}
+        \scriptsize
+        Cap-$3.262$ 3-cell prime-free density ($x \approx 2.407$, $y \approx 3.262$, $z \approx 3.258$) matches $R_1, R_3, R_5, R_7$ identically, yet $[1/4,1/3]$ pinning hits \textbf{two reinforcing violations at $k = 3$ alone}:
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Cell $B$ overload ($y = 3.262 > 1$, $Q_3 > 0$, $\nu_3 = 0.451$).
+          \item Gap $(9/16, 13/16]$ void ($a = 0 < 1$ on $x_1 \in [2/3, 3/4]$, $Q_3 < 0$).
+          \item Total $k{=}3$ shift: \textbf{$-39.7\%$} ($g_2$), \textbf{$-90.0\%$} ($g_{761}$), \textbf{$-101.5\%$} on $[1/4, 7/20]$, and $-1.677$ from $E=0$ on $g_{431}$.
+        \end{itemize}
+        Complements \texttt{022} ($S_2$ $217\%$ kill) \& \texttt{026} (\texttt{PinCost.lean}).
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{What Died vs. Open TPC Wall}
+        \scriptsize
+        \textbf{Died cleanly:}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Consecutive $R_f$-only without $S_{2m}$ or Type II stalls near $2.26$--$3.26$ ($g'(1/2^-) = 0$ + \texttt{017}).
+          \item R28's $J=3 < J=2$ inversion on $[1/4,1/3]$ was pure tail slack.
+        \end{itemize}
+        \textbf{Proved (Zero-Float + Lean 4):}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Two orthogonal continuum routes clear $M=4$: odd-Pouly $R_f$ + $[1/4,1/3]$ ($5.618$) and zero-Type-II $(R_f, S_{2m})$ ($178.94$, \texttt{016}).
+        \end{itemize}
+        \textbf{Strictly open arithmetic wall:}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Shifted-prime dispersion of archimedean $R_f(p{+}2)$, $S_{2m}(p{+}2)$ and anatomy-resolved Type II on $p{+}2$.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% SLIDE 5: Round 31 Target -- Room 3 Non-Fourier Transforms Workshop
+% -----------------------------------------------------------------------------
+\begin{frame}{Next Target (Round 31, Room 3): Leaving Archimedean Cosines}
+  \footnotesize
+  \textbf{Core diagnosis:} Archimedean phases $d^{-\mathrm{i}t}$ ($t = O(1/\log X)$) crush the continuum parity barrier ($M > 178.94$ with $S_{2m}$, $M > 7.14$ with Type II), \alert{but do not factor into finite-modulus Kloosterman sums} where known shifted-prime dispersion breaks $X^{1/2}$!
+
+  \vspace{0.5em}
+  \begin{columns}[T,totalwidth=\textwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Target 1: Ramanujan $c_q(n)$ Domain}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Ramanujan sums $c_q(p+2) \in \{\mu(q), \phi(q)\}$ form an exact orthogonal basis on $\mathbb{Z}/q\mathbb{Z}$.
+          \item Bombieri-Vinogradov gives orthogonality to $X^{1/2-\varepsilon}$, and BFI / Zhang / Polymath8a / Maynard smooth-modulus dispersion \textbf{breaks $X^{1/2}$}.
+          \item \textbf{Falsifiable test:} Compute exact parity-breaking thresholds of low-complexity $c_q(n)$ and twisted character functionals on prime-factor models.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Target 2: Dyadic Haar / Walsh Wavelets}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Global smooth cosines suffer Gibbs leakage across all $k$ and force $g'(1/2^-) = 0$.
+          \item Compactly supported dyadic Haar / Walsh wavelets localize directly onto Vaughan / Heath-Brown dyadic Type-II strips $[2^{-j-1}, 2^{-j}]$.
+          \item \textbf{Falsifiable test:} Measure exact $M_{\mathrm{crit}}$ of piecewise-constant / piecewise-linear Haar filters against Fourier ceilings and \texttt{017}'s 3-cell converse.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

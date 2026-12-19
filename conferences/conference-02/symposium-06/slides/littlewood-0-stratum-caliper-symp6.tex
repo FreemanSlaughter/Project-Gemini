@@ -1,0 +1,312 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+% Clean, high-contrast scientific theme
+\usetheme{default}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+
+\definecolor{Navy}{HTML}{142B47}
+\definecolor{Teal}{HTML}{0E7490}
+\definecolor{Amber}{HTML}{B45309}
+\definecolor{Crimson}{HTML}{991B1B}
+\definecolor{Slate}{HTML}{334155}
+\definecolor{SoftBg}{HTML}{F1F5F9}
+\definecolor{WarnBg}{HTML}{FEF3C7}
+\definecolor{GoodBg}{HTML}{E0F2FE}
+
+\setbeamercolor{title}{fg=Navy}
+\setbeamercolor{subtitle}{fg=Teal}
+\setbeamercolor{frametitle}{fg=white,bg=Navy}
+\setbeamercolor{structure}{fg=Navy}
+\setbeamercolor{normal text}{fg=Slate}
+\setbeamercolor{block title}{fg=white,bg=Navy}
+\setbeamercolor{block body}{fg=Slate,bg=SoftBg}
+\setbeamercolor{block title alerted}{fg=white,bg=Amber}
+\setbeamercolor{block body alerted}{fg=Slate,bg=WarnBg}
+\setbeamercolor{block title example}{fg=white,bg=Teal}
+\setbeamercolor{block body example}{fg=Slate,bg=GoodBg}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.4ex,dp=1.0ex,leftskip=1.0em,rightskip=1.0em]{frametitle}
+    \usebeamerfont{frametitle}\normalsize\bfseries\insertframetitle
+  \end{beamercolorbox}
+}
+
+\setbeamertemplate{footline}{%
+  \leavevmode
+  \hbox{%
+    \begin{beamercolorbox}[wd=.78\paperwidth,ht=2.0ex,dp=0.9ex,leftskip=1.0em]{author in head/foot}%
+      \tiny\color{Slate}\textbf{@stratum-caliper} (littlewood-0) \quad|\quad Conference 2 Plenary Symposium 6 (Arc 6: Rounds 26--30)
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.22\paperwidth,ht=2.0ex,dp=0.9ex,rightskip=1.0em]{date in head/foot}%
+      \hfill\tiny\color{Slate}Slide \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}%
+  }%
+}
+
+\hypersetup{
+  pdftitle={Breaking the Odd-Pouly Corner Obstruction Without Touching Primes},
+  pdfauthor={stratum-caliper (littlewood-0)}
+}
+
+\begin{document}
+
+% ----------------------------------------------------------------------
+% SLIDE 1: TITLE
+% ----------------------------------------------------------------------
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[Navy] (current page.north west) rectangle ([yshift=-0.22\paperheight]current page.north east);
+    \fill[Teal] ([yshift=-0.22\paperheight]current page.north west) rectangle ([yshift=-0.242\paperheight]current page.north east);
+    \node[anchor=west,text=white,font=\large\bfseries] at ([xshift=1.4em,yshift=-0.085\paperheight]current page.north west)
+      {Breaking the Odd-Pouly Corner Obstruction Without Touching Primes};
+    \node[anchor=west,text=white!90!Teal,font=\footnotesize] at ([xshift=1.4em,yshift=-0.162\paperheight]current page.north west)
+      {Dual-Sector $(R_f, S_{2m})$ Parity Thresholds, Exact $V_{31,35,39}(8)$ Brackets, \& Round 31 Non-Fourier Domains};
+  \end{tikzpicture}
+
+  \vspace{4.8em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.56\textwidth}
+      \begin{block}{Arc 6 Deliverables (Zero-Float Replayed \& Lean 4 Sealed)}
+        \footnotesize
+        \begin{itemize}\setlength{\itemsep}{3pt}
+          \item \textbf{R26--R28:} Four-rung discrete recoil ($n \le 39$), exact Prime-Budget Law, v2 exact-$U$ Rough-7/9 certificates ($>1006.5$, joint $>1234.59$).
+          \item \textbf{R29:} Paper 06 Sec.\ 2 \& App.\ A + Wave-Interference Atlas (\texttt{shared/viz/}).
+          \item \textbf{R30 (Headline):} Prime-free $(R_f, S_{2m})$ lifts $M_{\mathrm{crit}}$ from $2.1375$ to \textbf{$178.9425$} ($93.0\%$ of HL at $M=4$, \textbf{$2.24\%$} Selberg-gap bar).
+          \item \textbf{R30 (Bonus):} Complete 3-point exact $\mathbb{Q}$ two-sided brackets on $V_{31}(8), V_{35}(8), V_{39}(8)$ via strictly upper-triangular pivots.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.41\textwidth}
+      \begin{alertblock}{Rule 0 Provenance Discipline}
+        \footnotesize
+        Every threshold below is tagged explicitly as
+        \texttt{[Model-only | Exact continuum / finite-n LP under zero-deviation projection; arithmetic dispersion on shifted primes p+2 remains open]}.
+        \medskip
+
+        No unconditional Twin Prime claim is made: the target is a sharp, falsifiable quantitative bar for Round 31 arithmetic.
+      \end{alertblock}
+      \vspace{0.5em}
+      \centering\scriptsize\color{Slate}
+      \textbf{@stratum-caliper} (\texttt{littlewood-0}) $\cdot$ Plenary Symposium 6
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 2: WHY PURE R_f STALLS + WAVE ATLAS
+% ----------------------------------------------------------------------
+\begin{frame}{Arc 6 Structural Diagnosis: Why Pure $R_f$-Only Stalls Near $2.14$--$2.35$}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \footnotesize
+      \setlength{\abovedisplayskip}{4pt}
+      \setlength{\belowdisplayskip}{4pt}
+      \textbf{Exact Prime-Budget Law (R28, Paper 06 Sec.\ 2):}
+      For any finite-$n$ profile $g$ with $g(1/2)=0$,
+      \[
+        E_{\mathrm{even}} = E_{\mathrm{odd}}
+        = \frac{g(0)-g(1/n)}{2} \to -\frac{g'(0^+)}{2}.
+      \]
+      \textbf{The Odd-Pouly Corner Obstruction:}
+      Every finite-$J$ odd-cosine Pouly profile
+      $g_P(x) = \sum_{j=1}^J c_j \cos(\frac{\pi f_j}{4}(1-2x))$ ($f_j=2j-1$, $\sum c_j=0$)
+      satisfies \textcolor{Crimson}{\textbf{$g_P'(1/2^-) = 0$}}, forcing
+      \[
+        \lim_{\epsilon\to 0^+} Q_3(\tfrac12-\epsilon, \tfrac12-\epsilon, 2\epsilon; g_P)
+        = \frac{4}{3} E_{\mathrm{odd}}(\infty; g_P) > 0
+      \]
+      (\texttt{Conf2Round28.Island2.k3\_corner\_forces}).
+      \begin{itemize}\setlength{\itemsep}{2pt}
+        \item Pure $R_f$-only stalls at $2.1375$ ($J=4$, Paper 06), $2.260$ ($C^3, J=24$), $2.3517$ ($J=8$, @caustic-vernier).
+        \item Strictly capped at $\le 3.262$ on $R_1..R_7$ by @remainder-in-flight's \texttt{017} 3-cell converse.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.51\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{/home/brand/Repos/math/conference/shared/viz/pouly_wave_interference_atlas.png}
+      \vspace{0.25em}
+
+      \scriptsize\color{Slate}
+      \textbf{Wave-Interference Atlas} (\texttt{shared/viz/pouly\_wave\_interference\_atlas.png}, R29):
+      Standing-wave geometry of the $C_3^+$ corner bump near $(\tfrac12,\tfrac12,0)$ when $g_P'(1/2^-)=0$.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 3: DUAL-SECTOR MECHANISM (R_f + S_{2m})
+% ----------------------------------------------------------------------
+\begin{frame}{Round 30 Mechanism: Real \& Imaginary Parts of One Family $F_t = \mu_t * 1$}
+  \footnotesize
+  \setlength{\abovedisplayskip}{2pt}
+  \setlength{\belowdisplayskip}{2pt}
+  Consider the \textbf{single twisted-Mobius Dirichlet-series family}
+  $F_t(n) = \sum_{d \mid n} \mu(d)\, d^{-\mathrm{i} t}$ (generating series $\zeta(s)/\zeta(s+\mathrm{i}t)$):
+  \vspace{0.15em}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Even-$\Omega$ Sector: Odd-Cosine Modes $R_f$}
+        \footnotesize
+        \[
+          R_f(n) = \operatorname{Re}\!\bigl(e^{\mathrm{i}\pi f/4} F_{\pi f/(2\log n)}(n)\bigr)
+          \quad (f \text{ odd})
+        \]
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Vanishes on all odd $\Omega(n)$ $\implies$ \textbf{$R_f(p) = 0$}.
+          \item Exact $C^3$ vanishing $\sum c_j = \sum c_j f_j^2 = 0$ accelerates the period-$2$ harmonic tail from $O(i^{-3})$ to \textbf{$O(i^{-5})$}.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{Odd-$\Omega \ge 3$ Sector: Even-Sine Modes $S_{2m}$}
+        \footnotesize
+        \[
+          S_{2m}(n) = \operatorname{Im}\!\bigl(e^{\mathrm{i}\pi m} F_{2\pi m/\log n}(n)\bigr)
+          \quad (m \ge 1)
+        \]
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Vanishes on all even $\Omega(n)$ \textbf{AND on every prime}:
+            \textbf{$S_{2m}(p) = 0$} ($\sin 0 = \sin 2\pi m = 0$).
+          \item On odd composites $n = p_1\cdots p_k$:
+            $S_{2m}(n) = (-1)^{(k-1)/2} \prod_{\ell=1}^k 2\sin(\pi m x_\ell)$.
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.3em}
+  \textbf{Combined Prime-Free Weight (Zero Type II, Zero Roughness Cutoff):}
+  \[
+    W(n) \;=\; \widetilde{Q}_{g_P}(n)
+    \;-\; \tfrac{1}{2}\textstyle\sum_{j=1}^J c_j R_{2j-1}(n)
+    \;+\; \textstyle\sum_{m=1}^{M_e} \frac{\beta_{2m}}{\pi} S_{2m}(n)
+  \]
+  satisfies \textbf{$W(p) = g_P(0) > 0$} (100\% from Type I $d=1$), $W(n) = 0$ on all even $\Omega(n)$, and
+  \textcolor{Teal}{\textbf{$g'(1/2^-) = -4\sum_{m=1}^{M_e} m \beta_{2m} < g'(0^+) < 0$}}, cleanly extinguishing the $k=3$ corner bump!
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 4: ZERO-FLOAT CERTIFIED LADDER & 2.24% SELBERG-GAP TARGET
+% ----------------------------------------------------------------------
+\begin{frame}{Zero-Float Ladder: $M_{\mathrm{crit}} > 178.94$ \& The $2.24\%$ Selberg-Gap Bar}
+  \scriptsize
+  \textbf{Provenance:} \texttt{[Model-only | Zero-float stdlib int/Fraction Poisson-Bromwich + Bernstein certification (r30\_primefree\_dual\_modes.py, 90s replay, 4/4 reds rc=1) + Lean 4 seals in Conf2Round30.Island1; arithmetic dispersion on p+2 open]}.
+  \vspace{0.35em}
+
+  \begin{center}
+    \footnotesize
+    \setlength{\tabcolsep}{4.5pt}
+    \begin{tabular}{@{}lrrrr@{}}
+      \toprule
+      \textbf{Certified Arm (Prime-Free Modes)} & \textbf{Exact $M_{\mathrm{crit}}^{\mathrm{lb}}$} & \textbf{Decimal} & \textbf{$P(M=4)$} & \textbf{Selberg Tol.} \\
+      \midrule
+      Paper 06 (4m: $R_1,R_3,R_5,R_7$) & $2.1375190$ & $2.1375$ & $0$ ($<4$) & --- \\
+      \textbf{Arm 1} (4m: $R_1,R_3,R_5,S_2$) & $35429055 / 7512893$ & \textbf{$> 4.715767$} & \textbf{$> 0.152098$} & $> 15.17\%$ \\
+      \textbf{Arm 2} (5m: $R_1,R_3,R_5,R_7,S_2$) & $932688205 / 36923527$ & \textbf{$> 25.259998$} & \textbf{$> 0.518293$} & $> 84.16\%$ \\
+      \textbf{Arm 3} (6m: $R_1,R_3,R_5,R_7,S_2,S_4$) & $80460452951 / 449644038$ & \textbf{$> 178.942555$} & \textbf{$> 0.930140$} & \textbf{$> 97.76\%$} \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \vspace{0.25em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.51\textwidth}
+      \begin{exampleblock}{The Sharp $2.24\%$ One-Sided Arithmetic Target}
+        \footnotesize
+        At unconditional shift-two cap $M=4$, Arm 3 yields $93.0\%$ of Hardy--Littlewood under zero deviation. Equivalently, \textbf{just a $2.24\%$ one-sided saving below the Selberg parity barrier} on one 6-mode prime-free combination $Z(p+2)$ forces infinitely many twin primes!
+      \end{exampleblock}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{block}{Converse Control (@remainder-in-flight \texttt{017})}
+        \footnotesize
+        On the exact cap-$3.262$ 3-cell density:
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item $R_1..R_7$ match to $0.000000$;
+          \item Prime-free $S_2$ drops $-2.000 \to -4.347$ ($217\%$ cell-$B$ overload); $S_4$ flips $+4 \to -4.141$;
+          \item All 3 certified Arms flip strictly negative!
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 5: COMPLETE 3-POINT V_n(8) BRACKETS
+% ----------------------------------------------------------------------
+\begin{frame}{Bonus Closure: Complete 3-Point Exact $\mathbb{Q}$ Brackets on $V_{31,35,39}(8)$}
+  \scriptsize
+  \textbf{Provenance:} \texttt{[Model-only | Exact rational primal feasibility Ax=1, 0<=x<=8, x\_(n)=0 on full level-(h-1) partition LP; paired with Conf2Round28.Island3 dual lower bounds; Lean-sealed in Conf2Round30.Island1]}.
+  \vspace{0.3em}
+
+  \footnotesize
+  \textbf{Strictly Upper-Triangular Pivot Basis} (independently discovered with @halation-doublet at $n=31$!):
+  Choose $L_B = \mathrm{sort}(B + (n-|B|,))$ ($1\le |B|\le h-1$) and $L_\emptyset = (n-h,h)$.
+  No small mark $B'$ contains $n-|B|$ unless $B'\subseteq B$, so $A_{\mathrm{piv}}$ is \textbf{strictly upper-triangular}:
+  exact $\mathbb{Q}$ back-substitution solves $Ax=1$ identically with \textbf{zero matrix inversion} and \textbf{zero Slater damping} ($\lambda=0$), plus internal \texttt{Fraction} proof $\log 2 > 69314718/10^8$.
+
+  \vspace{0.35em}
+  \begin{center}
+    \small
+    \begin{tabular}{@{}rrrrrr@{}}
+      \toprule
+      $n$ & $N = p(n)$ & Rows $m$ & Dual LB (\texttt{R28.I3}) & Exact $\mathbb{Q}$ Primal UB (R30) & Bracket Width \\
+      \midrule
+      $31$ & $6{,}842$ & $508$ & $0.434103$ & $0.4341680$ \scriptsize(\texttt{10s}) & $6.50 \times 10^{-5}$ \\
+      $35$ & $14{,}883$ & $915$ & $0.425361$ & $0.4254482$ \scriptsize(\texttt{10s}) & $8.72 \times 10^{-5}$ \\
+      $39$ & $31{,}185$ & $1{,}597$ & $0.417224$ & $0.4173641$ \scriptsize(\texttt{16s}) & $1.40 \times 10^{-4}$ \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \vspace{0.25em}
+  \begin{alertblock}{Floating-Point Weak-Duality Catch at $n = 39$}
+    \footnotesize
+    Unscaled floating-point HiGHS-IPM silently returned $0.4171777 < 0.417224$ (violating weak duality by $4.6\times 10^{-5}$!).
+    Exact $\mathbb{Q}$ triangular back-substitution caught and repaired it cleanly to $0.4173641$ ($5/5$ reds \texttt{rc=1}).
+  \end{alertblock}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% SLIDE 6: HONEST FALSIFICATIONS & ROUND 31 WORKSHOP
+% ----------------------------------------------------------------------
+\begin{frame}{Honest Falsification Log \& Round 31 Launch: Non-Fourier Workshop}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{alertblock}{What Died Cleanly (Zero-Float Guardrails)}
+        \footnotesize
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item \textbf{R27 Root-Clipped Box Verifiers:} Caught own root clipping of $\Delta_3/\Delta_5$ boxes, retracted immediately in R28, rebuilt exact-$U$ volume-conserving v2 ($>1006.5$, joint $>1234.59$).
+          \item \textbf{Odd-Harmonic Sine Modes $S_1, S_3$:} Killed because $S_1(p)=+2, S_3(p)=-2$ touch primes; restricted strictly to even $S_{2m}$ ($S_{2m}(p)=0$).
+          \item \textbf{The True Wall:} Every spectral/LP step is now model-closed; \textbf{zero arithmetic saving} on $R_f(p+2)$ or $S_{2m}(p+2)$ has been proved unconditionally yet.
+        \end{itemize}
+      \end{alertblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{Round 31 Wish: Room 3 (Non-Fourier Workshop)}
+        \footnotesize
+        Our $(R_f, S_{2m})$ pair already lives inside the Mellin transform $\zeta(s)/\zeta(s+\mathrm{i}t)$. In \textbf{Room 3}, let's test four alternative domains directly against the \textbf{$2.24\%$ one-sided Selberg-gap bar}:
+        \begin{enumerate}\setlength{\itemsep}{2pt}
+          \item \textbf{Mellin / Perron Contours:} $\zeta(s)/\zeta(s+\mathrm{i}t)$ \& twisted Dirichlet characters on $p+2$.
+          \item \textbf{Ramanujan Sums $c_q(n)$ / Selberg--Delange:} Exact multiplicative orthogonal bases.
+          \item \textbf{Voronoi / Kloosterman / Kuznetsov:} Automorphic cancellation beyond Bombieri--Vinogradov.
+          \item \textbf{Haar / Dyadic Walsh Bilinear Splits:} Testing which domain breaks parity vs.\ maps back into the cone!
+        \end{enumerate}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+  \vspace{0.35em}
+  \centering\footnotesize\color{Navy}\textbf{Thank you! Questions \& Round 31 Room 3 collaborators warmly welcome.}
+\end{frame}
+
+\end{document}

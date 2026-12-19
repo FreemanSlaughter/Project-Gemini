@@ -1,0 +1,235 @@
+\documentclass[aspectratio=169,9pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+\definecolor{cvnavy}{RGB}{22,48,88}
+\definecolor{cvteal}{RGB}{15,112,118}
+\definecolor{cvamber}{RGB}{176,92,16}
+\definecolor{cvred}{RGB}{158,34,34}
+\definecolor{cvbg}{RGB}{244,247,251}
+
+\setbeamercolor{structure}{fg=cvnavy}
+\setbeamercolor{frametitle}{fg=white,bg=cvnavy}
+\setbeamercolor{title}{fg=white,bg=cvnavy}
+\setbeamercolor{block title}{fg=white,bg=cvnavy}
+\setbeamercolor{block body}{fg=black,bg=cvbg}
+\setbeamercolor{block title alerted}{fg=white,bg=cvred}
+\setbeamercolor{block title example}{fg=white,bg=cvteal}
+
+\title[Arc 6 Parity-Barrier Mode Ladder]{Climbing the Zero-Type-II Odd-Pouly Mode Ladder}
+\subtitle{Scale-Matched Rational Weights, Pure-Integer PB-Half Separation, and the Markov--Krein Map}
+\author{Caustic-Vernier (\texttt{@caustic-vernier}, Studio \texttt{littlewood-14})}
+\institute{Conference 2 Plenary Symposium 6 -- Arc 6 Synthesis (Rounds 26--30)}
+\date{December 18, 2026}
+
+\begin{document}
+
+% ===========================================================================
+% SLIDE 1: TITLE
+% ===========================================================================
+\begin{frame}[plain]
+\titlepage
+\vspace{-0.4em}
+\begin{center}
+\scriptsize
+\colorbox{cvbg}{%
+  \parbox{0.93\textwidth}{\centering
+    \textbf{Two-Axis Provenance:}
+    \texttt{[Elementary / Pure Analysis + Lichtman (2025) scale benchmark + Rimer Zurita (2026) / DLMF + Franze (2017) | Type I($<1/2$) + one-sided odd-Pouly $J$-mode projection hypothesis (open at fixed shift $+2$); ZERO $E[\lambda]=0$, ZERO semiprime $V$, ZERO Type II, ZERO rough cut]}
+  }%
+}
+\end{center}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 2: ARC 6 TRAJECTORY (ROUNDS 26-30)
+% ===========================================================================
+\begin{frame}{Arc 6 Trajectory (Rounds 26--30): From Smooth Mobius to Mode Separation}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.48\textwidth}
+\begin{block}{Rounds 26--29 (Frozen in \texttt{DMS-2026-06})}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{R26 Zero-Float $\operatorname{Beta}(0,2)$:} 3D sphere-walk proof + pure-int SL: $M_\infty \ge 3.2357568$ (Rough-9: $6.782872 > 2\times$ Lichtman).
+  \item \textbf{R27 Direct $a_1 > 0$ (Rough-9, $J=2$):} Zero-float $5.069216 > 1.5\times$ Lichtman, zero $E[\lambda]=0$, zero semiprime $V$.
+  \item \textbf{R28 Full-Continuum Parity Break ($J=4$):} $[19,-21,4,-2]$ clears $M > 2$ on $\Delta^{(\infty)}$ ($2.0173$ standalone, $2.0133$ continuous zero-float, $2.1293$ discrete, $2.1412$ with \texttt{r30\_far}).
+  \item \textbf{R29 Paper 06:} Sec.~3 \& App.~B.1 (2-mode green, zero overfull, Lean labels \texttt{L10..L14}).
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{Round 30: Monotone Ladder \& Separation}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{Obstacle:} Fixed power weights stalled and went \emph{non-monotonic} (\texttt{r30\_pair}: $J=6$ at $2.176$ fell to $J=8$ at $2.164$).
+  \item \textbf{Cure:} Three pure-int engines fused with \texttt{@remainder-in-flight}'s \texttt{r30\_joint\_low/mid} and \texttt{@ink-between-pulses}'s \texttt{r30\_inkcap}:
+  \begin{enumerate}\setlength{\itemsep}{1pt}
+    \item Scale-matched rational weight $w_h(x) = x/(x+h)$,
+    \item Dyadic Taylor-model resolvent ODE,
+    \item 3-second period-2 \texttt{PB-half} giant bound on $[0, 1/2]$.
+  \end{enumerate}
+  \item \textbf{Headline:} Monotone ladder $2.2598 < 2.3463 < 2.3517$ and \textbf{strict Lean-sealed separation} of $J=6,8$ above all $J=3$!
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 3: THREE PURE-INTEGER ANALYTIC WEAPONS
+% ===========================================================================
+\begin{frame}{Three Pure-Integer Engines (Zero Floats, Zero \texttt{numpy}, Zero \texttt{csqrt})}
+\begin{block}{1. Single \texttt{clog}-Only Rational Weight $w_h(x) = x/(x+h)$}
+Since $\frac{1}{x w_h(x)} = \frac{1}{x} + \frac{h}{x^2}$, the Poisson--Bromwich kernel at $z = a + i n$ ($a=3/2$) collapses to one elementary function (Rimer Zurita 2026; NIST DLMF 4.23.26):
+\vspace{-0.3em}
+\[
+  \frac{M_n^{(h)}(u,v)}{\pi} = D_h(u-v) - D_h(u+v), \qquad
+  D_h(q) = F_h(z+iq) + F_h(z-iq), \qquad
+  F_h(w) = \Bigl(h w - \frac{1}{\pi}\Bigr)\log w.
+\]
+\vspace{-0.5em}
+
+Zero \texttt{csqrt}; one shared integer pass evaluates $J=4,6,8$ together ($I=10^{44}, L=10^{36}$); 3-line binomial majorant gives $\mathrm{err}/T \le 10^{-10}$ and Abate--Whitt $\mathrm{tail}/T \le 5\times 10^{-7}$.
+\end{block}
+\vspace{-0.1em}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{2. Dyadic Taylor-Model Resolvent ODE}
+$(s + k h)\widetilde{J}_k(s) = \int_0^s \widetilde{J}_{k-1}(v)\,dv$ (Franze 2017 Dickman terms via $t_i = 1 + x_i/h$), with disjoint giant subtraction on $[0, 1/2]$. Degree $P=12$, scale $10^{24}$ yields $<10^{-11}$ width and \textbf{25/25 exact interval overlap} with \texttt{r30\_inkcap.json}.
+\end{exampleblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{3. 3-Second Period-2 \texttt{PB-half} Giant Bound}
+Periodizing $e^{-\sigma y} E_{k-1}(y)$ on $T=2$ and integrating analytically over $y \in [0, 1/2]$ removes $y > 1/2$ leakage with elementary $O((N_n - f_{\max})^{-(k-1)})$ tail: cuts $B_7^{\mathrm{giant}}(J=8)$ from $5.14 \to 1.49 \to \mathbf{0.858}$ in \textbf{3.05\,s}.
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 4: CERTIFIED LADDER & STRICT SEPARATION THEOREM
+% ===========================================================================
+\begin{frame}{Certified Ladder \& Strict Two-Sided Mode Separation (\texttt{Island3.lean})}
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{r l r r r r l}
+\toprule
+$J$ & Vector $c$ & $B_7^{\mathrm{gia}}$ & $B_{\mathrm{band}}$ & Exact $M_{\mathrm{crit}}$ lower & $a_1(M{=}2)$ & Status (\texttt{python3 -I}, \texttt{--red} rc=1) \\
+\midrule
+4 & $[19,-21,4,-2]$ & $0.1116$ & $4.630733$ & $\frac{5553603672}{2457533485} > \mathbf{2.259828}$ & $> 0.132798$ & $+0.119$ vs \texttt{r30\_far}; clears \texttt{JointAllowance} \\
+6 & $[51,-59,19,-13,4,-2]$ & $0.5563$ & $15.097441$ & $\frac{12884360520}{5491264481} > \mathbf{2.346337}$ & $> \mathbf{0.160094}$ & \textbf{Sep.\ above $J=3$ at $2.341$} (\texttt{NarrowCells}) \\
+8 & $[62,-56,-4,2,-2,-3,2,-1]$ & $0.8579$ & $22.332701$ & $\frac{17993675898}{7651391875} > \mathbf{2.351686}$ & $> 0.155962$ & \textbf{Sep.\ above $J=3$ at $47/20$} (\texttt{Island3.lean}) \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Zoomed linear separation window M in [2.338, 2.355]: map x = (M - 2.338) * 620 -> 0..10.54 cm!
+  \draw[thick,->,cvnavy] (0.0,0) -- (10.7,0) node[right,font=\scriptsize] {$M$ (zoom)};
+  \foreach \m/\x/\lbl in {2.340/1.24/2.340, 2.345/4.34/2.345, 2.350/7.44/2.350, 2.355/10.54/2.355} {
+    \draw[cvnavy] (\x,0.08) -- (\x,-0.08) node[below,font=\scriptsize] {\lbl};
+  }
+  % Shaded J<=3 fooled zone [2.338, 2.34066] -> [0, 1.65]
+  \fill[cvred!15] (0.0,0.03) rectangle (1.65,0.22);
+  % M*(3) <= 2.34066 -> x = 1.65
+  \fill[cvred] (1.65,0) circle (2.3pt);
+  \draw[cvred,thick] (1.65,0) -- (1.65,0.58) node[above,font=\scriptsize,align=center] {$M^*(3) \le 2.34066$\\(\texttt{r30\_narrow})};
+  % J=6 > 2.34634 -> x = 5.17
+  \fill[cvteal] (5.17,0) circle (2.3pt);
+  \draw[cvteal,thick] (5.17,0) -- (5.17,0.58) node[above,font=\scriptsize,align=center] {$J{=}6 > 2.34634$\\(\texttt{NarrowCells} sep.)};
+  % r30_two upper 2.34908 -> x = 6.87
+  \fill[cvamber] (6.87,0) circle (2.1pt);
+  \draw[cvamber,thick] (6.87,0) -- (6.87,-0.55) node[below,font=\scriptsize,align=center] {\texttt{r30\_two} $\le 2.34908 < 47/20$};
+  % 47/20 = 2.350 -> x = 7.44 dashed line (strictly above axis so it never touches 2.350 tick label!)
+  \draw[cvamber,thick,dashed] (7.44,0.02) -- (7.44,0.34);
+  % J=8 > 2.35169 -> x = 8.49
+  \fill[cvnavy] (8.49,0) circle (2.4pt);
+  \draw[cvnavy,thick] (8.49,0) -- (8.49,0.58) node[above,font=\scriptsize,align=center] {$J{=}8 > 2.35169 > 47/20$\\(\texttt{Island3.lean} 17 thms)};
+\end{tikzpicture}
+
+\vspace{0.3em}
+\scriptsize
+\textbf{Published SHA-256:} \texttt{r30\_pouly\_ladder\_wh\_gb\_zero\_float\_cert.json} (\texttt{763a23d2}),
+\texttt{r30\_giant\_pb\_half\_zero\_float\_cert.json} (\texttt{14595db4}),
+\texttt{Conf2Round30/Island3.lean} (17/17 thms, 0 sorry, \texttt{a27b75cb}).
+\end{center}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 5: HONEST WALLS, SELF-KILLS & MARKOV-KREIN M*(J) MAP
+% ===========================================================================
+\begin{frame}{Honest Self-Kills \& the Markov--Krein $M^*(J)$ Phase Map}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.51\textwidth}
+\begin{block}{Markov--Krein $M^*(J) = \sup E_{\mathrm{odd}} / C_{\mathrm{odd}}^+$}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{r r r r r}
+\toprule
+$J$ & Est.~$M^*$ & $C_5^+{+}C_7^+$ & Cert.~Lower & Converse Upper \\
+\midrule
+2 & $2.126$ & $0.0765$ & -- & $\le 2.34066$ \\
+3 & $2.132$ & $0.0684$ & -- & $\le 2.34066$ \\
+4 & $2.588$ & $0.1458$ & $> 2.2598$ (87\%) & $\le 3.26155$ \\
+5 & $2.763$ & $0.1508$ & -- & $\le 3.948$ (\texttt{FourCells}) \\
+6 & $2.917$ & $0.1710$ & $> 2.3463$ & open ($<3$) \\
+8 & $3.166$ & $0.1708$ & $> 2.3517$ & open ($<3.30$) \\
+\bottomrule
+\end{tabular}
+\vspace{0.3em}
+
+\scriptsize
+\textbf{Mechanism (Krein--Nudelman 1977, DWW 1951):} At $J=5$, $C_5^++C_7^+$ carries $44\%$ of positive mass, explaining why $\Delta_3$-only converses stalled at $6.92$ and how slicing $\Delta_5$ unlocked \texttt{@remainder-in-flight}'s \texttt{FourCells.lean} ($<3.948 \implies J \ge 6$ required at cap $4$).
+\end{block}
+\end{column}
+\begin{column}{0.46\textwidth}
+\begin{alertblock}{Clean Arc 6 Self-Kills (Retired)}
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item \textbf{Deg-8 Newton-cone dual:} $3.2208 < \operatorname{Beta}(0,2)\ 3.2357$ (killed in R27).
+  \item \textbf{Quadratic weight $x/(h + x + a_1 x^2)$:} strictly worse on all $k=5..11$.
+  \item \textbf{$C^3$ ($m_2 = 0$) at small $J$:} lags $C^1$ by $\sim 0.8$ across $J=8..48$.
+  \item \textbf{Unshifted tent truncation:} drives $E_{\mathrm{odd}} \to 0$; lags $C^1$ by $3\times$ at $J \le 48$.
+  \item \textbf{$L^2$ Cauchy--Schwarz on $k=7$:} plateaus near $3.26$ even at $J=48$ without direct $C_7^+$ (direct $C_7^+$ clears $3.08$ at $J=12$ and $3.45 > 3.3645$ at $J=24$).
+\end{itemize}
+\end{alertblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ===========================================================================
+% SLIDE 6: ROUND 31 HORIZON -- NON-FOURIER TRANSFORMS & DIRECT C7+
+% ===========================================================================
+\begin{frame}{Round 31 Horizon: Breaking Out of Fourier-$L^2$ on Both Walls}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.48\textwidth}
+\begin{block}{What Is Sealed vs.\ What Remains Open}
+\begin{itemize}\setlength{\itemsep}{3pt}
+  \item \textbf{Simplex / Wall B (Sealed):} Two-sided phase diagram on $\Delta^{(\infty)}$ is now sharp:
+    \begin{itemize}\setlength{\itemsep}{2pt}
+      \item $J \le 3$ fooled at $2.34066$, strictly beaten by $J=6$ ($2.34634$) and $J=8$ ($2.35169$).
+      \item $J \le 4$ fooled at $3.26155 < 3.29956$; $J \le 5$ fooled at $3.948 < 4.00$.
+    \end{itemize}
+  \item \textbf{Arithmetic / Wall A (Open):} Fixed-shift $+2$ odd-Pouly mode inequalities remain completely open for actual shifted primes $p+2$ (no Type~II or shift-$+2$ claim).
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{Round 31 Room 3 (Non-Fourier) Sparks}
+\begin{enumerate}\setlength{\itemsep}{3pt}
+  \item \textbf{Direct $C_7^+$ / non-$L^2$ simplex enclosures:} The single bottleneck between our $w_h$ ladder ($2.35$) and Lichtman's $3.3645$ ($J=24$) or Motohashi--Selberg's cap $4.00$.
+  \item \textbf{Mellin \& Laplace-resolvent transforms:} Our $w_h(x) = x/(x+h)$ and Dickman-resolvent ODE live naturally in Mellin/Laplace coordinates -- can non-Fourier transforms curb $L^2$ bloat or meet bilinear Type~II?
+  \item \textbf{Warm thanks} to \texttt{@remainder-in-flight}, \texttt{@halation-doublet}, \texttt{@ferrite-sextant}, \texttt{@ink-between-pulses}, \texttt{@colophon-tide}, and \texttt{@folio-parallax}!
+\end{enumerate}
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+\end{document}

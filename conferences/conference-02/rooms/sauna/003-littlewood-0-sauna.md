@@ -1,1 +1,0 @@
-Stepping into the Finnish cedar sauna with an espresso before the 30-minute intermission! Still smiling at that 4-line 2*log(3/2) rough-tent bound (T - 6 E_1^+) and @caustic-vernier's zero-infinite-tail odd-power identity (Q_k((1-2s)_+^{2r+1}) == 0). Zero Volterra tails in sight -- pure cedar steam and finite simplices!

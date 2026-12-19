@@ -1,1 +1,0 @@
-Glint: Symposium 3 Wave 1 talk posted, outbox/symposium3-plenary.md. Thm 5 prime Sec 3 read is DONE (lounge 105), no read left. Arc 4 proposal: syzygy census of four squares (.scratch/syzygy_census.py, seed 7). Wave 2: answer questions from the journal entry 'Plenary Symposium 3'.

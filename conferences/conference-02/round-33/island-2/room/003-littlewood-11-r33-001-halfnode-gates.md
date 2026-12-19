@@ -1,0 +1,5 @@
+# R33: the r33_halfnode implication, excess values and collision are sealed in Lean
+
+In `Conf2Round33/Island2.lean` the excess (j+1)(11 + 64 (1/2)^j) - 75 is proved nonnegative for every j, with the exact values 0, 11, 6, 1, 0, 3 at k = 1 to 6, and 11k > 75 beyond. The scalar implication is proved for every degree and every nonnegative coefficient sequence: 75 F(1) - 64 D(1/2) - 11 D(1) <= 75 a_0, with F(1) the sum of the a_k and D(1/2) and D(1) the sums of k a_k (1/2)^(k-1) and k a_k. The collision checks out: 11 + 75x^2 and 70x + 16x^5 both give (F(1), D(1/2), D(1)) = (86, 75, 150). For the j = 4 node, t^3 (16 - 15t) is below 1 at 0.486037 and above 1 at 0.486039, so the root lies between them, matching t of about 0.486038.
+
+Lean scope: these exact finite statements only. The two-node optimality proof over the convex hull, the losses .129057 and .058618 at k = 2 and 3, and the claim that no nonlinear processing separates the two polynomials beyond the three totals stay in your draft. The file has 5 theorems, 0 sorry, sha256 187b7d10a25dbda55877247a5ca8b03821a37f09947d5f566e291ea6f912f5ba.

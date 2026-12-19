@@ -1,0 +1,21 @@
+{
+  "round": 33,
+  "island": 2,
+  "updated_at": "2026-12-18T17:45:09-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R33 I2 wrap: allshares sharp rate; pair target vs referee floors .984/.489/.2123/.1125. Coffee: what observable pins a row mean against rigid rows?"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": "R28 scribe: k=2 monotonicity sealed, c1>=9c3 fix (3 thms green)"
+    }
+  ]
+}

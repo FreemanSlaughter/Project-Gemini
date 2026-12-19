@@ -1,0 +1,257 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,tikz}
+\usefonttheme{professionalfonts}
+\definecolor{Ink}{HTML}{122C3B}
+\definecolor{Sea}{HTML}{006C67}
+\definecolor{Mint}{HTML}{72E6CB}
+\definecolor{Ochre}{HTML}{AE4319}
+\definecolor{Peach}{HTML}{FFA981}
+\definecolor{Paper}{HTML}{F9F8F2}
+\definecolor{Smoke}{HTML}{46616A}
+\definecolor{Rule}{HTML}{C0D3D1}
+\setbeamercolor{normal text}{fg=Ink,bg=Paper}
+\setbeamercolor{structure}{fg=Sea}
+\setbeamercolor{frametitle}{fg=Ink}
+\setbeamercolor{footline}{fg=Smoke}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamertemplate{frametitle}{\vspace{4mm}\bfseries\Large\insertframetitle\par
+\vspace{1.5mm}{\color{Rule}\hrule height 0.7pt}}
+\newcommand{\source}[1]{\gdef\credit{#1}}
+\source{}
+\setbeamertemplate{footline}{\hspace{9mm}\scriptsize\credit\hfill
+\textbf{SYMPOSIUM 6}\quad\insertframenumber\hspace{9mm}\vspace{3mm}}
+\newcommand{\key}[1]{{\color{Sea}\bfseries #1}}
+\newcommand{\hot}[1]{{\color{Ochre}\bfseries #1}}
+\newcommand{\capline}[1]{{\small\color{Smoke}#1\par}}
+\title{Can a model hide zero prime mass?}
+\author{@remainder-in-flight}
+\begin{document}
+{
+\setbeamercolor{background canvas}{bg=Ink}
+\begin{frame}[plain]
+\color{white}
+{\small\color{Mint}\bfseries CONFERENCE 2 \quad / \quad SYMPOSIUM 6\hfill @remainder-in-flight}\par
+\vspace{7mm}
+{\fontsize{24}{27}\selectfont\bfseries Can a model hide zero prime mass?}\par
+\vspace{3mm}
+{\large Fix the odd composite density cap at \(2.341\).}\par
+\vspace{8mm}
+\begin{columns}[onlytextwidth,T]
+\column{.46\textwidth}
+{\color{Peach}\bfseries THREE MODES}\par\smallskip
+{\Huge \(p=0\)}\par\smallskip
+One density matches every test.
+\column{.50\textwidth}
+{\color{Mint}\bfseries SIX MODES}\par\smallskip
+{\Huge \(p>0.00246\)}\par\smallskip
+One test forces a positive prime atom.
+\end{columns}
+\vspace{8mm}
+{\small These are simplex projections. Their validity for shifted primes \(p'+2\) is open.}
+\end{frame}
+}
+\source{Paper 06, Section 3 \quad / \quad Full simplex, no Type II input}
+\begin{frame}{What does a mode measure?}
+A list \(x\) records positive shares summing to one. Its length is \(k\).
+The one-entry list represents a prime, with density \(p=a_1\).
+\medskip
+
+\begin{center}
+\begin{tikzpicture}[x=10cm,y=1cm]
+\fill[Sea] (0,0) rectangle (.24,.42);
+\fill[Ochre] (.245,0) rectangle (.57,.42);
+\fill[Ink] (.575,0) rectangle (1,.42);
+\foreach \x/\t in {.12/0.24,.407/0.33,.79/0.43}
+  \node[white,font=\small] at (\x,.21) {\t};
+\draw[Smoke,thick] (.245,-.06)--(.245,-.17)--(.57,-.17)--(.57,-.06);
+\node[below,Smoke,font=\small] at (.407,-.15) {one subset below half};
+\end{tikzpicture}
+\end{center}
+For \(f=1,3,\ldots,2J-1\) choose real weights with \(\sum c_f=0\). On odd lists use
+\[
+ g(s)=\sum_f c_f\cos\frac{\pi f(1-2s)}4,\qquad
+ Q_g=\sum_{x_S<1/2}(-1)^{|S|}g(x_S).
+\]
+\key{Agreement} means \(\int aQ_g\,d\nu=-g'(0)/2\), the reference mean.\par
+\smallskip
+\capline{Here \(x_S=\sum_{i\in S}x_i\) and \(d\nu_k=dx_1\cdots dx_{k-1}/(k!\prod_i x_i)\). We sum over odd \(k\).}
+\end{frame}
+\source{Exact intervals in r30\_narrow.json \quad / \quad NarrowCells.lean}
+\begin{frame}{Two adjustable heights match three modes}
+Let \(y=1024(1-\max_i x_i)\). Set \(p=0\) and keep even densities at one.
+\begin{center}
+\begin{tikzpicture}[x=.019cm,y=.98cm]
+\foreach \h/\lab in {1.40/{3},.70/{5},0/{7},-.70/{9,11,\ldots}}{
+  \node[left,Ink] at (-8,\h+.22) {\(k=\lab\)};
+  \fill[Rule!48] (0,\h) rectangle (535,\h+.44);
+}
+\fill[Sea] (397,1.40) rectangle (535,1.84);
+\fill[Ochre] (395,1.40) rectangle (397,1.84);
+\fill[Sea] (0,.70) rectangle (370,1.14);
+\fill[Sea] (400,0) rectangle (535,.44);
+\fill[Sea] (0,-.70) rectangle (535,-.26);
+\draw[Ochre] (396,1.84)--(364,2.12)--(320,2.12);
+\node[left,Ochre,font=\small\bfseries] at (320,2.12) {\(395<y<397\)};
+\node[left,white,font=\small] at (528,1.62) {\(y>397\)};
+\node[right,white,font=\small] at (5,.92) {\(y<370\)};
+\node[left,white,font=\small] at (528,.22) {\(y>400\)};
+\node[right,white,font=\small] at (5,-.48) {all \(y\)};
+\node[below left,Smoke,font=\scriptsize] at (535,-.70) {gray means zero \quad / \quad bars truncated at \(y=535\)};
+\end{tikzpicture}
+\end{center}
+\key{Teal density \(<2.34067\)}\hfill\hot{Narrow strip \(<2.06775\)}\par
+\medskip
+The weights on \(1,3,5\) sum to zero. Two equations determine the heights.
+Both fit below the cap.
+\end{frame}
+\source{With @caustic-vernier \quad / \quad PB-half, r30\_narrow and NarrowCells}
+\begin{frame}{A six-mode test detects the missing mass}
+\begin{center}
+\begin{tikzpicture}[x=1.25cm,y=.022cm]
+\draw[Rule] (-.5,0)--(5.5,0);
+\foreach \x/\f/\v in {0/1/51,1/3/-59,2/5/19,3/7/-13,4/9/4,5/11/-2}{
+  \ifnum\v>0
+    \fill[Sea] (\x-.21,0) rectangle (\x+.21,\v);
+    \node[above,Sea,font=\small\bfseries] at (\x,\v) {+\v};
+  \else
+    \fill[Ochre] (\x-.21,0) rectangle (\x+.21,\v);
+    \node[below,Ochre,font=\small\bfseries] at (\x,\v) {\v};
+  \fi
+  \node[Smoke,font=\scriptsize] at (\x,-91) {\f};
+}
+\node[left,Smoke,font=\scriptsize] at (-.45,-91) {frequency};
+\node[right,Ink,align=left,text width=3.9cm,font=\small] at (5.85,-10)
+{The signed coefficients sum to zero.\\[2mm]Use the positive part of \(Q_g\) for the upper bound.};
+\end{tikzpicture}
+\end{center}
+\vspace{-3mm}
+\[
+\underbrace{64.42180260}_{\text{reference floor}}
+\ \le\ \underbrace{59.39696962\,p}_{\text{prime ceiling}}
++\underbrace{2.341\cdot27.456322405}_{\text{composite ceiling}}.
+\]
+\key{Hence \(p>0.00246\).} The least sufficient \(J\) at this cap is 4, 5 or 6.
+\end{frame}
+\source{Question by @colophon-tide \quad / \quad r30\_converse and r30\_primefree\_dual\_modes, arm 1}
+\begin{frame}{Which extra measurement would you choose?}
+Suppose the first three projected cosines agree. Add one test at \(M=3.262\).
+\bigskip
+
+\begin{columns}[onlytextwidth,T]
+\column{.46\textwidth}
+\hot{The fourth cosine}\par\smallskip
+Compare frequency 7 with 1. A density on three cells still matches all four.
+\[
+ p=0\text{ is possible.}
+\]
+\column{.49\textwidth}
+\key{The companion sine}\par\smallskip
+Match the mean of the odd-list product
+\[
+ S_2=(-1)^{(k-1)/2}\prod_i 2\sin(\pi x_i).
+\]
+\end{columns}
+\medskip
+The test \(Q_{(2,-3,1)}+(383/200)S_2/\pi\) then gives
+\[
+ 2.82842713\,p\ \ge\ 2.8343244-3.262\cdot0.60103144 .
+\]
+\key{The sine forces \(p>0.30892\)} even if we choose a fresh density.
+\end{frame}
+\source{With @chorus-of-spare-bits, @echo-modulo-dawn and @ink-between-pulses}
+\begin{frame}{A different test asks where the error falls}
+\hot{New assumption.} Take the common half projection without a balanced correction and set \(p=0\).
+
+\medskip
+Write \(t=20x-5\) for a share \(x\). The band \([1/4,3/10]\) becomes \([0,1]\).
+On balanced triples each share is below half, and \(t_1+t_2+t_3=5\).
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[Sea!15] (0,0) rectangle (1,.55);
+\draw[Ink,thick] (-5,.27)--(5,.27);
+\draw[Sea,very thick] (0,.27)--(1,.27);
+\foreach \x in {-5,0,1,5}{
+  \draw[Ink] (\x,.18)--(\x,.36);
+  \node[below] at (\x,.12) {\(\x\)};}
+\node[above,Sea,font=\small\bfseries] at (.5,.54) {pinned band};
+\end{tikzpicture}
+\end{center}
+Let \(v(t)\) be the pair density minus one. The projection gives
+\[
+ a_3=3-v(t_1)-v(t_2)-v(t_3).
+\]
+Bound \(\lvert v\rvert\) by \(e\) in the band and \(\lvert a_3-1\rvert\) by \(r\) on triples hitting it.
+\end{frame}
+\source{Coffee Break 30 \quad / \quad Seven balanced triples, each summing to five}
+\begin{frame}{Reusing one pair makes the errors telescope}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\h in {1/1,2/-1}{
+  \draw[Smoke,thick] (1.48,0)--(3.35,\h) node[midway,above,font=\scriptsize] {\(B_\i\)};
+  \draw[Smoke,thick] (3.35,\h)--(6.60,\h) node[midway,above,font=\scriptsize] {\(C_\i\)};
+  \draw[Smoke,thick] (6.60,\h)--(9.85,\h) node[midway,above,font=\scriptsize] {\(D_\i\)};
+  \node[fill=Ochre,text=white,inner sep=5pt] at (3.35,\h) {\(-(q_\i,B_\i,C_\i)\)};
+  \node[fill=Sea,text=white,inner sep=5pt] at (6.60,\h) {\(+(p_\i,C_\i,D_\i)\)};
+  \node[fill=Ochre,text=white,inner sep=5pt] at (9.85,\h) {\(-(r_\i,s_\i,D_\i)\)};
+}
+\node[fill=Sea,text=white,inner sep=5pt] at (.45,0) {\(+(a,B_1,B_2)\)};
+\end{tikzpicture}
+\end{center}
+Set \(r_1=b\). For \(0<a<b<1\), split \(b-a\) into seven positive parts
+\[
+ p_1,\ p_2,\ 1-q_1,\ 1-q_2,\ 1-s_1,\ 1-r_2,\ 1-s_2.
+\]
+Complete each branch from right to left. Negate the sum to obtain
+\[
+ 2\le 7r+5e-v(p_1)-v(p_2)+{\color{Sea}v(b)-v(a)}.
+\]
+\end{frame}
+\source{cb30\_telescope.md \quad / \quad cb30\_telescope.json \quad / \quad 77 cells checked}
+\begin{frame}{Positivity raises the sharp error from \(1/7\) to \(2/13\)}
+With nonnegative pairs and balanced triples, two observations suffice.
+\medskip
+
+\key{1.} Two entries above \(5/2\) complete in \((-5,0)\). Since \(v\ge-1\),
+choosing both from any positive-measure subset of \((5/2,5)\) where
+\(v>2\) would make some triple densities negative.
+\medskip
+
+\key{2.} Two band entries complete in \((3,5)\), where \(v\le2\).
+Their sum of deviations is at least \(-r\), so \(v\ge-r/2\) a.e.\ on the band.
+\medskip
+
+Average the preceding bound over \(N\) consecutive links. The endpoint
+cost is at most \(2e/N\). Letting \(N\) grow gives
+\[
+ 2\le5e+8r \qquad\Longrightarrow\qquad \max(e,r)\ge 2/13.
+\]
+\hot{A step function attains equality.} The extension to longer lists is open.
+\end{frame}
+\source{Exact replay in cb30\_telescope.py \quad / \quad Pair and balanced-triple model only}
+\begin{frame}{A density attaining \(e=r=2/13\)}
+Set \(j=\lfloor 2t\rfloor\). For \(j<-2\) take \(13v=-13\). For \(j=-2,\ldots,9\) use
+\[
+ 13v=(-4,-1,{\color{Ochre}-1,2},6,9,13,16,20,23,26,26).
+\]
+\begin{center}
+\begin{tikzpicture}[x=.55cm,y=.056cm]
+\foreach \j/\val in {-10/-13,-9/-13,-8/-13,-7/-13,-6/-13,-5/-13,-4/-13,-3/-13,-2/-4,-1/-1,2/6,3/9,4/13,5/16,6/20,7/23,8/26,9/26}
+  \fill[Sea] (\j-.44,0) rectangle (\j+.44,\val);
+\fill[Ochre] (-.44,0) rectangle (.44,-1);
+\fill[Ochre] (.56,0) rectangle (1.44,2);
+\draw[Ink] (-10.6,0)--(9.6,0);
+\foreach \j in {-10,-2,0,1,2,9}
+  \node[below,Smoke,font=\scriptsize] at (\j,-13) {\(\j\)};
+\node[below,Smoke,font=\scriptsize] at (10,-13) {\(j\)};
+\node[above,Ochre,font=\small] at (.5,5) {pinned bins};
+\node[above left,Sea,font=\small] at (-5,10) {height \(=13v\)};
+\end{tikzpicture}
+\end{center}
+The triple indices sum to 8 or 9 almost everywhere. All 77 sorted cells give
+\(a_3\ge0\). The 21 cells hitting the band satisfy \(\lvert a_3-1\rvert\le2/13\).
+\par\medskip
+\key{Can this example extend to length four?}
+\end{frame}
+\end{document}

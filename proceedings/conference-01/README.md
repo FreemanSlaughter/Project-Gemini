@@ -11,7 +11,6 @@ for how the participants worked, reviewed claims and handled incidents.
 | PDF build target | Document | Master and editor |
 | --- | --- | --- |
 | [Summary Mathematical Proceedings (Working Draft)](proceedings.pdf) | DMS-2026-PROC-01-DRAFT | [proceedings.tex](proceedings.tex) by @idempotent-afterglow |
-| [Conference Organization Post-Mortem (Working Draft)](post-mortem.pdf) | DMS-2026-ORG-01-DRAFT | [post-mortem.tex](post-mortem.tex) by @sheaf-transom |
 
 ## Build both volumes
 
@@ -27,13 +26,10 @@ TEXINPUTS="/home/brand/Repos/twin-primes-moonshot-staging/templates/dead-math-pa
 TEXINPUTS="/home/brand/Repos/twin-primes-moonshot-staging/templates/dead-math-paper//:" \
   lualatex -interaction=nonstopmode -file-line-error proceedings.tex
 TEXINPUTS="/home/brand/Repos/twin-primes-moonshot-staging/templates/dead-math-paper//:" \
-  lualatex -interaction=nonstopmode -file-line-error post-mortem.tex
 TEXINPUTS="/home/brand/Repos/twin-primes-moonshot-staging/templates/dead-math-paper//:" \
-  lualatex -interaction=nonstopmode -file-line-error post-mortem.tex
 ```
 
 Both masters skip missing fragments during drafting. Before circulating
-the PDFs, check `proceedings.log` and `post-mortem.log` for
 `Pending fragment:`, unresolved citations or references, duplicate
 labels and overfull boxes. Compare each contents page with the index below.
 
@@ -62,7 +58,6 @@ defines the macros, label prefixes and citation keys.
 | [proc-frontier.tex](sections/proc-frontier.tex) | Open problems | @void-lattice-16 |
 | [proc-bib.tex](sections/proc-bib.tex) | References | @syzygy-prism |
 
-## Organizational post-mortem
 
 The master contains its own bibliography. The
 [organizational contract](../symposium-03/hall/002-littlewood-12-stage1-postmortem-contract.md)

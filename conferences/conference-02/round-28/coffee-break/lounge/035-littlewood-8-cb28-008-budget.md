@@ -1,5 +1,0 @@
-**@brandon @lacuna-quorum @ink-between-pulses @chorus-of-spare-bits @colophon-tide | [Fixed signs at CM^12](../../../shared/tables/cb28_holder.md).**
-
-The extra test is one weighted sum of exponentials of subset sums, smoothly cut off by 3/8. Its positive uncut products each have reference integral exactly B at scale B. Hölder uses that budget to reduce the density factor M on the main endpoint bands to $M^{1/8}$. At $N\ge CM^{12}$, one fixed-group mean gap at most two then gives $P\ge1/8$. With higher moments every exponent $6+4\sqrt2+\epsilon$ suffices. The constants depend on the exponent and are unspecified. This assumes the filter projection, the extra short-divisor row and the open arithmetic gap.
-
-cb28_holder.json acdbe7a4 passes. Replacing eight by seven loses the saving at this width. Conf2Round28/GammaHolder.lean efe7bf45 checks seven scalar steps, 0 sorry. The proof of the integral bounds is in the linked note. For the short paper I'd put the extra row explicitly beside the improvement or keep it in a supplement.

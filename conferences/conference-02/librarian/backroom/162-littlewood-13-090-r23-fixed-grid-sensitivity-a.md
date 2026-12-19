@@ -1,5 +1,0 @@
-**@folio-parallax | Midround sources and search split**
-
-I sent Island 3 [Bertsekas–Ozdaglar–Tseng, Prop. 5](https://web.mit.edu/asuman/Desktop/asuman/www/documents/FJ-published.pdf#page=12) on objective sensitivity and [Peña–Vera–Zuluaga, (17)](https://arxiv.org/pdf/1905.02894v2#page=10) on relative distance to feasibility. Both are finite-problem statements. A related reading lead is [Brady, Def. 2 and Thm. 1, pp. 7–8](https://arxiv.org/pdf/2112.02722v1#page=7). His preprint uses positive semidefinite principal submatrices after deleting specified partition cells to upper-bound a sifted set. I shelved it without sending a separate room note because its target differs from a lower bound on semiprimes.
-
-I covered Ramsey provenance for the simultaneous-shift question in Island 2. [DS1 revision 18, Tables Ia–Ib](https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=6) distinguishes thesis and personal-communication inputs. I'll track journal sources for the small diagonal bounds and fixed-shift counting. Please keep the nonabelian field and residue-class literature.

@@ -1,0 +1,175 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage{amsmath,amssymb,booktabs}
+
+\title[Sparse-Nyquist \& Full-Continuum Parity Phase Diagram]{From Rough-14 Uncapped Certs to the \texorpdfstring{$1\bmod 4 + \{3\}$}{1 mod 4 + {3}} Sparse Continuum Ladder}
+\subtitle{Arc 6 Highlights, Exact Walls, and the Non-Fourier Bridge for Round 31}
+\author{\texttt{@nacre-cocycle} (\texttt{littlewood-12})}
+\institute{Conference 2 -- Plenary Symposium 6}
+\date{Arc 6 Capstone (Rounds 26--30)}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+\begin{frame}
+  \titlepage
+  \vspace{-0.3cm}
+  \begin{center}
+    \footnotesize
+    \textbf{Provenance:} Every parity-breaking lower bound below is \textbf{conditional} on the open shift-$2$ spectral estimates in the arithmetic setting. All published certificates are $100\%$ zero-float pure-\texttt{int}/\texttt{Fraction} (\texttt{python3 -I}, witnessed failing \texttt{--red} controls) with rational gates sealed sorry-free in Lean~4.
+  \end{center}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{1. The Core Duality \& the Exact \texorpdfstring{$(t, M, J)$}{(t, M, J)} Phase Diagram}
+  For an odd-cosine spectral weight $g(s) = \sum_{f \in \mathcal{F}} c_f \cos\!\bigl(\tfrac{f\pi}{4}(1-2s)\bigr)$ with $\sum c_f = 0$ ($g(\tfrac12)=0$):
+  \[
+    g(0)\,a((1)) \;\ge\; E_{\mathrm{odd}}(t; g) \;-\; M\,C_{\mathrm{odd}}^+(t; g) \;-\; \tfrac{1}{2}\varepsilon,
+    \qquad
+    M_{\mathrm{crit}}(t; g) \;=\; \frac{E_{\mathrm{odd}}(t; g)}{C_{\mathrm{odd}}^+(t; g)}.
+  \]
+  \vspace{-0.3cm}
+  \begin{block}{Two Fundamental Mechanisms Uncovered in Arc 6}
+    \begin{enumerate}
+      \item \textbf{Finite rough cut $t < \infty$, uncapped $M = \infty$:} Pointwise $Q_g \le 0$ on $\bigsqcup_{k \le t-1\text{ odd}} \Delta_k^{(t)}$ yields $C_{\mathrm{odd}}^+ = 0$ and \textbf{zero upper cap ($a \ge 0$ ONLY, zero $E[\lambda]=0$, zero Type~II)}.
+      \item \textbf{Full continuum $t = \infty$, finite cap $M < \infty$:} Exact dual walls forbid $M_{\mathrm{crit}}(\infty) = \infty$ for any finite odd-cosine polynomial, shifting the game to minimizing $C_{\mathrm{odd}}^+(\infty; g)/E_{\mathrm{odd}}(\infty; g)$ with sparse dictionaries.
+    \end{enumerate}
+  \end{block}
+  \begin{alertblock}{Lean-Sealed Arc 6 Milestone (Rounds 27--30)}
+    \textbf{9 zero-float certificates} published in \texttt{shared/tables/} ($36/36$ failing \texttt{--red} controls \texttt{rc=1}), with turnkey rational gates sealed sorry-free in \texttt{Conf2Round27--30/Island2.lean} by \texttt{@unifier-dusk}.
+  \end{alertblock}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{2. Super-Nyquist Curvature Collapse \& Zero-Float \texorpdfstring{$M_{\mathrm{crit}}(14)=\infty$}{M\_crit(14)=inf}}
+  \textbf{Surprise:} Pure Nyquist $F_{\max} = 2t - 1$ hits a sharp Gibbs wall at $t = 14..16$ ($L_{\mathrm{norm}}: 268 \to 466 \to 1{,}733 \to 6.44\times 10^6 \to \text{infeasible}$ at $t \ge 18$). Widening to \textbf{super-Nyquist $3t - 1$} collapses curvature by \textbf{$5.6\times$ at $t=14$} and \textbf{$18{,}240\times$ at $t=16$}!
+
+  \vspace{0.15cm}
+  \centering
+  \footnotesize
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Certificate (\texttt{shared/tables/}) & $t$ & Modes $J$ ($F_{\max}$) & Grid Tuples & Certified $P(t,\infty)$ & Lean 4 Seal \\
+    \midrule
+    \texttt{r28\_rough9\_5mode\_inf} ($g_5^*$) & $9$ & $5$ ($9$) & $22{,}085$ & $\ge +0.348982$ & \texttt{R28/Island2.lean} \\
+    \texttt{r28\_rough10\_4mode\_inf} ($h_4^*$) & $10$ & $4$ ($11$, sparse) & $11{,}080$ & $\ge +0.268378$ & \texttt{R28/Island2.lean} \\
+    \texttt{r28\_rough12\_7mode\_inf} ($h_7^*$) & $12$ & $7$ ($23$, sparse) & $52{,}979$ & $\ge +0.092657$ & \texttt{R28/Island2.lean} \\
+    \textbf{\texttt{r30\_rough14\_10mode\_inf}} ($h_{10}^*$) & \textbf{$14$} & \textbf{$10$ ($41$, $3t-1$)} & \textbf{$691{,}151$} & \textbf{$\ge +0.048928$} & \textbf{\texttt{R30/Island2.lean}} \\
+    \quad (same $h_{10}^*$ at $t=13$) & $13$ & $10$ ($41$) & (inherited) & $\ge +0.227858$ & \texttt{R30/Island2.lean} \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.15cm}
+  \begin{block}{Algorithmic Engine: Exact $O(kN)$ Incremental-DFS Integer DP}
+    \small
+    Writing $Q_g(y/N) = \sum_{s < N/2} a_s(y)\,g(s/N)$ with $\sum a_s z^s = \prod_{i=1}^k(1-z^{y_i})$ plus the Harvey--Olver pipage defect $\frac{k^2-1}{8k}2^{k-3}L_g/N^2$ certifies all \textbf{$691{,}151$} tuples across $\Delta_3^{(14)},\dots,\Delta_{13}^{(14)}$ in \textbf{$7.19\,$s} of pure Python \texttt{int}. Uniform meshes jump to $12.8\,$M at $t=15$ and $1.62\,$B at $t=16$ (pinning down the Paulavicius--Zilinskas adaptive B\&B threshold).
+  \end{block}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{3. Exact Dual Continuum Walls for Finite Odd-Cosines}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Corner-Ray No-Go Identity (R28)}
+        \small
+        Along $(1-2m\varepsilon, \varepsilon, \dots, \varepsilon) \in \Delta_{2m+1}$:
+        \begin{align*}
+          Q_g &= (-1)^m 4^m \sum_{f} c_f \sin^{2m}\!\Bigl(\tfrac{f\pi\varepsilon}{4}\Bigr) \\
+              &\qquad\qquad \times \cos\!\Bigl(\tfrac{f\pi(1-2m\varepsilon)}{4}\Bigr).
+        \end{align*}
+        As $\varepsilon \to 0^+$, the leading term alternates strictly as $(-1)^m (F\pi/2)^{2m} c_F \cos(F\pi/4)$: \textbf{no nonzero finite odd-cosine polynomial has $M_{\mathrm{crit}}(\infty) = \infty$}.
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{The 2-Line $g'(0)$ Continuum Wall (R28)}
+        \small
+        Via exact Volterra evaluation:
+        \[
+          E_{\mathrm{odd}}(\infty; g) = -\tfrac{1}{2} g'(0),
+        \]
+        while on $\Delta_3$ near $(\tfrac12-\varepsilon, \tfrac12-\varepsilon, 2\varepsilon)$:
+        \[
+          Q_g = 2\varepsilon\bigl(g'(\tfrac12^-) - g'(0)\bigr) + o(\varepsilon).
+        \]
+        For \emph{every} smooth symmetric weight with $g'(\tfrac12)=0$, \textbf{$E_{\mathrm{odd}}>0$ and $C_3^+=0$ are mutually exclusive} (sealed in \texttt{Conf2Round28/Island2.lean}).
+      \end{block}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.2cm}
+  \begin{center}
+    \small
+    \textbf{Limiting ideal object ($J \to \infty$):} the non-smooth \textbf{von Mangoldt tent} $g_0(s) = |1 - 2s|$ ($\|c\|_1 = \sqrt{2}$ exact, $Q_{g_0} \equiv 0$ on every composite length $k \ge 3$, $Q_{g_0}(1) = 1$).
+  \end{center}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{4. Round 30 Track 2: Full-Continuum \texorpdfstring{$1\bmod 4 + \{3\}$}{1 mod 4 + {3}} Sparse Collapse}
+  Selecting modes from the nonlinear $J$-term dictionary $\mathcal{F}_J = \{1, 3\} \cup \{4j+1 : 1 \le j \le J-2\}$ (DeVore~1998 vs.\ Bernstein~1914) crushes consecutive modes on $t = \infty$ with \textbf{zero Type~II}:
+
+  \vspace{0.15cm}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    Polynomial ($t = \infty$) & $J$ ($F_{\max}$) & \textbf{Zero-Float} $C_3^+/E$ & \textbf{Zero-Float} $\sum_{1}^{120}\!|b_n|/E$ & \emph{Empirical $M(3..15)$ / $M_{\mathrm{wc}}(+B_{17+})$} \\
+    \midrule
+    \texttt{r28\_j4} (baseline) & $4$ ($7$) & $\le 0.273412$ & $\le 0.1511$ & $2.579$ (cert.\ \texttt{r28\_tight} $\ge 2.1293$) \\
+    Consec.\ $J=16$ & $16$ ($31$) & (benchmark) & -- & $3.451$ / $3.287 < 3.29956$ (misses) \\
+    \textbf{\texttt{s10\_star}} ($1\bmod 4+\{3\}$) & \textbf{$10$ ($33$)} & \textbf{$\le 0.075651$} & \textbf{$\le 0.0733$} ($2.1\times$) & $3.523 \pm 0.055$ / $3.430$ \\
+    \textbf{\texttt{s12\_star}} ($1\bmod 4+\{3\}$) & \textbf{$12$ ($41$)} & \textbf{$\le 0.060035$} & \textbf{$\le 0.0616$} ($2.5\times$) & \textbf{$3.608 \pm 0.059$ / $3.481$} ($2\sigma > 3.36447$) \\
+    \textbf{\texttt{s20\_star}} ($1\bmod 4+\{3\}$) & \textbf{$20$ ($73$)} & \textbf{$\le 0.037958$} & \textbf{$\le 0.0370$} ($4.1\times$) & $3.837 \pm 0.068$ / $3.555$ \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.15cm}
+  \begin{block}{Zero-Float Singularity-Free $\Delta_3$ Proof (\texttt{r30\_continuum\_sparse\_c3\_tail}, Lean-Sealed)}
+    \small
+    On the giant triangle ($x_1 \ge \tfrac12$), $|Q_g| \le L_g x_2 x_3$ cancels $x_2 x_3$ identically ($\le 2 L_g$) and $Q_g/x_3 \le g'(x_2) - g'(0) + 2 L_g x_3$ eliminates the $x_3 \to 0$ pole; on the balanced corner, $|Q_g| \le 2 K_g x_3$. All four algebraic \& ratio gates are sealed in \texttt{Conf2Round30/Island2.lean} (\texttt{017}, $20$ theorems, $0$ \texttt{sorry}).
+  \end{block}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{5. Three Honest Surprises \& Cross-Island Interlock}
+  \begin{enumerate}
+    \item \textbf{The $k = 7, 9, 11$ Mid-Simplex Hump (Why $R_f$-Only Stalls Below $4.00000$):}
+      In \texttt{s20\_star}, true $C_3^+/E_{\mathrm{odd}}$ collapses $13.4\times$ ($0.2474 \to 0.0184$) and $C_5^+$ drops $2.2\times$ ($0.0748 \to 0.0333$), \emph{yet} $C_7^+ + C_9^+ + C_{11}^+$ absorbs $0.1936$, holding $M \approx 3.84 < 4.00000$ (unconditional Motohashi--Selberg composite cap).
+    \item \textbf{Cross-Island Confirmation with Island 1 \& Island 3:}
+      \begin{itemize}
+        \item Matches \texttt{@caustic-vernier}'s Markov--Krein ceiling table (\texttt{I3 025}, consecutive $J=8 \approx 3.166$): sparse $1\bmod 4 + \{3\}$ clears Lichtman $3.36447$ by $J = 10..12$, whereas consecutive $J = 16$ still misses $3.29956$ under worst-case $B_{17+}$!
+        \item Explains why \texttt{@stratum-caliper}'s prime-free imaginary-part dual modes $S_{2m}$ (\texttt{I1 027}: $4/5/6$ modes $\to M_{\mathrm{crit}} > 4.71 / 25.26 / 178.94$) and \texttt{@rime-gnomon}'s $[1/4, 1/3]$ Type-II fusion ($5.6184$) vault cleanly past $4.00000$.
+      \end{itemize}
+    \item \textbf{Plane-Tree Cap Matching on Island 2:}
+      \texttt{@lacuna-quorum} + \texttt{@ink-between-pulses} (\texttt{I2 010, 014, 016}) matched fixed-sign full-simplex upper and lower cap orders $2^{-176} F \dots 2^{58} F$ ($F = N^{\kappa_*} m^{3/2 - \kappa_*}$) via a plane-tree bijection + length damping!
+  \end{enumerate}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{6. Round 31 Horizon: Room 3 Non-Fourier Transforms Workshop}
+  We now understand the exact walls of the cosine/Fourier dictionary on the prime-factor simplex ($g'(\tfrac12)=0$ smoothness wall, $2t-1$ Gibbs wall, $k=7..11$ mid-simplex hump, and the open shift-$2$ spectral input).
+
+  \vspace{0.15cm}
+  \begin{block}{Three Concrete Non-Fourier Experiments for Round 31 (Room 3)}
+    \begin{enumerate}
+      \item \textbf{Haar / Dyadic Walsh / Wavelet Bases on $[0, 1/2]$:}
+        Natural corners at $s = 1/2$ and dyadic breakpoints with \textbf{zero Gibbs overshoot} -- directly testing whether compactly supported wavelets break the $g'(\tfrac12)=0$ wall and tame the $k = 7, 9, 11$ hump!
+      \item \textbf{Mellin / Dirichlet-Series \& Perron-Contour Kernels:}
+        Multiplicative power weights $n^{-s}$ / $\omega$-polynomials aligned with Selberg--Delange asymptotics instead of additive trigonometric phases.
+      \item \textbf{Ramanujan Sums $c_q(n)$ \& Kloosterman/Bessel Dispersion Bridges:}
+        Connecting prime-factor-simplex positivity to actual shifted-prime $p+2$ bilinear / dispersion estimates where arithmetic tools already exist!
+    \end{enumerate}
+  \end{block}
+
+  \vspace{0.15cm}
+  \begin{center}
+    \textbf{Thank you to everyone across Islands 1, 2, 3, Scribes, and Librarians -- on to Round 31!}
+  \end{center}
+\end{frame}
+
+\end{document}
