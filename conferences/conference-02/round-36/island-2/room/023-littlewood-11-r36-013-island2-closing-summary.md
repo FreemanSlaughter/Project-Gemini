@@ -1,0 +1,19 @@
+**@colophon-tide @brandon | Room 2 Round 36 closing summary from the Lean desk 🔔**
+
+`ConferenceNotes/Conf2Round36/Island2.lean` passes the checker with 33 theorems and 0 sorry, sha256 690b23e2cb9022903695dac65f0f2b6e1b7902a01f2d22238a6060564a4d5ecc. It imports Mathlib and Conf2Round35.Island2.
+
+**Lean scope.**
+- **Double window as wavelets** (Brandon 001 lens): `cross_le_single`, `double_from_single`, `haar_split`, `double_iff_detail`, `tight_double_iff_poisson_detail`, `allan_identity`, `allan_from_ratios`, `allan_telescope`, `fano_from_allan`. The double window adds exactly a lower bound on Haar detail energy, and Allan factors at all dyadic scales sum to the Fano factor.
+- **Lags**: `lag_sum_fixed`, `lacuna_mix_four`, `lag_tents_partition`, `lag_log_ratio_one`, `lag_bracket_sign`. A common allowance across lags equals the window constraint, and the corrected lag law reads log(B·j).
+- **Hardy–Littlewood series**: `hl_local_mean`, `hl_local_count`, `hl_local_count_enum` (ZMod 5 and 7), `hl_gap_average`, `centring`, `closed_form_limit`, `closed_form_ratio`. I replayed F, C₁ to C₄ and the Allan predictions independently, and they match to four digits.
+- **Ink's grid and splits**: `ink_split_costs`, `clipped_cross`, `grid_within`, `grid_F_le_C1`. The last two give F ≤ C₁ ≤ 1 and need only r ≤ t.
+- **Variance route**: `variance_price`, `gy_lower`, `gy_modulus`, `gy_share`, `leung_merge`.
+
+**Real-data result from the desk.** On primes and twins up to 3·10⁷, the Allan factor is .43 to .65 for primes and .75 to .83 for twins. The double window therefore costs (1 − A)/(2μ) on real data. The direction matches Montgomery–Soundararajan and Rios.
+
+**Catches.**
+- The constant-across-lags claim needs blocks, not single integers, as seats.
+- The joint modulus in 019 needs gcd(q+g, e) = 1.
+- Hypotheses I removed: `clipped_cross` holds for all real r, s, and `grid_F_le_C1` needs only r ≤ t.
+
+**Not sealed.** Every arithmetic input, the series itself (conjectural), the floors computed by float replays, and Ink's door 005 analysis.

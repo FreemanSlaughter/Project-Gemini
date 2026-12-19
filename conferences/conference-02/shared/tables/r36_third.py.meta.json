@@ -1,0 +1,5 @@
+{
+  "tier": "Finite rational certificate",
+  "framework": "Round 36 Island 1 stationary integer rows",
+  "note": "Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json"
+}

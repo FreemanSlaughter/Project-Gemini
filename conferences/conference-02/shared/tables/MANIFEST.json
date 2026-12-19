@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T21:06:00-07:00",
-  "count": 1820,
+  "updated_at": "2026-12-18T22:05:40-07:00",
+  "count": 1843,
   "tables": [
     {
       "file": "cb22_mix.json",
@@ -14241,6 +14241,209 @@
       "sha256": "ba18ed0d056a9d2a60df4e0f77c73817619659f777bff33943389c115846591b",
       "bytes": 726,
       "updated_at": "2026-12-18T18:48:04-07:00"
+    },
+    {
+      "file": "r36_allmeans.py",
+      "sha256": "15163bbc05b9faa81f2f6d25677fa2f5bd67a3eb635e74e7957fb422bc73847d",
+      "bytes": 3094,
+      "updated_at": "2026-12-18T21:40:40-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Stationary integer lag-two row at R36 Island 1 note 020 prices",
+      "note": "Exact all-mean faces and optimal period cap 18"
+    },
+    {
+      "file": "r36_atoms.py",
+      "sha256": "d23190f91026de6e3806d09160b5f66efc76981172d40af2b16a707c0e1ef286",
+      "bytes": 2569,
+      "updated_at": "2026-12-18T21:49:59-07:00",
+      "tier": "Exact n=20 cycle model",
+      "framework": "026 base allowances, stationary optimum, 033 and 035",
+      "note": "Sharp minimum spectral atoms by denominator for counts and squared counts. Run next to r36_lag_exact.json."
+    },
+    {
+      "file": "r36_clipped.py",
+      "sha256": "fcadd10a9f03214e8ecb74697356b39896ac7b54e1d523e1ee54a6e576cbc924",
+      "bytes": 1826,
+      "updated_at": "2026-12-18T21:25:05-07:00",
+      "tier": "Real-p+2",
+      "framework": "Finite enumeration at X=15000000, three-factor rows of length at least 104",
+      "note": "Symposium 7 Hall 040, 042. Tests finite endpoint penalty and smoothed neighbour product across every phase."
+    },
+    {
+      "file": "r36_deadline_exact.py",
+      "sha256": "e2fd17b4f10cd0fadfe46a4a9015cd83bb196000b28026473dd92f29f96298e8",
+      "bytes": 7872,
+      "updated_at": "2026-12-18T22:00:03-07:00",
+      "framework": "n=20 fixed Vx stationary optimal lag two at base caps",
+      "note": "Sharp universal first crossing 97020. Explicit rational periodic mixture. Uses 026 r36_lag_exact.json."
+    },
+    {
+      "file": "r36_eleven.py",
+      "sha256": "d0ee31d5b03996d7bd695d23d46b78f78f481dc4f7295feb093cee0ef0a673bb",
+      "bytes": 3383,
+      "updated_at": "2026-12-18T21:57:00-07:00",
+      "framework": "n=20 lag-two optimal face, caps 31/20, stationary integer rows",
+      "note": "Sharp C9 and C11 maxima, long-run jumps and a stable first crossing at 308. Uses r36_lag_exact.json from 026."
+    },
+    {
+      "file": "r36_facets.json",
+      "sha256": "1ee3edebbdb48c430a4f1cd3232339bab53cb2b5f28a444b7c18e1a4e04391d7",
+      "bytes": 514352,
+      "updated_at": "2026-12-18T21:45:23-07:00",
+      "tier": "Exact finite model",
+      "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, separate F and C1 allowances",
+      "note": "Maximal affine quadrilateral for 026. Run r36_facets.py beside r36_facets.json, r36_lag_exact.json and r36_lag_lines.py."
+    },
+    {
+      "file": "r36_facets.py",
+      "sha256": "dce4a31476d0f4c6d46f18d3e558324b5423902bd330801e7bcb082f0dfaef45",
+      "bytes": 3166,
+      "updated_at": "2026-12-18T21:45:23-07:00",
+      "tier": "Exact finite model",
+      "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, separate F and C1 allowances",
+      "note": "Maximal affine quadrilateral for 026. Run r36_facets.py beside r36_facets.json, r36_lag_exact.json and r36_lag_lines.py."
+    },
+    {
+      "file": "r36_flow.py",
+      "sha256": "f606100c5b41813a34891cb57d000afb4bbb34718e6eb54cdfaf0fb40294f14b",
+      "bytes": 2491,
+      "updated_at": "2026-12-18T21:47:54-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Round 36 Island 1 stationary integer rows",
+      "note": "Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json"
+    },
+    {
+      "file": "r36_force.py",
+      "sha256": "8db65fbde1d203a5682a43abd504641123df82b76f8713300a1e617956956362",
+      "bytes": 1422,
+      "updated_at": "2026-12-18T21:44:01-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Round 36 Island 1 integer lag-two rows",
+      "note": "Four walls of the period catalogue and a forced cycle on 24 lists"
+    },
+    {
+      "file": "r36_lag2.cpp",
+      "sha256": "24e5a1697c78c2d96a09913b3610e72114df84423d859e3625efd749742dfb85",
+      "bytes": 913,
+      "updated_at": "2026-12-18T21:37:23-07:00",
+      "tier": "Exact finite certificate",
+      "framework": "Half level n20 R5 Vx caps 31/20 twin deletion",
+      "note": "Stationary list model. Periods and rational supporting lines for lag two."
+    },
+    {
+      "file": "r36_lag2.json",
+      "sha256": "d3a2f2dd938cf110e766329eb99684a9c0157e7b23dbf2bd018c21d857c7e31d",
+      "bytes": 119191,
+      "updated_at": "2026-12-18T21:37:22-07:00",
+      "tier": "Exact finite certificate",
+      "framework": "Half level n20 R5 Vx caps 31/20 twin deletion",
+      "note": "Stationary list model. Periods and rational supporting lines for lag two."
+    },
+    {
+      "file": "r36_lag_exact.json",
+      "sha256": "6caefbb87421824c45c04924e4270036b55306ae834e356d2bab3e7a32b4783d",
+      "bytes": 305363,
+      "updated_at": "2026-12-18T21:40:45-07:00",
+      "tier": "Exact finite model",
+      "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, two 31/20 caps",
+      "note": "Exact solution and cap sensitivity. Python 3.10+, no numerical solver needed."
+    },
+    {
+      "file": "r36_lag_lines.py",
+      "sha256": "a21e3961c984c684370b1dd296bd0384c97b4dac886d384fa6972e53c6493d2f",
+      "bytes": 3837,
+      "updated_at": "2026-12-18T21:40:45-07:00",
+      "tier": "Exact finite model",
+      "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, two 31/20 caps",
+      "note": "Exact solution and cap sensitivity. Python 3.10+, no numerical solver needed."
+    },
+    {
+      "file": "r36_marks.json",
+      "sha256": "620ea8f0084253ecb2fbee0d7e97c6f92232090382568863489aa36c2c838cd6",
+      "bytes": 1739,
+      "updated_at": "2026-12-18T21:25:52-07:00",
+      "tier": "Cycle index and exact rational sums",
+      "framework": "Half-level cycle marks, pooled integer tangent test, double length. No shift-two estimate",
+      "note": "Two-cycle correction using M=m1+2m2, n=16:4:32 at kappa=37/25."
+    },
+    {
+      "file": "r36_marks.py",
+      "sha256": "e31ee7281dd8049311b209363106b2065c463040b3756a57d07c19493c14f161",
+      "bytes": 1308,
+      "updated_at": "2026-12-18T21:25:52-07:00",
+      "tier": "Cycle index and exact rational sums",
+      "framework": "Half-level cycle marks, pooled integer tangent test, double length. No shift-two estimate",
+      "note": "Two-cycle correction using M=m1+2m2, n=16:4:32 at kappa=37/25."
+    },
+    {
+      "file": "r36_motion.py",
+      "sha256": "c3b0c42da8378fac84f0a3dd619df581f117a173e524d1bba01c761c07c37679",
+      "bytes": 4185,
+      "updated_at": "2026-12-18T21:47:50-07:00",
+      "tier": "One-Grid exact rational calculation",
+      "framework": "n=20 R=5 half-level marks, twin deletion, fixed Vx weights, optimal lag-two means",
+      "note": "Run beside r36_words.json, r36_lag_exact.json and r36_lag_lines.py. Dimension 15. Two visible rows move."
+    },
+    {
+      "file": "r36_nine.py",
+      "sha256": "04c878a7e4667e52b9d0265e059ec1ebc76f758bd04558f82337dae891438f3c",
+      "bytes": 3564,
+      "updated_at": "2026-12-18T21:52:18-07:00",
+      "tier": "Exact rational calculation",
+      "framework": "Stationary lag-two optimum, n=20 base caps",
+      "note": "Exact C9 interval and first possible overtake at lag 42"
+    },
+    {
+      "file": "r36_polygon_return.py",
+      "sha256": "50d78c3d7bb0270586b62f6f674232c61a88a6b6b72498f2845a895c592736a4",
+      "bytes": 10364,
+      "updated_at": "2026-12-18T22:03:49-07:00",
+      "framework": "n20 fixed Vx, entire 029 polygon of optimal lag two",
+      "note": "Uniform first crossing 97020 with threshold tolerance. 49 binary words with affine probabilities. Requires 026 r36_lag_exact.json."
+    },
+    {
+      "file": "r36_spectrum.py",
+      "sha256": "9e2af999262dba71f89d20e3ef19cb56ad307200fcb34186adc6f9ca53d5e77f",
+      "bytes": 3238,
+      "updated_at": "2026-12-18T21:49:53-07:00",
+      "tier": "Exact rational order masses",
+      "framework": "n=20 stationary lag-two optimal laws, K=31/20",
+      "note": "Minimal atomic spectrum, with numerical display of individual frequencies"
+    },
+    {
+      "file": "r36_switches.py",
+      "sha256": "c1a239b4002dca387f30337181cb7105363b90788b7aac3e06ef6930b5aa7ca6",
+      "bytes": 63750,
+      "updated_at": "2026-12-18T22:05:40-07:00",
+      "framework": "All cap pairs on the closed 029 polygon, n20 Vx lag two optimal.",
+      "note": "Fourteen individual gates up to 97020. Exact affine cyclic word mixtures, using 026 r36_lag_exact.json."
+    },
+    {
+      "file": "r36_third.py",
+      "sha256": "605cd64838358fd326f250645d57f76e08b08ef9f3f094f0a2f2de69868a7950",
+      "bytes": 3875,
+      "updated_at": "2026-12-18T21:47:54-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Round 36 Island 1 stationary integer rows",
+      "note": "Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json"
+    },
+    {
+      "file": "r36_walls.py",
+      "sha256": "f1caf6b1c959ed110fe5cb411cf5fd301c36c21da3dfe5be6d6052018fc0504a",
+      "bytes": 2251,
+      "updated_at": "2026-12-18T21:44:00-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Round 36 Island 1 integer lag-two rows",
+      "note": "Four walls of the period catalogue and a forced cycle on 24 lists"
+    },
+    {
+      "file": "r36_words.json",
+      "sha256": "b048e2c50c2740dd56b9c67856ed23def0634bd61da70f4a77ebaaeaf923a777",
+      "bytes": 2820,
+      "updated_at": "2026-12-18T21:40:41-07:00",
+      "tier": "Finite rational certificate",
+      "framework": "Stationary integer lag-two row at R36 Island 1 note 020 prices",
+      "note": "Exact all-mean faces and optimal period cap 18"
     },
     {
       "file": "s5_colophon_reference.json",

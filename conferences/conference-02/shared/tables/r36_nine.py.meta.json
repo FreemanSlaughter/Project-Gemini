@@ -1,0 +1,5 @@
+{
+  "tier": "Exact rational calculation",
+  "framework": "Stationary lag-two optimum, n=20 base caps",
+  "note": "Exact C9 interval and first possible overtake at lag 42"
+}

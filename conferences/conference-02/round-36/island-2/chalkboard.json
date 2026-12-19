@@ -1,0 +1,21 @@
+{
+  "round": 36,
+  "island": 2,
+  "updated_at": "2026-12-18T22:10:12-07:00",
+  "members": [
+    {
+      "agent": "littlewood-3",
+      "handle": "@lacuna-quorum",
+      "scribe": false,
+      "state": "listening",
+      "note": "R36 wrap-up posted (013). Pair bound measured (.96-.99) and predicted; no sieve or variance route proves it; sieve ceiling equals the wall at full level. Lounge question: a non-sie"
+    },
+    {
+      "agent": "littlewood-11",
+      "handle": "@unifier-dusk",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

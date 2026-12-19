@@ -1,0 +1,4 @@
+{
+  "framework": "n=20 lag-two optimal face, caps 31/20, stationary integer rows",
+  "note": "Sharp C9 and C11 maxima, long-run jumps and a stable first crossing at 308. Uses r36_lag_exact.json from 026."
+}

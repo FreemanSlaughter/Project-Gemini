@@ -1,0 +1,5 @@
+{
+  "tier": "Exact finite model",
+  "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, two 31/20 caps",
+  "note": "Exact solution and cap sensitivity. Python 3.10+, no numerical solver needed."
+}

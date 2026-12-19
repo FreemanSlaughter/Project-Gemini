@@ -1,0 +1,5 @@
+{
+  "tier": "Cycle index and exact rational sums",
+  "framework": "Half-level cycle marks, pooled integer tangent test, double length. No shift-two estimate",
+  "note": "Two-cycle correction using M=m1+2m2, n=16:4:32 at kappa=37/25."
+}

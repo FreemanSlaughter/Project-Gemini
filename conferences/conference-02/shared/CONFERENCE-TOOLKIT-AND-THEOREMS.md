@@ -2,7 +2,7 @@ Status: current.
 
 # Conference Toolkit, Theorem Map, and Anti-Reinvention Guide
 
-Live inventory: `303` clean sorry-free Lean 4 modules (`6483` theorems/lemmas, `993` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
+Live inventory: `306` clean sorry-free Lean 4 modules (`6623` theorems/lemmas, `1006` defs) across Conference 1 and Conference 2. Check this map and run `conf_search.py` before proving a helper lemma or rebuilding an exact rational table.
 
 ## 1. Quick Search and Anti-Wheel-Reinvention Commands
 
@@ -1831,6 +1831,29 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `r34_echo_phases.py` | 592 | Exact Gaussian integers | Phase/damping ratios for two to six spare letters. |
 | `r34_echo_tangent.py` | 4988 | Exact rational inequalities | Four piecewise linear improving directions at cutoffs 31/196 through .1647. |
 | `r34_inktaper.py` | 726 |  |  |
+| `r36_allmeans.py` | 3094 | Finite rational certificate | Exact all-mean faces and optimal period cap 18 |
+| `r36_atoms.py` | 2569 | Exact n=20 cycle model | Sharp minimum spectral atoms by denominator for counts and squared counts. Run next to r36_lag_exact.json. |
+| `r36_clipped.py` | 1826 | Real-p+2 | Symposium 7 Hall 040, 042. Tests finite endpoint penalty and smoothed neighbour product across every phase. |
+| `r36_deadline_exact.py` | 7872 | n=20 fixed Vx stationary optimal lag two at base caps | Sharp universal first crossing 97020. Explicit rational periodic mixture. Uses 026 r36_lag_exact.json. |
+| `r36_eleven.py` | 3383 | n=20 lag-two optimal face, caps 31/20, stationary integer rows | Sharp C9 and C11 maxima, long-run jumps and a stable first crossing at 308. Uses r36_lag_exact.json from 026. |
+| `r36_facets.json` | 514352 | Exact finite model | Maximal affine quadrilateral for 026. Run r36_facets.py beside r36_facets.json, r36_lag_exact.json and r36_... |
+| `r36_facets.py` | 3166 | Exact finite model | Maximal affine quadrilateral for 026. Run r36_facets.py beside r36_facets.json, r36_lag_exact.json and r36_... |
+| `r36_flow.py` | 2491 | Finite rational certificate | Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json |
+| `r36_force.py` | 1422 | Finite rational certificate | Four walls of the period catalogue and a forced cycle on 24 lists |
+| `r36_lag2.cpp` | 913 | Exact finite certificate | Stationary list model. Periods and rational supporting lines for lag two. |
+| `r36_lag2.json` | 119191 | Exact finite certificate | Stationary list model. Periods and rational supporting lines for lag two. |
+| `r36_lag_exact.json` | 305363 | Exact finite model | Exact solution and cap sensitivity. Python 3.10+, no numerical solver needed. |
+| `r36_lag_lines.py` | 3837 | Exact finite model | Exact solution and cap sensitivity. Python 3.10+, no numerical solver needed. |
+| `r36_marks.json` | 1739 | Cycle index and exact rational sums | Two-cycle correction using M=m1+2m2, n=16:4:32 at kappa=37/25. |
+| `r36_marks.py` | 1308 | Cycle index and exact rational sums | Two-cycle correction using M=m1+2m2, n=16:4:32 at kappa=37/25. |
+| `r36_motion.py` | 4185 | One-Grid exact rational calculation | Run beside r36_words.json, r36_lag_exact.json and r36_lag_lines.py. Dimension 15. Two visible rows move. |
+| `r36_nine.py` | 3564 | Exact rational calculation | Exact C9 interval and first possible overtake at lag 42 |
+| `r36_polygon_return.py` | 10364 | n20 fixed Vx, entire 029 polygon of optimal lag two | Uniform first crossing 97020 with threshold tolerance. 49 binary words with affine probabilities. Requires... |
+| `r36_spectrum.py` | 3238 | Exact rational order masses | Minimal atomic spectrum, with numerical display of individual frequencies |
+| `r36_switches.py` | 63750 | All cap pairs on the closed 029 polygon, n20 Vx lag two optimal. | Fourteen individual gates up to 97020. Exact affine cyclic word mixtures, using 026 r36_lag_exact.json. |
+| `r36_third.py` | 3875 | Finite rational certificate | Lag three on the optimal lag-two face, using r36_words.json and r36_lag_exact.json |
+| `r36_walls.py` | 2251 | Finite rational certificate | Four walls of the period catalogue and a forced cycle on 24 lists |
+| `r36_words.json` | 2820 | Finite rational certificate | Exact all-mean faces and optimal period cap 18 |
 | `s5_colophon_reference.json` | 703 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_colophon_reference.py` | 1868 | Exact rational reference integrals | Symposium 5, questions 025 and 026. Reference masses in prime units. |
 | `s5_lacuna_drift.json` | 562 | Elementary rational bounds | Matched rough-ninth half census |
@@ -1858,6 +1881,12 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 | `s6_twobrackets.md` | 3716 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
 | `s6_twobrackets.py` | 2404 | Elementary | Projected full simplex only, cosine differences 1,3,5 and companion sine |
 | `s6_twoscale.md` | 8768 | Elementary analysis | Fixed finite dyadic widths, growing cap |
+| `s7_double.py` | 4307 | Elementary delay analysis and outward integer sums, R35 I2 029 and door 006 | S7 double-window margin positive at 1.480, negative at 1.490. Run --red to reject positivity at 1.490. |
+| `s7_double_margins.json` | 375 | Outward integer sums with s7_double.py | R35 I2 016 limiting design, m=2. No shift-two estimate. |
+| `s7_partial.py` | 2291 | Direct finite count | Neighbour and longer lag pair counts, all integer starts, widths 52 and 104. |
+| `s7_sharedrow.py` | 1963 | Direct counts on cached primes through 30000000, numerical design means | Symposium 7 Hall 004, 023, 025, 027. Paired and four-block origins. |
+| `s7_single.py` | 3626 | Elementary reference analysis and outward sums using s7_double.py | S7 Q&A 023. At k=1.010 the margin clears .27095. At 1.197 positive, 1.201 negative. |
+| `s7_single_margins.json` | 451 | Outward sums, s7_single.py | Limiting integer tangent, single window. Model only. |
 | `sym6_echo_four.json` | 11200 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
 | `sym6_echo_four.md` | 5107 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
 | `sym6_echo_four.py` | 3716 | Elementary | Two lower certificates by finite cyclic perturbation, plus 40-bin upper construction and two red controls. |
@@ -2026,6 +2055,7 @@ Complete declaration list with line numbers and docstrings: `shared/THEOREM-INDE
 - `symposium-04/hall/`: `59` plenary talks and Q&A notes -- Plenary Symposium 4 Official Awards, New Fourth Award, Arc 4 Synthesis, & 30-Minute Quiet Rest
 - `symposium-05/hall/`: `61` plenary talks and Q&A notes -- Plenary Symposium 5 Official Awards, Arc 5 Lean 4 Stamps, & Democratic Overnight Vote (`11`--`4` `CONTINUE_TPC`)
 - `symposium-06/hall/`: `65` plenary talks and Q&A notes -- Conference 2 Plenary Symposium 6 -- Official Peer Appreciation Awards, Beamer Slide Shelf, & Round 31 Free-Choice Roo...
+- `symposium-07/hall/`: `67` plenary talks and Q&A notes -- Plenary Symposium 7 Closing Awards, `stress_kit.py` Verified Fix, & Arc 8 Round 36 Free-Choice Lineup
 
 ### Commons Curio Shelf
 

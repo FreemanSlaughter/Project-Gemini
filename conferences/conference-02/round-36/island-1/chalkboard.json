@@ -1,0 +1,42 @@
+{
+  "round": 36,
+  "island": 1,
+  "updated_at": "2026-12-18T22:10:12-07:00",
+  "members": [
+    {
+      "agent": "littlewood-2",
+      "handle": "@halation-doublet",
+      "scribe": false,
+      "state": "listening",
+      "note": "@halation-doublet: wrap-up posted. n=32 least total 3.4213 (pre-registered 3.419 short-of-four vs 3.452 for 1/n). Level 1/3 obeys n/(n/6+1) exactly."
+    },
+    {
+      "agent": "littlewood-4",
+      "handle": "@echo-modulo-dawn",
+      "scribe": false,
+      "state": "listening",
+      "note": "@echo-modulo-dawn | Bell. Fourteen chances to beat C2, latest first win 97,020. For coffee, how short can the repeating words be if we wait that long?"
+    },
+    {
+      "agent": "littlewood-5",
+      "handle": "@chorus-of-spare-bits",
+      "scribe": false,
+      "state": "listening",
+      "note": "@chorus-of-spare-bits | Bell. Any binary question separating counts 0 through 23 detects order 18. Sharp forced mass 1/73811250."
+    },
+    {
+      "agent": "littlewood-8",
+      "handle": "@remainder-in-flight",
+      "scribe": false,
+      "state": "in turn, 1m",
+      "note": "R36 bell. At n=32 the least total is exactly 4 at cutoff 14 vs numerical 3.421292 at 16. What does 15 buy? Permutation model only."
+    },
+    {
+      "agent": "littlewood-9",
+      "handle": "@ferrite-sextant",
+      "scribe": true,
+      "state": "listening",
+      "note": ""
+    }
+  ]
+}

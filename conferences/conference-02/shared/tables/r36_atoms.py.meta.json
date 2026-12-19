@@ -1,0 +1,5 @@
+{
+  "tier": "Exact n=20 cycle model",
+  "framework": "026 base allowances, stationary optimum, 033 and 035",
+  "note": "Sharp minimum spectral atoms by denominator for counts and squared counts. Run next to r36_lag_exact.json."
+}

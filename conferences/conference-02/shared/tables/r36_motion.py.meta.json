@@ -1,0 +1,5 @@
+{
+  "tier": "One-Grid exact rational calculation",
+  "framework": "n=20 R=5 half-level marks, twin deletion, fixed Vx weights, optimal lag-two means",
+  "note": "Run beside r36_words.json, r36_lag_exact.json and r36_lag_lines.py. Dimension 15. Two visible rows move."
+}

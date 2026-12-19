@@ -1,0 +1,5 @@
+{
+  "tier": "Real-p+2",
+  "framework": "Finite enumeration at X=15000000, three-factor rows of length at least 104",
+  "note": "Symposium 7 Hall 040, 042. Tests finite endpoint penalty and smoothed neighbour product across every phase."
+}

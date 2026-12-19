@@ -1,0 +1,5 @@
+{
+  "tier": "Exact finite model",
+  "framework": "n=20 R=5 half-level marks, twin deletion, Vx weights, separate F and C1 allowances",
+  "note": "Maximal affine quadrilateral for 026. Run r36_facets.py beside r36_facets.json, r36_lag_exact.json and r36_lag_lines.py."
+}
