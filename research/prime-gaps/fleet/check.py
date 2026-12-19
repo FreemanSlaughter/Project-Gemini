@@ -30,11 +30,20 @@ def expand(expr):
     return a-x
 
 
-def rows():
+def rows(lines):
+    candidates = set()
+    if lines:
+        for text in lines:
+            m = re.search(r"verify_gap_candidate\.py (\d+) [\d.]+ (\d+)",text)
+            if m:
+                candidates.add(tuple(map(int,m.groups())))
+        if len(candidates)!=21:
+            raise ValueError("Incomplete candidate list")
+    wanted = set(SOURCES) | {g for g,p in candidates}
     table = {}
     for line in (ROOT/'records/allgaps.sql').read_text().splitlines():
         start = re.match(r'INSERT INTO gaps VALUES\((\d+),',line)
-        if not start or int(start[1]) not in SOURCES:
+        if not start or int(start[1]) not in wanted:
             continue
         g = int(start[1])
         fields = next(csv.reader([line.partition('(')[2].removesuffix(');')],quotechar="'"))
@@ -42,6 +51,12 @@ def rows():
             raise ValueError(f'Bad catalogue record for {g}')
         table[g] = fields
     merits = {int(g): D(m) for g,m,*_ in map(str.split,(ROOT/'records/merits.txt').read_text().splitlines())}
+    if lines:
+        improved = {(g,p) for g,p in candidates if p < expand(table[g][-1])}
+        found = {(g,int(lines[i-1].split()[3])) for g,i in SOURCES.items()}
+        if improved != found:
+            raise ValueError("Report comparison differs from published proof set")
+        print(f"Compared {len(candidates)} distinct candidates, {len(improved)} improvements")
     for g, number in SOURCES.items():
         _,_,_,_,_,name,year,merit,digits,expression = table[g]
         a = expand(expression)
@@ -63,6 +78,7 @@ def main():
     parser.add_argument('--source',type=Path,help='Check the upstream all_logs.txt as well')
     parser.add_argument('--write',action='store_true',help='Regenerate results.tsv after verification')
     args = parser.parse_args()
+    lines = []
     if args.source:
         source = args.source.read_bytes()
         if hashlib.sha256(source).hexdigest() != SOURCE_SHA256:
@@ -73,7 +89,7 @@ def main():
     w.writerow('gap lower_prime upper_prime merit listed_lower listed_merit improvement listed_credit listed_year source_line'.split())
     with localcontext() as ctx:
         ctx.prec = 70
-        for row in rows():
+        for row in rows(lines):
             g, p, _, merit, _, old, diff, _, _, number = row
             if args.source:
                 cmd, length, m, lower = lines[number-1].split()[:4]

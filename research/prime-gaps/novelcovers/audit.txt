@@ -1,0 +1,4 @@
+Rows in exclusion file 58 catalogue entries with 53 to 62 digits 333 new classes 21
+minimum modular separation from prior 387512332226829113111314672489392
+minimum modular separation from catalogue 613650540680492039734357778084441
+minimum modular separation from new classes 5176951680037276066129040932156700
