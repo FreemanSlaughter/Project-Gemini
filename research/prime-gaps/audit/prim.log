@@ -1,0 +1,10 @@
+1^34913+185069 base=3 pass=1 FFT=4608 maxerr=0.000000 last64=0000000000000001 time=2.09s
+1^34913+1 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=aa0fda81639d6d7b time=2.12s
+1^34913-1 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=861da45bfc49f8d3 time=2.33s
+1^34913-34949 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=aefcfab87938e475 time=2.45s
+1^34913-35069 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=54ad624172e39397 time=2.33s
+1^34913-35081 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=c3027cd70a1db3ae time=2.49s
+1^34913-35089 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=45d609068be389ab time=2.35s
+1^34913-35111 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=d56509472ff1e604 time=2.22s
+1^34913-35117 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=8e1ab6aa2f1acb89 time=1.89s
+1^34913-35141 base=3 pass=0 FFT=4608 maxerr=0.000000 last64=4f7ad652645e383a time=2.27s

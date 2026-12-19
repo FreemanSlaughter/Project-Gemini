@@ -1,0 +1,7 @@
+# A340902 (b-file synthesized from sequence entry)
+1 63
+2 621
+3 6101
+4 11333
+5 59511
+6 172473

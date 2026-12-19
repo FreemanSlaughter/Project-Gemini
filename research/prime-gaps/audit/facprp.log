@@ -1,0 +1,6 @@
+GMP 6.3.0, mpz_probab_prime_p(reps=24)
+0^2709-15733	gap=190190	status=1	8.07s
+0^2709+174457	gap=190190	status=1	7.97s
+GMP 6.3.0, mpz_probab_prime_p(reps=24)
+0^2709-9719	gap=184176	status=1	8.61s
+0^2709+174457	gap=184176	status=1	7.89s

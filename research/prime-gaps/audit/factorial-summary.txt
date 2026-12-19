@@ -1,0 +1,5 @@
+2709! offsets -9719 174457 gap 184176
+Merit 9.8443964558760773518059264958212
+Offsets -9718 through 0 covered by 9357 divisors and 362 Fermat witnesses
+Checked all divisors. Used logged residues.
+Above the factorial this check relies on published OEIS terms.

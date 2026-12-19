@@ -1,0 +1,3 @@
+GMP 6.3.0, mpz_probab_prime_p(reps=24)
+1^34913-42677	gap=227746	status=1	37.23s
+1^34913+185069	gap=227746	status=1	41.62s

@@ -1,0 +1,9 @@
+10^9225-100299 base=3 pass=1 FFT=4608 maxerr=0.000017 time=0.37s
+10^9225-100297 base=3 pass=0 FFT=4608 maxerr=0.000017 time=0.28s
+10^9225+73929 base=3 pass=1 FFT=4608 maxerr=0.000018 time=0.28s
+10^32303-22107 base=3 pass=1 FFT=12288 maxerr=0.017334 time=2.70s
+10^32303+253519 base=3 pass=1 FFT=12288 maxerr=0.017628 time=2.56s
+10^13878-22767 base=3 pass=1 FFT=5120 maxerr=0.016274 time=0.45s
+10^13878+197457 base=3 pass=1 FFT=5120 maxerr=0.015788 time=0.46s
+10^15506-82449 base=3 pass=1 FFT=6144 maxerr=0.004373 time=0.66s
+10^15506+89827 base=3 pass=1 FFT=6144 maxerr=0.004503 time=0.71s

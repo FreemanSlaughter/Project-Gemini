@@ -1,0 +1,8 @@
+# A096548 (b-file synthesized from sequence entry)
+0 1
+1 7
+2 289
+3 7
+4 33603
+5 309403
+6 593499

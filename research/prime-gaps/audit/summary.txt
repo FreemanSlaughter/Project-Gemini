@@ -1,0 +1,10 @@
+169589 proper divisors checked
+4638 Fermat witness records, maximum roundoff 0.083336
+All 174227 interior numbers covered. Use replay.cpp to recompute the residues.
+Merit 8.202304497890488826883565234146587564010
+169589 verified divisors, 4638 distinct logged witnesses. Maximum reported roundoff 0.083336
+1 replays, last offset -78257
+2 replays, last offset -33861
+3 replays, last offset 9067
+4 replays, last offset 52951
+Exactly recomputed 4 of 4638 residues with GMP

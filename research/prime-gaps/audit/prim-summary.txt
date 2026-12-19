@@ -1,0 +1,7 @@
+PRP offsets: [-42677, 185069]
+34913# -42677 to 34913# + 185069, size 227746, prior merit absent
+Digits 15091 merit 6.554484302520793979612050874591803218265
+Through center inclusive, divisors and failed base-3 tests 42265 412
+Above center, divisors and failed base-3 tests 177666 1
+Above center, positions relying on published A005235 search 7401
+Used logged FFT residues
