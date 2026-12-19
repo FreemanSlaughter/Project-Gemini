@@ -28,6 +28,10 @@ Each proof checks the two endpoints by Lucas certificates and every odd interior
 
 ## Latest search for the overall record
 
+The [359# early stopping search](early359/README.md) tested 3,080,192,000 additional windows. We proved 30 pairs, led by a gap of **10,136** at merit **28.684133967494**. At this lower prime we needed 15,034 to beat the overall record. A [second sieve](cheap6/README.md) eliminated 41,432,430 base-2 tests across eight runs. The [matched trials](early359/depths.tsv) compared eight early stopping depths on the same 20,971,520 windows.
+
+## First 359# results
+
 The [next 20 runs](aim/README.md) searched 7,536,640,000 windows and performed 1,973,405,184 base-2 screens. We certified 33 pairs. The highest merit in this batch was **27.060941292984** for a gap of 8,862. A [paired comparison](aim/paired.tsv) found that early stopping used 48.1% fewer screens and kept 36 of 39 candidates above merit 16 in the calibration sample. A [larger pilot](bigger5/README.md) found a proved gap of 14,770 with merit 11.899253529195. The overall record stands.
 
 ## First search targeting the overall record
