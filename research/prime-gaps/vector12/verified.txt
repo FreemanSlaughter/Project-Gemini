@@ -1,0 +1,2 @@
+Matched original and GMP on 106576 odd integers, 4640 Fermat positives including 10 explicit composites
+Individual moduli inside specialization interval 102479

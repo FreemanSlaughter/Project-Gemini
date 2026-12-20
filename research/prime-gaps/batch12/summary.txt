@@ -1,0 +1,6 @@
+Distinct width 6000000000
+Links and screens per pass 3314073 10338335
+CPU seconds mean across passes 6.383631 5.316253
+Throughput gains percent, pooled and individual passes 20.07766 20.18494 19.96906
+Faster intervals 12 of 12
+Omitting one interval at a time, min max percent 19.27566 21.15621

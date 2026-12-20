@@ -1,0 +1,11 @@
+links 3314211
+screens 10352279
+excess 0
+Matched width 6000000000
+pairs reference first all reference 6.537988 s optimized 6.108893 s gain +7.024% faster 15/16
+pairs reference first 1 reference 3.222795 s optimized 3.107710 s gain +3.703% faster 7/8
+pairs reference first 0 reference 3.315193 s optimized 3.001183 s gain +10.463% faster 8/8
+Matched screen calls per method 3145728
+timing reference first all reference 2.453421 s optimized 1.876997 s gain +30.710% faster 16/16
+timing reference first 1 reference 1.238716 s optimized 0.955053 s gain +29.701% faster 8/8
+timing reference first 0 reference 1.214705 s optimized 0.921944 s gain +31.755% faster 8/8

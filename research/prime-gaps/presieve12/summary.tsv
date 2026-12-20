@@ -1,0 +1,6 @@
+first	comparisons	baseline_cpu	lazy_cpu	gain_pct	faster
+baseline	16	8.481895	6.900670	22.91408	16
+lazy	16	8.600775	6.641639	29.49778	16
+all	32	17.082670	13.542309	26.14296	32
+unique	integers	links	tests	bytes
+16	8000000000	4418905	13790567	4430009

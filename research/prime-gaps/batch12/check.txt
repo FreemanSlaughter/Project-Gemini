@@ -1,0 +1,3 @@
+Lane squares 55552
+Pair trials 27661 eligible 23036 positive 14823
+Stream entries 6968

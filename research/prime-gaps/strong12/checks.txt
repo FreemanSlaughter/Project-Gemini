@@ -1,0 +1,6 @@
+GMP square checks 131072 shared-modulus comparisons 65536
+GMP comparisons 71704 strong primes 11205 Fermat positives 11236 composite Fermat positives 31
+Odd offset checks 4194304 through factor 4093
+GMP square checks 131072 shared-modulus comparisons 65536
+GMP comparisons 71704 strong primes 11205 Fermat positives 11236 composite Fermat positives 31
+Odd offset checks 4194304 through factor 4093
