@@ -7,6 +7,7 @@ here=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
 parser.add_argument('--root',type=Path,default=here.parent)
 parser.add_argument('--gmp',action='store_true')
+parser.add_argument('--prefix-counts',action='store_true',help='In dump mode append prefix survivors after deep sieving')
 parser.add_argument('-o',type=Path,default=Path('search'))
 a=parser.parse_args()
 root=a.root.resolve()
@@ -61,7 +62,20 @@ patch('jobs.push_back(', r'''++entered;
         if(dump){
             auto result=ranker.score(i,sieve,xs,mid,deep,tmp.data());
             if(d!=result.first)throw runtime_error("deep count mismatch");
-            cout<<first+long(blk)*batch+i<<" "<<c<<" "<<a<<" "<<b<<" "<<d<<" "<<result.second<<"\n";
+            cout<<first+long(blk)*batch+i<<" "<<c<<" "<<a<<" "<<b<<" "<<d<<" "<<result.second;
+#ifdef PREFIX_COUNTS
+            int left_after=0;
+            for(int side=0;side<2;side++){
+                int cursor=side?mid:0;
+                for(int j=0;j<prefix;j++){
+                    int id=sieve.next(i,cursor,side?length:mid);
+                    if(id<0)throw runtime_error("short prefix");
+                    left_after+=!deep.hit(tmp.data(),xs[id]);
+                }
+            }
+            cout<<" "<<left_after;
+#endif
+            cout<<"\n";
             continue;
         }
         if(d>ceiling)continue;
@@ -72,6 +86,7 @@ patch('     deep.mark(index,strikes.data()+i*deep.cells);','')
 patch('   jobs.clear();','   jobs.clear();strikes.clear();')
 patch('cerr<<" skipped "<<skipped;', 'cerr<<" skipped "<<skipped<<" entered "<<entered<<" pass32 "<<pass32<<" pass65 "<<pass65;')
 flags=['-DPROFILE331','-DPRIMORIAL_BOUND=367']
+if a.prefix_counts:flags.append('-DPREFIX_COUNTS')
 if a.gmp:flags.append('-DREFERENCE_GMP')
 subprocess.run(['g++','-O3','-march=native','-std=c++17','-I',root/'highengine','-I',root/'window7',
                 '-I',here,*flags,'-x','c++','-','-o',a.o,'-lgmpxx','-lgmp'],text=True,input=src,check=True)

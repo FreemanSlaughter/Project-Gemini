@@ -2,7 +2,7 @@
 
 Freeman Slaughter, University of South Florida, fslaughter@usf.edu
 
-19 December 2026
+Updated 20 December 2026
 
 Our searches found four pairs of consecutive primes that start earlier than the corresponding entries in the [Prime Gap List snapshot](https://github.com/primegap-list-project/prime-gap-list/tree/a68dc29a7667f71e363991addc73060ed9e1f12d). Each improves the published merit for its length. Among these four improvements, gap 4,266 has the highest merit. Our [highest merit across all searches](expansion/README.md) is **34.305850937076** for a separate gap of 12,246. That gap falls below the listed merit for its length.
 
@@ -25,9 +25,13 @@ Run this command from this directory using Python 3.11 or newer. The checker req
 python3 -I check_records.py
 ```
 
-Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [first two discoveries](campaign/results.tsv), [third discovery](pursuit/results.tsv) and [latest results](expansion/results.tsv) also have separate PARI ECPP certificates, proper divisors and strong witnesses.
+Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [first two discoveries](campaign/results.tsv), [third discovery](pursuit/results.tsv) and [fourth discovery](expansion/results.tsv) also have separate PARI ECPP certificates, proper divisors and strong witnesses.
 
 ## Latest search for the overall record
+
+The [367#, 379# and 401# search](frontier/README.md) covered **4,019,978,240 fresh windows**. We certified 114 pairs. The highest merit in this batch was **31.645739917120** for gap **11,310**. No overall or fixed-length record changed. The [staged 367# search](cascade/README.md) found five certified pairs that the previous survivor cutoff would have excluded. Separate [577# and 977# pilots](peak8/README.md) covered 9,043,968 windows and proved a gap of 16,660 at merit 17.478677988990.
+
+## Gap 2,818 and the first 367# results
 
 The [four-primorial search](expansion/README.md) examined 9,640,869,888 more windows and certified 88 pairs. Its highest merit was **34.305850937076** for gap 12,246. Gap 2,818 improved from 26.658822914313 to **27.231342222589**. We also tried [367#](larger7/README.md), [recombined historical patterns](cross7/README.md) and [ranking windows by possible gap endpoints](window7/README.md). The latter pilot added 4,194,304 distinct windows.
 
