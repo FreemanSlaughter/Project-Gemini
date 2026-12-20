@@ -4,9 +4,11 @@
 
 **The target remains open.** For fixed $0<\eta<1/3$ and $Y=X^{1/3-\eta}$, the problem is to show that $\mathcal J_Y(c)\ge-0.94M$ along an unbounded sequence of $X$. Here $c$ indicates composites on $[X,2X]$ with no prime factor below $X^{1/8}$. The normalization $M=2C_2X/\log^2 X$ is the predicted main term for the number $T$ of twin pairs with both ends in this interval. We use the same arcs and sign as [part I](../../reports/FixedShift.pdf).
 
+[Part III](ADAPTIVE.md) improves the bounds below and develops additional sufficient conditions. This page records Part II and its independent checkers.
+
 ## What changed
 
-The strongest transfer proposed in the new draft is Theorem 5 on page 12. It gives, for sufficiently large $X$,
+The strongest transfer in Part II is Theorem 5 on page 12. It gives, for sufficiently large $X$,
 
 $$
 0.97421 < \frac{T-\mathcal J_Y(c)}{M} < 1.02336 .

@@ -1,0 +1,6 @@
+Theta identity and bounds at 100 arguments
+Primitive-ray partition at 175 scale and frequency pairs
+Exact conductor components through modulus 80: 368
+Complete shift identity with signed inputs at 30 samples
+All finite checks passed. Absolute tolerance 1e-8.
+No asymptotic or sign estimate is certified.

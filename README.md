@@ -8,7 +8,9 @@ Research drafts on the [four conjectures](original/wall-conjectures.pdf) in the 
 
 ### Fixed-shift supplement
 
-- [A lower bound for the distance-two minor arcs](reports/MinorArcLowerBound.pdf) gives a draft lower bound of $-1.02336M$. The target of $-0.94M$ on an unbounded sequence is still open. See the [proof notes and numerical checks](research/fixed-shift/LOWER-BOUND.md).
+- [Adaptive levels for the distance-two sieve](reports/AdaptiveSieve.pdf) narrows the draft bound to $\mathcal J_Y(c)>-1.017503M$. The target of $-0.94M$ on an unbounded sequence remains open. [Part III and its checks](research/fixed-shift/ADAPTIVE.md) give two sufficient conditions involving products of two or three primes.
+- The accompanying papers study [product counts](reports/ProductTests.pdf), [a presieved Möbius moment](reports/DilationRefinement.pdf) and [a conductor restriction for the Fourier sum](reports/ConductorProjection.pdf). The moment paper separates its classical argument from a conditional refinement.
+- [A lower bound for the distance-two minor arcs](reports/MinorArcLowerBound.pdf) gives a draft lower bound of $-1.02336M$. See the [proof notes and numerical checks](research/fixed-shift/LOWER-BOUND.md).
 - [Sparse character sums on arcs at distance two](reports/SparseCharacterArcs.pdf) is a provisional Fourier appendix. The lower bound does not depend on it.
 - [Minor arcs at distance two](reports/FixedShift.pdf) evaluates a signed contribution near rational points and sharpens a sufficient lower bound for the remaining integral. The lower bound for the full composite population remains open.
 - [Fourier stability companion](reports/FourierStability.pdf) develops the original reduction. The [research notes and checks](research/fixed-shift/README.md) distinguish the estimates from the open and conditional steps.

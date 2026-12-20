@@ -4,6 +4,8 @@
 
 ## Follow-up
 
+[Part III](ADAPTIVE.md) uses adaptive levels for up to five marked prime divisors. It narrows the interval in Part II and gives two sufficient inequalities involving products of two or three primes. The product, moment and conductor appendices have separate proofs and checks.
+
 [Part II](LOWER-BOUND.md) revisits the remaining inequality. It supplies the restricted lower-sieve argument left conditional here, improves the transfer estimate and gives direct enclosures of the integral at twelve finite scales. The [separate Fourier appendix](../../reports/SparseCharacterArcs.pdf) is provisional. The bounds below describe part I.
 
 ## What remains to prove

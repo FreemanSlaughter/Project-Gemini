@@ -1,0 +1,16 @@
+H(4)                            [2.24582986, 2.24583607]
+H(5)                            [2.80726771, 2.80727698]
+H(8)                            [4.49166660, 4.49168514]
+U(1/5, 4/7) <= 2.33829521
+U(1/4, variable) <= 3.40536141
+four-factor cost <= 0.07817254
+test 1 constant >= 1.06342247 at threshold >= -0.93657753
+test 2 constant >= 0.07452881 at threshold >= -0.92547119
+test 3 constant >= -6.98325316 at threshold >= -0.93925316
+test 3 required count / M <= 6.04325316
+triple mass at 1/5              [0.40608491, 0.40609835]
+double-mark triple mass         [0.37818412, 0.37820645]
+independence model 1            [1.79237928, 1.79239271]
+independence model 2            [0.86762341, 0.86765195]
+independence model 3            [6.25839088, 6.25847097]
+Directed checks passed. All three count hypotheses remain open.

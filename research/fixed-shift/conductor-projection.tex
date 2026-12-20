@@ -1,0 +1,612 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,xcolor,fancyhdr}
+\usepackage[scaled=.9]{helvet}
+\usepackage{titlesec,hyperref}
+\definecolor{sea}{HTML}{006761}
+\definecolor{rust}{HTML}{923F20}
+\definecolor{ink}{HTML}{142D42}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Conductor projection at distance two}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Project Gemini\quad / \quad Fixed shift}
+\fancyhead[R]{\small\sffamily\color{rust}Research appendix\quad / \quad For review}
+\fancyfoot[L]{\small\sffamily\color{ink}Conductor projection at distance two}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{\color{sea}\thesection}{.55em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\A}{\mathcal A}
+\newcommand{\J}{\mathcal J}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\ph}{\varphi}
+\newcommand{\wh}{\widehat}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\av}{\mathop{\mathbb E}_{p\in\PP}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont
+Conductor projection at distance two\par}
+{\sffamily\color{sea}Complete numerator sums on a smooth partition and on prime moduli\par}
+\medskip
+\textbf{Summary.} A radial Poisson identity removes the incomplete sums at Farey
+cell boundaries in \cite[Prop.~3]{arc}. Projecting the additive phase as a
+function on the units then raises the quotient-conductor cutoff from
+$q^{1/2-\delta}$ to $q^{1-\delta}$. A different average uses prime moduli
+and leaves only primitive characters with primitive quotient. Both formulas
+also hold for a model with no selected pair. Neither proves the required
+lower bound.
+
+\section{Setup and dependence on earlier work}
+Put $I=[X,2X]\cap\Z$, $L=\log X$, $z=X^{1/8}$, $\T=\R/\Z$ and
+$e(t)=\exp(2\pi it)$. Let $r$ indicate integers in $I$ with least prime
+factor at least $z$, let $f$ indicate primes in $I$ and put $c=r-f$.
+Extend all sequences by zero. For real $v$ supported on $I$ put
+\[
+ \wh v(\alpha)=\sum_n v(n)e(n\alpha),\qquad
+ C_v(j)=\sum_n v(n)v(n+j),\qquad T=C_f(2).
+\]
+Write $\|\cdot\|$ for distance to $\Z$ and a star for reduced residues. Set
+\[
+ \A_V=\bigcup_{q\le V}\bigcup_{a\bmod q}^*
+ \{\alpha\in\T:\|\alpha-a/q\|\le V/(qX)\},\qquad
+ \J_V(v)=\int_{\T\setminus\A_V}|\wh v(\alpha)|^2 e(2\alpha)\dd\alpha .
+\]
+Take $V=Y=X^{1/3-\eta}$ or $V=Z=X^{5/14-\sigma}$ with fixed
+$0<\eta<1/3$, $0<\sigma<1/42$. For Buchstab's function $\omega$ put
+\[
+ H(u)=u\omega(u),\quad h=H(8),\quad b_0=h-1,\quad
+ M=\tw X/L^2,\qquad \tw=2\prod_{\ell>2\ {\rm prime}}(1-(\ell-1)^{-2}).
+\]
+Part I \cite[pp.~1--8]{fixed} gives the signed integral over $\A_Y$ for $c$
+as $(b_0^2+o(1))M$. Part II \cite[Thm.~5]{lower} gives the draft interval
+$0.97421<(T-\J_Y(c))/M<1.02336$. Thus $\J_Y(c)\ge-0.94M$ would give
+$T>0.03421M$. We use neither endpoint in proving the identities.
+
+On the units modulo $q$ use the conventions
+\[
+ F_q(a,\beta)=\wh v(a/q+\beta)=\sum_{\chi\bmod q} b_{q,\chi}(\beta)\chi(a),
+ \qquad G_q(\rho)=\sum_{a\bmod q}^*\rho(a)e(2a/q).
+\]
+Thus $b_{q,\chi}=\ph(q)^{-1}\sum_a^*F_q(a,\beta)\overline{\chi(a)}$.
+The conductor is the least inducing modulus, including $1$ for the principal
+character. Use the realization $c_*$ of \cite[Prop.~5]{fixed} satisfying the
+simultaneous concentration conditions in Section~\ref{model}.
+The only input about $Z$ needed to \emph{identify} $\J_Z(c)$ with $\J_Y(c)$
+is the separate extension in \cite[Prop.~1]{arc}. The first formula below
+for either integral on its own uses the small-modulus estimate
+\cite[eq.~(12)]{arc} but does not require Proposition~1 there.
+
+\clearpage
+\section{A partition with complete numerator sums}
+Put $P=\sqrt X L$ and define, for $t>0$,
+\[
+ R_q(\beta)=\sqrt{(q/P)^2+(Pq\beta)^2},\qquad
+ W(t)=2\sum_{m\ge1}(2\pi m^2t^2-1)e^{-\pi m^2t^2}.
+\]
+\begin{lemma}\label{part}
+For every real $\alpha$,
+\begin{equation}\label{unity}
+ 1=W(P)+\sum_{q\ge1}\ \sum_{\substack{a\in\Z\\(a,q)=1}}
+ W(R_q(\alpha-a/q)).
+\end{equation}
+Here $0\le W\le1$, $1-W(t)\ll_A t^A$ at zero for every $A>0$,
+and deleting $W(P)$ and the terms with $R_q>L$ costs $O_A(X^{-A})$
+uniformly in $\alpha$.
+\end{lemma}
+\begin{proof}
+Use the Euclidean Fourier transform with phase $e(-x\cdot\xi)$.
+For $D(x)=(1-2\pi |x|^2)e^{-\pi|x|^2}$ on $\R^2$, differentiating the
+Gaussian transform gives $\wh D=-D$. The lattice of vectors
+$(q/P,P(q\alpha-a))$, $(q,a)\in\Z^2$, has covolume one. Its dual is
+its rotation through $\pi/2$, since the determinant pairing of a basis
+is $\pm1$. Poisson summation and radiality give $\sum_{\lambda}D(\lambda)=0$.
+The origin contributes $1$. Collecting the two signs and all positive
+multiples of each primitive vector gives \eqref{unity}, with the vertical
+direction contributing $W(P)$. All sums converge absolutely.
+
+Write $\theta(t)=\sum_{m\in\Z}e^{-\pi m^2t^2}$. One-dimensional Poisson
+summation gives $t\theta(t)=\theta(1/t)$, whence
+\[
+ W(t)=1-(t\theta(t))'=1-\frac{4\pi}{t^3}
+                  \sum_{m\ge1}m^2 e^{-\pi m^2/t^2}.
+\]
+This proves the upper bound and flatness at zero. For $t\ge(2\pi)^{-1/2}$
+use the defining series for positivity. Below this threshold every
+$t^{-3}e^{-\pi m^2/t^2}$ is increasing, so the value of $W$ at the
+threshold is a lower bound. Finally $W(t)\ll t^2 e^{-\pi t^2}$ for $t\ge1$.
+There are $O((1+Pu)(1+u/P))$ vectors of length at most $u$, by counting
+$q$ and then $a$. Summation in unit shells proves the truncation claim.
+\end{proof}
+
+\subsection{Subtracting the arcs}
+If $\alpha$ belongs to an arc of $\A_V$, its own term has
+$R_q\le V/P+PV/X\ll LV/\sqrt X$. The arcs are disjoint for large $X$.
+By flatness this term alone differs from $1$ by $O_A(X^{-A})$ for each
+fixed $A$. Thus we may subtract the own term for every removed arc.
+Periodizing $a$ and unfolding to $\beta\in\R$ gives, for $|v|\le1$,
+\begin{equation}\label{raw}
+ \J_V(v)=\sum_{q\le PL}\int_{\mathcal D_q}
+ W(R_q(\beta))e(2\beta)\sum_a^* e(2a/q)|F_q(a,\beta)|^2\dd\beta
+ +O_A(X^{-A}),
+\end{equation}
+where $\mathcal D_q=\{\beta:R_q(\beta)\le L,\ \max(q,qX|\beta|)>V\}$.
+We used $\int_\T|\wh v|^2\le X+1$ and increased the truncation exponent.
+Crucially, $\mathcal D_q$ is independent of $a$. By positivity and
+\eqref{unity} the sum of the weighted unsigned energies over these domains
+is at most $\sum_n|v(n)|^2$.
+
+\clearpage
+\section{Projecting the distance-two phase}
+\begin{thm}\label{projection}
+For $v=c$ or $c_*$, $0<\delta<1$, $C>6/\delta$ and $V=Y$ or $Z$,
+\begin{equation}\label{projected}
+ \J_V(v)=\Re\sum_{L^C<q\le PL}\int_{\mathcal D_q}
+ W(R_q(\beta))e(2\beta)
+ \sum_{\substack{\chi,\psi\bmod q\\\cond(\chi\bar\psi)>q^{1-\delta}}}
+ b_{q,\chi}(\beta)\overline{b_{q,\psi}(\beta)}
+ G_q(\chi\bar\psi)\dd\beta+o(M).
+\end{equation}
+\end{thm}
+\begin{proof}
+Let $g(a)=e(2a/q)$ on the units. Write $g_d$ for its orthogonal projection
+onto characters of exact conductor $d$, with normalized counting measure.
+Put $s=q/(q,2)$. Reduction to the units modulo $s$ is surjective with
+equal fibers, and $g$ descends to the additive phase of frequency
+$2/(q,2)$ there, a unit modulo $s$. Consequently $g_d=0$ unless $d\mid s$.
+
+By the Chinese remainder theorem the descended function is a product
+of local phases $e(u a/p^j)$ with $p\nmid u$ at $p^j\Vert s$.
+For $j\ge2$, summing over the $p$ lifts of any unit modulo $p^{j-1}$
+gives zero by a geometric sum. Only exact local conductor $p^j$ occurs.
+For $j=1$ split the phase into its mean $-1/(p-1)$ and the remainder,
+of supremum norm at most $p/(p-1)$ and exact conductor $p$ if nonzero.
+This includes $p=2$, when the remainder vanishes. It follows that
+$g_{s/k}=0$ unless $k$ is squarefree and $(k,s/k)=1$, and otherwise
+\[
+ \|g_{s/k}\|_\infty\le\frac1{\ph(k)}
+       \prod_{p\mid s/k}\frac p{p-1}=\frac{s}{k\ph(s)} .
+\]
+Therefore, with $\tau$ the divisor function,
+\[
+ \left\|\sum_{d\le q^{1-\delta}} g_d\right\|_\infty
+ \le \frac{s}{\ph(s)}\sum_{\substack{k\mid s\\ k\ge q^\delta/2}}k^{-1}
+ \le 2q^{-\delta}\tau(s)s/\ph(s)\ll_\delta q^{-\delta/2}.
+\]
+Indeed both arithmetic factors are $O_\epsilon(s^\epsilon)$.
+Since $\rho$ and $\bar\rho$ have equal conductor,
+$\sum_a^*\rho(a)g_d(a)=\one_{\cond(\rho)=d}G_q(\rho)$.
+Expanding $|F_q|^2$ shows that the deleted pairs give exactly the
+quadratic form with the displayed low-conductor multiplier. Its absolute
+value is at most $O_\delta(q^{-\delta/2})\sum_a^*|F_q|^2$. After integration
+the cost above $L^C$ is $O_\delta(XL^{-C\delta/2})$ by Lemma~\ref{part}.
+
+For $q\le L^C$, the domain satisfies
+$V/q<X|\beta|\le\sqrt X/q$. Since $V/q$ eventually exceeds any fixed
+power of $L$, \cite[eq.~(12)]{arc} gives $o(M)$ for $c$ even in unsigned
+energy. The corresponding estimate for $c_*$ is proved in
+Section~\ref{wide}. This completes the proof.
+\end{proof}
+
+The gain uses cancellation within each projection before bounding the
+quadratic form. It gives no bound on the absolute sum over character pairs.
+The new denominator range extends to $\sqrt X L^2$ and the weights overlap.
+Equation~\eqref{projected} does not assert a stronger cutoff inside the
+original incomplete Farey cells.
+
+\clearpage
+\section{An average over prime moduli}
+Let $Q=X/L^8$, $\PP=\{p\ {\rm prime}:Q<p\le2Q\}$ and let $\av$ denote
+the uniform average. Fix a real, even, nonnegative $w\in C_c^\infty(\R)$
+supported in $1<|u|<2$ with $\int w=1$. Write
+$\wh w(t)=\int w(u)e(-tu)\dd u$. Define
+\[
+ \mathcal S(v)=\av\int_\R Lw(Lp\beta)e(2\beta)
+       \sum_{a\bmod p}^* e(2a/p)|F_p(a,\beta)|^2\dd\beta.
+\]
+\begin{thm}\label{prime}
+For $v=c$ or $c_*$,
+\begin{align}
+ \mathcal S(v)&=C_v(2)-b_0^2M+o(M)=\J_Y(v)+o(M),\label{sample}\\
+ \mathcal S(v)&=\Re\av\int_\R Lw(Lp\beta)e(2\beta)
+  \sum_{\substack{\chi,\psi\bmod p\\ \chi,\psi\ne\chi_0,\ \chi\ne\psi}}
+  b_{p,\chi}(\beta)\overline{b_{p,\psi}(\beta)}
+  G_p(\chi\bar\psi)\dd\beta+o(M).\label{primitive}
+\end{align}
+Here $\chi_0$ denotes the principal character. Every displayed character
+and every displayed quotient in \eqref{primitive} is primitive modulo $p$.
+\end{thm}
+
+\subsection{Uniform approximation away from logarithmic arcs}
+First include $a=0$ in the average, obtaining $\mathcal S^+(v)$.
+Unfolding the integral gives weight
+\[
+ K(\alpha)=\av\sum_{m\in\Z}Lw(L(p\alpha-m))
+  =\sum_{j\in\Z}\wh w(j/L)\av e(jp\alpha)
+\]
+against $|\wh v(\alpha)|^2e(2\alpha)$ on $\T$. The second equality follows by
+integration of the periodic Fourier coefficients. We have $0\le K\ll L$
+and $\|K'\|_\infty\ll QL^2$, since at most one translate occurs per prime.
+Let $\mathfrak M$ consist of the disjoint arcs
+$\alpha=a/d+\beta$, $d\le L^{60}$, $(a,d)=1$, $|\beta|\le L^{60}/X$.
+We claim
+\begin{equation}\label{uniform}
+ K(\alpha)=1+O(L^{-6})\qquad(\alpha\notin\mathfrak M).
+\end{equation}
+Rapid decay permits truncation at $|j|\le L^2$ with error $O(L^{-10})$.
+For $0<|j|\le L^2$ approximate $j\alpha$ by reduced $b/r$ with
+$r\le N=\lfloor Q/L^{40}\rfloor$ and error at most $1/(rN)$.
+If $r\le L^{40}$, dividing by $j$ gives denominator at most $L^{42}$
+and error at most $2L^{48}/X$, contrary to the exclusion.
+For the remaining $r$, the error is at most $r^{-2}$. Vaughan's estimate
+\cite[Ch.~3]{vaughan} for the von Mangoldt sum, removing prime powers
+and applying partial summation on $[Q,2Q]$, gives
+\[
+ \left|\av e(jp\alpha)\right|
+ \ll L^5(r^{-1/2}+Q^{-1/5}+\sqrt{r/Q})\ll L^{-15}.
+\]
+Here $|\PP|\asymp Q/L$ by the prime number theorem. Summation gives
+\eqref{uniform}. The resulting integral error is $O(XL^{-6})$ by Parseval.
+
+\clearpage
+\section{The central arcs and the primitive restriction}
+\subsection{Keeping the exact density}
+Write $U(t)=(H(\log t/\log z)-1)/\log t$ on $[X,2X]$ and
+$D(\beta)=\int_X^{2X} U(t)e(t\beta)\dd t$. On $\mathfrak M$, for every
+fixed $A>0$, both populations satisfy
+\begin{equation}\label{central}
+ \wh v(a/d+\beta)=\frac{\mu(d)}{\ph(d)}D(\beta)+O_A(XL^{-A}).
+\end{equation}
+For $c$ this is the central-interval estimate in \cite[p.~8]{fixed},
+from the ordered prime integrals and Siegel--Walfisz in
+\cite[pp.~2, 4--5]{comp}. For $c_*$ see Section~\ref{model}.
+Bounded variation of $U$ with total variation $O(1/L)$ gives
+\[
+ |D(\beta)|\ll \frac{X}{L(1+X|\beta|)},\qquad
+ \int_\R |D(\beta)|^2\dd\beta=b_0^2 X/L^2+O(X/L^3)
+\]
+by integration by parts and Plancherel, using $U=b_0/L+O(L^{-2})$.
+With either weight $1$ or $K$, the error from squaring \eqref{central}
+and integrating over all arcs is $O_A(XL^{181-A})$, since their total
+length is $O(L^{180}/X)$ and the weight is $O(L)$. Take $A=200$.
+
+With weight $1$, the sum over $a$ yields $c_d(2)=\sum_a^*e(2a/d)$.
+On squarefree $d$, $|c_d(2)|=1$ by multiplicativity. The series
+$\sum_d\mu^2(d)c_d(2)/\ph(d)^2$ converges absolutely to $\tw$ by its
+Euler factors. The displayed decay bounds the missing tails, and
+$e(2\beta)=1+O(L^{60}/X)$ on these arcs. Hence the integral on
+$\mathfrak M$ with weight $1$ equals $b_0^2M+o(M)$.
+
+\subsection{The sampled integral on the same arcs}
+On $X|\beta|>L^2$ use absolute values, including over numerators.
+The total main-term cost with weight $K$ is
+\[
+ \ll L\sum_{d\le L^{60}}\frac1{\ph(d)}
+       \int_{X|\beta|>L^2}|D(\beta)|^2\dd\beta
+ \ll \frac{X\log L}{L^3}=o(M).
+\]
+Here $\sum_{d\le x}1/\ph(d)\ll\log(2x)$ follows by summing
+$d/\ph(d)=\sum_{k\mid d}\mu^2(k)/\ph(k)$ and using
+$\sum_k1/(k\ph(k))<\infty$. In particular the factor $L$ from sampling
+is included before taking the limit.
+
+For $X|\beta|\le L^2$ the derivative bound gives
+$K(a/d+\beta)=K(a/d)+O(L^{-4})$. Uniformly for these denominators,
+Siegel--Walfisz \cite{ik} gives
+\[
+ K(a/d)=K_d+O(L^{-6}),\qquad
+ K_d=\frac1{\ph(d)}\sum_{b\bmod d}^*\sum_{m\in\Z} Lw(L(b/d-m)).
+\]
+Indeed $p>d$, multiplication by $a$ permutes the units, and errors
+$O(L^{-70})$ in the prime proportions per class suffice after summing
+$d$ classes and multiplying by $O(L)$. Both replacement errors together
+cost $O(XL^{-4})$ by Parseval on the disjoint arcs.
+
+\clearpage
+\subsection{Recovering cancellation at the center}
+We have $K_d=0$ for $d\le L/2$, including $d=1$, by the support of $w$.
+For larger $d$ at most $O(1+d/L)$ residues contribute, so
+$K_d\ll d/\ph(d)$. Now $K_d$ is independent of $a$. Summing the
+numerators \emph{before} taking absolute values bounds the central
+contribution by
+\[
+ \ll \frac X{L^2}\sum_{d>L/2}
+   \frac{\mu^2(d)|c_d(2)|d}{\ph(d)^3}+o(M)=o(M).
+\]
+The last series converges, for example by $\ph(d)\gg_\epsilon d^{1-\epsilon}$.
+This argument uses the full smooth density in \eqref{central}. A pointwise
+$O(X/L^2)$ replacement of its transform would lose too much on the union
+of logarithmic arcs.
+
+Together with \eqref{uniform} these computations give
+$\mathcal S^+(v)=C_v(2)-b_0^2M+o(M)$ by Fourier orthogonality.
+The omitted zero residue is supported on
+$L^7/2<X|\beta|<2L^7$ about zero, since $Q<p\le2Q$.
+This is in the absolute tail just estimated with $d=1$. Its nonnegative
+weight is bounded by $K$, so it costs $o(M)$ even without the phase.
+The evaluation of $\A_Y$ in \cite[pp.~1--8, Prop.~5]{fixed} gives
+\eqref{sample}. This step uses the two signed main terms separately.
+
+\subsection{Removing the principal character and diagonal}
+Every $n$ in the support of either population is a unit modulo $p\in\PP$.
+Otherwise $1<n/p\le2L^8<z$, impossible for a rough integer.
+In particular this argument covers the actual primes that can belong to
+$c_*$. Summation over the units gives
+\[
+ b_{p,\chi_0}(\beta)=-\wh v(\beta)/(p-1).
+\]
+Indeed $\sum_a^* e(an/p)=-1$. Use the unsigned energy norm for arrays
+$F$ defined by
+\[
+ \mathcal E(F)^2=\av\int_\R Lw(Lp\beta)\sum_a^*|F_p(a,\beta)|^2\dd\beta .
+\]
+The bound on $K$ gives $\mathcal E(F)^2\ll LX$, and the array $F_0$
+constant in $a$ with value $b_{p,\chi_0}$ has
+$\mathcal E(F_0)^2\ll LX/Q$ by Parseval over one period.
+Replacing $F$ by $F-F_0$ in the signed square costs at most
+$\mathcal E(F_0)(2\mathcal E(F)+\mathcal E(F_0))\ll LX/\sqrt Q=o(M)$.
+
+Finally $G_p(\chi_0)=-1$ since $p>2$. The total diagonal of the
+remaining expansion has absolute value at most
+$\mathcal E(F-F_0)^2/(Q-1)\ll LX/Q$, by orthogonality on the units.
+All surviving quotients are nonprincipal, which proves \eqref{primitive}
+and Theorem~\ref{prime}. \hfill$\square$
+
+\clearpage
+\section{The artificial population}\label{model}
+We take the $A=r$ choice of \cite[Prop.~5]{fixed}. We detail the estimates
+needed to use that construction in both theorems. Define
+\[
+ \pi_n=r(n)/H(\log n/\log z)\quad(n\in I),\qquad
+ K_0=\sum f/\sum\pi_n,\qquad m=r-K_0\pi .
+\]
+The ordered-product calculation of \cite[p.~2]{comp} including the
+one-prime term gives density $H(\log t/\log z)/\log t$ for $r$.
+For $d\le L^{60}$ every factor is a unit. In each ordered product
+of at most eight primes, first fix all but one prime. The reduced
+class of the remaining prime is prescribed. Siegel--Walfisz replaces
+its count on any resulting interval by its prime integral divided by
+$\ph(d)$ with error $O_B((X/k)L^{-B})$ for other-factor product $k$,
+since the prime is at least $z$. Replace the other variables successively
+in the unrestricted integral, using the prime number theorem. Each
+reciprocal sum or integral costs $O(L)$, and repeated primes cost
+$O(X/z)$ by summing $X/p^2$. Division by the factorial for each ordered
+product gives the stated density in every reduced class with factor
+$1/\ph(d)$ and error $O_A(XL^{-A})$ for arbitrary $A$. This is uniform
+on subintervals. Partial summation against $1/H$ gives the prime density
+for $\pi$, so $K_0=1+O_A(L^{-A})$. Partial summation against $e(t\beta)$
+and summation over classes cost at most $O(d(1+X|\beta|))$ in the error,
+absorbed by increasing $B$. This proves \eqref{central} for $m$.
+
+The rough distance-two pairs are disjoint since three successive terms of
+a step-two progression include a multiple of three. Give each pair and
+singleton an independent uniform variable $U$ on $[0,1]$. At parameter $K$
+select a left endpoint or singleton when $U\le K\pi_n$ and a right endpoint
+when $1-U\le K\pi_n$. For $K=K_0(1+O(X^{-1/4}))$ both thresholds are below
+$1/2$ since $h>2$. No pair is selected twice.
+
+At $K_0$, Hoeffding's inequality for bounded independent blocks gives
+deviations $O(\sqrt X L)$ in both parts of each Fourier sum on an
+$X^{-3}$ mesh, simultaneously with probability tending to one by a union
+bound. The derivative is $O(X^2)$, so this holds on the circle.
+The same bound holds for total counts at $K_0(1\pm X^{-1/4})$ and the
+two mixed pair counts at $K_0$. The expected total counts at the extreme
+parameters bracket $\sum f$ with gaps $\asymp X^{3/4}/L$.
+Nested selection with almost surely distinct jump points permits exact
+adjustment to $\sum f$, changing $O(X^{3/4})$ entries at most.
+Fix such a realization $f_*$ and put $c_*=r-f_*$. Then
+\begin{equation}\label{noise}
+ c_*=m+u+v_1,\qquad
+ \|\wh u\|_\infty\ll\sqrt X L,\quad \|v_1\|_2^2\le\|v_1\|_1\ll X^{3/4}.
+\end{equation}
+This proves \eqref{central} for $c_*$ with arbitrary fixed logarithmic
+accuracy. One may intersect these events with the progression events
+of Part I, which also have probability tending to one.
+
+\clearpage
+\section{Checking the wider arcs of the model}\label{wide}
+For fixed $C>0$ let $\mathcal B$ be the union of
+\[
+ \alpha=a/q+\beta,\quad q\le L^C,\quad (a,q)=1,\qquad
+ L^B<X|\beta|\le\sqrt X/q .
+\]
+We show $\int_{\mathcal B}|\wh c_*|^2=o(M)$ for sufficiently large fixed $B$.
+These arcs are disjoint by rational separation. The uniform
+$O_A(XL^{-A})$ discrepancy alone would be insufficient here.
+But $|\mathcal B|\ll L^C/\sqrt X$, so \eqref{noise} costs
+$O(\sqrt X L^{C+2}+X^{3/4})$ in squared norm.
+On $I$, Taylor expansion of $1-K_0/H(\log n/\log z)$ at argument $8$
+gives $a+b\log(n/X)+O(L^{-2})$ with $a,b$ bounded. The second derivative
+is bounded by the Buchstab recurrence. The remainder times $r$ has
+squared norm $O(XL^{-4})$. Since $r=c+f$, it suffices to treat each of
+$c,f$ with either multiplier $1,\log(n/X)$.
+
+For $c$ apply \cite[eq.~(12)]{arc}. To include the second multiplier,
+extend $\log y$ from $[1,2]$ to a smooth compactly supported function
+on $(0,\infty)$. Fourier inversion translates $\beta$ by $t/X$ with a
+rapidly decreasing integrable kernel. For $|t|\le L^B/2$ the enlarged
+arcs have $L^B/2<X|\beta|\le2\sqrt X/q$, covered by that estimate
+after choosing $B$ larger than its lower exponent. For the tail use
+Parseval and rapid decay. Minkowski gives the claim.
+
+\subsection{The prime term on the wider arcs}
+We supply the extra estimate for $f$ since the prime case of
+\cite[pp.~16--17]{fixed} uses a smaller width. Smooth the two endpoints
+inside relative strips $L^{-10}$ wide, costing $O(XL^{-10}+1)$ in squared
+norm by Parseval. Replace primes by $\Lambda(n)/\log n$, costing
+$O(\sqrt X L)$ from higher powers, where $\Lambda$ is the von Mangoldt
+function. We thus have coefficients $\Lambda(n)A(n/X)$ with $A$ smooth,
+supported on $[1,2]$ and derivatives of each fixed order bounded by
+fixed powers of $L$. For $q\le L^C$ all contributing prime powers are
+units, apart from powers of primes dividing $q$. These latter terms may
+be dropped separately at each $q$, costing at most a power of $L$ in
+total squared integral by counting such powers. Expand $e(an/q)$ on
+the units in characters, with coefficients bounded by one. All class,
+character and Cauchy losses are fixed powers of $L$.
+
+Fix a character and use its primitive inducer $\xi$ of conductor $d\le L^C$.
+Reinserting omitted Euler factors costs a power of $L$ pointwise, hence
+negligible squared integral even after summing the arcs of length
+$O(X^{-1/2})$. Put
+\[
+ D_\xi(t)=\sum_n\Lambda(n)\xi(n) A(n/X)(n/X)^{it},\qquad
+ T_0=X^{11/20}.
+\]
+We claim, for every fixed $D>0$ and sufficiently large $B$,
+\begin{equation}\label{mean}
+ \int_{L^B/10<|t|\le T_0}|D_\xi(t)|^2\dd t\ll_D X^2L^{-D}.
+\end{equation}
+
+\clearpage
+\subsection{Zero density and the change of frequency}
+Write $\widetilde A(s)=\int A(y)y^{s-1}\dd y$.
+In $-1/2\le\Re s\le1$ it is $\ll_j L^{O_j(1)}(1+|\Im s|)^{-j}$.
+The smoothed explicit formula gives, with nontrivial zeros counted
+with multiplicity,
+\[
+ D_\xi(t)=\one_{d=1}X\widetilde A(1+it)
+       -\sum_{\rho=\lambda+i\gamma} X^\rho\widetilde A(\rho+it)
+       +O(L^{O(1)})\qquad(|t|\le T_0).
+\]
+Indeed insert Mellin inversion on $\Re s=2$ against
+$-L'/L(s,\xi)X^s$ and shift to $-1/2$. Horizontal sides vanish along
+heights separated from zeros by $\gg1/\log^2(d(|\Im s|+3))$ by local
+zero counting and partial fractions. On the new line the functional
+equation bounds the logarithmic derivative by $O(\log(d(|\Im s|+3)))$.
+A possible residue at zero is absorbed in the error. These standard
+explicit-formula facts include $\zeta$ \cite{ik}.
+
+The pole and all zeros with $|\gamma|\le L^B/20$ are negligible in
+\eqref{mean}, including any exceptional zero. Indeed $|t+\gamma|\ge
+|t|/2$ and summing the Mellin decay over $O(L^{B+1})$ such zeros gives
+arbitrary savings in the squared integral by taking $j=5$ and $B$ large.
+Zeros above $2T_0$ in absolute height contribute $O(1)$ pointwise by
+decay with $j=10$ and the local count $O(\log(d(|\gamma|+3)))$ per
+unit interval. For the rest, Cauchy with weights
+$(1+|t+\gamma|)^{-2}$, whose sum is $O(L)$, followed by integration
+bounds the squared integral by
+\[
+ L^{O(1)}\sum_{L^B/20<|\gamma|\le 2T_0}X^{2\lambda}.
+\]
+Zeros with $\lambda\le1/2$ cost $O(XT_0L)$ before the logarithmic factor.
+For $1/2\le u\le1$, use Montgomery's density estimate \cite{mont}
+for the count of zeros with $\lambda\ge u$ and $|\gamma|\le T$,
+\[
+ \sum_{d\le R}\ \sum_{\xi\bmod d}^{*} N_\xi(u,T)
+ \ll (R^2T)^{3(1-u)/(2-u)}\log^{O(1)}(2RT)
+\]
+where the star means primitive here, including the zeta case at $d=1$
+(also given by Ingham's density bound). Take $R=L^C$, $T=2T_0$ and
+keep just one term to obtain $\ll L^{O_C(1)}T_0^{3(1-u)}$.
+For $L^B/20<|\gamma|\le 2T_0$, the zero-free region in
+\cite[eq.~(8), proof]{fixed} gives $1-\lambda\gg_C L^{-3/4}$.
+Grouping $\lambda$ in intervals of length $1/L$ with left endpoint $u$
+costs at most $O(L)$ blocks, each bounded up to log powers by
+$X^{2u}T_0^{3(1-u)}=X^2\exp(-7(1-u)L/20)$.
+This proves \eqref{mean} with arbitrary savings.
+
+For clarity, pair the additive transform at $\beta=u/X$ with any unit
+$L^2(\dd u)$ test $g$ supported on $L^B<|u|\le\sqrt X$. Choose a fixed
+smooth cutoff $\Phi$ on $[1/2,3]$ equal to one on $[1,2]$.
+Mellin inversion of $\Phi(y)\int g(u)e(uy)\dd u$ pairs $D_\xi(t)$
+with a kernel of bounded $L^2(\dd t)$ norm by Plancherel in $y$ and
+$\log y$. For $|t|\le L^B/10$ or $|t|>T_0$ the phase
+$2\pi uy-t\log y$ has derivative $\gg |u|+|t|$ in magnitude.
+Repeated integration by parts then Cauchy in $u$ bounds the kernel by
+$O_j((L^B+|t|)^{-j+1/2})$. Use $D_\xi\ll XL$ there and
+\eqref{mean} elsewhere. Duality and $\dd\beta=\dd u/X$ give $O_D(XL^{-D})$
+for the squared integral after increasing the savings. This absorbs all
+fixed logarithmic losses and proves the required estimate for $c_*$.
+
+\clearpage
+\section{What survives the averaging}
+\subsection{The coefficient of the original shift}
+Expand $\mathcal S^+$ before deleting any characters. The complete sum
+over $a$ is $p\one_{p\mid n-m+2}$ for the term $v(n)v(m)$.
+Writing $m=n+2+kp$ and substituting $u=Lp\beta$ gives exactly
+\[
+ \mathcal S^+(v)=\av\sum_{k\in\Z}\wh w(k/L)C_v(2+kp).
+\]
+The Jacobian cancels the $p$ from orthogonality. This sum is finite
+by support. Since $\wh w(0)=1$, the $k=0$ term has coefficient one,
+and \eqref{sample} gives
+\[
+ \av\sum_{k\ne0}\wh w(k/L)C_v(2+kp)=-b_0^2M+o(M).
+\]
+Thus controlling the other shifts to their predicted total still leaves
+$C_v(2)$ intact. The nonnegative sampling weight does not imply positivity
+of its Fourier coefficients.
+
+\subsection{Size of the model obstruction}
+For completeness, let $R_2=C_r(2)$. In \eqref{noise} the perturbations
+cost $O(Y^2L^2+X^{3/4})$ in squared norm on $\A_Y$ by its measure.
+Cauchy against total energy $O(X)$ gives $o(M)$ in the signed square.
+The Taylor remainder in Section~\ref{wide} has squared norm $O(X/L^5)$
+since $\sum r\ll X/L$. Its cross term is also $o(M)$.
+Part I \cite[Prop.~4]{fixed} applied to the constant and logarithmic
+multipliers on $r$ therefore gives $(h-1)^2M+o(M)$ on $\A_Y$ for $c_*$.
+Here the constant tends to $1-1/h$ and the logarithmic coefficient is
+$O(1/L)$. No assertion about the model's major arcs through $Z$ is needed.
+
+Each mixed count of $r$ and $f_*$ is $R_2/h+o(M)$ by the block estimates
+of Section~\ref{model}, since the marginals on $r$ are $1/h+O(1/L)$
+and $R_2\ll M$ by Part I. With $C_{f_*}(2)=0$ this yields
+\[
+ \frac{\J_Y(c_*)}{M}=-1+(1-2/h)(R_2/M-h^2)+o(1).
+\]
+Part I \cite[Prop.~5]{fixed} gives $<-0.994$ eventually. If one also
+uses the rough-pair estimate in \cite[Thm.~5]{lower}, then
+$R_2/M-h^2<0.000124$ and $2<h<4.5$ give the stronger eventual
+upper bound $-0.99993$. This last number depends on the Part II draft.
+
+The model passes both reductions while failing the proposed $-0.94M$
+bound. It changes which integers are called prime and does not reproduce
+the full factorization of $c$. In particular the projections alone do
+not supply the sign. They leave open cancellation exploiting that
+factorization within the surviving characters.
+
+\clearpage
+\section{Finite diagnostics and sources}
+Run \texttt{python3 -B check\_projection.py} in the source directory
+with assertions enabled and compare with \texttt{projection-checks.txt}.
+The script uses the character enumeration of \texttt{check\_arc.py}.
+It tests both theta expressions, the primitive-ray partition, the exact
+conductor components including even moduli, and the normalization of
+the complete shift sum. Finite examples do not verify the density
+estimates, the limiting errors or the sign for unbounded $X$.
+
+\begin{thebibliography}{9}
+\bibitem{comp} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FourierStability.pdf}{\emph{Fourier stability and the missing lower bound for twin primes}}.
+Companion draft, especially pp.~2--5.
+\bibitem{fixed} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FixedShift.pdf}{\emph{Minor arcs at distance two}}.
+Part I, \texttt{fixed-shift.tex}, especially pp.~7--8 and 15--19.
+\bibitem{lower} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/MinorArcLowerBound.pdf}{\emph{A lower bound for the distance-two minor arcs}}.
+Part II, \texttt{lower-bound.tex}, Theorem~5.
+\bibitem{arc} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/SparseCharacterArcs.pdf}{\emph{Sparse character sums on arcs at distance two}}.
+See the provisional appendix in \texttt{arc-extension.tex}, Sections~4--5.
+\bibitem{vaughan} R.~C.~Vaughan. \emph{The Hardy--Littlewood Method},
+2nd ed., Cambridge University Press (1997), Ch.~3.
+\bibitem{ik} H.~Iwaniec and E.~Kowalski. \emph{Analytic Number Theory},
+AMS Colloquium Publications 53 (2004). Dirichlet $L$-functions,
+explicit formulas and the Siegel--Walfisz theorem.
+\bibitem{mont} H.~L.~Montgomery. \emph{Topics in Multiplicative Number
+Theory}, Lecture Notes in Mathematics 227, Springer (1971), Ch.~12.
+Density estimates for Dirichlet $L$-functions.
+\end{thebibliography}
+\end{document}

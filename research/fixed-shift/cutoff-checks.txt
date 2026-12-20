@@ -1,0 +1,11 @@
+Start >= 4.18411546
+One mark <= 1.89839072
+Two marks >= 0.00553251
+Prime with 1/5-rough successor >= 2.29125727
+Four-prime mass <= 0.01489770
+Four-prime cost <= 0.05363169
+Twin count before subtracting products >= 2.23762558
+Admissible prime-to-product ceiling >= 2.16012258
+Composite-to-four-prime credit >= 0.01311558
+Required composite-to-product floor <= 5.89892928
+Admissible negative moment multiplier >= 12.12548251

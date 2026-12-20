@@ -1,0 +1,10 @@
+Euler cutoffs y = (2, 3, 4, 5, 11, 30, 89), 1 <= n <= 2048
+Exact Euler coefficients passed: 14336
+Split cutoffs y = (2, 3, 7, 12, 31, 97)
+X = 160, K = (16, 53, 81), all formal log coefficients agree
+X = 257, K = (20, 85, 129), all formal log coefficients agree
+X = 1024, K = (36, 341, 513), all formal log coefficients agree
+X = 7000, K = (87, 2333, 3501), all formal log coefficients agree
+X = 12000, K = (113, 4000, 6001), all formal log coefficients agree
+Presieved convolution splits passed: 90
+These finite identities do not verify the asymptotic estimates.

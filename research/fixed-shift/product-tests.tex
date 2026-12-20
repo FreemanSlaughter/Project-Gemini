@@ -1,0 +1,371 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Three product tests at distance two},
+pdfsubject={Conditional criteria for the minor-arc lower bound}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Product tests}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\C}{\mathcal C}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\tw}{\mathfrak S_2}
+\raggedbottom
+\begin{document}
+\tagline{Fixed-shift supplement \enspace / \enspace Companion to Part II}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+Three product tests at distance two\par}
+\vspace{5pt}
+One can restrict a missing estimate for the minor arcs to successors
+with two or three prime factors. A second test gives a credit for a
+specific class of triples. A third involves only pairs of composites.
+
+\sub{Counts and normalization}
+Write $I=[X,2X]\cap\mathbb Z$, $L=\log X$, $z=X^{1/8}$ and
+\[
+ \tw=2\prod_{p>2}\big(1-(p-1)^{-2}\big),\qquad M=\tw X/L^2,\qquad
+ \C(A,B)=\sum_n A(n)B(n+2).
+\]
+Here $p$ denotes a prime. All indicators vanish outside $I$. Write $f$
+for primes, $r_b$ for integers with least prime factor at least $X^b$,
+$r=r_{1/8}$ and $c=r-f$. Put $T=\C(f,f)$. For fixed $0<\eta<1/3$
+let $Y=X^{1/3-\eta}$. On $\mathbb R/\mathbb Z$ remove the arcs
+$\|\alpha-a/q\|\le Y/(qX)$ about reduced fractions with $q\le Y$.
+On the remainder $\mathfrak m$ put
+\[
+ \J=\int_{\mathfrak m}\left|\sum_n c(n)e^{2\pi i n\alpha}\right|^2
+             \cos(4\pi\alpha)\dd\alpha .
+\]
+Let $S_b=r_b\one_{\Omega\in\{2,3\}}$, counting factors with multiplicity.
+Write $B_b,C_b$ for the two parts of $\C(f,S_b)$, respectively.
+Let $D=\C(f,d_3)$ where $d_3$ indicates products of primes
+\[
+ q\ell s\in I,\qquad z\le q<\ell<X^{1/4},\qquad s>X^{1/2}.
+\]
+Each product counts once.
+
+\begin{result}
+\tagline{Three sufficient conditions}\\[2pt]
+Assume the analytic estimates of Part II specified below. For all
+sufficiently large $X$, any one condition in the middle column implies
+$\J\ge-0.94M$ at that $X$.
+\begin{center}
+\begin{tabular}{@{}clc@{}}
+\toprule
+Test & Open condition & Resulting lower bound for $\J/M$\\
+\midrule
+1 & $B_{1/5}+C_{1/5}\le 2M$ & $-0.93660$\\
+2 & $B_{1/4}+C_{1/4}-D\le M$ & $-0.92549$\\
+3 & $\C(c,S_{1/5})\ge6.044M$ & $-0.93927$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+\begin{openboxx}
+{\color{clay}\smallcap{Status}}\quad
+No condition is proved on an unbounded sequence. By Part II, Theorem~5,
+each would give $T>0.03421M$ there. The numerical checks certify the
+arithmetic only. The analytic arguments remain subject to review.
+\end{openboxx}
+
+\start{Keeping the prime on the left}
+Use $H(u)=u\omega(u)$ for Buchstab's function in this normalization,
+$h=H(8)$, $R_*=\C(r,r)/M$ and $R_-=\C(r,f)/M$.
+Part II \cite{II}, equation (1) and Theorems 2 and 5 give
+\begin{align*}
+ \J/M&=\C(c,c)/M-(h-1)^2+o(1)\\
+ &=R_*-R_--(h-1)^2-\C(f,c)/M+o(1),\\
+ R_*&>h^2-0.000123,\qquad R_-<4.50332.
+\end{align*}
+In particular, with $K=2h-1-0.000123-4.50332$,
+\[
+ \J/M\ge K-\C(f,c)/M-o(1).                                  \tag{1}
+\]
+The twin term has already canceled in $\C(f,c)=\C(f,r)-T$.
+
+\sub{Charging the discarded factors}
+Let $g_b=r-r_b$ and $j_b(n)=r(n)\sum_{z\le p<X^b,\,p\mid n}1$
+over distinct primes. Thus $g_b$ counts the presence of a mark and
+$j_b$ counts all marks. We prove below that, up to $o(1)$,
+\[
+ \C(f,j_{1/5})/M\le U_5<2.33830,\qquad
+ \C(f,j_{1/4})/M\le U_4<3.40537.                              \tag{2}
+\]
+Let $F=r_{1/5}\one_{\Omega=4}$. For $k=4,5$, a product of $k$ primes
+all at least $X^{1/k}$ in $I$ has each factor at most $2X^{1/k}$.
+There are $O(X/L^k)=o(M)$ such products by the prime number theorem,
+and more factors are impossible eventually. Hence
+\begin{align*}
+ \C(f,c)&\le B_{1/5}+C_{1/5}+\C(f,j_{1/5})+\C(f,F)+o(M),\\
+ \C(f,c)&\le B_{1/4}+C_{1/4}-D+\C(f,j_{1/4})+o(M).
+\end{align*}
+The second line uses $g_{1/4}+d_3\le j_{1/4}$ pointwise. The third
+prime exceeds $X^{1/2}$ automatically since the first two have product
+below $X^{1/2}$. No credit is needed for repeated factors.
+
+\sub{Four factors}
+For $m_A=(L/X)\sum_n A(n)$ the limiting mass of $F$ is
+\[
+ \lim m_F=\frac1{4!}\int_{\substack{u_i\ge a,\ \sum u_i=1\\a=1/5}}
+      \frac{\dd u_1\dd u_2\dd u_3}{u_1u_2u_3u_4}
+ \le \frac{(1-4a)^3}{144a^3(1-3a)}=\frac5{288}.
+\]
+Indeed, sum the prime number theorem on the last variable, with
+$u_i=\log p_i/L$, and use reciprocal prime summation on the first three.
+The boundary strip shrinks to a measure-zero face, with bounded density
+since $a>0$. Repeated primes cost $O(X^{1-a})$ by counting square
+multiples. The simplex has projected volume $(1-4a)^3/6$ and the
+product is minimized at a vertex by concavity of the sum of logarithms.
+
+\start{Two uses of the rough weights}
+Take $U^-\le r\le U^+$ from the proof of Part II, Theorem~5.
+With $g=g_{1/5}$, the estimates we need are
+\begin{align*}
+ m_{U^+}&\le h+0.011053+o_*(1),&
+ m_{U^-}&\ge h-0.011167-o_*(1),\\
+ E(U^+,F)&=o_*(1),& E(U^-,g)&=o_*(1),                       \tag{3}\\[-4pt]
+ E(A,B)&=\C(A,B)/M-m_A m_B .
+\end{align*}
+The mass bounds are those of Part II, pp.~15--16. The notation $o_*(1)$
+takes $X\to\infty$ first and then $\ep\downarrow0$.
+
+\sub{Extending the proof of Part II (11)}
+Keep the divisor weights on the left and take the population on the
+right, with residue $+2$. Put $w=X^{\ep^2}$, $\lambda=1/2-4\ep$.
+For $g$, subtract the two exact inclusion--exclusion expansions on
+$w$-rough integers. Only squarefree divisors with primes in $[w,X^{1/5})$
+and largest prime at least $z$ remain, each with coefficient $-\mu(e)$.
+Expose that largest prime. The reciprocal divisor sum is
+$O(\ep^{-2})$ by Mertens, and the unsigned population is bounded by
+$\one_{P^-\ge w}\tau$ on $I$, as on p.~14 of Part II.
+
+For $F$, order the four primes and expose the smallest. Remove repeated
+factors as on the preceding page. In both cases separate the prime
+intervals and product cutoff as on pp.~7 and 14 of Part II. For fixed
+$\ep$ the remaining product coefficients are bounded by the number
+of assignments of the boundedly many large factors. Coincident bins
+of ratio $1+L^{-K'}$ cost $O_\ep(XL^{-K'}+X/w)$ integers by fixing one
+prime and summing reciprocals of its possible neighbors. Divisor
+moments as in Part II absorb these errors and the repeated factors
+even against the weights. The exposed prime has Siegel--Walfisz and
+exponent $1/8-o(1)\le\nu\le1/4+o(1)$.
+
+The modulus side is unchanged. For the marked product exponent $v\le1/4$,
+use the capacities of Part II, p.~13,
+\[
+ (\nu-\delta_0,\ v,\ \ep+\lambda(1-v)-\nu+\delta_0),
+ \qquad \delta_0=\ep^2/4 .
+\]
+Both outer capacities after reserving $\ep$ are nonnegative since
+$\lambda(1-v)\ge3\lambda/4>1/4$ for small $\ep$. The last two expressions
+in Part II (3) are at most $1-4\ep+2\delta_0$ and this plus $4v$.
+Thus Part II (6) applies with slack. Both inputs are $w$-rough.
+The small-prime approximation and removal of common factors on p.~14
+apply unchanged, with polynomial losses in $1/\ep$ for the unsigned
+masses and no constant divisor term for $g$. This gives (3).
+
+\sub{Return to the first test}
+Since $f\le U^+$ and $F\ge0$, we have
+$\C(f,F)/M\le (h+0.011053)5/288+o(1)<0.07818$ eventually.
+Together with (1) and (2) this completes the four-factor deduction.
+
+\start{The marked upper sums}
+Write $P(s)=e^{-\gamma}sF_{\rm lin}(s)$ in Part II's notation.
+For $k=5,4$ respectively put
+\[
+ d_5(t)=4/7,\quad d_4(t)=\max\{3/5,(1+t)/2\},\qquad
+ U_k=\int_{1/8}^{1/k}\frac{P(8(d_k(t)-t))}{t(d_k(t)-t)}\dd t .
+\]
+Use the upper cofactor sieve of Part II, pp.~10--11 and 17--18, with
+a marked prime of exponent $t$. Keep the sifting exponent $1/8$.
+The mark is the unique largest modulus prime. Its local density is
+$1/(p-1)$, giving $\dd t/t$ after summation. The remaining level
+exponent tends to $d_k(t)-t$. For $k=5$ this is the $4/7$ argument
+of p.~18 restricted to a shorter range, with $2t<4/7$.
+For $k=4$ we give the grouping directly from Part II's method.
+We do not use its optional Volume 10 estimate.
+
+\sub{Extending the even case at total level $3/5$}
+Use the parameters $\rho,\delta,\kappa$ of Part II, Lemma~4.
+For $t\le(1-\rho)/5$, take total large-prime level exponent
+$(1-2\rho)3/5$ and divide the level by the mark. Normalize slot sizes
+by $b'=(1-\rho)/7.5$. Prepending the mark to the upper sieve gives
+a decreasing list with
+\[
+ s_1\le1.5,\qquad s_2\le1,\qquad
+ \sum_{i<j}s_i+3s_j\le4.5\quad(j\ \text{even}).
+\]
+Indeed $s_2\le(1/8)/b'<1$. The square bounds at every slot follow
+by order from the preceding even cube for odd $j>1$, and directly
+otherwise. The first-slot cap here exceeds $0.96$ in Part II, Lemma~3.
+
+As in its proof, use provisional capacities $(m,2,3-m)$ for
+$0\le m\le2.5$. By symmetry of the outer groups assume $m\le1.5$
+for the placement only. It suffices to fit the prefix above $1/2$
+or reach a middle load in $[1.5,2]$ earlier. Restore the outer order
+and use the first crossing and square rule on p.~5 of Part II.
+For at most two large slots put the first in the larger outer group
+and the second in the middle. With at least three, if $s_1+s_2\le2$
+the even-case proof there works verbatim. Indeed a sum below $1.5$
+gives $s_2<0.75$. Use the first three in the middle if they fit.
+Otherwise the sixth cube forces $s_6<1/2$ if present. Put the first
+two in the middle and the next at most three in the outer groups,
+which have combined free space $>1.5$ before each placement.
+
+\sub{The extra case $s_1+s_2>2$}
+If $s_4$ is absent or at most $1/2$, put $s_1$ in the larger outer
+group and $s_2,s_3$ in the middle. Otherwise $s_1>1$ and $s_4>1/2$.
+If $s_1+s_4\le2$, use these two in the middle. Slots 2 and 3 fit
+together in the larger outer group for $m<1$, and one in each for
+$m\ge1$. If $s_1+s_4>2$, the fourth cube gives
+\[
+ s_2+s_3+2s_4\le4.5-s_1-s_4<2.5,\qquad
+ 1.5<s_2+s_3+s_4<2 .
+\]
+Put $s_1$ in the larger outer group and slots 2--4 in the middle.
+Thus every case fits or crosses in time, in the original slot order.
+
+\start{Completing the distribution argument}
+For clarity, after restoring the outer order, stop when the second
+load reaches $1.5$ or the third reaches $2.5-m$, including at the start.
+Freeze the crossing group at its load. This gives capacities
+$(m,y,4.5-m-y)$ with $1.5\le y\le2$ and the other loads still fit.
+The square bounds place the suffix in the two unfrozen groups.
+If the prefix ends first, feed slots $\le1/2$ into the middle until
+crossing or exhaustion, taking $y=1.5$ if no crossing occurs.
+These are the capacities on p.~6 of Part II. The cap $m=2.5$ uses the same two-group
+square rule, so Lemma~4's proof applies. Split bins at the transition
+and at $z$. The upper endpoints obey the indicated slot caps.
+As on p.~10, the gap between $(1-2\rho)3/5$ and $(1-\rho)3/5$
+absorbs the $o(1)$ change in the cubic inequalities on a retained box.
+
+\sub{Larger marks}
+For $(1-\rho)/5<t\le1/4$ use remaining level exponent
+$W=(1-t)/2-2\rho$. Place the mark in group two. For each intermediate
+variable $2\delta\le\nu\le1/3+\delta$ split the cofactor slots by their
+successive square bounds into capacities
+$\nu-\delta$ and $W-\nu+\delta$ in groups one and three.
+Both are positive for small $\rho$ since $W\ge3/8-2\rho$.
+Adding the small divisor to group three gives
+\[
+ e_1\le\nu-\delta,\quad
+ 2\nu+e_2+2e_3\le 1-4\rho+2\delta+2\kappa,\quad
+ 2\nu+5e_2+2e_3\le 1-4\rho+2\delta+2\kappa+4t .
+\]
+These have fixed slack in Part II (3). More precisely take $t$ at the
+upper endpoint of each mark bin, use that value to set $W$, and allow
+$\rho$ extra in the last capacity for slot rounding, still leaving
+slack. The product coefficients separate as in Part II (6).
+
+In the case with no intermediate variable on pp.~8--9, the modulus
+is at most $X^{5/8}$ since $t+W+\kappa\le5/8$. Replacing $31/51$
+there by $5/8$ still gives $10\delta+(5/8)(3/2+\ep)<1$ for small
+parameters. The small-divisor and discarded-box estimates on p.~10
+are unchanged, since the marks have bounded reciprocal sum and are
+recoverable. Thus the prime decomposition and local upper sieve on
+pp.~6--11 give (2) after sending the losses to zero. The transition
+interval below $1/5$ shrinks to zero with bounded local integrand.
+
+\sub{The composite-pair test}
+Since $c\ge S_{1/5}+g$ with disjoint summands and $0\le g\le j_{1/5}$,
+(3) and $m_g=h-H(5)+o(1)$ give
+\begin{align*}
+ \C(c,c)&\ge\C(c,S_{1/5})+\C(r,g)-\C(f,g),\\
+ \C(r,g)/M&\ge\C(U^-,g)/M\ge(h-0.011167)(h-H(5))-o(1).
+\end{align*}
+Consequently
+\[
+ \J/M\ge\C(c,S_{1/5})/M+
+ (h-0.011167)(h-H(5))-U_5-(h-1)^2-o(1).
+\]
+This argument uses only the constant-level branch of (2).
+
+\start{Directed arithmetic and predictions}
+\texttt{check\_products.py} uses the
+recurrence in \texttt{certify\_fixed.py}. For $s\ge1$ it starts
+with $P=2,Q=0$ through $2$, then integrates
+\[
+ P'(s)=Q(s-1)/(s-1),\quad Q'(s)=P(s-1)/(s-1),\quad H=(P+Q)/2 .
+\]
+On each step of length $1/182000$ use opposite endpoints for the
+nondecreasing numerator and denominator, rounding outwards in units of
+$10^{-14}$. For (2) take mesh $1/200000$. The argument $8(d_k(t)-t)$
+decreases, so round its left value up to a recurrence node and bound
+the two denominator factors below at opposite ends.
+\[
+ 4.49166660\le h\le4.49168514,\qquad
+ 2.80726771\le H(5)\le2.80727698 .
+\]
+The following lower bounds use the full enclosures before display
+rounding. Strict slack absorbs the vanishing errors.
+\begin{center}
+\begin{tabular}{@{}clc@{}}
+\toprule
+Test & Constant added to the signed normalized count & Lower bound\\
+\midrule
+1 & $K-U_5-(h+0.011053)5/288$ & $1.06340$\\
+2 & $K-U_4$ & $0.07451$\\
+3 & $(h-0.011167)(h-H(5))-U_5-(h-1)^2$ & $-6.98327$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Subtract the tested count divided by $M$ in rows 1 and 2 and add it
+in row 3. This proves the implications on the first page.
+
+\sub{Scale of the open estimates}
+Under independent densities after the local factor $\tw$, the three
+left sides divided by $M$ would be approximately $1.7924$, $0.8676$
+and $6.2584$. These predictions play no role in the proof.
+The prime product calculation on p.~2 gives respective model values
+$A$, $H(4)-1-B$ and $(h-1)A$, where
+\begin{align*}
+ A&=\log4+\int_{1/5}^{1/3}\log\frac{1-2u}{u}\frac{\dd u}{u(1-u)},\\
+ B&=\int_{1/8}^{1/4}\log\frac{1-2u}{u(3-4u)}\frac{\dd u}{u(1-u)} .
+\end{align*}
+Here $\log4$ integrates the semiprime density. For triples integrate
+the middle exponent from $u$ to $(1-u)/2$ in $A$ and to $1/4$ in $B$.
+Both integrands decrease, so endpoint rectangles of width $1/600000$
+suffice. The checker bounds log ratios by lower and upper reciprocal
+sums and uses the positive odd-power series for $\log4$ with geometric
+tail. Run \texttt{python3 -B check\_products.py} in the source directory.
+
+\begingroup\small
+\begin{thebibliography}{1}
+\bibitem{II} Project Gemini. \emph{A lower bound for the distance-two minor arcs}.\\
+Fixed-shift supplement, Part II. \texttt{lower-bound.tex}, pp.~1--18.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,3 @@
+First gains confirmed on grid 1/115515
+Both mass errors and both transfer errors confirmed.
+The multidimensional gain bounds are taken from the C++ calculation.

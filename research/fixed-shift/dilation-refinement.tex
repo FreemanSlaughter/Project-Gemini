@@ -1,0 +1,487 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=.94in,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{microtype,xcolor,fancyhdr,titlesec,booktabs}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{muted}{HTML}{4D6170}
+\definecolor{clay}{HTML}{923F20}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Presieving the dilation moment at distance two}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\footnotesize\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\labeltext{Project Gemini}\quad\color{muted}\sffamily\small Fixed shift at distance two}
+\fancyhead[R]{\color{muted}\sffamily\small Dilation appendix}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize\status}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!45}\leaders\hrule height .45pt\hfill}}
+\newcommand{\status}{Classical estimates \quad / \quad The moment test remains open}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{teal}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=#1!5,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=6pt,after skip=6pt}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\SSS}{\mathfrak S}
+\newcommand{\D}{\mathcal D}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\R}{\mathcal R}
+\newcommand{\B}{\mathcal B}
+\newcommand{\A}{\mathcal A}
+\newcommand{\E}{\mathcal E}
+\newcommand{\e}{\mathrm e}
+\newcommand{\negpart}[1]{(#1)_{-}}
+\newcommand{\ee}{\gamma_{\!E}}
+\raggedbottom
+\begin{document}
+{\color{teal}\labeltext{Research appendix \quad / \quad Part II, Proposition 7}}\par
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont
+Presieving the dilation moment\par}
+\medskip
+Let $T$ count primes $p\in[X,2X-2]$ with $p+2$ prime. Write
+\[
+ L=\log X,\qquad \SSS=2\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right),
+ \qquad M=\SSS X/L^2 .
+\]
+Write $\pr$ for the primes, $\ell$ for a prime and $P^-,P^+$ for least
+and greatest prime factors, with $P^-(1)=\infty$, $P^+(1)=1$.
+Put $K=\sqrt X\,\e^\Delta$, $y=\e^b$, $u=L/b$. Our general range is
+\begin{equation}
+ b,u\longrightarrow\infty,\qquad \Delta=o(L),\qquad
+ \frac{\Delta}{b\log u}\longrightarrow\infty .
+\end{equation}
+For $1<m\le K$ odd, set $H_m(y)=0$ if $P^-(m)\le y$, and otherwise put
+\[
+ H_m(y)=\sum_{\substack{X+2\le mk\le2X,\ mk-2\in\pr\\P^-(k)>y}}\mu(k),
+ \qquad
+ \D_-(y,K)=\frac{L^4}{\SSS^2 X^2}\sum_m m\log m\,\negpart{H_m(y)}^2 .
+\]
+Here $v_-=\max(0,-v)$ and $\D(y,K)$ uses $|H_m(y)|^2$ instead.
+Every successor $mk$ is composite. All unqualified sums over $m$ use the
+range above.
+
+\begin{result}
+\textbf{Classical reduction.} Under (1), unconditionally,
+\begin{align}
+ \frac TM&=1+\frac L{\SSS X}\sum_m\log m\,H_m(y)+o(1),\label{eq:main}\\
+ \frac TM&\ge 1-\left(\frac1{\sqrt{8\e^\ee}}+o(1)\right)
+              \sqrt{\frac{\D_-(y,K)}b}+o(1).                    \label{eq:test}
+\end{align}
+Here $\ee$ is Euler's constant. In particular $\D_-(y,K)\le11.95b$
+along an unbounded sequence would give $T/M>0.084$ there eventually.
+The required moment bound is open.
+\end{result}
+
+\sub{Connection to the minor arcs}
+For clarity, $c$ indicates composites in $[X,2X]$ with least prime factor
+at least $X^{1/8}$. With $Y=X^{1/3-\eta}$, $0<\eta<1/3$, delete from the
+circle the arcs of radius $Y/(qX)$ about reduced $a/q$ with $q\le Y$.
+Then $\J$ integrates $|\sum_n c(n)\e^{2\pi i n\alpha}|^2\cos(4\pi\alpha)$
+over the remainder. Only for this application we assume the earlier
+Part II transfer $(T-\J)/M<1.02336$ \cite{II}. Thus $T/M\ge0.08336$
+suffices for $\J\ge-0.94M$. The auxiliary $y$ never changes $c$.
+
+Sections 1--3 prove the classical assertions. Sections 4--7 treat the
+original moment with $y=2$ under a separate comparison hypothesis.
+
+\start{Sifting before the convolution split}
+Write $N=p+2$ and $I=[X,2X-2]$. The upper-bound sieve gives $T\ll M$
+\cite{FI}. Hence
+\[
+ \sum_{\substack{p\in I,\ p\in\pr\\P^-(N)>y}}\Lambda(N)
+ =LT+O(T+\sqrt X L^2)=LT+o(X/L).
+\]
+Indeed every prime $N$ survives, and the remaining support consists of
+higher prime powers. Use $\Lambda(N)=\sum_{mk=N}\mu(k)\log m$.
+The part $m\le K$ is precisely the sum in \eqref{eq:main}. For $m>K$
+we have $k\le 2X/K$, $P^-(k)>y$, and $p>Kk-2$.
+
+\sub{Distribution and sieve errors}
+Let $D_0=\e^{\Delta/2}$, $s=\log D_0/b$, and
+$V(y)=\prod_{2<\ell\le y}(1-1/(\ell-1))\asymp 1/b$.
+For $k\le2X/K$ with $P^-(k)>y$ and $I'\subset I$ an interval, count primes $p\in I'$ with $k\mid N$
+and $P^-(N)>y$. The fundamental lemma of the dimension-one sieve
+\cite{FI,IK} gives
+\[
+ \frac{V(y)}{\ph(k)}\int_{I'}\frac{\dd t}{\log t}
+ +O\left(\frac{X V(y)}{L\ph(k)}\e^{-c_0s}
+  +\sum_{\substack{d\le D_0\\d\mid\prod_{2<\ell\le y}\ell}} E_{kd}\right),
+\]
+with $c_0>0$ absolute. Here $E_q$ is the supremum over subintervals of $I$
+of the absolute prime-count discrepancy at $-2\bmod q$ from the logarithmic
+integral divided by $\ph(q)$. The local densities $1/(\ell-1)$ satisfy
+the dimension-one product bound by Mertens. The prime 2 is automatic.
+All moduli are odd, and $(k,d)=1$.
+
+Insert $\log((p+2)/k)$ on $p>Kk-2$ by partial summation at cost $O(L)$.
+Each modulus $kd$ occurs once, since its part supported on primes up to
+$y$ is exactly $d$. Moreover $kd\le 2\sqrt X\,\e^{-\Delta/2}$, below
+$\sqrt X/L^A$ for every fixed $A$ by (1), since
+$b\log u\gg\log b+\log u=\log L$. Bombieri--Vinogradov with maximal
+endpoints \cite[Exercises 20 and 24]{BV} gives total error $o(X/L)$.
+By an Euler product,
+$\sum_{k\le2X/K,\ P^-(k)>y}1/\ph(k)\ll L/b$.
+Thus the first error divided by $X/L$ is $O(u^2\e^{-c_0s})=o(1)$.
+
+\sub{The remaining main term}
+Up to $o(X/L)$ the large-$m$ contribution equals
+\[
+ \int_I V(y)\sum_{\substack{k<(t+2)/K\\P^-(k)>y}}
+   \frac{\mu(k)}{\ph(k)}\log\frac{t+2}{k}\,\frac{\dd t}{\log t}.      \tag{4}
+\]
+Replacing $k<Z=(t+2)/K$ by $k\le Z$ changes the inner expression by
+at most $V(y)\log K/\ph(Z)=o(1)$ when $Z$ is integral and zero otherwise.
+We next show that the integrand before $\dd t/\log t$ is uniformly
+$\SSS+o(1)$. The same argument works for $y=2$, $\Delta=\sqrt L$,
+by omitting the sieve and using Bombieri--Vinogradov directly.
+
+\start{The Euler product at a moving endpoint}
+Let $Z=(t+2)/K$, so $\log Z\sim L/2$. For $\Re z>0$, put $v_\ell=\ell^{-1-z}$.
+Then
+\[
+ \sum_{P^-(k)>y}\frac{\mu(k)}{\ph(k) k^z}=\frac{G_y(z)}{\zeta(1+z)},\qquad
+ G_y(z)=\prod_{\ell\le y}(1-v_\ell)^{-1}
+ \prod_{\ell>y}\left(1-\frac{v_\ell}{(\ell-1)(1-v_\ell)}\right).
+\]
+At zero each odd prime in $V(y)G_y(0)$ gives
+\[
+ \frac{1-1/(\ell-1)}{1-1/\ell}=1-\frac1{(\ell-1)^2}.
+\]
+The factor at 2 is 2. Thus $V(y)G_y(0)=\SSS$ exactly.
+
+Write $G_y(z)=\sum g_y(a)a^{-z}$ and $\beta=\max(1,b)$. Its coefficients
+are the convolution of $\one_{P^+(d)\le y}/d$ (including $d=1$) with
+$r_y$ from the second product. Expansion gives
+$\sum |r_y(h)|h^{1/4}\ll1$, since the local excess is $O(\ell^{-7/4})$.
+Mertens and $\sum_{\ell\le y}\log\ell/\ell\ll\beta$ therefore give
+\[
+ \sum_a |g_y(a)|a^{1/(4\beta)}\ll\beta .                       \tag{5}
+\]
+Indeed $\ell^{1/(4\beta)}-1\ll(\log\ell)/\beta$ for $\ell\le y$.
+
+\sub{A local estimate for the sharp cutoff}
+Uniformly for $X^{1/5}\le W\le 2X$ we have
+\[
+ \sum_{W/\e<a\le W}|g_y(a)|\ll(\beta/L)^2.                    \tag{6}
+\]
+In the convolution, $h>X^{1/10}$ costs $O(\beta X^{-1/40})$.
+For smaller $h$, smooth $d$ in this interval after division by $h$
+have $\log d\gg L$. Use the identity
+\[
+ (\log d)^2=\sum_{ij\mid d}\Lambda(i)\Lambda(j)
+              +\sum_{i\mid d}\Lambda(i)\log i .
+\]
+It follows by expanding $\log d=\sum_{i\mid d}\Lambda(i)$ and then
+$\log d=\log i+\log(d/i)$. After fixing $i,j$ or $i$, the remaining
+variable has reciprocal mass $O(1)$ in an interval of ratio $\e$.
+The two bounds follow from
+$\sum_{\ell\le y,\ j\ge1}(\log\ell)/\ell^j\ll\beta$ and
+$\sum_{\ell\le y,\ j\ge1}j(\log\ell)^2/\ell^j\ll\beta^2$.
+Thus $\sum_{D/\e<d\le D,\ P^+(d)\le y}1/d\ll\beta^2/L^2$ for
+$\log D\gg L$. Summing $|r_y(h)|$ proves (6).
+
+\sub{Why the extra logarithm is harmless}
+Set $A(v)=\sum_{j\le v}\mu(j)/j$ and $B(v)=\sum_{j\le v}\mu(j)\log(v/j)/j$.
+The prime number theorem with classical remainder gives
+$|A(v)|+|B(v)-1|\ll_C(1+\log v)^{-C}$ for $v\ge1$, by partial summation
+and $(1/\zeta)'(1)=1$. The sum in (4) including $V(y)$ is
+\[
+ V(y)\sum_{a\le Z}g_y(a)\big[B(Z/a)+(\log K)A(Z/a)\big].
+\]
+For $a\le\sqrt Z$ the bracket is $1+O(L^{-2})$. The tail of the
+$B$ term and of the constant extension is $O(\e^{-cL/\beta})$ by (5).
+For the $A$ term group $\log(Z/a)$ in unit intervals and use (6).
+Here $\sqrt Z>X^{1/5}$ eventually. The cost is
+$\ll (L/\beta)(\beta/L)^2\sum_{j\ge0}(1+j)^{-2}=o(1)$.
+This proves (4) has value $(\SSS+o(1))X/L$, hence \eqref{eq:main}.
+
+\start{The one-sided criterion and its cost}
+The coefficient in Cauchy--Schwarz comes from
+\[
+ W_y=\sum_{\substack{1<m\le K\\P^-(m)>y}}\frac{\log m}{m}
+ \sim \frac{\e^{-\ee}}{2b}(\log K)^2\sim\frac{\e^{-\ee}L^2}{8b}.
+\]
+Indeed for fixed $0<\delta<1/2$ and $X^\delta\le t\le K$, apply the
+fundamental lemma to integers at level $\sqrt t$. The count up to $t$
+is $(1+o_\delta(1))t\e^{-\ee}/b$ uniformly by Mertens, since
+$\log t/b\to\infty$ and the rounding error is $O(\sqrt t)$.
+Partial summation gives the stated integral above $X^\delta$.
+Below it the contribution is $\ll\delta L\prod_{y<\ell\le X^\delta}
+(1-1/\ell)^{-1}\ll\delta^2 L^2/b$ for large $X$. Let $\delta\downarrow0$.
+
+Discard positive summands in \eqref{eq:main} and apply Cauchy--Schwarz.
+The loss is at most $\sqrt{W_y\D_-(y,K)}/L$, giving \eqref{eq:test}.
+For the transfer, $1-0.08336=0.91664$, and
+\[
+ 8\e^\ee(0.91664)^2>11.97,\qquad
+ 1-\sqrt{11.95/(8\e^\ee)}>0.0842 .
+\]
+The weaker $0.084$ in the statement leaves room for the vanishing errors.
+
+\sub{How far the cutoff can move}
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Choice & $\Delta=\log(K/\sqrt X)$ & $b=\log y$\\
+\midrule
+Original $K$ & $\sqrt L$ & $\sqrt L/(\log L)^2$\\
+Larger presieve & $L/\log L$ & $L/(\log L)^3$\\
+Arbitrarily slow $u\to\infty$, $u=o(L)$ & $L/\sqrt u$ & $L/u$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All three choices satisfy (1). In the last line $s=\sqrt u/2$, while
+(6) avoids a potential error $L\e^{-cu}$ from a global tail bound.
+The result does not authorize bounded $u$, in particular $y=X^{1/8}$.
+
+\sub{The unsigned estimate still falls short}
+For rough $m$, put $N_m=X/m\ge X^{2/5}$ eventually. Sieve $k$ for
+$P^-(k)>y$ and $mk-2$ prime. For odd primes up to $X^{1/100}$
+exclude $2/m$ when defined, and up to $y$ exclude zero as well.
+Here $y<X^{1/100}$ eventually and the two classes are distinct.
+The upper sieve of dimension at most two, uniformly in $m$, \cite{FI}, at level $X^{1/4}$ with total rounding cost
+$O(X^{1/4+o(1)})$, gives
+\[
+ |H_m(y)|\ll \frac{X}{mLb}\frac{m}{\ph(m)},\qquad
+ \D(y,K)\ll\frac{L^4}{b^3}=b u^4 .
+\]
+Indeed the local product costs $\ll(m/\ph(m))/(Lb)$, and
+$\sum_{m\le K,\ P^-(m)>y}(m/\ph(m))^2/m\ll L/b$ by the Euler product
+with factors $1+1/\ell+O(\ell^{-2})$. The gap in scale is $u^4$.
+Presieving changes both variables inside the square. Equation \eqref{eq:main}
+controls a signed sum and gives no comparison of the two second moments.
+
+\clearpage
+\renewcommand{\status}{Conditional on the marked prime comparison (H)}
+\section{A conditional refinement for the original moment}
+From now on $K=\sqrt X\,\e^{\sqrt L}$, $H_m=H_m(2)$ and $\D=\D(2,K)$.
+For the prime condition $mk-2\in\pr$, oddness of $k$ is automatic.
+Equation \eqref{eq:main} holds here by Sections 1--2. We retain the
+normalization of Part II throughout.
+
+\sub{The precise hypothesis}
+Fix $c_1\ge2$, $0<\vartheta<1/2$ and
+$0<\kappa<\min(\vartheta,(1-2\vartheta)/3)$. Use all the prime bands
+\[
+ \mathcal P_i=(\e^{v_i},\e^{c_1v_i}]\cap\pr,\qquad
+ v_1=L^\kappa,\quad v_{i+1}=8c_1v_i,\quad c_1v_i\le L^\vartheta .
+\]
+For a set $F$ of $r$ indices let $\A_F$ be the products of one prime
+from each selected band. Set
+\[
+ \Lambda_w(n)=\prod_{\ell\le w}\left((1-1/\ell)^{-1}\one_{\ell\nmid n}\right),
+ \qquad E(n)=\Lambda(n)-\Lambda_w(n).
+\]
+\begin{result}[clay]
+\textbf{Hypothesis (H).} For accuracy $A=50$ there are a fixed positive
+integer $r$ and a fixed $B>0$ such that, with $w=L^B$,
+\[
+ \left|\sum_{X<n\le2X} E(n)
+ \sum_{\substack{ah=n+2\\a\in\A_F}}\xi(a)G(h)\right|
+ \ll XL^{-A}.                                                    \tag{H}
+\]
+This must hold uniformly in $F$, $\xi(a)=\prod_{\ell\mid a}\xi(\ell)$
+with $|\xi(\ell)|\le1$, and arbitrary $|G(h)|\le\tau(h)$, where
+$\tau$ is the divisor function.
+\end{result}
+This is the prime comparison in Hughes \cite[Lemma 15 and (2.2)]{H}
+specialized to $C=2$, leading coefficient 1, shift $+2$, and the standard
+start. The cited version permits $L^B\le w\le\exp(L^{1-\kappa})$.
+We checked the statement in version 1 and take it as a hypothesis here.
+No independent verification of its proof is claimed.
+
+\sub{What the hypothesis buys}
+Call an integer \emph{rich} if it has factors in at least $r$ distinct
+bands, and \emph{poor} otherwise. Denote these sets by $\R,\B$. Split
+$H_m=H_m^\R+H_m^\B$ according to $k$. Put
+\[
+ \gamma=(\vartheta-\kappa)\frac{\log c_1}{\log(8c_1)}.
+\]
+We will remove rich $k$ from the square and rich $m$ from the signed sum.
+In particular, for each fixed $0<\epsilon<1/2$, choosing $\gamma>1/2-
+\epsilon/2$ makes $\D\ll L^{1/2-\epsilon}$ sufficient for $T/M=1+o(1)$.
+With only the negative part one obtains $T/M\ge1-o(1)$. Neither moment
+estimate is established here.
+
+\start{Extracting factors on either side}
+We claim under (H) that
+\[
+ \sum_m |H_m^\R|\ll XL^{-20},\qquad
+ \left|\sum_{m\in\R}\log m\,H_m\right|\ll XL^{-20}.             \tag{7}
+\]
+The first assertion allows an arbitrary bounded coefficient on $m$.
+In the second, we separate the multiplier weight across its factors.
+
+\sub{Exact counting away from squares}
+Write $\omega_i(d)$ for the number of distinct prime factors in band $i$.
+Following Hughes \cite[Lemma 14]{H}, put
+\[
+ \rho_F(d)=\prod_{i\in F}\frac1{1+\omega_i(d)}
+       \prod_{\substack{j<\max F\\j\notin F}}\one_{\omega_j(d)=0}.
+\]
+If no band prime divides $v$ twice, then
+$\one_{\R}(v)=\sum_F\sum_{a\mid v,\ a\in\A_F}\rho_F(v/a)$.
+Only the first $r$ occupied bands can contribute, and the denominators
+cancel the numbers of choices. Even on squares each inner sum is at most
+one. Pairs $mk\le3X$ with a squared band prime dividing $m$ or $k$ number
+$\ll XL\sum_{\ell>\exp(L^\kappa)}\ell^{-2}$ by harmonic summation.
+This absorbs all fixed powers of $L$, including the cost of summing
+$O((\log L)^r)$ choices of $F$.
+
+\sub{Removing the prime logarithm on the original block}
+Use $X<n\le2X$, $n=mk-2$. The change of endpoints costs $X^{o(1)}$
+by the divisor bound, and prime powers of exponent at least two cost
+$X^{1/2+o(1)}$. To apply (H) with $1/\log n$, take a smooth compactly
+supported cutoff equal to one on $[0,1]$ in $v=\log((n+2)/X)$ and
+multiply it by $1/\log(X\e^v-2)$. Its Fourier transform has $L^1$ norm
+$O(1/L)$ by two integrations by parts. Each frequency inserts
+$X^{-it}a^{it}h^{it}$, admissible in (H). This avoids an assumption of
+uniformity over shorter prime intervals.
+
+For the first estimate dualize with $|\alpha_m|\le1$ and write $k=ad$.
+Outside the discarded squares, $\mu(ad)=(-1)^r\mu(d)$. Before the
+Fourier twists the coefficient at $h$ is
+\[
+ G(h)=(-1)^r\sum_{\substack{md=h\\1<m\le K,\ m\ {\rm odd}}}
+             \alpha_m\mu(d)\rho_F(d),
+ \qquad |G(h)|\le\tau(h).
+\]
+For the second write $m=ad$. Separate $\one_{1<m\le K}\log m$ into
+phases $m^{it}$ with total Fourier cost $O(L^2)$. Convolve
+$v\one_{[\log(3/2),\log(\lfloor K\rfloor+1/2)]}(v)$ with a smooth even
+probability bump of radius $1/(100K)$. At $v=\log m$ this preserves
+integer values and gives transform $\ll\min(L^2,L/|t|)(1+|t|/K)^{-2}$.
+Now $\xi(a)=a^{it}$ and $G(h)=\sum_{dk=h,\ d\ {\rm odd}}d^{it}\rho_F(d)\mu(k)$.
+Thus (H) replaces the prime indicator in both sums by
+$\Lambda_w(mk-2)/\log(mk-2)$ with error $O(XL^{-30})$.
+
+\start{Cancellation in the comparison model}
+We prove a classical estimate uniform in the odd multiplier $m$. Write
+$N=X/m\ge X^{2/5}$. For $U$ equal to all positive integers or $\R$,
+\[
+ \sum_{\substack{X<mk-2\le2X\\k\in U}}
+ \frac{\mu(k)\Lambda_w(mk-2)}{\log(mk-2)}\ll_C N L^{-C}          \tag{8}
+\]
+for every fixed $C$. Summing with $C=25$ completes (7).
+
+\sub{Restrictions on the cofactor}
+The poor indicator is a sum over sets of fewer than $r$ occupied bands.
+Require avoidance outside each set, then expand the required occupancies
+inside it by inclusion-exclusion. Thus $\one_U$ is a linear combination
+of $O_r((1+\log L)^r)$ avoidance indicators with signs. Each asks for
+$(k,P)=1$ where $P$ is a product of band primes. Include 2 in $P$ since
+the model requires odd $k$.
+
+For the remaining model primes $2<\ell\le w$ use Bonferroni through
+$J=\lceil C_1\log L\rceil$ factors. The absolute truncation error before
+normalization is at most
+\[
+ \ll N\frac{(\sum_{\ell\le w}1/\ell)^J}{J!}+O(w^J)
+ \ll_{C} NL^{-C-10}
+\]
+for sufficiently large fixed $C_1$. Indeed each squarefree $q$ from
+these primes gives at most $O(N/q+1)$ solutions to $mk\equiv2\bmod q$,
+and none if $(q,m)>1$. The model normalizer is $O(\log w)$.
+The retained moduli satisfy $q\le Q=w^J=\exp(O((\log L)^2))$ and
+each occurs once. All nonempty conditions give reduced classes.
+
+\sub{The raw M\"obius sum in reduced classes}
+For $V\ge X^{1/4}$, $V\le 4X$, we use
+\[
+ \sum_{q\le Q}\max_{(a,q)=1}\max_{v\le V}
+ \left|\sum_{\substack{j\le v\\j\equiv a\bmod q}}\mu(j)\right|
+ \ll_D V L^{-D} .                                               \tag{9}
+\]
+The discrepancy from the coprime average is the M\"obius form of
+Bombieri--Vinogradov \cite[Theorem 17 and Exercises 20--21]{BV}.
+For the average itself use
+$\mu(j)\one_{(j,q)=1}=(\mu*\one_{\mathcal S(q)})(j)$,
+where $\mathcal S(P)$ consists of integers supported on primes dividing $P$.
+For any $P$ with primes $\le\exp(L^\vartheta)$, Mertens as in (5) gives
+\[
+ \sum_{d\in\mathcal S(P)}d^{-1+1/(4L^\vartheta)}\ll L^\vartheta .
+\]
+This covers $P=q$ eventually. Terms $d>V^{1/4}$ cost
+$\ll V L^\vartheta\exp(-cL^{1-\vartheta})$. For $v>\sqrt V$
+use the prime number theorem for $\mu$ at $v/d$ on the rest.
+For $v\le\sqrt V$ use the trivial bound. Sum with $1/\ph(q)$ to get (9).
+
+Finally apply the same convolution with $P$ from the avoidance condition.
+For $d\le N^{1/4}$ invert $d$ modulo $q$ when coprime, discarding empty
+classes. Use (9) at $3N/d$, partial summation for $1/\log(mk-2)$ and
+$\sum_{d\in\mathcal S(P)}1/d\ll L^\vartheta$. The larger $d$ cost
+$\ll Q N L^\vartheta\exp(-cL^{1-\vartheta})$ even by summing trivially
+over $q$. Taking $D$ sufficiently large proves (8).
+
+\start{What survives the square}
+For $U,V\in\{\R,\B,\mathbb N\}$ write
+$\D_{U,V}=L^4(\SSS X)^{-2}\sum_{m\in U}m\log m\,|H_m^V|^2$,
+where $H_m^{\mathbb N}=H_m$. A superscript $-$ on $\D$ retains the
+negative part only. The first estimate of (7) and $|H_m^\R|\ll X/m$
+give $\D_{\mathbb N,\R}\ll L^{-15}$. Since $\D_{\mathbb N,\B}\ll L^6$
+trivially, Cauchy--Schwarz gives
+\[
+ \D=\D_{\mathbb N,\B}+O(L^{-9/2}).
+\]
+The diagonal $k=l$ is $O(L^5 K/X)$ even without restrictions. Thus the
+\emph{signed aggregate} of off-diagonal terms with $k$ or $l$ rich is
+$o(1)$. The second estimate of (7) only removes rich $m$ before squaring.
+
+\sub{Size of the exceptional set}
+Put $F_L=L^{-\gamma}(1+\log L)^r$. Mertens gives
+$\sum_i\sum_{\ell\in\mathcal P_i}1/\ell=\gamma\log L+O(1)$.
+Permit at most $r-1$ exceptional bands and exclude all other band primes.
+Each exception changes the product by a bounded factor. Summing over
+choices, the Euler product as in Section 3 gives
+\[
+ \sum_{m\in\B}\frac{(m/\ph(m))^2}{m}\ll L F_L,\qquad
+ |H_m^\B|\ll\frac{X F_L}{L\ph(m)} .
+\]
+For the second bound sieve $k$ as in Section 3, excluding zero at the
+nonexceptional band primes and $2/m$ at odd primes up to $X^{1/100}$
+when defined. Where both apply $1-2/\ell\le(1-1/\ell)^2$.
+When $\ell\mid m$ omit only the prime condition there. Thus
+$\D\ll L^4 F_L^2$ and $\D_{\B,\B}\ll L^4 F_L^3$.
+
+\begin{result}
+By (7) and \eqref{eq:main}, only $m,k\in\B$ are needed in the signed sum.
+Cauchy--Schwarz with $\sum_{m\in\B}(\log m)/m\ll L^2 F_L$ gives
+\[
+ \left|\frac TM-1\right|\ll\sqrt{F_L\D_{\B,\B}}+o(1),\qquad
+ \frac TM\ge1-O\!\left(\sqrt{F_L\D^-_{\B,\B}}\right)-o(1).
+\]
+One may equally keep all $k$ by the second part of (7). For the choice
+on page 5, $F_L L^{1/2-\epsilon}=o(1)$, proving both implications there.
+The ratio of the unsigned bound $L^4 F_L^3$ to the sufficient scale
+$1/F_L$ is $L^4 F_L^4\ge L^2$. This compares estimates only. No lower
+bound for the actual residual moment follows.
+\end{result}
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{II} Project Gemini. \emph{A lower bound for the distance-two minor arcs}.
+Part II, Theorem 5 and Proposition 7, pp.~19--20 for the original moment.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro}.
+AMS Colloquium Publications 57 (2010).
+\bibitem{IK} H.~Iwaniec and E.~Kowalski. \emph{Analytic Number Theory}.
+AMS Colloquium Publications 53 (2004).
+\bibitem{BV} T.~Tao. \href{https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/}{\emph{254A, Notes 3. The large sieve and the Bombieri--Vinogradov theorem}} (2015), \S3.
+\bibitem{H} S.~D.~Hughes. \href{https://arxiv.org/abs/2612.15815v1}{\emph{Two-point Chowla and multiplicative functions at shifted primes}}.
+arXiv:2612.15815v1 (2026), \S2, Lemmas 14--15 and (2.2).
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,3 @@
+Exact expansions on multisets without small factors 48620
+Odd D=4.70, first in [.780,.964], prefix lengths 3 to 12
+Terminal boxes [1, 1, 7, 818, 231, 14138, 374, 19089, 92, 1968]
