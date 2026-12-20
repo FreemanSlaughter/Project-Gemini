@@ -8,6 +8,7 @@ Research drafts on the [four conjectures](original/wall-conjectures.pdf) in the 
 
 ### Fixed-shift supplement
 
+- [Cancellation for pairs of products at distance two](reports/FixedShiftCancellation.pdf) gives the draft bound $\mathcal J_Y(c)>-1.017277M$. A logarithmically weighted count over a fixed set of composites would suffice to cross $-M$ and force twin pairs. That count remains open. [Part IV, four appendices and verification](research/fixed-shift/CANCELLATION.md) distinguish the original integral from the restricted tests.
 - [Adaptive levels for the distance-two sieve](reports/AdaptiveSieve.pdf) narrows the draft bound to $\mathcal J_Y(c)>-1.017503M$. The target of $-0.94M$ on an unbounded sequence remains open. [Part III and its checks](research/fixed-shift/ADAPTIVE.md) give two sufficient conditions involving products of two or three primes.
 - The accompanying papers study [product counts](reports/ProductTests.pdf), [a presieved Möbius moment](reports/DilationRefinement.pdf) and [a conductor restriction for the Fourier sum](reports/ConductorProjection.pdf). The moment paper separates its classical argument from a conditional refinement.
 - [A lower bound for the distance-two minor arcs](reports/MinorArcLowerBound.pdf) gives a draft lower bound of $-1.02336M$. See the [proof notes and numerical checks](research/fixed-shift/LOWER-BOUND.md).

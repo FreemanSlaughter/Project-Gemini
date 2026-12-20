@@ -1,0 +1,8 @@
+Rational dilations, Gauss expansion and integer lifts in 70 cases
+All four parity projections at 10 atoms
+Convolved half-circle weights at 68 phase and degree choices
+Character means and disjoint lists at four prime moduli
+Tail majorant for the truncated weights at 296 dimensions
+Separation, exponent budgets and Part III model upper bound
+All finite checks passed. Absolute tolerance 1e-8 for floating point.
+No asymptotic estimate or sign is certified.

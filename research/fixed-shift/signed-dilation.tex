@@ -1,0 +1,417 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=.94in,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{microtype,xcolor,fancyhdr,titlesec,booktabs}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{muted}{HTML}{4D6170}
+\definecolor{clay}{HTML}{923F20}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Signed cancellation in the dilation moment}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\footnotesize\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\labeltext{Project Gemini}\quad\color{muted}\sffamily\small Fixed shift at distance two}
+\fancyhead[R]{\color{muted}\sffamily\small Signed dilations}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize\status}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!45}\leaders\hrule height .45pt\hfill}}
+\newcommand{\status}{Classical estimates \quad / \quad The moment test remains open}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{teal}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=#1!5,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=6pt,after skip=6pt}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\SSS}{\mathfrak S}
+\newcommand{\D}{\mathcal D}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\R}{\mathcal R}
+\newcommand{\B}{\mathcal B}
+\newcommand{\A}{\mathcal A}
+\newcommand{\E}{\mathcal E}
+\newcommand{\e}{\mathrm e}
+\newcommand{\negpart}[1]{(#1)_{-}}
+\newcommand{\ee}{\gamma_{\!E}}
+\raggedbottom
+\begin{document}
+{\color{teal}\labeltext{Fixed-shift supplement \quad / \quad Research note}}\par
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont
+Signed cancellation in the dilation moment\par}
+\medskip
+A sum of M\"obius dilations over multiples of $d$ vanishes up to a
+tail that can be evaluated on average. We use this with one or two
+prime divisors of the multiplier, then subtract a function of its size
+on the added range. The resulting first moment still measures the
+twin count at the single shift $+2$.
+
+Let $I=[X,2X-2]$, $T=\#\{p\in I\cap\pr:p+2\in\pr\}$, with $\pr$ the
+primes. Use
+\[
+ L=\log X,\quad h=L/2,\quad \SSS=2\prod_{\ell>2}
+ (1-(\ell-1)^{-2}),\quad M=\SSS X/L^2,\quad K=\sqrt X\,\e^\Delta .
+\]
+Products over $\ell$ use primes. As in \cite{D}, put $y=\e^b$, $u=L/b$ and require
+\begin{equation}
+ b,u\to\infty,\qquad \Delta=o(L),\qquad \Delta/(b\log u)\to\infty .
+ \label{range}
+\end{equation}
+For example take $b=L^{1/3}$ and $\Delta=L^{2/3}$. Say $n$ is rough
+if its least prime factor exceeds $y$, allowing $1$. For rough $m>1$ put
+\[
+ H_m=\sum_{\substack{X+2\le mk\le2X,\ mk-2\in\pr\\k\ {\rm rough}}}\mu(k).
+\]
+All sums over $m$ below use rough $m>1$. For fixed $0<c<1$ set
+$R=X^{c/2}$. Every successor in the enlarged range $m\le KR$ is
+composite for large $X$. For real coefficients $F_m$ write
+\[
+ \D_F=\frac{1}{M^2}\sum_{m\le KR}m\log m\,
+           \big(\operatorname{sgn}(F_m)H_m\big)_-^2,\qquad
+ v_-=\max(0,-v),\quad \operatorname{sgn}(0)=0 .
+\]
+
+\begin{result}
+\textbf{Theorem.} For the explicit $F_m$ on page 2 and the corresponding
+constant $Q$ on page 5, with Euler's constant $\ee$,
+\[
+ \boxed{\displaystyle
+ \frac TM\ge 1-\left(\sqrt{\frac{Q}{4\e^\ee}}+o(1)\right)
+                              \sqrt{\frac{\D_F}{b}}+o(1).}
+\]
+At $c=0.99$ the two-prime choice gives $Q<0.060130$.
+Thus $\D_F\le114.24b$ would give $T/M>0.018$ eventually on the same
+scales. Even the full square in place of the selected sign suffices
+at that ceiling. No such estimate is proved here.
+\end{result}
+
+The original test has $Q=1/2$ and stops at $K$. The reduction in $Q$
+requires information beyond $K$. Pages 5--6 give the numerical tradeoffs
+and the conditional implications for the minor arcs. Page 7 gives a
+parity model matching all progression estimates used for the left
+endpoint, with zero twin mass and $\D_F\gg bu^4$ in every row.
+
+\start{Subtracting a signed sum over multiples}
+Put $s_m=(\log m)/h$, $\kappa=(\log K)/h$, $t_q=(\log q)/h$ for primes
+$q$. For fixed real $A,B,C$ set $f(t)=A-Bt$ and use the following
+weights on rough $1<d\le R$, setting all other weights to zero,
+\[
+ w_q=t_q f(t_q),\qquad w_{qr}=C t_q t_r\quad(q<r\text{ primes}).
+\]
+Write $P(t)=f(t)+Ct/2$. On $1<m\le KR$ define
+\begin{align}
+ G_m&=\sum_{\substack{d\mid m\\m\le Kd}}w_d,\qquad
+ B_0(s)=\one_{\kappa<s\le\kappa+c}\int_{s-\kappa}^c P(a)\dd a,
+ \nonumber\\
+ F_m&=s_m\one_{m\le K}-G_m+B_0(s_m).                         \label{score}
+\end{align}
+Interpret $B_0$ as zero outside its stated interval. We subtract $G_m$
+and restore its limiting mean on the added interval. The resulting
+identity is
+\begin{equation}
+ \frac TM=1+\frac1{2M}\sum_{m\le KR} F_m H_m+o(1).          \label{signed}
+\end{equation}
+
+\sub{An exact relation for each marked divisor}
+For fixed rough $1<d\le R$ sum $H_m$ over all multiples of $d$.
+At $N=p+2$ rough and divisible by $d$ the coefficient is
+$\sum_{k\mid N/d}\mu(k)=0$ since $N>d$. Consequently
+\[
+ \sum_{\substack{m\le Kd\\d\mid m}} H_m
+ =-\sum_{\substack{p\in I\cap\pr\\N=p+2\ {\rm rough}}}
+          \ \sum_{\substack{dk\mid N\\ k<N/(Kd)}}\mu(k).       \tag{4}
+\]
+The modulus on the right is $dk<2X/K$ regardless of $d$. Moreover
+$\sum_{d\mid n}|w_d|\ll 1$ for $n\le 2X$ since
+$\sum_{q\mid n}t_q\le(\log n)/h$. The signs in (4) are kept across
+the entire sum over $m$.
+
+\sub{The three uses of prime distribution}
+We justify the estimates on pages 3--4. The large-$m$ tail of
+$\Lambda(N)=\sum_{mk=N}\mu(k)\log m$ at $m>K$, summed over the
+same rough successors, is $(1+o(1))LM$. The whole sum is
+$LT+o(LM)$ by the upper-bound sieve $T\ll M$ and the negligible
+$O(\sqrt X L^2)$ contribution of higher powers. Thus the small-$m$
+part gives \eqref{signed} with just $s_m\one_{m\le K}$.
+Next the right side of (4) summed with $w_d$ is $o(M)$.
+Finally $\sum_{K<m\le KR}B_0(s_m)H_m=o(M)$ by distribution directly
+on the divisor $k$. This proves \eqref{signed} once the three evaluations hold.
+
+\start{Uniformity in the marked divisor}
+Let $V=\prod_{2<\ell\le y}(1-1/(\ell-1))\asymp1/b$. For rough $j\le2X/K$
+replace the count of $p\in I$ with $j\mid p+2$ and $p+2$ rough by
+$V\int_I\dd v/(\ph(j)\log v)$, also on subintervals. The summed error
+for bounded coefficients and uniformly bounded variation in $v$ is $o(M)$.
+Indeed the dimension-one fundamental lemma \cite{FI} at level
+$\e^{\Delta/2}$ costs
+\[
+ \ll \frac{XV}{L}\e^{-c_0\Delta/b}
+        \sum_{j\le2X/K,\ j\ {\rm rough}}\frac1{\ph(j)}
+ \ll M u^2\e^{-c_0\Delta/b}=o(M)
+\]
+for an absolute $c_0>0$, by Mertens. The remainders use moduli
+$je\le2\sqrt X\,\e^{-\Delta/2}$ with $e$ squarefree supported on
+odd primes up to $y$. Each modulus determines $e,j$. Apply maximal
+Bombieri--Vinogradov \cite{BV} at residue $-2$ and partial summation,
+since \eqref{range} implies $\Delta/\log L\to\infty$. For (4) take $j=dk$. Its cutoff is $j<(v+2)/K$
+and the sum of absolute coefficients at fixed $j$ is bounded as above.
+
+\sub{The sharp endpoint}
+For rough $k$, uniformly when $\log Z\asymp L$, set
+\[
+ U(Z)=V\sum_{k\le Z}^{\rm rough}\frac{\mu(k)}{\ph(k)},\qquad
+ W(Z)=V\sum_{k\le Z}^{\rm rough}\frac{\mu(k)}{\ph(k)}\log(Z/k).
+\]
+Then $U(Z)=O(b/L^2)$ and $W(Z)=\SSS+o(1)$.
+Here are details of the estimate from \cite[\S2]{D}. The coefficients
+before multiplication by $V$ are the convolution of $\mu(n)/n$ with
+$g=(\one_{P^+(n)\le y}/n)*r$, where $P^+$ denotes greatest prime factor
+and $r$ is multiplicative with $r(\ell^j)=-\ell^{-j}/(\ell-1)$ for
+$\ell>y$, $j\ge1$, and zero at smaller prime powers.
+Thus $V\sum g=\SSS$, $\sum |r(n)|n^{1/4}\ll1$ and
+$\sum |g(n)|n^{1/(4b)}\ll b$ by Euler products and Mertens.
+
+For $\log D\asymp L$ we have $\sum_{D/\e<n\le D}|g(n)|\ll(b/L)^2$.
+Discard the $r$ variable above $\sqrt D$ by its power moment. For each
+remaining variable the smooth part $a$ has $\log a\gg L$. Insert
+$(\log a)^2=\sum_{ij\mid a}\Lambda(i)\Lambda(j)+\sum_{i\mid a}\Lambda(i)\log i$.
+The residual reciprocal sum in a ratio-$\e$ interval is bounded and the
+prime power sums cost $O(b^2)$ in total.
+The prime number theorem gives partial sums of $\mu(n)/n$ and its
+$\log(v/n)$ weighted version up to $v$ equal to $0$ and $1$ respectively
+within $O_D((1+\log v)^{-D})$ for every fixed $D>0$.
+In the convolution use this directly for the $g$ variable up to $\sqrt Z$,
+then group the rest in unit log intervals to get the bound for $U$.
+For $W$ the power moment of $g$ alone handles the tail.
+
+\clearpage
+\sub{Applying the endpoint estimates}
+For the $\Lambda$ tail apply the distribution estimate after dividing
+the weight $\log((v+2)/k)$ by $L$, then restore $L$.
+Take $Z=(v+2)/K$. Its main integrand against
+$\dd v/\log v$ is $W(Z)+(\log K)U(Z)=\SSS+o(1)$.
+For (4) retain common prime factors of $d$ and $k$ in the main term.
+For fixed $d$ of nonzero weight the series of $\mu(k)\ph(d)/\ph(dk)$ on rough $k$ changes only the factors at
+$q\mid d$ from $1-q^{-z}/(q-1)$ to $1-q^{-z}/q$. Their ratios have
+absolutely summable coefficients even with weight $n^{1/4}$, uniformly
+since the excess at each $q$ is $O(q^{-7/4})$ and $d$ has at most
+two prime factors. Absorb them into $r$ in the proof
+on page 3. This gives the same $O(b/L^2)$ bound for the modified $U$
+at $Z/d$, since $\log(Z/d)\gg_c L$. Thus the absolute main integrand
+after summing the marks is at most
+\[
+ \ll \frac{b}{L^2}\sum_{d\le R}\frac{|w_d|}{\ph(d)}
+ \ll \frac{b}{L^2}
+ \left(\sum_{q\le R}\frac{t_q}{q-1}
+      +\left(\sum_{q\le R}\frac{t_q}{q-1}\right)^2\right)\ll b/L^2 .
+\]
+For the $B_0$ sum apply the original $U$ bound by partial summation
+on $Z/R\le k<Z$. Equality at a moving endpoint affects a null set
+of $v$. Both integrands are $o(1/L)$ as required.
+
+\section{The cost of the signed coefficients}
+Define $a=\sum t_i$ for a list of one or two prime exponents.
+For $j=1,2$ integrate over positive
+$t_1,\ldots,t_j$ of sum $a\le c$ against
+$\prod_i(\dd t_i/t_i)/j!$. The mark weights are
+$w(t)=tf(t)$ and $w(t,v)=Ctv$. Their combined weighted measure
+pushed to $a$ is $P(a)\dd a$.
+
+With $s=s_m$, the measure $(b\e^\ee/h)\sum_m 1/m$ in the $s$ variable
+tends on bounded intervals to $\dd s$. Indeed on $s\ge\epsilon>0$
+this follows by the fundamental lemma for integers at level the square
+root of the counting endpoint, Mertens and partial summation.
+Below $\epsilon$ the normalized mass is $O(\epsilon)+o(1)$ by the
+Euler product. This also holds with $m=1$ included.
+For a prescribed list of distinct primes dividing $m$, write $m$ as
+their product times an arbitrary rough integer. Thus integration in $s$
+starts at their exponent sum. Summing each prime with reciprocal weight
+and at least one factor $t_q$ gives the stated integrals by Mertens.
+Coincidences among distinct slots cost $o(1)$ by $\sum_{q>y}1/q^2=o(1)$.
+The cutoffs have null boundaries in these product limits.
+At $s<\epsilon$ use $|F_m|\ll s$ before expanding the square.
+
+For example, for any continuous $\psi$ on $[0,3]$ the single-mark
+calculation, including both sizes of mark, gives
+\[
+ \frac{b\e^\ee}{h}\sum_{m\le KR}\frac{\psi(s_m)G_m}{m}
+ \ \longrightarrow\ \int_0^c P(a)\int_a^{1+a}\psi(s)\dd s\dd a .
+\]
+The upper endpoint comes from $m\le Kd$ and $\kappa\to1$.
+For $G_m^2$ use the least common multiple of the two marked divisors
+in place of their product whenever a prime is shared.
+
+\start{Evaluating the gain}
+It follows that
+\[
+ \frac{b\e^\ee}{h}\sum_{m\le KR}\frac{F_m^2}{m s_m}\longrightarrow Q .
+\]
+For $1<s<1+c$ the limiting mean of $G_m$ is $\int_{s-1}^c P(a)\dd a$.
+Thus centering subtracts the integral of its square against $\dd s/s$
+on $1<s<1+c$. The original square contributes $1/2$ and its cross
+term with $-G_m$ contributes $-2\int_0^c(1-a)P(a)\dd a$.
+In $G_m^2$ two marks of sums $a,d$ sharing primes of total exponent
+$z$ contribute over $a+d-z\le s\le1+\min(a,d)$. The integral is
+$\log((1+\min(a,d))/(a+d-z))$. For disjoint marks the centering
+cancels the numerator in this logarithm. Hence
+\begin{align*}
+ Q={}&\tfrac12-2\int_0^c(1-a)P(a)\dd a
+ -\int_0^c\!\int_0^c P(a)P(d)\log(a+d)\dd a\dd d\\
+ &+\int_0^c \left(t f(t)^2+C^2t^3/12\right)\log((1+t)/t)\dd t\\
+ &+2C\int_{0<t<a<c}t f(t)\log((1+t)/a)\dd t\dd a\\
+ &+2C^2\int_{0<z<a<d<c}z\log((1+a)/(a+d-z))\dd z\dd a\dd d .
+\end{align*}
+The second line counts identical marks, using
+$\int_0^t v(t-v)\dd v/2=t^3/12$. The third counts a singleton inside
+a pair. In the last line the shared prime contributes $z\dd z$ and the
+other primes contribute $\dd a\dd d$. The factor two orders the two
+sums. Discarding favorable signs in \eqref{signed} and applying
+Cauchy--Schwarz costs at most
+$\tfrac12(\D_F\sum F_m^2/(m\log m))^{1/2}$, proving the theorem.
+
+\sub{Certified ceilings for two targets}
+Each last column gives a sufficient upper bound for $\D_F/b$ to obtain
+$T/M$ strictly above the indicated target eventually on the tested scales.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$c$ & $A$ & $B$ & $C$ & $Q$ below & $0.018$ & $0.077503$\\
+\midrule
+.50&1&.42&0&.132450&51.86&45.77\\
+.75&1&.60&0&.091058&75.44&66.57\\
+.90&1&.60&0&.074803&91.83&81.04\\
+.99&1&.57&0&.066909&102.67&90.60\\
+\midrule
+.50&1.62&2.10&$-1.23$&.117998&58.22&51.37\\
+.75&1.36&1.27&$-.59$&.081315&84.48&74.55\\
+.90&1.28&1.04&$-.40$&.066956&102.60&90.54\\
+.99&1.24&.93&$-.30$&.060130&114.24&100.82\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\start{What the estimates still require}
+For the first four rows $0\le f(t)\le1$ on $[0,c]$, so $F_m\ge0$
+through $K$. These rows need only the old negative part there and
+one selected sign on the added range. The last four can switch signs
+even below $K$. For example, the final row allows over $8.31$ times
+the original limiting moment ceiling, while the harmonic weight
+$\sum(\log m)/m$ grows by a factor $(1+c)^2<4$. This comparison
+of coefficients gives no comparison of the two moments. The absolute
+upper sieve of \cite[\S3]{D} still gives only $\D_F\ll_c b u^4$,
+using $X/m\ge X^{(1-c)/2-o(1)}$ to choose its level.
+
+\sub{The fixed minor arcs}
+Let $c_8$ indicate composites in $[X,2X]$ with least prime factor at
+least $X^{1/8}$. For fixed $0<\eta<1/3$, remove arcs of radius $Y/(qX)$
+about reduced fractions $a/q$, $q\le Y=X^{1/3-\eta}$, from the circle.
+On the remainder integrate
+$|\sum_n c_8(n)\e^{2\pi i n\alpha}|^2\cos(4\pi\alpha)$ to obtain $J$.
+Assuming only for this implication the draft transfer
+$(T-J)/M<1.017503$ of \cite{III}, the two targets give
+$J/M>-0.999503$ and $J/M>-0.94$, respectively. Neither moment
+hypothesis is known on an unbounded sequence. No Hughes comparison
+enters the proof.
+
+\sub{The obstruction from artificial labels}
+Part I \cite[Proposition 5]{I} supplies a Boolean selection $f_*$ on
+the $X^{1/8}$-rough integers with the correct total, strong Fourier and
+progression approximations and no selected pair. Substitution on the
+left in $H_m$ would make the convolution count selected integers
+followed by \emph{actual} prime powers. The right indicator cannot be
+replaced by $f_*$ in the von Mangoldt identity. Even (4), which holds
+for arbitrary left weights, supplies no bound for $\D_F$. In particular
+the label construction neither proves nor contradicts the required
+estimate for primes. The arithmetic input left open is the signed
+correlation with $\one_{\pr}(mk-2)$ at exactly this shift.
+
+\sub{Reproduction}
+Run \texttt{python3 -B check\_signed\_dilation.py}. For the double
+logarithm integral split at $a=d$ and rescale the smaller variable by
+the larger. In the last integral set $v=a-z$ and integrate $a$ first
+in the denominator term, obtaining $(d-v)^2/2$ times $\log(d+v)$.
+All terms reduce to monomials times $1,\log t,\log(1+t)$.
+The checker uses rational antiderivatives and the first 40 odd terms
+of $2\operatorname{arctanh}((x-1)/(x+1))$ for $\log x$.
+The argument of $\operatorname{arctanh}$ has modulus at most $1/3$, giving error below $10^{-38}$
+per logarithm. Fewer than $10^3$ terms of coefficient below $10^3$
+after expansion allow $10^{-25}$ total slack. It uses
+$\ee>\sum_{j=1}^{100}1/j-\log100-1/200$ and the exponential series
+to certify $\e^\ee>1.7810$. It also checks (4) by two enumerations.
+
+\start{A model saturating the unsigned scale}
+Here is a separate obstruction using arithmetic on the successor.
+Take $b=L^{1/3}$ and $\Delta=L^{2/3}$. At the left integer $n\in I$
+write $N=n+2$. Replace $\one_{\pr}(n)$ by zero for even $N$ or prime
+$N$, and otherwise by
+\[
+ a(n)=\frac{\SSS}{\log n}
+ \left(\prod_{q\mid N}\frac{q-1}{q-2}+\lambda(N)\right),\qquad
+ \lambda(N)=(-1)^{\Omega(N)} .
+\]
+Products here use prime divisors and $\Omega$ counts with multiplicity.
+These weights are in $[0,1]$ eventually by Mertens. This uses the
+parity construction of \cite{model} with a constant perturbation.
+There is no mass followed by a prime.
+
+\sub{The progression data used here survive}
+For any subinterval $I'\subset I$ and odd $j\le\sqrt X$ one has
+\[
+ \sum_{\substack{n\in I'\\j\mid n+2}}a(n)
+ =\frac1{\ph(j)}\int_{I'}\frac{\dd v}{\log v}
+     +O_A\left(\frac{X}{jL^A}\right)
+\]
+for every fixed $A$. Before inserting $\SSS/\log n$, expand the product
+with coefficients $g(d)=\mu^2(d)\prod_{q\mid d}(q-2)^{-1}$ on odd $d$.
+Counting odd multiples costs $O(\sum_{d\le2X}g(d))=O(L)$ in rounding.
+Extending the density sum costs $O(L)$ by $[j,d]\ge d$ and dyadic
+summation. Its Euler product gives $\sum_d g(d)/(2[j,d])=1/(\SSS\ph(j))$.
+The parity term reduces by complete multiplicativity to partial sums
+of $\lambda$ on odd integers of size $\asymp X/j$.
+The prime number theorem gives arbitrary log savings by
+$\lambda(v)=\sum_{d^2\mid v}\mu(v/d^2)$, splitting at $(X/j)^{1/4}$,
+and removing the even terms. The prime deletion costs $O(1)$ before
+normalization. Partial summation proves the assertion.
+
+\sub{The selected moments are large}
+Uniformly for rough $1<m\le KR$, the model gives
+\[
+ H_m^{a}=(\lambda(m)+o(1))\frac{\SSS X\e^{-\ee}}{mLb}.
+\]
+Indeed the product on rough $N$ is $1+O(L/y)$.
+The sum of $\mu(k)$ on rough $k\asymp X/m$ saves arbitrary logs
+by convolution with the $y$-smooth indicator. Split the smooth variable
+at $(X/m)^{1/2}$ and use the power moment on page 3 and the prime number
+theorem. In the parity term $\mu(k)\lambda(k)=\mu^2(k)$, and squares cost
+$O(X/(my))$. The fundamental lemma counts the rest.
+For rough squarefree $m$ with $s_m\le 1/10$, $F_m$ is positive in the
+first four rows and negative in the last four by \eqref{score}, since
+$F_m=(1-A)s_m+B\sum t_q^2-C\sum_{q<r}t_qt_r$ over its primes.
+Either parity takes half the limiting harmonic mass there by the same
+rough M\"obius estimate away from $s=0$. Thus every row has
+$\liminf \D_F^a/(bu^4)\ge \e^{-3\ee}/1600$ by page 4.
+This obstruction concerns only the stated progression data.
+
+\begingroup\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{I} Project Gemini. \emph{Minor arcs at distance two}. Part I.
+\bibitem{III} Project Gemini. \emph{Adaptive levels for the distance-two sieve}. Part III, Theorem 1.
+\bibitem{D} Project Gemini. \emph{Presieving the dilation moment}. Sections 1--3.
+\bibitem{model} Project Gemini. \emph{How far can direct divisor bounds go?} Volume 11, \S2.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro}. AMS, 2010.
+\bibitem{BV} T.~Tao. \emph{254A, Notes 3. The large sieve and the Bombieri--Vinogradov theorem}. 2015, \S3.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -175,7 +175,7 @@ Complex rotation(int den) {
 
 Range major_arcs(int k, int x, const vector<uint32_t> &a, int count) {
     // Radii K/(qX) are disjoint on the circle since 2*K^2 < X.
-    check(2*k*k<x && x<=1048576,"arc or size bound");
+    check(2*k*k<x && x<=6250000,"arc or size bound");
     // Fold d=n-m+2 with -d. Both the real kernel and c_q are even.
     vector<int> weight(x+3);
     for (int d=0; d<=x+2; ++d) {
@@ -185,7 +185,7 @@ Range major_arcs(int k, int x, const vector<uint32_t> &a, int count) {
     check(std::accumulate(weight.begin(),weight.end(),I(0))==I(count)*count,
           "folded pair count");
     // Rotation numerators <= 4*S^2. Absolute kernel sum in scaled units
-    // is <= S*(X+1)^2*sum_{q<=32} q < 6e32. Both fit signed 128 bits.
+    // is <= S*(X+1)^2*sum_{q<=50} q < 5.1e34. Both fit signed 128 bits.
     I sum=0, error=0;
     for (int q=1; q<=k; ++q) {
         const auto ram=ramanujan(q);
@@ -213,6 +213,7 @@ Range major_arcs(int k, int x, const vector<uint32_t> &a, int count) {
     return {frac(sum-error,S),frac(sum+error,S)};
 }
 
+#ifndef GEMINI_KERNEL_ONLY
 bool run(int k, const Range &s2) {
     check(4<=k && k<=32,"K out of range");
     const int x=k*k*k*k;
@@ -265,3 +266,4 @@ int main() try {
     std::cerr<<"Verification error: "<<e.what()<<"\n";
     return 2;
 }
+#endif

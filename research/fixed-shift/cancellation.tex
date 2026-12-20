@@ -1,0 +1,710 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Cancellation for pairs of products at distance two},
+pdfsubject={Two roughness cutoffs and directed integral bounds}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Fixed-shift cancellation}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\cm}[1]{\widehat{#1}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\JC}{\mathcal J}
+\newcommand{\err}{\mathcal E}
+\newcommand{\wh}{\widehat}
+\newcommand{\ord}{\operatorname{cond}}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\vphi}{\varphi}
+\newcommand{\sstar}{\sideset{}{^*}\sum}
+
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\Rs}{R_{\sigma}}
+\newcommand{\RR}{R_*}
+\newcommand{\Om}{\Omega}
+\newcommand{\sm}{\mathfrak m}
+\newcommand{\wt}{\vartheta}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ttt}{\boldsymbol t}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\Jv}[1]{\mathcal J_Y(#1)}
+\newcommand{\JS}{\Jv S}
+\newcommand{\translo}{0.980063}
+\newcommand{\transhi}{1.017277}
+\tagline{Fixed-shift supplement \enspace / \enspace Part IV}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+Cancellation for pairs of products\\at distance two\par}
+\vspace{5pt}
+Can one force twin primes by counting only pairs of composites, each
+having two or three prime factors? We give a sufficient lower bound
+for that count and an estimate for its error when one endpoint is
+allowed to vary over all rough numbers. Separately, a refinement of
+Part III tightens the bound for the original integral.
+
+\sub{Two populations}
+On $I=[X,2X]\cap\Z$ let $f$ indicate primes and $r_a$ integers with
+least prime factor at least $X^a$. Extend functions by zero. Use
+$\Omega$ with multiplicity and put
+\[
+ c=r_{1/8}-f,\qquad R=r_{1/6},\qquad S=R\one_{\Omega\in\{2,3\}} .
+\]
+For $L=\log X$ and primes $p$ set
+\[
+ \C(A,B)=\sum_n A(n)B(n+2),\quad T=\C(f,f),\quad
+ M=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right)\frac X{L^2}.
+\]
+Fix $0<\eta<1/3$ and $Y=X^{1/3-\eta}$. Delete the arcs of radius
+$Y/(qX)$ around reduced $a/q$, $q\le Y$, from the circle. On the
+remainder $\Min_Y$ define
+\[
+ \Jv v=\int_{\Min_Y}\left|\sum_n v(n)e^{2\pi i n\alpha}\right|^2
+                                     \cos(4\pi\alpha)\dd\alpha .
+\]
+\begin{result}
+\tagline{Draft estimates \enspace / \enspace Theorem 1}\\[2pt]
+Using the distribution and arc estimates specified below, for all
+sufficiently large $X$,
+\begin{align*}
+ \translo &< (T-\J)/M < \transhi,\\
+ 3.68865 &< (\C(S,S)-T)/M < 4.98889,\\
+ 0.26946 &< (T-\JS)/M < 1.56979.
+\end{align*}
+Thus either $\C(S,S)\ge5.06617M$ or $\JS\ge-0.19218M$ implies
+$\J>-0.94M$ on the same sufficiently large scales.
+\end{result}
+\begin{openboxx}
+{\color{clay}\smallcap{Open problem}}\\[2pt]
+The first line alone gives $\J>-\transhi M$. We do not prove
+$\J>-M$ on an unbounded sequence. The other two lines allow $T=0$.
+Neither sufficient condition has been established on such a sequence.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{Where the missing sign enters}
+Let $m_A=(L/X)\sum_n A(n)$ and $E(A,B)=\C(A,B)/M-m_A m_B$.
+Put $F=R-f-S$ and denote the limiting masses of $R,S,F$ by $h,s,w$.
+Then $m_f=1+o(1)$ and $w=h-1-s$. Section 3 gives
+\[
+  3.36875<h<3.36877,\qquad
+  5.25835<s^2<5.25845,\qquad 0.07562<w<0.07566 .
+\]
+We use one pair of sieve weights for prime and rough inputs. In
+Sections 4--5 we justify the following estimates, also with the arguments
+of each correlation interchanged. For constants $\ell\ge3.19521842$,
+$u\le3.54594895$ define $p_+=u-h$, $p_-=h-\ell$. Up to $o(1)$,
+\begin{align}
+ -p_+^2&\le E(R,R)\le p_+p_-, \notag\\
+ -p_-m_A&\le E(A,R)\le p_+m_A\qquad(A=f,F).                 \tag{1}
+\end{align}
+
+\sub{Cancellation with one restricted endpoint}
+Subtract the two mixed errors from $E(R,R)$. Since $S=R-f-F$,
+\[
+ -p_+^2-p_+(1+w)-o(1)\le E(S,R)\le p_+p_-+p_-(1+w)+o(1).
+\]
+This confines each orientation to $(-0.22201,0.21743)$ eventually,
+an absolute error below $2.874\%$ of $sh$. In particular Section 3 gives
+\[
+ \left|\int_{\Min_Y}\Re\big(\wh S(\alpha)\overline{\wh R(\alpha)}\big)
+       \cos(4\pi\alpha)\dd\alpha\right|<0.22201 M .           \tag{2}
+\]
+The real part averages the two orientations. This estimate alone does
+not bound the same integral with $R$ replaced by $S$.
+
+\sub{Restriction at both endpoints}
+For an upper bound use $0\le S\le R-f$. For a lower bound expand
+$S=R-(f+F)$ and use $\C(f+F,f+F)\ge T$. Thus (1) yields
+\begin{result}
+\[
+ h^2-p_+^2-2u(1+w)-o(1)
+ \ \le\ \frac{\C(S,S)-T}{M}\
+ \le\ h^2+p_+p_--2\ell+o(1).                              \tag{3}
+\]
+\end{result}
+Here the $2\ell$ comes from counting both orientations of a prime
+next to a rough integer. No distribution estimate is applied to
+pairs of primes. Subtracting (3) from $s^2$ gives the bounds for
+$(T-\JS)/M$ by the arc evaluation on the next page.
+
+\start{The arc calculation at the second cutoff}
+Write $\wh A(\alpha)=\sum_n A(n)e^{2\pi i n\alpha}$. The arc input we
+need is the following specialization of Part I, Proposition 4 \cite{I},
+with $z=X^{1/6}$ in place of $X^{1/8}$. For any fixed real linear
+combination $v$ of $R$ and $S$,
+\begin{equation}
+ \Jv v/M=E(v,v)+o(1).                                      \tag{4}
+\end{equation}
+Indeed the full circle integral is $\C(v,v)$ by orthogonality.
+The deleted arcs give $(m_v^2+o(1))M$. Apply this also to $R+S$ and
+subtract the individual formulas to obtain (2).
+
+\sub{Mass of the two retained classes}
+Let $B_1(x)=1$ for $x\ge1$ and $B_j(x)=0$ for $x<j$. For $j\ge2$
+use $B_j(x)=\int_{j-1}^{x-1} B_{j-1}(t)\dd t/t$ when $x\ge j$.
+The prime product integral in \cite[pp.~15--16]{I} gives the density
+$B_j(\log n/\log z)/\log n$ for the $j$-factor part. Repeated factors
+cost $O(X^{5/6})$ integers by summing over square divisors. Six factors
+force all primes into $[z,2z]$, giving $O(X/L^6)$ products whose
+Fourier energy is $o(M)$, also negligible in cross terms by
+Cauchy--Schwarz and $\sum R=O(X/L)$. More factors are impossible
+eventually. Thus, with Buchstab's function $\omega$,
+\begin{align*}
+ h&=6\omega(6),\\
+ s&=B_2(6)+B_3(6)
+   =\log 5+\int_{1/6}^{1/3}\log\left(\frac{1-2t}{t}\right)
+                                     \frac{\dd t}{t(1-t)} .
+\end{align*}
+The substitution in the second term is $t=1/(1+x)$.
+
+\sub{Why the change of cutoff is allowed}
+The central intervals use Siegel--Walfisz for prime factors of size
+at least $X^{1/6}$ and partial summation with these densities. On
+the outer portions at logarithmic denominators the proof of (7)
+in Part I still has a prime of length at least $X^{1/8}$ and the
+same product length. For larger denominators order the primes. If
+the prefix before the last prime exceeds $D_*=X^{1/3}$, stop at
+the first prefix $d=d_0p>D_*$. Then $d^2\le2Xd_0\le2XD_*$.
+Both groups have length $\gg D_*$ and the comparison of the adjacent
+primes separates as in Part I. Otherwise use Vaughan's identity on
+the last prime with cutoffs $D_*/d'$ and $D_*$ for the preceding
+product $d'\le D_*$. The outer products in Type I are at most $D_*^2$
+and both Type II factors exceed $D_*$. The nonunit and resonant
+estimates in \cite[pp.~2--8, 15--17]{I} therefore use the same ranges.
+This proves (4) subject to those estimates.
+
+\start{Sieve weights at the second cutoff}
+We use the construction of \cite[pp.~2--5]{pairs} with terminal
+exponent $b=1/6$ in place of $1/5$. Here are the details of the
+specialization and the extra comparisons needed in (1).
+Let $D=3/5$, $a=2/15$, $l=3/40$ and use the upper and lower linear
+sieve functions in Part III's normalization $P,Q$. Thus
+$P(x)=2,\ Q(x)=0$ for $1\le x\le2$, with
+$P'(x)=Q(x-1)/(x-1)$ and $Q'(x)=P(x-1)/(x-1)$ for $x>2$.
+Put $\PP(v,y)=P(v/y)/v$ for $v\ge y$ and $\Q(v,y)=Q(v/y)/v$
+for $v>2y$, zero otherwise for $\Q$.
+
+\sub{Total levels for the lower weight}
+In limiting exponent coordinates choose $d(t,v)$ for $l<v<t<b$,
+$v<a$, by the maximum rule of \cite[p.~3]{pairs}. Start with
+$D$ and $\theta(t+v)$ where $\theta(x)=\min((1+x)/2,1-3x/2)$.
+For each certified row $(A_0,\alpha,\beta)$ there, include
+$\min(A_0/(A_0+3),1-3v,1-3t/\beta)$ if this is at least
+$\max(D,1-3t/\alpha)$. Define
+\begin{align*}
+ B&=\int_{a<v<t<b}\Q(1-t-4v,v)\frac{\dd t\dd v}{tv},\\
+ G&=\int_{\substack{l<v<t<b\\v<a}}
+    [\Q(d(t,v)-t-v,v)-\Q(D-t-v,v)]\frac{\dd t\dd v}{tv}.
+\end{align*}
+The upper mass bound and lower mass bound are respectively
+\begin{equation}
+ u=\frac{P(6D)}D,\qquad
+ \ell=\frac{Q(D/a)}D-\int_a^b\PP(D-t,a)\frac{\dd t}t+B+G.   \tag{5}
+\end{equation}
+
+\sub{Pointwise construction}
+Start with integers rough to $X^l$, subtract a copy for every distinct
+prime divisor with exponent in $[l,b)$, then add a copy for each pair
+$t>v$ of such exponents if the cofactor is rough to $X^v$. With $j>0$
+marks exactly $j-1$ pairs return, proving the identity for $R$.
+Use lower, upper and lower Rosser sums respectively, with total
+levels $D,D$ and $d(t,v)$, taking $1-3v$ instead for $v\ge a$.
+Subtract the mark exponents from each total before sifting. Use zero
+for an inactive lower sum. The ordinary upper sum of total level $D$
+at cutoff $b$ supplies the other weight. The delay identity (13) in
+\cite{III} collapses the terms at baseline $D$ with $v<a$ to the
+first two terms in $\ell$. The extra integrals in (5) then follow
+as in \cite[p.~2]{pairs}. All regions have simply been truncated
+at $t=b$, which is still greater than $a$.
+
+\start{Distribution in the two orientations}
+For small fixed $\rho>0$ multiply the cutoff and mark exponents
+by $\sigma=1-\rho$ and replace total levels $d$ by $\sigma d-\rho^2$.
+Use the exact common presieve to $X^{\epsilon^2}$, $\epsilon=\rho/10^8$.
+Write $R'=r_{\sigma b}$ and $V\le R'\le U$ for the weights on page 4.
+Take $X\to\infty$ before $\rho\downarrow0$, writing $o_*(1)$ for errors
+vanishing in this order. The mass comparison of \cite[(12)]{III}
+gives $m_U\le u+o_*(1)$, $m_V\ge\ell-o_*(1)$. We need
+\begin{equation}
+ E(A,Z),\ E(Z,A)=o_*(1)\qquad
+   (A=f,F,R',U,\quad Z=U,V).                               \tag{6}
+\end{equation}
+
+\sub{Check of the hypotheses}
+Take $Z$ on the modulus side. All slot lists are restrictions of
+the lists in \cite[pp.~3--5]{pairs}. In particular $t\le1/6$
+only lowers the cap $1/5$ for the first mark. Active pairs with
+$v\ge a$ still have $t+6v<1$. For $U$ use \cite[Proposition 5.2]{P}
+with parameter $\rho/200$ for $\nu\ge\rho/100$, and $\rho/400$
+for $\rho/200<\nu<\rho/100$. For $\nu\le\rho/200$ first group at
+$\nu'=\rho/100$ with parameter $\rho/200$, moving group one to
+group three. Its load $\le\rho/200$ is paid for by the decrease in
+$2\nu$. The empty first group has fixed slack since
+$\nu\ge\epsilon^2/2$. Thus for
+an exposed variable of exponent $\nu$ the three group exponents
+satisfy, with fixed slack,
+\[
+ e_1<\nu,\quad 2\nu+e_2+2e_3<1,\quad 2\nu+5e_2+2e_3<2 .
+\]
+These are the conditions used in \cite[Proposition 4.4]{P}. For $f$
+use Part II, Lemma 4, with the completion bound at level $5/8$
+in \cite[p.~8]{III}. For $R'$ or $U$ expose the largest prime of each
+nonempty divisor term. It has exponent between $\epsilon^2/2$ and
+$1/6+o(1)$, within the range in \cite{pairs}. The empty term is the
+presieve, treated by the dimension-two calculation of \cite[p.~9]{III}.
+
+For $F$ expose the least prime of each ordered product. Its exponent
+is in $[1/6,1/4+o(1)]$ and there are at most six primes. As in
+\cite[p.~3]{prod}, the remaining ordered list has bounded multiplicity.
+Prime intervals satisfy the rough Siegel--Walfisz condition. Separate
+all slots into intervals of ratio $1+L^{-K}$. A collision or support
+boundary in a list costs reciprocal mass
+$O_\rho(L^{-K}+X^{-\epsilon^2})$ in a participating coordinate.
+Repeated factors in $F$ cost $O(X^{5/6})$ locations. The divisor
+second moment absorbs these input errors for sufficiently large $K$.
+All other boxes use a fixed grouping. The small-prime brackets,
+shared primes and main terms are handled as on pp.~8--9 of \cite{III}.
+The residue is $+2$ or $-2$ according to orientation. This gives (6).
+
+\start{From the weights to correlations}
+For $A=f,F$ use positivity and (6) to bound $\C(A,R')$ between
+$\C(A,V)$ and $\C(A,U)$, and similarly in reverse order. For the rough
+pair, let $D^+=U-R'\ge0$ and $D^-=R'-V\ge0$. Bilinearity gives
+\[
+ E(D^+,D^+)=E(R',R')+o_*(1),\qquad
+ E(D^+,D^-)=-E(R',R')+o_*(1).
+\]
+The left sides are bounded below by $-m_{D^+}^2$ and
+$-m_{D^+}m_{D^-}$ respectively. The two masses are bounded above
+by $p_++o_*(1)$ and $p_-+o_*(1)$. This proves (1) for $R'$ in the
+iterated limit. The argument uses all four terms of each bilinear
+expansion. A pointwise lower bound on $R'$ alone could not be
+squared across two arguments if the lower weight took negative values.
+
+\sub{Removing the loss in the cutoff}
+The one-point mass of $R'-R$ is $O(\rho)+o(1)$. For a pair,
+write the endpoint in the difference as $qm$ with prime
+$X^{\sigma b}\le q<X^b$. Sieve $m$ and $qm\pm2$ to $X^{1/100}$
+as in \cite[p.~3]{III}. There is one excluded class at two and
+two at each odd sieving prime. The upper sieve gives
+$O(X/(qL^2))$, uniformly in $q$. Mertens' theorem gives reciprocal
+mass $O(\rho)+o(1)$ for the band. This argument is used only after
+the weights have been eliminated. Letting $\rho\downarrow0$ proves
+(1) with the original cutoff.
+
+\sub{Directed arithmetic in (3)}
+The checker for \cite{pairs} is used with the top mark truncated at
+$1/6$ in all three integrals of (5). The grids $420000$ and $33600$
+are divisible by six. On the latter grid drop diagonal squares and use
+the same whole-square tests for all rows. The reported bounds are
+\[
+ \frac{Q(D/a)}D\ge4.18411546,\quad
+ \int_a^b\PP(D-t,a)\frac{\dd t}t\le1.01968328,\quad
+ B\ge0.01264057,\quad G\ge0.01814565 .
+\]
+The script keeps the unrounded endpoints. For the mass of triples the
+decreasing integrand on page 3 uses rectangles of length $1/600000$
+with logarithms bounded by harmonic sums. The delay table
+\texttt{certify\_fixed.py} bounds $h$ and $u$. Substitution in (3)
+gives a lower endpoint at least $3.68865918$ and an upper endpoint
+at most $4.98888775$ before vanishing errors.
+
+\start{Tightening the original transfer}
+The following calculation is independent of the cutoff $1/6$ and
+of the product-count appendix. We use exactly the weights, admissible
+levels and analytic inputs in Part III \cite{III}. Its two one-sided
+mass errors $d_+,d_-$ satisfy
+\begin{equation}
+ 1-d_-(2+d_+)-o(1)\le (T-\J)/M\le(1+d_+)^2+o(1).            \tag{7}
+\end{equation}
+Each lower bound for a nonnegative integral $G_k^\pm$ of Part III,
+(14), reduces the corresponding admissible error. We improve the
+quadrature where the difference of two variable levels is small.
+
+\sub{The retained interval}
+Use the ordered grid of Part III, pp.~12--13. Each cell has
+$t_i\in[a_i/n,(a_i+1)/n]$ with $n/40\le a_k\le\cdots\le a_1<n/8$.
+In units of $1/(2n)$ write $U$ for the old level, clipped from below
+at $2n(\sum t_i+2t_k)$ for the lower cofactor function $\Q$. Take
+one admissible new candidate $C$ throughout the cell. Use only the
+interval from $U$ to $C$ where $C>U$. Other candidates can only
+increase the available gain. At depth five the extra inequality
+(7) of Part III is checked throughout the cell before a triple is used.
+
+Take the expectation for \emph{uniform volume} on the ordered cell.
+For distinct bins the coordinates are independent. Then
+\begin{equation}
+ \av(C-U)_+\ge(\av C-\av U)_+ .                              \tag{8}
+\end{equation}
+Bounds for the factor $\prod t_i^{-1}$ and for the derivative will
+be uniform, so no independence under a different measure is needed.
+For repeated bins use the simpler $(\inf C-\sup U)_+$.
+
+\sub{Exact mean of a candidate}
+For distinct bins, a candidate on $r$ slots with bin sum $v$ has level
+\[
+ C=n+v+Z-4(v+Z-n/4)_+,\qquad
+ Z=Z_1+\cdots+Z_r,\qquad Z_i\sim{\rm Uniform}[0,1].
+\]
+Indeed $C=2n\theta((v+Z)/n)$. Reflection of the cube and
+inclusion--exclusion on the upper faces give, for $t=v+r-n/4$,
+\[
+ \av(v+Z-n/4)_+
+ =\int_{[0,1]^r}(t-\textstyle\sum x_i)_+\dd\boldsymbol x
+ =\frac1{(r+1)!}\sum_{j=0}^r(-1)^j\binom rj(t-j)_+^{r+1}.
+\]
+The last identity integrates a linear function on each translated
+simplex. Since $r\le5$, the mean is exact in units of $1/720$ of
+a level index.
+
+\start{Bounding the old maximum and the gain}
+The old level is the maximum of the inherited constant, any eligible
+first-mark improvement, the earlier subset candidates, and the
+clipping plane if applicable. Allow the first-mark improvement on the
+whole cell if any part could qualify, rounding up. Let $b_0$ be the
+maximum of this constant and lower bounds for all other pieces $f_i$.
+Then $U\le b_0+\sum_i(f_i-b_0)_+$. Each subset candidate is the
+minimum of two affine functions. For either affine function with range
+$[l_i,h_i]$ the secant inequality and symmetry of the cube give
+\[
+ \av(f_i-b_0)_+\le\tfrac12\big((l_i-b_0)_++(h_i-b_0)_+\big).
+\]
+Take the smaller of the two bounds. For a clipping plane just use
+its own endpoints. Cap the resulting upper bound for $\av U$ by
+the maximum $U^*$ of the individual upper bounds.
+
+\sub{A uniform derivative on each strip}
+Let $C^*$ bound the selected candidate and put $A=\sum a_i$. At
+fraction $x$ of the retained interval the residual exponent $D-\sum t_i$
+is at most $B(x)/(2n)$ with
+\[
+ B(x)=(1-x)U^*+xC^*-2A .
+\]
+Write $H_P(y)=P(y)-yP'(y)$ and $H_Q(y)=yQ'(y)-Q(y)$. These kernels
+are nonnegative and nonincreasing on the active ranges by
+\cite[pp.~12--13]{III}. The lower cofactor range was clipped before
+taking the mean. Split $0\le x\le1$ into six equal strips and let
+$B_j$ be the larger endpoint value of $B$ in strip $j$.
+The absolute level derivative there is at least
+\[
+                H\left(\frac{B_j}{2a_k}\right)
+                              \left(\frac{2n}{B_j}\right)^2 .
+\]
+If $W$ is our lower bound for the mean width in indices, the cell
+contributes at least
+\begin{result}
+\[
+ \frac{W}{12n\prod_i(a_i+1)\prod_j r_j!}
+       \sum_{j=1}^6 H\left(\frac{B_j}{2a_k}\right)
+                              \left(\frac{2n}{B_j}\right)^2 ,
+\]
+\end{result}
+where $r_j$ in the product are run lengths of equal bins. Indeed the
+volume of the ordered cell is $n^{-k}/\prod_j r_j!$ and the density
+is at least $n^k/\prod_i(a_i+1)$. This explains why the mean width
+can be used even on cells where the retained interval disappears
+on part of the cell.
+
+\start{Numerical margins and implications}
+The checker uses the delay table of \cite[pp.~12--13]{III}. It rounds
+the kernel argument up to the grid $1/24000$, uses a lower kernel
+bound in units of $24000^{-3}$ and assigns zero beyond 12. Each
+derivative bound is rounded down to $10^{-12}$ and the cell
+contribution down to $10^{-18}$. On these grids the integer volume
+denominator is at most $231^5\,5!$ for five slots or $801^4\,4!$
+for at most four slots. The largest intermediate products in the
+derivative calculation fit in signed 128 bits since the unscaled kernel
+is at most four, $n\le6400$ and
+$4\cdot24000^3(12\cdot6400)^2\,10^{12}<2^{119}$.
+The table compares lower bounds in units of $10^{-18}$.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Gain & $n$ here & Part III & Mean width\\
+\midrule
+$G_3^+$&6400&\textbf{112873412747237}&112354089231968\\
+$G_4^+$&3600&519938766005645&\textbf{538344692482889}\\
+$G_5^+$&1840&894793283255515&\textbf{988466349866920}\\
+$G_3^-$&6400&\textbf{140186782766804}&139967437518910\\
+$G_4^-$&3600&796795046289931&\textbf{818042752820128}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Take the stronger bound once per row and keep Part III's first two
+depths. Its certified error ceilings drop respectively by
+$112078993088649/10^{18}$ and $21247706530197/10^{18}$. The resulting
+ceilings are $0.008601380888911351$ and $0.009925605052469803$.
+Before vanishing
+errors (7) has lower endpoint at least $0.98006341$ and upper endpoint
+at most $1.01727675$, using unrounded inputs. This proves the first
+line of Theorem 1.
+
+\sub{The two thresholds}
+With $B_X=\C(S,S)/M$, the other lines of Theorem 1 give
+\[
+ \frac{T}M>\max\{B_X-4.98889,\ \JS/M+0.26946\}.
+\]
+Therefore $B_X\ge5.00617$ suffices for $\J>-M$, and $B_X\ge5.06617$
+suffices for $\J>-0.94M$. The second conclusion also follows from
+$\JS\ge-0.19218M$. In the reverse direction
+\[
+  \J\ge-0.94M\quad\Longrightarrow\quad T>0.040063M.
+\]
+Crossing $-M$ alone has a different logical status. Even the first
+line of Theorem 1 with $\J=-0.99M$ would allow $T=0$. The product
+conditions above force positivity directly, before using (7).
+
+\start{One fixed set and logarithmic averaging}
+The product-pair test can be posed without a scale-dependent least
+prime factor requirement. Define one set on the positive integers
+\[
+ \mathcal B=\{n\ge2:\ \Omega(n)\in\{2,3\},\ P^-(n)\ge n^{1/6}\}.
+\]
+Write $\tw=ML^2/X$ and define
+\[
+ A(Z)=\frac{1}{\tw\log Z}
+       \sum_{\substack{2\le n\le Z\\n,n+2\in\mathcal B}}
+                        \frac{\log^2 n}{n}.
+\]
+\begin{result}
+\tagline{Corollary 2 \enspace / \enspace A criterion on a fixed set}\\[2pt]
+We have $\liminf A(Z)\ge3.68865$. Each hypothesis in the first
+column below would give the conclusion in the last on a set of
+scales of positive upper logarithmic density.
+\begin{center}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Hypothesis on $\limsup A(Z)$ & Scale test & Consequence\\
+\midrule
+$\ge 0.9500s^2$ & $B_X\ge4.98889$ & $T>0$\\
+$\ge 0.9521s^2$ & $B_X\ge5.00617$ & $T>0,\ \J>-M$\\
+$\ge 0.9640s^2$ & $B_X\ge5.06617$ & $T>0,\ \J>-0.94M$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+In fact
+\begin{equation}
+             A(Z)=\frac1{\log Z}\int_2^Z B_X\frac{\dd X}{X}+o(1).   \tag{9}
+\end{equation}
+Replacing $S$ in $B_X$ by $\one_{\mathcal B\cap I}$ costs $o(1)$ by
+the band argument on page 6, now between $X^{1/6}$ and $(2X)^{1/6}$.
+For each retained pair the integral before normalization becomes
+\[
+ \int_{(n+2)/2}^n\frac{\log^2 X}{X^2}\dd X
+                  =\frac{\log^2 n}{n}+O\left(\frac{\log n}{n}\right)
+\]
+when $n\le Z$. The pair count on each dyadic interval $[x,2x]$ is
+$O(x/\log^2 x)$ by the mixed estimate on page 2 and $S\le R$,
+allowing two boundary locations. Hence the accumulated error is
+$O(\log\log Z)$ and the tail $Z<n\le2Z$ contributes $O(1)$.
+This proves (9). Since $B_X\le sh+0.21743+o(1)<7.95$ eventually,
+the upper logarithmic density of $\{X:B_X\ge b_0\}$ is at least
+$(\limsup A(Z)-b_0)/(7.95-b_0)$ for each table threshold $b_0$.
+Substitution gives bounds exceeding $0.002$, $0.0001$ and $0.00099$,
+respectively, under the hypotheses. All three hypotheses remain open.
+
+\start{A single choice of labels for all scales}
+One might hope that requiring the estimates to hold for one set on
+all overlapping intervals would force the average in (9) to be large.
+Here is a limitation of that approach. We extend the block construction
+of Part I \cite[Proposition 5]{I}, changing labels only among actual
+primes and certain semiprimes. We keep all integers with three or more
+factors in their original classes.
+
+\begin{result}
+\tagline{Proposition 3 \enspace / \enspace An obstruction for the mixed estimates}\\[2pt]
+There is a fixed Boolean function $f_*$ on $\N$ with no selected
+distance-two pair. On each $I$ set $r=r_{1/8}$, $c_*=r-f_*$ and
+$S_*=R-f_*-F$, restricting $f_*$ to $I$ in the formulas. Both
+differences are Boolean. For every fixed $H>0$ and all large $X$,
+\begin{align*}
+ \|\wh f_*-\wh f\|_\infty&\ll_H XL^{-H},\\
+ |E(f_*,R)|&<0.064,\qquad |E(f_*,r)|<0.0035,\\
+ \Jv{c_*}/M&<-0.9929,\qquad
+ \C(S_*,S_*)/M<4.770,\qquad \Jv{S_*}/M<-0.488 .
+\end{align*}
+The mixed bounds also hold in the reverse orientation.
+\end{result}
+
+\sub{A global assignment}
+In each block $[2^j,2^{j+1})$ for sufficiently large $j$, let
+$z_j=2^{(j+1)/6}$. The eligible set $D$ consists of the primes and
+the semiprimes with both factors at least $z_j$ in that block. Set
+\[
+ \pi(n)=\frac{\one_D(n)}{1+\log(\log n/\log z_j-1)}
+\]
+there, and zero before the first block. The denominator tends
+uniformly to $a_0=1+\log5>2$. Every eligible number is coprime
+to six. Thus the distance-two edges in $D$ are disjoint, including
+edges across block boundaries. On each edge choose the left endpoint,
+the right endpoint, or neither with probabilities $\pi(n)$,
+$\pi(n+2)$ and $1-\pi(n)-\pi(n+2)$ respectively. Choose singletons
+with their own probabilities, independently across components.
+
+Hoeffding's inequality as on p.~19 of \cite{I} gives Fourier deviations
+$O(\sqrt X L)$ from $\pi$ on a grid of mesh at most $X^{-3}$. Include
+the four oriented counts against $r,R$ in the same events, since each
+is linear in the random labels with bounded coefficients. There are
+polynomially many changes of the endpoints or either cutoff for
+$2^j\le X<2^{j+1}$. The failure probabilities after a union bound
+are summable in $j$. Borel--Cantelli and the $O(X^2)$ derivative bound
+therefore give one realization with these estimates at every large scale.
+
+\start{Checking the artificial counts}
+On either dyadic piece of $I$, the density coefficient of the eligible
+set at $n$ is $1+B_2(\log n/\log z_j)$, precisely the denominator
+in $\pi$. The smooth multiplier has bounded variation and the same
+derivative bounds as in Part I, p.~18. The central prime product
+calculation and the partial-interval bilinear estimate there give
+$\|\wh\pi-\wh f\|_\infty\ll_H XL^{-H}$ for every $H$. The signed
+arc evaluation (4) applies to $r-\pi$ and $R-F-\pi$ as well. Indeed
+$z_j/X^{1/6}$ is bounded above and below by positive constants. Smooth
+each interval endpoint as in Part I, p.~5. The Type I and II ranges
+on page 3 are unchanged. A linear Taylor expansion of the multiplier
+in $\log(n/X)$ has error $O(L^{-2})$ on $D$, costing $o(M)$ by
+Parseval and Cauchy--Schwarz. Sum the separated pieces before squaring.
+The limiting central densities are $8\omega(8)-1$ and $s$, respectively.
+The squared noise on the deleted arcs is $O(Y^2L^2)$ by their measure.
+Even against full energy $O(X/L)$ its cross term is $o(M)$.
+Thus $\Jv{c_*}/M=E(c_*,c_*)+o(1)$, and likewise for $S_*$.
+
+\sub{Mixed counts}
+Let $A=R\one_{\Omega\le2}$, $G=R-A$, $g=h-a_0<0.760$.
+For $W=R,r$, concentration and the bounded-ratio cutoff band
+estimate on page 6 give
+\[
+ E(f_*,W)=\frac{E(R,W)-E(G,W)}{a_0}+o(1).
+\]
+Indeed $\pi$ is $1/a_0+O(1/L)$ on $D$ and the relevant pair counts
+are $O(M)$. For $G$ use (6) and its analogue with Part III's weights, taking
+$\lambda=\rho$ there for a common presieve. The least prime of $G$ has
+exponent at most $1/3+o(1)$, so for both families use
+the range $2\delta\le\nu\le1/3+\delta$ with $\xi=\delta$
+in \cite[(8)]{III}. For the mixed rough error pair the nonnegative
+upper remainder at cutoff $1/8$ with the two remainders at cutoff
+$1/6$ as in \cite[(5)]{pairs}. Thus, up to $o(1)$, with
+$p=\max(p_+,p_-)$ and $d=\max(d_+,d_-)$,
+\[
+ |E(f_*,R)|\le(p_+p+pg)/a_0,\qquad
+ |E(f_*,r)|\le(d_+p+dg)/a_0 .
+\]
+The reverse bounds are identical. Since $\C(f_*,f_*)=0$, (1) gives
+$\C(S_*,S_*)/M\le h^2+p_+p_--2(h-0.064)+o(1)$.
+Also $\Jv{c_*}/M\le-1+d_+d_-+0.007+o(1)$, proving the proposition.
+
+The fixed set $(\mathcal B\cup\pr)\setminus\{n:f_*(n)=1\}$ satisfies
+(9) with $S_*$ and has upper average at most $4.770$.
+The new labels need not agree with factorization. This is an obstruction to inferring
+the sign from the mixed estimates and scale consistency alone.
+It gives no counterexample for the true product set $\mathcal B$.
+
+\start{Finite checks and dependencies}
+For $X=K^4$ and $\eta=1/12$ one has $Y=K$. The new check evaluates
+both arc integrals by Part II's exact convolution and interval kernel
+at fourteen scales. We show outward enclosures for a selection.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrll@{}}
+\toprule
+$K$ & $X$ & $\C(S,S)$ & $\J/M$ & $\JS/M$\\
+\midrule
+8&4096&264&$[0.229116,0.229117]$&$[-0.011297,-0.011296]$\\
+19&130321&3610&$[0.013913,0.013915]$&$[0.025530,0.025531]$\\
+32&1048576&33076&$[0.032760,0.032761]$&$[0.042564,0.042565]$\\
+49&5764801&122543&$[0.015427,0.015428]$&$[0.025588,0.025589]$\\
+50&6250000&133272&$[0.014495,0.014496]$&$[0.023111,0.023113]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At $K=50$ the count ratio $B_X$ is below $3.955$, even though
+$\JS>0$. Replacing the deleted-arc integral by its limiting main
+term at this scale would be unjustified. Finite checks cannot settle
+any of the hypotheses on page 10.
+
+The sieve for these checks counts factors with multiplicity. The
+two cutoffs test $p^2\ge K$ and $p^3\ge K^2$ respectively. With
+$K\le50$ the maximum folded coefficient times a Ramanujan sum is
+at most $2(X+1)50<2^{31}$. The scaled absolute sum is at most
+$10^{18}(X+1)^2\sum_{q\le50}q<5.1\cdot10^{34}$, within the signed
+128-bit bound. The rotation error proof of Part II uses
+$6(X+2)/10^{18}<1$ throughout. See \texttt{CANCELLATION.md}
+for code, numerical outputs and the four separate research appendices.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{I} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FixedShift.pdf}{\emph{Minor arcs at distance two}}.
+Part I, pp.~2--8 and Proposition 4.
+\bibitem{II} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/MinorArcLowerBound.pdf}{\emph{A lower bound for the distance-two minor arcs}}.
+Part II, Lemma 4 and numerical appendix.
+\bibitem{III} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/AdaptiveSieve.pdf}{\emph{Adaptive levels for the distance-two sieve}}.
+Part III, pp.~2--13.
+\bibitem{pairs} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/ProductCancellation.pdf}{\emph{Two cutoffs for product counts at distance two}}.
+Companion, pp.~2--5 and 7.
+\bibitem{prod} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/ProductTests.pdf}{\emph{Three product tests at distance two}}.
+Appendix to Part II, p.~3.
+\bibitem{P} A.~Pascadi.
+\href{https://arxiv.org/abs/2505.00653v2}{\emph{On the exponents of distribution of primes and smooth numbers}},
+version 2, Propositions 4.4 and 5.2.
+\end{thebibliography}
+\endgroup
+\end{document}

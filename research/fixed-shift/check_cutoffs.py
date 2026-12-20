@@ -7,11 +7,11 @@ from check_products import ceildiv, model_integral
 import certify_fixed as cf
 
 
-def one_mark():
-    # Upper rectangles from 2/15 to 1/5, keeping cofactor cutoff 2/15.
+def one_mark(end=5):
+    # Upper rectangles from 2/15 to 1/end, keeping cofactor cutoff 2/15.
     n = 420000
     total = 0
-    for i in range(2*n//15, n//5):
+    for i in range(2*n//15, n//end):
         j = ceildiv(cf.N*15*(3*n//5-i), 2*n)
         total += ceildiv(cf.P_HI[j]*n, i*(3*n//5-i-1))
     return F(total, cf.S)

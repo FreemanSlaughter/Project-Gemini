@@ -4,6 +4,7 @@
 
 ## Follow-up
 
+[Part IV](CANCELLATION.md) tightens the draft interval to $0.980063<(T-\mathcal J_Y(c))/M<1.017277$. It also studies a fixed set of products of two or three primes and gives a single artificial labeling across all scales. Four appendices address character twists, two cutoffs, a parity test and a signed Möbius moment. No unbounded sequence crossing $-M$ has been proved.
 [Part III](ADAPTIVE.md) uses adaptive levels for up to five marked prime divisors. It narrows the interval in Part II and gives two sufficient inequalities involving products of two or three primes. The product, moment and conductor appendices have separate proofs and checks.
 
 [Part II](LOWER-BOUND.md) revisits the remaining inequality. It supplies the restricted lower-sieve argument left conditional here, improves the transfer estimate and gives direct enclosures of the integral at twelve finite scales. The [separate Fourier appendix](../../reports/SparseCharacterArcs.pdf) is provisional. The bounds below describe part I.

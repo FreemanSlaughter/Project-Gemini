@@ -1,0 +1,33 @@
+Improvement in the certified upper gain 112078993088649 / 10^18
+Improvement in the certified lower gain 21247706530197 / 10^18
+New lower deficit <= 0.00992561
+New upper excess <= 0.00860139
+Original transfer lower endpoint >= 0.98006341
+Original transfer upper endpoint <= 1.01727675
+Rough mass                      [3.36875193, 3.36876429]
+Two- or three-factor mass       [2.29310981, 2.29312989]
+Four or more factors            [0.07562204, 0.07565447]
+Product square density          [5.25835262, 5.25844468]
+Upper sieve mass <= 3.54594895
+Initial sieve >= 4.18411546
+One-mark cost <= 1.01968328
+Large second mark >= 0.01264057
+Level gain >= 0.01814565
+Lower sieve mass >= 3.19521842
+Rough covariance >= -0.03139878
+Rough covariance <= 0.03075181
+One product endpoint covariance >= -0.22200154
+One product endpoint covariance <= 0.21742719
+Relative mixed error <= 0.02873837
+Product count less twins >= 3.68865918
+Product count less twins <= 4.98888775
+Twins less product integral >= 0.26946488
+Twins less product integral <= 1.56978550
+Model mixed error at 1/8 <= 0.00347237
+Model mixed error at 1/6 <= 0.06359575
+Model product pair coefficient <= 4.76982073
+Product floor sufficient for -0.94 <= 5.06616449
+Product integral sufficient for -0.94 <= -0.19218813
+Logarithmic proportion at .95 >= 0.00221031
+Logarithmic proportion at .9521 >= 0.00010446
+Logarithmic proportion at .964 >= 0.00099934

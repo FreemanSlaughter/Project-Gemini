@@ -36,9 +36,9 @@ def mark_cost(end, adaptive):
     return F(total, S)
 
 
-def model_integral(double_mark):
+def model_integral(double_mark, start=5):
     """Decreasing integrands. Enclose log(A/B) by summing reciprocals."""
-    lo, hi = (N//8, N//4) if double_mark else (N//5, N//3)
+    lo, hi = (N//8, N//4) if double_mark else (N//start, N//3)
     # For A >= B, log(A/B) lies between H_A-H_B and H_(A-1)-H_(B-1).
     # Store a prefix with each term rounded down. A difference of prefixes
     # has lost at most one unit per summand in the difference.

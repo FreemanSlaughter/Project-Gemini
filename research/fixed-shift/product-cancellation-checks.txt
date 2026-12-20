@@ -1,0 +1,22 @@
+Two-mark identities checked 48619
+Row 4560 1070 1470 leaves 1 3 95 8 506
+Row 4600 1110 1450 leaves 1 3 104 16 760
+Row 4660 1165 1440 leaves 1 3 273 54 2807 45 412
+Row 4680 1200 1320 leaves 1 2 56 37 2306 43 913
+Row 4680 1370 1420 leaves 1 2 62 21 884 15 904
+Row 4700 1230 1290 leaves 1 2 34 40 1733 75 1841 7 63
+Row 4700 1380 1410 leaves 1 2 73 37 1382 45 5377 1 1
+Initial term >= 4.18411546
+One-mark cost <= 1.89839072
+Large second mark >= 0.01475791
+Gain using only the middle group for both marks >= 0.01416179
+Gain with all rows >= 0.02836144
+Prime with rough successor >= 2.32884411
+Four-factor mass                [0.01487500, 0.01489770]
+Switched four-factor cost <= 0.04965897
+Prime with prime or product >= 2.27918514
+Mixed rough excess <= 0.00416907
+Constant added to composite count >= -6.78484589
+Permitted prime-to-product ceiling >= 2.20168214
+Required composite-to-product floor <= 5.84484589
+Unconditional composite-to-product floor >= 4.70394848

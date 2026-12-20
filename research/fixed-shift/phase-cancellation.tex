@@ -1,0 +1,439 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,xcolor,fancyhdr}
+\usepackage[scaled=.9]{helvet}
+\usepackage{titlesec,hyperref}
+\definecolor{sea}{HTML}{006761}
+\definecolor{rust}{HTML}{923F20}
+\definecolor{ink}{HTML}{142D42}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Character phases at distance two}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Project Gemini\quad / \quad Fixed shift}
+\fancyhead[R]{\small\sffamily\color{rust}Research appendix\quad / \quad For review}
+\fancyfoot[L]{\small\sffamily\color{ink}Character phases at distance two}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{\color{sea}\thesection}{.55em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\J}{\mathcal J}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\ph}{\varphi}
+\newcommand{\wh}{\widehat}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\av}{\mathop{\mathbb E}_{p\in\PP}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont
+Character phases at distance two\par}
+{\sffamily\color{sea}Cancellation for distinct rational dilations in the prime average\par}
+\medskip
+
+As $X$ tends to infinity let $L=\log X$, $z=X^{1/8}$ and $I=[X,2X]\cap\Z$. On $I$ let $r$ indicate
+integers with all prime factors at least $z$, $f$ primes and $c=r-f$.
+Extend by zero. Write $e(t)=\exp(2\pi it)$, $F(\alpha)=\sum_n v(n)e(n\alpha)$
+and $C_v=\sum_n v(n)v(n+2)$. For fixed $0<\eta<1/3$ put $Y=X^{1/3-\eta}$.
+On $\T=\R/\Z$ delete the arcs of radius $Y/(qX)$ about reduced $a/q$,
+$q\le Y$, leaving $\mathfrak m_Y$. Set
+\[
+ M=2\prod_{\ell>2\ {\rm prime}}(1-(\ell-1)^{-2})\frac X{L^2},
+ \qquad \J_Y(v)=\int_{\mathfrak m_Y}|F(\alpha)|^2e(2\alpha)\dd\alpha.
+\]
+We take $v=c$ or the artificial $c_*$ of Section~\ref{pop}.
+For $L\le R\le\exp(L^{1/3})$ set $Q=X/R^8$ and average uniformly over
+primes $p\in\PP=(Q,2Q]\cap\mathbb P$. Fix an even nonnegative smooth $w$
+of integral one compactly supported in $1<|t|<2$. On units $a$ write
+\[
+ F(a/p+\beta)=\sum_{\chi\bmod p} b_\chi(\beta)\chi(a),\qquad
+ G(\rho)=\sum_{a\bmod p}^*\rho(a)e(2a/p).
+\]
+For a weight $W=W_p(\chi,\psi)$ define the complex linear functional
+\[
+ B_v(W)=\av\int_{\R} Lw(Lp\beta)e(2\beta)
+ \sum_{\substack{\chi,\psi\bmod p\\ \chi,\psi\ne\chi_0,\ \chi\ne\psi}}
+ W_p(\chi,\psi)b_\chi(\beta)\overline{b_\psi(\beta)}
+ G(\chi\bar\psi)\dd\beta .
+\]
+Here $\chi_0$ is principal. Evaluate rational arguments modulo $p$.
+The height of a nonzero rational is the maximum absolute value of
+its reduced numerator and denominator.
+
+\begin{thm}\label{main}
+Uniformly for distinct nonzero rationals $s,t$ of height at most $R^{1/10}$,
+\begin{equation}\label{off}
+ \boxed{\quad |B_v(\chi(s)\overline{\psi(t)})|\ll_w X R^{-5/2}.\quad}
+\end{equation}
+At the origin of the phase expansion,
+$B_v(1)=C_v-(h-1)^2M+o(M)=\J_Y(v)+o(M)$, with $h=8\omega(8)$
+for Buchstab's function $\omega$.
+\end{thm}
+For $R=L$ this saves $L^{1/2}$ against $M$ for each distinct twist in
+the original formula of \cite{cp}. At the upper end we can retain a
+fraction $(1+o(1))4^{-\lfloor L^{1/13}\rfloor}$ of the pairs with bounded
+weights and recover the signed sum after normalization.
+The equal arguments are excluded in \eqref{off}. In particular we do
+not get a lower bound above $-M$ for $\J_Y(c)$.
+
+\clearpage
+\section{A population estimate on displaced arcs}\label{pop}
+The model is the $A=r$ choice of Part I, Proposition 5 \cite{I}, with the
+simultaneous events of \cite[Section 6]{cp}. Put $H(u)=u\omega(u)$,
+$\pi_n=r(n)/H(\log n/\log z)$ on $I$ and $K_0=\sum f/\sum\pi_n=1+o(1)$.
+It has $c_*=r-f_*$, $0\le f_*\le r$ Boolean, $\sum f_*=\sum f$,
+$C_{f_*}=0$ and
+\[
+ c_*(n)=r(n)-K_0\pi_n+u(n),\qquad \|\wh u\|_\infty\ll X^{3/4}.
+\]
+Indeed the independent blocks give $O(\sqrt X L)$ Fourier discrepancy
+and adjusting the count changes $O(X^{3/4})$ entries. Both populations
+satisfy $\sum |v|^2\ll X/L$ by the rough count.
+
+\begin{lemma}\label{decay}
+There is a sequence $v_0$ supported on rough integers in $I$, with
+$\sum|v-v_0|^2\ll XR^{-6}$, whose transform $F_0$ satisfies
+\[
+ |F_0(a/d+\theta)|\ll X R^{-330}
+ \quad (d\le R^{100},\quad R^{6.7}\le X|\theta|\le R^{101}).
+\]
+\end{lemma}
+\begin{proof}
+Represent $c$ by ordered products of $2\le k\le8$ primes divided by $k!$.
+For the deterministic part of $c_*$ use $1\le k\le8$ with the additional
+factor $1-K_0/H(\log n/\log z)$. Keep $u$ unchanged. Repeated primes
+affect $O(\sum_{j\ge z} X/j^2)=O(X/z)$ integers, with bounded coefficients.
+Smooth the two ends of $I$ in inner strips of width $XR^{-6}$ and each
+prime cutoff in $[z,z(1+R^{-6})]$, using fixed smooth transitions rescaled
+to these widths. The latter changes at most $O(X(R^{-6}+1/z))$ integers
+by summing over possible divisors. This gives the asserted squared error.
+
+Fix all but one prime, writing $b$ for the product of those fixed. Sum the last prime
+$x$ in reduced classes modulo $d$. Use the classical prime number theorem
+in progressions with a possible exceptional zero \cite{dav}. On subintervals
+of $[z,2X]$ up to $y$ the prime measure in class $a'$ may be replaced by
+\[
+ \frac{1-\xi(a')x^{\lambda-1}}{\ph(d)\log x}\dd x
+ \quad\text{with cumulative error } O(y\exp(-c_1\sqrt L)).
+\]
+The second term occurs only for an exceptional real character with real
+zero $\lambda$ near one. This range follows from $\log d\le100 L^{1/3}
+=o(\sqrt{\log z})$. All primes here exceed $d$. Partial summation costs
+at most a fixed power of $R$ including the phase $e(bx\theta)$.
+Summing over classes and the other primes costs at most $d$ and
+$\sum_b 1/b\ll L^7$ with multiplicity, so the errors are negligible.
+
+In $y=bx/X$ the smooth amplitude after extracting $X/(b\ph(d))$
+has derivatives of order $j$ bounded by $O_j(R^{6j})$ on $[1,2]$.
+Indeed on the transition at $x=z$ we have $X/(bz)\asymp1$, and
+the derivatives of $x^{\lambda-1}$ in $y$ are uniformly bounded.
+For $H$ use its smooth right branch on $[8,9)$ by the Buchstab recurrence.
+Integration by parts $600$ times against $e(X\theta y)$ saves $R^{-420}$.
+Sum over classes and $b$ as above. The unchanged noise satisfies the
+claimed bound as well.
+\end{proof}
+
+\clearpage
+\section{Proof of cancellation for unequal arguments}
+Use the squared norm
+\[
+ \|F\|_E^2=\av\int Lw(Lp\beta)\sum_{a\bmod p}|F(a/p+\beta)|^2\dd\beta
+ \ll L\sum_n |v(n)|^2
+\]
+by disjointness for each $p$ and Parseval. A rational multiplier of $a$
+inside $F$ always means a residue modulo $p$. Multiplication of $a$ by a
+unit preserves this norm. Thus on restoring the full character square,
+the twist in \eqref{off} gives the following expression with error
+$O(X/\sqrt Q)$,
+\[
+ \av\int Lw(Lp\beta)e(2\beta)
+ \sum_a^* e(2a/p) F(sa/p+\beta)\overline{F(ta/p+\beta)}\dd\beta .
+\]
+Indeed $b_{\chi_0}=-F(\beta)/(p-1)$ since no rough integer in $I$ is
+divisible by $p$ ($1<n/p\le2R^8<z$). Its array has squared norm
+$O(X/Q)$, so use Cauchy. The diagonal costs $O(X/Q)$ by $G(\chi_0)=-1$
+and character Parseval. These estimates also hold for twists of modulus
+at most one that factor into separate character weights.
+
+Replace both transforms by $F_0$ at cost
+$O(X\sqrt L R^{-3})=O(XR^{-5/2})$ by the norm bound and Lemma~\ref{decay}.
+Add $a=0$ at cost $O(X^2 R^{-660}/Q)$ by that lemma.
+Write $s=A/D,t=B/D$ using the product of the two denominators, so
+$|A|,|B|,D\le R^{1/5}$ and $A\ne B$. Substitute $a\mapsto Da$ and
+$\beta=y/(LQ)$, and put $h_y(p)=(p/Q)w(yp/Q)$.
+Since $Lw(Lp\beta)\dd\beta=h_y(p)\dd y/p$, orthogonality imposes
+\[
+                   An-Bm+2D=kp,\qquad |k|\le R^9 .
+\]
+For $k=0$ there is at most one $m$ for each $n$ and
+$|n-m+2|\gg X R^{-1/5}$ since $A\ne B$. Integrating $h_y(p)e((n-m+2)\beta)$
+in $y$ therefore saves any power of $R$ by smoothness, as
+$X/(Lp)\gg R^7$. Use Cauchy on this matching.
+
+For each $k\ne0$ the contribution is exactly
+\begin{equation}\label{int}
+ \int_{1/2\le |y|\le2}\int_{\T}
+ e(2D\alpha+2\beta)F_0(A\alpha+\beta)\overline{F_0(B\alpha+\beta)}
+ \left(\av h_y(p)e(-kp\alpha)\right)\dd\alpha\dd y .
+\end{equation}
+Outside the arcs $|\alpha-a/d|\le R^{100}/X$, $d\le R^{100}$, the
+parenthesis is $O(R^{-35})$. Indeed approximate $k\alpha$ by reduced
+$b/q$ with $q\le N=\lfloor Q/R^{80}\rfloor$ and error at most $1/(qN)$.
+If $q\le R^{80}$ division by $k$ puts $\alpha$ on an excluded arc.
+Otherwise Vaughan's bound \cite{vau}, removal of prime powers and
+partial summation give
+\[
+ \ll L^5(q^{-1/2}+Q^{-1/5}+\sqrt{q/Q})\ll R^{-35}
+\]
+since $h_y$ has bounded variation and $|\PP|\asymp Q/L$.
+Parseval and Cauchy in $\alpha$ cost $O(X)$, even for negative $A,B$.
+
+\clearpage
+On a remaining arc put $\gamma=\alpha-a/d$. Both displaced frequencies
+$A\gamma+\beta,B\gamma+\beta$ are at most $R^{101}/X$ in magnitude.
+By eliminating $\gamma$,
+\[
+ X\max(|A\gamma+\beta|,|B\gamma+\beta|)
+ \ge \frac{|A-B|X|\beta|}{|A|+|B|}\ge \tfrac14 R^{6.8}.
+\]
+Thus one factor in \eqref{int} satisfies Lemma~\ref{decay}. The other
+is $O(X)$, and the arcs have measure $O(R^{300}/X)$. Summing over $k$
+costs $O(XR^{9+300-330})$ here and $O(XR^{9-35})$ outside.
+This proves \eqref{off}. The lower bound for the maximum vanishes when $A=B$.
+
+\section{Normalization over the wider prime range}\label{norm}
+We give the changes needed to \cite[Theorem 2]{cp} since $X/Q$ may now
+exceed every power of $L$. Include all residues at $s=t=1$.
+Periodization weights $|F(\alpha)|^2 e(2\alpha)$ by
+\[
+ K(\alpha)=\av\sum_{j\in\Z} Lw(L(p\alpha-j))
+ =\sum_{k\in\Z}\wh w(k/L)\av e(kp\alpha),
+ \qquad \wh w(x)=\int w(y)e(-xy)\dd y .
+\]
+Here $0\le K\ll L$ and $\|K'\|_\infty\ll QL^2$. On the complement of
+the disjoint arcs
+\[
+ \alpha=a/d+\gamma,\quad (a,d)=1,\quad d\le L^{60},\quad
+ |\gamma|\le L^{60}/Q,
+\]
+we have $K=1+O(L^{-6})$. Truncate at $|k|\le L^2$ by rapid decay.
+For nonzero $k$ use the preceding Vaughan argument with
+$N=\lfloor Q/L^{40}\rfloor$, excluding $q\le L^{40}$, to save $L^{15}$
+per frequency. The integrated error is $o(M)$ by Parseval.
+
+On these arcs we have, with a constant $c_2>0$,
+\begin{align*}
+ F(a/d+\gamma)&=\frac{\mu(d)}{\ph(d)}D_v(\gamma)
+          +O(X\exp(-c_2\sqrt L)),\\
+ D_v(\gamma)&=\int_X^{2X}\frac{H(\log x/\log z)-\kappa_v}{\log x}
+                              e(x\gamma)\dd x,\qquad
+ \kappa_c=1,\quad\kappa_{c_*}=K_0 .
+\end{align*}
+Indeed apply the prime measure in Lemma~\ref{decay} to the sharp products,
+first in one variable with the residue prescribed, then in the others
+without a congruence. For $d\le L^{60}$ Siegel's theorem gives
+$1-\lambda\gg L^{-1/4}$ if needed \cite{dav}. The partial summation loss
+$L^{O(1)}R^8$ is absorbed by decreasing $c_2$. Repetitions and $u$ are
+negligible. The ordered product integrals have total density
+$H(\log x/\log z)/\log x$ by the Buchstab recurrence
+\cite[Proposition 4]{I}. Removing the prime term or multiplying by
+$1-K_0/H$ gives the stated two densities. Summation over reduced
+classes gives $\mu(d)$. Since the arc measure is $O(L^{180}/Q)$,
+the exponential error remains negligible after squaring even with $K$.
+
+\clearpage
+Bounded variation gives $D_v(\gamma)\ll X/(L(1+X|\gamma|))$.
+Plancherel gives $\int_{\R}|D_v|^2=((h-1)^2+o(1))X/L^2$.
+With weight one the sum of the arcs is $((h-1)^2+o(1))M$ by
+\[
+ \sum_{d\ge1}\frac{\mu^2(d)c_d(2)}{\ph(d)^2}
+ =ML^2/X,\qquad c_d(2)=\sum_a^* e(2a/d).
+\]
+Indeed $|c_d(2)|=1$ for squarefree $d$, the Euler product converges
+absolutely, $e(2\gamma)=1+o(1)$ uniformly and the integral tails vanish
+by the displayed decay.
+
+With weight $K$ the part $X|\gamma|>L^2$ costs in absolute value
+$O(X\log L/L^3)$ by $\sum_{d\le L^{60}}1/\ph(d)\ll\log L$ and $K\ll L$.
+This also disposes of the added zero residue, supported within this part
+at $d=1$. Elsewhere on the arcs, the derivative bound and
+Siegel--Walfisz for the averaging primes give
+\[
+ K(a/d+\gamma)=K_d+O(L^{-4}),\quad
+ K_d=\frac1{\ph(d)}\sum_b^*\sum_{j\in\Z} Lw(L(b/d-j)).
+\]
+Here $Q L^4/X\le L^{-4}$ and one may take errors $O(L^{-70})$ per
+residue in the prime proportions. This replacement costs $o(M)$ by
+Parseval. The support gives $K_d=0$ for $d\le L/2$ and counting residues
+gives $K_d\ll d/\ph(d)$ otherwise. Summing $a$ first leaves cost
+\[
+ \ll\frac X{L^2}\sum_{d>L/2}\frac{\mu^2(d)|c_d(2)|d}{\ph(d)^3}=o(M).
+\]
+By orthogonality and the principal and diagonal estimates,
+$B_v(1)=C_v-(h-1)^2M+o(M)$. Only its identification with $\J_Y(v)$
+uses the signed arc evaluations of Part I \cite[Theorem 1 and
+Proposition 5]{I}. This proves Theorem~\ref{main}.\hfill$\square$
+
+\section{Restriction to small sets of characters}\label{boxes}
+Take $R=\exp(L^{1/3})$, $m=\lfloor L^{1/13}\rfloor$ and
+$\delta=1/(m\log m)$. Split the first $2m$ primes into two disjoint
+lists of $m$ each. For $\chi$ use the first list and for $\psi$ the
+second. In each coordinate let $x_\ell(\chi)\in\T$ satisfy
+$e(x_\ell(\chi))=\chi(\ell)$, and likewise for $\psi$.
+Choose any half-circle $J_\ell$ of length $1/2$ in each coordinate,
+independently of $p$. Define on $\T$
+\[
+ k=\lceil10m^3(\log m)^2\rceil,\qquad
+ P(x)=\frac{\cos^{2k}(\pi x)}{\int_\T\cos^{2k}(\pi y)\dd y},
+ \qquad g_\ell=\one_{J_\ell}*P .
+\]
+Let $U(\chi)$ and $V(\psi)$ be the products of $g_\ell$ on the respective
+lists. Define $U_0,V_0$ by setting the product to zero if any coordinate
+is farther than $\delta$ from its assigned interval.
+
+\clearpage
+\begin{thm}\label{small}
+The weights $U_0,V_0$ lie in $[0,1]$ and each is supported on at most
+$(1+o(1))2^{-m}(p-1)$ characters per prime. Uniformly in the half-circles,
+\begin{equation}\label{sector}
+ 4^m B_v(U_0 V_0)= B_v(1)+o(M)=\J_Y(v)+o(M).
+\end{equation}
+The untruncated products satisfy the same formula. Before normalization
+the error in recovering $4^{-m}\J_Y(v)$ is $o(4^{-m}M)$.
+\end{thm}
+\begin{proof}
+The polynomial $P$ has degree $k$ and integral one. Every monomial in
+$UV$ is $\chi(s)\overline{\psi(t)}$ with both heights at most
+$(O(m\log m))^{mk}=\exp(O(m^4\log^3 m))\le R^{1/10}$
+by the prime number theorem. Disjoint prime lists and unique
+factorization give $s=t$ only for the constant monomial, of coefficient
+$4^{-m}$. The absolute coefficient sum is at most $(2k+1)^{2m}$.
+Consequently
+\[
+ |B_v(UV)-4^{-m}B_v(1)|\ll X R^{-5/2}(2k+1)^{2m}=o(4^{-m}M).
+\]
+This uses cancellation of the complex sums, with no absolute values
+on individual character pairs.
+
+Since $|\cos(\pi x)|\le \exp(-\pi^2 x^2/2)$ for $|x|\le1/2$ and the
+normalizing denominator is $\gg k^{-1/2}$ by integrating near zero,
+$\int_{\|x\|>\delta}P(x)\dd x\le e^{-50m}$ for large $m$.
+Thus $\|U-U_0\|_\infty,\|V-V_0\|_\infty\le e^{-50m}$.
+For any separated weight $u(\chi)v'(\psi)$ one has
+\[
+ |B_v(uv')|\ll X\|u\|_\infty\|v'\|_\infty.
+\]
+Indeed multiply the nonprincipal coefficients on each side, apply
+character Parseval and Cauchy to the numerator sum with unit phase,
+and subtract the diagonal with the same bound. Integrate using
+$\|F\|_E^2\ll X$. Hence truncating costs $O(X e^{-50m})=o(4^{-m}M)$.
+
+To count the first support enlarge each $J_\ell$ by $2\delta$ on each
+side before convolving. On that support the new product is at least
+$(1-e^{-50m})^m$. Its mean over all characters is exactly
+$(1/2+4\delta)^m$, since no nonconstant rational monomial of height
+$\le R^{1/10}$ equals one modulo $p$. Their ratio is
+$(1+o(1))2^{-m}$. The other support obeys the same bound.
+The mean of $U$ is exactly $2^{-m}$ by the same argument, so the
+support estimate is asymptotically sharp, also for $V_0$. Removing
+principal and diagonal pairs costs $O(p)=o(4^{-m}p^2)$ pairs.
+\end{proof}
+
+A shared prime could introduce moments with equal nontrivial arguments.
+Choosing centers separately for different averaging primes would also
+invalidate the argument.
+
+\subsection{An unweighted split at the original prime scale}
+For any allowed $R$, including $R=L$, let $E_i(\chi)=(1+i\chi(-1))/2$
+for $i\in\{-1,1\}$. Then
+\[
+ B_v(E_i(\chi)E_j(\psi))=\frac{1+ij}{4}B_v(1)+O(XR^{-5/2}).
+\]
+Indeed the two linear terms obey \eqref{off}. For the product term
+restore the full character square and replace $a$ by $-a$.
+The phase becomes $e(-2a/p+2\beta)$. Changing $+2\beta$ to
+$-2\beta$ costs $O(X/(LQ))$ by the energy bound. The resulting sum
+equals the untwisted full sum by $(a,\beta)\mapsto(-a,-\beta)$
+and reality of $v$. Thus each opposite-parity block cancels and
+each same-parity block carries half the signed sum to this accuracy.
+
+At $R=\exp(L^{1/3})$ we also have
+\[
+ 4^m B_v(U_0V_0 E_i(\chi)E_j(\psi))=\frac{1+ij}{4}B_v(1)+o(M).
+\]
+Indeed even with independent signs on $s,t$, only the constant monomial
+of $UV$ permits equality. Apply the preceding split to it and
+\eqref{off} to all other terms, then truncate as before.
+
+\clearpage
+\section{What remains of the sign}
+There is also an unweighted consequence. Let $D(\mathbf y)$ denote the
+indicator of all $2m$ half-circle conditions after translating the intervals
+by $y_\ell$. Then
+\[
+ \inf_{\|y_\ell\|\le\delta} 4^m\Re B_v(D(\mathbf y))-o(M)
+ \ \le\ \J_Y(v)\ \le\
+ \sup_{\|y_\ell\|\le\delta} 4^m\Re B_v(D(\mathbf y))+o(M).
+\]
+In fact $UV$ is the average of $D(\mathbf y)$ for independent translations
+with density $P$. The omitted probability is at most $2m e^{-50m}$
+and each sum is $O(X)$ by the separated weight estimate. Renormalizing
+the retained probability costs the same order. The bounds do not
+identify the sum for any single prescribed sharp box.
+
+\subsection{The test against Part I}
+Write $R_2=C_r$. In the model the two mixed counts between $r$ and
+$f_*$ are each $R_2/h+o(M)$ by the block concentration in
+\cite[Section 6]{cp} and $R_2\ll M$. Since $C_{f_*}=0$, we get
+\[
+ \frac{4^m B_{c_*}(U_0V_0)}{M}
+ =-1+(1-2/h)(R_2/M-h^2)+o(1).
+\]
+Part I alone gives real part below $-0.994$ eventually, using the
+strict slack in its sieve bounds. If one accepts the Part III draft
+\cite[pp.~2, 13]{III}, its bound
+$R_2/M-h^2\le d_+d_-+o(1)$ with $d_+\le0.008713459882$,
+$d_-\le0.009946852759$ and $2<h<4.5$ gives real part below
+$-0.999951$ eventually. This comparison does not rule out every
+smaller positive margin. The model changes which rough integers are
+called prime and need not share the factorization of $c$.
+
+\subsection{The open estimate}
+For $c$ the target $\J_Y(c)\ge-0.94M$ would follow, for example, from
+a uniform lower bound $(-0.94+\epsilon)4^{-m}M$ for the real parts
+on the nearby sharp boxes for one choice of centers and fixed
+$\epsilon>0$ on an unbounded sequence. Part III would then give
+$C_f>0.040019M$ there. The saving in \eqref{off} leaves the constant
+coefficient untouched. We have no such lower bound, even with
+$-0.94$ replaced by $-1$. Neither theorem uses the provisional
+enlargement of the arcs or the Part III distribution estimates.
+
+\subsection{Finite checks}
+Run \texttt{python3 -B check\_phase.py} with assertions enabled and
+compare with \texttt{phase-checks.txt}. The tests concern normalizations,
+phase expansion, truncation and exponent arithmetic. They give no
+asymptotic or sign certificate.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{cp} Project Gemini. \emph{Conductor projection at distance two}.
+\texttt{conductor-projection.tex}.
+\bibitem{I} Project Gemini. \emph{Minor arcs at distance two}.
+Part I, \texttt{fixed-shift.tex}.
+\bibitem{III} Project Gemini. \emph{Adaptive levels for the distance-two sieve}.
+Part III, \texttt{adaptive-sieve.tex}.
+\bibitem{dav} H.~Davenport. \emph{Multiplicative Number Theory}, 3rd ed.,
+revised by H.~L.~Montgomery, Springer (2000). Classical zero-free region,
+prime number theorem in arithmetic progressions and Siegel's theorem.
+\bibitem{vau} R.~C.~Vaughan. \emph{The Hardy--Littlewood Method}, 2nd ed.,
+Cambridge University Press (1997), Chapter 3.
+\end{thebibliography}\endgroup
+\end{document}

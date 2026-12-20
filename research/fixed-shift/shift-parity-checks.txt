@@ -1,0 +1,10 @@
+Upper bounds for b2 and b3 are 1.266 and 283860 / 1000000
+Signed reference lower coefficient -30583/62500
+Lower coefficients for T before vanishing errors 4888041/62500000 7951/100000
+Model bounds for -J/M before vanishing errors 2450049021083161/2500000000000000 2543757110962929/2500000000000000
+Admissible first-two-exponent grid cases checked 32970
+x, R, Q, twins, positive triples or quadruples, boundary semis 2000 50 8 26 0 3
+x, R, Q, twins, positive triples or quadruples, boundary semis 20000 327 -23 137 2 13
+x, R, Q, twins, positive triples or quadruples, boundary semis 200000 2157 -145 936 19 51
+Shared sign assignments and composite second moment 1024 92
+Disjoint distance-two blocks, both endpoints odd parity 16667 4300

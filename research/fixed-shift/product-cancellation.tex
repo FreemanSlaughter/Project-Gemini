@@ -1,0 +1,448 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Two cutoffs for product counts at distance two},
+pdfsubject={Product correlations and a conditional minor-arc estimate}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Product correlations}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\C}{\mathcal C}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\tw}{\mathfrak S_2}
+\raggedbottom
+\begin{document}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\QQ}{\mathcal Q}
+\newcommand{\Rr}{r_b}
+\newcommand{\Ff}{F_4}
+\newcommand{\wt}{\vartheta}
+\tagline{Fixed-shift supplement \enspace / \enspace Companion to Part III}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+Two cutoffs for product counts at distance two\par}
+\vspace{6pt}
+A second marked divisor can pay for a larger part of the Buchstab
+subtraction in Part III. We vary the level with \emph{both} marks,
+switch the sieve for products of four primes and use a quadratic
+error estimate between two different roughness cutoffs.
+
+\sub{The counts}
+On $I=[X,2X]\cap\mathbb Z$ let $f$ indicate primes and $r_s$ integers
+with least prime factor at least $X^s$. Put $r=r_{1/8}$, $c=r-f$,
+$b=1/5$, $S=r_b\one_{\Omega\in\{2,3\}}$ and $\Ff=r_b\one_{\Omega=4}$,
+counting factors with multiplicity. Extend the indicators by zero. Write
+\[
+ L=\log X,\quad M=2\prod_{p>2}\big(1-(p-1)^{-2}\big)X/L^2,\quad
+ \C(A,B)=\sum_n A(n)B(n+2),\quad T=\C(f,f).
+\]
+Products indexed by $p$ are over primes. For fixed $0<\eta<1/3$ set
+$Y=X^{1/3-\eta}$. From $\mathbb R/\mathbb Z$ delete the arcs of radius
+$Y/(qX)$ about reduced $a/q$ with $q\le Y$. On the remainder put
+\[
+ \J=\int_{\mathfrak m_Y}\left|\sum_n c(n)e^{2\pi i n\alpha}\right|^2
+                       \cos(4\pi\alpha)\dd\alpha .
+\]
+
+\begin{result}
+\tagline{Estimates and sufficient conditions}\\[2pt]
+Using the analytic inputs specified below, for all sufficiently large $X$
+\[
+ 2.27918M<T+\C(f,S)\le(10/3+o(1))M,\qquad \C(c,S)>T+4.7039M .
+\]
+Either inequality in the last column suffices for $\J\ge-0.94M$.
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Count & Part III, Corollary 2 & Here\\
+\midrule
+$\C(f,S)/M$ & $\le 2.160$ & $\le 2.2016$\\
+$\C(c,S)/M$ & $\ge 5.900$ & $\ge 5.8449$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+\begin{openboxx}
+\textbf{Open step.} Neither test is established on an unbounded sequence.
+Part III would give $T>0.040019M$ there. The unconditional estimates
+above allow $T=0$ and leave the unconditional minor-arc bound unchanged.
+\end{openboxx}
+
+\start{Recovering pairs of marked divisors}
+Use $m_A=(L/X)\sum_n A(n)$, $E(A,B)=\C(A,B)/M-m_A m_B$,
+$h=8\omega(8)$ and $k=5\omega(5)$ with Buchstab's function $\omega$.
+Write $P,Q$ for the linear sieve functions multiplied by $s e^{-\gamma}$,
+upper and lower respectively. Set $\PP(R,u)=P(R/u)/R$ and
+$\QQ(R,u)=Q(R/u)/R$, with $\QQ=0$ for $R\le2u$.
+Put $D=3/5$, $a=2/15$ and $l=3/40$.
+
+\sub{A lower weight for the higher cutoff}
+Up to a cutoff loss specified in Section 3 we construct $V\le r_b$ with $m_V\ge R-o_*(1)$, where
+\begin{align}
+ R={}&Q(D/a)/D-\int_a^b \PP(D-t,a)\frac{\dd t}{t}+B+G, \tag{1}\\
+ B={}&\int_{a<u<t<b}\QQ(1-t-4u,u)\frac{\dd t\dd u}{tu},\notag\\
+ G={}&\int_{\substack{l<u<t<b\\u<a}}
+  \big[\QQ(d(t,u)-t-u,u)-\QQ(D-t-u,u)\big]\frac{\dd t\dd u}{tu}.\notag
+\end{align}
+Here $o_*(1)$ takes $X\to\infty$ before the fixed sieve losses tend to
+zero. The choice $d\ge D$ below makes $G$ nonnegative.
+
+Start with $r_l$. On this set subtract one copy for each distinct prime divisor
+of exponent $t=\log p/L\in[l,b)$. Add a copy for each pair of distinct
+such divisors of exponents $t>u$ when the cofactor has least prime
+factor at least $X^u$. This gives $r_b$ exactly. With $j>0$ marks on
+an $X^l$-rough integer, precisely the $j-1$ pairs containing the least
+mark survive. The rule also works on prime powers.
+
+Use Part III's exact presieve below $w=X^{\epsilon^2}$ throughout.
+Take the lower Rosser sum for the initial term and the upper for one
+mark, both at total exponent $D$, sifting the cofactor to $X^l$.
+Use a lower sum for two marks at total exponent $d(t,u)$ for $u<a$
+and $1-3u$ otherwise, sifting to $X^u$. Subtract mark exponents and
+a small fixed loss from each level. Use zero if the lower cofactor
+level does not exceed twice the sifting exponent. This gives $V$.
+
+The mass comparison of \cite[(12)]{III} gives the corresponding
+integrals with measure $\prod\dd t_i/t_i$. Indeed the full cofactor
+sieve agrees on the presifted set and has the correct sign off it.
+To see (1), first use $D$ throughout $u<a$. Integrating the delay
+equations gives
+\[
+ \PP(D-t,l)-\int_l^{\min(t,a)}\QQ(D-t-u,u)\frac{\dd u}u
+      =\PP(D-t,\min(t,a)).
+\]
+The remaining subtraction for $l<t<a$ changes $Q(D/l)/D$ to
+$Q(D/a)/D$ by the same identity with the two sieve functions exchanged. Restoring the
+increased levels contributes exactly $G$.
+
+\start{A level chosen from the two marks}
+For $u<a$ begin with $D$. Take the maximum with
+$\min((1+t+u)/2,1-3(t+u)/2)$ and with each admissible row below.
+For a row $(A_0,\alpha,\beta)$ its candidate $d_0$ and test are
+\[
+ d_0=\min\left(\frac{A_0}{A_0+3},1-3u,1-\frac{3t}{\beta}\right),
+ \qquad d_0\ge\max(D,1-3t/\alpha).
+\]
+\begin{center}
+\begin{tabular}{@{}ccc@{\qquad}ccc@{}}
+\toprule
+$A_0$ & $\alpha$ & $\beta$ & $A_0$ & $\alpha$ & $\beta$\\
+\midrule
+4.56 & 1.070 & 1.470 & 4.68 & 1.370 & 1.420\\
+4.60 & 1.110 & 1.450 & 4.70 & 1.230 & 1.290\\
+4.66 & 1.165 & 1.440 & 4.70 & 1.380 & 1.410\\
+4.68 & 1.200 & 1.320 & & &\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{Why interpolation works}
+For a total exponent $d$ put $z=(1-d)/3$ and $A=d/z$. Divide
+the decreasing prime slots, including marks first, by $z$. For a
+row, $s_1=t/z\in[\alpha,\beta]$ and $s_2=u/z\le1$.
+For $u\ge a$ with a surviving term, $t+6u<1$ gives $u<1/7$,
+$z=u$, $4<A\le4.5$, $s_1\le1.5$ and $s_2=1$.
+At $D$ the initial and one-mark terms and pairs with $u<a$ also
+have $s_1\le1.5$, $s_2\le1$. In each case
+\[
+ \sum_{i<j}s_i+3s_j\le A\qquad(j\ \text{even}).
+\]
+For two marks the second test is the activation condition. Later
+tests follow from the Rosser support. The square tests with coefficient
+two hold at every slot by order, including the first by the cap.
+
+For $0\le m\le A-2$ we need capacities $(m,y,A-m-y)$,
+$A-3\le y\le2$. First place the prefix above $5-A_0$ into
+$(m,2,3-m)$, taking $A_0=4.5$ outside the table. For $4.5$ use the
+even packing proof of \cite[pp.~4--5]{prod}, which also permits an
+early crossing. For the table the closed boxes in Section 6
+certify this placement for the weaker cubic tests at $A_0$.
+
+Use the \emph{actual} $A$ to stop at the first middle load at least
+$A-3$ or third load at least $A-2-m$. Freeze the crossing group at
+its load. The other loads fit by the first crossing rule. The square
+tests put each remaining slot in one of the two free groups. Before a
+crossing all smaller slots fit successively in the middle until it
+crosses or the list ends, since $5-A_0\le5-A$. On exhaustion take
+$y=A-3$. This proves the required interpolation.
+
+\start{Distribution and switching}
+Here are the details needed to use the analytic arguments of Parts II
+and III. For fixed small $\rho>0$ scale all cutoff and mark exponents
+in the construction of $V$ by $s=1-\rho$, using the original coordinates
+for decisions. Scale each total level $d$ to $sd-\rho^2$. Thus precisely
+$V\le r_{sb}$ at this stage. Use the small parameters
+$\delta=\rho/10^5$, $\epsilon=\rho/10^8$ of \cite[p.~3]{III}
+with $\lambda=\rho$, and the same $w$ for all weights. The band
+estimate on that page costs $O(\rho)+o(1)$ in normalized counts with
+prime or rough neighbours. The mass statement (1) follows by dominated
+convergence, since nonzero integrands stay bounded.
+
+\sub{Grouping the separated modulus factors}
+For an exposed variable of exponent $\nu$ we need, with fixed slack,
+\[
+ e_1<\nu,\qquad 2\nu+e_2+2e_3<1,\qquad 2\nu+5e_2+2e_3<2 . \tag{2}
+\]
+Use $\xi=\delta$ for $2\delta\le\nu\le1/3+\delta$ in the prime
+decomposition and $\xi=\epsilon^2/4$ for exposed rough primes as in
+\cite[(8)]{III}. Set $m=(\nu-\xi)/(sz)$. If $m\le A-2$, the preceding
+capacities times $sz$ give bounds $s$ and $2s$ for the last two
+expressions before adding $2\xi+2\epsilon$, including the small
+divisor in group three. Otherwise split by the square tests into
+$(\nu-\xi,sd-\nu+\xi,0)$. The bounds before the small divisor are
+$sd+\nu+\xi<1$ and $5sd-3\nu+5\xi\le2s+2\xi$.
+This latter split matters when $z>2/15$.
+
+For the candidate using $v=t+u$ above $D$, place both marks in
+group two. The remaining square tests suffice for capacities
+$\nu-\xi$ and $s(d-v)-\nu+\xi$ if the latter is nonnegative.
+The two bounds are then $s(2d-v)$ and $s(2d+3v)$ plus the same
+losses. Otherwise $\nu-\xi>s(d-v)\ge s(d-2z)$, so the preceding
+two-group split works. The first two square tests follow from
+$t\le b$ and $t+3u<d$ on active terms.
+
+\sub{The upper weight and the switch}
+Let $U$ be the ordinary upper Rosser sum for $r_{sb}$ with the same
+presieve and total level exponent $sD-\rho^2$. It has
+$m_U\le P(3)/D+o_*(1)=10/3+o_*(1)$.
+For its large slots use Pascadi \cite[Proposition 5.2]{P} with
+parameter $\rho/200$. The odd cubes give support inside
+$X^{3/5-50\rho/200}$, and the resulting slack in (2) absorbs the
+small divisor and box widths. This applies directly to the intermediate
+prime variables of \cite[Lemma 4]{II} provided $\nu\ge 2\rho/200$.
+For smaller $\nu$ the next page supplies the required extension.
+
+\start{Using the weights on either side}
+For $U$ and $\nu\le\rho/200$ apply \cite[Proposition 5.2]{P}
+at $N=X^{\rho/100}$ with parameter $\rho/200$.
+Move all of group one into group three. Its exponent is at most
+$\rho/200$, so the decrease in $2\nu$ covers the move.
+For $\rho/200<\nu<\rho/100$ use the proposition at the actual $N$
+with parameter $\rho/400$. In the first case the new first group is empty and satisfies (2)
+since $\nu\ge\epsilon^2/2$. All cases leave fixed margins.
+
+\sub{The comparison statements}
+Let $r'$ and $U^\pm$ be Part III's slightly enlarged rough set and
+weights at the original cutoff. With $Z=U,V$ we use
+\[
+ E(f,Z),\ E(r',Z),\ E(U^+,Z),\ E(U^\pm,r_{sb}),
+ \ E(U,\Ff),\ E(U^\pm,\Ff)=o_*(1).                         \tag{3}
+\]
+Each entry has the stated error. The same holds with $r_b$ replacing
+$r_{sb}$ in the fourth comparison. Use residue $-2$ on the left input
+and $+2$ on the right input.
+
+Apply \cite[Proposition 4.4]{P} with (2) on boxes of prime intervals
+of ratio $1+L^{-K}$. Exclude collisions within lists and boxes
+straddling nonconstant affine boundaries in the remainders, as in
+\cite[pp.~7--9]{III}. A participating prime costs reciprocal mass
+$O_\rho(L^{-K}+1/w)$ there. The bounded number of slots at fixed
+parameters makes the coefficients products on remaining boxes,
+recoverable from disjoint intervals. The margins allow one grouping
+per box. Take $K$ large and the logarithmic saving last. For $f$ use
+the order-three decomposition and completion of \cite[pp.~6--9]{II}
+with modulus at most $X^{5/8}$ as in \cite[p.~8]{III}.
+
+For the other inputs expose the largest divisor prime of a nonconstant
+term in the exact rough expansion or weight, now up to exponent $b$.
+For $\Ff$ expose its least prime of exponent $b$ to $1/4+o(1)$.
+These primes satisfy the rough Siegel--Walfisz requirement. The other
+coefficient is bounded at fixed parameters. Repeats in $\Ff$ cost
+$O(X^{1-b})$ locations before divisor weights. Product boundaries
+and repeats are absorbed by divisor moments as in \cite[p.~3]{prod}.
+All weights have bounded divisor coefficients since the marks are
+recoverable at each depth. Thus their absolute reciprocal sums are
+$O(\epsilon^{-2})$. The small-prime brackets, shared-prime removal
+and constant term calculation of \cite[pp.~8--9]{III} apply unchanged.
+This proves (3), also giving by $f\le U$
+\[
+ \C(f,\Ff)/M\le (10/3)m_4+o(1),\qquad m_4=\lim m_{\Ff}.       \tag{4}
+\]
+
+\start{A quadratic error between cutoffs}
+Put $p_+=0.008714$, $p_-=0.009947$, $A=10/3$ and $K=R-Am_4$.
+Part III gives $m_{U^+}-m_{r'}\le p_++o_*(1)$ and
+$m_{r'}-m_{U^-}\le p_-+o_*(1)$. By (3) and positivity of $f$,
+\[
+ R-o(1)\le\C(f,r_b)/M\le A+o(1).
+\]
+Since $r_b=f+S+\Ff$ apart from $O(X/L^5)$ five-factor products,
+(4) gives $K-o(1)\le(T+\C(f,S))/M\le A+o(1)$.
+
+\sub{Two different remainders}
+Pair the nonnegative $U^+-r'$ with each of $r_{sb}-V$ and $U-r_{sb}$.
+By (3) their centered correlations are respectively $-E(r',r_{sb})$
+and $E(r',r_{sb})$ up to $o_*(1)$. A raw count is nonnegative,
+so after restoring the cutoffs
+\[
+ -p_+(A-k)-o(1)\le E(r,r_b)\le p_+(k-R)+o(1).               \tag{5}
+\]
+The upper error is at most $0.00416907+o(1)$. Also
+$\C(r,\Ff)/M$ lies between $(h-p_-)m_4$ and $(h+p_+)m_4$ up
+to $o(1)$ by (3) and the band estimate.
+Using $\C(r,f)/M\le h+p_++o(1)$ from Part III gives
+\begin{align*}
+ \frac{\C(c,S)-T}M
+ &=\frac{\C(r,r_b)-\C(r,f)-\C(r,\Ff)-\C(f,r_b)+\C(f,\Ff)}M+o(1)\\
+ &\ge hk-p_+(A-k)-(h+p_+)(1+m_4)-A-o(1).
+\end{align*}
+
+\sub{The two implications}
+For the first test use $T/M\ge K-\C(f,S)/M-o(1)$ and
+$(T-\J)/M<1.017503$ from \cite[Theorem 1]{III}.
+For the second keep $\C(c,S)$ intact. From Part I \cite{I} we have
+$\J/M=\C(c,c)/M-(h-1)^2+o(1)$. Expand the right endpoint to get
+\[
+ \C(c,c)=\C(c,S)+\C(r,r)-\C(r,r_b)-\C(f,r)+\C(f,r_b)+\C(c,\Ff)+o(M).
+\]
+Use (4), (5), $\C(r,r)/M\ge h^2-p_+^2-o(1)$ and
+$\C(f,r)/M\le h+p_++o(1)$ from Part III. This yields
+\[
+ \J/M\ge\C(c,S)/M+
+ \underbrace{h-1-p_+^2-p_+-hk-p_+(k-R)+(h-p_-)m_4+K}_{W}-o(1).
+\]
+The certified margins $K-0.077503>2.2016$ and
+$-0.94-W<5.8449$ prove both implications.
+
+\start{Certificates and scope}
+\sub{Closed boxes}
+In thousandths, enumerate prefix lengths from three until the first
+even $j$ with $\alpha+(j+1)(5-A_0)\ge A_0$. Shorter prefixes of
+length at most two fit directly. Cap upper endpoints by order and
+every even cube using the other lower endpoints, rounding up.
+A placement of upper endpoints with loads $(x,y,z)$, $y\le2$,
+covers $[x,3-z]$ in $m$. Cover $[0,1.5]$ by these intervals using
+outer symmetry. If coverage fails, bisect a widest slot with closed
+children. Every split progresses. This is the Volume 10 procedure
+\cite{pack} with new ranges and a separate second-slot cap.
+
+\sub{Directed sums}
+Run \texttt{python3 -B check\_product\_cancellation.py}.
+It uses \texttt{certify\_transfer.py} for interval coverage and
+\texttt{certify\_fixed.py} for the delay equations
+$P'=Q(s-1)/(s-1)$, $Q'=P(s-1)/(s-1)$ above two, starting at
+$(2,0)$ on $[1,2]$. Opposite endpoints on cells of width $1/182000$
+and outward rounding to $10^{-14}$ enclose the increments.
+\texttt{check\_cutoffs.py} bounds the first subtraction in (1).
+Using \texttt{check\_products.py} for the triple simplex integral gives
+\[
+ 0.01487500\le m_4=k-1-\log4-
+ \int_b^{1/3}\log((1-2u)/u)\frac{\dd u}{u(1-u)}\le0.01489770 .
+\]
+For $B,G$ keep whole squares above the diagonal of side $1/33600$.
+For $B$ minimize the numerator and maximize each denominator separately.
+For $G$ round candidate levels down in units of half a mesh, checking
+the row constraints throughout the square. At fixed improved level
+the difference in brackets is increasing in both coordinates. Indeed
+its level derivative is $[xQ'(x)-Q(x)]/(d-t-u)^2$,
+$x=(d-t-u)/u\ge2$. The numerator is nonnegative and nonincreasing
+by linear sieve monotonicity \cite{FI}, using $Q'=P(x-1)/(x-1)$ and the
+right limit at two. Evaluate the difference at the lower corner and
+divide by the upper $tu$, discarding negative numerical bounds.
+\[
+ B\ge0.01475791,\quad G\ge0.02836144,\quad R\ge2.32884411,\quad
+ W\ge-6.78484589 .
+\]
+The file \texttt{product-cancellation-checks.txt} records uncombined
+bounds. The checker verifies arithmetic and finite identities only.
+
+\sub{Both tests can pass in the model}
+Take the rough model of \cite[Proposition 5]{I} with $c_*=r-f_*$
+and keep the true $S$. Include $\C(f_*,S)$ in the block concentration
+events. The marginals $1/h+o(1)$ and the $O(X^{3/4})$ final changes
+give $\C(f_*,S)=\C(r,S)/h+o(M)$. By (3) and Part III applied to
+$r_b-f-\Ff$, $\C(r,S)/M$ is between $(h-p_-)m_S$ and
+$(h+p_+)m_S$ up to $o(1)$. Since $4.49<h<4.492$ and
+$1.792<m_S<1.793$ eventually by \cite{prod}, we get
+$\C(f_*,S)<1.80M$ and $\C(c_*,S)>6.23M$, yet $\C(f_*,f_*)=0$. The decomposition $r_b=f_*+S+\Ff$
+fails since a positive proportion of labels lie outside $r_b$ by
+the same concentration. The model also gives no large-modulus
+prime remainder for (3).
+
+\clearpage
+\section*{Dependencies and numerical margins}
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Quantity & Directed bound\\
+\midrule
+Initial lower sieve & $\ge4.18411546$\\
+One-mark subtraction & $\le1.89839072$\\
+Return $B$ for $u\ge a$ & $\ge0.01475791$\\
+Gain for $u<a$ using both marks in group two alone & $\ge0.01416179$\\
+Gain $G$ for $u<a$ including all rows & $\ge0.02836144$\\
+Four-factor cost & $\le0.04965897$\\
+Lower coefficient $K$ & $\ge2.27918514$\\
+Unconditional lower coefficient for $(\C(c,S)-T)/M$ & $\ge4.70394848$\\
+$K-0.077503$ & $\ge2.20168214$\\
+$-0.94-W$ & $\le5.84484589$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use the full precision before display rounding. The two gains are
+alternative evaluations. Only the larger enters (1). The first two
+rows of the packing table in the left column come from \cite{pack}.
+The changes here use interpolation in the normalized capacity, larger
+certified ranges and a level depending on the second mark even when
+that mark exceeds $X^{2/15}$.
+
+\begin{openboxx}
+The scale of the remaining problem can be seen from the unconditional
+composite bound. At $T=0$ it gives only $4.7039M$, compared with the
+sufficient $5.8449M$. The independent-density predictions in
+\cite{prod} are about $1.7924M$ and $6.2584M$ for the two product
+counts. They are unused in the estimates. The analytic arguments here
+and in the cited project drafts remain subject to review.
+\end{openboxx}
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{I} Project Gemini. \emph{Minor arcs at distance two}.
+Part I, \texttt{fixed-shift.tex}, Theorem 1 and Proposition 5.
+\bibitem{II} Project Gemini. \emph{A lower bound for the distance-two minor arcs}.
+Part II, \texttt{lower-bound.tex}, Lemma 4 and pp.~10--15.
+\bibitem{III} Project Gemini. \emph{Adaptive levels for the distance-two sieve}.
+Part III, \texttt{adaptive-sieve.tex}, Theorem 1 and Corollary 2.
+\bibitem{prod} Project Gemini. \emph{Three product tests at distance two}.
+\texttt{product-tests.tex}, pp.~2--6.
+\bibitem{pack} Project Gemini. \emph{A stronger lower sieve for the rough parity test}.
+Volume 10, \texttt{tenthpacking.tex}, Section 2.
+\bibitem{P} A.~Pascadi. \href{https://arxiv.org/abs/2505.00653v2}{\emph{On the exponents of distribution of primes and smooth numbers}}.
+Version 2, Propositions 4.4 and 5.2.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro}.
+AMS Colloquium Publications 57 (2010), Chapters 6 and 11--12.
+\end{thebibliography}
+\endgroup
+\end{document}

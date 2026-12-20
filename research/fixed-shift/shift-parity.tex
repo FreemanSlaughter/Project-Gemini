@@ -1,0 +1,547 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Parity on rough neighbours of primes},
+pdfsubject={Marked comparisons and their limitations}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Shifted parity}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\rough}{P^-}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\LL}{\Lambda}
+\newcommand{\marksum}{\mathcal F}
+\tagline{Fixed-shift supplement \enspace / \enspace Research draft}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+Parity on rough neighbours of primes\par}
+\vspace{4pt}
+Hughes's comparison with a presieved model has arbitrary logarithmic
+accuracy on integers carrying sufficiently many marked prime factors.
+We show how to make the same comparison with the prime input replaced
+by a population of odd-parity rough integers containing no selected
+pair. First we quantify the accuracy needed for one particular sign.
+
+\sub{A one-sided test}
+Write $I=[X,2X]\cap\Z$, $x=2X$, $L=\log X$, $z=X^{1/8}$,
+$\tw=2\prod_{q>2}(1-(q-1)^{-2})$ over primes and $M=\tw X/L^2$.
+Use $f$ for primes and $r$ for integers with least prime factor at
+least $z$. Restrict both endpoints to $I$ in
+$\C(u,v)=\sum_n u(n)v(n+2)$ and put $T=\C(f,f)$.
+Let $a=11/50$ and extend the following values completely multiplicatively
+as in \cite{sign}.
+\[
+ g(q)=\begin{cases}
+ 0&q<x^a,\\
+ -1&x^a\le q\le\sqrt x,\\
+ 1&q>\sqrt x .
+ \end{cases}
+ \qquad
+ R=\C(f,|g|),\qquad Q=\C(f,g).
+\]
+For $w=L^B$ with any fixed $B>0$ put
+$\LL_w(n)=\prod_{q\le w}(1-1/q)^{-1}\one_{\rough(n)>w}$.
+\begin{result}
+\tagline{Proposition 1 \enspace / \enspace Either input suffices}\\[2pt]
+With the sieve bounds of \cite{lower,sign}, either of the estimates
+\[
+ \boxed{\quad Q\ge-0.798R\quad}\qquad\text{or}\qquad
+ \boxed{\quad \C(f\log-\LL_w,g)\ge-0.99 LM\quad}                 \tag{1}
+\]
+implies $T>0.078M$ for all sufficiently large scales where it holds.
+Here $(f\log)(n)=f(n)\log n$. The first test asks that at least
+$10.1\%$ of the sifted successors have an even number of factors at
+most $\sqrt x$, counted with multiplicity.
+\end{result}
+For $c=r-f$ let $\J$ integrate $|\sum_n c(n)e^{2\pi i n\alpha}|^2
+\cos(4\pi\alpha)$ off the arcs of radius $Y/(qX)$ about reduced
+$a'/q$ with $q\le Y=X^{1/3-\eta}$, $0<\eta<1/3$ fixed. By Part III
+\cite[Theorem 1]{III}, either input gives $\J>-0.94M$.
+\begin{openboxx}
+\tagline{Status}\quad Both tests remain open on unbounded sequences.
+The proof of Proposition 1 uses no Hughes estimate. The separate
+obstruction below uses the indicated analytic inputs from his preprint
+and a modification of its proof. None of these drafts is certified here.
+\end{openboxx}
+
+\start{The scale of the comparison}
+Every sifted prime successor has positive sign. Up to $o(M)$ exceptions,
+the only positive composites are triples with a factor above $\sqrt x$
+and products of four primes. Indeed five factors are impossible, and
+semiprimes with both factors at most $\sqrt x$ lie in a shrinking strip
+about exponent $1/2$. For the latter use the product upper sieve of
+\cite[\S\S3--4]{sign} on any fixed surrounding strip and let its width
+decrease. Volume 13 gives, with $E$ the positive composite count,
+\[
+ R/M\ge 1.857056-o(1),\qquad E/M\le 0.109354+o(1).             \tag{2}
+\]
+The first estimate is \cite[Theorem 1]{lower} at $a=0.22$. For the second use the
+two exceptional rows in \cite[\S\S3,6]{sign} in just the orientation
+with the prime first. Their costs are $0.098938$ and $0.010416$ even
+allowing a rough neighbour. The normalization there is $(1+o(1))M$
+and the endpoint change costs $O(1)$. Thus $T=(R+Q)/2-E$, giving
+$T/M\ge0.078208656-o(1)$ in the first case.
+
+\sub{Evaluating the reference sum}
+Write $b_j$ for the mass of $j$ factors on $u_i\ge a$, $\sum u_i=1$
+with measure $\dd u_1\cdots\dd u_{j-1}/(j!\prod u_i)$ and $b_1=1$.
+Let $e_3$ restrict $b_3$ to $\max u_i>1/2$. Then
+\[
+ \frac{\C(\LL_w,g)}{LM}=1-b_2-b_3+2e_3+b_4+o(1).             \tag{3}
+\]
+Indeed the prime number theorem and reciprocal prime summation give
+these masses in units $X/L$ before sieving. Each product class has
+Bombieri--Vinogradov distribution below level $1/2$ by the convolution
+argument of \cite[pp.~2--3]{comp}, separating the least prime and
+inserting $\sqrt x$ among the interval endpoints. All factors exceed
+$w$. Truncate exclusion of odd $q\le w$ from the predecessor at two
+consecutive orders near $(\log L)^2$. The moduli are $X^{o(1)}$ and
+the factorial tail saves every logarithmic power. The local multiplier
+is $2\prod_{2<q\le w}(1-(q-1)^{-2})$. This proves (3).
+Now
+\[
+ b_2=\log(39/11)<1.266,\qquad
+ b_3=\int_a^{1/3}\log\frac{1-2u}{u}\frac{\dd u}{u(1-u)}<0.284 .
+\]
+For $e_3$ the two small coordinates occupy a triangle of area
+$0.06^2/2$ and the three-coordinate product is at most $1/32$.
+Thus $e_3\ge0.0288$ after dividing by two. Similarly
+$b_4\ge 4^4(1-4a)^3/(6\cdot24)=0.003072$.
+The right side of (3) is at least $-0.489328-o(1)$.
+Since $R=O(M)$ by the upper sieve, replacing $\log n$ by $L$ costs
+$O(M)$. The second input gives $T/M\ge0.079510-o(1)$ by (2).
+\hfill$\square$
+
+\start{What the marked estimates can distinguish}
+In Hughes \cite[Theorem 3]{H} the error is $O(XL^{-1/2+\ep})$, whereas
+$LM=\tw X/L$. In Theorem 7 take the multiplicative majorant $|g|$.
+Its prime reciprocal sum is bounded and (1.1) there holds with $\delta=0$.
+This gives $O(XL^{-1+\ep})$. In fact the triangle inequality already
+gives $O(X/L)$ here by $R\ll M$ and the unsigned version of (3). Even changing the majorant cannot improve
+the stated order to $o(X/L)$ since (1.1) forces its exponential factor
+to be $\gg L^\delta$. Proposition 4 rules out uniform $o(X/L)$ over
+the entire unit ball, leaving the specified sign open. Theorem 2
+requires both functions to equal $-1$ on large primes and its
+$X L^{-1+\ep}$ error also exceeds $M$. Corollary 10 balances signs of
+squarefree successors through $\log Z_0\le L^{1/2-2\ep}$, far below
+$a\log x$. The compact range in Corollary 11 excludes fixed factor counts.
+
+\sub{The stronger input}
+Take fixed $c_0\ge2$, $0<\theta<1/2$,
+$0<\kappa<\min(\theta,(1-2\theta)/3)$, $Z=\exp(L^{1-\kappa})$.
+Use bands $(e^{v_i},e^{c_0 v_i}]$ with $v_{i+1}=8c_0 v_i$,
+$c_0v_i\le L^\theta$ and $C_0\log L\le v_1\le L^\kappa$.
+For any $K$ distinct bands let $\mathcal B$ consist of products
+of one prime from each. The test is
+\[
+ \marksum(N)=\sum_{bh=N,\ b\in\mathcal B}\xi(b)\gamma(h),
+ \qquad \xi(b)=\prod_{q\mid b}\xi(q),\quad |\xi(q)|,|\gamma(h)|\le1 .
+\]
+Write $\OO=r\one_{\lambda=-1}$, $\lambda=(-1)^\Omega$,
+$u_n=\log n/\log z$, and $H(u)=\sum_{j=1,3,5,7} B_j(u)$, where
+$B_j(u)$ is the simplex mass on page 2 with $a=1/u$.
+Set $\pi_o(n)=\OO(n)/H(u_n)$.
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace Marked comparison for odd parity}\\[2pt]
+Using the estimates of \cite[\S\S3--9]{H} as specified below, for each
+$A>0$ there are $K,C_0,B$ such that for $L^B\le w\le Z$,
+$\nu=\pm2$, uniformly in the tests and subintervals $J\subset I$,
+\[
+ \sum_{n\in J}\big(\pi_o(n)\log n-\LL_w(n)\big)\marksum(n+\nu)
+       \ll X L^{-A}.                                          \tag{4}
+\]
+The same holds separately with $\pi_o=r\one_{\Omega=j}/B_j(u_n)$
+for $j=3,4,5,6,7$.
+\end{result}
+For $f$ this is Hughes's (2.2) with harmless interval restriction
+as detailed below. Every test vanishes when $\rough(N)\ge z$.
+At shift $+2$ no increase of $A$ samples a single term of (1).
+
+\start{A sharp obstruction on the same rough support}
+The lower bound of Hughes, Proposition 4, allows unrestricted small
+primes. What happens with exactly the zeros of $g$ in (1)?
+For any completely multiplicative sign $G$ with $|G|=|g|$ put
+\[
+ D(G)=\frac{\C(f\log-\LL_w,G)}{LM},\qquad w=L^B,\quad B>0
+ \quad\text{fixed}.
+\]
+The triangle bound on page 3 gives $D(G)=O(1)$ uniformly.
+\begin{result}
+\tagline{Proposition 3 \enspace / \enspace Opposite discrepancies} \\[2pt]
+There exist two such signs agreeing on every composite in $I$ with
+\[
+           D(G_\pm)=\pm(1+T/M)+o(1).
+\]
+Hence the second inequality in (1) cannot hold for all signs on
+this restricted support. With the values on primes in $I$ fixed instead
+at $+1$, independent fair signs on the remaining allowed primes give
+\[
+                  D(G)=T/M-1+o(1)
+\]
+with probability tending to one.
+\end{result}
+Write $W(n)=(f\log)(n)-\LL_w(n)$ and sum over $m=n+2$ with
+$n,m\in I$. On primes $m$ set $G_\pm(m)=\pm\operatorname{sgn}W(m-2)$,
+using either sign at zero. A proper prime factor of a rough composite
+in $I$ is at most $x^{1-a}<X$. Thus all composite values can be shared.
+By the prime term of (3), $\sum_{m\ {\rm prime}}\LL_w(m-2)\sim LM$.
+On twins $\LL_w(m-2)\ll\log w=o(L)$ and $T\le R\ll M$. Consequently
+\[
+       \sum_{m\ {\rm prime}}|W(m-2)|=LM+LT+o(LM).
+\]
+With sign fixed at $+1$ the same sum without the absolute value
+is $LT-LM+o(LM)$.
+
+For the common composite part take independent fair signs on allowed
+primes below $X$. Extend arbitrarily with signs on primes above $x$. The second moment of the sum over composites is
+$O(L^2 X\log X)$, since two contributing integers must have the same
+squarefree kernel for a nonzero expectation. The number of such pairs
+is at most $\sum_{d\le x}\lfloor\sqrt{x/d}\rfloor^2\ll X\log X$.
+This proves both assertions by Markov's inequality. \hfill$\square$
+
+The adversarial signs use freedom on the prime arguments.
+For the particular $g$ these values are prescribed and its composite
+values are deterministic. The random-sign formula explains why a
+typical-sign estimate with those prime values could itself encode the
+twin count. It supplies no estimate for $g$.
+
+\start{Replacing a product of primes}
+\sub{The change to Theorem 28 of Hughes}
+Use that theorem with $m\asymp D$, $k\asymp D'$, $DD'\asymp X$,
+$D,D'\ge X^{1/6}$, $\beta_k$ bounded and supported on $Z$-rough
+integers with factors strictly above $Z$. We need
+\[
+ \sum_{m,k}\alpha_m\beta_k\marksum(mk+\nu)\ll_A XL^{-A} .         \tag{5}
+\]
+In place of admissibility, take $|\alpha_m|\le1$, supported on
+integers with factors above $Z$, with, for all fixed $C,H_0>0$,
+\[
+ \sup_{|t|\le X^2,\ q\le L^C,\ \chi\bmod q}
+     \left|\sum_m\alpha_m\chi(m)m^{it}\right|
+                  \ll_{C,H_0} D L^{-H_0}.                    \tag{6}
+\]
+This variant is a deduction from the proof, beyond the printed statement.
+In \cite[\S8, (8.1)--(8.12)]{H} the common-factor bound uses the
+coefficient sizes, the primitive-position argument uses roughness of
+$k,s$, and the vector estimates use only the sup norm and support.
+The operators and trace do not involve $\alpha$. In (8.13)--(8.15)
+only $s_0=s'_0=1$ survive since $q<Z$. Where the band polynomial is
+small use (8.14) unchanged. On the exceptional unit intervals of
+Lemma 34 use (6) for $M_\alpha^{(1)}$ in place of Lemma 30, and sum
+the squared suprema of $N_\beta$ by the interval bound
+(Lemma 34). The frequencies needed are $\ll XL^{O(1)}$.
+This gives (8.15) with arbitrary saving, hence (5), with the same
+order of parameter choices. A fixed power of $L$ in the coefficient
+bounds is absorbed by rescaling.
+
+\sub{Constructing the coefficient}
+Split each prime variable into intervals of ratio $1+L^{-D_0}$ with
+$D_0$ fixed and large. For a box of $j\ge3$ labelled factors meeting
+$I$, one can put some factors into $k$ of size between $X^{0.169}$
+and $X^{0.441}$. Indeed if the smallest exponent is at least $0.17$
+take it. Otherwise take the second if at least $0.17$, since it is
+at most $7/16+o(1)$, and take both if smaller. These choices use one
+representative of the box. All remaining factors form $m$, including
+at least one prime. The dyadic lengths have slack for (5).
+
+Let $A_m$ count these ordered representations of $m$. Replace the
+prime measures in these intervals by $\dd t/\log t$, and write
+$\rho(y)\dd y$ for their product pushed forward by multiplication.
+On log coordinates, $\rho(e^v)$ is the convolution of the corresponding
+$\one_{\log J_i}(v)/v$. Thus $\rho$ has bounded supremum and total
+variation uniformly in the box. Take
+$\alpha_m=A_m-\LL_Z(m)\rho(m)$.
+
+\start{Checking the replacement and summing boxes}
+For each prime interval at scale $P$ the twisted count agrees with
+$\one_{\chi\ {\rm principal}}\int t^{i\tau}\dd t/\log t$
+to $O_{C,H_0}(P L^{-H_0})$ uniformly for $|\tau|\le X^2$.
+This is the pole calculation in Part I, (8), using height $X^5$
+and $X^{1/8}\le P\le2X$. Multiplication gives the corresponding
+integral for $A_m$. For $\LL_Z$ the Dirichlet series before twisting is
+\[
+ \prod_{p\le Z}(1-1/p)^{-1}\,L(s,\chi)
+                     \prod_{p\le Z}(1-\chi(p)p^{-s}).
+\]
+Its sole possible pole has residue one for principal $\chi$.
+Use Perron at half-integers of size $D$ to height $X^5$, moving to
+$1-1/\log Z$. The products cost $L^{O(1)}$ by Mertens.
+Here $\kappa<1/3$, so the Hurwitz zeta bound used in the proof of
+\cite[Lemma 29]{H} gives $L^{O_C(1)}$ for the $L$-function at
+heights from $10$ to $2X^5$. At lower heights partial summation
+with the periodic mean removed gives the same bound on the new line.
+The vertical error is $\ll D L^{O_C(1)}e^{-c L^\kappa}$ and the
+horizontal and truncation errors are $\ll DL^{O_C(1)}/X^5$.
+Rounding the endpoints of the pole integral costs $O(1)$.
+Partial summation against $\rho$ proves (6).
+
+\sub{The remaining small moduli}
+In a box let $b_k$ count the representations on the other side.
+Use (5) with $\beta_k=b_k$ to replace $A_m$.
+A restriction $mk\in J$ costs $O(L)$ by truncated Perron at
+half-integers to height $X^4$ on the imaginary axis, twisting both
+variables. For this use (6) up to $2X^4$ instead, by increasing the
+preceding contour height to $X^7$. The pointwise truncation error
+is $O(X^{-3})$ and all multiplicities are divisor bounded.
+For the remaining sum the following replacement holds to arbitrary
+logarithmic accuracy, meaning error $O_H(X L^{-H})$ in the sum
+against $\marksum(n+\nu)$ on $J$.
+\[
+ \sum_{k\mid n} b_k\rho(n/k)\LL_Z(n/k)
+ \quad\longmapsto\quad
+ \LL_Z(n)\sum_k\frac{b_k}{\varphi(k)}\rho(n/k).             \tag{7}
+\]
+To see this first fix the argument $n$ in $\rho(n/k)$ at a common
+point $t$. This freezing is justified on the next page.
+All $k$ are odd with factors above $Z$, so $\LL_Z(n/k)=\LL_Z(n)$
+when $k\mid n$. Restrict to odd $n$ by requiring odd $h$.
+Expand the odd part of the sieve by divisors $d\le X^{0.005}$.
+The omitted absolute divisor sum costs arbitrary logarithmic savings
+even against $\tau(n)\tau(n+\nu)$ by Cauchy--Schwarz, divisor moments
+and $\sum_{d>X^{0.005},\ P^+(d)\le Z}1/d\ll L^{O(1)}e^{-0.005L^\kappa}$
+by Rankin's trick.
+
+\start{Matching the small conductors}
+Apply \cite[Lemma 22]{H} to both sides of (7), with $N=n+\nu$,
+in the class $\nu$ modulo $kd$ or $d$. The moduli are odd and at
+most $X^{0.446}<X^{9/20}$, with divisor-bounded coefficients up to
+a power of $L$. Choose its conductor cutoff $L^{C_1}$ large for
+the desired accuracy, then $C_0\ge10 C_1$.
+For each retained conductor $s$, $s\mid kd$ iff $s\mid d$.
+The coefficient of the primitive character sum on the left contains
+\[
+ \sum_{\substack{d\le X^{0.005},\ d\mid\prod_{2<p\le Z}p\\
+           s\mid d,\ (d,N)=1}}\frac{\mu(d)}{\varphi(d)}
+ \sum_{(k,N)=1}\frac{b_k\rho(t/k)}{\varphi(k)}
+\]
+times the common sieve normalizer. On the right only $(k,N)=1$
+is absent. Its removal costs $O(L^{O(1)}/z)$ pointwise by summing
+reciprocals over multiples of each prime $p\ge z$ dividing $N$.
+This absorbs all retained characters and proves the frozen version.
+
+The function $\rho(e^v)$ is uniformly Lipschitz for at least two
+factors, by the variation and supremum bounds for convolution.
+For one factor use the same bound away from its two endpoints.
+Freeze on intervals of relative length $L^{-D_1}$ and take $D_1$
+large before choosing the accuracy in Lemma 22. In the jump case
+for each $k$ the bad $n$ are within $O(X L^{-D_1})$ of one of two
+points $k$ times an endpoint. On the left the number of such
+multiples summed over $k$ is $O(X L^{1-D_1}+X^{0.441})$.
+On the right their $1/\varphi(k)$-weighted mass is $O(X L^{1-D_1}+L)$.
+The pointwise multiplicities are $O(\tau(n)+L)$, so Cauchy--Schwarz
+absorbs $|\marksum|\le\tau$ and the sieve normalizer. This proves (7).
+
+Replace $1/\varphi(k)$ by $1/k$ with relative error $O(1/z)$.
+The prime number theorem and partial summation in each factor of
+$k$ now give the full continuous product density at $n$, since
+$\rho(n/k)$ has bounded variation in each variable. Sum boxes and
+divide by $j!$. Repeated primes cost arbitrary logarithmic savings
+by the $O(X/z)$ count and divisor moments. The resulting density
+is $B_j(u_n)/\log n$. All box counts are polynomial in $L$, fixed
+before the individual savings. This proves (4) for products with
+$w=Z$ after partial summation. For primes use \cite[(2.2)]{H},
+restricting $N$ by Perron as above with twists on $b,h$ and discarding
+prime powers. Subtracting its versions for $Z,w$ allows the change
+of model. The $B_j$ used here are positive near $8$ with bounded
+variation there. Thus the weighted average giving $\pi_o$ also works.
+
+\start{A Boolean obstruction on the actual rough set}
+\begin{result}
+\tagline{Theorem 4 \enspace / \enspace Simultaneous tests}\\[2pt]
+For every large $X$ one can choose Boolean $f_*\le\OO$ with
+$\sum f_*=\sum f$ and $\C(f_*,f_*)=0$ satisfying (4) in place of
+$\pi_o$ and the Fourier and progression tests of Part I, Proposition 5.
+For fixed band parameters and desired accuracy the same labels work
+for both signs. With the sieve inputs of Part III they satisfy
+\[
+ -1.017503<\mathcal J_Y(r-f_*)/M<-0.980019.                   \tag{8}
+\]
+\end{result}
+Use the $\OO$ construction of \cite[Proposition 5]{I}.
+The limiting density coefficient $H(8)>2$ by Part I. With
+$K'=\sum f/\sum\pi_o=1+O_H(L^{-H})$ for every $H$, select each
+site with probability $K'\pi_o(n)$. Use independent uniforms per
+distance-two block of $r$, reading $U$ and $1-U$ on the two ends.
+The blocks are disjoint since three successive sites would include a
+multiple of three. Both probabilities are below $1/2$. The construction
+there adjusts the common multiplier by $O(X^{-1/4})$ to give the exact
+count, changing $O(X^{3/4})$ sites. It gives
+$\|\widehat{f_*}-\widehat f\|_\infty\ll_H XL^{-H}$, the summed
+maximum reduced-class errors $\ll_{H,\delta}XL^{-H}$ through
+$X^{1/2-\delta}$ and major-arc term $((8\omega(8)-1)^2+o(1))M$
+for $r-f_*$, with $\omega$ Buchstab's function.
+
+\sub{Simultaneous concentration}
+For (4) truncate $\gamma$ to $h\le3X/L^{C_0}$ since $b>L^{C_0}$.
+Mesh its disc and each $\xi(q)$ to precision $X^{-3}$.
+The log cardinality is $O_K((X/L^{C_0}+X^{o(1)})L)$, including
+intervals and band choices since there are only $X^{o(1)}$ possible
+prime endpoints per band. For a fixed test the sum of squared block
+ranges is $\ll L^2\sum_{N\le3X}\tau(N)^2\ll XL^5$.
+Hoeffding at threshold $XL^{-A}$ and a union bound suffice for
+$C_0>2A+8$. Interpolation costs $O_K(X^{-2}L^2)$ and the count
+adjustment costs $X^{3/4+o(1)}$. These events coexist with those of
+Part I. One can enforce them for every fixed integer $K,A$ eventually
+by slow diagonalization, taking all band endpoints up to
+$\exp(\sqrt L)$ and lower bound $L^{2A+10}$. This proves the
+simultaneity assertion.
+
+\start{Consequences and boundaries of the example}
+\sub{The unmarked remainder}
+The same $f_*$ passes the dyadic prime comparison of Hughes,
+Theorems 3 and 7, at shifts $\pm2$.
+Indeed for multiplicative $|F|\le G\le d_C$ with $G$ multiplicative
+as in his Theorem 7, (4) treats the part with at least $K$ occupied
+bands. Use his first-$K$ partition (Lemma 14) and absorb the cofactor
+weight by the truncation in Lemma 15. Repeated band primes cost
+arbitrary savings for the standard start $v_1=L^\kappa$.
+For completeness, if a larger $K$ is needed in combining comparisons,
+absorb extra bands into $\gamma$ by convolution. For a fixed integer
+$h$ the number of possible extra divisors is at most $\tau(h)$.
+Truncate as above, choosing the initial saving for that divisor bound.
+Equivalently one may take a common sufficiently large $K$ in the
+moment proof of \cite[\S8]{H} for the finitely many applications.
+
+For the remaining terms put $N=n+\nu$. Each term avoids the primes
+$\Pi$ in all but fewer than $K$ bands for some such choice. Since
+$f_*\le r$, the odd primes below $z$ exclude $N\equiv\nu\pmod q$.
+Apply Pollack's estimate as stated in \cite[(2.5)]{H} to
+$G(N)\one_{(N,\prod_{q\in\Pi}q)=1}$ with these nonzero classes.
+The saving $\ll1/\log z$ pays for $\log n$. For $\LL_w$ one instead
+uses odd primes up to $w$. The resulting bound per choice is
+\[
+ \ll \frac XL\exp\left(\sum_{q\le X}\frac{G(q)}q
+                      -\sum_{q\in\Pi}\frac{G(q)}q\right).
+\]
+Under (1.1) of Hughes with parameters $\delta,E_0$ take $\theta$
+near $1/2$, $\kappa$ small and $c_0$ large. Summing the band lower
+bounds $\delta\log c_0-E_0$ gives at least
+$(\delta/2-\ep/2)\log L-O(1)$. The $(\log L)^{O(K)}$ choices are
+absorbed, giving exactly the error scale
+$XL^{-1-\delta/2+\ep}\exp(\sum_{q\le X}G(q)/q)$.
+Taking $G=1$ recovers the scale of Hughes's Theorem 3. In this last case the
+sifting exponent $B$ can be absolute as in Hughes by taking a fixed
+marked saving, since Lemma 22, the model change and concentration
+require only fixed powers independent of the band parameters.
+Consequently the rough squarefree sign balance of Corollary 10 also
+transfers on the dyadic interval by comparison to the true primes.
+The unsigned scale $\asymp X/(L\log Z_0)$ dominates the comparison
+error there. Partial summation removes the logarithm.
+
+\sub{Reproduction}
+Run \texttt{python3 -B check\_shift\_parity.py} and check the output
+against the supplied file \texttt{shift-parity-checks.txt}.
+The program bounds
+$b_3$ by left rectangles of width $1/6000$ since its integrand decreases.
+It uses 17 odd powers for $2\operatorname{arctanh}((y-1)/(y+1))$
+with a geometric tail for $\log y$. It checks the threshold arithmetic,
+factor groupings on a grid and the sign identities on finite sets. These tests
+do not verify the analytic estimates or the modification to Theorem 28.
+
+\start{The size of the missing coefficient}
+Let $h_0=8\omega(8)$ and take $d_+=0.00871346$, $d_-=0.00994686$
+from Part III. We justify using that paper's mixed estimates for this
+model. Its (2) applies also to each odd factor count on $r$ as input
+against $U^\pm$. For one factor this is the prime input. Otherwise
+expose the smallest prime, of exponent in
+$[1/8-o(1),1/3+o(1)]$. Separate prime bins, discarding repeated and
+colliding bins as on pp.~8--9 of \cite{III}. Their $O(XL^{-D}+X/z)$
+mass with arbitrarily large $D$ absorbs the divisor moments there.
+The remaining coefficient is bounded by uniqueness of the ordered
+factorization. The prime satisfies Siegel--Walfisz and roughness.
+Use the full intermediate range of (8) in Part III with
+$\xi=\delta$ there. All modulus placements have the same slack,
+including the cap $\nu\le1/3+\delta$. The small-divisor brackets
+apply directly since all inputs are odd and rough with mass $O(X/L)$.
+The cutoff band on p.~3 of Part III costs $o_*(M)$ since $\OO\le r$.
+Thus by positivity, in either orientation,
+\[
+ h_0-d_--o(1)\le \C(\pi_o,r)/M\le h_0+d_++o(1),
+\]
+using $1/H(u_n)=1/H(8)+O(1/L)$ on the actual pairs.
+Include both mixed counts in the concentration events. They have
+squared block ranges $O(X)$, giving the same bounds for $f_*$.
+Now Part III's rough-pair estimate and the major-arc formula give
+\[
+ 1-2d_--d_+d_--o(1)\le
+ -\mathcal J_Y(r-f_*)/M\le1+2d_++d_+^2+o(1),
+\]
+which gives (8) with outward rounding. Without this extension the
+Part I bound for the odd construction is $<-0.796M$.
+
+\begin{openboxx}
+\tagline{Logical scope}\quad The tests in (4) and its multiplicative
+consequences use the actual factorization of $n+\nu$. In particular
+$\C(f_*,f)$ need not vanish. Only $\C(f_*,f_*)$ vanishes. The example
+rules out forcing a pair of labels from the listed comparisons and
+marginals alone. It gives no obstruction to using the exact identity
+of a prime with a one-factor integer, nor does (8) rule out every
+fixed improvement past $-M$. The missing signed estimate (1) is
+specific to true primes.
+\end{openboxx}
+
+\begingroup\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{H} S.~D. Hughes. \href{https://arxiv.org/abs/2612.15815v1}{\emph{Two-point Chowla and multiplicative functions at shifted primes}}, version 1. Preprint.
+\bibitem{comp} Project Gemini. \emph{Fourier stability and the missing lower bound for twin primes}. Companion.
+\bibitem{I} Project Gemini. \emph{Minor arcs at distance two}. Part I, \S\S7--8.
+\bibitem{III} Project Gemini. \emph{Adaptive levels for the distance-two sieve}. Part III, pp.~1--13.
+\bibitem{lower} Project Gemini. \emph{Successive increases in the level and a third marked prime}. Volume 13.
+\bibitem{sign} Project Gemini. \emph{An unweighted sign test at distance two}. Volume 13.
+\end{thebibliography}
+\endgroup
+\end{document}

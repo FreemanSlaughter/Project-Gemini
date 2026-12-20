@@ -159,6 +159,7 @@ struct Cell {
     }
 };
 
+#ifndef GEMINI_DELAY_ONLY
 int main() {
     big plus=tab.integral(47,77,51,500,true,false)
               -tab.integral(3,5,51,500,true,true);
@@ -190,3 +191,4 @@ int main() {
     cout<<"Loss above 1 <= "<<i64(2*du+(big(du)*du+999999999999LL)/1000000000000LL)<<" / 10^12\n";
     cout<<"Loss below 1 <= "<<i64(2*dl+(big(du)*dl+999999999999LL)/1000000000000LL)<<" / 10^12\n";
 }
+#endif
