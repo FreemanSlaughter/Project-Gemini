@@ -1,0 +1,7 @@
+Prime Gap List maxima matched OEIS A005250 85
+Blocks marked complete 470
+Reported pairs including ties 481
+Distinct pairs checked including earlier maxima 565
+Record lower prime, gap, upper prime 101412319996363309069 1854 101412319996363310923
+Published completed frontier 147000000000000000000
+First block marked open 150000000000000000000

@@ -1,0 +1,3 @@
+Rows 130947 marked maximal 85
+Gap 1854 lower prime 101412319996363309069 ismax 1 isfirst F credit RobSmith 2026
+Gap 1858 lower prime 39422251630462640179641871 ismax 0 isfirst ? credit Loizides 2021

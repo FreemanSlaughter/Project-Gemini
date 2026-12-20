@@ -1,0 +1,8 @@
+Lower prime 101412319996363309069
+Upper prime 101412319996363310923
+Gap 1854 merit 40.246841863965216
+Interior composites 1853 divisors 1747 strong witnesses 106
+Lower prime 39422251630462640179641871
+Upper prime 39422251630462640179643729
+Gap 1858 merit 31.525523482830946
+Interior composites 1857 divisors 1758 strong witnesses 99
