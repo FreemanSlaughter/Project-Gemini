@@ -1,0 +1,4 @@
+row	first	probes	max_relative_error	selected	tests	skipped	stopped	best_m
+5	16777217	13	4.3e-15	178	2890	870	177	16785182
+11	16777217	13	4.2e-15	179	3136	907	179	0
+18	16777217	13	7e-15	184	2727	815	184	0
