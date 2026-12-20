@@ -16,3 +16,9 @@ Run from the parent directory with GCC and Python 3 to regenerate the 367# patte
 bash larger7/reproduce.sh
 (cd staged9 && python3 -B choose.py .. ../larger7/build/replay/build | cmp - rows.tsv)
 ```
+
+## Transferring the search
+
+The [five groups](groups.py) now cover 4,049,534,976 windows in 104 runs. We added the [alternative 367# width](../width9/README.md) to the original four designs. A [separate search](../sprint9/README.md) tests faster marking on another 423,100,416 fresh 367# windows.
+
+We sampled 524,288 windows per row at four locations. The [matched comparison](estimates.tsv) uses the previous coarse cutoff and the four-stage rule. The [forecast](forecast.tsv) gives expected counts at nine merit thresholds under the independent-prime model on each sample. Both calculations use the [same positions](../window7/rank.hpp) for the overall threshold. These estimates compare designs. The samples are too small to measure the frequency of records. We are checking completed rows against the [bounds for actual records](targets.tsv).
