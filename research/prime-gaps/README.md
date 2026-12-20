@@ -29,6 +29,10 @@ Each proof checks the two endpoints by Lucas certificates and every odd interior
 
 ## Latest search for the overall record
 
+The [accelerated searches](accelerated10/README.md) covered **4,480,303,104 distinct windows**, including six pilots. Across 156 production rows we proved 166 pairs. The strongest was [gap 11,926 at merit 29.915947839257](accelerated10/proofs/c15-8116400.json) on 409#. It needed a gap of 16,960 to beat the overall record. No listed record changed. A [combined scanner](fusion10/README.md) increased throughput by 9.36% on matched short runs from 409# to 439#. Other trials tested [409# pattern selection](select10/README.md) and [larger wheels through 509#](broad10/README.md).
+
+## Earlier four-stage search
+
 The [four-stage search](staged9/README.md) covered **4,472,635,392 production windows** and certified 138 pairs. The best was **gap 10,230 at merit 28.911532032571**. No overall or fixed-length record changed. The staged limits admitted 25 results above merit 24 excluded by the original cutoff. A separate [409# pilot](lift9/README.md) added 19,267,584 distinct windows. With unchanged thresholds, [faster marking](compact9/README.md) increased throughput by 10.34% at 367# and [7.40% at 401#](boost9/README.md) on matched samples.
 
 ## First production test of the staged sieve
