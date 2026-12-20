@@ -1,0 +1,4 @@
+Production rows checked 156
+Shared classes with disjoint ranges 16
+The sole overlapping 401# design b2 was excluded from production
+Larger pilot rows checked 72
