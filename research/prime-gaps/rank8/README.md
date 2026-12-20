@@ -70,3 +70,14 @@ The following example replays the cascade calibration. Arguments give width, cov
 ```sh
 (cd ../expansion && ../rank8/search 13800 16 8507786 32 576 56 cascade 534 497 450)
 ```
+
+## Larger primorials
+
+The [builder](compile.py) now accepts `--wheel` with any prime bound from 367 to 409. The default is still 367. Use even window lengths from 4,000 to 32,768 that fit the model’s target gap, with 56 initial pairs. A build above 367# uses the [569-bit screen](../wide8/README.md). For example, from the parent directory, run the first two new blocks of the first 401# row with the [pooled limits](../adapt401/README.md).
+
+```sh
+python3 -B rank8/compile.py --wheel 401 -o rank8/search401
+(cd covers8 && ../rank8/search401 15200 1 33554433 2 630 56 cascade 585 545 491)
+```
+
+The optional `--prefix-counts` switch adds the number of prefix survivors left after the last sieve to each line from dump mode. Earlier strikes still consume a prefix slot. All staged modes depend on the same initial sieve, so a replay with GMP changes the arithmetic used for candidate tests while preserving selection.

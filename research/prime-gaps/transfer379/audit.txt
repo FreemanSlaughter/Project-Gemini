@@ -1,0 +1,3 @@
+train 32 sampled windows, four counts matched, relative score error < 1e-10
+test 32 sampled windows, four counts matched, relative score error < 1e-10
+After three filters 28915 margin score calls 6792 decisions different from position 367

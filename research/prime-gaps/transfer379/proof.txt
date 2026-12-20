@@ -1,0 +1,2 @@
+row m gap merit left right depth16 depth32 depth65 depth196 accepted_by
+2 91788134 7560 20.367881868585 2744 10304 583 548 515 471 base

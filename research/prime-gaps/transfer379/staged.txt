@@ -1,0 +1,2 @@
+row m gap merit left right depth16 depth32 depth65 depth196 accepted_by
+1 91973775 6816 18.363323693550 4608 11424 590 539 503 465 base,cascade,position,margin

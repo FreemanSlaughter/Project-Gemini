@@ -30,7 +30,7 @@ def add_deep(s):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--root',type=Path,default=here.parent)
-    p.add_argument('--wheel',type=int,choices=(359,367,373,379,383,389,397,401),default=359)
+    p.add_argument('--wheel',type=int,choices=(359,367,373,379,383,389,397,401,409),default=359)
     p.add_argument('--gmp',action='store_true')
     p.add_argument('--packed',action='store_true')
     p.add_argument('-o',default='deep359')

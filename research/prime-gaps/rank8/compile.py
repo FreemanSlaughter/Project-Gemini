@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 here=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
+parser.add_argument('--wheel',type=int,choices=(367,373,379,383,389,397,401,409),default=367)
 parser.add_argument('--root',type=Path,default=here.parent)
 parser.add_argument('--gmp',action='store_true')
 parser.add_argument('--prefix-counts',action='store_true',help='In dump mode append prefix survivors after deep sieving')
@@ -36,7 +37,7 @@ patch('const int deepmax=argc>7?atoi(argv[7]):262144,radius=argc>8?atoi(argv[8])
  if(!base&&!dump&&!cascade&&!slide)return 1;
  const int c32=atoi(argv[8]),c65=atoi(argv[9]);
  const double ceiling=atof(argv[10]);
- if(!isfinite(ceiling)||prefix!=56||N!=13800)return 1;
+ if(!isfinite(ceiling)||prefix!=56||N<4000||N>32768||N%2)return 1;
  const int deepmax=196607,radius=base?600:N/2;''')
 patch('vector<uint8_t> strikes,snapshots;', '''vector<uint8_t> strikes,snapshots,tmp(deep.cells+3);
  Rank ranker(N,A,B,blocks,prefix,primes,deep,true);
@@ -85,8 +86,8 @@ patch('jobs.push_back(', r'''++entered;
 patch('     deep.mark(index,strikes.data()+i*deep.cells);','')
 patch('   jobs.clear();','   jobs.clear();strikes.clear();')
 patch('cerr<<" skipped "<<skipped;', 'cerr<<" skipped "<<skipped<<" entered "<<entered<<" pass32 "<<pass32<<" pass65 "<<pass65;')
-flags=['-DPROFILE331','-DPRIMORIAL_BOUND=367']
+flags=['-DPROFILE331',f'-DPRIMORIAL_BOUND={a.wheel}']
 if a.prefix_counts:flags.append('-DPREFIX_COUNTS')
 if a.gmp:flags.append('-DREFERENCE_GMP')
 subprocess.run(['g++','-O3','-march=native','-std=c++17','-I',root/'highengine','-I',root/'window7',
-                '-I',here,*flags,'-x','c++','-','-o',a.o,'-lgmpxx','-lgmp'],text=True,input=src,check=True)
+                '-I',root/'rank8',*flags,'-x','c++','-','-o',a.o,'-lgmpxx','-lgmp'],text=True,input=src,check=True)

@@ -9,7 +9,7 @@
 #endif
 #endif
 constexpr int wheel=PRIMORIAL_BOUND;
-static_assert(wheel>=97 && wheel<=401, "unsupported primorial bound");
+static_assert(wheel>=97 && wheel<=409, "unsupported primorial bound");
 #if defined(PROFILE331) && PRIMORIAL_BOUND>367
 constexpr int words=9,limit=569;
 #ifndef REFERENCE_GMP
