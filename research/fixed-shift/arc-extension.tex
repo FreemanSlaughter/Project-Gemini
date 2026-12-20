@@ -1,0 +1,649 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype,booktabs,xcolor,fancyhdr}
+\usepackage[scaled=.9]{helvet}
+\usepackage{titlesec,hyperref}
+\definecolor{sea}{HTML}{006761}
+\definecolor{rust}{HTML}{923F20}
+\definecolor{ink}{HTML}{142D42}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Sparse character sums on arcs at distance two}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Project Gemini\quad / \quad Research appendix}
+\fancyhead[R]{\small\sffamily\color{rust}Provisional \quad / \quad For review}
+\fancyfoot[L]{\small\sffamily\color{ink}Sparse character sums on rational arcs}
+\fancyfoot[R]{\sffamily\bfseries\thepage}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{\color{sea}\thesection}{.55em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{sea}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\E}{\mathcal E}
+\newcommand{\J}{\mathcal J}
+\newcommand{\ph}{\varphi}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\wh}{\widehat}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\prim}{\sideset{}{^{\mathrm{prim}}}\sum}
+\newtheorem{lemma}{Lemma}
+\newtheorem{prop}{Proposition}
+\begin{document}
+{\sffamily\bfseries\color{ink}\LARGE Sparse character sums on arcs at distance two\par}
+{\sffamily\color{sea}A proposed extension of the denominator range for rough composites\par}
+\medskip
+{\color{rust}\textbf{Provisional research.} This separate appendix needs independent
+checking. The main paper does not use it. The sign problem remains open.
+Nothing here proves the twin prime conjecture.}
+
+\section{Statement and scope}
+Let $X$ tend to infinity, $L=\log X$, $e(x)=\exp(2\pi i x)$ and
+$\wh v(\alpha)=\sum_n v(n)e(n\alpha)$. On $[X,2X]\cap\Z$ let $r$ indicate
+integers with least prime factor at least $z=X^{1/8}$, let $f$ indicate primes,
+and put $c=r-f$. Extend these sequences by zero. For $2V^2<X$ write
+\[
+ \A_V=\bigcup_{q\le V}\ \bigcup_{a\bmod q}^{*}
+ \{\alpha\in\R/\Z:\|\alpha-a/q\|\le V/(qX)\},\qquad
+ \J_V(c)=\int_{(\R/\Z)\setminus\A_V}|\wh c(\alpha)|^2 e(2\alpha)\dd\alpha .
+\]
+The star denotes reduced residues. The integral is real by reflection. Set
+\[
+ M=2\prod_{\ell>2\ {\rm prime}}\left(1-\frac1{(\ell-1)^2}\right)\frac{X}{L^2},
+ \qquad Y=X^{1/3-\eta},\qquad Z=X^{5/14-\sigma},
+\]
+where $0<\eta<1/3$ and $0<\sigma<1/42$ are fixed.
+
+\begin{prop}[Proposed extension]\label{main}
+For every $D_0>0$ there is $C=C(D_0,\sigma)$ such that
+\begin{equation}\label{goal}
+ \sum_{L^C<q\le Z}\int_{|\beta|\le Z/(qX)}
+ \left|\sum_{a\bmod q}^* e(2a/q)|\wh c(a/q+\beta)|^2\right|\dd\beta
+ \ll_{D_0,\sigma} XL^{-D_0}.
+\end{equation}
+Consequently $\J_Y(c)=\J_Z(c)+o(M)$.
+\end{prop}
+
+The earlier note \cite{fixed} proves the corresponding estimate through $Y$.
+Its bilinear argument loses a saving when both lengths are near $\sqrt X$
+and $q$ reaches $X^{1/3}$. We split the short polynomial at each Mellin frequency.
+For its largest character values we use a bound for simultaneous concentration
+at distinct primitive moduli. For the rest, ordinary Parseval suffices.
+The absolute value in \eqref{goal} comes \emph{after} summing the numerators.
+
+Section~\ref{loc} separately identifies the terms that could give a negative
+answer on the remaining arcs. Its argument can be used with $Y$ alone.
+Neither result bounds $\J_Y(c)$ below by $-0.94M$, the sufficient criterion
+in \cite{fixed}. Even $\A_Z$ has measure $O(Z^2/X)=o(1)$.
+
+\textbf{Convention.} Write $F\preccurlyeq G$ for $|F|\ll_\eps X^\eps G$
+for every $\eps>0$. All parameters are polynomially bounded in $X$.
+We retain logarithmic losses explicitly where $Q$ may be logarithmic.
+Dyadic ranges may be truncated, and lengths allow fixed constant factors.
+
+\clearpage
+\section{Concentration at several primitive moduli}\label{sparse}
+\begin{lemma}\label{sim}
+Let $d\asymp D$, $N,H\gg D$, and let
+\[
+ p_\chi=N^{-1}\sum_{n\asymp N}a_n\chi(n),\qquad
+ r_\chi=H^{-1}\sum_{n\asymp H}b_n\chi(n)
+\]
+with $\sum|a_n|^2\preccurlyeq N$, $\sum|b_n|^2\preccurlyeq H$.
+The coefficients are common to all $d$. For arbitrary sets $E_d$ of at most
+$K$ primitive characters modulo $d$, put
+$v_d=\prim_{\chi\bmod d}|r_\chi|^2$. Then
+\begin{equation}\label{simineq}
+ \sum_{d\asymp D}v_d\sum_{\chi\in E_d}|p_\chi|^2
+ \preccurlyeq 1+\sqrt{K/D}\,(1+D^{3/2}/N)\,D^2/H .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For every positive integer $l$,
+\begin{equation}\label{multiples}
+ \sum_{d\asymp D,\ l\mid d}v_d\preccurlyeq 1+D^2/(lH).
+\end{equation}
+In fact the cross determinant of two distinct reduced fractions with
+denominators divisible by $l$ is a nonzero multiple of $l$, also after a
+translation by an integer. Their circular separation is $\gg l/D^2$.
+For a primitive $\chi$, the additive expansion of $\chi(n)$ has coefficients
+$\overline\chi(a)/\tau(\overline\chi)$ on units $a$, with $|\tau|=\sqrt d$.
+Orthogonality on the units bounds the sum of primitive squares by the sum
+of additive squares at the reduced fractions. Apply the additive large sieve
+\cite{ik} with the stated separation and divide by $H^2$.
+In particular $v_d\preccurlyeq1$ by fixed-modulus orthogonality since $H\gg D$.
+
+\subsection{The operator at one modulus}
+Choose $w(y)=\sin(\pi b y)/(\pi b y)$, with $w(0)=1$ and fixed $b>0$ small
+enough that $|w|$ is bounded below on the scaled support of $a_n$. Define
+\[
+ (T_dx)_\chi=N^{-1/2}\sum_{n\in\Z}w(n/N)x_n\chi(n)
+ \quad(\chi\in E_d).
+\]
+Take $x_n=a_n/(\sqrt N w(n/N))$ on that support and zero elsewhere.
+Then $T_dx=(p_\chi)_{\chi\in E_d}$ and $\|x\|_2^2\preccurlyeq1$.
+We have $\|T_d\|\ll1$. Indeed, in each residue class the sum of
+$|w(n/N)|^2$ is $O(1+N/d)$, so Cauchy and character orthogonality give
+the squared norm bound $\ph(d)O(1+N/d)/N$.
+
+\subsection{Two different moduli}
+Let $d\ne d'$, $l=(d,d')$. We claim
+\begin{equation}\label{gram}
+ \|T_dT_{d'}^*\|\preccurlyeq
+ \min\{1,\sqrt{K/D}\,(\sqrt l+D^{3/2}/N)\}.
+\end{equation}
+Bounded $D$ can be absorbed by the diagonal estimates. Expand each primitive
+character additively. Between the two normalized character matrices is the
+matrix with entries
+\[
+ \frac1N\sum_{n\in\Z}|w(n/N)|^2e\big(n(a/d-a'/d')\big).
+\]
+By Poisson summation (equivalently the Fourier series of a periodized triangle),
+the entries are bounded and vanish unless $\|a/d-a'/d'\|\le b/N$.
+The number of nonzeros per row and column is $O(1)$ since $N\gg D$.
+Thus the middle matrix has bounded operator norm. Restrict the outer matrices
+to the participating units on their respective sides.
+
+Write $S$ for these units modulo $d$. For each $a\in S$ choose a witness
+\[
+ 0<|k|\le H_0/l,\qquad a(d'/l)\equiv k\pmod{d/l},\qquad
+ H_0=C_0 D^2/N,
+\]
+where $C_0$ is a suitable absolute constant. This follows by subtracting
+an integer from the difference of fractions and multiplying by $dd'/l$.
+The witness is nonzero since reduced fractions of different denominators
+cannot coincide. For each unit $t\bmod d$ we have
+\begin{equation}\label{pair}
+ \#\{(a_1,a_2)\in S^2:a_1a_2\equiv t\bmod d\}
+ \preccurlyeq l+H_0^2/D .
+\end{equation}
+Indeed the witness product is congruent to $t(d'/l)^2$ modulo $d/l$
+and has absolute value at most $(H_0/l)^2$. There are $O(1+H_0^2/(lD))$
+possible nonzero products, each with $O_\eps(X^\eps)$ signed ordered
+factorizations. The first factor gives at most $l$ lifts for $a_1$,
+since $(d'/l,d/l)=1$. The residue $a_2$ is then forced.
+
+For a vector $y$ on $S$, orthogonality followed by Cauchy within each product
+class gives
+\[
+ \sum_{\chi\bmod d}\left|\sum_{a\in S} y_a\chi(a)\right|^4
+ =\ph(d)\sum_{t\bmod d}^*\left|\sum_{a_1a_2\equiv t}y_{a_1}y_{a_2}\right|^2
+ \preccurlyeq D(l+H_0^2/D)\|y\|_2^4 .
+\]
+Applying Cauchy over $E_d$ and dividing by $d$ bounds the \emph{squared}
+norm of the restricted outer matrix by
+$\preccurlyeq\sqrt{K/D}\sqrt{l+H_0^2/D}$. The other side has the same
+bound. Multiplying the two norms and using the trivial operator bound
+proves \eqref{gram}.
+
+\subsection{Summing the blocks}
+Consider the map $x\mapsto(\sqrt{v_d}T_dx)_d$ and its Gram operator on the
+target. Discard zero weights. The Schur test on the block norms with test
+vector $(\sqrt{v_d})_d$ bounds its squared map norm by
+$\max_d\sum_{d'}v_{d'}\|T_dT_{d'}^*\|$.
+The diagonal costs $\preccurlyeq1$. Group the rest by $(d,d')=l\mid d$,
+enlarging the sum of weights to all multiples of $l$ in \eqref{multiples}.
+Apply the cap $1$ in \eqref{gram} to the constant in \eqref{multiples}.
+The other term contributes at most
+\[
+ \preccurlyeq \sqrt{K/D}\,\frac{D^2}{H}
+ \sum_{l\mid d}\left(l^{-1/2}+\frac{D^{3/2}}{Nl}\right).
+\]
+The divisor bound completes the proof.
+\end{proof}
+
+\section{From primitive characters to bilinear arcs}\label{bilin}
+Use $Q<q\le 2Q$, $q\le Z$, $U=Z/Q\ge1$, and $u=X\beta$.
+For an array $F_q(a,u)=\sum_{\chi\bmod q}b_{q,\chi}(u)\chi(a)$ define
+\begin{align*}
+ \B(F)^2&=\frac1X\sum_q\sqrt{2q}\int_{-U}^U
+             \left(\sum_\chi|b_{q,\chi}(u)|\right)^2\dd u,\\
+ \E(F)^2&=\frac1X\sum_q\int_{-U}^U\sum_a^*|F_q(a,u)|^2\dd u
+ =\frac1X\sum_q\ph(q)\int_{-U}^U\sum_\chi|b_{q,\chi}(u)|^2\dd u.
+\end{align*}
+The first norm squared dominates the block on the left of \eqref{goal}.
+Indeed $|\sum_a^*\rho(a)e(2a/q)|^2\le q\ph(q)/\ph(q/(q,2))\le 2q$
+by additive Parseval and the unit orbit of $2$. The second norm controls
+the cost of removing a part $G$ from $F$ by
+$\E(G)(2\E(F)+\E(G))$, also with both norms restricted to the actual arcs.
+This follows by differencing squares before taking the numerator sum.
+
+Consider the transform
+\[
+ F(\alpha)=\sum_{m\asymp A,n\asymp B}a_m b_n W(mn/X)e(mn\alpha),
+ \qquad AB\asymp X,\quad Z\ll A\le B.
+\]
+Here $|a_m|,|b_n|$ are bounded by fixed powers of $L$ times a fixed divisor
+function $\tau_k$ on the respective arguments. The smooth $W$ is supported
+on $[1/2,3]$ with logarithmic derivative costs through order four. Evaluate
+at $\alpha=a/q+u/X$.
+
+\begin{prop}\label{split}
+For $X^{2/7}\le Q\le Z$ and integer $K\ge1$, the array admits a splitting
+$F=F_s+F_d$ satisfying
+\begin{align}
+ \B(F_s)^2&\preccurlyeq \frac{XU^2}{\sqrt Q}
+ \left[1+\sqrt{K/Q}\,(1+Q^{3/2}/A)Q^2/B\right],\label{bs}\\
+ \E(F_d)^2&\preccurlyeq \frac{XU}{K}(1+Q^2/B).\label{ed}
+\end{align}
+The subscripts denote the retained and discarded character values.
+The arrays need not be global Fourier transforms.
+\end{prop}
+
+\begin{proof}
+We first reduce to primitive characters and keep track of all normalization
+factors before using Lemma~\ref{sim}.
+\subsection{Common factors and induction}
+For each pair of variables take $i=(m,q)$, $j=(n,q/i)$, $g=ij$,
+$q=gs$, $m=im'$, $n=jn'$. The exact remaining conditions are
+$(m',js)=1$, $(n',s)=1$. The rational exponential is $e(am'n'/s)$.
+For units $x\bmod s$ write
+\[
+ e(x/s)=\frac1{\ph(s)}\sum_{\chi\bmod s}\tau_s(\overline\chi)\chi(x),
+ \qquad \tau_s(\psi)=\sum_{a\bmod s}\psi(a)e(a/s).
+\]
+Suppose $\chi$ is induced by a primitive $\xi\bmod d$, with $s=ed$.
+In this paragraph and below $e$ as an integer denotes the induction factor.
+Inclusion--exclusion of $(a,e)=1$ in the Gauss sum gives
+$\tau_s(\overline\chi)=\mu(e)\overline\xi(e)\tau_d(\overline\xi)$.
+Indeed for a divisor $k\mid e$ the sum with $k\mid a$ vanishes if $(k,d)>1$,
+and otherwise summing the $e/k$ lifts of a residue modulo $d$ vanishes
+unless $k=e$. Thus only squarefree $e$ coprime to $d$ contribute.
+The scalar has modulus $\sqrt d/\ph(ed)$. These formulas include $d=1$
+with the trivial character of conductor one.
+
+Fix $i,j,e$ throughout the next estimate. We have
+\[
+ d\asymp D=Q/(ge),\qquad N=A/i,\quad H=B/j,\qquad N,H\gg D.
+\]
+For $p_\xi(t),r_\xi(t)$ in Lemma~\ref{sim} take respectively the coefficients
+\[
+ a_{im'}\one_{(m',je)=1}(m')^{it},\qquad
+ b_{jn'}\one_{(n',e)=1}(n')^{it}.
+\]
+The primitive character itself enforces the two coprimalities with $d$.
+In particular these coefficients are independent of $d$, even if $j$ shares
+primes with $d$. Their squared norms meet the hypotheses by the divisor
+bound. We may omit $d$ with $(d,e)>1$ or set $E_d$ empty there.
+Lifting $\xi$ to $q$ is injective for fixed $i,j,e,q$ because reduction of
+the unit group is surjective. Across different triples we shall use Cauchy.
+
+\subsection{Mellin splitting}
+Put
+\[
+ k_u(t)=\frac1{2\pi}\int_0^\infty W(y)e(uy)y^{-it}\frac{\dd y}{y},
+ \qquad \mathcal M h(u)=\int_{\R}k_u(t)h(t)\dd t .
+\]
+The coefficient at the lifted character is exactly
+\[
+ NH\frac{\tau_s(\overline\chi)}{\ph(s)}
+  \mathcal M\big[(g/X)^{it}p_\xi(t)r_\xi(t)\big](u).
+\]
+Two elementary estimates, valid also for measurable bounded $h$, are
+\begin{align}
+ \sup_{|u|\le U}\int |k_u(t)|\dd t&\ll L^{O(1)}\sqrt U,\label{lone}\\
+ \int_{-U}^U|\mathcal M h(u)|^2\dd u
+ &\ll L^{O(1)}\int_{\R}|h(t)|^2(1+|t|/U)^{-8}\dd t.\label{mell}
+\end{align}
+For \eqref{lone} use Cauchy with weight $1+(t/U)^2$ and Plancherel in
+$\log y$. For \eqref{mell} pair with a unit $L^2$ function $b$ on $[-U,U]$.
+The derivatives of order $0\le j\le4$ in $\log y$ of
+$W(y)\int b(u)e(uy)\dd u$ have $L^2(\dd y/y)$ norms
+$\ll L^{O(1)}U^j$ by ordinary Plancherel in $y$ and compact support.
+Use Plancherel in $\log y$ and weighted Cauchy, then duality.
+This argument does not differentiate $h$.
+
+For each $d,t$ retain the $K$ largest $|p_\xi(t)|$ among primitive characters,
+or all if fewer. Break ties by a fixed ordering. Insert this measurable
+indicator inside $\mathcal M$ for $F_s$ and its complement for $F_d$.
+Orthogonality over all characters gives
+$\sum_{\xi\bmod d}|p_\xi(t)|^2\preccurlyeq1$ since $N\gg d$.
+Thus every discarded
+$|p_\xi(t)|^2\preccurlyeq1/K$.
+
+\subsection{The two norms}
+For the retained part, Minkowski in the Euclidean norm over $d$, after
+the triangle inequality over $\xi$, bounds the sum of squares over $d$
+at each $u$ by
+\[
+ \left(\int|k_u(t)|\dd t\right)^2
+ \sup_t\sum_{d\asymp D}\left(\sum_{\xi\in E_d(t)}|p_\xi(t)r_\xi(t)|\right)^2
+\]
+before the scalar factors. Cauchy inside the last square and Lemma~\ref{sim}
+apply at a common $t$. For the discarded part use \eqref{mell}, the
+pointwise $1/K$ bound and \eqref{multiples} with $l=1$. The integral of
+the weight in \eqref{mell} is $O(U)$.
+
+For clarity the common scalar squared in the two norms, including their
+measure and modulus factors, is bounded respectively by
+\[
+ \frac{(NH)^2}{X}\frac d{\ph(ed)^2}
+ \begin{cases}
+  \sqrt{2q}&\text{in }\B^2,\\
+  \ph(q)&\text{in }\E^2
+ \end{cases}
+ \quad\preccurlyeq\quad
+ \frac{X}{ge}
+ \begin{cases}
+ Q^{-1/2},\\ 1 .
+ \end{cases}
+\]
+Here $NH\asymp X/g$ and $q=ged$. After integrating in $u$, the remaining
+factors are bounded respectively by
+\[
+ U^2[1+\sqrt{K/D}(1+D^{3/2}/N)D^2/H],\qquad
+ (U/K)(1+D^2/H).
+\]
+We have $D^2/H\le Q^2/B$, $D^{3/2}/N\le Q^{3/2}/A$ and
+$\sqrt{K/D}D^2/H\le\sqrt{K/Q}Q^2/B$.
+At fixed $q$ at most $\tau_4(q)$ triples occur. Cauchy over them costs
+$X^{o(1)}$ in the squared norms, including collisions of lifted characters.
+Finally $\sum_{ije\le2Q}1/(ije)\ll L^3$. This proves both bounds.
+\end{proof}
+
+\subsection{Choice of parameters}
+Take $K=\lceil QX^{-1/7}\rceil$. Since $B\gg\sqrt X$ and $AB\asymp X$,
+the terms of \eqref{bs} divided by $X$ are bounded, up to $X^\eps$, by
+\[
+ \frac{Z^2}{Q^{5/2}},\qquad
+ \frac{Z^2}{X^{4/7}\sqrt Q},\qquad
+ \frac{Z^2 Q}{X^{15/14}}.
+\]
+The first two are $O(X^{-2\sigma})$ at the lower endpoint and decrease.
+The third is $O(X^{-3\sigma})$ at the upper endpoint.
+The terms of \eqref{ed} divided by $X$ are
+$O(ZX^{1/7}/Q^2+Z/X^{5/14})=O(X^{-\sigma})$ before $X^\eps$ losses.
+This calculation requires a strict margin below $5/14$.
+
+\section{Completing the estimate for the full population}\label{full}
+We detail the changes to \cite[pp.~2--8]{fixed}, including the short free
+variable that arises on increasing the Vaughan cutoffs.
+Smooth the two ends of $[X,2X]$ in relative intervals of length $L^{-J}$
+with $J$ fixed sufficiently large in terms of $D_0$. The cost in
+\eqref{goal} is $O(XL^{-J/2})$ by Parseval, the disjointness of the actual
+arcs and Cauchy on the difference of squares. Likewise replace the prime
+indicator by $\Lambda(n)/\log n$ at cost $O(X^{3/4}L)$ from prime powers.
+The reciprocal logarithm on the product is a smooth weight. All smooth
+weights below have derivative bounds through order four of size $L^{O(1)}$.
+
+\subsection{Two decompositions}
+Let $\Pi(w)=\prod_{p<w}p$ over primes. Expanding in decreasing primes
+and stopping at the first prefix exceeding $Z$ gives exactly
+\[
+ r(k)=\sum_{\substack{d\mid(k,\Pi(z))\\ d\le Z}}\mu(d)
+ +\sum_{\substack{d\mid(k,\Pi(z))\\d>Z,\ d/P^-(d)\le Z}}
+ \mu(d)\one_{(k/d,\Pi(P^-(d)))=1}
+ \qquad(X\le k\le2X).
+\]
+The second sum has $Z<d\le Zz$ and $k/d\ge X/(Zz)\gg Z$.
+Separate the comparison $P^-(k/d)\ge P^-(d)$ by expanding the indicator
+of differences in $[0,2X]$ on a cyclic group of integer order between
+$8X$ and $9X$. Its Fourier coefficients have absolute sum $O(L)$ by
+the geometric sum bound. Each exponential factors into two bounded weights.
+
+For primes use Vaughan's identity \cite{vaughan}
+\[
+ \Lambda=\Lambda_{\le Z}+\mu_{\le Z}*\log
+ -\mu_{\le Z}*\Lambda_{\le Z}*1+\mu_{>Z}*(\Lambda_{>Z}*1).
+\]
+The first term vanishes on the support. The last has both lengths $\gg Z$.
+The two middle terms and the initial stopped sum are Type I with outer
+variable $m\le Z^2$ and free variable weighted by $1$ or $\log n$.
+Dyadic subdivision gives the required divisor bounds. All absolute
+combination weights together cost $L^{O(1)}$.
+
+\subsection{The earlier bilinear estimate and the free variable}
+For arbitrary dyadic lengths $A\le B$, $AB\asymp X$, equation (5) of
+\cite{fixed} with $U=Z/Q$ reads
+\begin{equation}\label{old}
+ \B(F)^2\ll_\eps XL^{O(1)}Q^{-1/2+\eps}
+ (1+QU/A)(1+Q^2U/B).
+\end{equation}
+For $A\gg Z$ and $Q\le X^{2/7}$ this suffices since
+$Q^{1/2}Z/B\ll X^{-\sigma}$. For larger $Q$ apply Proposition~\ref{split}.
+
+For Type I with $m>X^{3/5}$ let the free variable be the short one,
+so $X/Z^2\ll A\ll X^{2/5}$ and $B\gg X^{3/5}$. If $Q\ge X^{1/7}$,
+the four terms in \eqref{old} apart from $XL^{O(1)}Q^\eps$ are bounded by
+\[
+ Q^{-1/2},\qquad Z^3/(X\sqrt Q),\qquad
+ \sqrt Q Z/X^{3/5},\qquad \sqrt Q Z^2/X.
+\]
+Each saves a power. For smaller $Q$ we need the following variant
+\begin{equation}\label{free}
+ \B(F)^2\ll_\eps XL^{O(1)}Q^{-1/2+\eps}
+ (1+Q^3U/A^2)(1+Q^2U/B).
+\end{equation}
+
+Here are details of the modification. Use the gcd classes $i,j$ of
+Section~\ref{bilin} with $i$ now on the free variable. Write $s=q/(ij)$,
+$S=Q/(ij)$, $N=A/i$, $H=B/j$. For $\chi\bmod s$ use unnormalized
+polynomials $P_\chi,R_\chi$ on the two shortened lengths, with
+$\one_{(m',j)=1}$ in $P_\chi$. For $T_0\ge1$ we claim
+\[
+ \sum_{\chi\bmod s}\sup_{|t|\le T_0}|P_\chi(t)|^2
+ \ll L^{O(1)} N^2(1+Q^3T_0/A^2).
+\]
+Up to $|t|\le A/Q$ the fixed-modulus bound (2) of \cite{fixed} gives
+$O(L^{O(1)}(N+sA/Q)N)\ll L^{O(1)}N^2$.
+For $|t|>A/Q$, split into residue classes modulo $js$ to make both
+the character and the extra unit condition constant. The second derivative
+of $t\log m'$ in the progression index has magnitude
+$\asymp |t|(js/N)^2$. The second-derivative test \cite{gk}, summed over
+classes and with partial summation for a logarithm, gives
+\[
+ |P_\chi(t)|/N\ll L^{O(1)}
+ \left(\frac{Q\sqrt{|t|}}A+\frac1{\sqrt{|t|}}\right)
+ \ll L^{O(1)}Q\sqrt{|t|}/A .
+\]
+There are at most $2Q$ characters. This last summation is essential.
+It produces the factor $Q^3T_0/A^2$ in the squared bound.
+
+For completeness, the Gauss coefficient bound and Cauchy over gcd classes
+give the prefactor $Q^{-1/2+\eps}ij$ for each $i,j$ in front of
+\[
+ \sum_{s\asymp S}\left(
+ \sum_{\chi\bmod s}\sqrt{\cond(\chi)/s}\,
+ \|F_{ij,\chi}\|_{L^2(\dd\beta)}\right)^2 ,
+\]
+where $F_{ij,\chi}$ is the sum after replacing the rational exponential
+by $\chi(m'n')$. This is (6) of \cite{fixed}. Apply \eqref{mell} with
+the product $P_\chi R_\chi$ and the factor $1/X$ for the measure.
+On $|t|\le T_0$ bound the short polynomial by its supremum and use
+Cauchy over characters. The other factor after summing $s$ is bounded by
+\[
+ \sum_{s\asymp S}\sum_{\chi\bmod s}\frac{\cond(\chi)}s
+ \int_{-T_0}^{T_0}|R_\chi(t)|^2\dd t
+ \ll_\eps Q^\eps L^{O(1)}(H+S^2T_0)H
+\]
+by (3) of \cite{fixed}. This hybrid estimate includes induced characters
+by inserting the extra unit condition at each fixed induction factor.
+Use $T_0=2^kU$, $k\ge0$, with weights $O(2^{-4k})$ at the norm level.
+The two mean squares grow at most quadratically together in $2^k$.
+Since $ijN^2H^2/X\asymp X/(ij)$ and $S^2/H\le Q^2/B$, summation proves
+\eqref{free}, renaming $\eps$. For $Q\le X^{1/7}$ we have $QZ/B\ll1$ and
+\[
+ Q^{-1/2}Q^3 U/A^2=Q^{3/2}Z/A^2\ll X^{3/14} Z^5/X^2=X^{-5\sigma}.
+\]
+
+\subsection{Small outer variables and recombination}
+For $m\le X^{3/5}$ one has $|m\beta|\le 2X^{3/5}Z/(qX)=o(1/q)$
+even at the enlarged block widths. For $q\mid m$ partial summation gives
+a total $O(L^{O(1)}X\tau_k(q)/(q(1+X|\beta|)))$ independent of the numerator.
+Its squared $\B$ norm is $\ll_\eps XL^{O(1)}Q^{-1/2+\eps}$.
+For $q\nmid m$ the geometric sum is bounded by
+$O(L^{O(1)}/\|ma/q\|)$. Summing in periods gives
+$O_\eps(X^\eps(X^{3/5}+q))$ pointwise. Its squared mass on the actual
+arcs is $\preccurlyeq X^{6/5}Z^2/X$, a power saving over $X$.
+
+First remove all parts small in ordinary squared mass, using the difference
+of squares against the complete smoothed transform, whose squared integral
+is $O(X)$ by Parseval. Then add all remaining parts by the triangle inequality
+in $\B$ on each block. The power savings absorb logarithmic losses and
+sufficiently small $\eps$. For the terms $XL^{O(1)}Q^{-1/2+\eps}$ the
+logarithmic exponent is fixed before choosing $C$, so dyadic summation
+from $L^C$ gives \eqref{goal}.
+
+We record the small-denominator input also needed below. For fixed $C,D_0$
+there exists $B_0$ such that
+\begin{equation}\label{wide}
+ \sum_{q\le L^C}\sum_a^*\int_{L^{B_0}<X|\beta|\le 2\sqrt X/q}
+ |\wh c(a/q+\beta)|^2\dd\beta\ll XL^{-D_0}.
+\end{equation}
+This is the proof of (7) in \cite{fixed} with a larger upper limit.
+To specify the uniformity, use its least-prime rectangles $p m$ with
+$p\asymp P_0\le\sqrt{2X}$ and cofactor length $N'\asymp X/P_0\gg\sqrt X$.
+Discarding boundary strips and ties costs arbitrarily small logarithmic
+mass by Parseval as there, since these small-denominator arcs are disjoint.
+The low Mellin frequencies $|t|\le L^{B_0}/10$ are negligible by integration
+by parts in the dual test supported on $|u|>L^{B_0}$, uniformly in the
+upper limit. Above this threshold through $X$, (8) of \cite{fixed}
+gives arbitrary logarithmic savings on the prime polynomial by choosing
+$B_0$ large. The cofactor mean square with weight
+$(1+|t|/(2\sqrt X))^{-8}$ is $O((N'+2\sqrt X)N')=O((N')^2)$.
+Beyond $X$ even the trivial product bound $O(X)$ in \eqref{mell} gives
+$O(X\int_X^\infty(1+t/(2\sqrt X))^{-8}\dd t)=O(X^{-2})$ after scaling.
+These estimates absorb the fixed logarithmic number of rectangles and
+characters. This uses the prime twist input of the earlier note.
+
+For $q\le L^C$, the difference between the two arc systems lies in
+\eqref{wide}, since $Y/q>L^{B_0}$ eventually. For larger $q$ use
+\eqref{goal}, restricting the $\beta$ integral as appropriate and retaining
+the harmless factor $e(2\beta)$. This finishes Proposition~\ref{main}.
+
+
+\section{Locating the remaining character pairs}\label{loc}
+This section is independent of Proposition~\ref{main}. Take $V=Y$ or $Z$
+and $P=\lfloor\sqrt X\rfloor$. Use the Farey fractions of order $P$ on
+the circle, cutting between neighbors at their mediant. For a reduced
+$a/q$, $q>1$, its left and right neighbors have denominators $q_-,q_+$
+in $(P-q,P]$ congruent to $\bar a,-\bar a$ modulo $q$, respectively.
+This follows from the determinant-one identity for neighbors. The cell
+extends by $1/(q(q+q_-))$ to the left and $1/(q(q+q_+))$ to the right.
+Endpoints are immaterial. The cell at zero uses neighbors of denominator $P$.
+For $q\le V$ each removed arc lies inside its own cell since $2PV<X$.
+
+At fixed $q,\beta$, let $I_q(a,\beta)$ indicate cell membership of
+$a/q+\beta$. For either sign of $\beta$ this is the indicator of a cyclic
+interval in $\bar a\bmod q$ on the units. Indeed the corresponding neighbor
+denominator must be at most $1/(q|\beta|)-q$. With
+$\wh c(a/q+\beta)=\sum_{\chi\bmod q}b_{q,\chi}(\beta)\chi(a)$ set
+\[
+ H_q(\rho,\beta)=\sum_a^* I_q(a,\beta)\rho(a)e(2a/q).
+\]
+\begin{prop}\label{residual}
+Fix $0<\delta<1/2$. For $C$ sufficiently large in terms of $\delta$,
+\begin{equation}\label{remaining}
+ \J_V(c)=\Re\sum_{L^C<q\le P}
+ \int_{\substack{|\beta|\le1/(qP)\\\max(q,qX|\beta|)>V}}
+ e(2\beta)\!
+ \sum_{\substack{\chi,\psi\bmod q\\
+ \cond(\chi\overline\psi)>q^{1/2-\delta}}}
+ b_{q,\chi}(\beta)\overline{b_{q,\psi}(\beta)}
+ H_q(\chi\overline\psi,\beta)\dd\beta+o(M).
+\end{equation}
+\end{prop}
+\begin{proof}
+The formula before the conductor restriction follows by the dissection and
+\eqref{wide}. In particular the coefficients $b$ use \emph{all} reduced
+numerators, while the kernel carries the cell cutoff. Expand the interval
+in $\bar a$ by finite Fourier inversion at cost $O(\log(2q))$ in absolute
+coefficient sum. For $d\mid q$ we need the bound
+\begin{equation}\label{kloost}
+ \sum_{\rho\bmod d}\left|\sum_{a\bmod q}^*\rho(a)
+ e((2a+h\bar a)/q)\right|
+ \ll \tau(q)^{O(1)}d\sqrt q
+\end{equation}
+uniformly in the integer $h$. Here $\rho$ is evaluated on units modulo $q$.
+
+By the Chinese remainder theorem it suffices to work at $q=p^k,d=p^j$
+with $0\le j\le k$, replacing $2,h$ by $A=2u,B=hu$ with $p\nmid u$.
+Let $S_v$ be the additive sum over units $a\equiv v\bmod p^j$.
+We show $\sum_v^*|S_v|^2\ll(k+1)^2p^k$. Orthogonality in $\rho$
+and Cauchy then give the local first moment $\ll(k+1)p^j\sqrt{p^k}$.
+
+Put $m=\min(j,k-j)$. Translation by $p^{k-m}$ preserves each class.
+Since $2(k-m)\ge k$, expanding the inverse modulo $p^k$ multiplies the
+summand by $e((A-B\bar a^2)/p^m)$, constant on the class.
+Thus $S_v=0$ unless $Av^2\equiv B\bmod p^m$. There are $O(1)$ unit
+solutions modulo $p^m$. For odd primes use the square roots of a unit.
+For $p=2$ and $m\ge2$ divide by two when possible, obtaining at most
+four roots modulo $2^{m-1}$ with at most two lifts each. For $m=0,1$
+at two the assertion is immediate.
+
+If $2j\ge k$, there are $O(p^{j-m})$ possible classes and each costs at
+most $p^{k-j}$, giving the desired second moment. If $2j<k$, only $O(1)$
+classes survive. Detect a class by additive orthogonality modulo $p^j$.
+The resulting complete Kloosterman sums have coefficients
+$A+t p^{k-j},B$. The classical Weil bound \cite{ik} is
+\[
+ (k+1)p^{k/2}\,(A+t p^{k-j},B,p^k)^{1/2}.
+\]
+The gcd is at most two. For odd $p$ the first coefficient is a unit,
+and at two $k-j\ge2$ unless $k=1$, when the modulus itself is two.
+Averaging the bound over $t$ gives the required second moment.
+Multiplying the first moments over prime powers proves \eqref{kloost}.
+
+Summing over $d\mid q$, $d\le q^{1/2-\delta}$, bounds the sum of absolute
+kernel values for the excluded quotients by $O_\eps(q^{1-\delta+\eps})$.
+For fixed $\chi$ each quotient occurs once as $\psi$ varies, and likewise
+for a fixed column. The row and column sum bound on the quadratic form
+and character Parseval therefore bound the error at $q,\beta$ by
+\[
+ \ll_\delta q^{-\delta/2}\sum_a^*|\wh c(a/q+\beta)|^2 .
+\]
+Here we absorbed $q/\ph(q)$ and logarithmic factors by taking $\eps$ small.
+For $q\asymp Q\le P$ the enlarged intervals of radius $1/(qP)$ have
+bounded overlap by separation $\gg Q^{-2}$. Parseval over all dyadic
+blocks now costs $O(XL^{1-C\delta/2})=o(M)$ for $C>6/\delta$.
+\end{proof}
+
+\subsection{Interpretation}
+For $|\beta|\le1/(q(P+q))$ every numerator is present. Put $s=q/(q,2)$.
+In this region $H_q$ vanishes unless the quotient conductor $d$ divides $s$
+and $s/d$ is squarefree and coprime to $d$. Indeed the phase descends to
+modulus $s$ with unit frequency. Sum first over the kernel of reduction
+and then apply the induced Gauss formula of Section~\ref{bilin}.
+On the cell edges the incomplete kernel in \eqref{remaining} is necessary.
+
+If Proposition~\ref{main} holds and $\J_Y(c)<-0.94M$ along a sequence,
+the real sum in \eqref{remaining} for $V=Z$ must be at most
+$(-0.94+o(1))M$ there. In particular some dyadic block in $q$,
+$\max(1,X|\beta|)$ and the quotient conductor contributes
+$\le -c_0 M/L^3$ for an absolute $c_0>0$ eventually, by counting blocks.
+The diagonal has been removed. In the original integral the negative
+weight occurs only on $(1/8,3/8)\cup(5/8,7/8)$ modulo one.
+This last observation concerns the original integrand alone. Imposing
+that extra cutoff before the character calculation would change the kernel.
+No cancellation of the necessary sign in the surviving blocks is proved here.
+
+\section{Checks and limitations}
+In the source directory run \texttt{python3 -B check\_arc.py} with assertions
+enabled and compare standard output with \texttt{arc-checks.txt}.
+The finite checks cover exponent arithmetic, witness products, gcd classes,
+induction of Gauss sums, Farey neighbors and local stationary classes.
+Complex sums use floating-point tolerances recorded in the script.
+The tests cannot prove the large-sieve, operator, Mellin or limiting estimates.
+The simultaneous concentration argument and its use with changing character
+sets in particular merit independent review before use.
+
+\begin{thebibliography}{9}
+\bibitem{fixed} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/97251248fc52970704d2343cbb39e5584ae14844/reports/FixedShift.pdf}
+{\emph{Minor arcs at distance two}}. Earlier research note,
+\texttt{reports/FixedShift.pdf}, especially pp.~2--8 and 12.
+\bibitem{ik} H.~Iwaniec and E.~Kowalski. \emph{Analytic Number Theory}.
+AMS Colloquium Publications 53 (2004). Large sieve and Kloosterman sums.
+\bibitem{gk} S.~W.~Graham and G.~Kolesnik. \emph{Van der Corput's Method
+of Exponential Sums}. Cambridge University Press (1991).
+\bibitem{vaughan} R.~C.~Vaughan. \emph{The Hardy--Littlewood Method},
+2nd ed., Cambridge University Press (1997), Ch.~3.
+\end{thebibliography}
+\end{document}

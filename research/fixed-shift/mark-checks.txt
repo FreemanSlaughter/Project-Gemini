@@ -1,0 +1,9 @@
+marked mass                     [3.49216921, 3.49228243]
+half upper cost 5.10038634
+classical upper cost 4.16870729
+volume10 upper cost 3.90339568
+loss 973/10000 classical C(c,j)/M >= 11.36047302 J/M-H/M >= -0.83139203
+loss 973/10000 volume10 C(c,j)/M >= 11.62578463 J/M-H/M >= -0.56608042
+loss 11053/1000000 classical C(c,j)/M >= 11.49917692 J/M-H/M >= -0.69268813
+loss 11053/1000000 volume10 C(c,j)/M >= 11.76448854 J/M-H/M >= -0.42737651
+independent mark prediction     [-0.00215025, -0.00169025]

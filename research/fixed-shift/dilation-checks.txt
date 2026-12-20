@@ -1,0 +1,8 @@
+X=256 K=168 nonzero terms=151 formal log coefficients agree
+X=1296 K=523 nonzero terms=713 formal log coefficients agree
+X=4096 K=1144 nonzero terms=2271 formal log coefficients agree
+X=10000 K=2079 nonzero terms=5453 formal log coefficients agree
+X=20736 K=3369 nonzero terms=11401 formal log coefficients agree
+X=65536 K=7153 nonzero terms=35688 formal log coefficients agree
+X=160000 K=12747 nonzero terms=86531 formal log coefficients agree
+X=250000 K=16985 nonzero terms=135334 formal log coefficients agree

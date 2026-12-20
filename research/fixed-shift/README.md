@@ -2,6 +2,10 @@
 
 **The twin prime conjecture remains open.** This supplement studies one Fourier coefficient at shift two. It includes the [21-page draft](../../reports/FixedShift.pdf), its [LaTeX source](fixed-shift.tex), and the earlier [17-page companion](../../reports/FourierStability.pdf) with [source and checks](companion/README.md). The original working paper is cited in the companion. The supplement is separate from the numbered volumes.
 
+## Follow-up
+
+[Part II](LOWER-BOUND.md) revisits the remaining inequality. It supplies the restricted lower-sieve argument left conditional here, improves the transfer estimate and gives direct enclosures of the integral at twelve finite scales. The [separate Fourier appendix](../../reports/SparseCharacterArcs.pdf) is provisional. The bounds below describe part I.
+
 ## What remains to prove
 
 On $[X,2X]$ let $c$ indicate composites with no prime factor below $X^{1/8}$, and let $T$ count twin prime pairs with both endpoints in the interval. Write $M=2C_2 X/\log^2 X$, where $C_2$ is the twin prime constant. For fixed $0<\eta<1/3$ put $Y=X^{1/3-\eta}$. Remove the intervals of radius $Y/(qX)$ around reduced rationals $a/q$ with $q\le Y$ from the unit circle. Write $\mathcal J_Y(c)$ for the integral of $|\widehat c(\alpha)|^2\cos(4\pi\alpha)$ over what remains.

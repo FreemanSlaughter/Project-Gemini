@@ -1,0 +1,10 @@
+Packing 4500 odd leaves for k >= 3 [1, 1, 4, 51]
+Packing 4550 even leaves for k >= 3 [1, 1, 26, 4, 60]
+Packing 4650 odd leaves for k >= 3 [1, 1, 6, 275, 61, 2466, 36, 200]
+plain level 3/5 mixed counts    [4.47831766, 4.50502164]
+Lower start >= 5.05015089 cost <= 0.57131744
+Upper start <= 5.24205118 saving >= 0.73874059
+marked mixed counts             [4.47883346, 4.50331058]
+(T-J)/M plain                   [0.96381096, 1.03616203]
+(T-J)/M marked                  [0.96484256, 1.03273990]
+boundary for T/M at J/M=-.94    [0.02484256, 0.09273990]

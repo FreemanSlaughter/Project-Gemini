@@ -1,0 +1,8 @@
+Exact affine exponent checks passed, including the Q^3 free-variable factor.
+Witness product congruences and lift bounds: 7641 cases
+Gcd classes: 73810
+Gauss induction through modulus 60: 1102 characters, 135 zero sums
+Farey neighbor and mediant checks: 107554
+Prime-power stationary classes and second moments: 4712
+All finite checks passed. Complex absolute tolerance 1e-7.
+These checks do not verify the asymptotic arguments.

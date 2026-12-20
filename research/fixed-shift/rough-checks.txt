@@ -1,0 +1,7 @@
+upper excess <= 110486132 / 10^10
+lower deficit <= 111624901 / 10^10
+lower loss <= 1220719 / 10^10
+upper loss <= 1233301 / 10^10
+Endpoint method for mixed bounds A > 4.47884631, B < 4.50329342
+Combined transfer (T-J)/M in (0.97421,1.02336) in the limit with slack
+Dilation moment implication and positive proportion constants passed
