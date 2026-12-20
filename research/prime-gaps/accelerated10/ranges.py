@@ -61,6 +61,11 @@ def current():
             yield tag+str(i),n,step,base,m0,m0+blocks*16384-1
     for i in range(1,129):
         yield f'opt409/{i}',15200,*standard(ROOT/'opt409',409,15200,i),1,7*16384
+    followup=table(ROOT/'select10/plan.tsv')
+    assert sorted(int(r['row']) for r in followup)==list(range(17,129))
+    for r in followup:
+        i=int(r['row'])
+        yield f'select10/{i}',15200,*standard(ROOT/'opt409',409,15200,i),114689,376832
     for r in table(ROOT/'beyond10/rows.tsv'):
         p,i=int(r['wheel']),int(r['row'])
         yield f'beyond10/{p}/{i}',15200,*standard(ROOT/'beyond10',p,15200,i),1,int(r['next_m'])-1

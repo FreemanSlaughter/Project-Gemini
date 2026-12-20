@@ -1,10 +1,11 @@
 campaign rows windows
 production 156 4365746176
 opt409 128 14680064
+select10 112 29360128
 beyond10 72 16515072
 swap409 60 20971520
 high10 60 15728640
 broad10 66 17301504
-total 542 4450942976
-Earlier rows 492 interval comparisons 413275
+total 654 4480303104
+Earlier rows 492 interval comparisons 535299
 Excluded b2 common windows with opt409/1 and c1 115809 114688 1121

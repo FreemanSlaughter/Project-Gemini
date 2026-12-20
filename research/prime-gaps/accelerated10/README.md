@@ -32,7 +32,7 @@ The scanner visits the surviving positions alternately to the left and right of 
 
 The [coverage check](ranges.py) compares the entire interval of possible coordinates for each pair of runs. If these ranges intersect, an actual overlap requires the difference of their starts modulo the greatest common divisor of their wheel products to be small enough for the windows to touch. This also handles the pilots with selected primes omitted. We count repeated timing passes, changes of method and matched widths only once per center. For paired widths the check uses the full extent of the wider interval.
 
-The [audit](ranges.txt) checks 542 new ranges, including five pilot studies, against one another and 492 earlier ranges. During planning, we found that 401# row 2 can visit the same intervals as 409# row 1. Their multipliers satisfy m₄₀₁ = 409m₄₀₉ + 105. We replaced the entire 401# row with row 33. All **47,366,144** windows from row 2 are excluded from the totals, including those outside the intersection.
+The [audit](ranges.txt) checks 654 new ranges, including six pilot studies, against one another and 492 earlier ranges. During planning, we found that 401# row 2 can visit the same intervals as 409# row 1. Their multipliers satisfy m₄₀₁ = 409m₄₀₉ + 105. We replaced the entire 401# row with row 33. All **47,366,144** windows from row 2 are excluded from the totals, including those outside the intersection.
 
 The common 115,809 windows supplied a separate [control comparison](control/shared.txt). We compared the 401# rule against the original 409# rule over the seven pilot blocks and the transferred rule over the next 1,121 overlapping windows. Both methods accepted 1,102 windows, and 401# alone accepted 955. The [control log](control/b2.log) and [reported pairs](control/b2.txt) are kept separately. The [certified control leader](control/verified.txt) had gap 8,888 at merit 22.556879460521.
 
@@ -45,3 +45,5 @@ The common 115,809 windows supplied a separate [control comparison](control/shar
 * [Omitting primes](../swap409/README.md) traded a small reduction in wheel coverage for cheaper arithmetic.
 * [Swapping primes](../high10/README.md) tested nonconsecutive wheel factors through 541.
 * [449# through 509#](../broad10/README.md) paired two window widths with a common midpoint on full primorials.
+* [Combined speedups](../fusion10/README.md) used the smaller snapshots and faster setup on the 621-bit path.
+* [409# rankings](../select10/README.md) evaluated four ways of choosing patterns against 112 fresh continuations.
