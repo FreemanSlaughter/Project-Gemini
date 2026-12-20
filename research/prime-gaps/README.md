@@ -29,6 +29,10 @@ Each proof checks the two endpoints by Lucas certificates and every odd interior
 
 ## Latest search for the overall record
 
+The [four-stage search](staged9/README.md) covered **4,472,635,392 production windows** and certified 138 pairs. The best was **gap 10,230 at merit 28.911532032571**. No overall or fixed-length record changed. The staged limits admitted 25 results above merit 24 excluded by the original cutoff. A separate [409# pilot](lift9/README.md) added 19,267,584 distinct windows. With unchanged thresholds, [faster marking](compact9/README.md) increased throughput by 10.34% at 367# and [7.40% at 401#](boost9/README.md) on matched samples.
+
+## First production test of the staged sieve
+
 The [367#, 379# and 401# search](frontier/README.md) covered **4,019,978,240 fresh windows**. We certified 114 pairs. The highest merit in this batch was **31.645739917120** for gap **11,310**. No overall or fixed-length record changed. The [staged 367# search](cascade/README.md) found five certified pairs that the previous survivor cutoff would have excluded. Separate [577# and 977# pilots](peak8/README.md) covered 9,043,968 windows and proved a gap of 16,660 at merit 17.478677988990.
 
 ## Gap 2,818 and the first 367# results
