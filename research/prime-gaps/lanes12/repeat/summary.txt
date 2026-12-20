@@ -1,0 +1,24 @@
+screen   12 pairs   12 trial wins
+  CPU seconds   base 1.357680   trial 0.939089
+  throughput change   +44.57%   median pair +47.18%
+  omit one pair   +41.88% to +47.57%
+  base first   +35.88%   trial first +54.32%
+  983040 batches per method
+pilot   12 pairs   5 trial wins
+  CPU seconds   base 4.282559   trial 4.389100
+  throughput change   -2.43%   median pair -3.07%
+  omit one pair   -3.60% to -0.72%
+  base first   -5.78%   trial first +1.11%
+  3314229 links   10350986 screens   0 excess
+long   4 pairs   2 trial wins
+  CPU seconds   base 7.223740   trial 7.230000
+  throughput change   -0.09%   median pair +0.42%
+  omit one pair   -2.40% to +2.62%
+  base first   +0.33%   trial first -0.56%
+  5523650 links   17244157 screens   0 excess
+combined   16 pairs   7 trial wins
+  CPU seconds   base 11.506299   trial 11.619100
+  throughput change   -0.97%   median pair -1.85%
+  omit one pair   -2.41% to +0.36%
+  base first   -1.93%   trial first +0.09%
+  8837879 links   27595143 screens   0 excess
