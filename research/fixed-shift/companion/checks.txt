@@ -1,0 +1,20 @@
+Cutoff exponent 1/8
+a                        [4.394435, 4.394463]
+b                        [4.588873, 4.588892]
+b0                       [3.491658, 3.491693]
+b0^2                     [12.191682, 12.191919]
+lower = a*b0-b           [10.754979, 10.755240]
+threshold = b*b0-a       [11.628318, 11.628565]
+margin                   [0.563117, 0.563600]
+threshold/b0^2           [0.953772, 0.953812]
+Cutoff exponent 1/12
+lower                    [31.913954, 31.914638]
+threshold                [31.923514, 31.924198]
+b0^2                     [32.918741, 32.919388]
+K upper bound           9890258032866/10000000000000
+Parity margin exceeds   1031144616225/10000000000000
+All stated inequalities certified.
+Correlation identity passed on 6561 inputs (3510 asymmetric).
+Periodic and reduced-class means passed (5376 shifted products).
+Parity inequality passed for the admissible factor patterns.
+Finite cap extrema passed for 16 choices of count and cap.

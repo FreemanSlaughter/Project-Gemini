@@ -1,0 +1,1143 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Minor arcs at distance two},
+pdfsubject={Fixed-shift Fourier estimates for rough composites}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Fixed-shift estimates}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\cm}[1]{\widehat{#1}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\JC}{\mathcal J}
+\newcommand{\err}{\mathcal E}
+\newcommand{\wh}{\widehat}
+\newcommand{\ord}{\operatorname{cond}}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\vphi}{\varphi}
+\newcommand{\sstar}{\sideset{}{^*}\sum}
+\tagline{Follow-up \enspace / \enspace Fourier stability of prime pairs}
+\par\vspace{4pt}
+{\sffamily\bfseries\color{ink}\fontsize{26}{29}\selectfont
+Minor arcs at distance two\par}
+\vspace{4pt}
+How much of the Fourier integral for pairs of rough composites can be evaluated
+at the single shift $2$? We extend the calculation from logarithmic denominators
+to a power of $X$. A separate sieve argument improves the sufficient lower bound
+for the remaining integral. The fixed-shift lower bound itself remains open.
+
+\sub{The population and the scales}
+Let $I=[X,2X]\cap\Z$, $L=\log X$, $e(t)=\exp(2\pi i t)$ and
+$\wh v(\alpha)=\sum_n v(n)e(n\alpha)$. On $I$ write $f$ for the prime indicator,
+$r$ for the indicator of $P^-(n)\ge X^{1/8}$, and $c=r-f$ for the resulting
+composites. Here $P^-$ denotes least prime factor. Extend all three by zero.
+Write
+\[
+ C_v=\sum_n v(n)v(n+2),\quad T=C_f,\quad
+ M=\tw X/L^2,\qquad \tw=2\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right)
+\]
+with $\ell$ prime. Put $h=8\omega(8)$, $b_0=h-1$ where $\omega$ is Buchstab's
+function. Fix $0<\eta<1/3$ and $Y=X^{1/3-\eta}$. On $\T=\R/\Z$ define
+\[
+ \A_Y=\bigcup_{q\le Y}\ \bigcup_{a\bmod q}^{*}
+ \left\{\alpha:\left\|\alpha-\frac aq\right\|\le\frac{Y}{qX}\right\},\qquad
+ \JC_Y(v)=\int_{\T\setminus\A_Y}|\wh v(\alpha)|^2 e(2\alpha)\dd\alpha .
+\]
+The star selects reduced residues. The intervals are disjoint for large $X$ since
+$2Y^2<X$. Symmetry makes the integral real.
+
+\begin{result}
+\tagline{Main conclusions \enspace / \enspace Theorems 1 and 2}\\[2pt]
+The following are unconditional estimates in this draft, for the single shift $2$.
+\begin{align*}
+ \int_{\A_Y}|\wh c(\alpha)|^2 e(2\alpha)\dd\alpha
+      &=(b_0^2+o(1))M,\\
+ \left|\JC_Y(c)-(T-M)\right|&\le (0.205+o(1))M .
+\end{align*}
+In particular, $\JC_Y(c)\ge-0.79M$ on an unbounded sequence of $X$ would imply
+$T\ge0.004M$ there for large $X$, and hence infinitely many twin primes.
+\end{result}
+
+Section 5 uses the classical $4/7$ distribution theorem to sharpen the sufficient
+bound to $\boldsymbol{-0.94M}$. Both criteria apply also to the logarithmic minor
+arcs of \cite{companion}. Section 6 bounds a subfamily at shift two.
+Section~\ref{sec:limits} constructs a Boolean population passing several of the
+Fourier tests for which the proposed lower bound fails.
+
+\vfill
+{\small\color{muted}\textbf{Research status.} Draft prepared with AI subagents.
+The constants and finite identities have separate checks. The arguments have not
+undergone independent human peer review or formal verification. This paper
+does not prove the twin prime conjecture.\par}
+
+\start{The contribution at large denominators}
+\begin{result}
+\tagline{Theorem 1 \enspace / \enspace A signed integral on rational arcs}\\[2pt]
+For every $D>0$ there exists $C=C(D,\eta)$ such that
+\[
+ \sum_{L^C<q\le Y}\int_{|\beta|\le Y/(qX)}
+ \left|\sum_{a\bmod q}^{*}e(2a/q)\left|\wh c(a/q+\beta)\right|^2\right|
+ \dd\beta\ll_{D,\eta} X L^{-D}.
+ \tag{1}
+\]
+Together with the small denominators treated in Section~\ref{sec:small}, this
+gives the first conclusion on page 1. The absolute value in (1) is taken
+\emph{after} adding the numerators. No average over the shift is used.
+\end{result}
+
+\setcounter{equation}{1}
+Fix a dyadic block $Q<q\le 2Q$, possibly cut short, and put $U=Y/Q\ge1$.
+For each $\beta$ and $q$ expand the function of $a$ on the units as
+\[
+ F(a/q+\beta)=\sum_{\chi\bmod q} b_{q,\chi}(\beta)\chi(a),\qquad
+ \mathcal B(F)^2=\sum_q\sqrt{2q}\int_{|\beta|\le U/X}
+          \left(\sum_{\chi\bmod q}|b_{q,\chi}(\beta)|\right)^2\dd\beta .
+\]
+This norm obeys the triangle inequality. The block of (1) is bounded by
+$\mathcal B(F)^2$ for $F=\wh c$. Indeed for any character $\psi\bmod q$,
+\[
+ \left|\sum_a^* \psi(a)e(2a/q)\right|^2
+ \le \frac{q\ph(q)}{\ph(q/(q,2))}\le 2q.
+\]
+Parseval on $\Z/q\Z$ gives total squared mass $q\ph(q)$. Every frequency in the
+unit orbit of $2$ has equal magnitude, and the orbit has $\ph(q/(q,2))$
+elements. Apply this to each product of a character and a conjugate after expanding
+the square. This is where fixing a nonzero shift matters.
+
+\sub{Two estimates for Dirichlet polynomials}
+Let $P_\chi(t)=\sum_{n\asymp N}d_n\chi(n)n^{it}$, with coefficients supported in a
+fixed multiple of $[N,2N]$ bounded away from zero. For $T_0\ge1$ and $S\ge1/2$,
+\begin{align}
+ \sum_{\chi\bmod s}\sup_{|t|\le T_0}|P_\chi(t)|^2
+ &\ll (N+sT_0)\sum|d_n|^2, \label{fixed}\\
+ \sum_{s\asymp S}\sum_{\chi\bmod s}\frac{\ord\chi}{s}
+        \int_{-T_0}^{T_0}|P_\chi(t)|^2\dd t
+ &\ll (N\log(2+S)+S^2T_0)\sum|d_n|^2 . \label{hybrid}
+\end{align}
+Here $\ord\chi$ is the conductor. To prove the integrated inequalities,
+Plancherel applied to the moving sum over $v<\log n\le v+1/T_0$ bounds the
+integral by a constant times $T_0^2$ times its squared $L^2(\dd v)$ norm.
+Indeed the interval transform has modulus $\gg1/T_0$ on $|t|\le T_0$. Each
+moving interval has length $O(1+N/T_0)$ in $n$, and each coefficient is
+included for a set of $v$ of length $1/T_0$.
+
+\clearpage
+\sub{Proof of the polynomial estimates}
+For one $s$, character orthogonality and Cauchy--Schwarz in each class give the
+factor $O(s+N/T_0)$ on the moving interval. This proves the integrated version
+of \eqref{fixed}. For the supremum center the polynomial by multiplying it by
+$N^{-it}$. On every unit interval its squared supremum is bounded by a constant
+times the integral of its squared modulus and that of its derivative. The new
+derivative coefficients have a bounded multiplier $\log(n/N)$. Use the integrated
+bound up to $T_0+1$.
+
+For primitive characters of moduli $\asymp R$, the multiplicative large sieve
+\cite{LS} gives the factor $O(R^2+N/T_0)$ on a moving interval. To obtain
+\eqref{hybrid}, write $s=ed$ with $d=\ord\chi$. An induced character equals its
+primitive character times $\one_{(n,e)=1}$. For fixed $e$ put this indicator in
+the coefficients. Sum the primitive bound with $R=S/e$ and weight $1/e$
+over $e\le 2S$. The $N$ terms cost $O(N\log(2+S))$ and $\sum e^{-3}$ converges.
+
+\sub{From additive arcs to multiplicative twists}
+Use a smooth cutoff $W$ supported in $[1/2,3]$ whose derivatives through order
+four are bounded by $L^{O(1)}$. For a finitely supported sequence $d_n$ put
+$D(t)=\sum d_n(n/X)^{it}$. Then
+\[
+ \int_{|\beta|\le U/X}\left|\sum_n d_n W(n/X)e(\beta n)\right|^2\dd\beta
+ \ll\frac{L^{O(1)}}{X}\int_{\R}|D(t)|^2(1+|t|/U)^{-8}\dd t .
+ \tag{4}\label{mell}
+\]
+To prove it, set $u=X\beta$. Pair the sum with any unit $L^2$ function $g$ on
+$[-U,U]$ and use Mellin inversion on
+$W(y)\int g(u)e(uy)\dd u$. In the variable $\log y$ the $j$th derivative of this
+function has $L^2$ norm $\ll L^{O(1)}U^j$ for $0\le j\le4$, by ordinary Fourier
+Plancherel and the compact support of $W$. Cauchy--Schwarz with the displayed
+weight and Plancherel in $\log y$ prove (4) by duality. In particular there is
+no additional factor of $U$ in front of the right side.
+
+\sub{The bilinear bound}
+Consider
+\[
+ F(\alpha)=\sum_{m\asymp A,n\asymp B}a_m b_n W(mn/X)e(mn\alpha),
+ \quad A\le B,\quad AB\asymp X.
+\]
+Assume the coefficients are bounded by $L^{O(1)}\tau_k$ for fixed $k$,
+where $\tau_k$ counts ordered factorizations. Then for every $\ep>0$,
+\[
+ \boxed{\displaystyle
+ \mathcal B(F)^2\ll_\ep X L^{O(1)} Q^{-1/2+\ep}
+       \left(1+\frac{QU}{A}\right)\left(1+\frac{Q^2U}{B}\right).}
+ \tag{5}\label{bil}
+\]
+Here and below powers of $L$ may depend on the coefficient bounds and smoothness.
+The restriction to units modulo $q$ cannot be imposed on $mn$ for free.
+The next page keeps the terms sharing factors with $q$.
+
+\clearpage
+\sub{Proof of (5), including nonunits}
+For each $m,n$ set $i=(m,q)$, $j=(n,q/i)$, $g=ij$, $q=gs$, $m=im'$ and $n=jn'$.
+Then
+\[
+ (m',js)=1,\quad (n',s)=1,\quad e(amn/q)=e(am'n'/s).
+\]
+These conditions are also sufficient for the specified $i,j$. Expand the last
+additive character in multiplicative characters modulo $s$ and lift the resulting
+characters of $a$ to modulus $q$. A coefficient has magnitude
+$|\tau_s(\chi)|/\ph(s)\le\sqrt{\ord\chi}/\ph(s)$, where $\tau_s$ denotes the
+Gauss sum at frequency one. Indeed a character of conductor $d$ induced to $s$
+has zero Gauss sum unless $s/d$ is squarefree and coprime to $d$, in which case
+the magnitude is $\sqrt d$ by inclusion--exclusion.
+
+Let $F_{ij,\chi}(\beta)$ denote the bilinear sum in this class with the
+rational exponential replaced by $\chi(m'n')$ and with $e(\beta mn)$ retained.
+The restriction $(m',j)=1$ is included in its short coefficients. Lifting can
+produce the same character multiple times, so use the triangle inequality before
+squaring. Cauchy over the $O_\ep(q^\ep)$ choices of $i,j$, then Minkowski
+in $\beta$, gives, allowing a change of $\ep$,
+\[
+ \mathcal B(F)^2\ll_\ep Q^{-1/2+\ep}
+ \sum_{ij\le2Q}g\sum_{s\asymp Q/g}
+ \left(\sum_{\chi\bmod s}\sqrt{\frac{\ord\chi}{s}}\,
+     \|F_{ij,\chi}\|_{L^2(|\beta|\le U/X)}\right)^2. \tag{6}
+\]
+In particular cross terms between different gcd classes have been included.
+
+Write $A'=A/i$, $B'=B/j$, $S=Q/g$. The polynomial in (4) factors up to a
+unit phase as $P_\chi(t)R_\chi(t)$ with lengths $A',B'$ and coefficients
+$a_{im'}\one_{(m',j)=1},b_{jn'}$. Their squared norms are
+$\ll_\ep Q^\ep L^{O(1)} A'$ and $\ll_\ep Q^\ep L^{O(1)} B'$ respectively.
+Use $\tau_k(im')\le\tau_k(i)\tau_k(m')$, $\tau_k(i)\ll_\ep i^\ep$ and
+$\sum_{n\le N}\tau_k(n)^2\ll_k N(1+\log N)^{k^2-1}$, from
+$\tau_k^2\le\tau_{k^2}$ on prime powers.
+
+For a Mellin range $|t|\le T_0$, Cauchy bounds the square of the conductor-weighted
+sum of $\|P_\chi R_\chi\|_2$ by
+\[
+ \left(\sum_{\chi\bmod s}\sup_{|t|\le T_0}|P_\chi(t)|^2\right)
+ \left(\sum_{\chi\bmod s}\frac{\ord\chi}{s}\int_{-T_0}^{T_0}|R_\chi(t)|^2\dd t\right).
+\]
+Apply \eqref{fixed} uniformly in $s$ and \eqref{hybrid} after summing $s$. In (4)
+use $T_0=2^jU$ for $j\ge0$ with squared weights $O(2^{-8j})$. Minkowski over the
+ranges costs only a constant since the product of the two estimates grows at
+most quadratically in $T_0/U$. Thus the $s$-sum in (6) is at most
+\[
+ \ll_\ep \frac{Q^\ep L^{O(1)}}{X}
+ A'B'(A'+SU)(B'+S^2U).
+\]
+Now $A'B'\asymp X/g$, $S/A'=Q/(Aj)$ and $S^2/B'=Q^2/(Bi^2j)$.
+The factor remaining in the sum over $i,j$ is $1/(ij)$, costing $O(L^2)$.
+This proves (5). \hfill$\square$
+
+
+\start{Decomposing the rough composite indicator}
+We give the decomposition in detail because using only the least prime and its
+cofactor can leave a factor of length $X^{1/8}$ in (5). For (1) we need both
+lengths at least a constant times $X^{1/3}$.
+
+\sub{Smoothing and reduction to two forms}
+Replace $\one_I$ by a smooth function of $n/X$, supported in $[1,2]$, between
+zero and one, equal to one except within $L^{-K}$ of the endpoints in the scaled
+variable. Its $j$th derivative is $O_j(L^{jK})$. Here $K$ is chosen sufficiently
+large in terms of $D$. For any pair of transforms $F,G$ the integral of
+$\big||F|^2-|G|^2\big|$ over a subset of the circle is at most
+$\|F-G\|_2(\|F\|_2+\|G\|_2)$. Thus the error costs $O(XL^{-K/2})$ by Parseval
+and disjointness. This comparison is made on the actual arcs, before enlargement
+to dyadic widths. We may also replace $f$ on the interval by $\Lambda(n)/\log n$,
+at cost $O(X^{3/4}L)$ from prime powers. Here $\Lambda$ is the von Mangoldt function.
+
+Put $R=X^{1/3}$ and $z=X^{1/8}$. We shall have the following two forms, using
+dyadic subdivisions and smooth product weights as above.
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt,topsep=2pt]
+ \item Type I sums have a coefficient $\ll L^{O(1)}\tau_k(m)$ on $m\le R^2$
+ and a free variable $n$, weighted by $1$ or $\log n$.
+ \item Type II sums have the form in (5) with $A,B\gg R$.
+\end{itemize}
+For primes, Vaughan's identity \cite{V} gives
+\[
+ \Lambda=\Lambda_{\le R}+\mu_{\le R}*\log
+       -\mu_{\le R}*\Lambda_{\le R}*1+\mu_{>R}*(\Lambda_{>R}*1),
+\]
+where $*$ denotes Dirichlet convolution. The first term vanishes here. The next
+two are Type I and the last is Type II. The smooth factor $1/\log n$ on the
+original argument is absorbed into $W$.
+
+\sub{Stopping inclusion--exclusion}
+Write $\Pi(t)=\prod_{\ell<t}\ell$. On a positive integer $k$ the roughness
+condition is exactly
+\begin{align*}
+ \one_{(k,\Pi(z))=1}
+ &=\sum_{\substack{d\mid(k,\Pi(z))\\d\le R}}\mu(d)
+ +\sum_{\substack{d\mid(k,\Pi(z))\\d>R,\ d/P^-(d)\le R}}
+   \mu(d)\one_{(k/d,\Pi(P^-(d)))=1}.
+\end{align*}
+Order each squarefree divisor in decreasing primes. In the terms above $R$,
+group by the first prefix crossing $R$ and sum over the remaining smaller primes.
+Then $R<d\le Rz$ and $k/d\gg R$, so the second term is Type II after separating
+$P^-(k/d)\ge P^-(d)$. To do so, expand the indicator of the nonnegative differences
+of the two integer arguments in a finite Fourier series on a cyclic group of order
+$>8X$ and $\ll X$. Its coefficient $\ell^1$ norm is $O(L)$ by the geometric sum
+bound. Each character splits into two bounded factors. The first term is Type I.
+There are $O(L^{O(1)})$ total absolute weights in all these decompositions.
+
+\clearpage
+\sub{Type I terms, including the resonance}
+In a Type I sum at $a/q+\beta$, separate the terms $q\mid m$. They are independent of
+$a$. At fixed $m$ the inner sum is
+$\ll L^{O(1)} X/(m(1+X|\beta|))$ by partial summation and the geometric sum
+bound, since $|m\beta|\le R^2Y/(qX)=X^{-\eta}/q$.
+Consequently the resonant part of the whole Type I sum is bounded by
+\[
+ L^{O(1)}\frac{X\tau_k(q)}{q(1+X|\beta|)} .
+\]
+It occupies only the principal character of the numerator expansion. Its squared
+$\mathcal B$ norm on a block is $\ll_\ep XL^{O(1)}Q^{-1/2+\ep}$, by integrating
+the majorant in $\beta$ and summing $q$. If the block uses $U/X$ in place of
+$Y/(qX)$ there is only a factor two in the bound for $|m\beta|$.
+
+For $q\nmid m$, $\|m(a/q+\beta)\|\ge\|ma/q\|/2$ eventually. Thus the contribution
+at each point is
+\[
+ \ll_\ep X^\ep\sum_{\substack{m\le R^2\\q\nmid m}}\|ma/q\|^{-1}
+ \ll_\ep X^\ep (R^2+q)L,
+\]
+where one full block of length $q$ costs $O(q\log(2q))$. The entire union has
+measure $O(Y^2/X)$. The squared $L^2$ mass of these nonresonant parts on it is
+therefore $\ll_\ep X^{1-2\eta+3\ep}$. Remove their sum using the same comparison
+of squares as on page 5, against the full smoothed transform. This also accounts
+for all mixed terms. Choose $\ep<\eta/10$.
+
+\sub{Type II terms and the exponent $1/3$}
+Since $A\gg X^{1/3}$, $B\gg\sqrt X$ and $QU=Y$, (5) yields
+\[
+ \mathcal B(F)^2\ll_\ep XL^{O(1)}
+ \left(Q^{-1/2+\ep}+Q^\ep\,\frac{Y^{3/2}}{\sqrt X}\right).
+\]
+Indeed $Q^{3/2}U=Q^{1/2}Y\le Y^{3/2}$. Add all resonant and bilinear terms
+by the triangle inequality for $\mathcal B$, including the cost of separating
+the prime-factor comparison. The logarithmic exponent is fixed after choosing
+$K$ and is independent of the lower denominator cutoff $L^C$. The second term
+has a power saving because $Y^{3/2}/\sqrt X=X^{-3\eta/2}$. Summing the first
+over dyadic blocks starting at $L^C$ gives arbitrary logarithmic savings by
+choosing $C$ sufficiently large. This proves (1). \hfill$\square$
+
+\begin{openboxx}
+{\color{clay}\smallcap{Why enlarging the arcs further is difficult}}\\[2pt]
+With two factors of length $\asymp\sqrt X$ and $Q\asymp Y$, the estimate above
+loses its saving at $Y=X^{1/3}$. At $Y=\sqrt X$ it has a loss of
+$X^{1/4}$ before logarithms. Dirichlet approximation at that scale would cover
+the circle, but the signed bound has ceased to be useful. Even below the barrier,
+the area of the enlarged arcs tends to zero.
+\end{openboxx}
+
+
+\start{Small denominators and wide arcs}\label{sec:small}
+For fixed $C,D>0$, there exists $B_1$ large enough that
+\[
+ \sum_{q\le L^C}\ \sum_{a\bmod q}^{*}
+ \int_{L^{B_1}<X|\beta|\le Y/q}
+      |\wh c(a/q+\beta)|^2\dd\beta\ll_{C,D} XL^{-D}. \tag{7}
+\]
+Here the absolute squares themselves suffice. We use that every composite
+in $c$ has a prime divisor between $z=X^{1/8}$ and $\sqrt{2X}$.
+
+\sub{A prime twist bound}
+For $z\le P\le\sqrt{2X}$, an interval $\mathcal I\subset[P,2P]$, any character
+$\chi\bmod q$ with $q\le L^C$ and $|t|\le X$, we use
+\[
+ \left|\sum_{p\in\mathcal I}\chi(p)p^{it}\right|
+       \ll_{C,H}P\big((1+|t|)^{-1}+L^{-H}\big)                  \tag{8}
+\]
+for every $H>0$, summing over primes. Here are details of the required uniformity.
+In the region $|\Im s|\le 3X^4$, the Vinogradov--Korobov region for Dirichlet
+$L$-functions \cite[Theorem 1.1]{Khale} and for $\zeta$, the classical low-height
+region and Siegel's theorem place all zeros to the left of
+$\Re s=1-2\delta$, with $\delta=c_C L^{-3/4}$ for sufficiently large $X$.
+For a possible exceptional real zero use Siegel with exponent $1/(2C+2)$.
+The constants need not be effective. On $\Re s\ge 1-\delta$ up to height
+$2X^4$, the logarithmic derivative after subtracting the possible pole term
+is $\ll_C L^{O(1)}$ by the local partial fraction estimate \cite{IK}.
+The bound includes characters induced from smaller conductors.
+
+Apply truncated Perron inversion to $-L'/L(s-it,\chi)$ at half-integer endpoints
+$\asymp P$, starting at $1+1/L$ with height $X^4$. The ordinary truncation error
+is $\ll P L^{O(1)}/X^4$ by the half-integer spacing and $\Lambda(n)\le\log n$.
+Moving to $1-\delta$ costs $O(P^{1-\delta}L^{O(1)})$ on the vertical and
+$O(P L^{O(1)}/X^4)$ on the horizontals. A principal pole contributes
+$x^{1+it}/(1+it)$ at endpoint $x$. Removing powers and partial summation prove (8).
+
+\sub{The long cofactor absorbs the frequency integral}
+As in Section 1 of \cite{companion}, partition the least prime into intervals
+$[P,P')$ of ratio $1+L^{-K}$, shortening the last. In each retain
+\[
+ p\in[P,P'),\qquad X/P\le m\le 2X/P',\qquad P^-(m)\ge P'.
+\]
+Include the possible last endpoint. The discarded set has size
+$O(XL^{1-K}+X/z)$, from the interval endpoints and two prime factors in
+the same interval. Its integrated square is negligible by Parseval on the
+disjoint arcs for $K>D+4$. There are $O(L^{K+1})$ rectangles.
+
+On a rectangle, $pm$ is a unit modulo $q$ for large $X$. Expand $e(apm/q)$
+in multiplicative characters. It suffices to obtain arbitrary log savings for
+each such character and rectangle, since the number and size of the coefficients
+and the number of arcs cost fixed powers of $L$.
+
+\clearpage
+\sub{Proof of (7)}
+Write $U_0=L^{B_1}$. In the dual proof of (4), use $g$ supported on
+$U_0<|u|\le Y/q$, and a fixed smooth $W$ equal to one on $[1,2]$.
+The Mellin transform of the test has rapid decay for $|t|\le U_0/10$.
+In the integral in $y$ the phase is $2\pi uy\pm t\log y$, $1/2\le y\le3$,
+with derivative $\gg |u|$ in magnitude. Repeated integration by parts followed
+by Cauchy in $u$ gives $O_j(U_0^{-j})$ for every fixed $j$, using extra integrations to absorb the length. The polynomial
+product is trivially $O(X)$ there. On the rest, the proof of (4) with
+arbitrarily many derivatives gives the bound for the squared norm in $\beta$
+\[
+ \ll_j X U_0^{-j}+
+ \frac1X\int_{|t|>U_0/10}|P_\chi(t)R_\chi(t)|^2
+           (1+|t|/Y)^{-8}\dd t ,
+\]
+with $P_\chi$ the prime sum in (8) and $R_\chi$ the cofactor sum of length
+$N'\asymp X/P\gg\sqrt X$. The part $|t|>X$ is negligible by the trivial bound
+and $Y\le X^{1/3}$. Below $X$, (8) saves any required power by choosing $H$
+and then $B_1$ large. The ordinary mean value bound for $R_\chi$ integrated
+with this weight is $O((N'+Y)N')=O((N')^2)$ by dyadic summation.
+Since $PN'\asymp X$, the result is $O(XL^{-D'})$ for any prescribed $D'$.
+Taking $D'$ larger than all the fixed losses gives (7).
+
+\sub{The central intervals}
+We summarize the remaining calculation to fix the normalization. With
+$v=\log t/\log z$ put $w(t)=(v\omega(v)-1)/\log t$. By the smooth count and
+distribution estimate of \cite[Sections 1--3]{companion}, uniformly for
+$q\le L^C$, $(a,q)=1$ and $X|\beta|\le L^{B_1}$,
+\[
+ \wh c(a/q+\beta)
+ =\frac{\mu(q)}{\ph(q)}\int_X^{2X}w(t)e(t\beta)\dd t
+    +O_{C,B_1,H}(XL^{-H})
+\]
+with arbitrary $H$. A direct derivation replaces the ordered prime factors by
+prime densities on each of the finitely many product simplexes, using
+Siegel--Walfisz in one prime variable for the reduced classes. The repeated
+prime factors have count $O(X/z)$. Since $w=b_0/L+O(L^{-2})$ uniformly,
+Plancherel and the tail estimate for an interval give the integral of the
+squared main transform as $(b_0^2+o(1))X/L^2$. The factor $e(2\beta)$ tends
+uniformly to one. The sum of the rational coefficients tends to
+\[
+ \sum_{q=1}^\infty \frac{\mu^2(q)}{\ph(q)^2}\sum_{a\bmod q}^{*}e(2a/q)
+       =2\prod_{\ell>2}(1-(\ell-1)^{-2})=\tw
+\]
+by absolute convergence. Taking $H$ sufficiently large, then using (1) and
+(7), proves the stated integral over $\A_Y$. \hfill$\square$
+
+For any fixed $B>0$, the old arcs $q\le L^B,\ |\beta|\le L^B/X$ are contained
+in $\A_Y$ eventually. Their contribution has the same main term. Thus the
+signed contribution of the entire difference is $o(M)$ at shift two.
+
+
+\start{A quadratic error from two sieves}
+Write $\C(u,v)=\sum_n u(n)v(n+2)$ and $m_u=(L/X)\sum_n u(n)$. For bounded
+normalized masses define
+\[
+ E(u,v)=\C(u,v)/M-m_um_v .
+\]
+The two orders of the endpoints are kept distinct. Put $P(s)=e^{-\gamma}sF_{\rm lin}(s)$
+and $Q(s)=e^{-\gamma}sf_{\rm lin}(s)$ for the upper and lower linear sieve functions.
+On $[1,2]$ the right-continuous initial data are $P=2$, $Q=0$. Above $2$,
+\[
+ P'(s)=Q(s-1)/(s-1),\qquad Q'(s)=P(s-1)/(s-1).
+\]
+Then $s\omega(s)=(P(s)+Q(s))/2$. Set
+$a=2Q(4)$, $b=2P(4)$, $\delta_-=h-a$ and $\delta_+=b-h$.
+
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace Transfer at fixed shift}\\[2pt]
+With $R_2=C_r$,
+\begin{align*}
+ -\delta_+^2-o(1)\le R_2/M-h^2&\le \delta_+\delta_-+o(1),\\
+ 1-2\delta_- -\delta_+\delta_- -o(1)\le
+ (T-\JC_Y(c))/M&\le 1+2\delta_++\delta_+^2+o(1).
+\end{align*}
+In particular $20.1656<R_2/M<20.1847$ and
+$0.796<(T-\JC_Y(c))/M<1.205$ for sufficiently large $X$.
+\end{result}
+
+\sub{A class of divisor weights}
+Fix $0<\xi<1/10$, $D_0=X^{1/2-\xi}$ and $w=L^{10}$. Consider
+\[
+ V(n)=\one_I(n)\one_{(n,\Pi(w))=1}
+       \sum_{\substack{d\mid n,\ d\le D_0\\(d,\Pi(w))=1}}\lambda_d ,
+ \qquad |\lambda_d|\ll1.
+\]
+Set $\lambda_d=0$ off the indicated support. Write $V_w=\prod_{\ell<w}(1-1/\ell)$ and $\tw(w)$ for the singular series
+restricted to primes below $w$, including the factor $2$. Then
+\[
+ m_V=L V_w\sum_d\lambda_d/d+o(1),\qquad
+ E(V,V')=E(A,V)=E(V,A)=o(1) .\tag{9}
+\]
+Here $V'$ is another weight of this form, and $A$ may be $r,f,c$ or the same
+populations restricted by factor count or a fixed higher threshold on the least
+prime. We only use (9) with bounded masses. For $A$ we use the
+prime and convolution forms of Bombieri--Vinogradov \cite{LS} in the estimate
+\[
+ \sum_{d\le X^{1/2-\xi/2}}\max_{(b',d)=1}
+ \left|\sum_{n\equiv b'\bmod d}A(n)-\frac{\sum A(n)}{\ph(d)}\right|
+       \ll_{H,\xi} XL^{-H}\qquad(H>0).
+\]
+The same holds on partial intervals. For fixed factor counts the rectangle proof
+in \cite[pp.~2--3]{companion} restricts the cofactor to one fewer factor, still
+a bounded sequence. The short boundary rectangles can be majorized by the same
+unrestricted ones. Factor repetitions are allowed.
+
+\clearpage
+\sub{Proof of (9)}
+For the exact small-prime exclusions use consecutive Bonferroni truncations at
+$k=\lfloor(\log L)^2\rfloor$ and $k+1$. Their moduli are $X^{o(1)}$.
+In a count with possibly signed coefficients keep the absolute coefficients
+for bounding the difference of the truncations. The density gap is at most
+$(C\log L)^{k+1}/(k+1)!$ by the sum of the local densities, allowing arbitrary
+logarithmic savings even with the $O(L^2)$ loss from the two harmonic divisor sums.
+For the two-weight count, one may truncate the union of the forbidden residues
+on the two endpoints at each small prime. The number of small-prime terms,
+including choices of residues, is $X^{o(1)}$. The rounding cost by the Chinese
+remainder theorem is $O(D_0^2 X^{o(1)})=o(M)$.
+
+For one weight this gives the displayed mean, with an error smaller than any
+fixed inverse power of $L$. For two weights a pair $d,e$ is compatible exactly
+when $(d,e)=1$, since the divisors are odd. The result before normalization is
+\[
+ X\tw(w)V_w^2 \sum_{(d,e)=1}\frac{\lambda_d\lambda'_e}{de}+o(M).
+\]
+Removing coprimality costs $O(XL^2\sum_{\ell\ge w}\ell^{-2})=o(M)$.
+For $\C(A,V)$ or $\C(V,A)$ the modulus is the product of a small-prime
+divisor and $d$. Its decomposition is unique and it is below $X^{1/2-\xi/2}$.
+The prime $2$ imposes no restriction on the odd input $A$. The remaining classes
+are reduced and the mixed main term is
+\[
+ \left(\sum_n A(n)\right)\tw(w)V_w\sum_d\frac{\lambda_d}{\ph(d)} .
+\]
+Excluding at most two boundary points costs $O(X^{o(1)})$ in the original sums.
+Replacing $1/\ph(d)$ by $1/d$ costs $O(L^2/w)$ in the divisor sum since
+$d/\ph(d)=1+O(L/w)$ on the support. Finally $\tw(w)=\tw+O(1/w)$.
+This proves (9).
+
+\sub{Proof of Theorem 2}
+Take linear sieve weights $V^-\le r\le V^+$ on $[w,z)$ of level $D_0$, with
+the exact presieve above. In the order $X\to\infty$, then $\xi\downarrow0$,
+their masses lie between $a-o(1)$ and $b+o(1)$ by the dimension-one linear
+sieve with local densities $1/\ell$ and Mertens' theorem \cite{FI,LSieve}.
+The true mass is $h+o(1)$. Write $D_+=V^+-r$ and $D_-=r-V^-$.
+Both are nonnegative. By (9),
+\[
+ E(D_+,D_+)=E(r,r)+o(1),\qquad
+ E(D_+,D_-)=-E(r,r)+o(1).
+\]
+Using $\C(D_+,D_\pm)\ge0$ proves the first inequality. The two mixed counts
+$\C(f,r)/M,\C(r,f)/M$ lie in $[a-o(1),b+o(1)]$ by (9).
+Finally $C_c=R_2-\C(f,r)-\C(r,f)+T$ and $C_c=b_0^2M+\JC_Y(c)+o(M)$.
+Subtracting and using $b_0=h-1$ proves the second inequality. \hfill$\square$
+
+The $o(1)$ convention here denotes inequalities on the corresponding limit
+inferior or superior. All roundings in the numerical statements leave fixed slack.
+
+
+\start{Stronger estimates for the two mixed counts}
+Only the two prime--rough terms in Theorem 2 require additional information to
+obtain the table below. Write
+\[
+ a_t=Q(8t)/t,\qquad b_t=P(8t)/t.
+\]
+By a level $t$ input we mean that each of $\C(f,r)/M$ and $\C(r,f)/M$
+lies between $a_t-o(1)$ and $b_t+o(1)$. This gives
+\[
+ 1-2(h-a_t)-\delta_+\delta_- -o(1)
+ \ \le\ \frac{T-\JC_Y(c)}{M}\
+ \le\ 1+2(b_t-h)+\delta_+^2+o(1).                              \tag{10}
+\]
+The rough--rough calculation still uses levels below $1/2$ in both variables.
+
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Input for both orientations & $t$ & Bounds for $(T-\JC_Y(c))/M$ & Sufficient $\JC_Y(c)/M$\\
+\midrule
+Bombieri--Vinogradov & $1/2$ & $(0.796,1.205)$ & $\ge-0.79$\\
+Well-factorable weights & $4/7$ & $(0.942,1.059)$ & $\ge-0.94$\\
+Additional input below & $3/5$ & $(0.963,1.037)$ & $\ge-0.96$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Bounds hold for sufficiently large $X$. Each sufficient estimate is needed on an
+unbounded sequence. The last row is recorded as a conditional implication.
+
+\sub{The classical well-factorable input}
+The Bombieri--Friedlander--Iwaniec theorem \cite[Theorem A]{Maynard} gives
+arbitrary logarithmic savings for the prime progression remainder summed against
+any well-factorable sequence of level $X^{4/7-\xi}$ for the fixed residues $2,-2$.
+It applies to the dyadic interval by subtraction, with a little level slack.
+We spell out how to arrange the weights. Mere support below this level would
+not suffice.
+
+For small fixed $\xi>0$, split the sieving primes at $w_1=X^{\xi^2}$.
+Use upper and lower fundamental lemma weights $S^\pm$ on the small primes,
+of level $X^{\xi}$ with coefficients of modulus at most one. Use the ordinary
+Rosser upper and lower linear weights $B^\pm$ on $[w_1,z)$, at level
+$D_1=X^{4/7-3\xi}$. Only odd sieving primes are needed here. A product upper
+bound and a lower bound are
+\[
+ S^+B^+,\qquad S^+B^--(S^+-S^-)B^+.
+\]
+The latter follows by writing the error separately in the small-prime indicator,
+using $S^+\ge0$ and $B^+$ above the large-prime indicator.
+In the local model the small weights differ by a relative $o_{\xi\to0}(1)$
+by the fundamental lemma. For the remaining primes the dimension-one sieve
+with densities $1/(\ell-1)$ gives the limiting functions $f_{\rm lin},F_{\rm lin}$
+at $s=8(4/7-3\xi)$ \cite[Chs.~6, 11--12]{FI}. The product of survival densities
+is asymptotic to $8e^{-\gamma}\tw/L$. Thus these weights give the claimed
+main-term inequalities when $\xi\downarrow0$.
+
+\clearpage
+\sub{Checking factorability of the divisor coefficients}
+Order the large primes as $p_1>\cdots>p_j$. The Rosser support satisfies
+$p_1\cdots p_{i-1}p_i^2\le D_1$ for each $i$, since the cubic inequalities at
+alternating slots imply the intervening square inequalities by order. For a lower
+sieve the first square is automatic here. The support is described in
+\cite[Definition 5.1]{Pascadi}. There are $O_\xi(1)$ slots.
+
+Keep $\xi$ fixed throughout the distribution estimate. Partition $[w_1,z)$ into
+geometric bins of ratio $1+L^{-10}$, shortening the last. Only in estimating
+the progression remainder, discard tuples with two entries in the same bin, and those whose bins meet the boundary
+of any defining order, square or cubic inequality. Their total reciprocal mass
+is $O_\xi(L^{-10})$. In fact one can fix all but one of the participating
+primes. The remaining prime is then confined to an interval of relative length
+$O_\xi(L^{-10})$, and its reciprocal sum even over integers is
+$O_\xi(L^{-10}+1/w_1)$. Every other prime variable has total reciprocal mass
+$O_\xi(1)$ by Mertens' theorem. Tuples of length zero need no discarding.
+The small coefficient sequence costs $O(L)$ in reciprocal mass. Trivial
+progression counts $O(X/d+1)$ and $d/\ph(d)\ll L$ now give $o(M)$ for
+the discarded terms, including their expected counts.
+
+For a remaining box the product is unique, and the sign is constant. At
+every split $Q_1Q_2=X^{4/7-\xi}$, reserve $X^\xi$ in the larger group for the
+small divisor. Both remaining capacities are at least one and their product
+is at least $D_1$. Insert the prime-bin upper endpoints in decreasing order.
+Before each insertion the product of the unused capacity ratios is at least
+the square of the next endpoint. One group therefore admits that entire bin.
+The two coefficient sequences so obtained are bounded by one since the bins
+are disjoint and the small divisor is recoverable. Their convolution is the
+box coefficient. This proves well-factorability at the stated level, including
+the empty box. Split the lower weight into its three products before applying
+the argument. With only $L^{O_\xi(1)}$ boxes, the theorem with sufficiently
+large log saving gives a total remainder $o(M)$. This proves the middle row.
+
+\sub{How the stronger row relates to Project Gemini}
+The last row of (10) follows if the two mixed estimates hold with $t=3/5$.
+For the upper weights, Pascadi \cite[Theorem 1.3(ii)]{Pascadi} treats the
+well-factorable upper linear sieve up to a fixed loss from $3/5$. For the lower
+weights one must justify an additional grouping argument. Project Gemini's
+Volume 10 \cite[Sections 2--3]{packing} starts at a cutoff exponent $2/15$.
+At $1/8$ the initial slots are bounded by $15/(16(1-\ep))$ in its reduced units and
+meet its $d=4.5$ size restriction, with room for small losses. The step to
+check is the distribution of the resulting lower sieve boxes, with the
+small-prime divisors included, for \emph{both} fixed residues. We have not
+independently verified that extension and have kept it out of Theorems 1--2.
+
+\begin{openboxx}
+{\color{clay}\smallcap{Interpreting the constants}}\\[2pt]
+Even exact evaluation of the three background counts at their predicted main
+terms would leave $\JC_Y(c)=T-M+o(M)$. Shrinking their errors tightens a
+transfer bound. It cannot by itself make $T$ positive.
+\end{openboxx}
+
+
+\start{A subfamily with a small minor-arc term}
+For $6\le u\le8$, write $r_u$ and $c_u$ for the rough numbers and composites at
+cutoff $X^{1/u}$. Thus $c_8=c$. For $1/8<\theta\le1/7$ consider
+\[
+ g(n)=g_\theta(n)=(c_8-c_{1/\theta})(n)
+ =\one_I(n)\!\!\sum_{\substack{X^{1/8}\le p<X^\theta\\p\mid n}}
+        \one_{P^-(n/p)\ge p}
+ ,\qquad
+ m=h-\theta^{-1}\omega(1/\theta).
+\]
+The sum is over primes. It counts each selected composite exactly once, even
+when its least prime factor is repeated. Its normalized mass tends to $m$.
+Theorem 1 and Section 3 apply to $g$ and to $c_u$. Indeed the stopped divisors
+are $\le X^{1/3+1/u}\le X^{1/2}$, and the prime in (8) is still $\ge X^{1/8}$.
+Use the triangle inequality for the two transforms before applying the squared
+bounds, and subtract the two smooth densities on the central intervals. Hence
+$\JC_Y(g)/M=E(g,g)+o(1)$.
+
+\begin{result}
+\tagline{Proposition 3 \enspace / \enspace Two small least prime factors}\\[2pt]
+Let
+\[
+ U=4\log\frac{3\theta}{1/2-\theta},\qquad
+ B=\frac U2\log(1/\theta-4),\qquad d_-=m-B,\quad d_+=U-m .
+\]
+Then
+\[
+ -d_-^2-o(1)\le \JC_Y(g_\theta)/M\le d_-d_++o(1).
+\]
+For $\theta=0.13$ this gives $|\JC_Y(g_\theta)|<0.045m^2M$ eventually.
+This statement concerns pairs in which \emph{both} least prime factors lie
+in the specified band.
+\end{result}
+
+\sub{Proof}
+In each summand sieve the cofactor by primes below $p$ up to level $D_0/p$,
+using the exact presieve of Section 4. The resulting $G^-\le g\le G^+$ have
+form (9), because in a combined divisor $pd$ the marked prime $p$ is the unique
+largest prime. In the limit $\xi\downarrow0$, for $t=\log p/L$ the linear sieve
+parameter tends to $s=1/(2t)-1\in[5/2,3]$. In this range $P(s)=2$ and
+$Q(s)=2\log(s-1)$. By Mertens' theorem and $\sum 1/p$ partial summation,
+the limiting upper and lower mass bounds are respectively
+\[
+ \int_{1/8}^\theta \frac{2\dd t}{t(1/2-t)}=U,\qquad
+ \int_{1/8}^\theta \frac{2\log(1/(2t)-2)}{t(1/2-t)}\dd t\ \ge B .
+\]
+One can first partition the fixed $t$-interval and take the extrema of the
+continuous sieve functions on each piece, then let the mesh tend to zero.
+In $x=\log(3t/(1/2-t))$ the second integral is $4\int_0^{U/4}\log(3e^{-x}-1)\dd x$.
+The integrand is concave, so its endpoint chord gives the stated lower bound.
+Apply (9) to the nonnegative pairs $(g-G^-,g-G^-)$ and $(g-G^-,G^+-g)$ as
+in Theorem 2. \hfill$\square$
+
+\clearpage
+\sub{What happens when only one endpoint is in the band?}
+For each orientation, pair $V^+-c\ge0$ with $G^+-g$ and with $g-G^-$. Their
+normalized masses are bounded above by $1+\delta_+$, $d_+$ and $d_-$ respectively,
+up to vanishing errors. By (9) the two centered correlations in this order
+are $E(c,g)+o(1)$ and $-E(c,g)+o(1)$. Thus
+\[
+ -(1+\delta_+)d_+-o(1)\le E(c,g)\le(1+\delta_+)d_-+o(1)
+\]
+and the same holds for $E(g,c)$. Bilinearity gives
+\begin{align*}
+ \frac{\JC_Y(c)-\JC_Y(c_{1/\theta})}{M}
+   &= E(c,g)+E(g,c)-E(g,g)+o(1),\\
+ \frac{|\JC_Y(c)-\JC_Y(c_{1/\theta})|}{M}
+   &\le 2(1+\delta_+)\max(d_-,d_+)+\max(d_-^2,d_-d_+)+o(1).
+\end{align*}
+Here we used the evaluation of the three diagonal arc integrals. It suffices
+to know the sum of the two orientations of the cross term.
+
+\begin{center}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+$\theta$ & Interval for $m$ & $d_-<$ & $d_+<$ & Change divided by $M$\\
+\midrule
+$0.13$ & $(0.172738,0.172775)$ & $0.03525$ & $0.03784$ & $<0.085$\\
+$1/7$  & $(0.56144,0.56148)$ & $0.16088$ & $0.16785$ & $<0.396$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{Direct estimates after changing the cutoff}
+A fresh application of Theorem 2 can do better than using this change bound.
+Write $h_u=u\omega(u)$, $a_{u,t}=Q(ut)/t$ and $b_{u,t}=P(ut)/t$. Substitution
+in (10) gives the lower bound
+\[
+ \frac{T-\JC_Y(c_u)}M\ge
+ 1-2(h_u-a_{u,t})-(h_u-a_{u,1/2})(b_{u,1/2}-h_u)-o(1).
+\]
+The proof in Section 5 still works since the first square condition on the lower
+support follows from $2/u\le1/3<4/7$. The following strict bounds hold eventually.
+
+\begin{center}
+\begin{tabular}{@{}clll@{}}
+\toprule
+$u$ & Lower at $t=1/2$ & Lower at $t=4/7$ & Sufficient $\JC_Y(c_u)/M$\\
+\midrule
+$8$ & $0.796$ & $0.942$ & $\ge -0.94$\\
+$7$ & $0.401$ & $0.761$ & $\ge -0.76$\\
+$6$ & $-0.569$ & $0.097$ & $\ge -0.09$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At integer $u$, terms with $u$ factors force every factor into
+$[X^{1/u},2X^{1/u}]$. They number $O_u(X/L^u)$ by the prime number theorem.
+They affect the pair count by $o(M)$ and the integral by $o(M)$ by Parseval
+and Cauchy--Schwarz. Larger factor counts are impossible eventually. At $u=6$
+one can therefore restrict the open minor-arc problem to composites with
+two through five prime factors. The required lower bound is then closer to zero.
+
+
+\start{Resolving the number of factors}\label{sec:resolve}
+Write $r^{[k]}=r\one_{\Omega(n)=k}$, where $\Omega$ counts factors with
+multiplicity. In particular $r^{[1]}=f$. The following extension lets us
+keep track of parity without assuming cancellation for the Liouville function.
+
+\begin{result}
+\tagline{Proposition 4 \enspace / \enspace Factor counts on the enlarged arcs}\\[2pt]
+Let $v$ be a sum of $r^{[k]}$, $1\le k\le8$, with real coefficients of the
+form $a_k+b_k\log(n/X)$, bounded uniformly in $X$ along with $a_k,b_k$.
+Then
+\[
+ \int_{\A_Y}|\wh v(\alpha)|^2 e(2\alpha)\dd\alpha
+   =M\left(\int_1^2\left[\sum_k B_k(8)(a_k+b_k\log y)\right]^2\dd y+o(1)\right).
+\]
+Here $B_1(s)=1$ for $s\ge1$, $B_k(s)=0$ for $s<k$, and for $k\ge2$, $s\ge k$,
+\[
+ B_k(s)=\int_{k-1}^{s-1} B_{k-1}(t)\frac{\dd t}t .
+\]
+In particular the main term for constant coefficients is $(m_v^2+o(1))M$.
+\end{result}
+
+The smooth density for $r^{[k]}$ is $B_k(\log t/\log z)/\log t$. To see this,
+use the ordered product integral in \cite[p.~2]{companion}. In variables
+$p_i=z^{v_i}$ on $\sum v_i=s$, symmetry lets one cancel each of the $k$
+denominators in turn against $s=\sum v_i$ in the numerator. This gives the
+recursion above with the factor $1/k!$ for ordering. Siegel--Walfisz and
+partial summation give the central intervals exactly as on page 8. The
+additional multiplier is smooth in $n/X$ and may be included in $W$.
+
+\sub{Large denominators for each factor count}
+For $k=1$ use the prime part of Section 2. For $k\ge2$ order the factors
+$p_1\le\cdots\le p_k$. If $p_1\cdots p_{k-1}>R=X^{1/3}$, stop at the first
+prefix $d=d_0p_j>R$. Since a further prime is at least $p_j$,
+\[
+ d^2\le 2Xd_0\le 2XR .
+\]
+Both $d$ and the remaining product are therefore $\gg R$. Impose the internal
+ordering and prefix condition in the respective coefficients and separate the
+one comparison $p_j\le p_{j+1}$ by the finite Fourier expansion on page 5.
+For each $j$ the two groups, by unique factorization, determine their own
+ordered prime lists. This gives Type II sums including the cases of equality.
+
+\clearpage
+\sub{When the largest prime is much larger than the cofactor}
+It remains to consider $m=p_1\cdots p_{k-1}\le R$. The last prime is then
+automatically the largest. Replace its indicator at $l$ by $\Lambda(l)/\log l$.
+The total mass error is
+$O(L\sum_{m\le R}\sqrt{2X/m})\ll X^{2/3}L$. Apply Vaughan's identity to $l$
+with cutoffs $R/m$ on $\mu$ and $R$ on $\Lambda$. For clarity the last term
+is $\mu_{>R/m}*(\Lambda_{>R}*1)$. Group the $\mu$ variable with $m$, so this
+product exceeds $R$ and the other factor exceeds $R$. In the first two
+convolution terms the product of the outer variables, including $m$, is at
+most $R^2$. The term $\Lambda_{\le R}$ vanishes. All new coefficient bounds
+are of the divisor type allowed in Section 2.
+
+To separate the logarithm let $y=ml/X$. For any fixed $J$ use
+\[
+ \frac1{\log l}=\sum_{j=0}^{J-1}\frac{(-\log y)^j}{(\log(X/m))^{j+1}}
+             +O_J(L^{-J-1}) .
+\]
+This expansion can be made before applying Vaughan. The pointwise error in the
+original sequence is $O_J(L^{-J})$, since each allowed $l$ is a prime power
+larger than $R^2$ and only boundedly many such divisors are possible. Choose
+$J$ as large as required, use Parseval and apply the previous estimates.
+Combine the resonant and Type II parts in $\mathcal B$ before squaring.
+This proves the analogue of (1) for all the stated combinations.
+
+\sub{The wide arcs at small denominators}
+For $k\ge2$ use (7) with the cofactor restricted to $\Omega=k-1$. For $k=1$
+smooth the endpoints as on page 5 and use Vaughan with both cutoffs $R$.
+Here $q\le L^C$ and the argument must allow the unit restriction, since
+the individual terms in Vaughan's identity need not be supported on units.
+
+In the last convolution write $\Lambda_{>R}*(\mu_{>R}*1)$, so the first
+polynomial in the argument of page 8 is a dyadic $\Lambda$ sum on an
+interval above $R$. To treat nonunits, insert $\one_{(n,q)=1}$ in the identity for each $q$ on these arcs. This is exact
+on primes. It modifies Type I free sums by a coprimality restriction, which
+we handle on the next page. In Type II both factors are then units and the
+character expansion is valid. Estimate (8) extends to prime intervals between
+$R$ and $2X/R$ by the same proof. Partial summation gives its $\Lambda$
+version with a factor $O(L)$ and a negligible prime-power error.
+
+
+\clearpage
+\sub{Completion of Proposition 4}
+In each Type I sum at a small $q$, write the outer variable as $m\le R^2$
+and split the free variable into reduced residue classes modulo $q$. The
+rational phase is constant in each class. The phase increment from $\beta$ has
+magnitude $|qm\beta|\le X^{-\eta}$, and each class has length $O(X/(mq))$.
+Partial summation gives $O(L^{O(1)}X/(mq(1+X|\beta|)))$ per class. The
+whole Type I sum is thus $O(L^{O(1)}X/(1+X|\beta|))$, sufficient after
+integration and summation over the logarithmically many denominators.
+
+The other polynomial in Type II has length $N'\gg R$ and squared coefficient
+norm $\ll N'L^{O(1)}$. Its mean square with the weight on page 8 is
+$\ll (N'+Y)N'L^{O(1)}\ll (N')^2L^{O(1)}$. The smoothed test has logarithmic
+derivative costs from the endpoint cutoff. Fix this smoothing before choosing
+$H,B_1$ in (8) and (7), so that all such losses are absorbed. Discarding
+prime powers in these estimates costs only a power-saving error even if
+counted separately for each small $q$. This proves (7) for the prime terms
+and completes the proof. \hfill$\square$
+
+\sub{A signed test using the Liouville function}
+Let $\lambda(n)=(-1)^{\Omega(n)}$, $e_+=r\one_{\lambda=1}$ and
+$o=r\one_{\lambda=-1}$. Write $m_+=Q(8)/2$ and $m_-=P(8)/2$. The recurrence
+on page 15, summed over even and odd $k$, gives exactly these limiting
+masses for $e_+$ and $o$. In particular $m_->2$. The signed composite
+indicator is $\lambda c=e_+-(o-f)$. Applying (9) and the two sieves to each
+nonnegative part separately gives, up to $o(1)$,
+\[
+ a m_+-b(m_--1)
+ \le \C(\lambda c,r)/M\le b m_+-a(m_--1).
+\]
+The same holds with endpoints reversed. The numerical bounds are
+$4.152<\C(\lambda c,r)/M<4.8313$ eventually. Since
+$\C(\lambda c,f)\le\C(c,f)=\C(r,f)-T$, this gives
+\[
+ \C(\lambda c,c)\ge T-0.437M,\qquad
+ \C(c,\lambda c)\ge T-0.437M.
+\]
+By Proposition 4 and polarization the symmetric signed cross term on the
+enlarged arcs, divided by $M$, tends to $(m_+-m_-+1)b_0$, with the two
+orientations averaged. There is still no lower bound of the required strength
+for the unsigned composite minor-arc term. In particular, discarding the
+negative part of a signed estimator can change its main term.
+
+
+\start{What the Fourier tests miss}\label{sec:limits}
+We give two populations on the \emph{actual} rough integers. Their labels for
+primality are artificial. They exhibit a logical limitation of a possible
+proof by Fourier approximation and progressions.
+
+\begin{result}
+\tagline{Proposition 5 \enspace / \enspace Matched counts with no selected pair}\\[2pt]
+For every large $X$ there is a Boolean $f_*\le r$ with $\sum f_*=\sum f$,
+$C_{f_*}=0$, and, for $c_*=r-f_*$,
+\[
+ \|\wh c_*-\wh c\|_\infty\ll_H XL^{-H}\quad(H>0),\qquad
+ \int_{\A_Y}|\wh c_*|^2 e(2\alpha)\dd\alpha=(b_0^2+o(1))M.
+\]
+It has the same distribution estimate as on page 9 below level $1/2$ for
+$f_*$ and $c_*$. One can achieve $\JC_Y(c_*)<-0.994M$. Alternatively one can
+require $f_*\le o$ and obtain $\JC_Y(c_*)<-0.796M$.
+\end{result}
+
+\sub{Choosing the marginals}
+Use $A=r$ or $A=o$ and write respectively
+$H_A(s)=s\omega(s)$ or $P(s)/2$. With $v_n=\log n/\log z$, set
+\[
+ \pi_n=A(n)/H_A(v_n),\qquad K_0=\frac{\sum f}{\sum \pi_n}.
+\]
+Both limiting denominators exceed two. The density formula of Section 7
+and partial summation give $\sum_{n\in J}\pi_n=\int_J\dd t/\log t+O_H(XL^{-H})$
+on every subinterval $J$. Thus $K_0=1+O_H(L^{-H})$ for every $H$.
+The functions $1/H_A$ have bounded variation and two bounded derivatives
+near $8$, by the recurrences. The distribution estimate on page 9 transfers
+to $\pi$ by partial summation. In that step integrate the summed absolute
+errors at each fixed endpoint. No maximum over intervals inside the sum over
+moduli is needed.
+
+The Fourier transforms of $K_0\pi$ and $f$ differ uniformly by $O_H(XL^{-H})$.
+On logarithmic arcs of sufficiently large fixed exponent this follows from
+the preceding smooth count in reduced classes. Off them use Vaughan's prime
+sum bound and the bilinear rectangle estimate of \cite[pp.~5, 16]{companion},
+with the factor counts restricted as in Section 7. Both estimates are uniform
+on partial intervals, so the smooth multiplier is harmless.
+
+For the integral on $\A_Y$, Taylor-expand $1/H_A(v_n)$ to first order at
+$8$. The constant and linear terms are covered by Proposition 4. The remainder
+is $O(L^{-2})$ on $A$, hence costs $O(X/L^3)$ in the integral of the squared
+transform by Parseval and Cauchy--Schwarz. The limiting density coefficient of
+$r-K_0\pi$ is $h-H_A(8)/H_A(8)=b_0$, as required.
+
+\clearpage
+\sub{Choosing the labels}
+The distance-two pairs in $r$ are disjoint, since a chain of three contains
+a multiple of three. Take an independent uniform variable $U$ on $[0,1]$
+for every pair and singleton. For $K$ near $K_0$ select a left endpoint or
+singleton if $U\le K\pi_n$ and a right endpoint if $1-U\le K\pi_n$. Null
+events may be ignored. Both thresholds are strictly below $1/2$ for large
+$X$, so pairs can never be selected together.
+
+Apply Hoeffding's inequality for independent blocks at
+$K_\pm=K_0(1\pm X^{-1/4})$ and $K_0$. Simultaneously for every subinterval
+and residue class modulo $d\le\sqrt X$, deviations from the respective means
+are $O(L\sqrt{X/d+1})$ with probability tending to one. At most $O(X/d+1)$
+blocks contribute and each has range at most two. A union bound suffices since
+there are polynomially many events. The same argument for real and imaginary
+parts on a grid of $\lceil X^3\rceil$ points, with derivative bound $O(X^2)$,
+gives uniform Fourier deviation $O(\sqrt X L)$ at $K_0$.
+
+The total counts at $K_\pm$ bracket $\sum f$ because the expected gaps are
+$\asymp X^{3/4}/L$. The choices are nested in $K$ and jumps are of size one
+almost surely. Choose $K$ between them giving exactly $\sum f$. The change
+from $K_0$ affects at most $O(X^{-1/4}(X/d+1)+L\sqrt{X/d+1})$ entries of
+each class. Summing this over $d\le\sqrt X$ costs $O(X^{3/4}L)$, also sufficient
+for the mass corrections divided by $\ph(d)$. The total number of changes
+is $O(X^{3/4})$. By Parseval these changes cost $o(M)$ in the signed integral.
+At $K_0$ the squared Fourier deviation integrated on $\A_Y$ is
+$O(Y^2L^2)$ by its measure, so the cross term with the mean is also $o(M)$.
+This proves the approximation, progression and arc claims, with exact
+Parseval energies since the populations are Boolean.
+
+\sub{The coefficient at two}
+For $A=o$ apply (9) and the lower sieve to $f_*$, which has the needed
+progression estimate. Each mixed count with $r$ is at least $(a-o(1))M$.
+Since $C_{f_*}=0$,
+\[
+ \JC_Y(c_*)/M\le -1+\delta_+\delta_-+2\delta_-+o(1)<-0.796 .
+\]
+For $A=r$ the marginals on $r$ are $1/h+O(1/L)$. Include the two mixed
+counts with $r$ at $K_0$ among the Hoeffding events. Each is $R_2/h+o(M)$
+also after adjusting the count. Consequently
+\[
+ \JC_Y(c_*)/M=(1-2/h)R_2/M-b_0^2+o(1)
+ \le -1+(1-2/h)\delta_+\delta_-+o(1)<-0.994 .
+\]
+The construction does not enforce primality, the large-modulus BFI remainder
+for $f_*$, or a square-root Fourier discrepancy. It tests exactly the stated
+properties. \hfill$\square$
+
+
+\start{What logarithmic cancellation can tell us}
+The logarithmically averaged two-point Chowla theorem \cite{Tao} implies that
+for any \emph{fixed} $w>3$,
+\[
+ \sum_{\substack{n\le Z\\(n(n+2),\Pi(w))=1}}\frac{\lambda(n)\lambda(n+2)}{n}
+     =o_w(\log Z).
+\]
+Split into the finitely many allowed residue classes and apply the result
+to the two nonproportional affine forms on each progression. Replacing
+$1/(am+b)$ by $1/(am)$ away from the first term costs $O_{a,b}(1)$.
+Excluding primes at either end costs $O(\log\log Z)$.
+
+For the moving cutoff $n^{1/8}$ even the unsigned harmonic mass is finite.
+On $[X,2X]$ the two roughness conditions imply those counted by $R_2$
+up to a boundary error, and $R_2/X\ll L^{-2}$ is summable over dyadic $X$.
+Thus an error $o(\log Z)$ alone carries no information at the scale needed.
+There is also a local obstruction to copying a dilation average. With
+$W(n)=c(n)c(n+2)$ we have identically
+\[
+ \sum_n W(n)(p\one_{p\mid n}-1)=-C_c\quad(p<z),\qquad
+ \sum_{z\le p\le 2X}\frac1p=\log 8+o(1).
+\]
+
+\sub{An explicit type of multiplicative obstruction}
+There exists a fixed completely multiplicative $G$ of modulus one satisfying
+the nonpretentiousness hypothesis in the logarithmically averaged Elliott
+theorem \cite{Tao}, for which every pair counted by $C_c$ satisfies
+\[
+ \Re(G(n)\overline{G(n+2)})\le-\cos(16/1000)<-0.9998
+\]
+for all large $X$. To construct one, let $\chi_3$ be the real nonprincipal
+character modulo three. Set $G(2)=G(3)=1$ and
+$G(p)=\chi_3(p)\exp(i\epsilon_p/1000)$ for $p>3$ with independent fair signs.
+Each rough endpoint has at most eight prime factors, and the residues of the
+two endpoints are $2,1$ modulo three. This proves the pointwise inequality.
+
+For completeness fix an integer $A$. For all characters $\psi$ of modulus
+at most $A$ and $|t|\le Ax$, the real part of
+$\sum_{p\le x}G(p)\overline{\psi(p)}p^{-it}/p$ has expectation at most
+$\cos(1/1000)\log\log x+O(1)$. For integer $x$ the centered tail
+$p>(\log x)^4$ has squared ranges summing to $O((\log x)^{-4})$.
+Hoeffding on a mesh of spacing $x^{-2}$ gives summable probabilities for a
+deviation above one in absolute value. Interpolate using the derivative bound
+$O(\log^2 x)$. The discarded initial sum costs $O(\log\log\log x)$.
+By Borel--Cantelli, simultaneously for every fixed $A$, the corresponding
+pretentious distance squared tends uniformly to infinity almost surely.
+Rounding $x$ upward does not affect this conclusion. This proves existence.
+It rules out an inference from this global hypothesis alone. It says nothing
+specific about the sign for $\lambda$ on rough pairs.
+
+\clearpage
+\section*{The remaining inequality and verification}
+\begin{openboxx}
+{\color{clay}\smallcap{Open fixed-shift problem}}\\[2pt]
+Show for an unbounded sequence of $X$ that
+\[
+ \int_{\T\setminus\A_Y}|\wh c(\alpha)|^2\cos(4\pi\alpha)\dd\alpha
+       \ \ge\ -0.94\,\tw X/(\log X)^2 .
+\]
+Section 5 would then give $T>0.002M$ along that sequence for large $X$.
+The bound proved here by inserting $T\ge0$ in (10) only gives
+$\JC_Y(c)>-1.059M$. A result for almost every shift, a bound on arc measure,
+or the absolute Fourier discrepancy in Proposition 5 leaves the question open.
+\end{openboxx}
+
+\sub{Reproducing the numerical bounds}
+Run \texttt{python3 certify\_fixed.py} with assertions enabled. It uses integers
+scaled by $10^{14}$ and a mesh of step $1/N$, $N=182000$. For example on cell
+$[i/N,(i+1)/N]$ put $j=i-N$. The increase in $P$ lies between
+$Q(j/N)/(j+1)$ and $Q((j+1)/N)/j$ by monotonicity. Round each increment
+outward and interchange $P,Q$ for the other recurrence. The program uses
+rational arithmetic for all subsequent bounds, enclosing logarithms by a
+positive series for $2\operatorname{arctanh}((x-1)/(x+1))$ with a geometric
+tail. Run \texttt{python3 check\_fixed.py} for finite identity tests.
+Neither program verifies the asymptotic estimates or supplies an effective
+starting value for $X$.
+
+\begingroup
+\small
+\begin{thebibliography}{11}
+\setlength{\itemsep}{2pt}
+\bibitem{companion} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FourierStability.pdf}{\emph{Fourier stability and the missing lower bound for twin primes}}.
+Companion draft, 17 pages. See also the original working paper cited there.
+\bibitem{LS} T.~Tao.
+\href{https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/}{\emph{254A, Notes 3. The large sieve and the Bombieri--Vinogradov theorem}} (2015).
+\bibitem{V} R.~C.~Vaughan. \emph{The Hardy--Littlewood Method}, 2nd ed.,
+Cambridge University Press (1997), Ch.~3.
+\bibitem{Khale} T.~Khale.
+\href{https://arxiv.org/abs/2210.06457}{\emph{An explicit Vinogradov--Korobov zero-free region for Dirichlet $L$-functions}}.
+\bibitem{IK} H.~Iwaniec and E.~Kowalski. \emph{Analytic Number Theory},
+AMS Colloquium Publications 53 (2004).
+\bibitem{FI} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro},
+AMS Colloquium Publications 57 (2010).
+\bibitem{LSieve} T.~Tao.
+\href{https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/}{\emph{254A, Supplement 5. The linear sieve and Chen's theorem}} (2015).
+\bibitem{Maynard} J.~Maynard.
+\href{https://arxiv.org/abs/2006.07088}{\emph{Primes in arithmetic progressions to large moduli II. Well-factorable estimates}}.
+\bibitem{Pascadi} A.~Pascadi.
+\href{https://arxiv.org/abs/2505.00653v2}{\emph{On the exponents of distribution of primes and smooth numbers}}, version 2.
+\bibitem{packing} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/research/10-parity-bounds/tenthpacking.tex}{\emph{A stronger lower sieve for the rough parity test}}. Volume 10, research draft.
+\bibitem{Tao} T.~Tao. \href{https://arxiv.org/abs/1509.05422}{\emph{The logarithmically averaged Chowla and Elliott conjectures for two-point correlations}}.
+\end{thebibliography}
+\endgroup
+\end{document}

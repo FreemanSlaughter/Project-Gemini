@@ -1,0 +1,27 @@
+h                               [4.49166660, 4.49168514]
+R/M (limiting bounds)           [20.16561694, 20.18468942]
+prime-rough level 1/2           [4.39444182, 4.58888779]
+(T-J)/M level 1/2               [0.79605928, 1.20389433]
+prime-rough level 4/7           [4.46774628, 4.51592629]
+(T-J)/M level 4/7               [0.94266819, 1.05797132]
+Conditional input for the following two lines
+prime-rough level 3/5           [4.47831766, 4.50502164]
+(T-J)/M level 3/5               [0.96381096, 1.03616203]
+lambda c against r              [4.15214813, 4.83117362]
+upper bound for odd model J/M -0.79605928
+upper bound for rough model J/M -0.99475549
+band 13/100 mass                [0.17273871, 0.17277482]
+band errors at most 0.03524289 0.03783623
+band relative bound 0.04468892
+change in coefficient at most 0.08436287
+band 1/7 mass                   [0.56144252, 0.56147649]
+band errors at most 0.16087508 0.16784371
+band relative bound 0.08566102
+change in coefficient at most 0.39532521
+u=6 lower transfer at 1/2, 4/7 -0.56870026 0.09724434
+u=7 lower transfer at 1/2, 4/7 0.40194480 0.76190533
+u=8 lower transfer at 1/2, 4/7 0.79605928 0.94266819
+Stopped inclusion-exclusion and ordered prefixes passed 14000 cases
+Asymmetric Vaughan identity passed 2400 cases
+Unit groups, Gauss bounds, inversion and nonunits passed for q <= 64, 1260 characters
+Both selection rules and pair identities passed on 357 rough pairs

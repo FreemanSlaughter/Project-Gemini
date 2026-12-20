@@ -6,6 +6,13 @@ Research drafts on the [four conjectures](original/wall-conjectures.pdf) in the 
 
 ## Start here
 
+### Fixed-shift supplement
+
+- [Minor arcs at distance two](reports/FixedShift.pdf) evaluates a signed contribution near rational points and sharpens a sufficient lower bound for the remaining integral. The lower bound for the full composite population remains open.
+- [Fourier stability companion](reports/FourierStability.pdf) develops the original reduction. The [research notes and checks](research/fixed-shift/README.md) distinguish the estimates from the open and conditional steps.
+
+### Volume 13
+
 - [Three-page guide to volume 13](reports/ThreeMarksGuide.pdf) gives the new bounds, proof sketches and open questions.
 - [Direct estimate](reports/thbuch.pdf) combines the [lower sieve](reports/thlow.pdf) and the [three-prime polynomial](reports/thmark.pdf) with a second sieve on a cofactor.
 - [Successors with two or three factors](reports/thtri.pdf) improves the parity threshold and gives a lower bound when prime and semiprime successors both count.
