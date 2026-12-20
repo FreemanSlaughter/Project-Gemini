@@ -27,6 +27,10 @@ python3 -I check_records.py
 
 Each proof checks the two endpoints by Lucas certificates and every odd interior integer by a base-2 Fermat test. The [first two discoveries](campaign/results.tsv), [third discovery](pursuit/results.tsv) and [fourth discovery](expansion/results.tsv) also have separate PARI ECPP certificates, proper divisors and strong witnesses.
 
+## Search for the next maximal prime gap
+
+We [searched four trillion consecutive integers](maximal11/README.md) from 147,000,000,000,000,000,000, the [published coverage boundary](frontier11/README.md). No gap exceeded the existing maximum of 1,854. In the first two trillion integers the exact largest gap was 966, occurring twice. The second half was checked for gaps above 1,854. The [prime-chain method](speed11/README.md) and [portable endpoint proofs](check11/README.md) accompany the results.
+
 ## Latest search for the overall record
 
 The [accelerated searches](accelerated10/README.md) covered **4,480,303,104 distinct windows**, including six pilots. Across 156 production rows we proved 166 pairs. The strongest was [gap 11,926 at merit 29.915947839257](accelerated10/proofs/c15-8116400.json) on 409#. It needed a gap of 16,960 to beat the overall record. No listed record changed. A [combined scanner](fusion10/README.md) increased throughput by 9.36% on matched short runs from 409# to 439#. Other trials tested [409# pattern selection](select10/README.md) and [larger wheels through 509#](broad10/README.md).
