@@ -1,0 +1,353 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={How few prime labels can erase every twin pair?},
+pdfsubject={Exact edit costs and tests on actual divisors}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Thin changes of prime labels}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\C}{\mathcal C}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\tagline{Fixed-shift supplement \enspace / \enspace Companion to Part IV}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+How few prime labels can erase\\every twin pair?\par}
+\vspace{5pt}
+Part IV constructs a single artificial set with no pair at distance two.
+We minimize the number of changes for a different list of tests.
+We then ask what happens when a test can read the actual factorization
+of the opposite endpoint, including its least prime divisor.
+
+\sub{Notation}
+On $I=[X,2X]\cap\mathbb Z$ let $f$ indicate primes and $r_a$ integers
+with least prime factor $P^-(n)\ge X^a$. Count factors with multiplicity.
+Set
+\[
+ r=r_{1/8},\quad R=r_{1/6},\quad c=r-f,\quad
+ S=R\one_{\Omega\in\{2,3\}},\quad F=R-f-S.
+\]
+Extend by zero and put $L=\log X$, $\C(u,v)=\sum_n u(n)v(n+2)$,
+\[
+ T=\C(f,f),\qquad M=\tw X/L^2,\qquad
+ \tw=2\prod_{p>2}\big(1-(p-1)^{-2}\big)
+\]
+over primes $p$. Write $d(g,f)=\sum_I|g-f|$ and $\Delta=g-f$ on $I$.
+
+\begin{result}
+\tagline{Theorem 1 \enspace / \enspace One choice on all scales}\\[2pt]
+There is a fixed Boolean $g$ on the positive integers with no selected
+distance-two pair. Only primes and semiprimes with both factors at
+least $n^{1/6}$ change. For every fixed $A>0$,
+\[
+ d(g,f)=2T+O_A(XL^{-A}),\qquad \sum_I\Delta=O_A(XL^{-A}).
+\]
+For fixed $0<a\le1/6$, both $\C(\Delta,r_a)$ and $\C(r_a,\Delta)$
+are $O_A(XL^{-A})$. These estimates persist on subintervals and in
+each fixed progression as specified on page 3. For $S_g=R-g-F$,
+\[
+ \C(S_g,S_g)=\C(S,S)-T+O_A(XL^{-A}).
+\]
+\end{result}
+The cost is optimal to the stated error. Large rough integers form
+a matching at distance two since three successive sites would include
+a multiple of three. Each twin therefore costs a distinct deletion,
+and balancing the mass costs as many insertions.
+
+In particular, Part IV gives $\C(S_g,S_g)/M\le4.98889+o(1)$
+on every large scale, below the sufficient test $5.00617$ for crossing
+$-M$. The exceptional sites number $O(M)$ by the upper sieve,
+a vanishing fraction of the primes.
+
+\begin{openboxx}
+{\color{clay}\smallcap{Scope}}\quad We do not obtain Part IV's
+uniform Fourier approximation for these sparse changes. Page 4 gives
+a separate sharp cost of $4T$ with stronger neighbour tests. Page 5
+gives open sufficient bounds on moments of actual prime counts.
+Twin primes remain open.
+\end{openboxx}
+
+\start{Local supply of replacement sites}
+In a block $[x,2x)$ put $z=(2x)^{1/6}$. Use $R_0,Q_0,S_0,F_0$ for
+the rough set at $z$, its semiprimes, its products of two or three
+primes and its products of at least four primes. Here $f$ denotes
+primality throughout the block. Restrict both ends to an interval
+$J$ of length $H\ge x/(\log x)^B$ there, and the left end to
+$b\bmod W$, where $W\le(\log x)^B$ and $(b(b+2),W)=1$. Write $N(U,V)$
+for the restricted count and put
+\[
+ D_W=W\prod_{p\mid W}(1-\nu_p/p),\qquad
+ \nu_2=1,\quad \nu_p=2\ (p>2),\qquad
+ N_0=\frac{\tw H}{D_W\log^2 x}.
+\]
+For every fixed $B$ we have uniformly, for all sufficiently large $x$,
+\begin{result}
+\[
+             N(Q_0,S_0)> N(f,f)+0.013 N_0.                 \tag{1}
+\]
+\end{result}
+
+\sub{Proof using level one half}
+For $U=f,Q_0,F_0$ let $m_U$ be its limiting mass in units $H/\log x$.
+The dimension-one linear sieve gives, in either order,
+\[
+ (4\log 2\,m_U-o(1))N_0\le N(U,R_0)\le (4m_U+o(1))N_0.      \tag{2}
+\]
+Here we use the prime and convolution Bombieri--Vinogradov estimates
+on partial intervals in Part I \cite[pp.~9--10]{I}. To see the
+uniformity, restrict $U$ to its prescribed reduced class first.
+For squarefree $d$ composed of odd primes below $z$ coprime to $W$,
+requiring $d$ to divide the other end gives one reduced class modulo
+$Wd$. The density relative to the first restriction is $1/\varphi(d)$.
+At level $x^{1/2-\epsilon}$ the moduli are distinct and below
+$x^{1/2-\epsilon/2}$. Arbitrary logarithmic saving absorbs both
+shortening and $W$. The prime two and primes dividing $W$ need no
+sieving. By Mertens' theorem the sifting product divided by
+$\varphi(W)$ is asymptotic to $\tw e^{-\gamma}/(D_W\log z)$.
+In the limit $\epsilon\downarrow0$ the sieve parameter tends to three,
+with lower and upper functions $2e^\gamma\log 2/3$ and $2e^\gamma/3$
+\cite{LS}. This proves (2).
+
+The masses are $1,\log5$ and at most $1/9+1/960$, respectively.
+Indeed the prime number theorem on logarithmically shortened intervals
+gives for $k$ factors the integral of $1/(k!\prod t_i)$ in the first
+$k-1$ coordinates on $\sum t_i=1$, $t_i\ge1/6$ \cite[pp.~15--16]{I}.
+The moving boundary changes this by $o(1)$, and repetitions cost
+$O(x/z)$. For $k=4,5$ bound the reciprocal product at a vertex
+and multiply by $(1-k/6)^{k-1}/(k-1)!$ and $1/k!$.
+Six factors are impossible. Finally
+\[
+ N(Q_0,S_0)\ge N(Q_0,R_0)-N(R_0,f)+N(f,f)-N(R_0,F_0).
+\]
+By (2) the surplus over $N(f,f)$ in units of $N_0$ is at least
+$4(\log 2\log 5-1-1/9-1/960)-o(1)>0.013$.
+
+\sub{Numerical checks}
+Run \texttt{python3 -B check\_thin\_model.py} and compare with
+\texttt{thin-model-checks.txt}. The script bounds logarithms below by
+positive terms of the inverse hyperbolic tangent series or by harmonic
+sums. For the integral on page 4 it uses right rectangles of width
+$1/96000$ since the numerator decreases and the denominator increases.
+It checks the table on page 5 by rational powers and runs both exchanges
+on two finite intervals. These computations do not verify the
+distribution or sieve estimates.
+
+\start{Construction and simultaneous tests}
+Use dyadic blocks, splitting each into $\lceil(\log x)^j\rceil$
+equal half-open cells. Choose $j=j(x)$ tending to infinity sufficiently
+slowly that (1) holds with $B=j+2$ and
+$W=\operatorname{lcm}(1,\ldots,j)\le(\log x)^j$. This is possible by
+choosing successive thresholds for each fixed $j$. Require also
+$(\log x)^j\le x^{1/4}$. Inside each cell and each admissible class
+pair every twin injectively with an edge of type $(Q_0,S_0)$.
+Delete the left prime and promote the left semiprime on its assigned
+edge. The right end of that edge remains unselected.
+
+All edges used are disjoint even across blocks, by reduction modulo
+three. For twins crossing a cell or block boundary just delete the left
+prime. Start sufficiently far out, with all earlier sites unselected.
+This gives the asserted fixed set. There are $O(X^{1/4})$ boundary
+exceptions on $I$. Any interval $J'\subset I$ cuts at most two cells,
+of total size $O_A(XL^{-A})$ for every fixed $A$.
+
+\sub{What is preserved}
+For every fixed $q$ the two left sites of each complete exchange
+eventually agree modulo $q$. Thus on $J'$ in each class modulo $q$
+the sum of $\Delta$ is $O_{A,q}(XL^{-A})$, and the count of edits
+equals twice the count of twin \emph{starts} there to this precision.
+The corresponding mixed estimates restrict the start of the pair,
+requiring both ends in $J'$ and keeping the cutoff $X^a$. Indeed each
+changed site has its right neighbour in $R$ and its left neighbour
+divisible by three, apart from interval and cell boundaries. For
+$S_g$ the deletion adds a product label beside a prime and the
+promotion removes exactly one product pair. This proves Theorem 1.
+The same construction permits any prescribed additional block modulus
+$\le(\log x)^C$, with fixed $C$, by multiplying $W$ and increasing $B$.
+
+More generally, at a changed $n$, no prime below $X^{1/6}$ divides
+$n(n+2)$. Thus for \emph{any} bounded test of the full list of these
+divisibilities the change in the sum weighted by the left label is
+just its value on the empty list times $\sum\Delta$, with at most
+two boundary sites. This includes simultaneous sieve tests with
+arbitrarily many such primes.
+
+\sub{Tests at other shifts}
+Let $h_1,\ldots,h_k$ be distinct fixed offsets with no difference two
+in absolute value. Let $|v_i|\le r$ and form $v'_i$ by replacing any
+of the factors $v_i=f$ by $g$, leaving the rest unchanged. Then
+\[
+ \sum_n\left|\prod_i v'_i(n+h_i)-\prod_i v_i(n+h_i)\right|
+                         \ll_{\boldsymbol h} X/L^{k+1}.
+\]
+Indeed a changed term has an extra rough site at $h_i+2$ for some
+edited offset $h_i$, allowing the interval to extend by two.
+The upper bound sieve for the $k+1$ distinct linear forms gives the
+claim \cite{LS}. A local obstruction makes the count zero eventually.
+Otherwise sieve to a sufficiently small fixed power of $X$ below
+$X^{1/8}$, with level $X^{1/2}$ and rounding cost $X^{1/2+o(1)}$.
+
+\sub{A test that detects the changes}
+Every promotion contributes at least one proper prime divisor, so
+\[
+ \sum_{X^{1/6}\le p\le\sqrt{2X}}\ \sum_{\substack{n\in I\\p\mid n}}g(n)
+ \ \ge\ T-O_A(XL^{-A}).
+\]
+Small errors for each fixed modulus do not bound this sum. If every
+selected site must lack a proper prime divisor, there are no promotions
+and the mass deficit alone is at least $T$.
+
+\start{Keeping each true least prime on the other side}
+Return to a single $I$. For each prime $p$ write $c_p=c\one_{P^-=p}$.
+Here the artificial labels may use all of $r$. We keep both orientations
+of the tests against the \emph{original} $f$ and every $c_p$.
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace A sharp cost on one interval}\\[2pt]
+For all sufficiently large $X$ with $T\le1.177M$, the minimum
+$d(g,f)$ among Boolean $g\le r$ satisfying
+\[
+ \C(g,g)=0,\qquad \sum_I\Delta=0,\qquad
+ \C(\Delta,v)=\C(v,\Delta)=0\quad(v=f,\ c_p\text{ for every }p)
+\]
+is exactly $4T$. In particular both mixed tests are unchanged for
+every roughness threshold between $X^{1/8}$ and $X$.
+\end{result}
+Each twin loses at least one selected end adjacent to a true prime.
+To restore the sum of the two tests against $f$ requires at least $T$
+promotions beside true primes. Each forces deletion of the prime
+on its own mixed edge. Hence there are at least $2T$ deletions.
+
+\sub{Exchanges attaining the bound}
+Use primes $X^{1/8}\le p<X^{1/6}$ and let $Q=R\one_{\Omega=2}$.
+For a deletion on the left of a twin, take one edge of each type
+$(c_p,f)$ and $(c_p,Q)$ with the same $p$. On the first edge move the
+label from right to left, and on the second promote the right end.
+The two lost tests have been restored, one against $f$ and one against
+$c_p$. Reverse all edges for a right deletion. These resources are
+disjoint across $p$ and orientation since $Q$ is outside the band.
+Thus the available number of left repairs is
+\[
+                 \sum_p\min\{\C(c_p,f),\C(c_p,Q)\}.            \tag{3}
+\]
+Only the indicated band is summed. We show that each orientation
+supplies more than $0.5885M$ repairs.
+
+\sub{Why a minimum can be taken before summation}
+For $U=f,Q$ and \emph{any} subset of the band, sieve the neighbour
+of $U$ divisible by $p$ against smaller primes. The local density
+of divisibility is $1/(p-1)$. Use total level $X^{1/2-\epsilon}$,
+dividing by $p$ for the sieve. In the summed remainder each modulus
+$pd$ has unique largest prime $p$ and one fixed reduced residue
+$\pm2$. Thus Bombieri--Vinogradov as on page 2 absorbs even an
+arbitrary subset. With $t=\log p/L$, the limiting lower coefficient
+multiplying $m_U M/(p-1)$ is
+$2\log(1/(2t)-2)/(1/2-t)$, by the lower function at
+$s=(1/2-t)/t\in[2,3]$. Use zero below two before passing to the
+limit. The sieve errors after summation are $o(M)$ in the iterated
+limit, uniformly by continuity and Mertens' theorem.
+Take the subset where the first count wins the minimum and its
+complement for the second. Since $m_Q=\log5>1$, (3) divided by $M$
+has limit inferior at least
+\[
+  \int_{1/8}^{1/6}\frac{2\log(1/(2t)-2)}{t(1/2-t)}\,dt>0.5885.
+\]
+The strict margin absorbs rounding. If $T>1.177M$ instead, Part IV
+already gives $\J>0.159723M$ with the notation on page 5.
+
+\start{A test with distinct cofactors}
+An alternative to counting pairs of products is to ask for an upper
+bound on repeated prime occurrences along one actual divisor.
+For each prime $p$ put
+\[
+ B_p=\{n\in I:R(n)=1,\ n\text{ composite},\ P^-(n)=p\},
+ \qquad a_p=\sum_{n\in B_p} f(n-2),\qquad b_p=\frac{\tw}{L}|B_p|.
+\]
+Only nonempty classes are used. For an integer $k\ge2$ put
+\[
+ H_k=\frac{\sum_p (a_p)_k/b_p^{k-1}}{\sum_p b_p},
+ \qquad (a)_k=a(a-1)\cdots(a-k+1).
+\]
+The numerator counts weighted ordered tuples of distinct $m_i$ with
+$pm_i\in B_p$ and every $pm_i-2$ prime in $I$. The weights depend
+only on composites. Independent sampling with probability $\tw/L$
+would give $\mathbb E H_k\le1$. This comparison is heuristic for primes.
+
+\begin{result}
+\tagline{Corollary 3 \enspace / \enspace Each entry is sufficient separately}\\[2pt]
+Use the estimates of Part IV \cite[pp.~1--2]{IV}. For all sufficiently
+large $X$, any one upper bound in a row gives its conclusion.
+\begin{center}
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$H_2\le$ & $H_4\le$ & $H_8\le$ & Conclusion\\
+\midrule
+1.81 & 3.31 & 10.96 & $T>0$\\
+1.79 & 3.23 & 10.49 & $T>0,\quad \J>-M$\\
+1.73 & 3.00 & 9.01  & $T>0,\quad \J>-0.94M$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+Here $\J$ integrates $|\sum_n c(n)e^{2\pi i n\alpha}|^2\cos(4\pi\alpha)$
+on the circle outside arcs of radius $Y/(qX)$ about reduced $a/q$,
+$q\le Y=X^{1/3-\eta}$ for fixed $0<\eta<1/3$.
+Part IV gives $\C(f,R)/M\ge3.19521842-o(1)$,
+$\sum b_p/M\le2.36877+o(1)$ and $T-\J<1.017277M$.
+Since $a\le k-1+(a)_k^{1/k}$ for nonnegative integers, H\"older gives
+\[
+ \C(f,R)-T=\sum_p a_p
+ \le (k-1)\sqrt{2X}+ H_k^{1/k}\sum_p b_p .
+\]
+This proves the table. Larger powers are increasingly sensitive to
+concentration. The numerical allowance grows, with no gain in the
+required bound on the corresponding root.
+
+\begin{openboxx}
+{\color{clay}\smallcap{Missing input}}\quad No row is proved on
+unbounded scales. Theorem 2 preserves every $a_p$ if only the prime
+test at $n-2$ is relabelled. Recovering $T$ uses the exact partition
+$R=f+\sum_p\one_{B_p}$ on the other side. A false prime with a
+proper divisor violates that partition.
+\end{openboxx}
+
+\begingroup\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{I} Project Gemini. \emph{Minor arcs at distance two}. Part I and its companion.
+\bibitem{IV} Project Gemini. \emph{Cancellation for pairs of products at distance two}. Part IV.
+\bibitem{LS} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro}. AMS, 2010.
+\end{thebibliography}
+\endgroup
+\end{document}

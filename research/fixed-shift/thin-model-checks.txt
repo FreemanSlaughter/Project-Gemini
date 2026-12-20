@@ -1,0 +1,7 @@
+Local surplus coefficient >= 0.01369829
+Each orientation, integral >= 0.58871983
+T/M target 0 critical powers >= 1.81951363 3.31062986 10.96027008
+T/M target .017277 critical powers >= 1.79989009 3.23960434 10.49503633
+T/M target .077277 critical powers >= 1.73256730 3.00178946 9.01073998
+X 262144 T 2071 edits 4142 8284 left/right capacities 3841 3822 divisor classes 124
+X 1000000 T 6702 edits 13404 26808 left/right capacities 4375 4405 divisor classes 219

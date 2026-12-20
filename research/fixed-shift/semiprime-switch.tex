@@ -1,0 +1,461 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Switching at a marked prime divisor},
+pdfsubject={Restricted pairs and the product test}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Marked prime divisors}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\mk}{J}
+\tagline{Fixed-shift supplement \enspace / \enspace Companion to Part IV}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+Switching at a marked prime divisor\par}
+\vspace{6pt}
+A prime divisor in a short range forces a composite neighbour.
+When it has too many factors, we interchange the roles of the
+endpoints. For the product test of Part IV we instead retain those
+exceptional pairs and give them a weight depending on both ends.
+
+\sub{Populations}
+Put $I=[X,2X]\cap\Z$, $L=\log X$, $b=1/6$ and
+\[
+ \tw=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right),\quad
+ M=\tw X/L^2,\quad \C(A,B)=\sum_n A(n)B(n+2).
+\]
+Here $p$ runs over primes. All functions vanish outside $I$.
+Write $f$ for primes, $R=\one_{P^-\ge X^b}$ for rough integers
+and $P^-$ for the least prime factor. Count factors with multiplicity.
+Set
+\[
+ E=R\one_{\Omega=2},\qquad S=R\one_{\Omega\in\{2,3\}},\qquad
+ F=R-f-S,\qquad T=\C(f,f).
+\]
+Write $A_y=A\one_{P^-<X^y}$ for $A=E,S$. Thus $S_y$ imposes
+\emph{both} a lower and an upper cutoff on the least factor.
+
+\begin{result}
+\tagline{Proposition 1 \enspace / \enspace Restricted pairs}\\[2pt]
+With the distribution estimates in Sections 4--5, for all sufficiently
+large $X$ the following lower bounds hold in either orientation.
+\begin{center}
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Pair & $\C/M$ exceeds & Pair & $\C/M$ exceeds\\
+\midrule
+$E_{1/3}, S_{1/5}$ & $0.0079$ & $E_{3/8}, S_{1/4}$ & $0.0568$\\
+$E,S_{1/5}$ & $0.1309$ & $E,S_{1/4}$ & $0.2304$\\
+$S_{.23},S_{.23}$ & $0.1496$ & $S_{1/4},S_{1/4}$ & $0.1954$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\tagline{Proposition 2 \enspace / \enspace A smaller sufficient count}\\[2pt]
+In the upper bound of Part IV one can replace $4.98889$ by $4.97091$,
+\[
+                  \C(S,S)< T+4.97091M .
+\]
+In particular $\C(S,S)\ge4.98819M$ implies $T>0$ and $\J>-M$,
+with the original minor arcs defined in Section 6.
+\end{result}
+\begin{openboxx}
+The bounds in the table overlap. They force neither two semiprimes
+nor a prescribed factor count at each end. The sufficient count
+remains open on unbounded scales. No improvement to the unconditional
+lower bound for $\J$ is claimed.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{Switching the cost of extra factors}
+Let $m_A=(L/X)\sum_n A(n)$ and write $a_A$ for its limit when it exists.
+For $b<y\le4/15$ count distinct prime divisors by
+\[
+ j_y(n)=\sum_{\substack{p\mid n\\ X^b\le p<X^y}}1,\qquad
+ \mk_y=Rj_y,\qquad K_y=Sj_y .
+\]
+On $S$, three marks would give $n<X^{3y}<X$. Therefore
+$S_y\le K_y\le2S_y$. A prime has no mark.
+
+\sub{The two sieves}
+For $b\le t\le4/15$ put
+\[
+ d(t)=\begin{cases}3/5&t\le1/5,\\
+ \min((1+t)/2,1-3t/2)&t>1/5,\end{cases}
+ \quad v(t)=d(t)-t,\qquad
+ l_y=\int_b^y\frac{2\log(6v(t)-1)}{t v(t)}\dd t .
+\]
+The marked lower sieve in Section 4 gives
+$\C(A,\mk_y)/M\ge a_A l_y-o(1)$ for the semiprime inputs $A$
+in the first two rows and their indicated $y$. To remove
+$Fj_y$ we now fix \emph{its} prime factors and upper sieve the other
+endpoint. With $u<3.54596$ from Section 4,
+\begin{align}
+ 2\C(A,S_y)&\ge\C(A,\mk_y)-\C(R,Fj_y),\notag\\
+ 2\C(A,S_y)/M&\ge a_A l_y-u a_{Fj_y}-o(1).                 \tag{1}
+\end{align}
+In particular the entire cost of the switch is proportional to the
+mass of the marked exceptions. We use $a_E=\log5$ and
+$a_{E_x}=\log(5x/(1-x))$ for $b<x<1/2$.
+
+\sub{Mass with one distinguished factor}
+Write $H(s)=s\omega(s)$ with Buchstab's function $\omega$.
+Removing a marked $p=X^t$ gives
+\[
+ a_{Fj_y}=\int_b^y\big[H(6(1-t))-1-\log(5-6t)\big]
+                           \frac{\dd t}{t(1-t)} .
+\]
+Indeed the remaining integer in $[X/p,2X/p]$ is rough to $X^b$,
+with at least three factors. Subtract primes and semiprimes from
+Buchstab's formula, then sum reciprocals of primes. The semiprime
+coefficient at parameter $s$ is $\log(s-1)$ by integrating
+$1/(x(1-x))$ from $1/s$ to $1/2$. All parameters stay in compact
+ranges. Repeats cost $O(X^{1-b})$ locations by counting multiples of
+squares. This proves the first two rows by (1) and Section 6.
+
+\start{Credit for a discarded pair}
+Part IV first bounds the count with both ends in $R-f$. In
+\cite[(3)]{IV} the upper estimate uses only
+$\C(R,R)/M\le a_R^2+0.030752+o(1)$ and the two oriented bounds
+$\C(f,R)/M\ge3.19521842-o(1)$. With $a_R\le3.36876429$ this gives
+\[
+ \frac{\C(R-f,R-f)-T}{M}
+ =\frac{\C(R,R)-\C(f,R)-\C(R,f)}M<4.98889 .                 \tag{2}
+\]
+The difference between the two composite counts is
+\[
+ D=\C(F,S)+\C(S,F)+\C(F,F).
+\]
+It suffices to lower bound this \emph{sum}. Trying to bound the first
+two terms separately would require removing neighbours in $F$ again.
+
+\sub{A symmetric charge}
+Take $y=4/15$, $j=j_y$, $g(i)=\min(1,(6-i)/3)$ and $W=F g(j)$.
+There are at most six factors for large $X$. On $0\le i,k\le6$,
+\[
+                       g(i)k+g(k)i\le6 .
+\]
+For $i,k\le3$ this follows by addition. For $i\le3\le k$ the
+left side is at most $k+3g(k)$. Above three in both variables it is
+$6-2(i-3)(k-3)/3$. Each $F,F$ pair therefore pays for both
+orientations together. A pair of type $F,S$ or $S,F$ pays for at
+most two marks, and no prime is charged. Hence
+\begin{result}
+\[
+ D\ge\frac{\C(W,\mk_y)+\C(\mk_y,W)}6
+      \ge \left(\frac{a_W l_y}{3}-o(1)\right)M .             \tag{3}
+\]
+\end{result}
+
+\sub{Only two exceptional volumes}
+For $r$ prime factors with exponents $t_i\ge b$, $\sum t_i=1$, the
+limiting mass element is $\dd t_1\cdots\dd t_{r-1}/(r!\prod t_i)$
+on the labelled simplex by the prime number theorem on the last
+factor and reciprocal prime summation. Six factors give $O(X/L^6)$
+locations, since all lie in $[X^b,2X^b]$. For four factors the
+weight drops only if all are marked. The deficits $y-t_i$ then
+sum to $1/15$. For five, the excesses $t_i-b$ sum to $1/6$.
+Minimizing the product at a vertex by log concavity bounds these masses by
+\[
+ e_4=\frac{(1/15)^3}{3!4!(1/5)(4/15)^3},\qquad
+ e_5=\frac{(1/6)^4}{4!5!(1/3)(1/6)^4}.
+\]
+Part IV gives $a_F>0.07562$. Thus $a_W\ge a_F-(e_4+2e_5)/3>0.0747447$.
+With $l_y>0.72169$, (3) saves more than $0.01798M$ using the directed
+bounds in Section 6. Subtract from (2) to obtain Proposition 2.
+
+\start{Distribution for the marked sieves}
+We detail the analytic inputs. Use the dimension-one Rosser sieves
+of \cite{FI,P}. Write $P,Q$ for the upper and lower functions
+multiplied by $s e^{-\gamma}$. They start at $2,0$ on $[1,2]$
+and satisfy $P'(s)=Q(s-1)/(s-1)$, $Q'(s)=P(s-1)/(s-1)$ above two.
+Thus $Q(s)=2\log(s-1)$ on $[2,4]$ and $P=2$ through three.
+
+\sub{Divisor weights}
+Presieve exactly below $w=X^{\epsilon^2}$. For $X^b\le p=X^t<X^y$, omitting $1/5-\rho\le t<1/5$,
+require $p\mid n$ and lower sieve $n/p$ on $[w,X^b)$ at level
+$X^{v(t)-\rho}$. Sum these weights to give $V_y\le\mk_y$.
+Use zero when the remaining level exponent is at most $2b$.
+For $y\le1/4$ form $U_y\ge\mk_y$ with the upper sieve on all marks,
+using $v_+(t)=(1-t)/2$ in place of $v(t)$. Use $U\ge R$ without
+a mark at level $X^{3/5-\rho}$. First take $X\to\infty$, then
+$\rho\downarrow0$, with $\epsilon=\rho/10^8$. Write $o_*(1)$
+for errors vanishing in this order. The mass bounds are
+\begin{align*}
+ m_{V_y}&\ge l_y-o_*(1),& m_U&\le u+o_*(1),\qquad u=P(18/5)/(3/5),\\
+ m_{U_y}&\le a+o_*(1),& a&=\int_b^y\frac{2\dd t}{t v_+(t)}
+                           =4\log\frac{5y}{1-y}.
+\end{align*}
+Indeed on presieved integers the full Rosser sums agree with these
+cofactor sums, and off that set have the appropriate sign. Apply the
+linear sieve to integers at length $X/p$, giving $Q(6v)/v$ or
+$P(6v_+)/v_+$ in the limit, with measure $\dd t/t$ from the mark.
+Rounding costs $O(X^{5/8+o(1)})$. The fixed losses disappear by
+continuity, including at the lower activation threshold.
+
+\sub{The required comparisons}
+For each row, after the trim of $E_{3/8}$ on page 5, we use $\C(A,Z)/M=m_A m_Z+o_*(1)$ in either direction.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Modulus weight $Z$ & Input $A$\\
+\midrule
+$V_y$ & $W$ at $4/15$, or the indicated semiprimes in (1)\\
+$U$ & $Fj_y$ in (1)\\
+$U_y$ & $S_y,K_y,U_y$ for $y\le1/4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only the unrestricted $E$ row needs the prime decomposition below.
+No comparison of two exact semiprime inputs is used.
+
+\start{Checking the comparisons}
+Use Pascadi \cite[Proposition 4.4]{P} at residue $\pm2$ as in
+\cite[pp.~4--6]{IV}. With an exposed input prime of exponent $\nu$,
+the three modulus groups of exponents $e_i$ must satisfy with slack
+\[
+ e_1<\nu,\quad 2\nu+e_2+2e_3<1,\quad 2\nu+5e_2+2e_3<2 .
+\]
+Treat unrestricted $E$ separately below. For the other inputs expose
+the least factor on ordered products, or the mark
+on the input $U_y$. These exponents are at most $1/3+o(1)$ except
+for $E_{3/8}$. The other coefficient is bounded for fixed parameters
+by unique factorization, also for $U_y$ since it is presieved.
+The prime interval has Siegel--Walfisz.
+
+\sub{Placement}
+For $U$ use \cite[Proposition 5.2]{P} on the upper odd cubic support.
+For $V_y$ below $t=1/5$ prepend the mark to the lower even cubes.
+This gives the same odd cubes, since $3t\le3/5$. The trim
+$1/5-\rho\le t<1/5$ ensures $3t\le3/5-\rho$.
+The lost integral tends to zero. For larger $t$, and throughout $U_y$,
+put the mark in group two. For $v=v(t)$ or $v_+(t)$ the cofactor
+slots fit capacities $\nu-\xi,v-\rho/2-\nu+\xi$ in groups one and
+three. Their prefix plus twice the next size is at most $v-\rho$
+by Rosser support, so one group always has room. Here
+$2v+t\le1$, $2v+5t\le2$ and $v\ge1/3$ on active terms.
+Use $\xi=\rho/10^5$ for product inputs. For $E_{3/8}$ trim
+$\nu>3/8-2\rho$, so $v\ge3/8$ when $t\ge1/5$. Below $1/5$
+and $\nu\ge1/3$, split the entire list by the square rule into
+$(\nu-\xi,3/5-\rho/2-\nu+\xi,0)$, using
+$\nu+3/5<1$ and $3-3\nu\le2$. Trimming $E_{3/8}$ loses $O(\rho)$
+in mass and is done before the lower sieve.
+
+\sub{Remainders}
+For unrestricted $E$ use $E=R-f-R\one_{\Omega\ge3}$ against the \emph{same}
+$V_y$ before taking any bounds. For $f$ use \cite[Lemma 4]{II}
+with the $5/8$ completion in \cite[p.~8]{III}. Intermediate variables
+have $2\xi\le\nu\le1/3+\xi$. For $R$ expand above $w$ and expose
+the largest selected prime using $\xi=\epsilon^2/4$. For the odd
+cubes at small $\nu$ use exactly the extension in \cite[p.~5]{IV}.
+For $t\ge1/5$, activation ensures $v>1/3+\rho$, so the same outer capacities work. The empty term is the dimension-two presieve calculation of
+\cite[p.~9]{III}. These substitutions use only the group inequalities
+and total exponent at most $5/8$ including the small divisor.
+
+\clearpage
+\sub{Local factors and separation}
+In the remainders separate prime intervals at ratio $1+L^{-K}$,
+splitting at cutoffs and changes of level. At fixed parameters there
+are boundedly many slots. A collision or a nonconstant affine
+boundary within a list restricts a participating prime to reciprocal
+mass $O_\rho(L^{-K}+1/w)$. The product interval is separated the
+same way. On inputs use divisor second moments to absorb these
+losses and repeated primes, on moduli the trivial bound $O(XL/q)$
+for modulus $q$. Take $K$ large and the logarithmic saving last.
+On retained boxes all groups separate with fixed slack.
+For clarity, the small divisor of size at most $X^\epsilon$ goes
+in group three. It comes from fundamental lemma brackets on the
+modulus presieve, reversed for negative coefficients.
+The odd local product below $w$ is
+$\prod_{2<p<w}(1-1/(p-1))\sim\tw\prod_{p<w}(1-1/p)$.
+The relative bracket error $O(e^{-c/\epsilon})$ absorbs the polynomial
+losses in $1/\epsilon$ from unsigned reciprocal masses as in
+\cite[pp.~8--9]{III}. Common primes $p\ge w$ cost
+$O_\rho(XL\sum_{p\ge w}p^{-2})=o(M)$, and large divisors
+satisfy $q/\varphi(q)=1+O_\rho(1/w)$. This gives the stated
+mass products. In detail, write $Z=\one_{P^-\ge w}\sum_{d\mid n}b_d$
+on $I$. The progression main term is
+\[
+  (\sum_n A(n))\,\tw\prod_{p<w}(1-1/p)\sum_d b_d/d .
+\]
+The product and divisor sum together give $m_Z/L$ to the required
+precision by the one-dimensional fundamental lemma. For the empty
+input term $\sum_n A(n)$ provides the second presieve factor.
+
+\sub{Restricting the least factor at both ends}
+Here the same majorant can pay for two different populations.
+Put $m=a_{S_y}$ and $k=a_{K_y}$. Prime summation as in Section 2
+gives, respectively by taking the least and a distinguished prime,
+\[
+ (m,k)=\int_b^y\left(1+\log\frac{1-2t}{t},\,
+                         1+\log(5-6t)\right)\frac{\dd t}{t(1-t)} .
+\]
+Use $U_y\ge K_y\ge S_y$ in
+$\C(U_y-S_y,U_y-K_y)\ge0$. By the three comparisons for $U_y$,
+with $z=m_{U_y}$,
+\[
+  2\C(S_y,S_y)/M\ge \C(S_y,K_y)/M
+                  \ge z(m+k-z)-o_*(1)\ge a(m+k-a)-o_*(1).
+\]
+Indeed $k-o(1)\le z\le a+o_*(1)$ and $k\ge m$.
+At $y=1/4$ the last expression divided by two exceeds $0.19544$.
+Using $S_y$ in both remainders gives $a(2m-a)$, for which
+the same quadrature certifies $0.10473$. The mixed choice uses the extra mark on
+triples while still giving an unweighted conclusion.
+
+\start{Consequences and directed checks}
+Let $c$ indicate composites in $I$ rough to $X^{1/8}$. For fixed
+$0<\eta<1/3$, put $Y=X^{1/3-\eta}$. Delete arcs of radius $Y/(qX)$
+about reduced fractions with $q\le Y$ on the circle. On the remainder
+integrate $|\sum_n c(n)e^{2\pi i n\alpha}|^2\cos(4\pi\alpha)$
+against $\dd\alpha$ to define $\J$. Put $B_X=\C(S,S)/M$ and $s=a_S$.
+Part IV gives $(T-\J)/M<1.017277$. Consequently
+\[
+       T/M>B_X-4.97091,\qquad \J/M>B_X-5.988187 .
+\]
+For $\mathcal B=\{n\ge2:\Omega(n)\in\{2,3\},\ P^-(n)\ge n^{1/6}\}$ put
+\[
+ A(Z)=\frac1{\tw\log Z}\sum_{\substack{n\le Z\\ n,n+2\in\mathcal B}}
+                    \frac{\log^2 n}{n}.
+\]
+\begin{result}
+\tagline{Open sufficient conditions}\\[1pt]
+Each hypothesis in the first column forces the scale test on a set of positive upper
+logarithmic density, with the stated consequence.
+\begin{center}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+$\limsup A(Z)$ & Scale test & Conclusion\\
+\midrule
+$\ge0.9454s^2$ & $B_X\ge4.97091$ & $T>0$\\
+$\ge0.9487s^2$ & $B_X\ge4.98819$ & $T>0,\ \J>-M$\\
+$\ge0.9601s^2$ & $B_X\ge5.04819$ & $T>0,\ \J>-0.94M$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+Indeed \cite[(9)]{IV} identifies $A(Z)$ up to $o(1)$ with the
+logarithmic mean of $B_X$. Use $B_X<7.95$ eventually and
+$s^2>5.25835$. For a row with share $r$ and threshold $h$ the density
+is at least $(5.25835r-h)/(7.95-h)>0.0001$. Neither the old
+$95.21\%$ nor the new $94.87\%$ lower bound follows here.
+
+\sub{Reproduction}
+Run \texttt{python3 -B check\_semiprime\_switch.py}. Use mesh $1/600000$
+and round outwards at $10^{-14}$. Integrate $1/x$ and
+$H'(x)=H(x-1)/(x-1)$ above two for $H$, starting from $H=1$
+on $[1,2]$. Use opposite endpoints for increasing numerators and
+denominators. For $l_y$ minimize the numerator and maximize each
+denominator separately. For $a_{Fj_y}$ the bracket decreases since
+$(H(x)-1-\log(x-1))'=(H(x-1)-1)/(x-1)\ge0$ and $x=6(1-t)$. Both restricted mass integrands
+decrease. Logarithms of fixed ratios use the first 40 terms of
+$2\operatorname{arctanh}((x-1)/(x+1))$ and a geometric tail.
+
+\clearpage
+\section*{Numerical margins and sources}
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & $y=1/5$ & $y=1/4$\\
+\midrule
+$l_y$ at least & 0.35493735 & 0.67986731\\
+$a_{Fj_y}$ at most & 0.08724689 & 0.17859695\\
+$u a_{Fj_y}$ at most & 0.30937283 & 0.63329532\\
+Right side of (1) divided by two, restricted $E$ & 0.00792648 & 0.05680763\\
+Same lower bound with all of $E$ & 0.13093840 & 0.23045446\\
+\bottomrule
+\end{tabular}
+\end{center}
+The lower bounds refer to the constant terms before vanishing errors.
+For example $a_{E_{3/8}}=\log3$, so at $y=1/4$ we use
+$(l_y\log3-u a_{Fj_y})/2$ in the penultimate row.
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Quantity for (3) & Directed bound\\
+\midrule
+$l_{4/15}$ & $\ge0.72169766$\\
+$e_4$ & $\le0.00054254$\\
+$e_5$ & $\le0.00104167$\\
+$a_W$ & $\ge0.07474471$\\
+$a_W l_{4/15}/3$ & $\ge0.01798102$\\
+$4.98889-a_W l_{4/15}/3$ & $\le4.97090898$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The script uses unrounded rational bounds internally. The comparison
+with Part IV takes its rounded estimates as inputs. The numerical
+checks do not verify the convolution theorem, its applications or the
+analytic arguments in the project drafts. No conjectural distribution
+or parity estimate is used in the restricted counts.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{II} Project Gemini. \emph{A lower bound for the distance-two
+minor arcs}. Part II, \texttt{lower-bound.tex}, Lemma 4 and pp.~10--15.
+\bibitem{III} Project Gemini. \emph{Adaptive levels for the distance-two
+sieve}. Part III, \texttt{adaptive-sieve.tex}, pp.~7--10.
+\bibitem{IV} Project Gemini. \emph{Cancellation for pairs of products
+at distance two}. Part IV, \texttt{cancellation.tex}, pp.~1--6 and 10.
+\bibitem{P} A.~Pascadi.
+\href{https://arxiv.org/abs/2505.00653v2}{\emph{On the exponents of distribution
+of primes and smooth numbers}}, version 2, Propositions 4.4 and 5.2.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec. \emph{Opera de Cribro}.
+AMS Colloquium Publications 57 (2010), Chapters 6 and 11--12.
+\end{thebibliography}
+\endgroup
+\end{document}

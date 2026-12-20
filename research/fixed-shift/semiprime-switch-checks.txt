@@ -1,0 +1,39 @@
+Upper sieve multiplier u                     <= 3.54594711
+Mark cutoff 1/5
+  Marked lower multiplier                    >= 0.35493735
+  Marked discarded mass                      <= 0.08724689
+  Switched cost                              <= 0.30937283
+  Least factor exponent < 1/3 vs marked S    >= 0.00792648
+  All semiprimes vs marked S                 >= 0.13093840
+Mark cutoff 1/4
+  Marked lower multiplier                    >= 0.67986731
+  Marked discarded mass                      <= 0.17859695
+  Switched cost                              <= 0.63329532
+  Least factor exponent < 3/8 vs marked S    >= 0.05680763
+  All semiprimes vs marked S                 >= 0.23045446
+Both least factors below exponent 23/100
+  Restricted mass                            >= 0.85267562
+  Restricted marked mass                     >= 0.93832357
+  Majorant mass cap                          <= 1.60450683
+  Restricted pair floor                      >= 0.14961414
+Both least factors below exponent 1/4
+  Restricted mass                            >= 1.04727966
+  Restricted marked mass                     >= 1.18732542
+  Majorant mass cap                          <= 2.04330250
+  Restricted pair floor                      >= 0.19544453
+  Using two unmarked remainders              >= 0.10473321
+Symmetric switch at 4/15
+  Marked lower multiplier                    >= 0.72169766
+  Exceptional four-factor mass               <= 0.00054254
+  Five-factor mass                           <= 0.00104167
+  Weighted input mass                        >= 0.07474471
+  Credit                                     >= 0.01798102
+  Product count less twins                   <= 4.97090898
+  Twins less product integral                >= 0.28744102
+  Sufficient threshold 4.97091               <= 4.97090898
+  Density at share .9454                     >= 0.00011214
+  Sufficient threshold 4.98819               <= 4.98818598
+  Density at share .9487                     >= 0.00013729
+  Sufficient threshold 5.04819               <= 5.04818598
+  Density at share .9601                     >= 0.00012124
+Arithmetic and incidence checks passed. The scale tests are open.

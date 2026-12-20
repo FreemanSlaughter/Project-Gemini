@@ -1,0 +1,11 @@
+h=3 B=24 beta=3/2 delta=1/40 t=9/10
+Ba [1.10855108, 1.10855109]
+r  [0.94617262, 0.94617263]
+(1-a+ta)^B/t [0.99426510, 0.99426511]
+c=1/200 and conditional log exponent 1/16000 verified
+both endpoint implications have margin 0.000023
+exact coefficient expansion and majorants for m=1,...,6
+X=1024 odd pairs=511 squareful=182 prime-power pairs=28 twins=26
+quadratic coefficient before normalization 30.008073945093
+interpolated sum before normalization -1.204903204405
+finite reflection and double primitive agree within 1e-65

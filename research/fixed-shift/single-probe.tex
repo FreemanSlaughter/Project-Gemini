@@ -1,0 +1,512 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={A single probe for the sign at distance two},
+pdfsubject={Bernstein polynomials and bilinear estimates}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Moving parity samples}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\cm}[1]{\widehat{#1}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\JC}{\mathcal J}
+\newcommand{\err}{\mathcal E}
+\newcommand{\wh}{\widehat}
+\newcommand{\ord}{\operatorname{cond}}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\vphi}{\varphi}
+\newcommand{\sstar}{\sideset{}{^*}\sum}
+
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\Rs}{R_{\sigma}}
+\newcommand{\RR}{R_*}
+\newcommand{\Om}{\Omega}
+\newcommand{\sm}{\mathfrak m}
+\newcommand{\wt}{\vartheta}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ttt}{\boldsymbol t}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\weight}{\mathcal W}
+\newcommand{\om}{\omega}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\gstar}{\gamma_*}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\ordd}{\operatorname{odd}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\cs}[2]{\mathcal C_{\rm s}(#1,#2)}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\sg}{\mathfrak S_2}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ov}{\overline}
+\tagline{Fixed-shift supplement \enspace / \enspace A companion to Part V}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+A single probe for the sign at distance two\par}
+\vspace{5pt}
+We combine the real sampling argument of \cite{avg} with a divisor
+calculation beyond the square root. We vary a parity weight at one end
+of a pair and hold the other test function fixed. Bernstein polynomials
+recover the twin count from a finite list of these correlations.
+
+\sub{The samples}
+Throughout this note $L=\log(2X)$, $I=[X,2X]\cap\Z$,
+$M=\sg X/\log^2 X$ with $\sg=2\prod_{p>2}(1-(p-1)^{-2})$, and
+$T$ counts twins in $I$. Write
+\[
+ \cs AB=\frac12\sum_{\substack{n,n+2\in I\\n\ {\rm odd}}}
+       \big(A(n)B(n+2)+B(n)A(n+2)\big).
+\]
+For a smooth $g$ on $[0,1]$ define $A_g$ by
+\[
+ A_g(n)=\sum_{d\mid n}\mu(d)\int_{\log d/L}^{1}g(u)\dd u .
+\]
+Fix any smooth $0\le\psi\le1$, one through $0.509$ and zero from
+$0.510$ onwards. Put $V=A_{1+\psi}$ and for $k>0$ define
+\[
+ R_k(n)=\frac{(-1)^{\om(n)+1}}{k}
+  \ee^{k(\log\rad(n)/L-1)}\prod_{p\mid n}(1-p^{-k/L}),\qquad
+ S_X(k)=\frac{\cs{R_k}V}{M}.
+\]
+Here $\om$ counts distinct prime factors, $\rad(n)=\prod_{p\mid n}p$
+and $\mu$ is the M\"obius function. The weight $V$ is itself signed.
+\begin{result}
+\tagline{Draft result \enspace / \enspace Theorem 1}\\[2pt]
+Let $m=m(X)$ be any positive integer tending to infinity. Suppose on
+a sequence $X\to\infty$ that, for a fixed $C$,
+\[
+           |S_X(8j)|\le C\ee^{-6j}\qquad(m\le j\le64m).
+\]
+Then $T/M\to1$ along that sequence. More generally any decay exponent
+$\beta>16/33$ in $|S_X(hj)|\le C\ee^{-\beta hj}$ suffices with
+suitable fixed cutoffs, $h$ and sampling range.
+\end{result}
+\begin{openboxx}
+{\color{clay}\smallcap{Open estimate}}\\[2pt]
+No such exponential bound is proved here. The fixed weight differs
+from the second moving parity weight of \cite{avg}. The numerical
+exponents in these two tests therefore cannot be compared directly.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{Isolating the unknown correlation}
+For the general result take
+\[
+ \tfrac12<\alpha_0<\alpha_1<17/33,\qquad
+ \psi|_{[0,\alpha_0]}=1,\qquad \psi|_{[\alpha_1,1]}=0 .
+\]
+Take $\psi$ smooth, valued in $[0,1]$. Put
+\[
+ H_X(g)=\frac{\cs{A_g}V}{M}-2g(0).
+\]
+This linear functional has the three properties
+\begin{align}
+ H_X(1-\psi)&=T/M-1+O(L^{-1}),                               \tag{1}\\
+ H_X(\ee^{k(u-1)})&=S_X(k)-2\ee^{-k},                       \tag{2}\\
+ |H_X(g)|&\ll_\psi\norm{g}_{C^{518}[0,1]}.                   \tag{3}
+\end{align}
+The norm is the maximum of the suprema of all derivatives through
+order 518. The important feature of (3) is uniformity in $X$.
+
+\sub{Difference of squares}
+We have $A_1(n)=\Lambda(n)/L$ since $n>1$. Prime powers with
+exponent at least two occupy $O(\sqrt X L)$ locations. The prime
+weights equal $1+O(L^{-1})$ and $T\ll M$ by the two-class upper sieve.
+Thus $\cs{A_1}{A_1}=T+O(M/L)$. The trilinear calculation on pp.~3--4 gives $\cs{A_\psi}{A_\psi}=M+O(M/L)$. Now
+\[
+ \cs{A_{1-\psi}}{A_{1+\psi}}
+       =\cs{A_1}{A_1}-\cs{A_\psi}{A_\psi}.
+\]
+As $(1-\psi)(0)=0$, this proves (1). Both orientations are essential
+for the mixed terms to cancel.
+
+\sub{Reflection in one variable}
+The constant upper endpoint of the integral defining $A_g$ disappears
+under the M\"obius sum. Consequently
+\[
+ A_{\ee^{k(u-1)}}(n)
+    =-\frac{\ee^{-k}}{k}\sum_{d\mid n}\mu(d)d^{k/L}
+    =-\frac{\ee^{-k}}{k}\prod_{p\mid n}(1-p^{k/L})=R_k(n).
+\]
+This gives (2) exactly, including on numbers with repeated factors.
+No replacement of $\om$ by the count with multiplicity is needed.
+For $k$ large the exponential multiplying the product has modulus at
+most one. Dropping that factor in a signed sum would change the test.
+
+\start{A square of side just over one half}
+For any fixed $1/2<\alpha<17/33$, (7) of Part V \cite{V} remains
+valid for coefficients bounded by one supported on odd
+$D,E\le X^\alpha$, with error $O(X^{1-\kappa})$ for some
+$\kappa(\alpha)>0$. We use all three variables of the estimate of
+Bettin and Chandee \cite[Theorem 1]{BC}, including the Fourier harmonic.
+
+\sub{Combining the endpoints before estimation}
+As in \cite[p.~4]{V}, use dyadic rectangles of sizes $D_0,E_0$.
+Write $P=D_0 E_0$, $R=P/X$ and $e(w)=\exp(2\pi i w)$.
+Take $\epsilon>0$ sufficiently small in terms of $\alpha$.
+Use the trivial rounding bound for $P\le X^{1-\epsilon}$, and
+otherwise put $H=\lceil R X^{2\epsilon}\rceil$.
+The two sawtooth arguments at endpoints $x_0,x_1$ of the interval
+are, modulo one,
+\[
+   \frac{\overline D}{E}+\frac12+\frac{x_i}{2DE},\qquad i=0,1 .
+\]
+Indeed $\overline2=(E+1)/2$ modulo the odd $E$. The same Vaaler
+polynomial at both endpoints has coefficients $c_j\ll1/|j|$
+for $0<|j|\le H$. Its difference at the endpoints contains the factor
+\[
+ c_j\left(e\left(\frac{jx_1}{2DE}\right)
+             -e\left(\frac{jx_0}{2DE}\right)\right)
+   =\frac{\pi i j c_j}{DE}\int_{x_0}^{x_1}e\left(\frac{jx}{2DE}\right)\dd x.
+\]
+Thus we can use harmonic coefficients of size $O(1/R)$ after
+writing the integral with measure $\dd x/X$ and absorbing
+$D_0/D,E_0/E$ in the other coefficients. The two absolute error
+majorants have coefficients $O(1/H)=O(1/R)$ directly. Their constant
+terms cost $O(P/H)=O(X^{1-2\epsilon})$ per rectangle.
+
+\sub{Separating the remaining phase}
+Absorb $(-1)^j$ into the harmonic coefficient. Split the positive
+and negative harmonics into dyadic ranges $|j|\asymp J\le H$.
+For the phase $e(jx/(2DE))$, each mixed first derivative in the
+three rescaled variables $j/J,D/D_0,E/E_0$ is
+$O((1+JX/P)^3)$. Three partial summations therefore cost at most
+$O(X^{6\epsilon})$ against a bound uniform on subrectangles.
+The latter are permitted by zero extension. The remaining phase
+$e(j\overline D/E)$ is precisely the one in \cite{BC}. Keeping the
+endpoint difference was needed to give all harmonics the factor
+$1/R$, even those near one.
+
+\start{The trilinear estimate}
+Put $Q=D_0+E_0$. By \cite[Theorem 1]{BC}, including the coefficient
+norms and the cost of separation, each range contributes at most
+\[
+ \ll_\epsilon
+ \frac{X^{6\epsilon}}{R}(PJ)^{1/2+\epsilon}
+ \left((PJ)^{7/20}Q^{1/4}
+             +(PJ)^{3/8}(JQ)^{1/8}\right).
+\]
+Here $\vartheta=\pm1$ and $1+J/P$ is bounded. Use
+$J\le H\ll RX^{2\epsilon}$ in these increasing functions of $J$.
+The result is
+\begin{result}
+\[
+  \ll_\epsilon X^{11\epsilon}
+ \left(X^{3/20}P^{7/10}Q^{1/4}
+                   +P^{7/8}Q^{1/8}\right).
+\]
+\end{result}
+The two exponents before the $\epsilon$ loss are at most
+$3/20+33\alpha/20$ and $15\alpha/8$. Both are below one for
+$\alpha<17/33$. Choosing $\epsilon$ less than one thirtieth of
+the smaller margin absorbs the losses and all logarithmic factors,
+with $\kappa=\epsilon/2$ available. This proves the asserted
+strengthening of (7). The argument covers the absolute-coefficient
+error majorants because the trilinear estimate allows arbitrary
+separated coefficients.
+
+\sub{Evaluating the smooth square}
+Choose $\alpha_1<\alpha<17/33$ so that $(2X)^{\alpha_1}\le X^\alpha$
+eventually. The coefficients of $A_\psi$ have size at most one.
+Only odd divisors occur in $\cs{A_\psi}{A_\psi}$.
+The main term in (7) has odd local factors
+$1-p^{-1-s}-p^{-1-t}$ and factor $1/2$ at two. Extract
+$1/(\zeta(1+s)\zeta(1+t))$. The remaining product has value $\sg$
+at zero and absolutely summable coefficients with a small power
+moment, as in \cite[p.~7]{V}. Writing $a(y)=\sum_{d\le y}\mu(d)/d$,
+each profile at convolution index $b$ contributes
+\[
+     \frac1L\int_1^\infty a(y)\psi(\log(by)/L)\frac{\dd y}y ,
+\]
+extending $\psi$ by zero above one. This is $1/L+O_A(L^{-A})$
+for $b\le X^{1/4}$, by the prime number theorem and the flat
+portion of $\psi$. The other indices are negligible by the power
+moment. We get $\sg X/L^2+O_A(X L^{-A})$, which is $M+O(M/L)$
+since $L=\log(2X)$. This proves the evaluation used in (1).
+
+\start{A uniform bound for the functional}
+We give details of (3) to make the dependence on the moving parameter
+explicit. Write $P_n=n(n+2)$ and $\sum'$ for the restriction in
+$\mathcal C_{\rm s}$. The estimate in \cite[Section on smooth tests]{avg}
+applies to the product of two separate Fourier transforms. For real
+$s,t$ set $v=\max(|s|,|t|)$, $y=(2X)^{1/(100+v)}$. Then
+\begin{align}
+ \frac1M\sum_n'\left|\prod_{p\mid n}(1-p^{is/L})
+                 \prod_{p\mid n+2}(1-p^{it/L})\right|
+                         \ll(100+v)^{514}.                    \tag{4}
+\end{align}
+Indeed the endpoints are coprime. Small primes $p\le y$ cost
+$w_p=v\log p/L<1$ and larger prime factors cost two each.
+If there are $r$ larger factors, the smallest $\lfloor r/8\rfloor$
+have product at most $(2X)^{1/4}$. Thus $2^r$ is bounded by
+$128\sum_d 256^{\om(d)}$ over squarefree divisors $d\le X^{3/8}$
+of $P_n$ made of larger primes.
+
+\sub{The small primes}
+For fixed odd $d$ there are $2^{\om(d)}$ classes modulo $2d$.
+On each such progression independently enforce the two forbidden
+classes of each odd $p\le y$ with probability $1-w_p$, taking both
+or neither. For each retained list $\mathcal P$ the upper bound sieve
+gives at most
+\[
+       \ll \frac Xd\prod_{p\in\mathcal P}(1-2/p)
+\]
+survivors. The available length is $\gg X^{5/8}$, and a level
+$X^{1/4}$ suffices uniformly by the fundamental lemma \cite{FI}. The expected
+product is $\ll(1+\log y)^{-2}$ since $\sum_{p\le y} w_p/p\ll1$.
+The reciprocal divisor sum costs $\ll(100+v)^{512}$ by Mertens'
+theorem, using $p\le2X$. This proves (4), including $y<2$.
+
+\sub{From exponentials to smooth tests}
+Extend both primitives $\int_u^1g$ and $\int_u^1(1+\psi)$ from
+$[0,1]$ to compactly supported $C^{518}$ functions on the line,
+using endpoint Taylor polynomials and smooth cutoffs. Their Fourier
+transforms are bounded respectively by
+$O(\norm g_{C^{518}}(1+|s|)^{-518})$ and
+$O_\psi((1+|t|)^{-518})$. Fourier inversion and (4) give (3),
+since the double integral against $(100+\max(|s|,|t|))^{514}$
+converges. The same argument applies with the endpoints reversed.
+
+\start{Reconstruction on a finite window}
+Let $h>0$, $a=\ee^{-h(1-\alpha_0)}$ and choose a positive integer
+$D$ with $Da>1$. Set $N=Dm$ and
+\[
+  q(y)=1-\psi(1+h^{-1}\log y)\quad(0<y\le1),\qquad q(0)=0,
+\]
+extending $\psi$ by one to the left. Then $q$ is smooth and vanishes
+on $[0,a]$. The Bernstein polynomial of $q$ is
+\[
+ P_N(y)=\sum_{i=m}^N q(i/N)\binom Ni y^i(1-y)^{N-i}
+       =\sum_{j=m}^N c_j y^j ,
+ \qquad
+ c_j=\binom Nj\sum_{i=m}^j(-1)^{j-i}\binom ji q(i/N).
+\]
+No lower terms were discarded since $(m-1)/N<a$.
+
+\sub{Approximation of derivatives}
+For fixed $r\le518$ and $N>r$ the $r$th derivative of $P_N$ at $y$
+equals the expectation
+\[
+ \frac{N(N-1)\cdots(N-r+1)}{N^r}
+ \av q^{(r)}\left(\frac{J+U_1+\cdots+U_r}{N}\right),
+\]
+where $J$ is binomial with parameters $N-r,y$ and the $U_i$ are
+independent uniform variables on $[0,1]$, independent of $J$.
+Differentiate the Bernstein basis and integrate each forward difference
+of mesh $1/N$. The argument has mean $y+O_r(1/N)$ and variance
+$O_r(1/N)$. Taylor's theorem gives $P_N-q=O_{q,r}(1/N)$ in
+$C^r$. Composing with $y=\ee^{h(u-1)}$ preserves this rate for
+fixed $h$. Thus (1)--(3) give the unconditional identity
+\begin{result}
+\[
+ \boxed{\ \frac TM-1=\sum_{j=m}^{Dm}c_j
+         \big(S_X(hj)-2\ee^{-hj}\big)
+                 +O_{\psi,h,D}\big(m^{-1}+L^{-1}\big).\ }      \tag{5}
+\]
+\end{result}
+The exact reflection in (2) is useful here. There is no approximation
+error per sample that has to be multiplied by the absolute coefficient
+sum. No upper restriction on $m(X)$ is needed for (5).
+
+\sub{A one-sided version}
+For the example on page 1, if
+$\sum_{j=m}^{64m}(-c_j S_X(8j))_+\le0.9827$ on a sequence with
+$m\to\infty$, then $T/M\ge0.0173-o(1)$ there by (5) and the next
+page. With Part IV's transfer this suffices for $\J>-M$ as defined
+in \cite[p.~11]{V}. The bound $0.9227$ similarly suffices for
+$\J>-0.94M$. Both sign conditions are open.
+
+\start{How fast the samples must decay}
+For any $b>0$ we have
+\begin{align*}
+ \sum_{j=m}^{Dm}|c_j|b^j
+ &\le\sum_{i=m}^N\binom Ni b^i(1+b)^{N-i}\\
+ &\le\binom Nm b^m(1+2b)^{N-m}
+ \le\left(Db\exp(1+2Db)\right)^m .
+\end{align*}
+The second inequality uses $\binom Ni\le\binom Nm\binom{N-m}{i-m}$.
+We can save a factor in the exponent by the sharper argument below.
+
+\sub{A binomial tail bound}
+If $Db<1$ let $t=1/(Db)>1$. Insert $t^{i-m}\ge1$ in the
+first sum on the right. This gives
+\[
+  \sum |c_j|b^j
+   \le t^{-m}(1+b+tb)^N
+   \le \big[Db\exp(1+Db)\big]^m .                              \tag{6}
+\]
+It suffices that $Db\exp(1+Db)<1$ for $b=\ee^{-\beta h}$ and
+$1-\alpha_0<\beta<1$. This bounds both terms in (5) under the
+hypothesis, since $\ee^{-h}<b$. For the example $h=8$, $D=64$,
+$\beta=3/4$ and $\alpha_0=0.509$, we obtain
+\[
+ 64\ee^{-8(1-0.509)}>1.25,\qquad
+ 64\ee^{-6}\exp(1+64\ee^{-6})<0.506 .
+\]
+This proves the first assertion of Theorem 1 with error
+$O(m^{-1}+L^{-1}+0.506^m)$ under its hypothesis.
+
+\sub{The general exponent}
+For any $\beta>16/33$, decreasing $\beta$ if necessary to make it
+less than one, choose
+\[
+       \max(1/2,1-\beta)<\alpha_0<\alpha_1<17/33 .
+\]
+Then $h$ may be taken so large that $D=\lceil 2/a\rceil$ has
+$Db\exp(1+Db)<1$. This proves the general assertion with
+$m\le j\le Dm$. The bound $16/33$ here is a sufficient limiting
+exponent coming from the trilinear estimate on page 4. We have no
+lower bound on what other methods might achieve.
+The number of samples and the coefficient sizes can be very large
+as $\beta$ approaches the endpoint.
+
+\begin{openboxx}
+{\color{clay}\smallcap{Interpretation}}\\[2pt]
+An exponential estimate for a single sign against the specified
+neighbour weight is still a fixed-shift cancellation problem.
+Neither (5) nor the decay of the coefficient sum in (6) gives that
+estimate. In particular $V$ contains the term $\Lambda(n)/L$.
+\end{openboxx}
+
+\start{A fixed-sample alternative}
+Instead of a moving window, one can first pass to a limit at each
+fixed positive integer $k$. Take any sequence along which
+$T/M\to\tau$ and $S_X(k)\to s_k$ at each such $k$. These limits
+exist after extraction by the upper sieve and (2)--(3).
+
+\begin{result}
+\tagline{Proposition 2 \enspace / \enspace A necessary rate if the limit differs from one}\\[2pt]
+With the same fixed profile $\psi$ as above,
+\[
+  \limsup_{k\to\infty}|s_k|^{1/k}\le \ee^{-(1-\alpha_0)}
+                  \quad\Longrightarrow\quad \tau=1 .
+\]
+\end{result}
+In particular the endpoint is allowed here for the \emph{chosen}
+$\alpha_0$. The passage to fixed-sample limits comes before taking
+$k$ to infinity. This assertion requires no uniformity over a moving
+set of $k$.
+
+\sub{Proof}
+By (3) and separability of $C^{518}[0,1]$ take a further subsequence
+on which $H_X$ converges weakly on this space to a functional $H$.
+Map $u$ to $x=\ee^{u-1}$ to obtain a distribution $P$ supported on
+$[\ee^{-1},1]$. Then $P(x^k)=s_k-2\ee^{-k}$. With
+$r=\ee^{-(1-\alpha_0)}$ the hypothesis makes the Cauchy transform
+\[
+       P_x((z-x)^{-1})=\sum_{k\ge0}P(x^k)z^{-k-1}
+                         \qquad (|z|>1)
+\]
+extend by the series to $|z|>r$. The original transforms in the
+upper and lower half planes agree there with the extension by
+analytic continuation. Their boundary difference, scaled by
+$1/(2\pi i)$ with the lower value first, converges in distributions
+to $P$ by the Poisson kernel. On compact subintervals of $(r,\infty)$
+that difference tends uniformly to zero. Hence $\supp P\subseteq
+[\ee^{-1},r]$, or $\supp H\subseteq[0,\alpha_0]$.
+The function $1-\psi$ vanishes there with all derivatives. Multiplying
+it by a cutoff to a shrinking neighbourhood of this interval gives
+$C^{518}$ norm tending to zero by Taylor's theorem. Thus
+$H(1-\psi)=0$, which proves the result by (1).
+
+This adaptation of the support argument in \cite[Proposition 3]{avg}
+uses the flat part of the fixed profile. It does not require a
+description of the limiting functional at its rightmost support point.
+
+\start{The remaining arithmetic problem}
+At fixed $k$ the exact reflected weight in (2) treats a prime
+power by its distinct prime divisor. For a prime $p\in I$ its value
+is $(\ee^{k(\log p/L-1)}-\ee^{-k})/k$, which tends to
+$(1-\ee^{-k})/k$ as $X\to\infty$. A composite with several prime
+factors need not have small weight on the scale $\ee^{-\beta k}$.
+The requirement concerns cancellation after summation in the two
+orientations. It cannot be inferred from the number of integers with
+even or odd $\om$ in isolation.
+
+\sub{A check on the normalization}
+If one formally replaces $\cs{A_g}{A_h}/M$ by $g(0)h(0)$ for
+all smooth tests, then $V$ has coefficient two and $S_X(k)$ is
+replaced by $2\ee^{-k}$. Equation (5) would return $T/M=1+o(1)$.
+The evaluation on page 4 is proved only for the supported divisor
+profiles used there. Extending this replacement to every smooth test
+would already be a prime-pair estimate by taking $g=h=1$.
+
+\sub{Reproduction}
+The file \texttt{check\_single\_probe.py} verifies the exponents
+in the trilinear calculation, the numerical inequalities on page 7,
+the polynomial expansion and the finite reflection and polarization
+identities. These checks do not verify the asymptotic arguments.
+The moment tests on pages 1, 6 and 8 all remain open.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{BC} S.~Bettin and V.~Chandee.
+\href{https://arxiv.org/abs/1502.00769v1}{\emph{Trilinear forms with Kloosterman fractions}}.
+Theorem 1.
+\bibitem{V} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/EvenCorrelation.pdf}{\emph{An even-factor correlation at the square root}}.
+Part V, pp.~4, 7, 11.
+\bibitem{avg} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/ParityAverage.pdf}{\emph{A moving multiplicative cutoff at distance two}}.
+Fixed-shift companion, especially pp.~3--5 and 7.
+\bibitem{IV} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FixedShiftCancellation.pdf}{\emph{Cancellation for pairs of products at distance two}}.
+Part IV, Theorem 1.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec.
+\emph{Opera de Cribro}, AMS Colloquium Publications 57 (2010), Chapters 6 and 11.
+\end{thebibliography}
+\endgroup
+\end{document}

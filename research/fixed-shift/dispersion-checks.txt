@@ -1,0 +1,9 @@
+Numerator sum and Cauchy bound at q=6, X=65536, 16137 composites, 5 offsets
+Denominator exponents and separation inequalities checked
+Dilated Fejer identity and excluded terms at 15 length/dilation pairs
+Dual sine polynomial and both boundary terms at 7 degrees through 4096
+Grid size 157248, 12 holes, low modes through 2459, minimum outside holes 0.0026580
+Matched all other modes through 2457, sorted densities and moments through k=12
+Illustrative u_2/M = -1.0131250, 1.0068750
+Smoothed right inverse on a nonconstant polynomial checked
+Finite identities only. No test of an asymptotic twin-prime estimate.

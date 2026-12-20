@@ -1,0 +1,374 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Dispersion and a missing Fourier coefficient},
+pdfsubject={Minor arcs, rational peaks and Toeplitz positivity}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Dispersion at distance two}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\A}{\mathfrak M}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\wh}{\widehat}
+\newcommand{\ph}{\varphi}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\calQ}{\mathcal Q}
+\newcommand{\calU}{\mathcal U}
+\newcommand{\calP}{\mathcal P}
+\raggedbottom
+\begin{document}
+\tagline{Fixed-shift companion \enspace / \enspace Dispersion}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+Dispersion and a missing\\Fourier coefficient\par}
+\vspace{5pt}
+Deleting the major arcs constrains the Fourier coefficients of every
+positive spectrum left on the circle. We find the sharp leading constant
+for a run of zero coefficients with one exception. For rough composites
+we prove that rational peaks force dispersion much earlier, even along
+multiples of a common shift.
+
+\sub{The scale in Part IV}
+Let $I=[X,2X]\cap\Z$, $L=\log X$ and let $c$ indicate composites in $I$
+with least prime factor at least $X^{1/8}$. Set
+\[
+ e(x)=e^{2\pi i x},\quad \wh c(x)=\sum_n c(n)e(nx),\qquad
+ M=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right)\frac X{L^2}
+\]
+with $p$ prime. Fix $0<\eta<1/3$, $Y=X^{1/3-\eta}$ and $r=Y/X$.
+Remove from $\T=\mathbb R/\Z$ the union $\A$ of the closed arcs of
+radius $r/q$ around reduced $a/q$, $q\le Y$. Write $\m=\T\setminus\A$.
+For a finite even positive measure $\nu$ carried by $\m$ write
+\[
+ u_j(\nu)=\int e(jx)\dd\nu(x),\qquad
+ \dd\nu_c=\one_{\m}|\wh c|^2\dd x,\quad D=u_0(\nu_c),\quad
+ u_2(\nu_c)=\mathcal J_Y(c).
+\]
+All limits are for $X\to\infty$ with fixed $0<\eps<1/2$. Put
+$H_0=1/(2r)$ and $H_\pm=\lfloor(1\pm\eps)H_0\rfloor$.
+
+\begin{result}
+\tagline{Theorem 1 \enspace / \enspace The gap around zero}\\[2pt]
+We have $D\asymp_\eta X/L$. For any real $|t|\le 2M$ there is a measure of
+mass $D$ with $u_2=t$ and
+\[
+ u_j=0\qquad(1\le j\le H_-,\ j\ne2).
+\]
+It can be taken as $\one_{\m}|P|^2\dd x$ with $P$ the transform of a
+real sequence on $I$. Conversely, every measure of mass $D$ with
+$|u_2|\le 2M$ satisfies
+$\sum_{1\le j\le H_+,\ j\ne2}|u_j|\gg_\eps D$.
+\end{result}
+
+\begin{openboxx}
+{\color{clay}\smallcap{Scope}}\\[2pt]
+The real coefficients need not be Boolean or respect factorization.
+Theorem 2 retains a family of arithmetic peaks. Its two densities
+have the same distribution of values and the same other coefficients
+through $H_-$, yet one has $u_2<-M$ and the other $u_2>M$.
+Neither result proves $\mathcal J_Y(c)>-M$ or the existence of twin primes.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{Dispersion forced by roughness}
+For positive integers $H,d$ set
+$\Delta_{H,d}(\nu)=\sum_{1\le j\le H,\ dj\ne2}|u_{dj}(\nu)|^2$.
+Constants may depend on $\eta$.
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace Rational peaks}\\[2pt]
+For the actual composites, uniformly in the dilation $d$,
+\[
+ \Delta_{H,d}(\nu_c)\gg H M^2/Y^2\qquad(dH\le X,\quad H/(Y^2 L^2)\to\infty).
+ \tag{1}
+\]
+There are two nonnegative densities on $\m$ of mass $D$ with
+$u_2=(\pm1.01+o(1))M$. Both satisfy (1). They agree on the inner
+intervals $\calU$ of page 3, attaining equality in the first inequality
+of (2) there. The coefficients agree exactly at $1\le j\le H_-$, $j\ne2$.
+The densities are equimeasurable, so all positive power integrals agree.
+Even over \emph{all} shifts except $\pm2$ the sum of squared differences
+of the coefficients is $o(M^2)$.
+\end{result}
+\sub{A family of denominators}
+Take $\kappa=\min(\eta,1/10)$ and $g=p_1p_2p_3$ with distinct primes
+in $[Y^{0.29},Y^{0.30}]$, counted in increasing order. Let $\calQ$ consist of
+all $q=gd$ with $d$ squarefree and $Y<q\le Y^{1+\kappa}$. Since
+$d\le Y^{0.23}$, the representation is unique, $q$ is squarefree and
+all its prime factors are below $X^{1/8}$. We have
+\[
+ \sum_{q\in\calQ}\frac1{\ph(q)}\gg L,\qquad
+ \sum_{q\in\calQ,\ q\le 2Y}\frac1{\ph(q)}\gg 1 .
+\]
+Indeed use $1/q$, the positive limiting reciprocal sum over $g$ by
+Mertens' theorem, and the positive density of squarefree integers in each
+dyadic interval starting at $Y/g\ge Y^{0.10}$. The latter follows by
+summing $\mu^2(n)=\sum_{k^2\mid n}\mu(k)$. The first bound uses
+$\gg_\eta L$ such intervals.
+
+\sub{What a single denominator contributes}
+Use all reduced numerators and $|\beta|\le 2b/X$, $b=1/100$.
+These intervals are disjoint and inside $\m$ by separation
+$Y^{-2-2\kappa}\gg r$ with ratio tending to infinity.
+Every integer counted by $c$ is a unit modulo $q$, so summation over
+the numerators gives $\mu(q)\wh c(\beta)$ by inclusion--exclusion.
+Cauchy--Schwarz yields
+\[
+ \sum_{a\bmod q}^{*}|\wh c(a/q+\beta)|^2
+ \ \ge\ \frac{|\wh c(\beta)|^2}{\ph(q)}\gg\frac{X^2}{L^2\ph(q)} .
+ \tag{2}
+\]
+Indeed $\sum c\asymp X/L$. For the upper bound write each product
+with its largest prime last, count that prime by the prime number
+theorem and sum reciprocals of the other factors by Mertens' theorem.
+There are at most eight factors and each is at least $X^{1/8}$.
+For the lower bound count $p\ell\in I$ with primes $X^{1/5}<p<X^{1/4}$
+and $\ell>p$ in the same way. Rotate the phases by $e(-X\beta)$ and take
+real parts.
+Integrating even just over $b/X<|\beta|\le 2b/X$ gives $D\gg X/L$.
+Parseval supplies the upper bound.
+
+\start{Holding the peaks fixed}
+\sub{A positive kernel detects the dispersion}
+Let $\calU$ be the union of the intervals in (2) with
+$|\beta|\le b/X$. The subfamily $q\le 2Y$ has $O(Y^2)$ intervals $J$
+and carries total mass $\gg M$ by (2). For the Fej\'er kernel
+$F_H(x)=H^{-1}|\sum_{k=0}^{H-1}e(kx)|^2$ one has
+$F_H(d(x-y))\gg H$ for $x,y$ in a common $J$, since
+$Hd\|x-y\|\le 2b$. Thus for $\nu=\nu_c$,
+\[
+ \sum_{|j|<H}(1-|j|/H)|u_{dj}|^2
+ =\iint F_H(d(x-y))\dd\nu(x)\dd\nu(y)
+ \gg H\sum_J\nu(J)^2\gg H M^2/Y^2 .
+\]
+Keep pairs in a common $J$, then use Cauchy--Schwarz. The terms
+$dj\in\{0,\pm2\}$ cost at most $3D^2\ll L^2M^2$, proving (1).
+Only the indicated interval masses and total mass were used.
+Since $Y^3L^2=o(X)$, (1) applies well before $H_-$ at $d=1$.
+
+\sub{A common part for all the comparison measures}
+Set $B=0$ off $\calU$ and put
+\[
+ B(a/q+\beta)=\frac{|\wh c(\beta)|^2}{\ph(q)^2}
+ \qquad(q\in\calQ,\quad |\beta|\le b/X).
+\]
+This realizes equality in the first inequality of (2) for the density.
+Write $B_j=\int e(jx)B(x)\dd x$. The outer halves used on page 2
+give $D'=D-B_0\gg X/L$. Another sum over the numerators gives
+\[
+ |B_2|\ll M\sum_{q\in\calQ}\frac{1}{\ph(q)^2}=o(M).
+\]
+Indeed the Ramanujan sum at two has modulus one for squarefree $q$,
+and $q/\ph(q)\ll\log(2q)$ by Mertens' theorem.
+
+\begin{result}
+\tagline{Completion from the next page}\\[2pt]
+Take $E$ to be $\A\cup\calU$ and its translates by multiples of $1/4$.
+Merge concentric holes. Distinct centers are separated by at least
+$1/(4Y^{2+2\kappa})$. Page 4 gives $W=V1$ even, nonnegative, of
+period $1/4$, vanishing on $E$ and matching uniform measure through
+$H_-+2$. For $a=1.01M$ use the two densities
+\[
+ w_\pm=B+\big(D'\pm2a\cos(4\pi x)\big)W .                    \tag{3}
+\]
+\end{result}
+These are nonnegative since $D'\gg LM$. Their coefficients through
+$H_-$ are $D$ at zero, $B_2\pm a$ at two and $B_j$ at every other
+positive index. They satisfy (1) by the same kernel argument.
+The map fixing $E$ pointwise and translating its complement by $1/4$
+preserves length and interchanges the densities. Finally
+\[
+ \|w_+-w_--4a\cos(4\pi x)\|_2^2
+ \le 16a^2\|W-1\|_2^2\ll_\eps M^2|E|=o(M^2)
+\]
+by (4) and $|E|\ll Y^{2+2\kappa}/X$. Parseval proves the last claim.
+We reproduce only the indicated numerator bound on $\calU$, without
+any phase information.
+
+\start{Removing many intervals exactly}
+Let $E$ be a finite union of holes $J_a$ centered at $a$, of radii
+$\rho_a\le R=(1+\eps/8)r$, with centers separated by $\delta$ where
+$\delta/r\to\infty$. This includes the union on page 3.
+Let $H=H_-+2$. We construct a linear map $V$ on bounded functions with
+\[
+ V f|_E=0,\quad \wh{V f-f}(j)=0\ (|j|\le H),\quad
+ \|V f-f\|_1\ll_\eps |E|\|f\|_\infty,\quad
+ \|V f\|_\infty\ll_\eps\|f\|_\infty .                         \tag{4}
+\]
+Here $\wh v(j)=\int v(x)e(jx)\dd x$ for a density on $\T$. Moreover $W=V1$ is bounded
+below by a positive constant depending on $\eps$ off $E$. All
+symmetries by reflection or translation preserving the holes commute
+with $V$ by the centered construction below.
+
+\sub{One correction repeated periodically}
+Take $N=\lfloor(1-\eps/2)H_0\rfloor$, $m=\lfloor\eps H_0/8\rfloor$.
+Then $N-m>H$, $2NR\le 1-3\eps/8$ and $m\delta\to\infty$. Write
+\[
+ K(y)=\left(\frac{\sin(\pi m y)}{m\sin(\pi y)}\right)^2,\qquad K(0)=1.
+\]
+For data $g$ on $E$ form a $1/N$-periodic function $G_a(x)$ equal to
+$-g(x)/K(x-a)$ on $J_a$ and constant on the remaining part of that
+period, with constant chosen for zero mean. Put $T_a g=K(x-a)G_a(x)$.
+Since $K$ has degree $m-1$, the frequencies of $T_a g$ avoid $[-H,H]$.
+We have $\|G_a\|_\infty\ll_\eps\|g\|_\infty$, as $K$ is bounded below
+on $[-R,R]$. Also
+\[
+ \|T_a g\|_1=\frac1m\int_{\T}|G_a(x)|\dd x
+ \ll_\eps \rho_a\|g\|_\infty .
+\]
+Only the constant term of $K$ survives against $|G_a|$. The integral
+of $|G_a|$ is at most twice the contribution from the $N$ copies of
+$J_a$, and $N/m\ll_\eps1$.
+
+\sub{Solving the simultaneous equations}
+For each $x$ omit its nearest center. The remaining sum of $K(x-a)$
+is $O((m\delta)^{-2})$ by $K(y)\le(2m\|y\|)^{-2}$ and separation.
+Thus on $E$, $\sum_a T_a g=-g+Ag$ with
+$\|A\|_{\infty\to\infty}=o(1)$. Take $g=(1-A)^{-1}(f|_E)$ by a
+geometric series and $V f=f+\sum_a T_a g$. This proves (4).
+
+For $f=1$ we have $g=1+o(1)$ uniformly. Off $E$ the nearest term can
+be negative only in a repeated copy, at distance at least $1/N-R$.
+There $K(x-a)/\min_{|y|\le R}K(y)\le 1-c_\eps$ for some $c_\eps>0$.
+Indeed on $0\le m\|y\|\le1$ the kernel converges uniformly in the
+scaled variable to the strictly decreasing squared sinc. The limits of
+$mR$ and $m(1/N-R)$ are strictly ordered in $(0,1/2)$, and beyond
+the first zero $K\le1/4$. This proves the required positive margin.
+
+\start{A spectrum of the original bandwidth}
+For the zero run alone one can use $(D+2t\cos(4\pi x))W$ with
+$E=\A$. We show that the restriction of a trigonometric polynomial
+square works too. This step is independent of the prescribed peaks in (3).
+
+\sub{Smoothing with room to spare}
+Expand every hole of $\A$ by $s=\eps r/8$ at each end and take their
+union as $E$ in (4). Its centers still satisfy the separation condition.
+Let $n=|I|-1$, $k$ a sufficiently large fixed integer depending on $\eta$,
+$\ell=\lfloor n/k\rfloor$, and let $J$ be the kernel $K$ of page 4
+with $m=\ell$, raised to the $k$th power and normalized to integral one.
+It has degree at most $n$ and
+\[
+ J(x)\ll_k \ell(1+\ell\|x\|)^{-2k},\quad
+ \int_{\|x\|\ge s}J(x)\dd x\ll_k(\ell s)^{1-2k}\ll_\eps X^{-12}.
+\]
+Indeed the normalizing integral before division is $\gg_k1/\ell$
+by the central interval. Here $\ell s\asymp_{\eps,k}Y$.
+For $|j|\le H$ we have $b_j=\wh J(j)=1+O_k(H/\ell)=1+o(1)$ by
+the first absolute moment. Define
+\[
+ P_0=J*\left[W\left(1+\frac{2t}{D b_2}\cos(4\pi x)\right)\right].
+\]
+It is nonnegative, and on the full circle its coefficients through
+$h=H_-$ are exactly the desired ones divided by $D$.
+
+\sub{Restoring the moments lost on deletion}
+Let $\calP$ retain frequencies $|j|\le h$. On real even polynomials
+$F$ of degree at most $h$, divide their Fourier coefficients by $b_j$
+to obtain $F^\sharp$, of sup norm $\ll X\|F\|_\infty$. Put
+$U F=J*V(F^\sharp)$. By (4), $\calP U F=F$. Both $U F$ and $P_0$
+on $\A$ see only the tail of $J$, so
+\[
+ \|\calP(\one_\A U F)\|_\infty\ll_\eps X^{-10}\|F\|_\infty,\qquad
+ \|\calP(\one_\A P_0)\|_\infty\ll_\eps X^{-11}.
+\]
+Each projection costs at most $2h+1$. Solve
+$F-\calP(\one_\A U F)=\calP(\one_\A P_0)$ by a geometric series.
+Then $P_0+U F$ has the prescribed moments on $\m$. It remains
+nonnegative since before convolution the added function is
+$O_\eps(X^{-10})$, vanishes on $E$, and the original function has a
+fixed positive margin elsewhere.
+
+By Fej\'er--Riesz factorization $D(P_0+U F)=|P|^2$ with $P$ of degree
+at most $n$ and real coefficients. Indeed the Laurent coefficients are
+real symmetric, so choose the interior roots in conjugate pairs and
+half the multiplicities on the circle. Multiplication by
+$e(\lceil X\rceil x)$ places the coefficients on $I$.
+
+\start{The upper transition and the cost of a bias}
+\sub{A test polynomial confined by the largest gap}
+Take $h=H_+$, $\theta=\pi/(h+1)$ and
+\[
+ v_k=\sqrt{2/(h+1)}\sin((k+1)\theta)\quad(0\le k<h),\qquad
+ Q(x)=\sum_{k=0}^{h-1}v_k e(kx).
+\]
+Write $R_j=\wh{|Q|^2}(j)$, so $R_0=1$ and $0\le R_j\le1$.
+The polynomial $F=(\cos(2\pi x)-\cos(2\pi r))|Q|^2$ is nonpositive
+on $\m$. Put $\gamma=\cos\theta-\cos(2\pi r)\asymp_\eps h^{-2}>0$.
+Using $v_{-1}=v_h=0$ and the sine recurrence gives
+\[
+ \wh F(0)=\gamma,\qquad
+ \wh F(j)=\gamma R_j+\tfrac12v_0v_{j-1}\quad(1\le j\le h).
+\]
+Indeed $(\cos(2\pi x)-\cos\theta)Q$ has only its two boundary terms,
+at $-1$ and $h$. All displayed coefficients are $O_\eps(\gamma)$.
+Integrating $F$ against any of the measures in Theorem 1 gives
+\[
+ \gamma D\le 2\wh F(2)|u_2|
+       +2\max_{1\le j\le h}\wh F(j)
+          \sum_{\substack{1\le j\le h\\j\ne2}}|u_j|.
+\]
+The first term is $o(\gamma D)$, proving the converse. The leading
+constant $1/2$ in the zero-run threshold thus already comes from
+the single hole at zero.
+
+\sub{What unweighted high moments can detect}
+Return to $E=\A$ and set $p_t=1+(2t/D)\cos(4\pi x)$, $w_t=p_t V1$.
+These normalized comparison densities from page 4 satisfy, for every
+fixed integer $k\ge2$,
+\[
+ \int w_t^k=\int p_t^k+O_{\eps,k}(|\A|)
+ =1+k(k-1)(t/D)^2+O_{\eps,k}((t/D)^4+Y^2/X).
+\]
+This follows from (4), boundedness and the binomial theorem. The first
+integral on the right is invariant under $t\mapsto-t$ by translation
+by $1/4$. At $k=2$ Parseval gives the general lower bound
+$1+2(t/D)^2$ for any probability density with coefficient $t/D$ at two.
+The examples come within $O_\eps(Y^2/X)$ of this bound. These moment
+comparisons concern the zero-run examples, excluding the peaks of (3).
+
+\begin{openboxx}
+{\color{clay}\smallcap{Relation to Part IV}}\\[2pt]
+Part IV reports $0.980063<(T-\mathcal J_Y(c))/M<1.017277$ for the
+twin count $T$ on $I$. Thus $\mathcal J_Y(c)>-M$ alone would still
+permit $T=0$. Our proofs use neither estimate.
+Every Toeplitz test with index span at most $H_-$, including indices
+$0,d,2d,\ldots$, admits both completions (3). Its quadratic form
+integrates a squared modulus. The actual other coefficients need not
+be the common values $B_j$.
+\end{openboxx}
+{\footnotesize\color{muted}Run \texttt{python3 -B check\_dispersion.py}
+with NumPy for finite checks. The periodic grid tests the construction
+and the sine identities, without certifying any limiting estimate.\par}
+\end{document}

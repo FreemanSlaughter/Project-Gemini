@@ -1,0 +1,707 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={An even-factor correlation at the square root},
+pdfsubject={Bilinear cancellation and a logarithmic series}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad Even factor counts}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\cm}[1]{\widehat{#1}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\JC}{\mathcal J}
+\newcommand{\err}{\mathcal E}
+\newcommand{\wh}{\widehat}
+\newcommand{\ord}{\operatorname{cond}}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\vphi}{\varphi}
+\newcommand{\sstar}{\sideset{}{^*}\sum}
+
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\Rs}{R_{\sigma}}
+\newcommand{\RR}{R_*}
+\newcommand{\Om}{\Omega}
+\newcommand{\sm}{\mathfrak m}
+\newcommand{\wt}{\vartheta}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ttt}{\boldsymbol t}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\weight}{\mathcal W}
+\newcommand{\om}{\omega}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\gstar}{\gamma_*}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\ordd}{\operatorname{odd}}
+\newcommand{\half}{\tfrac12}
+\tagline{Fixed-shift supplement \enspace / \enspace Part V}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+An even-factor correlation\\at the square root\par}
+\vspace{6pt}
+A divisor sum stopped exactly at $\sqrt n$ vanishes on every squarefree
+composite with an odd number of prime factors. We apply it at both ends
+of a pair at distance two. The error from counting simultaneous divisor
+conditions now requires cancellation. We obtain it from the bilinear
+Kloosterman fraction estimate of Duke, Friedlander and Iwaniec \cite{DFI}.
+
+\sub{A signed weight on composites alone}
+For $n\ge 2$ write $\om(n)$ for the number of distinct prime factors,
+$\mu$ for the M\"obius function and $f$ for the prime indicator. Set
+\[
+ W(n)=\sum_{d\mid n}\mu(d)\left(1-\frac{2\log d}{\log n}\right)_+,
+ \qquad
+ B(n)=
+ \begin{cases}
+ W(n)& n\text{ odd, squarefree},\ \om(n)\in\{2,4,6,\ldots\},\\
+ 0 & \text{otherwise}.
+ \end{cases}
+\]
+Here $x_+=\max(x,0)$. On $I=[X,2X]\cap\Z$ restrict both endpoints to $I$
+in $\C(A,D)=\sum_n A(n)D(n+2)$. Put $L=\log X$ and
+\[
+ T=\C(f,f),\qquad M=\tw X/L^2,\qquad
+ \tw=2\prod_{p>2}\big(1-(p-1)^{-2}\big),\qquad
+ \gstar=\tfrac32-\sqrt2 .
+\]
+\begin{result}
+\tagline{Draft result \enspace / \enspace Theorem 1}\\[2pt]
+For each fixed $0<\gamma<\gstar=0.085786\ldots$,
+\[
+ \boxed{\quad \C(B,B)=T+O_\gamma(M L^{-\gamma}).\quad}           \tag{1}
+\]
+Consequently, if the series
+\[
+             \sum_{n\ge3} B(n)B(n+2)\frac{\log n}{n}
+\]
+fails to converge, there are infinitely many twin primes. In fact
+the series can only converge or diverge to $+\infty$.
+\end{result}
+\begin{openboxx}
+{\color{clay}\smallcap{What remains open}}\\[2pt]
+We do not establish divergence or a sufficiently positive signed sum.
+The summands have both signs. Formula (1) alone does not prove the
+twin prime conjecture or a bound above $-M$ for the original minor arcs.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{A second cancellation and a finite test}
+For $u>2$ set $z_u=X^{1/u}$, $B_u=B\ind_{P^-\ge z_u}$ and
+$B_{u,K}=B_u\ind_{\om\le K}$, where $P^-$ denotes the least prime
+factor. Unlike $B$, these depend on $X$. The difference $B_v-B_u$
+selects a band of possible least prime factors.
+
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace Two cutoffs}\\[2pt]
+For $u_0\le u\le v\le2u$, $v\le L/(100\log L)$, and any fixed
+$A>0$, $0<\gamma<\gstar$, the following hold uniformly.
+\begin{align}
+ \C(B_v-B_u,B_v-B_u)&\ll_A M u^{-A} \quad\text{in absolute value}, \tag{2}\\
+ \frac{\C(B_{u,K},B_{v,K})}{M}
+ &=\frac TM+O_\gamma\left(u^{-\gamma}+2^{-K}u^{36/5}\right).    \tag{3}
+\end{align}
+Here $u_0$ is a sufficiently large absolute constant and $K$ is any
+positive integer. In (2) restricting both sides to at most $K$ factors
+costs $O(M2^{-K}u^{36/5})$.
+\end{result}
+The band estimate (2) uses no estimate for a sum over shifted primes.
+Its proof cancels the common term of four signed sums. Equation (3)
+also uses the absolute translation estimate in \cite{abs}.
+
+\sub{A test with finitely many factor counts}
+Choose $u=v=\exp(K/11)$. Take the limit superior over $X$ for each
+fixed $K$ first. Since $11\log 2-36/5>\gstar$, (3) gives
+\[
+ \limsup_{X\to\infty}
+ \left|\frac{\C(B_{u,K},B_{u,K})-T}{M}\right|
+                      \ll_\gamma \exp(-\gamma K/11).
+\]
+This is an exponential error in the number of factors with an
+unspecified constant. It allows the cutoff and the number of factors
+to vary together. It is not an effective decimal threshold at a
+specified $K$.
+
+\sub{Relation to earlier work}
+Volume 11 \cite{mom} evaluates two composite weights stopped below
+the square root. For the linear profile at the endpoint the constant
+that has to be subtracted is zero. Taking a limit in the profile
+alone would not justify this assertion for a pair of critical weights.
+We instead estimate the rounding errors at the endpoint, retaining
+both squarefree restrictions. The resulting parity restriction and
+the precision in (1) are essential for the series test.
+
+\start{Why the prime term has coefficient one}
+Write $\weight=\ind_{n\ {\rm odd}}\mu^2(n)W(n)$ and
+$\weight_u=\weight\ind_{P^-\ge z_u}$. For squarefree $n$ with odd
+$\om(n)$ the terms for $d,n/d$ have opposite M\"obius signs.
+Since $x_+-(-x)_+=x$,
+\[
+ W(n)=\frac12\sum_{d\mid n}\mu(d)\left(1-\frac{2\log d}{\log n}\right)
+     =\frac{\Lambda(n)}{\log n}.
+\]
+Thus $\weight=f+B$ and $\weight_u=f+B_u$ on $I$ for large $X$.
+For primes $p<q$, $B(pq)=2\log p/\log(pq)$ if $p$ is odd.
+For four primes the sign can reverse. The example $5\cdot7\cdot11
+\cdot13$ gives a negative weight.
+
+\sub{The three inputs}
+We prove, with arbitrary fixed $A>0$,
+\begin{align}
+ \C(\weight,\weight)&=4M+O(M/L), \tag{4}\\
+ \C(\weight_u,\weight_v)&=4M+O_A\big(M(u^{-A}+L^{-1})\big),     \tag{5}\\
+ \C(f,\weight)&=2M+O_\gamma(M L^{-\gamma}),\qquad
+ \C(f,\weight_u)=2M+O_\gamma(Mu^{-\gamma}).                     \tag{6}
+\end{align}
+The reversed orientations satisfy the same bounds. For (2) we will
+use the sharper form of (5) in which the common term, including its
+dependence on the endpoints, is retained to arbitrary logarithmic
+accuracy. All these assertions hold on subintervals $J\subseteq I$
+for the first entry with $M$ in the main term multiplied by
+$|J|/X$, where $|J|$ denotes real length. Keep $M$ unchanged in the
+errors and still require $n+2\in I$. A change of two endpoints is
+absorbed by the errors.
+
+\sub{Subtraction at both ends}
+Expand
+\[
+ \C(B,B)=\C(\weight,\weight)-\C(f,\weight)
+                    -\C(\weight,f)+T .
+\]
+The common $4M$ cancels the two $2M$ terms, proving (1) once
+(4)--(6) are known. The same argument gives (3) without truncation.
+For (2), the exact identity $B_v-B_u=\weight_v-\weight_u$ removes
+the prime term before estimation. The four contributions in the
+expansion then have identical main integrals, as shown on page 7.
+
+\begin{openboxx}
+{\color{clay}\smallcap{The sign issue}}\\[2pt]
+Even on two squarefree composites the product of the weights need
+not be positive. A lower bound for the number of locations where
+both weights are nonzero cannot replace a signed estimate in (1).
+\end{openboxx}
+
+\start{Counting two divisor conditions}
+We give the details of the estimate that permits both cutoffs to
+reach the square root. Put $\delta=10^{-5}$. Suppose $a_D,b_E$ are
+supported on odd positive integers at most $X^{1/2+2\delta}$ and
+bounded by $X^{o(1)}$. Uniformly on subintervals $J\subseteq I$,
+\begin{align}
+ \sum_{\substack{n\in J\\n\ {\rm odd}}}
+   \left(\sum_{D\mid n}a_D\right)\left(\sum_{E\mid n+2}b_E\right)
+   &=\frac{|J|}{2}\sum_{(D,E)=1}\frac{a_Db_E}{DE}
+                                      +O(X^{0.9995}).           \tag{7}
+\end{align}
+We may intersect $J$ with the condition $n+2\in I$. In that case use
+the intersected length. The estimate concerns absolute values of
+the total error after summing, with either sign allowed in the coefficients.
+
+\sub{Rounding in a large rectangle}
+Only coprime $D,E$ occur. Write $n=D(2j+1)$, so
+$j\equiv-\overline D-\overline2\pmod E$. Here a bar denotes inversion
+modulo $E$. For a half-open interval the error is the difference of
+two sawtooth terms with arguments
+\[
+      \frac{x}{2DE}-\frac1{2E}+\frac{\overline D}{E}
+                        +\frac{\overline2}{E},
+\]
+where $x$ runs over its endpoints. Other conventions cost $X^{o(1)}$
+by the divisor bound. Split into dyadic rectangles of sizes $D_0,E_0$.
+If $D_0E_0\le X^{0.999}$ use the trivial rounding bound. Otherwise
+both variables are large. Vaaler's approximation to the sawtooth
+\cite{V} with $H=\lfloor X^{0.002}\rfloor$ costs a constant-frequency
+term $O(X^{1.00004+o(1)}/H)$. Indeed the majorant of the absolute
+remainder is a Fej\'er kernel times $O(1/H)$. Its nonconstant terms
+use the separated coefficients $|a_D|,|b_E|$. In both polynomials
+the coefficients at $0<|j|\le H$ are $O(1/|j|)$.
+
+\sub{The bilinear saving}
+Absorb all phases depending only on $E$ in its coefficient. For the
+phase $\exp(2\pi i j\overline D/E)$ use \cite{DFI} in the form
+\cite[(1.1)]{BC}. Including the two coefficient norms the bound is
+\[
+ \ll_\ep X^{o(1)} (D_0E_0)^{1/2}
+ (|j|+D_0E_0)^{3/8}(D_0+E_0)^{11/48+\ep}\ll X^{0.990}.
+\]
+Take $\ep=10^{-4}$. The bound holds on subrectangles by zero extension. Two partial
+summations restore the phase $jx/(2DE)$ at cost
+$O((1+HX/(D_0E_0))^2)=O(X^{0.006})$ by differentiation.
+Summing the harmonics and rectangles proves (7).
+
+\start{Removing squares without losing the saving}
+The estimate (7) applies also to separated coefficients depending on
+$n$ if the supremum norms have the same bound and the derivatives
+are $\ll X^{-1+o(1)}$ almost everywhere with absolute continuity.
+Expand each coefficient as its value at the left endpoint plus an
+integral of its derivative. The new interval is an intersection of
+at most three intervals. The main term is now integrated in $x$.
+This applies to the profiles
+\[
+ F_d(x)=\left(1-\frac{2\log d}{\log x}\right)_+,
+ \qquad F_e(x+2)=\left(1-\frac{2\log e}{\log(x+2)}\right)_+ .
+\]
+The change of derivative at the corner is harmless. Only $d,e\le
+\sqrt{2X+2}$ occur.
+
+\sub{Squarefree projection}
+Expand $\mu^2(n)=\sum_{k^2\mid n}\mu(k)$ on both ends, keeping
+$k,l\le K_0=L^{2A+400}$ for any fixed $A>0$. An omitted term
+requires a multiple of a square with root above $K_0$, hence lies on
+$O(X/K_0)$ locations. The product, with either full or truncated
+square sums, is at most $\tau(n)^2\tau(n+2)^2$ in absolute value,
+where $\tau$ is the divisor function. Two applications of
+Cauchy--Schwarz and $\sum_{m\le3X}\tau(m)^8\ll XL^{255}$ give
+$O(X K_0^{-1/2}L^{255/2})$ for the cost. The divisor moment follows
+from $\tau(m)^8\le\tau_{256}(m)$, where $\tau_j$ counts ordered
+factorizations into $j$ factors.
+
+For each $k,l\le K_0$ the actual moduli in (7) are
+$D=[k^2,d]$, $E=[l^2,e]$, where brackets indicate the least common
+multiple. Grouping the coefficients at a given modulus costs at most
+its divisor count. All moduli fit for large $X$ and the accumulated
+error is $O(X^{0.9995}K_0^2)$. In the main term restore all odd square
+indices, keeping $d,e,k,l$ odd throughout. Indeed the sum over $d$ of $1/[k^2,d]$ on squarefree
+$d\le\sqrt{2X+2}$ is $\ll L\,2^{\om(k)}/k^2$ by separating $(d,k)$
+when $k$ is squarefree. The reciprocal tail is therefore negligible.
+
+\sub{The local polynomial}
+In this main term let a factor $p$ in $d$ or $e$ carry a formal marker
+$x_p$ or $y_p$. For odd primes the squarefree local expression is
+\[
+     1-2p^{-2}-(p^{-1}-p^{-2})(x_p+y_p).                       \tag{8}
+\]
+A multiple of $p^2$ is excluded on either side, and the two sides
+cannot share $p$. At two the factor is $1/2$ from oddness.
+
+\start{Two rough cutoffs in the same sum}
+Write $z=z_u\ge z'=z_v\ge L^{100}$ and keep the square
+projection of page 5. Only $d,k$ with least prime factor at least
+$z$ can contribute on the first side, and likewise $e,l$ at least
+$z'$ on the other. Use $P^-(1)=\infty$. As on page 5 set
+$D=[k^2,d]$, $E=[l^2,e]$ before applying the cutoff conditions.
+
+\sub{A relative sieve error}
+Sieve out $p\mid n$ for $2<p<z$ and $p\mid n+2$ for $2<p<z'$.
+Use upper and lower fundamental lemma weights at level $X^\delta$
+for the union of these conditions \cite{FI}. For fixed coprime odd
+$D,E$ the local fraction is $\nu(p)/p$, where $0\le\nu(p)\le2$.
+Remove a forbidden class if the opposite divisor has already made
+it impossible. These fractions obey the dimension-two product bound
+uniformly by comparison with $2/p$ on odd primes. The same universal
+upper and lower coefficients work for all these fractions. For
+$u_0$ sufficiently large the main terms differ from the local
+product by a relative $O(\exp(-c\delta u))$ for an absolute $c>0$.
+
+For clarity, take the upper bracket first. A squarefree sieve modulus
+$q\le X^\delta$ splits as $ab=q$ according to the two forbidden
+classes. For each assignment, $a\mid n$, $b\mid n+2$, the moduli
+are $aD,bE$ since $(a,D)=(b,E)=1$. Incompatible choices disappear
+in (7). Thus (7) sums the rounding errors with the signed coefficients
+of the two profiles. There are $X^{\delta+o(1)}$ assignments, including the square indices. To bound
+the difference between the exact product and this upper bracket,
+use the upper minus lower bracket against the two profiles with
+absolute divisor coefficients. The same argument applies to that sum.
+
+\sub{Summing the sieve errors}
+For $p<z'$ both classes are active, so the local product is
+$\ll1/\log^2 z'$. The reciprocal sums of the allowed $D,E$, including
+multiplicities, are $O(u)$ and $O(v)$. Indeed the argument on page 5
+now uses $\sum_{d\le 2\sqrt X,\,P^-(d)\ge z}1/d\ll u$ by Mertens'
+theorem. The square index costs $\sum 2^{\om(k)}/k^2=O(1)$. Thus the cost above is
+\[
+ \ll X^{0.9995+\delta+o(1)}
+      +M u v^3\exp(-c\delta u) \ll_A M u^{-A}
+\]
+for each fixed $A>0$. Restoring the square indices as on page 5 gives
+the local factors on page 7. Keeping both square restrictions avoids
+an error dependent on the smallest allowed prime.
+
+\start{The common main term}
+Put $x_p=p^{-s}$, $y_p=p^{-t}$ temporarily. With both endpoints
+squarefree, the odd local polynomials for the two cutoffs are
+\[
+ P_p=
+ \begin{cases}
+ 1-2/p & p<z',\\
+ 1-1/p-1/p^2-(1/p-1/p^2)y_p & z'\le p<z,\\
+ 1-2/p^2-(1/p-1/p^2)(x_p+y_p) & p\ge z .
+ \end{cases}
+\]
+In the middle line only the second endpoint can be divisible by $p$,
+and then at most once. For the reversed orientation exchange $x_p,y_p$.
+For (4) use the last line everywhere. In all cases $P_2=1/2$.
+The weight profiles are applied to the two indices of the coefficients
+of this Dirichlet series.
+
+\sub{Uniformity as the cutoffs move}
+Factor $\prod_p P_p=H(s,t)/(\zeta(1+s)\zeta(1+t))$ with
+$H(s,t)=\sum h(a,b)a^{-s}b^{-t}$. Every case has
+\[
+ H(0,0)=\tw,\qquad \sum |h(a,b)|(ab)^\rho\ll1,
+ \quad \rho=\min(1/10,1/\log z),
+\]
+taking $\rho=1/10$ without cutoffs. To check the norm, divide
+$P_p$ by $(1-x_p/p)(1-y_p/p)$. For $p\ge z$ the terms beyond
+one cost $O(p^{-2+2\rho})$ in the norm. For $p<z$ the constant
+is $1-j/p+O(p^{-2})$, $j$ the number of exclusions at $p$.
+Exactly $j$ linear coefficients are $1/p+O(p^{-2})$, with the
+others $O(p^{-2})$. Thus the factor is bounded by
+$1+O((p^\rho-1)/p+p^{-2+2\rho})$ in norm. Sum using
+$\sum_{p<z}(\log p)/p\ll\log z$. At the origin every odd $P_p$
+equals $1-2/p$, giving the same constant.
+
+\sub{Applying the profiles}
+Let $A_0(y)=\sum_{d\le y}\mu(d)/d$ for this paragraph. For $a\le\sqrt x$,
+\[
+ \sum_d\frac{\mu(d)}d F_{ad}(x)
+ =\frac2{\log x}\int_1^{\sqrt x/a}A_0(y)\frac{\dd y}{y}.
+\]
+The integral to infinity is one by the prime number theorem and
+$1/\zeta(1+s)\sim s$. Its tail from $X^{1/4}$ saves every logarithmic
+power. For $a$ or $b$ above $X^{1/4}$ the norm bound costs
+$O(X^{-\rho/4})$. Convolving both profiles and integrating gives
+\[
+ 4\tw\int_J\frac{\dd x}{\log x\log(x+2)}
+    +O_A\big(M(L^{-A}+u^{-A})\big),                           \tag{9}
+\]
+omitting $u^{-A}$ in (4). This proves (4), (5) and the cancellation (2).
+
+\start{One endpoint prime}
+We record the precise input from Volume 5 \cite[Theorem 1]{abs}
+needed for (6). In its notation take $x=2X$, $L_0=\log x$ and
+$t_d(n)=\log(n/d^2)/L_0$. Write $D_g(n)=\sum_{d\mid n}\mu(d)g(t_d(n))$.
+For either shift $n=p\pm2$ and $0<\gamma'<\gstar$ it gives
+\begin{align*}
+ \sum_{p\in I}\left(\frac{L_0}{\log P^-(n)}\right)^{\gamma'}
+                  |D_{t_+}(n)|&\ll_{\gamma'} M,\\
+ \sum_{p\in I}|D_{g_h}(n)|&\ll_{\gamma'} Mh^{\gamma'} ,
+\end{align*}
+where $g_h(t)=t_+\chi(t/h)$ for a fixed smooth cutoff equal to one
+on $[-1/2,1/2]$ and supported on $[-1,1]$, $1/L_0\le h\le1/10$.
+
+\sub{Range and orientation}
+The cited proof treats $+2$. Its absolute majorizations can always
+be restricted to subintervals. For $-2$ the translations of the
+largest-divisor prime use the same range
+$|1-\log n/L_0|\le2/L_0$ for large $X$. The two-class upper sieve
+in that proof now excludes divisibility of the last prime variable
+$q$ and of $m\ell Bq+2$ instead of $m\ell Bq-2$. The number of
+classes at every prime is identical. This is the only use of the sign
+before Bombieri--Vinogradov. The exponents come from the bound
+$U^{-(3/2-\sqrt2)+o(1)}$ with an arbitrarily small fixed loss on
+dyadic least-factor ranges $L_0/\log P^-(n)\asymp U$, using the
+translation estimate and Cauchy--Schwarz of \cite[Sections 2--4]{abs}.
+
+\sub{Evaluation with the corner removed}
+Take $\gamma<\gamma'<\gstar$ and $h=C\log L_0/L_0$. Removing
+$D_{g_h}$ costs $O_\gamma(M L^{-\gamma})$. The remaining coefficients
+are supported below $\sqrt{x+2}\exp(-h L_0/4)$ and have bounded
+variation as functions of $p$. With $C$ large, Bombieri--Vinogradov
+in the fixed class $\mp2\bmod d$, followed by partial summation,
+gives the mean $2\tw/L_0$ per prime up to arbitrary logarithmic
+accuracy. Indeed $\int_1^\infty\sum_{d\le y,\ d\ {\rm odd}}
+\mu(d)/\ph(d)\,\dd y/y=\tw$, and the derivative of the remaining
+ramp is one up to $d=x^{1/4}$, as in \cite[Section 5]{abs}.
+The prime number theorem now gives $2M$ with the stated length factor.
+
+Changing $L_0$ to $\log n$ costs $O(M/L)$ by the first absolute
+bound. Removing primes below $z_u$ as factors of $n$ costs
+$O(M u^{-\gamma'})$. To impose squarefreeness first discard factors
+below $L^{100}$ at the same logarithmic error as the corner, then
+use $\sum_{p>L^{100}}\sum_{m\le 3X/p^2}3\tau(m)\ll XL^{-99}$ as in \cite{abs}.
+This proves (6).
+
+\start{Truncating the factor counts}
+Here we give an elementary bound that avoids needing an absolute
+two-variable analogue of the translation estimate. It is applied
+only after both endpoints have been sifted. Write $r=\om(n)$,
+$s=\om(n+2)$ and sum over $n$ with both endpoints rough to
+$y=X^{1/v}$. We claim
+\[
+    \sum 4^r 2^s\ll Mv^{36/5}.                               \tag{10}
+\]
+The same bound holds after exchanging the exponents.
+
+\sub{Selecting divisors}
+Put $\alpha=0.49$, $a=4.16$ and $b=1.04$. Choose independently a
+uniform subset of $\lfloor\alpha r\rfloor$ of the distinct primes of
+$n$ and a uniform subset of $\lfloor\alpha s\rfloor$ for $n+2$.
+Let $d,e$ be the products. The expected $\log(de)$ is at most
+$2\alpha\log(2X)$. By Markov's inequality a fixed positive fraction
+have $de\le X^{0.99}$ for all sufficiently large $X$. Write
+$H(t)=-t\log t-(1-t)\log(1-t)$. The strict inequalities
+\[
+ H(\alpha)+\alpha\log a>\log4,\qquad
+ H(\alpha)+\alpha\log b>\log2
+\]
+and Stirling's formula show that the weighted number of these
+choices, assigning $a^{\om(d)}b^{\om(e)}$ to each, is $\gg4^r2^s$.
+The strict margins absorb the polynomial losses and the floors.
+Dropping the two subset-size constraints therefore gives a majorant.
+
+\sub{Summing the majorant}
+For each squarefree coprime $d,e$ made up of primes at least $y$,
+sieve the progression $d\mid n$, $e\mid n+2$ to $y$. Its length
+is $\asymp X/(de)$ on the full interval. The two-class upper sieve
+at level $X^{0.005}$ gives
+\[
+                O\left(\frac{X}{de\log^2 y}\right).
+\]
+Indeed the modulus is coprime to the sieving primes and the rounding
+cost $O(X^{0.005+o(1)})$ is smaller even at $de=X^{0.99}$.
+The sieve parameter $0.005v$ is large enough by choice of $u_0$.
+The remaining sum of reciprocal weights is bounded by
+$\prod_{y\le p\le 2X}(1+(a+b)/p)\ll v^{a+b}$. This yields (10)
+since $2+a+b=36/5$.
+
+Finally $|W(n)W(n+2)|\le2^{r+s}$. On $r>K$ insert $2^{r-K}$
+as an upper bound for one, and on $s>K$ do the same on the other
+side. The resulting error is $O(M2^{-K}u^{36/5})$ since $v\le2u$.
+The same proof works on the band in (2), completing Theorem 2.
+
+\start{A test for convergence}
+The squarefree restriction in $B$ is fixed for all integers. Define
+\[
+ b_n=B(n)B(n+2),\qquad t_n=f(n)f(n+2).
+\]
+The subinterval version of (1), restoring the last two locations at
+cost $X^{o(1)}$, gives
+\[
+ \sup_{X\le y\le 2X}\left|\sum_{X<n\le y}(b_n-t_n)\right|
+                 \ll_\gamma X(\log X)^{-2-\gamma}.           \tag{11}
+\]
+It is important here that $W$ uses $\log n$ and not a normalization
+chosen afresh on each interval.
+
+\begin{result}
+\tagline{Corollary 3 \enspace / \enspace A convergent difference}\\[2pt]
+For every fixed real $\beta<1+\gstar$ the series
+$\sum_{n\ge3}(b_n-t_n)(\log n)^\beta/n$ converges. For
+$0<\gamma<\gstar$ with $\beta<1+\gamma$ its tail from $N$ is
+$O_{\beta,\gamma}((\log N)^{\beta-1-\gamma})$.
+\end{result}
+Indeed partial summation bounds every partial block $[X,y]$ by
+$O_{\beta,\gamma}(L^{\beta-2-\gamma})$. Sum on successive doublings
+starting at $N$. This proves the corollary without asserting absolute
+convergence of the individual summands.
+
+\sub{A consequence requiring no fixed positive density}
+If there were only finitely many twin primes, then for every
+$0<\gamma<\gstar$ and all sufficiently large $N$,
+\[
+ \sup_{Y\ge N}\left|\sum_{N<n\le Y} b_n\frac{\log n}{n}\right|
+                           \ll_\gamma (\log N)^{-\gamma}.
+\]
+Hence failure of the Cauchy criterion suffices for infinitely many
+twins. So would a failure of this rate for one such $\gamma$, even if
+the series converged. This argument does not establish either failure.
+Conversely, infinitely many twin primes alone would not ensure
+divergence of a weighted series over them.
+
+\sub{The errors left by truncation}
+For a concrete moving choice take $u=v=L^{1/2}$ and
+$K=\lceil11\log u\rceil$. Then (3) gives an error
+$O_\gamma(L^{-\gamma/2})$ in the normalized count. The weight now
+uses only pairs of squarefree composites, each with an even number
+of prime factors, at most $\lceil(11/2)\log L\rceil$, all at least
+$\exp(\sqrt L)$. The choice is valid eventually. The constants in
+(1)--(3) do not certify its accuracy at a finite scale.
+
+\start{Returning to the Fourier coefficient}
+Let $c$ indicate composites of least prime factor at least $X^{1/8}$
+in $I$. For fixed $0<\eta<1/3$ take $Y=X^{1/3-\eta}$. On the
+circle remove intervals of radius $Y/(qX)$ about reduced fractions
+of denominator $q\le Y$, leaving $\Min_Y$. Part IV \cite{IV} gives
+\[
+   0.980063 < \frac{T-\J}{M}<1.017277,\qquad
+   \J=\int_{\Min_Y}|\wh c(\alpha)|^2\cos(4\pi\alpha)\dd\alpha .
+\]
+Here $\wh c(\alpha)=\sum_n c(n)\exp(2\pi i n\alpha)$.
+Only the implications involving $\J$ use this input. Define
+\[
+ D_1=\limsup_{X\to\infty}\frac{\C(B,B)}{M},\quad
+ D_2=\limsup_{Z\to\infty}\frac{1}{\tw\log\log Z}
+                         \sum_{3\le n\le Z} b_n\frac{\log n}n .
+\]
+\begin{result}
+\tagline{Corollary 4 \enspace / \enspace Sufficient signed bounds}\\[2pt]
+One has $0\le D_2\le D_1=\limsup T/M$. The following implications
+work with either $D_i$. Each conclusion holds on an unbounded set
+of scales under the hypothesis in its row.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Open hypothesis & Consequence\\
+\midrule
+$D_i>0$ & $T/M$ bounded below by some fixed positive constant\\
+$D_i>0.017277$ & $T>0$ and $\J>-M$\\
+$D_i>0.077277$ & $T>0$ and $\J>-0.94M$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{result}
+The equality follows from (1). For $D_2$ replace $b_n$ by $t_n$
+by Corollary 3. To see that no extra constant appears, integrate
+$T(X)/M(X)$ against $\dd X/(X\log X)$ from 3 to $Z$.
+After multiplication by $\tw$ the kernel at a twin starting at
+$4\le n\le Z$ is
+\[
+ \int_{(n+2)/2}^n\frac{\log X}{X^2}\dd X
+             =\frac{\log n}{n}+O(1/n).
+\]
+The errors have bounded sum and the tail $Z<n\le2Z$ costs $O(1)$
+by the classical two-class upper sieve on dyadic intervals. Dividing
+by $\log\log Z$ proves the inequality for $D_2$. This also explains
+why convergence alone and a bound for the original integral are
+different questions. The two numerical tests remain open.
+
+\start{Signs and finite enclosures}
+On a squarefree integer with at least three prime factors, if the largest
+prime exceeds $\sqrt n$, then $W=0$. The divisors of the remaining
+product all lie below $\sqrt n$, and their alternating sum against
+an affine function of the logarithm vanishes. For four primes write
+$a\le b\le c\le d$ for their logarithms divided by $\log n$. Then
+\[
+              W(n)=-\max(0,\min(4a,2-4d)).
+\]
+Indeed when $d<1/2$ the empty set and singletons give $-1$ in total.
+From the three complementary pairs of two-element subsets use
+$a+b,a+c,\min(a+d,b+c)$. Substitution gives the displayed formula.
+These sign rules do not determine the sum for higher factor counts.
+
+\sub{Direct count}
+The program splits $b_n$ into its positive part and its negative
+magnitude. All entries below are in units of $M$ and rounded outwards
+from the stored intervals. The last column is computed independently
+by a prime sieve.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$X$ & Positive & Negative magnitude & Signed sum & $T/M$\\
+\midrule
+1024&$[.8981,.8982]$&$[.0352,.0353]$&$[.8628,.8629]$&$[.9239,.9240]$\\
+65536&$[1.2463,1.2464]$&$[.2845,.2846]$&$[.9618,.9619]$&$[.9466,.9467]$\\
+1048576&$[1.4058,1.4059]$&$[.4478,.4479]$&$[.9580,.9581]$&$[.9668,.9669]$\\
+8388608&$[1.5048,1.5049]$&$[.5466,.5467]$&$[.9581,.9582]$&$[.9548,.9549]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are finite checks only. In particular, positive results in all
+sixteen tested intervals do not establish $D_1>0$.
+
+\sub{Arithmetic}
+The checker \texttt{check\_even\_correlation.cpp} factors all numbers
+through $2^{24}$ by least prime. For each odd squarefree composite
+it evaluates the numerator $\sum_{d\le\sqrt n}\mu(d)\log(n/d^2)$
+by signed sums with interval endpoints. It checks the zero cases,
+the two-factor formula and the four-factor formula. To enclose logs,
+use $\log n=\log\lfloor n/2\rfloor+\log2$ with the additional
+$\log(n/(n-1))$ for odd $n$. Each increment is
+$2\operatorname{arctanh}(1/t)$ for an integer $t\ge3$.
+At scale $10^{16}$ flooring twenty terms loses fewer than twenty
+units and the remaining series costs less than one. Weights are
+then rounded out to units of $10^{-10}$ before multiplication.
+The bound $2^{24}\cdot256^2\cdot10^{20}<2^{127}$ suffices for the sums.
+The normalization uses the prime product enclosure of Part II.
+
+\start{Checks on the approach}
+\sub{What an artificial selection would have to preserve}
+Part IV constructs a single Boolean labeling $f_*$ with no selected
+distance-two pair, supported among primes and certain semiprimes,
+whose transform approximates the prime transform to arbitrary logarithmic
+accuracy. The decomposition $\weight=f+B$ pins the prime label to
+the arithmetic of each integer. On an unselected prime the putative
+replacement $\weight-f_*$ has value one. On a promoted semiprime
+$pq$ with $p<q$ it is $2\log p/\log(pq)-1<0$.
+Neither change is permitted by the definition of $B$. Thus substituting
+the artificial labels while retaining the original $B$ invalidates
+the identity before averaging.
+
+\sub{What is and is not estimated}
+Equation (2) bounds the signed contribution when both least prime factors
+are in the same indicated band. It controls a difference of weights.
+Adding bands to reconstruct $B$ also introduces pairs in different bands
+and the contribution left above the highest cutoff. Mere positivity of
+the unsigned counts cannot restore those signs. The size of the error
+in (1) comes from the mixed prime calculation. The signed series in
+Corollary 3 may still have a finite limit.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{DFI} W.~Duke, J.~Friedlander and H.~Iwaniec.
+Bilinear forms with Kloosterman fractions. \emph{Inventiones Mathematicae}
+128 (1997), 23--43.
+\bibitem{BC} S.~Bettin and V.~Chandee.
+\href{https://arxiv.org/abs/1502.00769v1}{\emph{Trilinear forms with Kloosterman fractions}},
+equation (1.1) for the quoted bilinear form.
+\bibitem{V} J.~D.~Vaaler. Some extremal functions in Fourier analysis.
+\emph{Bulletin of the AMS} 12 (1985), 183--216.
+\bibitem{FI} J.~Friedlander and H.~Iwaniec.
+\emph{Opera de Cribro}, AMS Colloquium Publications 57 (2010).
+Fundamental lemma and upper bound sieve.
+\bibitem{abs} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/research/05-sequences/absolute.tex}{\emph{An absolutely summable expansion for twin primes}}.
+Volume 5, Theorem 1, Sections 2--5.
+\bibitem{mom} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/elmom.pdf}{\emph{An exact reduction to pairs of composites}}.
+Volume 11, Theorem 1.
+\bibitem{IV} Project Gemini.
+\href{https://github.com/FreemanSlaughter/Project-Gemini/blob/main/reports/FixedShiftCancellation.pdf}{\emph{Cancellation for pairs of products at distance two}}.
+Part IV, Theorem 1.
+\end{thebibliography}
+\endgroup
+\end{document}

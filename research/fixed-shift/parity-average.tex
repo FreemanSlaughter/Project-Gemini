@@ -1,0 +1,481 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.94in,top=0.94in,bottom=0.93in,headheight=24pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathpazo}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype,xcolor,booktabs,fancyhdr,titlesec,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{006761}
+\definecolor{mist}{HTML}{EFF7F5}
+\definecolor{clay}{HTML}{923F20}
+\definecolor{sand}{HTML}{FCF3EA}
+\definecolor{muted}{HTML}{4D6170}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={A moving multiplicative cutoff at distance two},
+pdfsubject={Real samples of a logarithmically averaged parity correlation}}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.025}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\MakeUppercase{#1}}}
+\fancyhead[L]{\color{teal}\smallcap{Project Gemini}\quad{\color{muted}\sffamily\small / \quad Research note}}
+\fancyhead[R]{\color{muted}\sffamily\small Prime pairs at distance two}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Project Gemini \quad / \quad A moving multiplicative cutoff}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal!42}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\LARGE}{\color{teal}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\newtcolorbox{result}[1][teal]{enhanced,frame hidden,borderline west={2pt}{0pt}{#1},colback=mist,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newtcolorbox{openboxx}{enhanced,frame hidden,borderline west={2pt}{0pt}{clay},colback=sand,sharp corners,boxsep=0pt,left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=6pt,after skip=6pt}
+\newcommand{\tagline}[1]{{\color{teal}\smallcap{#1}}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\C}{\mathcal C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\Maj}{\mathfrak M}
+\newcommand{\Min}{\mathfrak m}
+\newcommand{\av}{\mathbb E}
+\newcommand{\ph}{\varphi}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ep}{\varepsilon}
+
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\wpaper}{\cite{paper}}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\newcommand{\cm}[1]{\widehat{#1}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\JC}{\mathcal J}
+\newcommand{\err}{\mathcal E}
+\newcommand{\wh}{\widehat}
+\newcommand{\ord}{\operatorname{cond}}
+\newcommand{\tw}{\mathfrak S_2}
+\newcommand{\vphi}{\varphi}
+\newcommand{\sstar}{\sideset{}{^*}\sum}
+
+\newcommand{\J}{\mathcal J_Y(c)}
+\newcommand{\Rs}{R_{\sigma}}
+\newcommand{\RR}{R_*}
+\newcommand{\Om}{\Omega}
+\newcommand{\sm}{\mathfrak m}
+\newcommand{\wt}{\vartheta}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ttt}{\boldsymbol t}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\Jv}[1]{\mathcal J_Y(#1)}
+\newcommand{\JS}{\Jv S}
+\newcommand{\translo}{0.980063}
+\newcommand{\transhi}{1.017277}
+\newcommand{\sigi}{\mathfrak S_2}
+\newcommand{\bz}{\mathcal B_Z}
+\newcommand{\tz}{\mathcal T_Z}
+\newcommand{\sz}{\mathcal S_Z}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\tagline{Fixed-shift supplement \enspace / \enspace Parity averages}
+\par\vspace{6pt}
+{\sffamily\bfseries\color{ink}\fontsize{23}{26}\selectfont
+A moving multiplicative cutoff\\at distance two\par}
+\vspace{5pt}
+Can cancellation of the Liouville signs be tested on a population
+much larger than the twin primes? We give an inversion using real,
+positive parameters. The error required in this inversion is small.
+We also identify a precise obstruction at the limiting exponential rate.
+
+For $P_n=n(n+2)$, $\lambda(n)=(-1)^{\Omega(n)}$ with multiplicity, set
+\[
+ \sigi=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right),\qquad
+ W_k(n)=\prod_{p\mid P_n}\left(1-p^{-k/\log n}\right)\quad(k>0).
+\]
+Here $p$ denotes a prime and $\pr$ is the set of primes. Use the logarithmic window
+\[
+ \bz(g)=\frac{2}{\sigi\log Z}
+   \sum_{\substack{\sqrt Z<n\le Z\\n\ {\rm odd}}}
+           \frac{\log^2 n}{n}\,g(n),\qquad
+ \tz=\bz(\one_{n,n+2\in\pr}),\quad
+ \sz(k)=\frac{\bz(\lambda(P_n)W_k(n))}{k^2}.
+\]
+A prime with $k\log p/\log n$ small incurs a factor at most $k\log p/\log n$. The
+effective cutoff decreases as $k$ grows. The unsigned mass
+$\bz(W_k)/k^2$ tends to one in the moving range below.
+
+\begin{result}
+\tagline{Theorem 1 \enspace / \enspace A real sampling criterion}\\[2pt]
+For each $\beta>1$ there are positive integers $h,B$ with the following
+property. Let $m=m(Z)\to\infty$ be integral with
+$hBm\le\log\log Z-1$. On any sequence $Z\to\infty$ the hypothesis
+\[
+   |\sz(hj)|\le C\ee^{-\beta hj}\qquad(m\le j\le Bm)
+\]
+with a fixed $C$ implies $\tz\to1$ on that sequence.
+For $\beta=3/2$ one may take $h=3$, $B=24$.
+\end{result}
+\begin{openboxx}
+{\color{clay}\smallcap{Open input}}\\[2pt]
+No such parity estimate is proved here. We give a one-sided version
+and a separate criterion at rate $\beta=1$. Neither establishes
+infinitely many twin primes or crosses the minor-arc threshold
+unconditionally.
+\end{openboxx}
+
+\setcounter{section}{1}
+\start{The signed samples and the threshold}
+For $1<\beta<2$ choose integers $h\ge2$, $B\ge1$ and $0<\delta<1$ such that
+\[
+ a=\ee^{-h(1+\delta)},\quad b=\ee^{-h\beta},\qquad
+ Ba>1,\quad r=Bb\exp(1+Bb)<1 .
+\]
+For existence take $\delta<\beta-1$,
+then $h$ large and $B=\lceil 2/a\rceil$. Larger $\beta$ in Theorem~1
+can be decreased. For the example on page 1 take $\delta=1/40$.
+Put $N=Bm$ and
+\[
+ A_j=\binom Nj\binom{j-1}{m-1},\qquad
+ D_Z(k)=\sz(k)-\ee^{-2k}.
+\]
+\begin{result}
+\tagline{Theorem 2 \enspace / \enspace Unconditional reconstruction}\\[2pt]
+For $m$ as on page 1, these parameters and some fixed $c>0$,
+\begin{align}
+ \tz-1&=\sum_{j=m}^{N}(-1)^{j-m} A_j D_Z(hj)
+    +O\left(\ee^{-cm}+\frac{3^N(100+hN)^{520}}{\log Z}\right), \label{main}\\
+ \sum_{j=m}^{N} A_j b^j&\le r^m . \notag
+\end{align}
+The constants depend only on the fixed parameters.
+\end{result}
+The error tends to zero since $3^N\le (\log Z)^{(\log 3)/2}$.
+Even the lower bounds $(-1)^{j-m}\sz(hj)\ge-C b^j$ throughout
+the window imply $\liminf\tz\ge1$ along the sequence. Conversely, if
+$\tz\le 1-d$ for fixed $d>0$, some $j$ in every such window has
+$(-1)^{j-m}\sz(hj)\le -(d/2)r^{-m} b^j$ for large $Z$.
+
+\sub{Consequence for the original integral}
+Write $I=[X,2X]\cap\Z$, $L=\log X$, $M=\sigi X/L^2$, and $T$ for the
+twin count with both endpoints in $I$. Let $c_X$ indicate composites
+in $I$ with least prime factor at least $X^{1/8}$. Delete the arcs of
+radius $Y/(qX)$ about reduced $a/q$, $q\le Y=X^{1/3-\eta}$, with
+$0<\eta<1/3$ fixed. Write $\Jv{c_X}$ for the integral of
+$|\sum_n c_X(n)\ee^{2\pi i n\alpha}|^2\cos(4\pi\alpha)$ on the remainder.
+
+Using separately the draft estimate $(T-\Jv{c_X})/M<1.017277$
+of \cite[Theorem 1]{IV}, $\limsup\tz>0.017277$ suffices for $T>0$
+and $\Jv{c_X}>-M$ on a set of scales of positive upper logarithmic
+density. For $-0.94M$ use $0.077277$. Indeed $\tz$ averages $T/M$
+up to $o(1)$ as shown below, and $T/M$ is bounded by the upper sieve. In particular it suffices on a sequence that
+\[
+  \sum_{j=m}^N A_j\big[-(-1)^{j-m}\sz(hj)\big]_+
+       \le 0.9827\qquad(0.9227\text{ for the stronger test}),
+\]
+where $[x]_+=\max(x,0)$. The discarded baseline costs at most $r^m$.
+
+\start{A divisor distribution with a gap}
+Fix $X$. Sum over odd $n$ with $n,n+2\in I$, writing $\sum'$.
+For a smooth test $g$ on $[0,3]$ define
+\[
+ U_X(g)=\frac1M\sum_n'\sum_{d\mid P_n}\mu(d)g(\log d/L),
+ \qquad D_X(g)=U_X(g)-g''(0).
+\]
+All arguments lie in $[0,2+O(1/L)]$. Each $P_n$ has at least two
+distinct prime factors since the endpoints are coprime. Hence $D_X$
+kills affine functions. For $f$ smooth on $[0,3]$ put
+\[
+ G_f(u)=\int_u^3(t-u)f(t)\dd t,\qquad H_X(f)=D_X(G_f).
+\]
+The double primitive removes the second derivative from the main
+term. In particular, writing $F_X(z)=U_X(\ee^{-zu})$,
+\begin{align}
+ H_X(1)&=T/M-1+O(L^{-1}), \label{constant}\\
+ H_X(\ee^{-k(2-u)})&=\ee^{-2k}(F_X(-k)/k^2-1). \label{refl}
+\end{align}
+Indeed $F_X(z)=M^{-1}\sum'\prod_{p\mid P_n}(1-p^{-z/L})$.
+Its quadratic coefficient sees only two distinct primes, hence two
+prime powers. Proper powers cost $O(\sqrt X L)$ locations. The other
+weights are $1+O(1/L)$ and $T\ll M$. The second identity uses
+$G_f''=f$.
+
+\sub{The part below total exponent one}
+For $f$ supported on $[0,1-\epsilon]$ with fixed $\epsilon>0$,
+\begin{equation}
+ H_X(f)\ll_\epsilon \|f\|_{C^1}/L .                          \label{gap}
+\end{equation}
+In fact $g=G_f$ has the same support. Odd squarefree $d$ give
+$2^{\omega(d)}$ possible residues modulo $2d$ by the Chinese
+remainder theorem. Even $d$ never occur. Counting these classes gives
+\[
+ U_X(g)=\frac{L^2}{2\sigi}\sum_{d\ {\rm odd}}
+       \frac{\mu(d)2^{\omega(d)}}d g(\log d/L)
+    +O_\epsilon(X^{-\epsilon} L^3\|g\|_\infty).
+\]
+The Dirichlet series of the coefficients before division by $d$ is
+$K(s)/\zeta(s)^2$, where
+\[
+ K(s)=(1-2^{-s})^{-2}\prod_{p>2}(1-2p^{-s})(1-p^{-s})^{-2},
+ \qquad K(1)=2\sigi .
+\]
+Its factor $K$ converges absolutely for $\Re s>1/2$. Write
+$A(v)=\sum_{d\le\exp(v)}\mu(d)/d$. The classical zero-free-region
+prime number theorem gives $A(v)\ll (1+v)^{-4}$, and
+$\int_0^\infty A(v)\dd v=1$ by taking $s\downarrow0$ in
+$1/(s\zeta(1+s))$.
+
+\start{Uniform control of smooth tests}
+Writing $K(s)=\sum c_l l^{-s}$, two partial summations express the
+main term on the previous page as
+\[
+ \frac1{2\sigi}\sum_{l\ge1}\frac{c_l}{l}
+  \int_0^\infty\!\int_0^\infty A(v)A(w)
+       f\left(\frac{\log l+v+w}{L}\right)\dd v\dd w ,
+\]
+extending $f$ by zero. The first absolute moments are finite, so
+replacement by $f(0)$ proves \eqref{gap}.
+
+\sub{A bound independent of the scale}
+We claim that for some fixed integer $J$,
+\begin{equation}
+ |H_X(f)|\ll\|f\|_{C^J[0,3]}.                               \label{norm}
+\end{equation}
+Here and below the norm is the maximum of the supremum norms through
+the indicated order. We give details since a loss of $(\log X)^A$
+would prevent arbitrarily slow motion in Theorem~1.
+
+For $v\ge0$ put $y=X^{1/(100+v)}$ and $w_p=v\log p/L$ for $p\le y$.
+Then
+\begin{equation}
+ \frac1M\sum_n' 2^{\#\{p>y:p\mid P_n\}}
+                \prod_{p\mid P_n,\ p\le y} w_p\ll (100+v)^{514}. \label{env}
+\end{equation}
+If there are $s$ large primes, their smallest $j=\lfloor s/8\rfloor$
+have product $d\le X^{3/8}$, since $P_n\le X^3$. Thus $2^s$ is
+bounded by $128\sum_{d\mid P_n}256^{\omega(d)}$ restricted to
+squarefree $d\le X^{3/8}$ made from these large primes.
+
+For each of the $2^{\omega(d)}$ progressions modulo $2d$, remove the
+two forbidden residues of each odd $p\le y$ independently with
+probability $1-w_p$, removing both together. For any retained list
+$\mathcal P$ of sieving primes the additive large sieve for sifted
+sets \cite[Ch.~7]{IK} bounds the survivors by
+\[
+ \ll\frac Xd\prod_{p\in\mathcal P}(1-2/p).
+\]
+Indeed use denominators up to $X^{1/8}$, whose square is below the
+progression length up to a constant. The sieve denominator sums
+$\prod_{p\mid q}2/(p-2)$ on squarefree products from $\mathcal P$
+up to that limit. Under the full normalized product the expected
+$\log q$ is at most $2\log y+O(1)$, so a fixed fraction survives.
+Taking expectations gives a factor
+$\prod_{2<p\le y}(1-2/p+2w_p/p)\ll (1+\log y)^{-2}$ by Mertens.
+Finally the sum over $d$ costs at most
+$\prod_{y<p\le 2X}(1+512/p)\ll(100+v)^{512}$, proving \eqref{env}.
+
+\start{Reflection and logarithmic averaging}
+The summand in \eqref{env} majorizes the absolute product for
+$F_X(it)$ with $v=|t|$. Extend $G_f$ to a compactly supported
+$C^{518}$ function with norm $\ll\|f\|_{C^{518}}$ by using its
+endpoint Taylor polynomials and smooth cutoffs. Fourier inversion
+against $F_X(it)$ now proves \eqref{norm} with $J=518$, since
+$514-518<-1$.
+
+\sub{Changing the parity and the denominator}
+For $1\le k\le\log L$, reflection gives exactly
+\[
+ \ee^{-2k}F_X(-k)=\frac1M\sum_n'(-1)^{\omega(P_n)}
+ \ee^{k(\log\rad(P_n)/L-2)}\prod_{p\mid P_n}(1-p^{-k/L}),
+\]
+where $\rad$ is the product of distinct prime divisors. We may
+replace the summand by $\lambda(P_n)W_k(n)$ at total normalized cost
+$O((100+k)^{520}/L)$.
+
+Indeed the exponential is bounded, and equals $1+O(k/L)$ on
+squarefree products. Use \eqref{env} with $v=2k$. For $p\le y$
+with $p^2\mid P_n$ use the same sieve on the two progressions modulo
+$2p^2$, omitting $p$ and retaining its factor $w_p$. The other
+large-prime factors of the real weight are at most one.
+After normalization the cost is
+\[
+ \ll (100+2k)^2\sum_{2<p\le y}w_p/p^2\ll (100+k)^3/L.
+\]
+Larger squares cost $O(L^2/y+L^2/\sqrt X)$ by counting multiples
+in either endpoint. For the denominator change put
+$x_p=k\log p/L$ and replace $1-\ee^{-x_p}$ by
+$1-\ee^{-t x_p}$ with $L/\log n\le t\le1$. The derivative of each
+factor is at most $x_p$. For $s$ small factors their product
+derivative is bounded by $s2^{-s}\prod_{p\mid P_n,p\le y}w_p$.
+The remaining derivatives cost at most $\sum x_p\le3k$.
+The interval length is $O(1/L)$, proving the assertion.
+
+\sub{Passing to one window}
+Write $\langle V\rangle_Z=(2/\log Z)\int_{\sqrt Z}^Z V_X\dd X/X$
+and $H=\langle H_X\rangle_Z$. Then
+\begin{align}
+ H(1)&=\tz-1+O(1/\log Z),\notag\\
+ H(\ee^{-k(2-u)})&=D_Z(k)+O((100+k)^{520}/\log Z).           \label{average}
+\end{align}
+For an interior pair integrate $\log^2 X/X^2$ from $(n+2)/2$ to $n$,
+giving $(\log^2 n+O(\log n))/n$. The two boundary bands have bounded
+dyadic mass for twins and $O((100+k)^{514})$ for $W_k$ by
+\eqref{env}, allowing two extra locations. This proves the formulas
+from \eqref{constant}--\eqref{refl} for $1\le k\le\log\log Z-1$,
+and gives $\langle T/M\rangle_Z=\tz+O(1/\log Z)$.
+
+\start{A binomial polynomial for a moving window}
+Choose a smooth $\chi$ equal to one on $[1-\delta/2,2+\gamma/2]$
+and zero outside $[1-\delta,2+\gamma]$, with $0<\gamma<1$ small.
+The part above $2+\gamma/2$ is invisible to $H_X$ for large $X$,
+since its double primitive is affine on the divisor range. The
+part below $1-\delta/2$ uses \eqref{gap}. Hence
+\begin{equation}
+ H(f)=H(\chi f)+O(\|f\|_{C^1[0,1]}/\log Z).                       \label{cut}
+\end{equation}
+Taking $f(u)=\ee^{-ku}$ and using \eqref{norm} gives
+$H(f)=O((1+k)^J\ee^{-(1-\delta)k}+(1+k)/\log Z)$.
+Since $H_X(f)=F_X(k)/k^2-1$, the denominator change and window
+calculation on page 5 prove the unsigned assertion on page 1.
+
+Put $y=\ee^{-h(2-u)}$ and take the upper binomial tail
+\[
+ Q_m(y)=\sum_{i=m}^N\binom Ni y^i(1-y)^{N-i}
+       =\sum_{j=m}^N (-1)^{j-m}A_j y^j .
+\]
+The second equality follows by expanding and taking partial alternating
+binomial sums. Choose $\gamma$ so small that $\ee^{h\gamma}<2-a$.
+On the support of $\chi$, $a\le y\le 2-a$. For $0<t<1$,
+\[
+ |1-Q_m(y)|\le t^{-m}(|1-y|+t|y|)^N.
+\]
+For $a\le y\le1$ the base in parentheses is at most $1-a+ta$.
+Choose $t<1$ close enough to one that $(1-a+ta)^B/t<1$, possible
+since $Ba>1$. By shrinking $\gamma$ further the same strict bound
+holds with the maximum over $a\le y\le\ee^{h\gamma}$, since at
+$y=1$ the base is $t$. It persists in a fixed complex neighbourhood
+of the interval. Cauchy's estimates thus give
+$\|\chi(1-Q_m(y))\|_{C^J}\ll\ee^{-cm}$.
+For $0\le u\le1$ the tail lies in $[0,1]$ and its derivative in $u$
+is bounded by $hN$, since $Q'_m(y)/N$ is a binomial probability.
+
+Apply \eqref{norm} and \eqref{cut} to $1-Q_m(y)$, then use
+\eqref{average} on the monomials. Since $A_j\le\binom Nm\binom{N-m}{j-m}$,
+\[
+ \sum A_j\le3^N,\qquad
+ \sum A_j b^j\le\binom Nm b^m(1+b)^{N-m}\le r^m .
+\]
+This proves Theorem~2. As $\ee^{-2h}\le b$, the sample hypothesis
+then implies Theorem~1.
+
+\sub{An explicit range}
+Take $h=3$, $B=24$, $\delta=1/40$, $t=9/10$. Then $Ba>1.1085$,
+$r<0.947$ and $(1-a+ta)^B/t<0.995$. Thus $c=1/200$ works after
+shrinking the neighbourhood. For $m=\lfloor(\log\log Z)/80\rfloor$
+the hypothesis of Theorem~1 at $\beta=3/2$ would give
+$\tz=1+O((\log Z)^{-1/16000})$.
+
+\start{What happens at exponent one}
+A different test applies when the integer samples are held fixed
+while $Z$ tends to infinity. Pass to any sequence along which
+$\tz\to\tau$ and $\sz(j)\to s_j$ for all positive integers $j$.
+Such subsequences exist by \eqref{norm} and \eqref{average}.
+\begin{result}
+\tagline{Proposition 3 \enspace / \enspace Rigidity at the endpoint}\\[2pt]
+Either $\limsup_{j\to\infty}\ee^j|s_j|=\infty$, or
+\[
+        s_j=\ee^{-2j}+(\tau-1)\ee^{-j}\qquad(j\ge1).
+\]
+In particular, $\limsup_{j\to\infty}\ee^j|s_j|\le0.9827$
+would imply $\tau\ge0.0173$. For $0.9227$ the conclusion is
+$\tau\ge0.0773$. These suffice for the respective tests on page 2.
+\end{result}
+\sub{Proof}
+By \eqref{norm}, extract a further subsequence on which $H$ converges
+on $C^J[0,3]$ by a diagonal argument on a countable dense set.
+By \eqref{cut} the limiting distribution is supported in $[1,2]$
+(use arbitrarily small $\delta,\gamma$). Push it forward by
+$x=\ee^{u-2}$ to a distribution $V$ supported in $[q,1]$,
+$q=\ee^{-1}$. It has
+$V(1)=\tau-1$ and $V(x^j)=s_j-q^{2j}$.
+If $\ee^j|s_j|$ stays bounded, its Cauchy transform
+\[
+  V_x\big((z-x)^{-1}\big)=\sum_{j\ge0}V(x^j)z^{-j-1}
+  \qquad(|z|>1)
+\]
+extends through every point of $(q,1]$ by the series. The identity
+on both sides of the cut follows by analytic continuation from
+$|z|>1$. Thus $V$ is supported at $q$. Indeed the difference of the
+lower and upper boundary values at heights $\mp\epsilon$, divided
+by $2\pi i$, is convolution with the Poisson kernel and converges
+to $V$ in distributions. On compact subsets of $(q,\infty)$ this
+difference tends uniformly to zero.
+
+A distribution of order at most $J$ supported at $q$ depends only on
+the derivatives through order $J$ there. To see this, multiply a
+test with zero jet by a smooth cutoff to radius $\epsilon$ about $q$.
+Taylor's formula makes its $C^J$ norm $o(1)$. Therefore
+$q^{-j}V(x^j)$ is a polynomial in $j$. It is bounded, hence constant
+and equal to $V(1)$. This proves the proposition.
+
+\start{Scope of the parity input}
+\sub{An obstruction for the transform estimates}
+The abstract functional $H_*(f)=-f(1)$ obeys the gap and uniform
+norm bounds. It corresponds to $D_*(g)=-g''(1)$ and the transform
+\[
+ F_*(z)=z^2(1-\ee^{-z}).
+\]
+Its normalized unsigned and signed values for $k>0$ are respectively
+$1-\ee^{-k}$ and $\ee^{-2k}-\ee^{-k}$. The signed magnitude is no
+larger than the unsigned mass, and is $O(\ee^{-k})$, but $\tau=0$.
+Thus even exponential decay at rate one with an unspecified constant
+is insufficient using just these constraints. This functional models
+the transform estimates only. It supplies no assignment to integers.
+Proposition 3 identifies the unique limiting shape with $\tau=0$
+and bounded rescaled samples.
+
+\sub{Comparison with logarithmically averaged Chowla}
+Tao's logarithmically averaged two-point Chowla theorem for
+nonproportional affine forms \cite{Tao} gives
+\[
+ \frac1{\log Z}\sum_{\substack{\sqrt Z<n\le Z\\n\ {\rm odd}}}
+            \frac{\lambda(n)\lambda(n+2)}{n}=o(1).
+\]
+Use the forms $2m+1,2m+3$, replacing $1/(2m+1)$ by $1/(2m)$
+and adjusting endpoints. In our moving range the unsigned weight
+already has logarithmic mean of order $k^2/(\log Z)^2$, by page 6.
+The new hypothesis controls its signed mean with the extra
+$\log^2 n$ factor in $\bz$ at relative precision $O(\ee^{-\beta k})$.
+Neither a rate at that scale nor uniformity for the moving weights
+is inferred from the cited theorem.
+
+\sub{Checks}
+The script \texttt{check\_parity\_average.py} verifies the parameter
+inequalities with rational bounds, the binomial coefficients, and
+finite divisor, reflection and interpolation identities. It tests
+no unbounded sequence. The transfer from $T/M$ to the minor arcs
+uses \cite{IV} only on page 2 and in the threshold interpretations.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{IK} H.~Iwaniec and E.~Kowalski.
+\emph{Analytic Number Theory}. AMS Colloquium Publications 53, 2004.
+\bibitem{Tao} T.~Tao.
+\href{https://arxiv.org/abs/1509.05422}{\emph{The logarithmically averaged Chowla and Elliott conjectures
+for two-point correlations}}. Forum Math. Pi \textbf{4} (2016), e8.
+\bibitem{IV} Project Gemini. \emph{Cancellation for pairs of products at distance two}.
+Fixed-shift supplement, Part IV, \texttt{cancellation.tex}, draft.
+\end{thebibliography}
+\endgroup
+\end{document}

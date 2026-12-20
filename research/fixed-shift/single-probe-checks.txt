@@ -1,0 +1,7 @@
+Trilinear exponents and rate 3/20 33/20 15/8 16/33
+Sample window enclosures: 64a > 1.25 and r < 0.506
+Both entropy margins exceed 0.005
+CRT interval checks 5592
+Local squarefree and cutoff polynomials checked
+Exact Bernstein conversion and coefficient bounds for degrees 4 to 32
+Reflection and symmetric polarization with tolerance 1e-60: 2048 samples
