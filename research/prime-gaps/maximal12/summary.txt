@@ -1,0 +1,10 @@
+New half-open interval 147000004000000000000 147000024000000000000
+Width, blocks, boundary pairs 20000000000000 200 201
+Maximum gap crossing a block cut 312
+Steps, candidate screens, encoded bytes, GMP right endpoint checks 11047320739 34494173631 11074871013 10788608
+Scanner CPU seconds base 2108.342
+Scanner CPU seconds vec-dual-strong-lazy 11071.9487
+Escaped steps, internal retreats, consecutive gaps at least 900 recovered 13775137 66912 62
+Largest recovered example 147000021868245776333 147000021868245777391 1058
+No consecutive gap exceeding 1854 between 147000003999999999907 and 147000024000000000041
+Combined width including previous run 24000000000000

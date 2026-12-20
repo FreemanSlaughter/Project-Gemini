@@ -1,0 +1,248 @@
+Lower prime 147000005578647309089
+Upper prime 147000005578647310007
+Gap 918 merit 19.768734107953961
+Interior composites 917 divisors 863 strong witnesses 54
+Lower prime 147000005771203631863
+Upper prime 147000005771203632793
+Gap 930 merit 20.027148932329604
+Interior composites 929 divisors 872 strong witnesses 57
+Lower prime 147000005981600279723
+Upper prime 147000005981600280739
+Gap 1016 merit 21.879121843677128
+Interior composites 1015 divisors 954 strong witnesses 61
+Lower prime 147000006145710239833
+Upper prime 147000006145710240763
+Gap 930 merit 20.027148931230858
+Interior composites 929 divisors 878 strong witnesses 51
+Lower prime 147000006275175996419
+Upper prime 147000006275175997343
+Gap 924 merit 19.897941518393921
+Interior composites 923 divisors 874 strong witnesses 49
+Lower prime 147000006923080665551
+Upper prime 147000006923080666451
+Gap 900 merit 19.381111866725970
+Interior composites 899 divisors 848 strong witnesses 51
+Lower prime 147000007002799806437
+Upper prime 147000007002799807387
+Gap 950 merit 20.457840303527388
+Interior composites 949 divisors 896 strong witnesses 53
+Lower prime 147000007280514618281
+Upper prime 147000007280514619313
+Gap 1032 merit 22.223674939348774
+Interior composites 1031 divisors 974 strong witnesses 57
+Lower prime 147000007400168712833
+Upper prime 147000007400168713741
+Gap 908 merit 19.553388415285830
+Interior composites 907 divisors 857 strong witnesses 50
+Lower prime 147000007692307481039
+Upper prime 147000007692307481951
+Gap 912 merit 19.639526689402533
+Interior composites 911 divisors 865 strong witnesses 46
+Lower prime 147000008105882045353
+Upper prime 147000008105882046277
+Gap 924 merit 19.897941513057555
+Interior composites 923 divisors 875 strong witnesses 48
+Lower prime 147000008124388393207
+Upper prime 147000008124388394251
+Gap 1044 merit 22.482089761445638
+Interior composites 1043 divisors 990 strong witnesses 53
+Lower prime 147000008436126507953
+Upper prime 147000008436126508903
+Gap 950 merit 20.457840299231788
+Interior composites 949 divisors 887 strong witnesses 62
+Lower prime 147000008770750684141
+Upper prime 147000008770750685129
+Gap 988 merit 21.276153910158096
+Interior composites 987 divisors 932 strong witnesses 55
+Lower prime 147000008847715592749
+Upper prime 147000008847715593667
+Gap 918 merit 19.768734098486758
+Interior composites 917 divisors 870 strong witnesses 47
+Lower prime 147000009193656865123
+Upper prime 147000009193656866089
+Gap 966 merit 20.802393396699812
+Interior composites 965 divisors 914 strong witnesses 51
+Lower prime 147000009675155094569
+Upper prime 147000009675155095477
+Gap 908 merit 19.553388408769251
+Interior composites 907 divisors 858 strong witnesses 49
+Lower prime 147000009784360860697
+Upper prime 147000009784360861633
+Gap 936 merit 20.156356332946283
+Interior composites 935 divisors 875 strong witnesses 60
+Lower prime 147000010043449987393
+Upper prime 147000010043449988309
+Gap 916 merit 19.725664957561992
+Interior composites 915 divisors 871 strong witnesses 44
+Lower prime 147000010184424811517
+Upper prime 147000010184424812479
+Gap 962 merit 20.716255118758454
+Interior composites 961 divisors 910 strong witnesses 51
+Lower prime 147000011218314963257
+Upper prime 147000011218314964291
+Gap 1034 merit 22.266744063983276
+Interior composites 1033 divisors 981 strong witnesses 52
+Lower prime 147000011849151009589
+Upper prime 147000011849151010499
+Gap 910 merit 19.596457539992487
+Interior composites 909 divisors 858 strong witnesses 51
+Lower prime 147000012568713056671
+Upper prime 147000012568713057707
+Gap 1036 merit 22.309813197024356
+Interior composites 1035 divisors 976 strong witnesses 59
+Lower prime 147000012641252323459
+Upper prime 147000012641252324431
+Gap 972 merit 20.931600798530151
+Interior composites 971 divisors 921 strong witnesses 50
+Lower prime 147000012890167679113
+Upper prime 147000012890167680043
+Gap 930 merit 20.027148911443629
+Interior composites 929 divisors 876 strong witnesses 53
+Lower prime 147000013044722476501
+Upper prime 147000013044722477461
+Gap 960 merit 20.673185972635034
+Interior composites 959 divisors 905 strong witnesses 54
+Lower prime 147000013172902748713
+Upper prime 147000013172902749667
+Gap 954 merit 20.543978559920298
+Interior composites 953 divisors 902 strong witnesses 51
+Lower prime 147000013621535054083
+Upper prime 147000013621535055103
+Gap 1020 merit 21.965260094068672
+Interior composites 1019 divisors 965 strong witnesses 54
+Lower prime 147000014133255660067
+Upper prime 147000014133255660989
+Gap 922 merit 19.854872358052109
+Interior composites 921 divisors 870 strong witnesses 51
+Lower prime 147000014610904704421
+Upper prime 147000014610904705333
+Gap 912 merit 19.639526669497272
+Interior composites 911 divisors 866 strong witnesses 45
+Lower prime 147000014726868274207
+Upper prime 147000014726868275131
+Gap 924 merit 19.897941493757896
+Interior composites 923 divisors 874 strong witnesses 49
+Lower prime 147000014761753415023
+Upper prime 147000014761753416007
+Gap 984 merit 21.190015616620897
+Interior composites 983 divisors 924 strong witnesses 59
+Lower prime 147000014834411484413
+Upper prime 147000014834411485339
+Gap 926 merit 19.941010630876114
+Interior composites 925 divisors 869 strong witnesses 56
+Lower prime 147000015024207096757
+Upper prime 147000015024207097703
+Gap 946 merit 20.371702004626681
+Interior composites 945 divisors 894 strong witnesses 51
+Lower prime 147000015514230822863
+Upper prime 147000015514230823843
+Gap 980 merit 21.103877339430238
+Interior composites 979 divisors 920 strong witnesses 59
+Lower prime 147000016034850727349
+Upper prime 147000016034850728279
+Gap 930 merit 20.027148902217601
+Interior composites 929 divisors 872 strong witnesses 57
+Lower prime 147000016075788064663
+Upper prime 147000016075788065581
+Gap 918 merit 19.768734077554303
+Interior composites 917 divisors 865 strong witnesses 52
+Lower prime 147000016200246202187
+Upper prime 147000016200246203089
+Gap 902 merit 19.424180977809230
+Interior composites 901 divisors 860 strong witnesses 41
+Lower prime 147000016318714747673
+Upper prime 147000016318714748641
+Gap 968 merit 20.845462512409111
+Interior composites 967 divisors 914 strong witnesses 53
+Lower prime 147000016690759008269
+Upper prime 147000016690759009307
+Gap 1038 merit 22.352882320972482
+Interior composites 1037 divisors 985 strong witnesses 52
+Lower prime 147000016695724898737
+Upper prime 147000016695724899649
+Gap 912 merit 19.639526663499107
+Interior composites 911 divisors 869 strong witnesses 42
+Lower prime 147000017698151027513
+Upper prime 147000017698151028427
+Gap 914 merit 19.682595798028691
+Interior composites 913 divisors 861 strong witnesses 52
+Lower prime 147000018009408997171
+Upper prime 147000018009408998089
+Gap 918 merit 19.768734071954548
+Interior composites 917 divisors 865 strong witnesses 52
+Lower prime 147000018149435439823
+Upper prime 147000018149435440783
+Gap 960 merit 20.673185957175459
+Interior composites 959 divisors 903 strong witnesses 56
+Lower prime 147000018322784040137
+Upper prime 147000018322784041061
+Gap 924 merit 19.897941483276082
+Interior composites 923 divisors 869 strong witnesses 54
+Lower prime 147000018888285101171
+Upper prime 147000018888285102109
+Gap 938 merit 20.199425443470534
+Interior composites 937 divisors 888 strong witnesses 49
+Lower prime 147000019158975800687
+Upper prime 147000019158975801649
+Gap 962 merit 20.716255091522488
+Interior composites 961 divisors 900 strong witnesses 61
+Lower prime 147000019426582053037
+Upper prime 147000019426582053961
+Gap 924 merit 19.897941480058597
+Interior composites 923 divisors 870 strong witnesses 53
+Lower prime 147000019485398702941
+Upper prime 147000019485398703859
+Gap 918 merit 19.768734067680091
+Interior composites 917 divisors 862 strong witnesses 55
+Lower prime 147000020257325147441
+Upper prime 147000020257325148421
+Gap 980 merit 21.103877324766563
+Interior composites 979 divisors 925 strong witnesses 54
+Lower prime 147000020444666280097
+Upper prime 147000020444666281073
+Gap 976 merit 21.017739049394781
+Interior composites 975 divisors 921 strong witnesses 54
+Lower prime 147000020695652616197
+Upper prime 147000020695652617109
+Gap 912 merit 19.639526651991052
+Interior composites 911 divisors 853 strong witnesses 58
+Lower prime 147000021036940794601
+Upper prime 147000021036940795513
+Gap 912 merit 19.639526651009143
+Interior composites 911 divisors 857 strong witnesses 54
+Lower prime 147000021501363436171
+Upper prime 147000021501363437081
+Gap 910 merit 19.596457512283335
+Interior composites 909 divisors 867 strong witnesses 42
+Lower prime 147000021569261275867
+Upper prime 147000021569261276849
+Gap 982 merit 21.146946458099808
+Interior composites 981 divisors 924 strong witnesses 57
+Lower prime 147000021654766799957
+Upper prime 147000021654766800887
+Gap 930 merit 20.027148885729609
+Interior composites 929 divisors 878 strong witnesses 51
+Lower prime 147000021868245776333
+Upper prime 147000021868245777391
+Gap 1058 merit 22.783573677891705
+Interior composites 1057 divisors 994 strong witnesses 63
+Lower prime 147000022904623753453
+Upper prime 147000022904623754381
+Gap 928 merit 19.984079744681937
+Interior composites 927 divisors 882 strong witnesses 45
+Lower prime 147000023184736485103
+Upper prime 147000023184736486099
+Gap 996 merit 21.448430414748327
+Interior composites 995 divisors 932 strong witnesses 63
+Lower prime 147000023425681185971
+Upper prime 147000023425681186951
+Gap 980 merit 21.103877314971325
+Interior composites 979 divisors 925 strong witnesses 54
+Lower prime 147000023438015033449
+Upper prime 147000023438015034367
+Gap 918 merit 19.768734056233339
+Interior composites 917 divisors 868 strong witnesses 49
+Lower prime 147000023784030582313
+Upper prime 147000023784030583217
+Gap 904 merit 19.467250093604659
+Interior composites 903 divisors 853 strong witnesses 50

@@ -29,6 +29,8 @@ Each proof checks the two endpoints by Lucas certificates and every odd interior
 
 ## Search for the next maximal prime gap
 
+We [extended the search by 20 trillion integers](maximal12/README.md) through the prime 147000024000000000041. **No gap exceeded 1,854** across the combined 24 trillion integers from the reported boundary. The [optimized prime-chain scanner](fast12/README.md) increased throughput by 83.83% on a matched 100-billion-integer run. A [two-vector follow-up](lanes12/README.md) showed no reliable further improvement. The [largest example recovered by inspecting short steps](maximal12/proofs/147000021868245776333.json) was 1,058. This secondary check does not establish the interval maximum.
+
 We [searched four trillion consecutive integers](maximal11/README.md) from 147,000,000,000,000,000,000, the [published coverage boundary](frontier11/README.md). No gap exceeded the existing maximum of 1,854. In the first two trillion integers the exact largest gap was 966, occurring twice. The second half was checked for gaps above 1,854. The [prime-chain method](speed11/README.md) and [portable endpoint proofs](check11/README.md) accompany the results.
 
 ## Latest search for the overall record

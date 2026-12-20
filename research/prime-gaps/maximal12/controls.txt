@@ -1,0 +1,3 @@
+Known gap, lower prime, first step, primes replayed per scanner, digest 966 147000000481702744573 1260 9278 d8db329246039461c77563bf953d47e9e454a5b2b894a3f7a22a5598669afa12
+Known gap, lower prime, first step, primes replayed per scanner, digest 1854 101412319996363309069 1238 9269 ce81783c94fb405310bef66fd93fb816e3cafadff07c5aeafb27743f30390dfd
+Both builds matched and corruptions rejected
